@@ -1,0 +1,241 @@
+id: roller-wheel
+name: Roller, sledge and wheel
+one_line: Heavy loads move on greased timber rails, wet sand, rollers or the first wooden wheels, and every method has its own way of jamming, sinking, sticking or breaking.
+sources:
+  british-academy: {name: "Richards and Whitby, 1997", title: "The engineering of Stonehenge (British Academy, Stonehenge experiment with a 40 tonne stone)", url: "https://www.thebritishacademy.ac.uk/documents/3921/92p231.pdf", kind: experiment}
+  livescience: {name: "Metcalfe (Live Science), 2016, on Barney Harris, UCL", title: "Heave-Ho! Stonehenge experiment may show how monument was built", url: "https://www.livescience.com/55106-stonehenge-experiment-how-massive-stones-were-moved.html", kind: university}
+  nova: {name: "NOVA (PBS), expert answers", title: "Stonehenge: Expert Q&A", url: "https://www.pbs.org/wgbh/nova/article/stonehenge-questions/", kind: experiment}
+  physicsworld-sand: {name: "Physics World, 2014, on Fall et al. (Physical Review Letters)", title: "Did slippery sand help Egyptians build the pyramids?", url: "https://physicsworld.com/a/did-slippery-sand-help-egyptians-build-the-pyramids/", kind: paper}
+  uva-prl: {name: "University of Amsterdam, 2014", title: "Ancient Egyptians transported pyramid stones over wet sand", url: "https://iop.uva.nl/content/news/2014/00/prl-egyptian-pyramids.html", kind: university}
+  exeter-stone: {name: "University of Exeter, 2010", title: "Archaeology students working on stone moving experiment", url: "https://news-archive.exeter.ac.uk/2010/november/title_111303_en.html", kind: university}
+  ljubljana-av: {name: "Velusek, 2002", title: "The remains of an Eneolithic cart from the Ljubljana Marshes (Arheoloski vestnik 53)", url: "https://ojs.zrc-sazu.si/av/article/download/8401/7749/22907", kind: paper}
+  iww-wheel: {name: "Tegel and Croutsch, 2016", title: "Wood anatomy and construction technique of Late Bronze Age rural cartwheels (J Archaeol Sci Reports 7)", url: "https://www.iww.uni-freiburg.de/publik/pdf/WoodAnatomy", kind: paper}
+  sciam-wheel: {name: "Scientific American, David Anthony quoted", title: "Why it took so long to invent the wheel", url: "https://www.scientificamerican.com/article/why-it-took-so-long-to-inv/", kind: encyclopedia}
+  sciencealert-wheel: {name: "James (Georgia Tech), 2025", title: "Wheels may have been invented to solve a surprising problem", url: "https://www.sciencealert.com/wheels-may-have-been-invented-to-solve-a-surprising-problem", kind: university}
+made_of:
+  - id: roller-wheel.m1
+    text: "A sledge of oak that weighed about one tonne empty, sliding on pairs of timber rails 200 mm square, set 750 mm apart and sunk into the ground. A 1997 test for Stonehenge used it with a 40 tonne stone and grease."
+    found: "Oak timber for the 1997 sledge. People of the New Stone Age could cut long timber planks, says another team: they are known from plank tracks through bogs."
+    instead: "A sled of sycamore wood on a wooden trackway, with a one tonne stone (London, 2016). Another test used green wood and balls of granite or wood in grooved rails."
+    src: british-academy
+    numbers_ok: "1997 and 2016 are the years of the tests"
+    quote: "The sledge was set on a slipway, consisting of pairs of approximately 200 mm square section timber rails. These were set 750 mm apart"
+    more:
+      - {src: british-academy, quote: "an oak sledge on which the 40 tonne stone was lashed"}
+      - {src: british-academy, quote: "The overall unladen weight of the sledge was estimated at 1 tonne."}
+      - {src: livescience, quote: "haul a sycamore-wood sled carrying a 1-ton stone block over a wooden trackway"}
+      - {src: exeter-stone, quote: "They also had the technical ability to cut long timber planks, known through archaeological evidence of planks used as a way of creating tracks for people to walk on through bogs."}
+      - {src: exeter-stone, quote: "The experiment used hand shaped granite spheres as well as wooden spheres."}
+      - {src: exeter-stone, quote: "In the large scale experiment, green wood was used for cost purposes."}
+  - id: roller-wheel.m2
+    text: "Grease or tallow on the rails. The 1997 test used a modern grease that works like tallow, but a little slicker."
+    found: "Tallow is made from animal fat. Mud is known to have been used in Egypt."
+    instead: "Wet sand in front of the sledge (an Egyptian tomb painting shows it). The 1997 team also considered mud, powdered chalk and clay."
+    src: british-academy
+    numbers_ok: "1997 is the year of the test"
+    quote: "The latter, produced from animal fat, has been used until relatively recently to lubricate slipways for the launching of ships"
+    more:
+      - {src: uva-prl, quote: "A wall painting in the tomb of Djehutihotep clearly shows a person standing on the front of the pulled sledge and pouring water over the sand just in front of it."}
+      - {src: british-academy, quote: "mud for which there is evidence of use in Egypt, powdered chalk, clay, mixtures of these and tallow."}
+  - id: roller-wheel.m3
+    text: "A wheel from the Ljubljana Marshes in Slovenia: ash wood for the wheel plate (72 cm across) and oak for the 124 cm axle. A square hole in the wheel shows that the wheel and the axle turned together."
+    found: "Found in a settlement built on wooden piles. It had not yet been dated when the first report was written."
+    instead: not known
+    src: ljubljana-av
+    quote: "The wheel plate has a diameter of 72 cm, while the length of the axle measures 124 cm."
+    more:
+      - {src: ljubljana-av, quote: "The wheel plate has a square opening for the axle, indicating that the wheel and the axle turned together."}
+      - {src: ljubljana-av, quote: "Les: jesen."}
+      - {src: ljubljana-av, quote: "Les: hrast."}
+  - id: roller-wheel.m4
+    text: "A later Bronze Age wheel from Erstein in Alsace: boards of maple (probably sycamore maple), joined by strips of hazel shaped like a dove's tail and by pegs (tenons) of ash. Only two boards, two strips and two tenons could be identified. Maple is easy to split and resists wear."
+    found: "Found at the base of a well, reused as wedges."
+    instead: not known
+    src: iww-wheel
+    quote: "The planks for the disc wheel were crafted from sycamore maple (Acer pseudoplatanus), and the strips and tenons were crafted from hazel (Corylus avellana) and ash (Fraxinus excelsior), respectively."
+    more:
+      - {src: iww-wheel, quote: "Probably it was a sycamore maple"}
+      - {src: iww-wheel, quote: "two planks of the wheel disc, two strips of sliding dovetail joints and two tenons could be wood anatomically determined"}
+      - {src: iww-wheel, quote: "Maple is easy to split and has a high abrasion resistance."}
+heat: []
+time:
+  - id: roller-wheel.t1
+    text: "A team of ten pulled a one tonne stone on a sycamore sled over a timber trackway in London. The organizer had expected to need 15."
+    low: 10
+    high: 10
+    unit: people for 1 tonne
+    measured: true
+    estimate_by: null
+    src: livescience
+    quote: "Just 10 people were needed to haul the sled and block over the short trackway."
+    more:
+      - {src: livescience, quote: "what I thought would take 15 people, at a minimum, actually needed only 10 people."}
+  - id: roller-wheel.t2
+    text: "The same team pulled at about 3 m every 5 seconds, which is about 1.6 km per hour for continuous hauling, over a short trackway."
+    low: 1.6
+    high: 1.6
+    unit: km per hour
+    measured: true
+    estimate_by: null
+    src: livescience
+    quote: "They pulled the apparatus at a rate of around 10 feet (3 meters) every 5 seconds, which works out to a continuous hauling speed of about 1 mile per hour (1.6 km/h)."
+  - id: roller-wheel.t3
+    text: "In 1997, 130 volunteers were available for the 40 tonne stone. The team had worked out that 200 would be needed to pull the largest stone uphill. They estimate that 200 people could move a 40 tonne stone 30 km in 12 days, about 2.5 km a day, but nobody measured it over a distance."
+    low: 12
+    high: 12
+    unit: days for 30 km (200 people, 40 tonne stone)
+    measured: false
+    estimate_by: "Richards and Whitby, 1997"
+    src: british-academy
+    numbers_ok: "1997 is the year of the test; 2.5 km a day is 30 km divided by 12 days"
+    quote: "a 40 tonne stone could be moved over 30 km in 12 days with 200 people"
+    more:
+      - {src: british-academy, quote: "only 130 were eventually available for the experiment."}
+      - {src: british-academy, quote: "a team of 200 individuals would be required."}
+  - id: roller-wheel.t4
+    text: "A different test used balls of wood or granite in grooved rails, with green wood. The test leader said big stones could be moved this way with roughly ten oxen, and maybe up to ten miles (16 km) per day. It was his estimate."
+    low: 16
+    high: 16
+    unit: km per day (converted from 10 miles)
+    measured: false
+    estimate_by: "Professor Bruce Bradley, University of Exeter, 2010"
+    src: exeter-stone
+    numbers_ok: "16 km is 10 miles converted"
+    quote: "may have been able to transport stones up to ten miles per day."
+    more:
+      - {src: exeter-stone, quote: "roughly ten oxen"}
+strength:
+  - id: roller-wheel.s1
+    text: "The friction of the 1997 grease on timber rails was estimated at 0.05, so the pull is about a twentieth of the weight. A 40 tonne stone on a sledge needs just over 2 tonnes of pulling force on level ground."
+    low: 0.05
+    high: 0.05
+    unit: friction coefficient (grease)
+    measured: false
+    estimate_by: "Richards and Whitby, 1997"
+    src: british-academy
+    numbers_ok: "1997 is the year of the test"
+    quote: "Estimates of the coefficient of friction for the grease were 0.05, meaning that on level ground, a 40 tonne stone and sledge would require just over 2 tonnes of pulling force to move it."
+  - id: roller-wheel.s2
+    text: "Tallow rubs about twice as much (0.1). The team estimates that 70 more people would then be needed, 200 in all."
+    low: 0.1
+    high: 0.1
+    unit: friction coefficient (tallow)
+    measured: false
+    estimate_by: "Richards and Whitby, 1997"
+    src: british-academy
+    numbers_ok: "the source prints the number as O.l (a letter O); it means 0.1"
+    quote: "Were tallow to have been used, with its higher coefficient of friction (approximately O.l), it is estimated an additional 70 people would have been required, making a total of 200."
+  - id: roller-wheel.s3
+    text: "Wet sand in front of a sledge lowered the pull force to about half, in a lab test with a small sledge. For one sand type, friction nearly halved at about 5 percent water."
+    low: 50
+    high: 50
+    unit: percent of dry-sand pull force
+    measured: true
+    estimate_by: null
+    src: uva-prl
+    quote: "Experiments have demonstrated that the correct amount of dampness in the sand halves the pulling force required."
+    more:
+      - {src: physicsworld-sand, quote: "the coefficient of dynamic friction nearly halved when the water content of the sand reached about 5%."}
+  - id: roller-wheel.s4
+    text: "The team assumed that one person can pull with at most the force of their own body weight. They took 60 kg as an average, then judged the real average closer to 75 kg. A test with a force meter and teams of eight agreed. Bigger teams pulled less well, so they counted on only 50 percent of the force to get 200 people."
+    low: 60
+    high: 75
+    unit: kg of pull per person
+    measured: false
+    estimate_by: "Richards and Whitby, 1997 (an assumption checked with a dynamometer on teams of eight)"
+    src: british-academy
+    quote: "an individual can pull with a maximum force equivalent to their own weight."
+    more:
+      - {src: british-academy, quote: "Reducing their combined efficiency to 50% it was estimated that a team of 200 individuals would be required."}
+      - {src: british-academy, quote: "Experiments using a dynamometer with teams of eight confirmed this but suggested that allowances had to be made for increased inefficiency as teams grew larger."}
+      - {src: british-academy, quote: "an average weight of 60 kg was assumed but the actual average was estimated as being closer to 75 kg"}
+failures:
+  - id: roller-wheel.f1
+    name: Rollers that crush, jam and bog down
+    see: "Rollers bog down in softish ground, bigger ones are crushed into the ground and jam, and a skewed or misaligned one makes the whole setup unstable."
+    why: "Where the rollers or the ground are uneven, the load sits at times on only one or two rollers. Soft ground lets them sink."
+    cure: "Lay rollers on a flat, possibly timber, track and choose rollers of one diameter. One team rejected rollers and used a sledge instead."
+    who: "Barney Harris, UCL, 2016 (on earlier trials by others); an expert answer on the NOVA Stonehenge page (no date on the page)"
+    src: livescience
+    quote: "unless the rollers were exactly the same diameter, any larger rollers would be crushed into the ground and jam, while any skewed or misaligned rollers would quickly make the whole arrangement unstable"
+    more:
+      - {src: nova, quote: "log rollers are very prone to getting bogged down, particularly in softish ground."}
+      - {src: british-academy, quote: "The latter can be overcome by running the rollers on a flat, possibly timber track, and the former by selecting rollers of a uniform diameter."}
+  - id: roller-wheel.f2
+    name: The roller that sent the stone sideways
+    see: "On rollers the direction of the stone is hard to control except on very level ground. The rollers must be placed ahead of the moving stone, which is risky."
+    why: "The weight sits at times on only one or two rollers because of uneven rollers or ground. A roller laid out of true to the track makes the load veer off."
+    cure: "A flat timber track and rollers of one diameter help, but steering stays an issue. The team rejected rollers for the main move, though it moved a 10 tonne lintel (a top stone) on them."
+    who: "Richards and Whitby, 1997, Stonehenge experiment"
+    src: british-academy
+    quote: "directional control remains an issue, as any roller placed out of true to the track will cause the load to veer off."
+    more:
+      - {src: british-academy, quote: "The direction of the stone is difficult to control on all but the most level ground and the method involves high risk as rollers have to be placed ahead of the moving object."}
+      - {src: british-academy, quote: "Subsequent experiments in moving the 10 tonne lintel proved that it is a practical system"}
+      - {src: british-academy, quote: "As the load goes up, the system becomes prone to binding as the weight of the whole load will at times bear on only one or two of the rollers"}
+      - {src: british-academy, quote: "The orthodox method using rollers to move the stones was considered but rejected."}
+  - id: roller-wheel.f3
+    name: The sledge stuck to its grease
+    see: "The team expected that a stone resting on greased rails would need a bigger pull to start moving than to keep moving."
+    why: "The grease is squeezed out from under the stone while it rests, so it sticks."
+    cure: "Pull hard enough to break the stone loose. For the uphill pull the team estimated 6 tonnes to start and 4 tonnes to keep moving."
+    who: "Richards and Whitby, 1997, Stonehenge experiment"
+    src: british-academy
+    quote: "an initial force would be required to set the stone in motion and break the sticking effect that came from the grease being forced out under the static weight of the resting stone."
+    more:
+      - {src: british-academy, quote: "For the uphill pull it was estimated that this would momentarily increase the force required to 6 tonnes."}
+      - {src: british-academy, quote: "increasing the total to 4 tonnes."}
+  - id: roller-wheel.f4
+    name: Sand that was too dry or too wet
+    see: "Dry sand piles up in front of the sledge and drags. Over about 5 percent water, pulling gets harder again, and at 10 percent it can be worse than dry."
+    why: "Damp sand sticks together and forms a firm surface. One of the physicists suggests that wetter sand is softer, so the sledge sinks into it (he calls this a guess)."
+    cure: "Wet the sand just a little, in front of the sledge. The physicists were inspired by a tomb painting that shows a person pouring water there."
+    who: "Physicists at Saarland University and Amsterdam (Fall et al.), 2014, with a small lab sledge"
+    src: physicsworld-sand
+    quote: "above 5% water content, friction increased as more water was added. In some cases, friction on sand with 10% water content actually surpassed the value measured for dry sand."
+    more:
+      - {src: uva-prl, quote: "A sledge glides far more easily over firm desert sand simply because the sand does not pile up in front of the sledge as it does in the case of dry sand."}
+      - {src: physicsworld-sand, quote: "wetter sand is softer than the concrete-like sand and so the sledge sinks into it."}
+  - id: roller-wheel.f5
+    name: The wheel that broke at its seams
+    see: "A Bronze Age plank wheel most probably broke at the joints between its boards. Its tread had worn slightly oval, with small stones pressed into the running face."
+    why: "The researchers think it broke at the joints under a severe load. The end grain of the wood is about twice as hard as the sides, which led to the oval wear. They say maple is ideal for a wheel but not very durable."
+    cure: not known
+    who: "Tegel and Croutsch, 2016, Erstein wheel from Alsace (a find, not a replica test)"
+    src: iww-wheel
+    quote: "Most probably, the wheel broke at the joints of the assembled boards under a severe load."
+    more:
+      - {src: iww-wheel, quote: "The wood of the cross-section (end grain) is approximately twice as hard as the wood of the radial and tangential surfaces"}
+      - {src: iww-wheel, quote: "Although maple is an ideal material for constructing a wheel due to its mechanical properties, it has the disadvantage of low durability."}
+      - {src: iww-wheel, quote: "broke, and was then disposed of, with some parts recycled to wedge the well lining."}
+      - {src: iww-wheel, quote: "These have been pressed into the running tread of the wheel from the road surface by the weight of the carriage."}
+  - id: roller-wheel.f6
+    name: The axle too thin or too thick
+    see: "The wheels will not turn, or the axle is too weak to carry a load."
+    why: "The axle ends and the holes in the wheels must be nearly perfectly smooth and round, or there is too much friction. A narrow axle is weak, a thick one adds friction."
+    cure: "Make the wagon narrow so the axle is short and does not have to be thick."
+    who: "David Anthony, archaeologist, reasoning about the first wagons (not a replica test)"
+    src: sciam-wheel
+    quote: "the ends of the axle had to be nearly perfectly smooth and round, as did the holes in the center of the wheels; otherwise, there would be too much friction for the wheels to turn."
+    more:
+      - {src: sciam-wheel, quote: "While a narrow one would reduce the amount of friction, it would also be too weak to support a load. Meanwhile, a thick axle would hugely increase the amount of friction."}
+      - {src: sciam-wheel, quote: "They solved this problem by making the earliest wagons quite narrow, so they could have short axles"}
+noticed:
+  text: "Wheels may have grown out of rollers. One group of researchers suggests that a mine, with its enclosed passages made by people, would have given good conditions for rollers. Fixing the rollers in sockets in the cart would save carrying used rollers back to the front."
+  guess: true
+  who: "Kai James and colleagues, Georgia Tech, 2025 (a computer simulation and a theory)"
+  src: sciencealert-wheel
+  quote: "The cart's base must be outfitted with semicircular sockets, which hold the rollers in place."
+  more:
+    - {src: sciencealert-wheel, quote: "But a mine – with its enclosed, human-made passageways – would have provided favorable conditions for rollers."}
+disagree: []
+not_known:
+  - "Whether any experiment tested a replica of the Ljubljana wheel and cart for axle wear. Searches for a replica cart test found only the find report and engineers' reasoning."
+  - "How fast a cart on early wooden wheels goes, or what load it carries, was not found."
+  - "How long a wheel hub and axle last before wearing out was not found. A writer on wooden wheels says the first wheels wore most between hub and axle, even with animal fat, but that page gives no test."
+  - "Kilometers per day for rollers with a heavy stone. No test with rollers over a day was found."
+warning: null
+game:
+  - {key: people_to_pull_one_tonne_on_rails, value: 10, unit: "people per tonne", from: roller-wheel.t1, rule: "Ten people were enough to pull a one tonne stone on a sled over a short timber trackway. The 1997 team estimated 200 for the 40 tonne stone uphill.", made_up: false}
+  - {key: wet_sand_pull_force_percent, value: 50, unit: "percent of dry pull", from: roller-wheel.s3, rule: "In a lab test, damp sand in front of a small sledge about halved the pull. Above about 5 percent water it got harder again.", made_up: false}
+  - {key: grease_friction, value: 0.05, unit: "friction coefficient", from: roller-wheel.s1, rule: "The 1997 authors estimated that on greased timber rails the pull to keep a sledge moving on level ground is about 0.05 of its weight, and about 0.1 with tallow.", made_up: false}

@@ -1,0 +1,351 @@
+id: casting
+name: Casting metal in a mold
+one_line: "Melt metal in a pot, pour it into a hollow in clay or stone, and wait. When people tried it again, casts came out short, with bubbles or brittle, and molds cracked."
+sources:
+  kiel-ra13:
+    name: Foell, Kiel University materials science site
+    title: Origins of metal use and smelting (10.1.3)
+    url: https://www.tf.uni-kiel.de/matwis/amat/iss/kap_a/backbone/ra_1_3.pdf
+    kind: university
+  wilhelminaoord:
+    name: Wilhelminaoord workshop, EXARC
+    title: Bronze casting experiments in clay and soapstone moulds
+    url: https://exarc.net/ark:/88735/10076
+    kind: experiment
+  baffoni:
+    name: Fiorentini, EXARC Journal
+    title: 'The Baffoni Cave mould: replicas of a Copper Age mould and a Bronze Age crucible'
+    url: https://exarc.net/ark:/88735/10701
+    kind: experiment
+  bareham:
+    name: Bareham, 1994
+    title: Bronze casting experiments (Journal of the Historical Metallurgy Society 28/2, Flag Fen)
+    url: https://hmsjournal.org/index.php/home/article/download/464/445/445
+    kind: experiment
+  wiki-sand:
+    name: Wikipedia
+    title: Sand casting
+    url: https://en.wikipedia.org/wiki/Sand_casting
+    kind: encyclopedia
+  bells-org:
+    name: Guild of Carillonneurs in North America (bells.org)
+    title: How bells are made
+    url: https://www.bells.org/how-bells-are-made
+    kind: museum
+  negev:
+    name: Rose, Fabian and Goren, 2021, EXARC Journal
+    title: Chalcolithic copper melting in clay crucibles from loess and clay (Negev experiment)
+    url: https://exarc.net/ark:/88735/10601
+    kind: experiment
+made_of:
+- id: casting.m1
+  text: Molds of clay, soapstone, soft sandstone or marl, with a hollow in the shape of the tool. A new soapstone mold was oiled with sunflower seed oil, dried near
+    the furnace and slowly heated, which gave a good first cast.
+  found: Marl (a soft, clay-rich rock) from Gubbio, Italy made a mold that showed little or no wear.
+  instead: A soft sandstone mold, whose hollow got a carbon coating from a candle flame to help the cast come out.
+  src: wilhelminaoord
+  quote: preceding the first cast, our mould was oiled with normal sunflower seed oil and dried near the furnace
+  more:
+  - src: bareham
+    quote: The surface of the inside of the mould was given a carbon coating by holding it over a candle.
+  - src: baffoni
+    quote: It seems, therefore, that the marl from Gubbio is a very strong and reliable material to use for making moulds.
+- id: casting.m2
+  text: "A clay crucible (melting pot) of clay mixed one to one with chaff (the husks of grain), about 12 cm across and 7 cm deep, with walls 0.9 to 1.2 cm thick. It copies an ancient find from Abu Matar."
+  found: "Two clays were tried: loess (a fine clay soil) from the Negev desert, and clay from Fazael. Both suit copper melting, but the loess melts at a lower heat."
+  instead: A graphite crucible was used as a backup and cast three times quickly. Graphite is not an ancient material.
+  src: negev
+  quote: Chaff and clay were mixed in a 1:1 volume ratio for the crucibles and tuyères.
+  more:
+  - src: negev
+    quote: about 12 cm diameter, 7 cm inner depth and a wall thickness of 0.9 to 1.2 cm.
+  - src: negev
+    quote: both clays are suitable for the smelting and melting of copper even if the Negev loess melts at significantly lower temperatures.
+  - src: baffoni
+    quote: The graphite crucible was then put into the furnace and more copper wire was put into it.
+- id: casting.m3
+  text: "Charcoal as fuel. One group found that charcoal made the old way, in piles of wood covered with earth (clamps), made the furnace easier to heat and control than charcoal from commercial steel kilns."
+  found: "Hardwood charcoal. The charcoal from the clamps was oak, hazel and hornbeam."
+  instead: not known
+  src: bareham
+  quote: This clamp-produced charcoal has proved subsequently to be more effective both in terms of temperature qualities and furnace management.
+- id: casting.m4
+  numbers_ok: 10 percent is what the 1 to 9 ratio makes (stated in the source intro as 10% tin bronze)
+  text: Copper first, then tin. Tin was added in a ratio of 1 to 9 about five minutes before the pour, to make 10 percent tin bronze.
+  found: not known
+  instead: not known
+  src: wilhelminaoord
+  quote: Tin – with a ratio of 1 to 9 – was not added until about five minutes before the cast.
+heat:
+- id: casting.h1
+  text: Bronze with 10 percent tin was poured at about 1100 degrees C into slightly preheated molds. This was a charcoal furnace with bellows.
+  low_c: 1100
+  high_c: 1100
+  fire: charcoal furnace with bellows
+  measured: false
+  estimate_by: the workshop team (goal temperature stated; not a log of readings)
+  src: wilhelminaoord
+  quote: The 10% tin bronze was cast at about 1100°C into slightly preheated moulds.
+- id: casting.h2
+  text: The furnace was over 1300 degrees C just before a pour of 12 percent tin bronze. The metal ran very fluid into a mold at about 400 degrees C.
+  low_c: 1300
+  high_c: 1300
+  fire: clay furnace with foot bellows, charcoal
+  measured: true
+  estimate_by: null
+  src: bareham
+  quote: The temperature in the fumace was recorded as being over 1300°C just before the casting.
+  more:
+  - src: bareham
+    quote: The mould was preheated to about 400°C and the metal appeared very fluid as it was being poured.
+  - src: bareham
+    quote: The metal was an alloy consisting of 88% Cu+ 12% Sn.
+- id: casting.h3
+  text: "A mold heated until it glowed red (about 850 to 900 degrees C, by the caster's estimate) took the metal quickly and evenly."
+  low_c: 850
+  high_c: 900
+  fire: clay mold heated in the furnace
+  measured: false
+  estimate_by: Bareham, from the red glow of the mold
+  src: bareham
+  quote: The mould was glowing red when the metal was poured in. This indicated a temperature of around 850-900°C.
+- id: casting.h4
+  text: "In a test in the Negev desert, a pit furnace with bag bellows gave peaks from 943 to 1233 degrees C in the crucible, over four runs. The tester calls these readings estimates. In an Italian test, a small pit fire reached at most 1027 degrees C."
+  low_c: 943
+  high_c: 1233
+  numbers_ok: 1027 is the source value 1.027 (thousands point)
+  fire: pit furnace with bag bellows (Negev) and pit forge (Baffoni)
+  measured: false
+  estimate_by: Rose (Negev), who calls the pyrometer temperatures estimates
+  src: negev
+  quote: When it reached 900°C, the bellows were used to increase the temperature to about 1200°C.
+  more:
+  - src: negev
+    quote: 4 943 81 Fazael clay
+  - src: negev
+    quote: THE TEMPERATURE REPRESENTS AN ESTIMATE
+  - src: negev
+    quote: 3 1233 81 Fazael clay
+  - src: negev
+    quote: 2 950 65 Negev loess
+  - src: baffoni
+    quote: the thermoscope measured a maximum temperature of 1.027 °C in the fire pit.
+- id: casting.h5
+  text: "The mold does not have to be very hot when the metal goes in. One mold of marl (a soft, clay-rich rock) was only 189 degrees C on its surface. It had been warmed but not fired, and the cast worked. The same mold showed little wear."
+  low_c: 189
+  high_c: 189
+  fire: mold set at the edge of the furnace
+  measured: true
+  estimate_by: null
+  src: baffoni
+  numbers_ok: 189 is 189.1 rounded
+  quote: with a maximum recorded temperature of 189,1° C on its surface at the moment of casting F2
+time:
+- id: casting.t1
+  text: Melting the copper and then the tin took 20 to 25 minutes on average, in a charcoal furnace with bellows.
+  low: 20
+  high: 25
+  unit: minutes
+  measured: true
+  estimate_by: null
+  src: wilhelminaoord
+  quote: The heating process took average of 20 to 25 minutes.
+- id: casting.t2
+  text: A group made 17 casts in four half-days. The first day was for drying the furnace and trial casts.
+  low: 17
+  high: 17
+  unit: casts in four half-days
+  measured: true
+  estimate_by: null
+  src: wilhelminaoord
+  quote: In total, we made 17 casts in soapstone and clay moulds in four half-days.
+- id: casting.t3
+  text: Molds and crucible were left to dry for 45 days before firing.
+  low: 45
+  high: 45
+  unit: days
+  measured: true
+  estimate_by: null
+  src: baffoni
+  quote: were left to dry for 45 days
+- id: casting.t4
+  text: A small pit forge, lit with a blowtorch, read 1027 C, its highest, after about 45 minutes.
+  low: 45
+  high: 45
+  unit: minutes
+  measured: true
+  estimate_by: null
+  src: baffoni
+  quote: After about 45 minutes the thermoscope measured a maximum temperature of 1.027 °C in the fire pit.
+  numbers_ok: the page writes 1.027 for 1027
+- id: casting.t6
+  text: In a clay furnace with foot bellows, the furnace was heated up gradually for an hour and a half before any pour.
+  low: 90
+  high: 90
+  unit: minutes
+  measured: true
+  estimate_by: null
+  src: bareham
+  quote: The furnace was heated up gradually for a period of an hour and a half before the castings were attempted.
+- id: casting.t5
+  text: Crucible runs with bellows lasted 65 to 81 minutes. The first run began after nearly two hours of pre-heating.
+  low: 65
+  high: 81
+  unit: minutes
+  measured: true
+  estimate_by: null
+  src: negev
+  quote: After nearly two hours of pre-heating, the first of two runs with Negev loess crucibles began
+  more:
+  - src: negev
+    quote: heated for 65 min.
+  - src: negev
+    quote: heated for 81 min.
+failures:
+- id: casting.f1
+  name: The cast that did not fill (misrun)
+  see: The metal looked thick as it was poured. The front legs of a small boar did not fill, and the metal poured down the back legs stayed in the pouring channels. A second boar poured
+    into a 400 degree mold was also thick, and its front legs separated from the body.
+  why: "The metal was not hot enough, says the caster. The first mold had been preheated to about 600 degrees. No other cause is known."
+  cure: "The same team later had better casts from molds made round a wax model that is melted out. They poured the bronze in through the snout and let it run through all the legs."
+  who: Tristan Bareham, East Sussex Archaeology and Museums Project, Flag Fen, England, 1994
+  src: bareham
+  quote: The metal appeared viscous during the pouring indicating that a sufficient temperature had not been reached.
+  more:
+  - src: bareham
+    quote: The front legs had not been cast and the metal which had been poured down the back legs had separated from the body
+  - src: bareham
+    quote: Subsequent lost wax castings carried out by ESAMP have been more successful when the bronze is poured through the snout and allowed to run through all
+      the legs.
+  - src: bareham
+    quote: The metal was viscous and did not pour well into [...] the mould which was at about 400°C.
+  - src: bareham
+    quote: The mould had been preheated to around 600°C prior to the casting
+- id: casting.f2
+  name: The brittle cast
+  see: One chisel cracked apart when the clay was broken off, and the shaft of another broke in two places when its mold was opened. The broken ends showed a large crystalline structure.
+  why: "The team thought that slow cooling in a heated mold grew big crystals in the metal. Too little air in the crucible could also have mattered. They were not sure."
+  cure: "Cool the molds quickly, and do not preheat them. Better castings came that way later."
+  who: Bareham, East Sussex Archaeology and Museums Project, 1994 (not tested in a lab)
+  src: bareham
+  quote: The metal seemed very brittle to the point where it fell apart when the moulds were opened.
+  more:
+  - src: bareham
+    quote: The slow cooling rates could be giving rise to the growth of large crystals in the metal
+  - src: bareham
+    quote: Better quality castings have subsequently been achieved by ESAMP with rapid cooling of moulds which have not been heated prior to casting.
+- id: casting.f3
+  name: The copper that would not all melt, and the pot that melted
+  see: "In an Italian test only half of the copper wire in the clay crucible (melting pot) melted, so it could not be poured. In a test in the Negev desert, the crucible walls, the lid and the air pipe melted onto each other, and in one run the metal had not melted."
+  why: "In Italy the cause is not known; the fire pit peaked at 1027 degrees. In the Negev the pots were made of loess, a fine clay soil that melts at a lower heat than the other clay tried. It was also hard to arrange the crucible and the air pipes, and the charcoal crumbled and blocked the air."
+  cure: "In Italy a backup crucible of graphite, a modern material, gave three casts quickly. In the Negev, crucibles of the other clay turned glassy only at the rim. The testers say loess needs the hottest place to stay small and sit on top of the crucible."
+  who: Fiorentini, Baffoni replica, Italy, 2023; Rose, Fabian and Goren, Negev, 2020
+  src: baffoni
+  numbers_ok: 1027 is the source value 1.027 (thousands point)
+  quote: it was noted that half of it had melted and that it could not be used for pouring the metal in the mould
+  more:
+  - src: baffoni
+    quote: This allowed three successful castings (named F2, F3 and F4) in a very short time.
+  - src: baffoni
+    quote: the thermoscope measured a maximum temperature of 1.027 °C in the fire pit.
+  - src: negev
+    quote: However, the metal batch had not melted.
+  - src: negev
+    quote: Only the rim of the Fazael clay crucibles was partially vitrified, while tuyères and crucibles made from Negev loess lost significant parts of their material
+      due to melting.
+  - src: negev
+    quote: On top of the difficulties in adequately arranging the crucibles and tuyères
+  - src: negev
+    quote: Employing this clay in metallurgical operations requires a very well localised hot zone on top of the crucible
+- id: casting.f4
+  name: Bubbles and a hole in the casting
+  see: The molten copper boiled in the mold and threw out drops. One ingot had a hole almost through it and another had voids inside.
+  why: "The boiling made gas bubbles. Another caster says that gas with too little oxygen in the crucible also makes such holes."
+  cure: not known
+  who: Fiorentini, Baffoni replica, Italy, 2023
+  src: baffoni
+  quote: F2 is bigger and the metal has some voids that are due to the boiling and consequent formation of gas bubbles
+  more:
+  - src: baffoni
+    quote: As a result of the boiling, F4 shows a hole that almost pierces through its full depth
+  - src: bareham
+    quote: blow holes and porosity can result from the presence of reducing gases in the casting
+- id: casting.f5
+  name: The mold that cracked or melted
+  see: A marl mold cracked while drying and later split in two. Of four clay molds fired, one broke and one vitrified (turned glassy) so it could not be used.
+  why: not known
+  cure: "not known for the drying cracks. A marl mold from Gubbio, Italy, that was only warmed before use showed no cracks or damage after three pours. The cracked mold was first used to cast a lead copy of its hollow, so new molds could be made from it."
+  who: Fiorentini, Baffoni replica, Italy, 2023
+  src: baffoni
+  quote: During this experiment, mould MF-4 broke and mould MF-3 vitrified in a manner that prevented further use
+  more:
+  - src: baffoni
+    quote: Some days later a pair of subtle cracks were noticed departing from each side of mould MF MA-2
+  - src: baffoni
+    quote: This low-temperature casting did not damage mould MF MA-2, but the cracks later caused it to split in two halves.
+- id: casting.f6
+  name: Spilled metal and cracked pots
+  see: "Half the metal batch fell onto the charcoal when the crucible was set in. Crucibles made of loess (a fine clay soil) also cracked and flaked as they cooled."
+  why: "The crew was not used to the pliers. The testers think the cooling cracks were probably caused by lime in the clay taking up water again."
+  cure: "not known. Ancient pieces of crucible do not have these cracks. The testers take that to mean that the old makers kept the hottest place smaller and the pot wall cooler."
+  who: Rose, Fabian and Goren, Negev, 2020
+  src: negev
+  quote: Due to unfamiliarity in operating the pliers, about half of the metal batch was spilled onto the charcoal when the crucible was placed.
+  more:
+  - src: negev
+    quote: The extensive cracks and spalling of the Negev loess crucibles in the clay during cooling were probably caused by the rehydration of the calcium carbonates
+- id: casting.f7
+  name: The core out of place
+  see: It was hard to put the clay core for the axe socket in exactly the right place in the soapstone and clay molds.
+  why: not known
+  cure: not known
+  who: Wilhelminaoord workshop, EXARC
+  src: wilhelminaoord
+  quote: The main problem with the soapstone as well as with the clay moulds tended to be the precise positioning of the clay core for the socket
+- id: casting.f8
+  name: Water in the mold turns to steam in the metal
+  see: Gas holes and blow holes in the casting, from steam made when the metal meets a damp mold.
+  why: Each cubic centimeter of water in a mold makes 1600 cubic centimeters of steam. The gas must leave through the mold, or it is trapped in the metal.
+  cure: "Let the mold dry. Bell founders leave a finished mold of loam (clayey earth) to dry and harden before its parts are closed together."
+  who: Wikipedia sand-casting article (foundry practice); bell founders (bells.org). Not a test of a damp mold; I found no report of one bursting or spitting.
+  src: wiki-sand
+  quote: For each cubic centimeter of water added to the mold 1600 cc of steam is produced.
+  more:
+  - src: wiki-sand
+    quote: many gases are produced, such as hydrogen, nitrogen, carbon dioxide, and steam, which must leave the mold otherwise casting defects, such as blow holes
+      and gas holes, occur in the casting.
+  - src: bells-org
+    quote: Once the loam mold is complete, it is left to dry and harden.
+noticed:
+  text: "If people brought copper minerals and pottery fires together often enough, somebody will have made some copper by accident and likely not noticed, says a writer at the University of Kiel in Germany. Maybe, he says, someone saw small reddish metal beads in the heap of pottery waste."
+  guess: true
+  who: Foell, Kiel University materials scientist
+  src: kiel-ra13
+  quote: that something special was contained in the pile of garbage left over from making pottery because his wife forced him to get the garbage out, and in picking
+    it up those reddish prills became visible.
+disagree: []
+not_known:
+- 'Whether a damp mold spits or bursts: no experiment or bronze-caster report was found in an open source. The steam arithmetic comes from a foundry reference, not
+  from a test.'
+- The exact moisture a mold can have, or how long a clay mold needs to dry, other than the 45 days used in one test.
+- How casts compare when the mold is preheated to a set temperature. The Wilhelminaoord team said this still needs measuring.
+warning: Water in a mold turns to steam when the metal meets it, so keep molds dry, and wear eye and skin cover.
+game:
+- key: bronze_pour_temp_c
+  value: 1100
+  unit: C
+  from: casting.h1
+  rule: Pour the 10 percent tin bronze at about 1100 C.
+  made_up: false
+- key: bronze_melt_minutes
+  value: 20
+  unit: minutes (20 to 25)
+  from: casting.t1
+  rule: A charcoal furnace with bellows melts a crucible of bronze in about 20 minutes, up to 25.
+  made_up: false
+- key: mold_dry_days
+  value: 45
+  unit: days
+  from: casting.t3
+  rule: The Italian test dried clay molds and a crucible for 45 days before firing; even so one mold broke and one vitrified.
+  made_up: false

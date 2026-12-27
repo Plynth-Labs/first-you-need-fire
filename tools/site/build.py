@@ -4,10 +4,10 @@ Started by itself it hands over to tools/pages/build.py, which builds the whole 
 import base64, gzip, json, re, subprocess, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
-LAW = {"CC0": "https://creativecommons.org/publicdomain/zero/1.0/", "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/", "CC BY 2.0": "https://creativecommons.org/licenses/by/2.0/", "CC BY 3.0": "https://creativecommons.org/licenses/by/3.0/",
+LAW = {"CC0": "https://creativecommons.org/publicdomain/zero/1.0/", "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/", "CC BY 2.0": "https://creativecommons.org/licenses/by/2.0/", "CC BY 3.0": "https://creativecommons.org/licenses/by/3.0/", "CC BY 2.5": "https://creativecommons.org/licenses/by/2.5/", "CC BY-SA 2.5": "https://creativecommons.org/licenses/by-sa/2.5/", "own": None,
        "CC BY-SA 3.0": "https://creativecommons.org/licenses/by-sa/3.0/", "CC BY-SA 4.0": "https://creativecommons.org/licenses/by-sa/4.0/", "Public domain": None, "Attribution": None,
        "CC BY-SA 2.0": "https://creativecommons.org/licenses/by-sa/2.0/", "CC BY-SA 2.0 fr": "https://creativecommons.org/licenses/by-sa/2.0/fr/", "BSD": "https://opensource.org/license/bsd-3-clause", "Copyrighted free use": None}
-SAY = {"Attribution": "free to use with this credit", "Copyrighted free use": "free to use, says the owner", "BSD": "BSD license"}      # the others are shown by their own names. tree-extra.js has the same two lists
+SAY = {"Attribution": "free to use with this credit", "Copyrighted free use": "free to use, says the owner", "BSD": "BSD license", "own": "free to use"}      # the others are shown by their own names. tree-extra.js has the same two lists
 # The safety rules of every page:
 # no frame around the site, no form, no other base, no guessing of a file's kind. No script from elsewhere can run, so no counter can either.
 HEADERS = """/*

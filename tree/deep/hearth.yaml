@@ -1,0 +1,239 @@
+id: hearth
+name: Hearth (a fire held in place)
+one_line: A fire kept in one spot and fed, so its heat, light and coals can be used.
+sources:
+  exarc-10799:
+    name: EXARC Journal 2025/2 (experiments with seven woods)
+    title: 'Lighting the Dark in the Palaeolithic: Examining Variation in Light between Different Wood Species'
+    url: https://exarc.net/ark:/88735/10799
+    kind: experiment
+  aldeias2017:
+    name: Aldeias, 2017, Current Anthropology 58 (Suppl. 16)
+    title: Experimental approaches to archaeological fire features and their behavioral relevance
+    url: https://journals.uchicago.edu/pb-assets/docs/journals/CAv58nS16.pdf
+    kind: paper
+  mja2003:
+    name: Fraser, Choo, Sutch and Kimble, 2003, Medical Journal of Australia
+    title: 'The morning after the night before: campfires revisited'
+    url: https://pubmed.ncbi.nlm.nih.gov/12492387/
+    kind: paper
+  nps-campfire:
+    name: US National Park Service
+    title: Campfires
+    url: https://www.nps.gov/articles/campfires.htm
+    kind: museum
+made_of:
+- id: hearth.m1
+  text: 'Fuel: wood. In the test fires the wood was gathered at random, with half of it put on at the start and more fed in as the fire went. Ash and birch gave the
+    brightest light, oak the dimmest.'
+  found: Local wood of seven species (birch, ash, spruce, larch, beech, pine, oak) in the test; at Kilombe the fuel was chiefly acacia.
+  instead: Bone, mixed with wood. Fresh, spongy bone makes a fire last longer. Bone alone will not start a fire.
+  src: exarc-10799
+  quote: half of the firewood was added at the start of the experiment, and additional fuel was fed into the fire to sustain the flames realistically
+  more:
+  - src: exarc-10799
+    quote: The wood species producing the highest lux measurements in this study were ash (Fraxinus) and birch (Betula)
+  - src: aldeias2017
+    quote: The fuel used was local wood, chiefly Acacia.
+  - src: aldeias2017
+    quote: the use of fresh, spongy bones will significantly increase the duration of a combustion event
+- id: hearth.m2
+  text: 'The place: a flat hearth on bare soil, about 1 meter across, with no ring of stones, was used in the tests.'
+  found: Bare ground.
+  instead: not known
+  src: exarc-10799
+  quote: the experiments utilised a flat hearth design on soil without any surrounding rocks. The hearths were approximately 1 meter in diameter.
+- id: hearth.m3
+  text: Dry wood burns more completely. Green wood leaves less ash, because of the water in it.
+  found: Naturally dried wood.
+  instead: not known
+  src: aldeias2017
+  quote: completeness of the combustion (which can be more efficiently achieved by using dry wood sources and higher temperatures)
+  more:
+  - src: aldeias2017
+    quote: A twofold increase in ash production was obtained experimentally using naturally dried fuels as compared with green wood
+heat:
+- id: hearth.h1
+  text: A flat wood hearth about 1 meter across, burning 2 hours, reached a top heat of 804 to 930 C, with averages of 543 to 695 C over the run, depending on the
+    wood. Oak, which burned dimmest, had the top figure (930 C).
+  low_c: 804
+  high_c: 930
+  fire: open flat hearth, wood fed in as it burned
+  measured: true
+  estimate_by: null
+  src: exarc-10799
+  quote: The maximum temperature of the fire was 930°C, with an average of 614°C.
+  more:
+  - src: exarc-10799
+    quote: The maximum temperature of the fire was 804°C, with an average of 543°C.
+  - src: exarc-10799
+    quote: The hearths were approximately 1 meter in diameter.
+  - src: exarc-10799
+    quote: The fires were active for around 2 hours (120 minutes)
+  - src: exarc-10799
+    quote: The maximum temperature of the fire was 888°C, with an average of 695°C.
+- id: hearth.h2
+  text: Flames in a campfire of local wood, mostly acacia, on clay-rich soil (a cleared patch 150 by 150 cm, burned 90 minutes) reached 480 to 620 C at the top.
+  low_c: 480
+  high_c: 620
+  fire: open campfire, 90 minutes
+  measured: true
+  estimate_by: null
+  src: aldeias2017
+  quote: Maximum values for T1 varied between 480 [...] 620
+  more:
+  - src: aldeias2017
+    quote: over a period of 1 hour 30 minutes
+  - src: aldeias2017
+    quote: marking out an area of 150 cm by 150 cm
+  - src: aldeias2017
+    quote: Temperatures were similar for the second 90-minute
+- id: hearth.h3
+  text: "The ground under that fire was much cooler than the flames. At 1 to 2 cm down it was 380 to 402 C, and at 6 to 7 cm at most 150 C. Ground at the fire's edge stayed under about 58 C."
+  low_c: 150
+  high_c: 402
+  fire: heat in the soil under a 90 minute campfire
+  measured: true
+  estimate_by: null
+  src: aldeias2017
+  quote: T2 varied between 380 [...] 402 [...] did not exceed maximum temperatures of 248 [...] at 3–4 cm (thermocouple T3) and 150 [...] at 6–7 cm
+  more:
+  - src: aldeias2017
+    quote: different depths of 1–2 cm (T2)
+  - src: aldeias2017
+    quote: did not record temperatures above 58
+- id: hearth.h4
+  text: In two heat experiments with the ground surface at 950 C and 600 C, things 2 cm below the surface heated to 300 C within an hour, even at 600 C. With higher
+    heat and longer burns, even 10 cm down reached 200 C. Heat below keeps rising after the fire is out.
+  low_c: 200
+  high_c: 300
+  fire: heat going down into the ground
+  measured: true
+  estimate_by: null
+  src: aldeias2017
+  quote: Even at the cooler surface temperature of 600
+  more:
+  - src: aldeias2017
+    quote: objects 2 cm below the surface will heat to 300 [...] within an hour
+  - src: aldeias2017
+    quote: temperatures as high as 200 [...] will be reached at even 10 cm below the surface
+  - src: aldeias2017
+    quote: Subsurface temperatures continue to increase well after a fire is extinct
+  - src: aldeias2017
+    quote: two heat experiments at two
+  - src: aldeias2017
+    quote: (950
+- id: hearth.h5
+  text: Bone fires got as hot as wood fires (about 800 to 900 C). Bone seems to be hard to light, so it cannot be the only fuel to start a fire.
+  low_c: 800
+  high_c: 900
+  fire: open fire, wood and bone mixed
+  measured: false
+  estimate_by: Aldeias 2017, a review of earlier bone-fuel experiments
+  src: aldeias2017
+  quote: there is not a substantial difference in maximum temperatures achieved with bone instead of wood fuels in experimental fires, with high temperatures of 800
+    [...] 900
+  more: null
+time:
+- id: hearth.t1
+  text: The test fires were kept going for 2 hours (120 minutes), with half the wood put on at the start and more fed in during the burn.
+  low: 120
+  high: 120
+  unit: minutes
+  measured: true
+  estimate_by: null
+  src: exarc-10799
+  quote: The fires were active for around 2 hours (120 minutes)
+- id: hearth.t2
+  text: "Coals can last a very long time under dirt. Eight hours after a campfire was put out with sand, it was still hot enough to burn a hand in one second of touch. A layer of sand or dirt can keep the coals hot longer than if they were bare, says the US National Park Service."
+  low: 8
+  high: 8
+  unit: hours
+  measured: true
+  estimate_by: null
+  src: mja2003
+  quote: Even eight hours after a campfire has been extinguished with sand, it retains sufficient heat to cause a full-thickness burn with contact of one second.
+  more:
+  - src: nps-campfire
+    quote: sometimes that can insulate or “bank” the coals, keeping them hot even longer than if they remained exposed
+failures:
+- id: hearth.f1
+  name: Bone alone will not light
+  see: Bones cannot be used as the only fuel to start a fire.
+  why: "Bone needs a fairly high heat to catch fire, so it seems it cannot start a fire alone."
+  cure: "Mix wood and bone, especially at the start, as testers commonly do. Fresh, spongy bone makes a fire last longer. Dry, broken bone is used up fast, in shorter fires with a lower average heat."
+  who: Théry-Parisot and Costamagno (2005) and Mentzer (2009), reviewed by Aldeias, 2017
+  src: aldeias2017
+  quote: it seems that bones cannot be used as the sole fuel to start a fire
+  more:
+  - src: aldeias2017
+    quote: fires fueled with fragmented dry bones tend to be of shorter duration and with lower average temperature than those using complete fresh bones
+- id: hearth.f2
+  name: A fire that gives no light
+  see: "The oak fire gave an average of only 5.7 lux (a measure of light) at 1 meter. The ash fire gave 51."
+  why: Woods differ in how much light they give. The wood was gathered at random and its dryness was not recorded, so some of the difference may come from that.
+  cure: "not known. In the tests ash and birch gave the most light."
+  who: EXARC Journal 2025/2 experiment, seven woods, each burned 2 hours at night
+  src: exarc-10799
+  quote: The wood species producing the lowest lux measurements was oak (Quercus), with average values of 5.7.
+  more:
+  - src: exarc-10799
+    quote: at the same distance of 1 m from the fire
+  - src: exarc-10799
+    quote: The wood species producing the highest lux measurements in this study were ash (Fraxinus) and birch (Betula), with average values of 51 and 45.6.
+- id: hearth.f3
+  name: Rain cuts the burn short
+  see: The burn ends early and charcoal is left.
+  why: "A burn ends and leaves charcoal when there is too little oxygen, the heat is low, little air gets in, or rain cuts it off."
+  cure: not known
+  who: Review by Aldeias, 2017, of earlier experiments
+  src: aldeias2017
+  quote: or with abrupt interruption of burning phase due to rain), the combustion of organic compounds ends. This results in an increase in solid carbonaceous residues
+    in the form of charcoal
+- id: hearth.f4
+  name: The fire that is not out
+  see: "A fire put out with sand can still burn a hand eight hours later. The sand disguises the danger."
+  why: "Sand or dirt can keep the coals hot even longer than if they stayed exposed, says the US National Park Service."
+  cure: "Use water. One study says it is the only safe way to put a campfire out."
+  who: Fraser and others, Medical Journal of Australia; US National Park Service
+  src: mja2003
+  quote: The only safe way to extinguish a campfire is with water.
+  more:
+  - src: nps-campfire
+    quote: sometimes that can insulate or “bank” the coals, keeping them hot even longer than if they remained exposed
+noticed:
+  text: not known
+  guess: true
+  who: not known
+  src: null
+disagree:
+- text: "How hot a campfire burns: earlier studies say 300 to 800 C. In a test at Kilombe flames were 480 to 620 C. In a test with flat hearths the top heat was 804 to 930 C. The ground under the fire was far cooler than either."
+  values:
+  - hearth.h1
+  - hearth.h2
+not_known:
+- 'Fuel burned per hour by a hearth: no archaeology source with kilograms per hour could be opened. Stove papers exist but are about cooking stoves, not hearths.'
+- 'How wind changes a hearth: no readable source.'
+- 'How long coals last under ash without an added sand cover, and at what depth: only the 8 hour sand result was found.'
+- 'Smoke from damp fuel: no measured data found (a 2025 study by Robledo and others exists but was not opened).'
+- The exact bone-fire duration figures of Mentzer (2009) were seen only in a table whose text was garbled.
+warning: null
+game:
+- key: flame_heat_c_open_hearth
+  value: 480 to 930
+  unit: C
+  from: hearth.h2
+  rule: Open hearths were measured at flame heats of 480 to 620 C in one test and top heats of 804 to 930 C in another.
+  made_up: false
+- key: soil_heat_at_6cm_c
+  value: 150
+  unit: C max
+  from: hearth.h3
+  rule: In one 90 minute campfire test, soil 6 to 7 cm down did not pass 150 C.
+  made_up: false
+- key: coals_hot_after_sand_hours
+  value: 8
+  unit: hours
+  from: hearth.t2
+  rule: A campfire put out with sand was still hot enough to burn a hand 8 hours later.
+  made_up: false

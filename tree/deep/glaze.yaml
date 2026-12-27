@@ -1,0 +1,123 @@
+id: glaze
+name: Glaze
+one_line: A thin coat of glass on a pot, made by melting glass-making powders onto the clay.
+sources:
+  yamahana2022: {name: "Yamahana, 2022", title: "Historical consideration of Ancient Egyptian faience through a craftsman's point of view, Journal of the Ceramic Society of Japan 130(8)", url: "https://www.jstage.jst.go.jp/article/jcersj2/130/8/130_22062/_pdf", kind: experiment}
+  df-crazing: {name: "Hansen, Digitalfire", title: "Ceramic Glossary: Glaze Crazing", url: "https://digitalfire.com/glossary/glaze+crazing", kind: handbook}
+  df-fit: {name: "Hansen, Digitalfire", title: "Ceramic Glossary: Glaze Fit", url: "https://digitalfire.com/glossary/glaze+fit", kind: handbook}
+  df-shiver: {name: "Hansen, Digitalfire", title: "Ceramic Glossary: Glaze Shivering", url: "https://digitalfire.com/glossary/glaze+shivering", kind: handbook}
+  df-crawl2: {name: "Hansen, Digitalfire", title: "Troubleshooting: Crawling", url: "https://digitalfire.com/trouble/crawling", kind: handbook}
+  df-runny: {name: "Hansen, Digitalfire", title: "Troubleshooting: Runny Ceramic Glazes", url: "https://digitalfire.com/trouble/runny+ceramic+glazes", kind: handbook}
+  df-copper: {name: "Hansen, Digitalfire", title: "Materials: Copper Carbonate", url: "https://digitalfire.com/material/copper+carbonate", kind: handbook}
+  df-ash: {name: "Hansen, Digitalfire", title: "Ceramic Glossary: Wood Ash Glaze", url: "https://digitalfire.com/glossary/wood+ash+glaze", kind: handbook}
+  cam-ash: {name: "Clausen, Ceramics Monthly", title: "Working with Ash in Glazes", url: "https://ceramicartsnetwork.org/ceramics-monthly/ceramics-monthly-article/Working-with-Ash-in-Glazes-177144", kind: handbook}
+made_of:
+  - id: glaze.m1
+    text: "One potter's glaze: 32 percent silica (quartz) powder, 65 percent soda (sodium carbonate) and 3 percent copper oxide. It was mixed with water and put on pieces of faience that had been fired once."
+    found: "Not known. The potter used modern powders. Where an ancient maker found them is not known."
+    instead: "Not known"
+    src: yamahana2022
+    quote: "The glaze slurry of 32 % silica powder, 65 % sodium carbonate, and 3 % copper(I) oxide mixed with water was applied over three bodies."
+  - id: glaze.m2
+    text: "Wood ash, which lowers the heat that the glaze needs to melt (a flux). Ash supplies lime, potash and soda, but almost no alumina or silica, so recipes add clay (kaolin) and feldspar, a rock mineral. Every batch of ash is different, so recipes must be tuned for each batch."
+    found: "Ash from burned wood or paper; the ash is generally flaky and fibrous."
+    instead: "Not known"
+    src: df-ash
+    quote: "A glaze that employs organic ash (e.g. paper, wood) as a supplier of basic oxides (especially CaO, K2O, Na2O)."
+    more:
+      - {src: df-ash, quote: "a typical ash contains no Al2O3 and little SiO2, the two most important oxides in a glaze"}
+      - {src: df-ash, quote: "this type of glaze is mostly most suitable for potters who are willing to develop and tune recipes for each batch of ash"}
+  - id: glaze.m3
+    text: "Copper for color. In one recipe, copper carbonate gave a bluer, less intense color than copper oxide. It also turns to vapor in the kiln, so it can change the color of other pieces."
+    found: "Not known"
+    instead: "In one potter's trials with faience, a sheet of copper metal in the container gave the blue-green color."
+    src: df-copper
+    quote: "This material is considered volatile during firing and thus can affect the color of other pieces in the firing."
+    more:
+      - {src: df-copper, quote: "The carbonate version is bluer and less intense."}
+      - {src: yamahana2022, quote: "A metallic copper sheet was inserted between the body and the container’s lid"}
+heat:
+  - {id: glaze.h1, text: "A glaze of soda and copper on a fired body (the piece under the glaze): 850 C for 90 minutes gave glassy blue-green surfaces on three different bodies.", low_c: 850, high_c: 850, fire: "kiln", measured: true, estimate_by: null, src: yamahana2022, quote: "The adequate firing temperature was 850 °C for 90 min. As a result, all examples came out with glassy blue-green surfaces"}
+  - {id: glaze.h2, text: "The calcium in wood ash starts to help the glaze melt at around 1100 C. Potters measure heat with small cones that sag. A modern firing at cone 6, 1220 C, needs extra fluxes (melting helpers) added to the ash. Traditional ash glazes were fired at cones 9 to 10, which is hotter.", low_c: 1100, high_c: 1100, fire: "modern electric kiln (cone 6); traditional wood kilns fired hotter", measured: false, estimate_by: "Clausen, a potter writing in Ceramics Monthly", src: cam-ash, quote: "calcium, which starts to flux at around 2012°F (1100°C), there is not much time for the flux to help melt the glaze before the kiln reaches cone 6 (2228°F (1220°C))", more: [{src: cam-ash, quote: "Traditionally, ash glazes were fired between cones 9 and 10."}]}
+time:
+  - {id: glaze.t1, text: "One potter fired the glaze for 90 minutes at top heat, after the body had been fired once without it.", low: 90, high: 90, unit: minutes, measured: true, estimate_by: null, src: yamahana2022, quote: "First, the faience body is fired bisk, and then the glaze is applied over the surface.", more: [{src: yamahana2022, quote: "The adequate firing temperature was 850 °C for 90 min."}]}
+failures:
+  - id: glaze.f1
+    name: "The glaze that cracks like a spider web (crazing)"
+    see: "A network of cracks in the glaze. Ware that looks fine out of the kiln can craze later, after repeated sudden cooling."
+    why: "Things shrink as they cool. The glaze shrinks more than the body under it, so it is stretched. Soda and potash make a glaze shrink more."
+    cure: "Cut the soda and potash in the glaze and use oxides that shrink less in their place. Slow cooling, thin coats or other firing tricks only delay the crazing."
+    who: "Hansen, Digitalfire (modern potter's handbook)"
+    src: df-crazing
+    quote: "Crazing is the opposite of shivering. It is a mismatch of thermal expansions between body and glaze (where that of the latter is higher)."
+    more:
+      - {src: df-crazing, quote: "Ware that appears to be OK out-of-the-kiln can later craze."}
+      - {src: df-crazing, quote: "each time the glaze is suddenly stretched, by its thermal contraction on the unyielding body"}
+      - {src: df-crazing, quote: "By far the most appropriate method to adjust expansion is to reduce the amount of high-expansion oxides (like sodium and potassium)"}
+      - {src: df-crazing, quote: "If there is a thermal expansion mismatch between body and glaze it will reveal itself sooner or later no matter how you adjust firing or glaze thickness to hide the problem."}
+      - {src: df-fit, quote: "Ideally a glaze should have an expansion that is slightly lower than the body so that contraction during cooling puts it under compression."}
+  - id: glaze.f2
+    name: "The glaze that flakes off edges (shivering)"
+    see: "Tiny flakes of glaze peel off edges and curves of the pot."
+    why: "The body shrinks much more than the glaze as it cools, so it squeezes the glaze too hard and the glaze peels off at edges."
+    cure: "A glaze that shrinks more or a body that shrinks less."
+    who: "Hansen, Digitalfire"
+    src: df-shiver
+    quote: "Shivering is a ceramic glaze defect that results in tiny flakes of glaze peeling off edges of ceramic ware. It happens because the thermal expansion of the body is too much higher than the glaze."
+    more:
+      - {src: df-shiver, quote: "The solution is a glaze of higher thermal expansion or a body of lower expansion."}
+  - id: glaze.f3
+    name: "The glaze that crawls into islands"
+    see: "In the kiln the melted glaze pulls into beads, leaving bare clay between them. The pot often has to be fired again and is often lost anyway."
+    why: "The glaze coat shrank and cracked as it dried, usually from too much raw clay or too thick a coat. Those cracks become the places where it pulls apart in the fire."
+    cure: "Apply a thinner coat, use less raw clay in the glaze (use some already-fired clay), or add a little gum to bond it to the pot."
+    who: "Hansen, Digitalfire"
+    src: df-crawl2
+    quote: "Crawling is where the molten glaze withdraws into islands, leaving bare clay patches between them."
+    more:
+      - {src: df-crawl2, quote: "This problem is almost always caused by glazes shrinking too much during drying and then cracking. Those cracks become the crawl points during firing."}
+      - {src: df-crawl2, quote: "Excessive shrinkage is normally a product of too much raw clay in a glaze."}
+      - {src: df-crawl2, quote: "Adding gum to a glaze will harden it and bond it better to bisque; this often solves crawling problems."}
+      - {src: df-crawl2, quote: "Use part calcined material, part raw kaolin to deal with this problem."}
+  - id: glaze.f4
+    name: "The pot stuck to the shelf"
+    see: "A runny glaze flows down and glues the pot to the kiln shelf."
+    why: "The melted glaze flows too freely, especially when put on thick. Runny glazes also almost always craze (crack like a spider web)."
+    cure: "Put the pot on a coat of kiln wash that lets go of runny glaze, such as one made with zircon. Apply a thinner coat, or use a second glaze that catches the runs (a catcher glaze)."
+    who: "Hansen, Digitalfire"
+    src: df-runny
+    quote: "One reason is the melt fluidity - runs stick pieces to the kiln shelf."
+    more:
+      - {src: df-runny, quote: "This is a zircon-based kiln wash. Even though it paints on in a thin layer, there is no problem releasing the very runny glaze from the shelf."}
+      - {src: df-runny, quote: "applying them thick enough to get the effect but thin enough that they do not run too much. Or, using a catcher glaze."}
+      - {src: df-runny, quote: "Runny glazes almost always craze."}
+  - id: glaze.f5
+    name: "The bubbly blue-green glaze"
+    see: "Bubbles in the glaze. In one potter's trials, the body with soda in it came out bubblier than the one without."
+    why: "Soda in the body makes bubbles rise to the surface. Copper carbonate gives off fumes and gas in the kiln, and is linked to blisters and bubbles in glaze."
+    cure: "not known"
+    who: "Yamahana, 2022; Hansen, Digitalfire"
+    src: yamahana2022
+    quote: "the body with sodium carbonate [Fig. 3(a)] was bubblier than the one without sodium carbonate [Fig. 3(b)]. The glaze coloring was uneven in the latter example."
+    more:
+      - {src: yamahana2022, quote: "It is because sodium carbonate, one of the ingredients of the body, makes bubbles rise from the body to the surface."}
+      - {src: df-copper, quote: "No wonder it is implicated in cases of glaze blistering and bubbling."}
+noticed:
+  text: "A story told about ash glaze: potters who stoked long-burning wood kilns noticed that the inside kiln bricks glistened, because ash had landed on them and melted into a thin glaze. One author gives this as the way potters discovered it, but names no finds from a dig."
+  guess: true
+  who: "Alisa Liskin Clausen, potter, Ceramics Monthly"
+  src: cam-ash
+  quote: "Potters who stoked their long-burning kilns with wood noticed that after many firings, the interior kiln bricks glistened."
+disagree: []
+not_known:
+  - "Tested temperature and hours for a pit or bonfire glaze fired on ancient style pots (no experiment found; most sources are modern studio guides, not replication papers)."
+  - "A tested rate of flaking for alkaline glaze on a clay body. Sources say only that fit matters."
+  - "Lead glaze values: left out on purpose."
+  - "Ash glaze degrees for cones 9 and 10 (the page gives only cone numbers)."
+  - "Experiments of putting ash glaze at 1200 C or more with a real wood kiln."
+  - "Sources that gave nothing quotable: the Leiden thesis page (only an abstract) and the Oxford thesis on lead glazes."
+warning: null
+game:
+  - {key: slurry_fire_c, value: 850, unit: "C", from: glaze.h1, rule: "Yamahana's slurry glaze of silica, sodium carbonate and copper oxide gave glassy blue-green surfaces at 850 C held for 90 minutes.", made_up: false}
+  - {key: ash_flux_start_c, value: 1100, unit: "C", from: glaze.h2, rule: "The calcium in wood ash starts to act as a flux at around 1100 C (Clausen).", made_up: false}
+  - {key: glaze_minutes_at_heat, value: 90, unit: "minutes", from: glaze.t1, rule: "Yamahana held the glazed bodies at 850 C for 90 minutes.", made_up: false}

@@ -1,9 +1,14 @@
 # Programming languages. How to write it: README.txt.
 
-@soft-lambda-calculus | Everything as a function | 1936 | 1936 | Princeton, US | soft | A way to write any calculation as rules that take something in and give something back.
+@soft-lambda-calculus | Lambda calculus | 1936 | 1936 | Princeton, US | soft | A way to write any calculation as rules that take something in and give something back.
+a| Everything as a function
 =| sep-lambda | calculus arose from the study of functions as rules
+x| Lambda calculus is a way to write down calculations, made for thinking and not for a machine. | w:Lambda calculus | is a formal system for expressing computation | w:Lambda calculus | as part of his research into the foundations of mathematics
+x| In it a calculation is a function, a rule that waits for a number or another thing, and gives back a value when it gets one. | sep-lambda | arose from the study of functions as rules | sep-lambda | as an expression that is waiting for a value | sep-lambda | we want to apply this expression to an argument, and get a value
+x| It has very few signs, and yet it can describe any step-by-step calculation that a computer can do. | sep-lambda | The syntax of basic \(\lambda\)-calculus is quite sparse | w:Lambda calculus | a model of computation that can be used to simulate any Turing machine (and vice versa) | w:Turing machine | it is capable of implementing any computer algorithm
 d| church-mactutor | lectures Church gave in Princeton in 1936 on the
 d| church-mactutor | He created the λ-calculus in the 1930's which today is an invaluable tool for computer scientists.
+t| thought
 s| Alonzo Church made it while looking for a firm base for mathematics, not to run on anything. | w:Lambda calculus | introduced by mathematician Alonzo Church in the 1930s as part of an investigation into the foundations of mathematics
 s| His first version, of 1932, proved to contradict itself. In 1936 he published only the part about calculating, and for about 25 years that stayed a corner of mathematics. | w:Lambda calculus | The original system was shown to be logically inconsistent in 1935 | w:Lambda calculus | in 1936 Church isolated and published just the portion relevant to computation | sep-lambda | calculus was a somewhat obscure formalism until the 1960s
 s| Then a language for real machines borrowed its way of writing functions. | mccarthy-history | one needs a notation for functions, and it seemed natural to use the λ-notation of Church (1941).
@@ -13,6 +18,7 @@ s| Then a language for real machines borrowed its way of writing functions. | mc
 =| knuth-pardo | without regard to whether or not machines suitable for PK's programs would be available in the foreseeable future
 d| zuse-mactutor | he developed the first algorithmic programming language known as "Plankalkül" in 1945
 d| zuse-pioneer | transported with incredible difficulty to the small Alpine village of Hinterstein in the Allgäu
+t| thought
 s| Konrad Zuse had got out of Berlin with one machine and worked on in a mountain village. | zuse-pioneer | All of us who had managed to get out of Berlin were happy just to have survived the inferno there. | zuse-pioneer | Work on Plankalkül now continued in the wonderful countryside, undisturbed by bomber attacks, telephone calls, visitors, and so on.
 s| He wrote programs for sorting numbers and for playing chess. | knuth-pardo | there were algorithms for sorting | zuse-mactutor | He used the language to design a chess playing program.
 s| His small firm could not afford to make a machine read it. | knuth-pardo | the expense of implementing and designing compilers outstripped the resources of my small firm
@@ -20,10 +26,15 @@ s| Somebody did so in 1975. | w:Plankalkül | The first compiler for Plankalkül
 ~| computer | Its maker had built machines that follow a program, and there was no way to write a plan for one down. | zuse-pioneer | Some means was necessary by which the relationships involved in calculation operations could be precisely formulated.
 <| boolean | Its smallest piece of data is a single yes or no, the digit of Boole's logic. | knuth-pardo | He started with data of type SO, a single bit | zuse-pioneer | "data processing starting with the bit"
 
-@soft-assembly | Short names for machine steps | 1947 | 1947 | London and Princeton | soft | The programmer writes a short name for each step, and the machine turns it into its own numbers.
+@soft-assembly | Assembly language | 1947 | 1947 | London and Princeton | soft | The programmer writes a short name for each step, and the machine turns it into its own numbers.
+a| Short names for machine steps
 =| w:Assembly language | Assembly code is converted into executable machine code by a utility program referred to as an assembler. | edsac-poster | a character that directly gave the 5-bit operation code
+x| Assembly language is a way to write a computer program in short code words, usually one for each small step of the machine. | w:Assembly language | uses mnemonics to represent low-level machine instructions | w:Assembly language | usually has one statement per machine code instruction
+x| A helper program, called an assembler, then turns the words into the numbers that the machine works with. | w:Assembly language | Assembly code is converted into executable machine code by a utility program referred to as an assembler | w:Assembly language | syntax for operations and addressing modes into their numerical equivalents
+x| A person can also write those numbers directly, but it is dull work, and mistakes slip in easily. | w:Machine code | While it is possible to write a program in machine code, doing so is tedious and error-prone
 d| booth-mactutor | Coding for the A.R.C. (1947) | booth-mactutor | While at the Institute for Advanced Study, Britten and Booth co-authored the reports
 d| w:Assembly language | Andrew Donald Booth and Kathleen H.V. Britten's 1947 work, Coding for A.R.C. | hackaday-booth | she started work as a research assistant at Birkbeck College, University of London
+t| made
 s| Kathleen Booth worked it out for a machine she was helping to build. | hackaday-booth | having built a large portion of the computers which she programmed | hackaday-booth | is credited with inventing assembly language
 s| In Cambridge two years later, a loader of 31 steps read a letter for each order from paper tape and turned it into the machine's own code. | edsac-poster | The initial orders were written by David Wheeler in May 1949 to load and enter a paper tape represention of a program. | edsac-poster | these initial orders were placed in memory locations 0 to 30
 ?| Booth is often called the first, but a reporter could not get to read her 1947 paper, and others credit David Wheeler. | hackaday-booth | The only place I could find Coding for A.R.C. was as a hard copy on the Institute's shelves | w:Assembly language | who is credited by the IEEE Computer Society as the creator of the first "assembler"
@@ -34,6 +45,7 @@ s| In Cambridge two years later, a loader of 31 steps read a letter for each ord
 =| knuth-pardo | equations may be evaluated by the mere expedient of writing them down | knuth-pardo | There is a simple symbological transformation of the equations into code
 d| knuth-pardo | originally suggested by John W. Mauchly in 1949. William F. Schmitt coded it for the BINAC at that time.
 d| w:Short Code (computer language) | implemented a version of Brief Code in 1949 for the BINAC computer, though it was never debugged and tested. | w:Short Code (computer language) | First appeared 1950
+t| thought
 s| John Mauchly thought of it, and William Schmitt wrote it. It was the first language of its kind made to run on a machine. | knuth-pardo | programming language actually to be implemented was the Short Code | knuth-pardo | originally suggested by John W. Mauchly in 1949. William F. Schmitt coded it
 s| It did not catch on at once. | knuth-pardo | indicates that it was not an instant success
 s| Mathematicians had not made one first, perhaps because they would not spend computer time on work a person could do. | knuth-pardo | they could not imagine wasting any extra computer time for something a programmer could do by himself
@@ -43,6 +55,7 @@ s| Mathematicians had not made one first, perhaps because they would not spend c
 =| knuth-pardo | it really took algebraic statements and translated them into machine language
 d| knuth-pardo | Strachey said that AUTOCODE was beginning to come into use in September, 1952.
 d| w:Autocode | developed by Alick Glennie in 1952 for the Mark 1 computer at the University of Manchester
+t| made
 s| Alick Glennie made it in about three months, in his spare time. | knuth-pardo | took about three months of spare time activity to complete
 s| Hardly anyone else used it. | knuth-pardo | Glennie's compiler actually had very little tangible impact on other users of the Manchester machine
 s| He said later that it came too early. | knuth-pardo | Machines were too slow and too small.
@@ -53,25 +66,36 @@ s| He said later that it came too early. | knuth-pardo | Machines were too slow 
 =| knuth-pardo | provide a concise way to represent program structure in a linear | knuth-pardo | The details of operators would be written separately
 d| ershov-ussr | прочитанным им в 1952/53 году в МГУ под названием «Принципы программирования»
 d| ershov-ussr | была в СССР впервые поставлена А.А. Ляпуновым в 1953 году в рамках его операторного метода
+t| thought
 s| Aleksei Lyapunov taught it in the first programming course in the Soviet Union. | ershov-ussr | в первом в СССР учебном курсе программирования
 s| It led to the first Soviet programs that write programs, in 1954 and 1955. | ershov-ussr | Этот метод привел к созданию теории схем программ и к первым в СССР трансляторам | ershov-ussr | летом 1954 года ... законченный в 1955 году
 s| Those machines took no letters, so two people turned every program into numbers and compared their work. | knuth-pardo | performed by two specialists who would compare their independent hand-transliterations in order to prevent errors | knuth-pardo | The Russian computers had no alphabetic input or output
 <| computer | What is written in the signs is a program for a computer. | ershov-ussr | Именно там в 1951 году заработала «первая в СССР и континентальной Европе» ЭВМ
 <| soft-assembly | A book on writing programs with short names for the steps came to the Soviet Union and added to what programmers there knew. | ershov-ussr | 1952 г., в СССР появилась известная книга М. Уилкса, Д. Уилера и С. Гилла | ershov-ussr | существенно дополнила опыт программирования
 
-@soft-algebra-compiler | Formulas the machine reads | 1953 | 1952 to 1954 | Cambridge, Massachusetts | soft | You type a formula much as in a schoolbook, and the computer solves it.
+@soft-algebra-compiler | Laning and Zierler formula compiler | 1953 | 1952 to 1954 | Cambridge, Massachusetts | soft | You type a formula much as in a schoolbook, and the computer solves it.
+a| Formulas the machine reads
 =| knuth-pardo | Laning and Zierler's notation was quite easy to read
+x| The Laning and Zierler system is a computer program that takes a formula and turns it into orders that the computer can carry out. | w:Laning and Zierler system | a system capable of accepting mathematical formulas in algebraic notation and producing equivalent machine code
+x| The formula was typed on paper tape with holes in it, and the tape was fed to the computer. | w:Laning and Zierler system | The system accepted input on punched tape
+x| A computer runs on orders in its own language, called machine code, and this was the first working program that turned formulas into it. | w:Machine code | it is the language that the CPU interprets directly | w:Laning and Zierler system | was the first operating algebraic compiler
 d| knuth-pardo | He and Zierler had extended it to a usable system by May, 1953
 d| knuth-pardo | the biggest event of the 1954 symposium on automatic programming was the announcement of a system that J. Halcombe Laning, Jr. and Niel Zierler
 d| knuth-pardo | Laning first wrote a prototype algebraic translator in the summer of 1952
+t| made
 s| Its manual was the first written for a complete beginner. | knuth-pardo | was (for the first time) addressed to a complete novice
 s| The programs it made ran about ten times slower than good ones made by hand. | knuth-pardo | reduction of computing speed of the order of magnitude of ten to one from an efficient computer program
 s| It paid for itself only a few times, because the machine's hours were the costly part. | knuth-pardo | did perhaps pay for itself a few times | knuth-pardo | This was in the days when machine time was king, and people-time was worthless
 <| computer | It ran on Whirlwind, an electronic computer at MIT. | knuth-pardo | had recently implemented for the Whirlwind computer at M.I.T.
 
-@soft-fortran | Fortran | 1957 | 1954 to 1957 | New York | soft | Scientists write formulas, and the machine turns them into steps nearly as fast as a specialist's.
+@soft-fortran | Fortran, a programming language | 1957 | 1954 to 1957 | New York | soft | Scientists write formulas, and the machine turns them into steps nearly as fast as a specialist's.
 =| ibm-fortran | produced codes that ran nearly as fast as anything that could be crafted by hand
+x| Fortran is a programming language, a way of writing down what a computer must do, and it was made for scientists and their sums. | w:Fortran | programming language designed for numeric computation and scientific computing
+x| The name is short for "formula translation": you write something close to a formula, and a program turns it into the code of the machine. | ibm-fortran | short for formula translation | ibm-fortran | translated Fortran's programs into the IBM 704's numerical codes
+x| Before it, programmers wrote long rows of zeros and ones by hand. | ibm-fortran | Programmers would laboriously write out rows of zeros and ones in precise order
+x| A job that had taken as many as a thousand instructions now took 47. | ibm-fortran | as many as a thousand program instructions for a given problem could now be translated, automated and reduced to only 47 in Fortran
 d| ibm-fortran | In 1957, the IBM Mathematical Formula Translating System, or Fortran, debuted. | fortran-1957 | Business Machines Corp., New York
+t| made
 s| John Backus and his team planned it for six months, and it took three years. | ibm-fortran | John Backus, Fortran's primary author | ibm-fortran | What was supposed to be a six-month operation wound up taking three years of commitment.
 s| One early user wrote a job in four hours that he thought would have taken three days. | fortran-1957 | He then programmed the job in four hours, using 47 FORTRAN statements. | fortran-1957 | might have taken three days to code this
 s| Most programmers firmly believed that no machine could match their own skill, so the team had to prove it. | knuth-pardo | Almost to a man, they firmly believed that any mechanical coding method would fail to apply that versatile ingenuity
@@ -85,28 +109,38 @@ s| It is still used today. | ibm-fortran | Fortran is still in use today - in Do
 =| bauer-ieee | he was the first to propose the widely used stack method of expression evaluation
 d| w:Stack (abstract data type) | in 1955 and filed a patent in 1957
 d| bauer-pioneer | he and Klaus Samelson developed in 1955 the stack method of expression evaluation
+t| thought
 s| Friedrich Bauer and Klaus Samelson called the pile the cellar. | bauer-pioneer | known in German as the "Keller" (Cellar) method
 s| They patented a computer that would take a formula as you type it, but it was never built. | knuth-pardo | the machines were never actually constructed
 ?| Others had the same idea on their own, and Charles Hamblin in Australia was earlier. | w:Stack (abstract data type) | Similar concepts were independently developed by Charles Leonard Hamblin in the first half of 1954 | knuth-pardo | Hamblin in Australia | bauer-pioneer | he and Klaus Samelson developed in 1955 the stack method of expression evaluation
 <| boolean | Its maker had first designed a machine that works out formulas of logic, and the method grew from it. | bauer-pioneer | In 1950 he designed STANISILAUS, a parallel calculator for propositional formulae
 <| computer | It is a way for a computer to take in a formula as people write it. | knuth-pardo | to design a computer in which algebraic formulas themselves were the machine language
 
-@soft-grammar-notation | Grammar for a programming language | 1959 | 1959 | Paris and Copenhagen | soft | A few short rules say exactly which programs are written correctly and which are not.
+@soft-grammar-notation | Backus-Naur form, a way to write grammar | 1959 | 1959 | Paris and Copenhagen | soft | A few short rules say exactly which programs are written correctly and which are not.
+a| Grammar for a programming language
 =| w:Backus–Naur form | providing a precise way to outline the rules of a language's structure
+x| Backus-Naur form is a way to write down the grammar of a programming language, which says how its signs may be put together. | w:Backus–Naur form | is a notation system for defining the syntax of programming languages | w:Backus–Naur form | how symbols are combined to form syntactically valid sequences
+x| Each rule says what one thing is made of: a mailing address, for example, is a name, then a street address, then a zip code. | w:Backus–Naur form | A postal address consists of a name-part, followed by a street-address part, followed by a zip-code part
+x| Some parts stand for other parts and are replaced by them, and some are signs that are written just as they are. | w:Backus–Naur form | represent categories or variables that can be replaced, while terminal symbols are the fixed, literal elements
 d| w:Backus–Naur form | today as ALGOL 58, in 1959
 d| acm-naur | Backus's now-famous 1959 paper was one of many attempts to solve this vexing problem of the 1950s
 d| algol-report | During the June 1959 ICIP Conference in Paris | knuth-pardo | Inf, Processing (Paris: UNESCO, 1959)
 d| acm-naur | After joining Copenhagen's computing center, Regnecentralen
+t| thought
 s| John Backus wrote it up for a meeting in Paris, and at first few took notice. | acm-naur | initially did not receive a lot of attention
 s| Peter Naur, who had been an astronomer, changed it a little and used it for a whole language. | acm-naur | Peter modified Backus's notation in slight but important ways and used it to write a new report | acm-naur | PhD astronomy (Copenhagen University, 1957)
 s| An Indian scholar had described Sanskrit with the same kind of rules more than two thousand years before, on his own. | w:Backus–Naur form | His notation for describing Sanskrit word structure is equivalent in power to that of BNF | w:Backus–Naur form | earlier, independent development of a similar notation
 ~| soft-fortran | After Fortran, groups in several countries wanted a clearer language, and its author had to describe their plan exactly. | acm-backus | Efforts were soon underway to develop other high-level programming languages | backus-1959 | It is the purpose of the present paper to precisely describe both the syntax and semantics of IAL.
 <| compiler | A program that turns a language into machine steps cannot guess what a loose rule means, so the rules must be exact. | backus-1959 | if programs are to be written for a variety of machines to translate from IAL to the machine's language ... two requirements must be met
 
-@soft-lisp | Lisp | 1960 | 1958 to 1960 | Cambridge, Massachusetts | soft | A language that works on lists of words and ideas instead of only on numbers.
+@soft-lisp | Lisp (programming language) | 1960 | 1958 to 1960 | Cambridge, Massachusetts | soft | A language that works on lists of words and ideas instead of only on numbers.
 =| mccarthy-history | My desire for an algebraic list processing language for artificial intelligence work on the IBM 704 computer arose in the summer of 1956
+x| Lisp is a programming language, a way of writing down what a computer must do, and its name is short for "list processor". | w:Lisp (programming language) | is a family of programming languages | w:Lisp (programming language) | The name LISP derives from "List Processor"
+x| Every piece of a program is a list in brackets: first what to do, and then the things to do it with. | w:Lisp (programming language) | All program code is written as s-expressions, or parenthesized lists | w:Lisp (programming language) | with the function or operator's name first, and the arguments following
+x| It was made for artificial intelligence, the work on machines that can reason. | mccarthy-history | My desire for an algebraic list processing language for artificial intelligence work on the IBM 704 computer
 d| mccarthy-history | The implementation of LISP began in Fall 1958.
 d| mccarthy-1960 | Massachusetts Institute of Technology, Cambridge, Mass. ∗ April 1960
+t| made
 s| John McCarthy wrote one function on paper that could run any program in the language. | mccarthy-history | the LISP function eval that serves both as a formal definition of the language and as an interpreter
 s| His colleague Steve Russell saw that it could simply be typed in, and suddenly the language ran. | mccarthy-history | S.R. Russell noticed that eval could serve as an interpreter | mccarthy-history | promptly hand coded it, and we now had a programming language with an interpreter
 <| soft-lambda-calculus | The way of writing a function was taken from a book on logic, where every calculation is a function. | mccarthy-history | I didn't understand the rest of his book
@@ -114,20 +148,31 @@ s| His colleague Steve Russell saw that it could simply be typed in, and suddenl
 <| computer | Each memory word of that computer had two parts that could be handled alone, so one word could hold a link to the next. | mccarthy-history | two 15 bit parts, called the address and decrement, were distinguished by special instructions | mccarthy-history | the IBM 704 had instructions (connected with indexing) that made these operations easy to implement
 <| soft-logic-theorist | It took over the idea of working on lists, which the makers of the theorem program had shown in their list language. | mccarthy-history | Newell, Shaw and Simon described IPL 2, a list processing language | mccarthy-history | in which they implemented their Logic Theorist program
 
-@soft-garbage-collection | Memory that tidies itself | 1960 | 1959 to 1960 | Cambridge, Massachusetts | soft | The program finds the memory that nobody uses any more and takes it back.
+@soft-garbage-collection | Garbage collection in computer memory | 1960 | 1959 to 1960 | Cambridge, Massachusetts | soft | The program finds the memory that nobody uses any more and takes it back.
+a| Memory that tidies itself
 =| mccarthy-1960 | No provision need be made for the user to program the return of registers to the free-storage list. This return takes place automatically
+x| Garbage collection is a way for a running program to clean up the computer's memory by itself. | w:Garbage collection (computer science) | is a form of automatic memory management
+x| Garbage here means a piece of memory that the program once took and no longer points to. | w:Garbage collection (computer science) | memory that was allocated by the program, but is no longer referenced; such memory is called garbage
+x| Without it, the programmer has to write down which pieces are to be given back. | w:Garbage collection (computer science) | manual memory management, where the programmer specifies what objects to de-allocate
+x| Doing that by hand leads to mistakes, for example when a piece is given back while the program still points to it. | w:Garbage collection (computer science) | This helps avoid some kinds of errors | w:Garbage collection (computer science) | which occur when a piece of memory is freed while there are still pointers to it
 d| w:Garbage collection (computer science) | invented by American computer scientist John McCarthy around 1959
 d| w:Garbage collection (computer science) | McCarthy, John (1960). "Recursive functions of symbolic expressions and their computation by machine, Part I".
+t| thought
 s| Nothing happens until the memory is full. | mccarthy-1960 | Nothing happens until the program runs out of free storage.
 s| Then the program marks all that it can still reach, and the rest is free again. | mccarthy-history | the unmarked storage is made into a new free storage list
 s| At first it was only a plan, because the programs were too small to need it. | mccarthy-history | its actual implementation could be postponed, because only toy examples were being done
 ~| soft-lisp | Lists in Lisp grow and shrink in ways nobody can foresee, so nobody could plan their space ahead. | mccarthy-1960 | with which the program will have to deal cannot be predicted in advance
 <| computer | On that computer a memory word had only six bits left, too few to count users, so the program finds unused memory itself. | mccarthy-history | Since there were only six bits left in a word ... reference counts seemed infeasible
 
-@soft-algol | Algol | 1960 | 1958 to 1960 | Zurich and Paris | soft | Thirteen people from seven countries agree on one language for writing down methods.
+@soft-algol | ALGOL, a programming language | 1960 | 1958 to 1960 | Zurich and Paris | soft | Thirteen people from seven countries agree on one language for writing down methods.
 =| algol-report | The thirteen representatives (1), from Denmark, England, France, Germany, Holland, Switzerland, and the United States, conferred in Paris
+x| ALGOL is a programming language, a way of writing down step by step what a computer must do. | w:ALGOL | is a family of imperative computer programming languages originally developed in 1958
+x| Its name is short for "algorithmic language", and an algorithm is a method in clear steps, like a recipe. | w:ALGOL | short for "Algorithmic Language"
+x| Steps that belong together stand between the words "begin" and "end". | w:ALGOL | introduced code blocks and the begin...end pairs for delimiting them
+x| For more than thirty years people used it in books to explain methods to each other, and many later languages were built on it. | w:ALGOL | in textbooks and academic sources for more than thirty years | w:ALGOL | eventually gave rise to many other programming languages
 d| algol-report | conferred in Paris from January 11 to 16, 1960
 d| backus-1959 | In May 1958 a conference in Zurich completed a joint project
+t| made
 s| Its programs are built from blocks inside blocks, and what is named in a block counts only there. | algol-report | Every declaration appears in a block in this way and is valid only for that block.
 s| With Algol 60, Niklaus Wirth wrote, a language had for the first time an exact, formal grammar. | wirth-50 | It was the first time that a language was defined by concisely formulated constructs and by a precise, formal syntax.
 s| Much of the first draft of 1958 came from Heinz Rutishauser in Zurich and from Friedrich Bauer and Klaus Samelson in Munich. Konrad Zuse later said he was sorry that more of the ideas of his own Plankalkül were not put into Algol 58. | acm-naur | These three researchers were largely responsible for the 1958 Zurich Report | knuth-pardo | his disappointment that more of the ideas of the | knuth-pardo | were not incorporated into Algol 58
@@ -136,10 +181,14 @@ s| Peter Naur changed Backus's notation a little and used it to write a new repo
 <| soft-grammar-notation | A few short grammar rules said exactly which programs were correct in the new language and which were not. | acm-naur | was able to apply it to ALGOL and demonstrate its practical usefulness
 ~| soft-fortran | It was meant to do better than Fortran, and the leader of Fortran helped to write it. | w:ALGOL | It was designed to avoid some of the perceived problems with FORTRAN | algol-report | By J.W. Backus, F.L. Bauer, J.Green, C. Katz, J. McCarthy P. Naur, A.J. Perlis
 
-@soft-cobol | Cobol | 1960 | 1959 to 1960 | Washington, DC | soft | Offices write programs in something close to English, and run them on any maker's computer.
+@soft-cobol | Cobol, a programming language | 1960 | 1959 to 1960 | Washington, DC | soft | Offices write programs in something close to English, and run them on any maker's computer.
 =| norman-cobol | a non proprietary computer language designed for business use that could be run on all electronic computers
+x| Cobol is a programming language, a way to write orders for a computer, and it was made for business. | w:COBOL | is a compiled English-like computer programming language designed for business use
+x| Its orders look a little like English sentences, such as "MOVE x TO y", so that people can read them easily. | w:COBOL | COBOL statements have prose syntax such as MOVE x TO y, which was designed to be self-documenting and highly readable
+x| Companies and governments still use it, but today most of the work is to look after old programs. | w:COBOL | COBOL is primarily used in business, finance, and administrative systems for companies and governments | w:COBOL | most programming in COBOL today is purely to maintain existing applications
 d| norman-cobol | published in Washington, D.C. in April 1960
 d| norman-cobol | On May 28 and 29, 1959 a group representing computer users, programmers, manufacturers, universities, and the government met at The Pentagon
+t| made
 s| In December 1960 nearly the same program ran on two makes of computer. | norman-cobol | demonstrating for the first time that compatibility between computers produced by different manufacturers could be achieved
 s| It was meant to be a stopgap. | w:COBOL | It was originally seen as a stopgap
 s| The US Defense Department then pushed every maker to supply it. | w:COBOL | the Defense Department promptly pressured computer manufacturers to provide it
@@ -147,19 +196,28 @@ s| The US Defense Department then pushed every maker to supply it. | w:COBOL | t
 <| compiler | It was built on an older office language in English words, which a program already turned into the machine's own code. | hopper-mactutor | Since Flow-Matic was the only existing business language at that time
 <| computer | It is a language for giving orders to computers, on any maker's machine. | w:COBOL | The DoD operated 225 computers, had 175 more on order | w:COBOL | concerned about whether it could run the same data processing programs on different computers
 
-@soft-apl | A language of symbols | 1962 | 1957 to 1966 | Harvard and New York State | soft | One sign does a whole job, such as adding up a table, so a program can fit on one line.
+@soft-apl | APL | 1962 | 1957 to 1966 | Harvard and New York State | soft | One sign does a whole job, such as adding up a table, so a program can fit on one line.
+a| A language of symbols
 =| chm-apl | emphasized array manipulation and used unconventional symbols | chm-apl | writing an APL "one-liner" to implement a complete complex algorithm
+x| APL is a programming language, a way of writing down what a computer must do, that uses signs in place of words. | w:APL (programming language) | It uses a large range of special graphic symbols to represent most functions and operators, leading to very concise code
+x| Its signs work on whole tables of numbers at once. | w:APL (programming language) | Its central datatype is the multidimensional array
+x| A program in it can be a single line, and that line can be very hard to read. | chm-apl | the author of a program might have trouble understanding it later | w:APL (programming language) | computing Conway's Game of Life in one line of code
 d| chm-apl | In his now famous 1962 book "A Programming Language"
 d| chm-apl | it went into service first within IBM in November 1966
+t| made
 s| Kenneth Iverson made it for the blackboard, to explain methods to his students. | chm-apl | first invented by Harvard professor Kenneth E. Iverson in 1957 as a mathematical notation, not as a computer programming language
 s| Before it ran on any computer, it was used to describe one, the later IBM System/360. | apl-evolution | The first use of the language to describe a complete computing system was begun in early 1962
 s| No machine could type its signs until IBM made a special type ball. | chm-apl | Iverson and Falkoff got IBM to design a special type ball
 ~| computer | Its maker drew up the signs to describe the work of computers, which plain words did badly. | apl-evolution | as a tool for describing and analyzing various topics in data processing
 <| typewriter | The special signs of the language could be typed on a typewriter whose ball of letters was easy to change for another. | apl-evolution | which utilized the easily changed Selectric® typing element
 
-@soft-basic | Basic | 1964 | 1 May 1964 | Hanover, New Hampshire | soft | A language simple enough for beginners, made for students of any subject.
+@soft-basic | BASIC, a programming language | 1964 | 1 May 1964 | Hanover, New Hampshire | soft | A language simple enough for beginners, made for students of any subject.
 =| w:BASIC | a new language specifically for use by non-STEM students | dartmouth-basic | It was ideal for introducing beginners to programming
+x| BASIC is a programming language, a way of writing down what a computer must do, and it was made to be easy. | w:BASIC | is a family of general-purpose, high-level programming languages designed for ease of use
+x| Each step stands on its own line, and it uses short English words such as FOR and NEXT. | w:BASIC | statements were one-to-a-line | w:BASIC | much easier to remember FOR I = 1 TO 10 STEP 2
+x| Before, a computer had to be given programs written for the job, and hardly anybody but scientists and mathematicians learned to write them. | w:BASIC | nearly all computers required writing custom software, which only scientists and mathematicians tended to learn
 d| dartmouth-basic | At 4 a.m. on May 1, 1964, in the basement of College Hall
+t| made
 s| John Kemeny and a student typed RUN at the same moment, and both got the right answer. | dartmouth-basic | Professor John Kemeny and a student programmer simultaneously typed RUN on neighboring terminals | dartmouth-basic | both got back correct answers
 s| He, Thomas Kurtz and a group of students built a time-sharing system. | dartmouth-basic | Together, Kemeny, Mathematics Professor Thomas Kurtz, and a group undergraduate students, built a time-sharing system
 s| Their earlier tries were DARSIMCO and DOPE, short for Dartmouth Oversimplified Programming Experiment. | w:BASIC | Kemeny and Kurtz had made two previous experiments with simplified languages, DARSIMCO (Dartmouth Simplified Code) and DOPE (Dartmouth Oversimplified Programming Experiment)
@@ -173,53 +231,79 @@ s| From the late 1970s it came with almost every home computer. | w:BASIC | home
 d| deremer-1969 | On the translation of languages from left to right. Inf. Contr. 8 (October 1965) | w:LR parser | LR parsers were invented by Donald Knuth in 1965
 d| knuth-papers | the founding paper for the subject of LR(k) parsing
 d| w:Donald Knuth | In 1963, after receiving his PhD, Knuth joined Caltech's faculty as an assistant professor.
+t| thought
 s| The tables it needed were too big for the computers of the day. | deremer-1969 | In practical cases this multiplicative factor is impractically large | w:LR parser | too many states and very big parse tables that were impractically large for the limited memory of computers of that era
 s| Four years later a student at MIT found a way to make them small. | deremer-1969 | Franklin Lewis DeRemer 24 October 1969 PROJECT MAC MASSACHUSETTS INSTITUTE OF TECHNOLOGY | w:LR parser | LR parsing became practical when Frank DeRemer invented SLR and LALR parsers with much fewer states.
 <| soft-grammar-notation | The reader is built by a program from the exact rules of a grammar for the language. | w:LR parser | LR parsers can be generated by a parser generator from a formal grammar defining the syntax of the language to be parsed.
 ~| soft-algol | Algol programs have to be read by a translator, and he knew the problem because he had written one. | w:Donald Knuth | he worked on the ALGOL compiler between graduating from Case and going to Caltech
 
-@soft-objects | Objects and classes | 1967 | 1962 to 1967 | Oslo, Norway | soft | A program is made of small things, such as a car or a queue, that each keep their own facts and know what to do.
+@soft-objects | Object-oriented programming | 1967 | 1962 to 1967 | Oslo, Norway | soft | A program is made of small things, such as a car or a queue, that each keep their own facts and know what to do.
+a| Objects and classes
 =| acm-dahl | The objects integrate data, procedural, and cooperating action sequence aspects into one very general and powerful unifying entity.
+x| Object-oriented programming is a way to write a computer program as a set of "objects" that work with one another. | w:Object-oriented programming | An OOP computer program consists of objects that interact with one another
+x| Each object holds some facts and the actions that go with them. | w:Object-oriented programming | software entities that encapsulate data and function(s)
+x| A class is the plan from which objects are made: a button on the screen is an object, made from the class of buttons. | w:Object-oriented programming | Objects are instances of a class | w:Object-oriented programming | This Button class has variables for data, and functions
+x| Simula counts as the first language built this way, and it could imitate things such as customers waiting in line. | w:Simula | Simula is considered the first object-oriented programming language | simula-birth | they modeled a system by a (fixed) number of "stations", each with a queue of "customers"
 d| simula-birth | they worked intensively the first months of 1967 to finish a paper ... to be held in May at Lysebu in Oslo
 d| w:Simula | Simula is considered the first object-oriented programming language.
+t| thought
 s| Kristen Nygaard and Ole-Johan Dahl wanted to imitate real life in a computer, such as queues. | simula-birth | I have rather clear ideas on how to describe queuing systems
 s| The main step came from thinking about a toll booth on a bridge, with cars, trucks and buses in line. | simula-history | We were thinking in terms of a toll booth on a bridge, with a queue of cars which were either trucks or buses.
-<| dice-method | It began with a way to follow the chance paths of particles in a reactor, first by hand and then by machine. | acm-dahl | the physical paths and histories of a large number of neutrons were generated
+<| dice-method | To choose the rods for a reactor, the chance paths of many particles had been worked out one by one, and Nygaard then used the same trick for other things. | acm-dahl | the physical paths and histories of a large number of neutrons were generated | acm-dahl | used to estimate the proper choice of rod diameter | acm-dahl | Later Nygaard applied the same approach to other problems
 ~| operations-research | People who studied big systems, first in the war, had no good language to describe them. | simula-history | the nec:essity of using simulation, the need of concepts and a language for system description
 <| soft-algol | It was built by changing and extending the compiler of Algol, and changing how Algol keeps things in memory. | simula-history | Decision to implement SIMULA I through a modification and extension of UNIVAC's ALGOL 60 compiler
 
-@soft-pattern-match | Search by pattern | 1968 | 1968 | New Jersey, US | soft | You describe the shape of the words you want, and the computer finds every match.
+@soft-pattern-match | Regular expression (text search pattern) | 1968 | 1968 | New Jersey, US | soft | You describe the shape of the words you want, and the computer finds every match.
+a| Search by pattern
 =| w:Regular expression | as a means to match patterns in text files
+x| A regular expression is a short row of signs that describes the piece of text you are looking for. | w:Regular expression | is a sequence of characters that specifies a match pattern in text
+x| A sign in it either stands for itself or has a special meaning: a dot, for example, stands for almost any sign. | w:Regular expression | is either a metacharacter, having a special meaning, or a regular character that has a literal meaning | w:Regular expression | is a metacharacter that matches every character except a newline
+x| So one pattern can find a word in two spellings, such as "serialise" and "serialize". | w:Regular expression | to locate a word spelled two different ways in a text editor | w:Regular expression | matches both "serialise" and "serialize"
+x| Programs for writing text use such patterns to find words and replace them. | w:Regular expression | in search and replace dialogs of word processors and text editors
 d| w:Ken Thompson | Thompson was hired by Bell Labs in 1966. In the 1960s at Bell Labs
 d| cox-regexp | The method described here was first described by Thompson in his 1968 CACM paper.
+t| thought
 s| The idea was 17 years old, and came from a mathematician who thought about nerve cells. | w:Regular expression | Regular expressions originated in 1951, when mathematician Stephen Cole Kleene described regular languages | w:Regular expression | motivated by Kleene's attempt to describe early artificial neural networks
 s| Ken Thompson turned each pattern into a tiny program and ran it. | cox-regexp | In essence, Thompson compiled the regular expression into clever machine code.
 s| Forty years later many popular languages used another way, which could be very much slower on some patterns. | cox-regexp | (but is slow in Java, Perl, PHP, Python, Ruby, ...) | cox-regexp | when running on a miniscule 29-character string
 <| soft-brain-cell-logic | The patterns began as a way to describe a net of brain cells. | w:Regular expression | Kleene introduced it as an alternative to McCulloch & Pitts's "prehensible"
 <| time-sharing | It first reached programmers inside a text editor on a computer that many people used at the same time. | cox-regexp | Ken Thompson introduced them to programmers in his implementation of the text editor QED for CTSS
 
-@soft-pascal | Pascal | 1970 | 1970 | Zurich, Switzerland | soft | A small, tidy language made for teaching people to program well.
+@soft-pascal | Pascal, a programming language | 1970 | 1970 | Zurich, Switzerland | soft | A small, tidy language made for teaching people to program well.
 =| wirth-50 | Pascal was easy to teach, and it covered a wide spectrum of applications
+x| Pascal is a programming language, a way of writing down what a computer must do. | w:Pascal (programming language) | is an imperative and procedural programming language | w:Programming language | is a formal language designed to express computations
+x| It was kept small, and it was meant to teach good habits in programming. | w:Pascal (programming language) | as a small, efficient language intended to encourage good programming practices
+x| It keeps different kinds of data apart, such as numbers and words, so one is not taken for the other by mistake. | w:Pascal (programming language) | one type of data cannot be converted to or interpreted as another without explicit conversions
+x| In the 1980s many university students learned to program with it. | w:Pascal (programming language) | It was widely used as a teaching language in university-level programming courses in the 1980s
 d| wirth-50 | Already in 1970 Pascal was published and for the first time used in large courses at ETH Zurich on a grand scale.
+t| made
 s| Niklaus Wirth had offered a simple new Algol, and a small majority of the committee chose a bolder plan. | wirth-50 | succumbed to the small majority that favored | wirth-50 | a language with radically new, untested concepts
 s| So he made his own. | acm-wirth | Wirth used Algol-W as the basis for what would prove his most influential creation, the language Pascal.
 s| Later it was sold for 50 dollars on a floppy disk, and schools took it up. | wirth-50 | They sold this package for $50 on floppy disks (Turbo Pascal). | wirth-50 | Thereby Pascal spread immediately, particularly in schools
 <| soft-algol | It kept Algol's code structures and its support for recursion, but left out what was hard. | acm-wirth | It retained Algol's code structures, logical completeness, and support for recursion, but stripped away some of its complexity
 <| computer | It is a language for computers, kept small because their time and memory were still scarce. | wirth-50 | computing time and memory space were still scarce | acm-wirth | designed for rapid compilation into efficient code
 
-@soft-c | C | 1972 | 1969 to 1973 | Murray Hill, New Jersey | soft | A small language that stays close to the machine, made for writing an operating system.
+@soft-c | C (programming language) | 1972 | 1969 to 1973 | Murray Hill, New Jersey | soft | A small language that stays close to the machine, made for writing an operating system.
 =| ritchie-c | devised in the early 1970s as a system implementation language for the nascent Unix operating system | ritchie-c | They are `close to the machine'
+x| C is a programming language, a way of writing down what a computer must do. | ritchie-c | The C programming language was devised in the early 1970s | w:Programming language | is a formal language designed to express computations
+x| Another program, the compiler, turns what you wrote into the codes that the machine itself follows. | w:Compiler | translate source code from a high-level programming language to a low-level programming language (e.g., assembly language, object code, or machine code) | ritchie-c | amenable to translation by simple compilers
+x| Unix, the system C was made for, had first been written in assembler, a language that is harder to write and to understand. | ritchie-c | he wrote the original Unix system in PDP-7 assembler | ritchie-c | above the level of assembler, such as ease of writing and clarity of understanding | ritchie-c | as a system implementation language for the nascent Unix operating system
 d| ritchie-c | C came into being in the years 1969-1973 ... the most creative period occurred during 1972.
+t| made
 s| Dennis Ritchie made it out of B, which was Ken Thompson's cut of an older language, small enough for a very small computer. | ritchie-c | In 1971 I began to extend the B language | ritchie-c | BCPL squeezed into 8K bytes of memory and filtered through Thompson's brain
 s| The cores of Windows, Linux and MacOS are in large part written in it. | rust-mit | The kernels of Windows, Linux, and MacOS are all significantly written in C.
 ~| unix | The makers of Unix wanted a language of their own to write the system in, after the try with Fortran was dropped. | ritchie-c | needed a system programming language. After a rapidly scuttled attempt at Fortran, he created instead a language of his own
 <| soft-algol | It belongs to the family of Algol and Fortran, with the same ways of writing a program. | ritchie-c | BCPL, B, and C all fit firmly in the traditional procedural family typified by Fortran and Algol 60.
 <| computer | The new machine handled single letters and not only whole words, so the language had to know what kind of thing it held. | ritchie-c | it seemed that a typing scheme was necessary to cope with characters and byte addressing
 
-@soft-smalltalk | Smalltalk | 1972 | 1972 | Palo Alto, California | soft | Everything on the machine is an object that answers messages, and it was meant for children to use.
+@soft-smalltalk | Smalltalk, a programming language | 1972 | 1972 | Palo Alto, California | soft | Everything on the machine is an object that answers messages, and it was meant for children to use.
 =| kay-smalltalk | can be dealt with only through the exchange of messages | kay-smalltalk | any tool for children should have great thinking patterns | kay-smalltalk | the several years of work with children that were the primary motivation for the project
+x| Smalltalk is a programming language, a way of writing down what a computer must do, and it was made for learning. | w:Smalltalk | programming language that was originally created in the 1970s for educational use
+x| A program in it is made of "objects", small parts that each keep their own facts and know what to do with them. | w:Object-oriented programming | software entities that encapsulate data and function(s)
+x| One object never reaches into another; it sends a message and asks. | w:Smalltalk | Other objects can query or change that state only by sending requests (messages) to the object to do so
 d| kay-smalltalk | The first real Smalltalk (-72), its birth, applications, and improvements
 d| kay-smalltalk | IV. 1972-76-Xerox PARC: The first real Smalltalk (-72)
+t| made
 s| It began as a bet that a whole language could fit on one page. | kay-smalltalk | you could define the "most powerful language in the world" in "a page of code."
 s| Alan Kay got up early for two weeks and worked it out. A few days later Dan Ingalls had it running, and he led much of the work after that. | kay-smalltalk | For the next two weeks I got to PARC every morning at four o'clock and worked on the problem until eight | kay-smalltalk | only a few days later, Dan Ingalls showed me the scheme working on the NOVA | kay-smalltalk | for most of the development of Smalltalk, Dan was the central figure
 s| It became the language of a machine with a screen of half a million dots. | kay-smalltalk | It had a ~500,000 pixel (606x808) bitmap display
@@ -229,10 +313,16 @@ s| Kay named it Smalltalk with the thought that children should program in it. |
 <| soft-sketchpad | A drawing program had already made copies from a master, which is the idea of an object. | kay-smalltalk | What Simula was allocating were structures very much like the instances of Sketchpad.
 <| soft-lisp | Kay bet that Smalltalk could be described in about a page, because Lisp could describe itself in about a page. | kay-smalltalk | because McCarthy's self-describing LISP interpreter was written in itself
 
-@soft-type-inference | Types worked out by the machine | 1978 | 1973 to 1978 | Edinburgh, Scotland | soft | The computer works out what kind of thing each name stands for, and refuses a program that mixes them up.
+@soft-type-inference | Type inference (types worked out by machine) | 1978 | 1973 to 1978 | Edinburgh, Scotland | soft | The computer works out what kind of thing each name stands for, and refuses a program that mixes them up.
+a| Types worked out by the machine
 =| milner-1978 | many nontrivial programs can avoid mentioning types entirely, since they be inferred from context
+x| Type inference means that the computer works out by itself what kind of thing each part of a program is. | w:Type inference | is the automatic detection of the type of an expression
+x| A type is such a kind: a whole number, or a piece of text. | w:Type system | a data type (for example, integer, floating point, string)
+x| Types catch mistakes, such as dividing a number by a word. | w:Type system | we can identify an expression 3 / "Hello, World" as invalid | w:Type system | to reduce possibilities for bugs in computer programs
+x| In some languages the programmer must write down each type; here the computer finds it from what stands around it. | w:Type inference | In manifestly typed languages, this means that most types have to be declared explicitly | w:Type inference | freeing the author from declaring types that the computer should be able to deduce from context
 d| milner-1978 | Received October 10, 1977; revised April 19, 1978
 d| sml-history | developed by Robin Milner and his research group at Edinburgh University from 1973 through 1978
+t| thought
 s| Robin Milner made it for a program that checks proofs, where a mix-up would mean a false proof. | sml-history | this is what ensures that a well-typed program cannot perform faulty proofs
 s| He proved that a program that passes the check cannot "go wrong" in this way. | milner-1978 | well-type programs cannot "go wrong"
 s| Logicians had found much of it earlier, and he did not know. | sml-history | independently rediscovered the ideas that had been previously explored by logicians
@@ -243,16 +333,22 @@ s| Logicians had found much of it earlier, and he did not know. | sml-history | 
 =| chaitin-1981 | Our approach to register allocation is via graph coloring.
 d| chaitin-1981 | Buenos Aires, 1981
 d| chaitin-1981 | IBM Thomas J. Watson Research Center P. O. Box 218 Yorktown Heights, New York
+t| thought
 s| Two numbers needed at the same time get different colors, and each color is one fast place. | chaitin-1981 | computations which interfere cannot be assigned to the same machine register
 s| Andrei Ershov in the Soviet Union had shown in 1962 that sharing out memory is a coloring problem, and a Soviet translator for Algol used the theory he made with Sergei Lavrov to save memory. | ershov-ussr | к задаче раскраски вершин графов | ershov-ussr | Доклады АН СССР, 142, No4 (1962) | ershov-ussr | С.С. Лавровым и АЕ
 s| Gregory Chaitin and his group at IBM said that they were the first to build it for the fast places, and that it did the job better than a person. | chaitin-1981 | This has been suggested by J. Cocke, A.P. Ershov | chaitin-1981 | has never been worked-out in detail nor implemented before | chaitin-1981 | does a better job than can be done by hand-coders
 <| computer | The IBM computer it was made for had only 17 of those fast places in its hardware. | chaitin-1981 | the 17 that are actually available in the hardware | chaitin-1981 | an experimental PL/I compiler for the IBM System/370
 ~| memory | Processors had grown so fast that they sat waiting for the main memory, so the few fast places matter. | chaitin-1982 | in order to avoid having the very fast CPU waiting for the storage subsystem
 
-@soft-just-in-time | Compiled while it runs | 1984 | 1984 | California | soft | The machine translates each piece of a program at the moment it is first needed, and keeps the result.
+@soft-just-in-time | Just-in-time compilation | 1984 | 1984 | California | soft | The machine translates each piece of a program at the moment it is first needed, and keeps the result.
+a| Compiled while it runs
 =| deutsch-1984 | The translator finds the corresponding v-code routine, translates it, and completes the call.
+x| Just-in-time compilation is a way to run a computer program: the program is translated while it runs, and not before. | w:Just-in-time compilation | is compilation of computer code during execution of a program at run time rather than before execution
+x| What a person writes in a programming language has to become machine code, the steps that the computer itself can follow. | w:Just-in-time compilation | translation to machine code, which is then executed directly | w:Compiler | is software that translates computer code written in one programming language
+x| When the program calls a piece that has no translation yet, the translator steps in, translates it, and lets the program go on. | deutsch-1984 | The translator finds the corresponding v-code routine, translates it, and completes the call
 d| aycock-2003 | 1984. Efficient implementation of the Smalltalk-80 system. In Proceedings of POPL '84.
 d| deutsch-1984 | Xerox PARC, Software Concepts Group
+t| made
 s| John McCarthy's paper on Lisp had spoken of something like it in 1960. | aycock-2003 | we suspect that the earliest published work on JIT compilation was McCarthy's LISP paper | aycock-2003 | He mentioned compilation of functions into machine language
 s| Java made the name known. | w:Just-in-time compilation | popularized by Java, with James Gosling using the term from 1993
 s| The name was borrowed from factories, where parts arrive when they are needed. | w:Just-in-time compilation | was borrowed from the manufacturing term "Just in time"
@@ -260,21 +356,31 @@ s| The name was borrowed from factories, where parts arrive when they are needed
 ~| processor | Smalltalk ran well only on costly special machines, and this made it quick on a cheap chip. | deutsch-1984 | the only implementations that ran at acceptable speed were on non-commercial | deutsch-1984 | with acceptable performance on a relatively inexpensive
 <| soft-pattern-match | A pattern search had already been turned into machine steps and then run, and this builds on that. | aycock-2003 | He compiled regular expressions into IBM 7094 code in an ad hoc fashion, code which was then executed to perform matching.
 
-@soft-cplusplus | C with classes | 1985 | 1979 to 1985 | Murray Hill, New Jersey | soft | It adds classes to C, so a very big program can be cut into parts and still run fast.
+@soft-cplusplus | C++, a programming language | 1985 | 1979 to 1985 | Murray Hill, New Jersey | soft | It adds classes to C, so a very big program can be cut into parts and still run fast.
+a| C with classes
 =| stroustrup-1993 | C++ was designed to provide Simula's facilities for program organization together with C's efficiency and flexibility for systems programming.
+x| C++ is a programming language, a language in which people write programs for computers. | w:C++ | is a high-level, general-purpose programming language created by Danish computer scientist Bjarne Stroustrup | w:Programming language | supporting the specification of software both for humans and for computers
+x| It grew out of an older language, C, which gives fast programs. | w:C++ | First released in 1985 as an extension of the C programming language | stroustrup-1993 | together with C's efficiency and flexibility for systems programming
+x| From another language, Simula, it took the class: a part of a program that holds some data and the actions that go with it. | stroustrup-1993 | C++ was designed to provide Simula's facilities for program organization | stroustrup-1993 | Simula's class concept was seen as the key difference | w:Object-oriented programming | This Button class has variables for data, and functions
 d| stroustrup-1993 | the printing of the book that defined C++ in October 1985
 d| stroustrup-1993 | AT&T Bell Laboratories Murray Hill, New Jersey
+t| made
 s| Bjarne Stroustrup had loved writing a big program in Simula as a student in England. | stroustrup-1993 | It was a pleasure to write that simulator.
 s| He hoped to have it ready in half a year. | stroustrup-1993 | It was intended to deliver that to real projects within half a year of the idea.
 <| soft-objects | The classes it adds to C came from Simula, a language that builds programs from small things that keep their own facts. | stroustrup-1993 | Simula's class concept was seen as the key difference
 <| soft-c | It adds classes to C, and so keeps the speed and the closeness to the machine that C has. | stroustrup-1993 | together with C's efficiency and flexibility for systems programming
 
-@soft-erlang | A language that survives failure | 1986 | 1986 to 1987 | Stockholm, Sweden | soft | A program is hundreds of small workers, and when one fails another one starts it again.
+@soft-erlang | Erlang, a programming language | 1986 | 1986 to 1987 | Stockholm, Sweden | soft | A program is hundreds of small workers, and when one fails another one starts it again.
+a| A language that survives failure
 =| w:Erlang (programming language) | A normal Erlang application is built out of hundreds of small Erlang processes. | armstrong-thesis | which will monitor their progress and restart them in the event of an error
+x| Erlang is a programming language that was made for telephone systems, which must run without a stop. | armstrong-thesis | started in 1981 to find better ways of programming Telecom applications | w:Erlang (programming language) | Highly available, non-stop applications
+x| A program in it is built of hundreds of small parts, called processes, which send messages to each other. | w:Erlang (programming language) | is built out of hundreds of small Erlang processes | armstrong-thesis | belongs to the family of pure message passing languages
+x| Its code can even be changed while the program keeps running. | w:Erlang (programming language) | where code can be changed without stopping a system
 d| armstrong-thesis | I start work on the language that was to become Erlang, though at the time the language had no name
 d| armstrong-thesis | 1987 - First mention of Erlang. By 1987 the term Erlang had been coined
 d| w:Erlang (programming language) | developed by Joe Armstrong, Robert Virding, and Mike Williams in 1986
 d| w:Ericsson | Ericsson's headquarters in Kista, Stockholm
+t| made
 s| Joe Armstrong, Robert Virding and Mike Williams made it. Their starting point was that every big program has mistakes in it. | w:Erlang (programming language) | developed by Joe Armstrong, Robert Virding, and Mike Williams in 1986 | armstrong-thesis | We assume that such programs do contain errors, and investigate methods for building reliable systems despite such errors.
 s| In 1998 Ericsson delivered a network switch with a very large program in it, later thought to be one of its most reliable products. | armstrong-thesis | having over a million lines of Erlang code. This product (the AXD301) is thought to be one of the most reliable products ever made | armstrong-thesis | 1998 - Ericsson delivered the first AXD301
 s| In the same year the company banned it for new products. | armstrong-thesis | In February 1998 Erlang was banned for new product development within Ericsson
@@ -282,10 +388,15 @@ s| It was then given away, and WhatsApp was later built with it. | w:Erlang (pro
 ~| telephone | It was made for one job: to run ordinary telephone calls. | armstrong-thesis | I was interested in how to program POTS (Plain Old Telephony Service)
 <| soft-logic-language | It began as a changed Prolog, a language of logic, with many small workers added. | armstrong-thesis | The language started as an experiment to add concurrent processes to Prolog
 
-@soft-gcc | A free compiler for every machine | 1987 | 22 March 1987 | Cambridge, Massachusetts | soft | A program, free to everyone, that turns C into machine steps for many kinds of computer.
+@soft-gcc | GCC, a free compiler | 1987 | 22 March 1987 | Cambridge, Massachusetts | soft | A program, free to everyone, that turns C into machine steps for many kinds of computer.
+a| A free compiler for every machine
 =| gcc-history | already supported dozens of host environments and over a dozen target architectures | gnu-1983 | give it away free to everyone who can use it
+x| GCC is a compiler, a program that turns the text a programmer writes into a program the computer can run. | w:GNU Compiler Collection | is a collection of compilers from the GNU Project | w:Compiler | programs that translate source code from a high-level programming language | w:Compiler | to create an executable program
+x| It can do that for more kinds of computer than any other compiler. | w:GNU Compiler Collection | GCC has been ported to more platforms and instruction set architectures than any other compiler
+x| Anyone may use it, look inside it, change it and share it. | w:GNU Compiler Collection | distributes GCC as free software under the GNU General Public License | w:GNU General Public License | guarantees end users the freedom to run, study, share, or modify the software
 d| gcc-history | was made on 22 March 1987
 d| gcc-history | The GNU C compiler is now available for ftp from the file /u2/emacs/gcc.tar on prep.ai.mit.edu.
+t| made
 s| Richard Stallman first asked a Dutch university for theirs, and was told that only the university was free. | gcc-history | He responded derisively, stating that the university was free but the compiler was not | gcc-history | The Dutch word for "free" is written with a V.
 s| Then he tried an old one that needed more memory than his computer would give it. | gcc-history | the available 68000 Unix system would only allow 64k
 s| So he wrote his own. | gcc-history | I concluded I would have to write a new compiler from scratch
@@ -298,16 +409,22 @@ d| haskell-history | the first Haskell Report, Version 1.0 dated 1 April 1990
 d| haskell-history | In September of 1987 a meeting was held at the conference on Functional Programming Languages and Computer Architecture in Portland, Oregon
 d| haskell-history | That meeting was held April 6-9, 1988 at the University of Glasgow
 d| haskell-history | was held at Yale, January 9-12, 1988
+t| made
 s| There were more than a dozen small languages of this kind, and each group had its own. | haskell-history | more than a dozen non-strict, purely functional programming languages, all similar in expressive power
 s| A committee made one language for all. | haskell-history | was being hampered by the lack of a common language
 s| Printing a line or reading a key did not fit well at first, and the way out became its best known idea. | haskell-history | this embarrassment ultimately led to the invention of monadic I/O, which we now regard as one of Haskell's main contributions
 <| soft-lambda-calculus | The machine works through such a program with a form of the old way of writing every calculation as functions. | haskell-history | a variable-less version of Alonzo Church's lambda calculus
 <| soft-type-inference | It took over the types that a machine can work out, with many changes to the core system. | haskell-history | incorporated many innovations to the core Hindley-Milner type system
 
-@soft-python | Python | 1991 | 1989 to 1991 | Amsterdam | soft | A language that handles more of the detail than C does, made so that small tools take less time to write.
+@soft-python | Python, a programming language | 1991 | 1989 to 1991 | Amsterdam | soft | A language that handles more of the detail than C does, made so that small tools take less time to write.
 =| python-cwi | the perceived need for a higher level language in the Amoeba project | python-cwi | the development of system administration utilities in C was taking too long
+x| Python is a programming language that is made to be easy to read and easy to write. | w:Python (programming language) | general-purpose programming language that emphasizes code readability, simplicity, and ease-of-writing
+x| It often uses English words where other languages use signs. | w:Python (programming language) | often uses English keywords where other languages use punctuation
+x| It comes with a big stock of ready-made pieces, so that a program does not have to start from nothing. | w:Python (programming language) | an extensive ("batteries-included") standard library
+x| Its maker saw that small tools for running a computer took too long to write in the older language C. | python-cwi | the development of system administration utilities in C was taking too long
 d| python-timeline | February 20, 1991 0.9.0 (released to alt.sources)
 d| python-foreword | My office (a government-run research lab in Amsterdam) would be closed
+t| made
 s| Guido van Rossum started it as a hobby for the Christmas week of 1989. | python-foreword | a "hobby" programming project that would keep me occupied during the week around Christmas
 s| It takes its name from a television comedy. | python-cwi | which happened to be Monty Python's Flying Circus
 ~| soft-c | Small tools for the care of a new system took too long to write in C. | python-cwi | I realized that the development of system administration utilities in C was taking too long.
@@ -317,40 +434,57 @@ s| It takes its name from a television comedy. | python-cwi | which happened to 
 @soft-lua | A small language to put inside others | 1993 | 1993 | Rio de Janeiro, Brazil | soft | A tiny language that lives inside a bigger program, so its users can change how it behaves.
 =| lua-hopl | Lua is designed to be embedded into a host application so that users can control how the application behaves
 d| lua-hopl | Lua is a scripting language born in 1993 at PUC-Rio, the Pontifical Catholic University of Rio de Janeiro in Brazil.
+t| made
 s| Brazil had long put high barriers against foreign computers and programs, so the clients of a university group could hardly buy tools abroad, and the group made its own. | lua-hopl | From 1977 until 1992, Brazil had a policy of strong trade barriers | lua-hopl | clients could not afford, either politically or financially, to buy
 s| Five years later a large part of an adventure game was written in it. | lua-hopl | a tremendous amount of the game was written in Lua
 s| Its makers are Roberto Ierusalimschy, Luiz Henrique de Figueiredo and Waldemar Celes. | lua-hopl | Lua were Roberto Ierusalimschy, Luiz Henrique | lua-hopl | de Figueiredo, and Waldemar Celes
 ~| offshore-oil | Engineers and geologists of the state oil company, some on platforms at sea, wanted a small language to change how their programs behave. | lua-hopl | typically geologists and engineers from Petrobras working in oil plants and off-shore platforms
 <| soft-c | It is written in plain C, so it runs almost anywhere that C does. | lua-hopl | it is implemented in strict ANSI C.
 
-@soft-java | Write once, run anywhere | 1995 | 1991 to 1995 | California | soft | The same program runs on any kind of computer, because each one carries a small pretend machine for it.
+@soft-java | Java, a programming language | 1995 | 1991 to 1995 | California | soft | The same program runs on any kind of computer, because each one carries a small pretend machine for it.
+a| Write once, run anywhere
 =| java-intro | the same Java programming language byte codes will run on any platform
+x| Java is a programming language, a way of writing down what a computer must do. | java-intro | The Java programming language originated as part of a research project
+x| The written program is first turned into a code that is not made for any one make of computer. | java-intro | an architecture neutral intermediate format designed to transport code efficiently to multiple hardware and software platforms
+x| On each computer another program, the Java virtual machine, reads that code and does what it says. | w:Java virtual machine | is a virtual machine that enables a computer to run Java programs
+x| So nobody has to prepare the program anew for every kind of computer. | w:Java (programming language) | compiled Java code can run on all platforms that support Java without the need to recompile
 d| w:Java (programming language) | It was released in May 1995 as a core component of Sun's Java platform.
 d| w:Java (programming language) | initiated the Java language project in June 1991
 d| w:Sun Microsystems | Santa Clara, California
+t| made
 s| James Gosling, Mike Sheridan and Patrick Naughton began it for small devices, not for the web. | w:Java (programming language) | James Gosling, Mike Sheridan, and Patrick Naughton initiated the Java language project | java-intro | a research project to develop advanced software for a wide variety of network devices and embedded systems
 s| Then a web browser was written in it that could fetch small programs and run them. | java-intro | It is the first browser to dynamically download and execute Java code fragments from anywhere on the Internet
 ~| web | The web joined every make of computer, and they could not run each other's programs. | java-intro | multiple incompatible hardware architectures, each supporting multiple incompatible operating systems | java-intro | The massive growth of the Internet and the World-Wide Web leads us to a completely new way of looking at development
 ~| soft-cplusplus | The makers began in C++ and gave it up, since its difficulties grew too great. | java-intro | the difficulties encountered with C++ grew to the point where the problems could best be addressed by creating an entirely new language platform
 <| soft-garbage-collection | It keeps its memory tidy by itself, which removes whole kinds of mistakes. | java-intro | This simple memory management model eliminates entire classes of programming errors
-<| soft-pascal | It uses a pretend machine for which programs are made, as Pascal had been carried to many computers on one. | wirth-50 | It was my idea to postulate a hypothetical computer | w:Java (programming language) | the language was based on an old model of UCSD Pascal, which makes it possible to generate interpretive code
+<| soft-pascal | Pascal had been carried to many computers by way of one pretend machine, and the makers of Java built on that idea. | wirth-50 | It was my idea to postulate a hypothetical computer | w:Java (programming language) | the language was based on an old model of UCSD Pascal, which makes it possible to generate interpretive code
 
-@soft-ruby | Ruby | 1995 | 1993 to 1995 | Japan | soft | A language made to be pleasant for the person who writes it.
+@soft-ruby | Ruby, a programming language | 1995 | 1993 to 1995 | Japan | soft | A language made to be pleasant for the person who writes it.
 =| matz-artima | Ruby is designed to make programmers happy.
+x| Ruby is a programming language, a language in which people write programs for computers. | w:Ruby (programming language) | is a general-purpose programming language designed with an emphasis on programming productivity and simplicity | w:Programming language | supporting the specification of software both for humans and for computers
+x| Everything in it is an object, which is a thing that can be told to do something, and that goes even for a number. | w:Ruby (programming language) | In Ruby, everything is an object, including primitive data types | ruby-about | a bit of code which applies an action to a number
+x| Its maker found that engineers often think of the machine first, and he wanted to put the person who writes the program first. | w:Ruby (programming language) | Often people, especially computer engineers, focus on the machines | w:Ruby (programming language) | we need to focus on humans, on how humans care about doing programming
 d| ruby-about | Since its public release in 1995, Ruby has drawn devoted coders worldwide.
 d| w:Ruby (programming language) | was announced on Japanese domestic newsgroups on 21 December 1995
 d| w:Ruby (programming language) | According to Matsumoto, Ruby was conceived in 1993.
+t| made
 s| Yukihiro Matsumoto mixed the parts he liked best from five languages. | ruby-about | blended parts of his favorite languages (Perl, Smalltalk, Eiffel, Ada, and Lisp)
 s| The rest of the world took it up about ten years later. | ruby-about | In 2006, Ruby achieved mass acceptance.
 <| soft-smalltalk | From Smalltalk it takes the rule that everything is an object, even a number. | ruby-about | Ruby follows the influence of the Smalltalk language by giving methods and instance variables to all of its types.
 ~| soft-python | Its maker had looked at Python and wanted a language with more objects in it. | ruby-about | I wanted a scripting language that was more powerful than Perl, and more object-oriented than
 <| soft-lisp | At its core it is much like a simple Lisp, with the other parts on top. | w:Ruby (programming language) | resembling a simple Lisp language at its core, with an object system like that of Smalltalk
 
-@soft-llvm | Compiler in parts anyone can use | 2003 | 2000 to 2003 | Illinois, US | soft | The back half of a compiler, made as separate parts, so a new language does not have to start from nothing.
+@soft-llvm | LLVM, a compiler in parts | 2003 | 2000 to 2003 | Illinois, US | soft | The back half of a compiler, made as separate parts, so a new language does not have to start from nothing.
+a| Compiler in parts anyone can use
 =| lattner-aosa | LLVM was designed as a set of reusable libraries with well-defined interfaces
+x| LLVM is a box of ready-made parts for building compilers. | w:LLVM | is a set of compiler and toolchain technologies | lattner-aosa | LLVM was designed as a set of reusable libraries
+x| A compiler is a program that turns the words a programmer writes into the simple orders a computer can carry out. | w:Compiler | is software that translates computer code written in one programming language (the source language) into another language | w:Compiler | to create an executable program
+x| The makers of a new language write only the front part, which reads it, and take the rest from the box. | lattner-aosa | requires implementing a new front end, but the existing optimizer and back end can be reused
+x| Before it, free compilers were mostly built in one lump, and no piece could be used again. | lattner-aosa | open source programming language implementations were designed as special-purpose tools which usually had monolithic executables | lattner-aosa | There was no way to reuse pieces
 d| lattner-aosa | From its beginning in December 2000
 d| w:LLVM | Release 2003 (2003)
 d| w:LLVM | The LLVM project started in 2000 at the University of Illinois Urbana-Champaign
+t| made
 s| Chris Lattner and Vikram Adve led the work, and two years after the release Apple hired Lattner. | w:LLVM | under the direction of Vikram Adve and Chris Lattner | w:LLVM | In 2005, Apple Inc. hired Lattner and formed a team to work on the LLVM system
 s| Many languages now stand on it. | lattner-aosa | LLVM is now used as a common infrastructure to implement a broad variety of statically and runtime compiled languages
 ~| soft-gcc | The free compiler of the day was one solid block, and it was very hard to borrow a piece of it. | lattner-aosa | it was very difficult to reuse the parser from a static compiler (e.g., GCC)
@@ -360,6 +494,7 @@ s| Many languages now stand on it. | lattner-aosa | LLVM is now used as a common
 =| rust-mit | They created an "ownership" system so that a piece of data can be referred to by only one variable
 d| rust-1 | May 15, 2015
 d| rust-mit | In 2006, Hoare was a 29-year-old computer programmer working for Mozilla
+t| made
 s| Graydon Hoare lived on the 21st floor, and the software of the elevator had crashed again. | rust-mit | he found that the elevator was out of order; its software had crashed
 s| He opened his laptop and began a language in which such a crash would be hard to write. | rust-mit | one that he hoped would make it possible to write small, fast code without memory bugs
 s| Engineers and volunteers around Mozilla then worked on it for years. Most of its ideas were old ones. | rust-mit | Mozilla engineers and Rust volunteers worldwide gradually honed Rust's core | w:Rust (programming language) | similarly described it as based on "mostly decades-old research."

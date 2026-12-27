@@ -1,0 +1,207 @@
+id: fired-brick
+name: Fired brick (clamp firing)
+one_line: Clay shaped, dried and then burned in a stack (a clamp) with fuel between the bricks.
+sources:
+  unido-1968: {name: "UNIDO, 1968 (The Brick and Tile Industry in Developing Countries; OCR text)", title: "Brick and tile industry in developing countries, UNIDO seminar volume", url: "https://downloads.unido.org/ot/46/84/4684228/00001-10000_01460D.pdf", kind: handbook}
+  icimod-3818: {name: "Practical Action (ITDG), with IT-Zimbabwe record, 1998", title: "How to measure the energy used to fire clay bricks: a practical guide", url: "https://lib.icimod.org/records/cc3zr-tcz37/files/3818.pdf", kind: handbook}
+  forterra-lime: {name: "Forterra, 2023", title: "Tech Note: Lime Blowing", url: "https://www.forterra.co.uk/wp-content/uploads/2023/03/Tech-Note-Lime-Blowing_8.3.23.pdf", kind: handbook}
+made_of:
+  - id: fired-brick.m1
+    text: "Clay mud mixed with straw (and, in the old way, river silt, straw and cattle refuse in equal parts), trodden in a pit until uniform. The straw is a filler that reduces cracking while the brick dries."
+    found: "River silt, in the old way."
+    instead: "not known"
+    src: unido-1968
+    quote: "river silt, straw and cattle refuse in equal parts are mixed in a pit by the treading of men and animals until a uniform mud is obtained."
+    more:
+      - {src: unido-1968, quote: "The organic material serves as a non-plastic diluent and reduces cracking during drying"}
+  - id: fired-brick.m2
+    text: "Fuel between the rows: a clamp is a dense stack of dry bricks with fuel placed between them. English clamps used town ash originally and later coke breeze (crumbs of coke, which is baked coal). A test in Zimbabwe used boiler waste. Hand-molded bricks in simple kilns were fired with wood."
+    found: "Wood, coal, coke breeze or boiler waste."
+    instead: "Wood, the old way, in a kiln built from the bricks themselves (a scove kiln)."
+    src: unido-1968
+    quote: "At its simplest it is a dense setting of bricks with fuel between the courses, which is lit at one end and left to burn progressively"
+    more:
+      - {src: unido-1968, quote: "may be merely sun-dried or fired in scove kilns using wood for fuel"}
+      - {src: icimod-3818, quote: "Type of fuel Boiler waste"}
+  - id: fired-brick.m3
+    text: "The skin of the clamp: three rows (courses) of already fired bricks at the top and sides, and a bottom row of spaced fired bricks. Narrow flues run along the length every few feet. The fires are first lit at one end by these flues."
+    found: "not known"
+    instead: "not known"
+    src: unido-1968
+    quote: "Above this, dry green bricks are set to a height of ten feet or more, with three courses of fired bricks at the top and sides."
+    more:
+      - {src: unido-1968, quote: "Narrow flues some eighteen inches high and three inches wide running down the length are left every three or four feet across the width."}
+heat:
+  - id: fired-brick.h1
+    text: "In a modern kiln (not a clamp), the heat can be raised quickly from 900 C once the clay has finished reacting with oxygen. For most building clays it ends at 1,150 C at most. Some clays, such as one called Gault clay, shrink no more at 1,050 C than at 900 C."
+    low_c: 900
+    high_c: 1150
+    fire: "modern kiln, full fire (not a clamp)"
+    measured: false
+    estimate_by: "UNIDO 1968 handbook (kiln practice)"
+    src: unido-1968
+    quote: "Stage I is water smoking, or slow heating. The temperature of the kiln is gradually increased, and only when the bottom of the setting reaches 120°C is the process considered complete."
+    more:
+      - {src: unido-1968, quote: "High time clays show a characteristic flat portion on the curve between about 900° C and about 1,100° C before deformation starts."}
+      - {src: unido-1968, quote: "the temperature can be rapidly raised from 900°C to the finishing temperature, which vanes with the raw material but for most building clays is a maximum of 1,150°C"}
+      - {src: unido-1968, quote: "the same shrinkage at 1,050° C as at 900° C"}
+  - id: fired-brick.h2
+    text: "One clamp in Zimbabwe held 14,817 pressed bricks and was fired with boiler waste. Its bricks were judged mostly under-fired. Eighteen heat-sensing bars had been set in the stack, but only six were found. One of them, made for about 890 C, was just sagging. The clay needed more than 1,000 C to turn glassy (vitrify), so the bricks were only well baked."
+    low_c: 890
+    high_c: 890
+    fire: "layered clamp, boiler waste"
+    measured: true
+    estimate_by: null
+    src: icimod-3818
+    quote: "Bricks aren't vitrified but merely quite well 'baked'."
+    more:
+      - {src: icimod-3818, quote: "Bullers Bar no. = 13 (≈ 890°C)"}
+      - {src: icimod-3818, quote: "The 'high temperature' soil is difficult to vitrify, needing a temperature of more than 1000°C."}
+      - {src: icimod-3818, quote: "No. of green bricks in kiln 14,817"}
+      - {src: icimod-3818, quote: "Only six of eighteen were recovered."}
+      - {src: icimod-3818, quote: "Comments: Bricks are mostly underfired."}
+  - id: fired-brick.h3
+    text: "The heat in the same clamp was uneven. At two spots, the center of layer 14 and the side of layer 18, the heat-sensing bars had all melted, in layer 14 totally to liquid. Three at the sides and one in the center of layer 26 had hardly changed."
+    low_c: null
+    high_c: null
+    no_number: true
+    fire: "clamp hot spots"
+    measured: true
+    estimate_by: null
+    src: icimod-3818
+    quote: "Two, from layer 14 (centre) and layer 18 (side) had all the bars melted - turned totally to liquid in layer 14."
+    more:
+      - {src: icimod-3818, quote: "Three from the sides of layers 4 and 15 and the centre of layer 26 were virtually unaffected."}
+time:
+  - id: fired-brick.t1
+    text: "One clamp of 14,817 bricks burned from 1 to 15 January 1998 (about two weeks). With more air gaps between the bricks, the firing could be reduced to around 7 days, its builders say."
+    low: 7
+    high: 14
+    unit: days
+    measured: true
+    estimate_by: null
+    src: icimod-3818
+    quote: "Start 1 Jan. 1998 Finish 15 Jan. 1998"
+    more:
+      - {src: icimod-3818, quote: "Firing time could be reduced to around 7 days."}
+      - {src: icimod-3818, quote: "No. of green bricks in kiln 14,817"}
+  - id: fired-brick.t2
+    text: "A large English clamp, lit at one end, was left to burn out, which takes weeks or months depending on its size."
+    low: null
+    high: null
+    no_number: true
+    unit: weeks or months (the source gives no number)
+    measured: false
+    estimate_by: "UNIDO 1968 handbook"
+    src: unido-1968
+    quote: "the clamp left to burn out, a process that takes weeks or months depending upon the size of the clamp."
+  - id: fired-brick.t3
+    text: "The clamp in Zimbabwe used 4,680 kg of boiler waste for 14,817 bricks, about 316 kg for each 1,000 bricks. The bricks were mostly under-fired. Experience suggests around 20 percent more fuel, the builders say, but it is more sensible to make sure that the bricks are dry."
+    low: 4680
+    high: 4680
+    unit: kg of fuel for 14,817 bricks
+    measured: true
+    estimate_by: null
+    src: icimod-3818
+    quote: "Mass of fuel used (kg) 4,680"
+    more:
+      - {src: icimod-3818, quote: "Experience suggests fuel should be increased by around 20%."}
+    numbers_ok: "316 is my own division of 4,680 by 14.817 thousand bricks"
+  - id: fired-brick.t4
+    text: "Hand-made bricks dry in open stacks (hacks) before firing. That takes about eight to fourteen days in India, depending on weather, and three to four weeks in England."
+    low: 8
+    high: 28
+    unit: days
+    measured: false
+    estimate_by: "UNIDO 1968 handbook"
+    src: unido-1968
+    quote: "In India, with a drying period of eight to fourteen days depending on the weather"
+    more:
+      - {src: unido-1968, quote: "The total drying time in English conditions was three to four weeks"}
+failures:
+  - id: fired-brick.f1
+    name: Under-fired bricks at the edge
+    see: "Bricks at the sides and top are under-fired (called place bricks). Some are so under-fired that they are unsuitable for outside walls where frost is expected."
+    why: Heat losses are greatest at the sides and top of a clamp, so they never get hot enough.
+    cure: "A tight, well-built clamp with walls and a roof may raise the share of first- and second-quality bricks, but place bricks are always found at the sides and top."
+    who: UNIDO 1968 seminar handbook
+    src: unido-1968
+    quote: "\"place\", or underfired, bricks arc always found at the sides and top where heat losses are greatest"
+    more:
+      - {src: unido-1968, quote: "some proportion of bricks (place bricks) are so underfired as to be unsuitable for use in external walls where frost is expected"}
+      - {src: unido-1968, quote: "A roof is, of course, essential for setting in other than dry weather."}
+      - {src: unido-1968, quote: "the proportion of first- and second-quality bricks may be increased"}
+  - id: fired-brick.f2
+    name: Over-fired bricks that melt together
+    see: "Overfired bricks (called roughs) and, in the worst places, bricks melted together (called burr)."
+    why: Gross overheating in parts of the clamp.
+    cure: not known
+    who: UNIDO 1968 handbook
+    src: unido-1968
+    quote: "overfired bricks, \"roughs\", or even meltedtogether bricks, \"burr\", are found in areas of gross overheating."
+    more:
+      - {src: unido-1968, quote: "once lit the results depend mainly on the weather, especially the strength and direction of the wind."}
+  - id: fired-brick.f3
+    name: Heated too fast, so they crack
+    see: "The bricks crack."
+    why: "At first the fire drives water out of the clay, and any sudden or too rapid rise in heat then cracks the bricks. If the next stage goes too fast, steam may stay and keep oxygen from the bricks. That can leave them discolored, black inside or swollen."
+    cure: "Heat slowly. The first stage is over only when the bottom of the stack reaches 120 C."
+    who: "UNIDO 1968 handbook (a description of kilns)"
+    src: unido-1968
+    quote: "any sudden increase in temperature or too rapid an over-all rate of me in temperature will result in cracking."
+    more:
+      - {src: unido-1968, quote: "If heating is carried out too rapidly steam may persist to temperatures at which it prevents oxygen from reaching the goods to complete the oxidation reactions, thereby causing discoloured, black-cored or bloated goods."}
+      - {src: icimod-3818, quote: "Green bricks should be thoroughly dry to save fuel."}
+      - {src: unido-1968, quote: "only when the bottom of the setting reaches 120°C is the process considered complete"}
+  - id: fired-brick.f4
+    name: Rain and weather on drying bricks
+    see: Bricks warp, crack or go soft while drying in the open.
+    why: "Unexpected weather changes. Drying in open stacks seldom loses less than 5 percent of the bricks, and often much more."
+    cure: "The stacks were built with light roofs and boards against sun, wind or rain. Handling fresh bricks again adds chipping and cracking."
+    who: UNIDO 1968 handbook
+    src: unido-1968
+    quote: "Unexpected changes in the weather may also cause warpage, cracking or softening of the bricks."
+    more:
+      - {src: unido-1968, quote: "These losses, directly debita ble to hack-drying, arc seldom less than 5 per cent and often much more."}
+      - {src: unido-1968, quote: "light roofs were set and lee boards placed against the side exposed to sun, wind or rain"}
+      - {src: unido-1968, quote: "Finally it must be noted that freshly made bricks are easily damaged in hacking"}
+  - id: fired-brick.f5
+    name: Lime lumps that blow off the face
+    see: "A small piece of the brick face blows off after the bricks come out of the kiln."
+    why: "Limestone, chalk or other lime in the clay turns to quicklime (calcium oxide) in the fire. Later the coarse lumps slowly take up moisture from the air, and the swelling blows off a piece of the face."
+    cure: "Modern brickworks prepare the clay to a small particle size, and standards ask for bricks free of large pebbles. Once a lump has popped, it is spent and the reaction does not go on."
+    who: UNIDO 1968; Forterra technical note, 2023
+    src: unido-1968
+    quote: "any remaining calcium oxide in the coarse particles slowly reacts with atmospheric moisture to form calcium hydroxide."
+    more:
+      - {src: unido-1968, quote: "This reaction is accompanied by an increase in volume, so that particles near the surface expand and \"blow off\" a small piece of face"}
+      - {src: forterra-lime, quote: "once this has occurred the mineral becomes inert and no further reaction of this nature takes place"}
+      - {src: forterra-lime, quote: "brick factories are equipped with a variety of clay preparation equipment, which results in a small particle size"}
+      - {src: unido-1968, quote: "Current national standards usually require bricks and tiles to be free from large pebbles and deleterious impurities."}
+  - id: fired-brick.f6
+    name: A clamp that burns too slowly
+    see: "The clamp burned too slowly, and the bricks were mostly under-fired."
+    why: "There were not enough air gaps between the bricks. Boiler waste also packs tighter than coal."
+    cure: Spread the fuel more evenly and leave bigger air gaps; this could shorten the burn to about 7 days.
+    who: IT-Zimbabwe record (Practical Action), 1998
+    src: icimod-3818
+    quote: "The long firing time indicates not enough air gaps - boiler waste packs 'tighter' than coal."
+    more:
+      - {src: icimod-3818, quote: "Boiler waste could be distributed more evenly throughout, and air gaps between bricks could be increased. Firing time could be reduced to around 7 days."}
+      - {src: icimod-3818, quote: "Bricks are mostly underfired."}
+noticed:
+  text: not known
+  guess: true
+  who: not known
+  src: null
+disagree: []
+not_known:
+  - "Fuel for a thousand bricks in a hand-made clamp: only the Zimbabwe test of pressed bricks was found, and it was an under-fired burn."
+  - "The color or sound of an under-fired ('salmon') brick: the term 'salmon' was not found; the sources say 'place' bricks."
+  - "Clamp firing by prehistoric methods with measured temperatures was not found as an open source."
+  - "The cause of the fastest cracks in wet bricks inside a clamp (as opposed to drying outside) has only the water-smoking statement from the kiln handbook."
+warning: null
+game:
+  - {key: heat_up_slowly_until_c, value: 120, unit: "C at the bottom of the stack", from: fired-brick.f3, rule: "A kiln handbook says heat slowly until the bottom of the setting reaches 120 C; a sudden or too fast rise cracks the bricks.", made_up: false}
+  - {key: clamp_days_zimbabwe_trial, value: 14, unit: "days", from: fired-brick.t1, rule: "One 14,817-brick clamp burned about two weeks; the report says it could be about 7 days with better air gaps.", made_up: false}
+  - {key: loss_from_open_drying_percent_min, value: 5, unit: "percent", from: fired-brick.f4, rule: "The handbook says losses from hack-drying are seldom less than 5 percent, and often much more.", made_up: false}

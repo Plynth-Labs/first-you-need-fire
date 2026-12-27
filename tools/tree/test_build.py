@@ -9,10 +9,11 @@ PAGE = ("The loom at Çatalhöyük was found in 1962. Weavers used flax [12] thr
         "The oldest hand tools were made of stone. A later study puts the loom in 1971. " * 3
         + "This page goes on with other words so that it is long enough to count as a real page of text. " * 5)
 SRC = 'dig: {name: "A museum", title: "The loom", url: "https://example.org/loom", kind: museum}\n'
-STONE = "@stone-tools | Stone tools | -3300000 | Long ago | Kenya | fire | Sharp stones.\n=| dig | oldest hand tools were made of stone\nd| dig | oldest hand tools were made of stone\n"
+STONE = "@stone-tools | Stone tools | -3300000 | Long ago | Kenya | fire | Sharp stones.\n=| dig | oldest hand tools were made of stone\nd| dig | oldest hand tools were made of stone\nt| made\n"
 LOOM = """@weaving | Weaving | 1962 | 1962 | Turkey | make | Thread crossed with thread.
 =| dig | Weavers used flax thread there.
 d| dig | loom at Çatalhöyük was found in 1962
+t| made
 s| It was found in a dig. | dig | was found in 1962
 ?| One study gives another year. | dig | found in 1962 | dig | puts the loom in 1971
 W| 10 | Nobody had thread. | dig | Weavers used flax
@@ -67,6 +68,16 @@ class Checker(unittest.TestCase):
         self.assertEqual(code, 0, out)
         return out
 
+    def test_the_explanation_is_two_to_four_cited_sentences(self):
+        one, two = "x| Weaving is a way to make cloth. | dig | Weavers used flax thread there.\n", "x| The loom held the threads. | dig | loom at Çatalhöyük was found\n"
+        put = lambda x: self.write(LOOM.replace("d| dig", x + "d| dig", 1))
+        put("a| Thread that holds\n" + one + two); self.passes("--strict")
+        put(one); self.fails("the explanation is 2 to 4 sentences")
+        put(one + "x| The loom held the threads.\n"); self.fails("no source for this explanation", "--strict")
+        put(one + two.replace("threads.", "threads. It was big.")); self.fails("an 'x|' line is one sentence", "--strict")
+        put(one + two.replace("loom at", "boat at")); self.fails("not on the page")
+        put("a| Weaving\n" + one + two); self.fails("'a|' says the name again")
+
     def test_good_tree_is_strict(self):
         self.passes("--strict")
         self.passes("--strict", "--field", "cloth")
@@ -109,6 +120,16 @@ class Checker(unittest.TestCase):
                             ("$| dollars | 1962=12 1971=3\n", "no source for this price")):
             self.write(LOOM, STONE + line)
             self.fails(words, "--strict")
+
+    def test_what_sort_of_thing(self):
+        """Every record says found, made or thought, once. One on a closed subject says nothing, and is listed by number."""
+        self.passes()
+        self.write(LOOM.replace("t| made\n", "")); self.fails("does not say what sort of thing it is")
+        self.write(LOOM.replace("t| made\n", "t| idea\n")); self.fails("found, made or thought, not 'idea'")
+        self.write(LOOM.replace("t| made\n", "t| made\nt| found\n")); self.fails("stands once")
+        (self.tree / "unsorted-kinds.txt").write_text("# by number\n" + self.py("import build as B; print(B.number_of('weaving', ''))").stdout)
+        self.write(LOOM); self.fails("carries no 't|' line; take it out")
+        self.write(LOOM.replace("t| made\n", "")); self.passes()
 
     def test_two_sentences_need_two_quotes(self):
         self.write(LOOM.replace("It was found in a dig.", "It was found in a dig. It was red."))
@@ -198,11 +219,12 @@ class Checker(unittest.TestCase):
 
     def test_waited_years(self):
         """A W line needs a whole number of years above zero; a comma only between groups of three."""
+        line = LOOM.splitlines().index("W| 10 | Nobody had thread. | dig | Weavers used flax") + 1      # the checker has to name the line of the W, wherever it stands in LOOM
         for value in ("ten", "about 40", "40 years", "0", "-20", "+20", "1,20", "12.5", "", "01", "1,2000", ",100", "1,200,00", "٤٠"):
             self.write(LOOM.replace("W| 10 |", f"W| {value} |"))
             for a in ((), ("--strict",), ("--strict", "--field", "cloth")):
                 with self.subTest(value=value, args=a):
-                    self.fails(f"f-cloth.txt:6: W needs a whole number of years above zero, as 40, 1200 or 1,200; this is {value!r}", *a)
+                    self.fails(f"f-cloth.txt:{line}: W needs a whole number of years above zero, as 40, 1200 or 1,200; this is {value!r}", *a)
         for value in ("10", "40", "1200", "1,200", "1,200,000"):
             self.write(LOOM.replace("W| 10 |", f"W| {value} |"))
             with self.subTest(value=value):

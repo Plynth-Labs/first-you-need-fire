@@ -4,6 +4,7 @@
 =| peters-aeon | link to as many as 20,000 computer terminals distributed across key production sites in the national economy
 d| peters-aeon | First proposed in 1962, the All-State Automated System, or OGAS
 d| gerovitch-internyet | director of the Institute of Cybernetics in Kiev Viktor Glushkov
+t| thought
 s| Viktor Glushkov even wanted to do away with paper money and pay for everything by wire. | gerovitch-internyet | proposed to eliminate paper money from the economy and to rely entirely on electronic payments
 s| Factory managers and officials fought it, because it showed up their waste and could cost them their jobs. | gerovitch-internyet | exposed their inefficiency, reduced their power and control of information, and ultimately threatened to make them redundant
 s| In October 1970 the finance minister talked the leaders out of it. | peters-aeon | Garbuzov successfully convinced the Politburo that the OGAS project ... was too much too soon
@@ -14,6 +15,7 @@ s| In October 1970 the finance minister talked the leaders out of it. | peters-a
 =| bstj-1ess | the introduction of new service features and modifications of existing features will be greatly simplified
 =| bell-record-1965 | new services can be added by changing program cards
 d| bell-record-1965 | On May 30, 1965 in Succasunna, New Jersey, 20 years of research and development were realized
+t| made
 s| Bell Laboratories called it the largest single job it had ever done for the telephone system. | bell-record-1965 | the largest single development project ever undertaken by Bell Laboratories for the Bell System
 s| A trial exchange in Morris, Illinois, had shown in 1960 that the idea worked. | bell-record-1965 | Stored program control had its first trial with the Electronic Central Office in Morris, Illinois in 1960
 W| 20 | Work began right after the war, but electronics then meant glass tubes, which cost too much and failed too often. It took the transistor, and then years of development. | bell-record-1965 | vacuum tubes which fell far short of the cost and reliability requirements of a practical telephone system | bell-record-1965 | 20 years of research and development were realized
@@ -21,38 +23,60 @@ W| 20 | Work began right after the war, but electronics then meant glass tubes, 
 <| stored-program | The exchange is a computer that takes its orders from a program kept in memory, so a new service is a new program. | bstj-1ess | a high-speed electronic central processor operating with a stored program to control the actions of the central office
 <| automatic-exchange | It is an exchange with the control in one shared place, a step further along the road begun by exchanges with moving parts. | bell-record-1965 | both are definite stages along the road to common, or centralized, control
 
-@soft-shared-radio | Many talkers on one radio channel | 1971 | June 1971 | Hawaii | soft | Every computer sends on the same radio channel whenever it likes, and sends again if two messages clash.
+@soft-shared-radio | ALOHAnet, a radio network for computers | 1971 | June 1971 | Hawaii | soft | Every computer sends on the same radio channel whenever it likes, and sends again if two messages clash.
+a| Many talkers on one radio channel
 =| spectrum-aloha | allowed computers to transmit packets over a shared channel, as soon as they had information to send
 =| abramson-1985 | the retransmission protocols used in the ALOHANET
+x| ALOHAnet was a network that joined computers on the islands of Hawaii by radio. | spectrum-aloha | began providing inter-island access to computing facilities at the University of Hawaii | spectrum-aloha | ALOHAnet was the first use of wireless communications for a data network
+x| A computer sent its message at once and did not wait until the channel was free. | w:ALOHAnet | Nodes did not wait for the channel to be clear before sending
+x| If no answer came to say that the message had arrived, it waited for a random time and sent it again. | spectrum-aloha | If an acknowledgment was not received by the computer, it would automatically retransmit the data packet after waiting for a randomly selected amount of time
+x| Until then, people reached a big computer from far away only by wire, for example over a telephone line. | abramson-1970 | At the present time conventional methods of remote access to a large information processing system are limited to wire communications | abramson-1970 | either leased lines or dial-up telephone connections
 d| abramson-1985 | the first ALOHA packet broadcasting unit went into operation in June of 1971
 d| spectrum-aloha | began providing inter-island access to computing facilities at the University of Hawaii
+t| made
 s| Norman Abramson led the team in Hawaii. Nobody hands out turns, so each set stays simple. | spectrum-aloha | IEEE Life Fellow Norman Abramson, who led the team | abramson-1970 | use a common high speed data channel without the necessity of central control or synchronization
 s| The same trick led straight to Ethernet, the office network. | spectrum-aloha | It led directly to the development of Ethernet
 <| radio-voice | The messages go by radio instead of rented wires, tying the campuses to one computer. | abramson-1985 | use of radio communications ... as an alternative to the telephone system for computer
 ~| time-sharing | Many people used one computer from their keyboards, each sending only short bursts, so one shared radio channel suited them. | abramson-1970 | First among these differences is the burst nature of the communication from a user console to the computer and back
 
-@soft-file-transfer | Sending a file | 1971 | April 1971 | Massachusetts, US | soft | One set of commands that fetches or stores a file on somebody else's computer.
+@soft-file-transfer | File Transfer Protocol (FTP) | 1971 | April 1971 | Massachusetts, US | soft | One set of commands that fetches or stores a file on somebody else's computer.
+a| Sending a file
 =| rfc114 | you need only know a standard set of network file transfer commands
+x| The File Transfer Protocol, or FTP, is a set of rules for copying a file from one computer to another over a network. | w:File Transfer Protocol | is a standard communication protocol used for the transfer of computer files from a server to a client over a computer network | w:Communication protocol | is a system of rules
+x| Usually you give your name and a password, and then the other computer lets you fetch a file. | w:File Transfer Protocol | normally in the form of a username and password | w:File Transfer Protocol | used for the transfer of computer files from a server to a client
+x| Without it, you must know the habits of every far-off computer you want to use; with it, a program in between hides most of them. | rfc114 | have to know the different conventions of remote systems, in order to use them | rfc114 | An intermediate process makes most of the differences in commands and conventions invisible to you
 d| rfc114 | Request for Comments: 114 MIT Project MAC NIC: 5823 16 April 1971
+t| thought
 s| Abhay Bhushan wrote it down, at first for just two machines at one university, with quite different ways of keeping files. | rfc114 | Network Working Group A. Bhushan | rfc114 | developed for immediate implementation on two hosts at MIT
 s| The rules were rewritten many times, and the 1985 version still names that first paper. | rfc959 | the first proposed file transfer mechanisms in 1971 that were developed for implementation on hosts at M.I.T.
 <| internet | It runs on the packet network, and hides the differences between two far-off machines on it. | rfc114 | the existence of a network file transfer process at each host cooperating via a common protocol
 ~| time-sharing | Before this, to get a file from another machine you had to log in there and work as a user of that machine. | rfc114 | you, the network user, are "logged" into a remote host and use it as a local user
 
-@soft-datagram-network | Let the edges do the work | 1973 | 1971 to 1978 | France | soft | The network only passes packets along, and the computers at each end make sure that nothing is missing.
+@soft-datagram-network | CYCLADES, a French computer network | 1973 | 1971 to 1978 | France | soft | The network only passes packets along, and the computers at each end make sure that nothing is missing.
+a| Let the edges do the work
 =| w:CYCLADES | the first to make the hosts responsible for the reliable delivery of data
+x| CYCLADES was a network of the 1970s that joined computers in France so that they could send each other data. | w:CYCLADES | was a French research network created in the early 1970s | chm-pouzin | to develop a national computer network for France
+x| Data went through it in small packets, and when one got lost, the computer at the other end asked for it again. | w:CYCLADES | experimenting with the concept of packet switching | w:Packet switching | grouping data into short messages in fixed format | chm-pouzin | if some got lost the receiver would simply ask for them to be re-sent
+x| It was the first network that left this care to the computers at the ends, and so the network itself could be simple. | w:CYCLADES | was the first to make the hosts responsible for the reliable delivery of data | w:CYCLADES | This simplified network design
 d| w:CYCLADES | November 1973 saw the first demonstration, using three hosts and one packet switch
 d| chm-pouzin | In 1971 he was asked to develop a national computer network for France
+t| thought
 s| Louis Pouzin called each loose packet a datagram, and packets could arrive by any road and in any order. | chm-pouzin | datagrams could take any available route and arrive in any order
 s| The French telephone company chose the opposite kind of network, and his was closed. | chm-pouzin | France's own telecom monopoly also chose a connection-oriented network ... by 1978 CYCLADES was canceled
 s| The idea came back when the internet's own rules came into use in 1983. | chm-pouzin | When ARPA's TCP internet standard was finally deployed in 1983, it had added a datagram capability
 <| internet | It took over the idea of cutting messages into packets, and left all the checking to the computers at each end. | chm-pouzin | Pouzin toured the US to study the recently deployed ARPANET ... considered its design overly complex
 <| packet-switching | It takes over the idea of messages cut in small pieces, in which each piece finds its own way. | w:CYCLADES | One was Donald Davies' studies. He had done some simulation of datagram networks
 
-@soft-network-of-networks | Joining different networks | 1974 | May 1974 | California and Virginia | soft | A shared set of rules that lets separate networks, each built its own way, pass messages to each other.
+@soft-network-of-networks | Internet protocols (TCP/IP) | 1974 | May 1974 | California and Virginia | soft | A shared set of rules that lets separate networks, each built its own way, pass messages to each other.
+a| Joining different networks
 =| cerf-kahn-1974 | supports the sharing of resources that exist in different packet switching networks
+x| TCP/IP is a set of rules for how computers send each other messages over the internet. | w:Internet protocol suite | the communication protocols used in the internet and similar computer networks | w:Communication protocol | is a system of rules that allows two or more entities of a communications system to transmit information
+x| The rules say how a message is cut into packets, how it is addressed, and how it finds its way. | w:Internet protocol suite | specifying how data should be packetized, addressed, transmitted, routed, and received
+x| Where two networks meet stands a computer called a router, which is joined to both and passes the packets across. | w:Internet protocol suite | A computer called a router is provided with an interface to each network | w:Internet protocol suite | It forwards network packets back and forth between them
+x| Each network can stay as it is on the inside. | cerf-kahn-1974 | the interconnection must preserve intact the internal operation of each individual network
 d| cerf-kahn-1974 | IEEE Trans on Comms, Vol Com-22, No 5 May 1974
 d| cerf-kahn-1974 | Advanced Research Projects Agency, Department of Defense, Arlington, Va.
+t| thought
 s| Vinton Cerf and Robert Kahn put a machine called a gateway between two networks, to pass packets on. | cerf-kahn-1974 | VINTON G. CERF AND ROBERT E. KAHN | cerf-kahn-1974 | the function of a GATEWAY as an interface between networks
 s| The paper gave the network part of an address 8 bits, room for 256 networks. That proved too few once local networks appeared in the late 1970s. | cerf-kahn-1974 | The choice for network identification (8 bits) allows up to 256 distinct networks | isoc-brief | was clearly in need of reconsideration when LANs began to appear in the late 1970s
 s| On 1 January 1983 every host on the ARPANET had to change to the new rules at once. | isoc-brief | transition of the ARPANET host protocol from NCP to TCP/IP as of January 1, 1983 | isoc-brief | requiring all hosts to convert simultaneously
@@ -61,48 +85,72 @@ s| A gateway might have to split a packet into smaller ones, and the far end put
 ~| internet | The first network's rules could not reach a machine on any other network, and people wanted them to. | isoc-brief | NCP did not have the ability to address networks (and machines) further downstream than a destination IMP on the ARPANET
 <| soft-shared-radio | One of the nets it joined was a radio net, and radio links fade, so the ends had to put things right. | isoc-brief | a reliable end-end protocol ... caused by being in a tunnel or blocked by the local terrain
 
-@soft-public-data-network | Data networks from the phone company | 1976 | 1976 | Canada, France, Japan, Britain and the US | soft | One set of rules, called X.25, for sending data over networks run by telephone companies.
+@soft-public-data-network | X.25, rules for data networks | 1976 | 1976 | Canada, France, Japan, Britain and the US | soft | One set of rules, called X.25, for sending data over networks run by telephone companies.
+a| Data networks from the phone company
 =| w:X.25 | X.25 is an ITU-T standard protocol suite for packet-switched data communication in wide area networks
 =| w:X.25 | X.25 was popular with telecommunications companies for their public data networks
+x| X.25 is a set of rules for sending data between computers that are far apart. | w:X.25 | is an ITU-T standard protocol suite for packet-switched data communication in wide area networks (WAN)
+x| First the network makes a connection between the two, much as in a telephone call. | w:X.25 | which was based on a virtual circuit service | w:Virtual circuit | in which a connection is first established across the network between two endpoints
+x| The data is cut into packets, short pieces of a few hundred letters at most. | bochmann-1977 | consists of subdividing the data to be transmitted into a number of packets with a maximum length of several hundred characters
+x| Cash machines and credit card firms used it too. | w:X.25 | in financial transaction systems, such as automated teller machines, and by the credit card payment industry
 d| bochmann-1977 | has adopted Recommendation X.25 for this service in its plenary session of 1976
 d| w:X.25 | included engineers from Canada, France, Japan, the UK, and the USA
+t| thought
 s| Within a year such networks were working in America and Canada, and were planned in France, Japan and Britain. | bochmann-1977 | are being planned (eg France, Japan, and the UK) or are already working
 s| It keeps up what looks like one steady line between two computers. Rémi Després of France did much to shape it. | bochmann-1977 | the communications service of virtual circuits | w:X.25 | the work of Rémi Després, contributed significantly to the standard
 s| Later the internet itself was carried across these networks. | rfc877 | the transmission of IP datagrams over the X.25-based public data networks
 <| packet-switching | The phone companies took up the idea of sending data in packets, and this set of rules is made for that. | w:X.25 | began developing a standard for packet-switched data
 <| telephone | It sends data over the networks run by telephone companies, on the lines that computers already used. | bochmann-1977 | computers and terminals were connected through leased or switched telephone channels
 
-@soft-home-text-screen | News pages on the television | 1974 | 1974 to 1979 | Britain | soft | Pages of news and facts called up on the family television, some through the air and some by telephone.
+@soft-home-text-screen | Teletext and Prestel (text pages on TV) | 1974 | 1974 to 1979 | Britain | soft | Pages of news and facts called up on the family television, some through the air and some by telephone.
+a| News pages on the television
 =| bbc-ceefax | accessed at the touch of a button
 =| time-prestel | using the telephone network to supply homes with information from a computer databank
+x| Teletext is a way to show pages of text, such as news and weather, on a television set. | w:Teletext | is a standard for displaying text and rudimentary graphics on suitably equipped television sets | w:Teletext | typically including news, weather and TV schedules
+x| Each page has a number, and you choose one with the remote control. | w:Teletext | as a series of "pages", each given a number | w:Teletext | The user can display chosen pages using their remote control
+x| Teletext came with the television signal, and you could only read it. | w:Teletext | Teletext sends data in the broadcast signal | w:Teletext | the user could only receive, and not respond or send data of their own
+x| Prestel looked much the same but came over the telephone line, so you could also shop or book a trip. | time-prestel | While superficially similar, Prestel was an interactive system relying on the phone network | w:Prestel | home banking, online shopping, travel booking
 d| time-prestel | the service was launched in triumph in 1979, it had 100,000 pages of information available
 d| bbc-ceefax | When CEEFAX started in 1974, it was the first teletext facility in the world
+t| made
 s| The BBC hid its pages, called Ceefax, in a spare part of the picture signal. | bbc-ceefax | exploited the unused capacity of the 625 line television signal to send information
 s| The Post Office's Prestel went further, because you could ask it questions. | time-prestel | Prestel was an interactive system relying on the phone network
 s| Prestel cost too much for most homes. | carlson-prestel | prohibitively expensive for the consumer market
 <| tv | It uses the family television as its screen, because hardly anyone had a computer at home. | time-prestel | as hardly anyone had a home computer, Fedida thought to use the family television as the terminal
-<| telephone | Its pages come to homes over telephone lines, which could carry words though not moving pictures. | time-prestel | an inventive Post Office research engineer, Sam Fedida | time-prestel | beyond the capacity of the 1970s telephone network ... using the telephone network to supply homes with information
-<| computer | Its pages are kept in a far-off computer and reached through the phone lines. | time-prestel | connected through the phone lines to a distant computer databank
+<| telephone | Prestel sent its pages over the telephone line, which could carry words though not moving pictures, and which let people answer back. | time-prestel | using the telephone network to supply homes with information | time-prestel | beyond the capacity of the 1970s telephone network | time-prestel | Prestel was an interactive system relying on the phone network
+<| computer | The pages of Prestel were kept in a far-off computer, and a home reached them through its telephone line. | time-prestel | connected through the phone lines to a distant computer databank
 
 @soft-find-the-route | Every node knows the map | 1979 | May 1979 | Massachusetts, US | soft | Every switch in the network keeps the whole map and works out the best way by itself.
 =| khanna-1989 | Each node or PSN in a network has full knowledge of the topology of the network, i.e., it knows about all nodes and links
 d| khanna-1989 | the SPF algorithm installed in the ARPANET in May, 1979
 d| khanna-1989 | BBN Communications Corporation 150 CambridgePark Drive
+t| thought
 s| John McQuillan, Ira Richer and Eric Rosen worked it out. It was the first of its kind, and later ones grew from it. | khanna-1989 | J. M. McQuillan, I. Richer, and E. C. Rosen. The New Routing Algorithm for the ARPANET. | rfc2328 | It has formed the starting point for all other link-state protocols
 <| soft-shortest-path | It is a small change to the rule that finds the shortest way between two places on a map. | ien189 | the SPF algorithm of the ARPANET (which is basically just a modification of Dijkstra's shortest path algorithm)
 <| internet | What it finds a way for is the packets of the first packet network. | rfc2328 | The first link-state routing protocol was developed for use in the ARPANET packet switching network
 
-@soft-mail-relay | One rule for passing on mail | 1982 | August 1982 | California | soft | A short set of commands with which one computer hands a letter to the next until it arrives.
+@soft-mail-relay | SMTP, the rule for passing on e-mail | 1982 | August 1982 | California | soft | A short set of commands with which one computer hands a letter to the next until it arrives.
+a| One rule for passing on mail
 =| rfc821 | An important feature of SMTP is its capability to relay mail
+x| SMTP is the set of rules by which computers hand e-mail to one another. | w:Simple Mail Transfer Protocol | is an Internet standard communication protocol for electronic mail transmission | w:Simple Mail Transfer Protocol | use SMTP to send and receive mail messages
+x| It works like a short talk: one computer says who the letter is from and who it is for, and the other answers OK. | rfc821 | sends a MAIL command indicating the sender of the mail | rfc821 | sends a RCPT command identifying a recipient of the mail | rfc821 | it responds with an OK reply
+x| Then the letter itself is sent, and the second computer keeps it or is only a stop on the way. | rfc821 | the SMTP-sender sends the mail data | rfc821 | may be either the ultimate destination or an intermediate
+x| Before it, network mail used the rules that were made for sending files. | w:Simple Mail Transfer Protocol | "electronic mail" using FTP mail servers | w:Simple Mail Transfer Protocol | SMTP grew out of these standards | w:Simple Mail Transfer Protocol | The use of the File Transfer Protocol (FTP) for "network mail"
 d| rfc821 | University of Southern California 4676 Admiralty Way Marina del Rey, California 90291 (213) 822-1511 RFC 821 August 1982
+t| thought
 s| Jon Postel wrote it so that it does not care what kind of network lies underneath. | rfc821 | SIMPLE MAIL TRANSFER PROTOCOL Jonathan B. Postel | rfc821 | mail can be relayed between hosts on different transport systems
 <| email | What it hands on is e-mail, which people already sent each other across the network. | isoc-brief | It was also in 1972 that the initial "hot" application, electronic mail, was introduced
 <| soft-network-of-networks | It hands letters across the joints between different networks, so those networks had to be joined first. | rfc821 | when the source and destination hosts are not connected to the same transport service
 
-@soft-names-for-machines | Names instead of numbers | 1983 | November 1983 | California | soft | You type a name, and the network finds the number of the machine for you.
+@soft-names-for-machines | Domain Name System | 1983 | November 1983 | California | soft | You type a name, and the network finds the number of the machine for you.
+a| Names instead of numbers
 =| rfc882 | The need to have a mapping between host names (e.g., USC-ISIF) and ARPA Internet addresses
+x| The Domain Name System is the part of the internet that turns a name you can remember into the number of the right computer. | w:Domain Name System | it translates readily memorized domain names to the numerical IP addresses needed for locating and identifying computer services and devices
+x| Its list is not kept in one place: each group of names has computers of its own that know the numbers. | w:Domain Name System | designating authoritative name servers for each domain | w:Domain Name System | was designed to avoid a single large central database
+x| The early internet had one table for all the names, on one computer. | ihof-mockapetris | the early Internet (then ARPAnet)’s system of holding name to address translations in a single table on a single host
 d| rfc882 | Request for Comments: 882 ISI November 1983
 d| ihof-mockapetris | At USC's Information Sciences Institute, Mockapetris recognized the problems
+t| thought
 s| Before this, one office kept the list of every machine in one file, and all the others copied it. | rfc1034 | were maintained by the Network Information Center (NIC) in a single file (HOSTS.TXT)
 s| In Paul Mockapetris's plan, each group looks after its own part of the list. | ihof-mockapetris | by inventing the Domain Name System (DNS) in 1983 | rfc1034 | These master files are updated by local system administrators
 ~| local-network | Offices filled with small computers on local networks, and one central list of names could not keep up. | rfc1034 | being replaced with local networks of workstations. Local organizations were administering their own names and addresses
@@ -114,16 +162,23 @@ s| In Paul Mockapetris's plan, each group looks after its own part of the list. 
 =| perlman-1985 | computes a subset of the topology that connects all LANs yet is loop-free (a spanning tree)
 d| perlman-1985 | An Algorithm for Distributed Computation of a Spanning Tree in an Extended LAN Radia Perlman Digital Equipment Corporation 1925 Andover St., Tewksbury MA
 d| w:Spanning Tree Protocol | was invented in 1985 at the Digital Equipment Corporation by Radia Perlman
+t| thought
 s| Radia Perlman put a short poem about trees in the paper. | perlman-1985 | A tree whose crucial property Is loop-free
 s| Nobody has to set the boxes up. | perlman-1985 | The algorithm is self-configuring
 <| local-network | The boxes join many office networks into one, so there had to be such networks to join. | invent-perlman | limited to a few hundred nodes confined within a single building
 <| soft-spanning-tree | It works out the same kind of net as the cheapest net of wire: everything joined, and no loops. | spectrum-bridge | An MST is a mathematical structure that, in this case, describes how to efficiently connect LANs and bridges without loops
 
-@soft-slow-down | Slow down when the net is full | 1987 | Described 1987, printed 1988 | Berkeley, California | soft | Each sender starts gently, speeds up while all goes well, and backs off when packets go missing.
+@soft-slow-down | TCP congestion control (internet traffic) | 1987 | Described 1987, printed 1988 | Berkeley, California | soft | Each sender starts gently, speeds up while all goes well, and backs off when packets go missing.
+a| Slow down when the net is full
 =| jacobson-1988 | a slow-start algorithm to gradually increase the amount of data in-transit
 =| jacobson-1988 | it is probable that a packet loss is due to congestion in the network
+x| TCP congestion control is a set of rules that keeps computers from sending more than the internet can carry. | w:TCP congestion control | is the primary basis for congestion control in the Internet | w:Network congestion | is carrying or processing more load than its capacity
+x| Data travels in small packets, and for each one that arrives a short message goes back to the sender. | w:Packet switching | grouping data into short messages in fixed format | jacobson-1988 | the ack says a packet has left the system
+x| If a packet is lost, the road is probably full, so the sender cuts down sharply and then goes up slowly. | jacobson-1988 | it is probable that a packet loss is due to congestion in the network | w:TCP congestion control | combines linear growth of the congestion window with an exponential reduction when congestion occurs
+x| In a bad jam without such rules, each packet was sent several times. | rfc896 | Hosts are sending each packet several times | rfc896 | This is congestion collapse
 d| jacobson-1988 | When describing our algorithm at the Feb., 1987, Internet Engineering Task Force (IETF) meeting
 d| jacobson-1988 | Lawrence Berkeley Laboratory Michael J. Karels‡ University of California at Berkeley November, 1988
+t| thought
 s| In October 1986 the traffic between two sites 400 yards apart fell to a trickle, and Van Jacobson and Michael Karels went to find out why. | jacobson-1988 | dropped from 32 Kbps to 40 bps | jacobson-1988 | Michael J. Karels
 s| John Nagle had described the trouble in 1984. | rfc896 | This is congestion collapse. This condition is stable.
 s| Part of the cure was three lines of code. | jacobson-1988 | one new state variable and three lines of code in the sender
@@ -134,6 +189,7 @@ s| Part of the cure was three lines of code. | jacobson-1988 | one new state var
 @soft-border-routing | Routes between companies | 1989 | June 1989 | US | soft | Networks owned by different people tell each other which places they can reach, and through whom.
 =| rfc1105 | This network reachability information includes information on the autonomous systems (AS's) that traffic must transit to reach these networks
 d| rfc1105 | cisco Systems Y. Rekhter T.J. Watson Research Center, IBM Corp. June 1989
+t| thought
 s| Kirk Lougheed of Cisco and Yakov Rekhter of IBM sketched it over lunch, on napkins. | chm-napkin | Kirk Lougheed of Cisco and Yakov Rekhter of IBM | chm-napkin | in reference to the napkins they used to capture their thoughts
 s| It still holds the internet together. | chm-napkin | BGP is still integral to an Internet that has grown from 80 thousand hosts in 1989 to over one billion hosts today
 <| soft-network-of-networks | It sends its messages by the shared rules that let different networks pass messages to each other. | rfc1105 | BGP uses TCP port 179 for establishing its connections
@@ -143,6 +199,7 @@ s| It still holds the internet together. | chm-napkin | BGP is still integral to
 =| kehoe-zen | archie tracks the contents of over 800 anonymous FTP archive sites containing over a million files
 d| savetz-archie | In June of 1990, "Alan wrote some simple scripts to go out and fetch listings for him
 d| savetz-archie | School of Computer Science at McGill University in Montreal
+t| made
 s| Alan Emtage was in charge of finding useful free programs, and wrote it to spare himself the looking. Bill Heelan and Peter Deutsch helped to open it to others. | savetz-archie | so he wouldn't have to log on to each site by hand | w:Archie (search engine) | Emtage and Heelan wrote a script allowing people to log in and search | savetz-archie | Peter Deutsch is one of the people behind the scenes of the Archie program
 s| It is often called the first search engine of the internet. | ihof-emtage | the world's first Internet search engine
 s| It knew the names of files, not what was inside them. | w:Archie (search engine) | nor index the content inside the files
@@ -154,37 +211,53 @@ s| It knew the names of files, not what was inside them. | w:Archie (search engi
 =| rfc1436 | presents users with a hierarchy of items and directories much like a file system
 d| minnpost-gopher | in April 1991, still unable to persuade the U to take on Gopher, Lindner released it into the wild
 d| rfc1436 | first issued by the Microcomputer Center at the University of Minnesota in 1991
+t| made
 s| Mark McCahill's team made it, and for a while it grew much faster than the web. | minnpost-gopher | McCahill was then in his mid-30s and managing the Microcomputer Center | minnpost-gopher | The number of Gopher users expanded at orders of magnitude more than the World Wide Web
 s| In 1993 the university asked businesses to pay for it, and many users felt cheated. | minnpost-gopher | for-profit Gopher users would need to pay the U a licensing fee ... Many users felt betrayed
 ~| home-computer | Many people had only small, slow desktop computers, and this was made to work on them. | rfc1436 | the slow, smaller desktop computers (1 MB Macs and DOS machines)
 <| soft-folders | It copies the lists within lists that people already knew from the folders on their own computers. | rfc1436 | A hierarchical arrangement of information is familiar to many users
 <| soft-network-of-networks | Each question and answer travels over the common rules of the internet. | rfc1436 | via a TCP connection at a well- known port
 
-@soft-picture-browser | A browser for everyone | 1993 | 1993 | Illinois, US | soft | A program for reading the web that was easy to install and showed pictures among the words.
+@soft-picture-browser | Mosaic, a web browser | 1993 | 1993 | Illinois, US | soft | A program for reading the web that was easy to install and showed pictures among the words.
+a| A browser for everyone
 =| ncsa-mosaic | the first published browser that automatically displayed pictures along with text
+x| Mosaic was a web browser, a program that fetches pages from the web and shows them on your screen. | w:Mosaic (web browser) | is a discontinued web browser | w:Web browser | the browser retrieves its files from a web server and then displays the page on the user's screen
+x| Mosaic was the first published browser that put pictures on the page with the words, and not in a window of their own. | ncsa-mosaic | Mosaic was the first published browser that automatically displayed pictures along with text | w:Mosaic (web browser) | it was the first browser to display images inline with text instead of a separate window
+x| It took over good ideas from older browsers, such as buttons for back, forward and home. | ncsa-mosaic | drew on the innovations of earlier browsers | ncsa-mosaic | such as icon buttons (back, forward, home), bookmarks
 d| raggett-html | In April 1993, version 1 of the Mosaic browser was released
 d| raggett-html | University of Illinois at Champaign-Urbana, the home of NCSA
+t| made
 s| Others had made browsers before, such as Viola, but they were hard to set up. Eric Bina's skill made this one easy. | ncsa-mosaic | frequently with melodious names like Viola and Cello | ncsa-mosaic | earlier browsers were troublesome to get up and running | ncsa-mosaic | Bina's programming skill
 s| When Marc Andreessen proposed a way to put pictures in a page, the others were not keen. | raggett-html | the others were not altogether keen on the design of IMG
 s| By December 1993 more than 5,000 people a month were fetching it. | ncsa-mosaic | more than 5,000 copies of the browser were being downloaded a month
 <| web | It is a window onto the pages of the web, which were already there to be read. | ncsa-mosaic | Tim Berners-Lee, who first conceived of the World Wide Web while working at CERN, built a rudimentary one himself in 1990
 
-@soft-live-pages | Pages made on request | 1993 | November 1993 | Illinois, US | soft | The web server runs a small program for you, and the program writes the page on the spot.
+@soft-live-pages | CGI (web pages made on request) | 1993 | November 1993 | Illinois, US | soft | The web server runs a small program for you, and the program writes the page on the spot.
 =| rfc3875 | a simple interface for running external programs, software or gateways under an information server
 =| w:Common Gateway Interface | The CGI script passes its output, usually in the form of HTML, to the Web server
+x| CGI is a set of rules by which a web server, the computer that sends out web pages, can start another program. | w:Common Gateway Interface | is an interface specification that enables web servers to execute an external program to process HTTP or HTTPS user requests
+x| You fill in a form, the server hands it to the program, the program writes a page, and the server sends you that page. | w:Common Gateway Interface | passing the form data to it | w:Common Gateway Interface | passes its output, usually in the form of HTML, to the Web server, and the server relays it back to the browser
+x| The usual thing for a server was to send pages that already lay there as files. | w:Common Gateway Interface | Traditionally a Web server has a directory which is designated as a document collection, that is, a set of files that can be sent
 d| mccool-1993 | Rob McCool ... Wed, 17 Nov 1993
 d| rfc3875 | developed and documented at the U.S. National Centre for Supercomputing Applications
+t| thought
 s| It let a page answer a form that somebody had filled in. | w:Common Gateway Interface | An early use of CGI scripts was to process forms
 s| Rob McCool put it to the other server makers on a mailing list, and they took it up. | w:Common Gateway Interface | The other Web server developers adopted it
 <| web | It is made for web servers, which call the small program to write the page that is then sent back. | rfc3875 | The interface has been in use by the World-Wide Web (WWW) since 1993
 <| soft-command-shell | The server starts the small program just as if somebody had typed a command into a shell. | mccool-1993 | Command line: script /extra/path foo=bar bar=foo | w:Common Gateway Interface | wrote the specification for calling command line executables
 
-@soft-shared-address | One address for a whole house | 1994 | May 1994 | Denmark and Japan | soft | A box at the door swaps addresses, so that many computers can share a few public numbers, or just one.
+@soft-shared-address | Network address translation (address sharing) | 1994 | May 1994 | Denmark and Japan | soft | A box at the door swaps addresses, so that many computers can share a few public numbers, or just one.
+a| One address for a whole house
 =| rfc1631 | only a subset of the IP addresses inside a stub domain, need be translated into IP addresses that are globally unique
 =| rfc3022 | many network addresses ... are translated into a single network address
+x| Network address translation is a trick by which all the computers of a house or an office share one address on the internet. | w:Network address translation | One Internet-routable IP address of a NAT gateway can be used for an entire private network | rfc3022 | Many Small Office, Home Office (SOHO) users
+x| An address here is a number that a machine on the network has, and by it the machine can be found. | w:IP address | is a numerical label | w:IP address | network interface identification, and location addressing
+x| When a message goes out, a box puts its own address in place of the computer's. | w:Network address translation | translates the source address in each packet from a private address to the router's public address
+x| It remembers who asked, so the answer goes to the right computer. | w:Network address translation | to determine to which private address it should forward the reply
 d| rfc1631 | Request for Comments: 1631 Cray Communications Category: Informational P. Francis NTT May 1994
 d| rfc1631 | Smedeholm 12-14 DK-2730 Herlev Denmark
 d| rfc1631 | Musashino-shi Tokyo 180 Japan
+t| thought
 s| Kjeld Egevang in Denmark and Paul Francis in Japan wrote it down, as a stopgap while something better was built. | rfc1631 | Kjeld Borch Egevang Cray Communications | rfc1631 | This memo proposes another short-term solution, address reuse
 s| It could go in without changing any other machine. | rfc1631 | it can be installed without changes to routers or hosts
 s| A later version squeezed everything into one number, which suited homes and small offices. | rfc3022 | This model fits the requirements of most Small Office Home Office (SOHO) groups
@@ -196,6 +269,7 @@ s| A later version squeezed everything into one number, which suited homes and s
 d| kristol-cookies | The first publicly available version of the Netscape Navigator browser (September, 1994) supported state management
 d| w:HTTP cookie | computer programmer Lou Montulli had the idea of using them in web communications in June 1994
 d| netscape-js | MOUNTAIN VIEW, Calif. (December 4, 1995) -- Netscape Communications Corporation
+t| made
 s| Lou Montulli and John Giannandrea made it so that a shop could keep a basket for each visitor. | w:HTTP cookie | Together with John Giannandrea, Montulli wrote the initial Netscape cookie specification the same year | w:HTTP cookie | a solution to the problem of reliably implementing a virtual shopping cart
 s| The makers' own paper says there was no good reason for the name, but Unix programmers already called a thing passed back unchanged a magic cookie. | netscape-cookies | The state object is called a cookie, for no compelling reason | w:HTTP cookie | a packet of data a program receives and sends back unchanged, used by Unix programmers
 s| Within two years experts saw that outsiders' notes were a danger to privacy. | w:HTTP cookie | In February 1996, the working group identified third-party cookies as a considerable privacy threat
@@ -205,16 +279,23 @@ s| Within two years experts saw that outsiders' notes were a danger to privacy. 
 @soft-free-web-server | A free web server | 1995 | April 1995 | The internet | soft | A free program that hands out web pages, looked after by volunteers who met by email.
 =| apache-about | A small group of these webmasters, contacted via private e-mail, gathered together
 d| apache-about | made the first official public release (0.6.2) of the Apache server in April 1995
+t| made
 s| The most popular server had been left alone after its author, Rob McCool, went elsewhere. | apache-about | development of that httpd had stalled after Rob left NCSA in mid-1994
 s| The people who ran web sites pooled their repairs. | apache-about | for the purpose of coordinating their changes (in the form of "patches")
 s| Less than a year after the group formed, it was the most used server on the internet. | apache-about | Less than a year after the group was formed, the Apache server passed NCSA's httpd as the #1 server on the Internet
 <| web | What it hands out is web pages. | apache-about | many webmasters had developed their own extensions and bug fixes that were in need of a common distribution
 <| email | The volunteers found each other by email and did their work on a mailing list. | apache-about | A small group of these webmasters, contacted via private e-mail, gathered together | apache-about | Our primary method of communication is our mailing list
 
-@soft-page-script | Programs inside a page | 1995 | 1995 | California | soft | Small programs inside a web page that your own browser runs, so the page can answer you by itself.
+@soft-page-script | JavaScript | 1995 | 1995 | California | soft | Small programs inside a web page that your own browser runs, so the page can answer you by itself.
+a| Programs inside a page
 =| js-20-years | enabled snippets of code to be included in the definitions of Web pages
+x| JavaScript is a programming language, a way of writing down what a computer must do, and it is made for web pages. | w:JavaScript | is a programming language and core technology of the Web
+x| The program is written into the page itself, and your browser carries it out while it shows the page. | js-20-years | The code snippets were interpreted by a browser as it rendered the page
+x| So the page can change in front of you and answer what you do. | js-20-years | enabling the page to dynamically customize its presentation and respond to user interactions
+x| Before it, a web page stood still once it had loaded. | w:JavaScript | web pages could only be static, lacking the capability for dynamic behavior after the page was loaded in the browser
 d| js-20-years | JavaScript was initially designed and implemented in May 1995 at Netscape by Brendan Eich
 d| netscape-js | MOUNTAIN VIEW, Calif. (December 4, 1995)
+t| made
 s| Brendan Eich built the first working prototype in ten days, in May 1995. | js-20-years | ten contiguous days in May, 1995
 s| Its makers were told to make it look like Java, but it is a different language. | js-20-years | reiterated the requirement that Mocha "look like Java," | js-20-years | distinct and technically very different from the Java programming language
 s| It began as a helper for Java, and it outgrew the part. | js-20-years | How a sidekick scripting language for Java ... eventually becomes the world's most widely used programming language
@@ -224,11 +305,16 @@ s| Marc Andreessen wanted it so easy that anyone could write a few lines inside 
 <| soft-card-stacks | It took the idea of events, such as a click that starts a piece of program, from the older card stacks. | js-20-years | inspired Brendan Eich to use the concept of events in the original Netscape 2 DOM
 ~| soft-java | Java was too hard for beginners, so this language was made as a simple partner to it. | js-20-years | Java in spring 1995 was not a suitable language for beginners
 
-@soft-style-sheets | Looks kept apart from words | 1996 | 1994 to 1996 | Geneva and southern France | soft | A separate sheet says how a web page should look, apart from the words themselves.
+@soft-style-sheets | CSS, a style language for web pages | 1996 | 1994 to 1996 | Geneva and southern France | soft | A separate sheet says how a web page should look, apart from the words themselves.
+a| Looks kept apart from words
 =| css1 | allows authors and readers to attach style (e.g. fonts, colors and spacing) to HTML documents
+x| CSS is a computer language for saying how a web page should look: its colors, its letters and its spaces. | css1 | allows authors and readers to attach style (e.g. fonts, colors and spacing) to HTML documents
+x| The rules for the looks can stand in a file of their own, and many pages can share that one file. | w:CSS | multiple web pages to share formatting by specifying the relevant CSS in a separate .css file
+x| In 1993 the popular web browser let people change only a few colors and kinds of letters, and those who wrote the pages complained. | css-saga | In 1993, NCSA Mosaic, the browser that made the Web popular, came out | css-saga | it only allowed its users to change certain colors and fonts | css-saga | writers of Web pages complained that they didn't have enough influence over how their pages looked
 d| css1 | W3C Recommendation 17 Dec 1996
 d| css-saga | Håkon Wium Lie works at CERN - the cradle of the Web
 d| css-saga | Sophia-Antipolis in Southern France where W3C had set up its European site
+t| thought
 s| Writers who asked how to change the look of a page were told that they could not. | css-saga | "Sorry, you're screwed."
 s| Håkon Wium Lie, soon joined by Bert Bos, wanted the writer and the reader both to have a say. | css-saga | Among the people who responded to the first draft of CSS was Bert Bos. | lie-1994 | the user/browser specifies initial preferences and hands the remaining influence over to the style sheets
 ?| It was not the first of its kind. Pei Wei's browser Viola had style sheets of its own in 1992. | css-saga | In 1992, Pei Wei developed a browser called Viola, which had its own style sheet language.
@@ -240,16 +326,23 @@ s| Håkon Wium Lie, soon joined by Bert Bos, wanted the writer and the reader bo
 =| rfc1883 | IPv6 increases the IP address size from 32 bits to 128 bits, to support ... a much greater number of addressable nodes
 d| rfc1883 | Category: Standards Track December 1995
 d| rfc2460 | Obsoletes: 1883 R. Hinden Category: Standards Track Nokia December 1998
+t| thought
 s| In 1994 experts worked out that the old numbers would run out between 2005 and 2011. Steve Deering and Robert Hinden wrote the new design. | rfc1752 | the Internet would exhaust the IPv4 address space between 2005 and 2011 | rfc1883 | S. Deering, Xerox PARC Request for Comments: 1883 R. Hinden, Ipsilon Networks
 s| A project in Japan, begun in 1998, wrote free software for it. | wide-kame | The KAME Project, a joint industry and academia research initiative launched in April 1998 | wide-kame | for IPv6 protocol stacks for BSD UNIX has been released as open software
 s| The central store of old numbers ran dry in 2011. | jpnic-ipv6 | IANA's pool of IPv4 addresses became exhausted in 2011
 <| soft-network-of-networks | It is a new form of the numbers of the internet, made four times as long. | isoc-brief | Thus a 32 bit IP address was used
 ~| local-network | Office networks brought many more computers that each had to have a number, and the old plan had not reckoned with them. | isoc-brief | was clearly in need of reconsideration when LANs began to appear in the late 1970s
 
-@soft-web-feed | News that comes to you | 1999 | March 1999 | California | soft | A site keeps a short list of its newest pages in a fixed form, and other programs fetch it for you.
+@soft-web-feed | RSS, a news feed for websites | 1999 | March 1999 | California | soft | A site keeps a short list of its newest pages in a fixed form, and other programs fetch it for you.
+a| News that comes to you
 =| w:RSS | (called "feed", "web feed", or "channel") includes full or summarized text and metadata
+x| RSS is a fixed way for a website to write a list of what is new, so that a computer program can read it. | w:RSS | allows users and applications to access updates to websites in a standardized, computer-readable format
+x| For each new story the list gives the text or a summary, the date and the writer's name. | w:RSS | includes full or summarized text and metadata like publishing date and author's name
+x| A program called a news reader keeps looking at the lists of many websites and shows you what is new. | w:RSS | many different websites in a single news aggregator, which constantly monitors sites for new content
+x| Without it, you would have to visit each site yourself to see if anything had changed. | w:RSS | removing the need for the user to manually check them
 d| rss-history | March 15, 1999: RSS 0.90 (Netscape), published by Netscape and authored by Ramanathan Guha
 d| netscape-js | MOUNTAIN VIEW, Calif. (December 4, 1995) -- Netscape Communications Corporation
+t| thought
 s| Ramanathan Guha wrote it at Netscape, to fill the boxes on the company's own start page. | rss-history | published by Netscape and authored by Ramanathan Guha | rss-090 | a free Netcenter service that lets you create your own My Netscape channel
 s| Later it was made to carry sound files, and that helped podcasts begin. | w:RSS | permitted audio files to be carried in RSS feeds and helped spark podcasting
 ?| Others had tried the idea before, but their ways of doing it never became popular. | w:RSS | preceded by several attempts at web syndication that did not achieve widespread popularity
@@ -262,16 +355,23 @@ s| Later it was made to carry sound files, and that helped podcasts begin. | w:R
 =| nippon-imode | possible for users to check balances and make transfers on their phones
 d| nippon-imode | launched on February 22, 1999
 d| docomo-history | February 1999 Launches i-mode as world's first mobile Internet-services platform
+t| thought
 s| It had five million users within a year. | nippon-imode | reaching 5 million subscribers within a year of its launch
 s| Takeshi Natsuno chose a cut-down form of ordinary web pages, so anyone who could make a site could make one. | nippon-imode | What Natsuno did was employ | nippon-imode | easy for those with experience building PC-oriented websites to make i-Mode sites
 <| web | It takes the language of the web and leaves out what a small phone could not do. | compact-html | defines a subset of HTML for small information appliances
 <| mobile-phone | It runs on mobile phones, which have little memory and a screen of a few lines, so it is made small. | compact-html | hardware restrictions such as small memory, low power CPU | compact-html | small screen of 5-10 text lines and 10-20 characters wide
 <| packet-switching | The pages were carried over a packet network, so people paid for what they fetched and not for the minutes. | w:I-mode | the packet-switched network that delivers the data | wharton-imode | users pay for data packets sent over the network instead of airtime
 
-@soft-music-sharing | Music shared between homes | 1999 | June 1999 | Massachusetts, US | soft | You search everybody's music at once, and the song comes straight from another person's computer.
+@soft-music-sharing | Napster (music sharing) | 1999 | June 1999 | Massachusetts, US | soft | You search everybody's music at once, and the song comes straight from another person's computer.
+a| Music shared between homes
 =| time-napster | allows computer users to exchange files directly
+x| Napster was a computer program with which people copied music files from one another. | time-napster | a program that would allow computer users to swap music files with one another directly
+x| One central computer kept only the list of who had which song; the song itself went from one user to the other. | time-napster | Only Napster's index and directory reside on a central server; the files are actually transferred via various Windows protocols directly from user to user
+x| Before it, getting music from the internet was so much trouble that mostly college students and computer fans did it. | time-napster | Before Napster, downloading music was so cumbersome it was mostly relegated to college students with access to fast pipes and techno geeks
+x| Record companies took Napster to court, because the songs were copied without their permission. | w:Napster | along with several other recording companies, through the Recording Industry Association of America (RIAA), sued Napster | w:Napster | Due to lawsuits alleging copyright infringement
 d| w:Napster | It was launched in June 1999 by Shawn Fanning and Sean Parker
 d| time-napster | sitting in his dorm room at Northeastern University in Boston
+t| made
 s| Shawn Fanning began it after his roommate complained about dead links, and launched it with Sean Parker. | time-napster | listening to his roommate whine about dead MP3 links | w:Napster | It was launched in June 1999 by Shawn Fanning and Sean Parker
 s| It put so much traffic on college networks that dozens of campuses banned it. | nyt-napster | the resulting glut of digital traffic has overloaded university networks | nyt-napster | Dozens of campuses have banned students from using the service
 s| Only the index sat on Napster's own machine. | time-napster | Only Napster's index and directory reside on a central server
@@ -281,27 +381,39 @@ s| Time wrote that it passed 25 million users in less than a year. | time-napste
 <| compact-disc | The songs came off discs that people already owned. | time-napster | The technology made it possible to take songs from a CD
 <| internet | The song travels from one person's computer to another over the internet. | nyt-napster | using the fast Internet connection in his dorm room
 
-@soft-web-style | How the web scales | 2000 | 1994 to 2000 | California | soft | A few plain rules for building the web so that it can keep growing.
+@soft-web-style | REST, a set of rules for the web | 2000 | 1994 to 2000 | California | soft | A few plain rules for building the web so that it can keep growing.
+a| How the web scales
 =| fielding-abstract | describe how REST has been used to guide the design and development of the architecture for the modern Web
 =| fielding-abstract | REST emphasizes scalability of component interactions
+x| REST is a set of rules for how the computers of the web should work together. | w:REST | defines a set of constraints for how the architecture of a distributed, Internet-scale hypermedia system, such as the Web, should behave
+x| Your computer asks for a page, and the server, the computer that has it, sends the page back. | w:REST | a server will respond with the representation of a resource (most often an HTML document)
+x| Each request must be complete in itself, as if the two had never spoken before. | fielding-rest | each request contains all of the information necessary for a connector to understand the request, independent of any requests that may have preceded it
+x| An answer can be marked as good to keep, and then the same copy may be used again later. | fielding-rest | If a response is cacheable, then a client cache is given the right to reuse that response data for later, equivalent requests
 d| fielding-title | Computer Science by Roy Thomas Fielding 2000
 d| fielding-title | UNIVERSITY OF CALIFORNIA, IRVINE
 d| fielding-evaluation | The first edition of REST was developed between October 1994 and August 1995
+t| thought
 s| Each request must say everything the server needs, so the server need not remember you. | fielding-rest | communication must be stateless in nature
 s| It also lets copies of an answer be kept and used again. | fielding-rest | a client cache is given the right to reuse that response data
 s| Its author, Roy Fielding, names cookies as a thing that breaks the rules. | fielding-title | Computer Science by Roy Thomas Fielding 2000 | fielding-evaluation | Cookie interaction fails to match REST's model of application state
 <| web | It writes down the rules that explain why the web worked, after ten years of changes to it. | fielding-abstract | iteratively developed over the past ten years
 <| soft-pipes | It borrows from chains of small programs joined by pipes, where every part joins up in the same way. | fielding-rest | induces architectural properties similar to those of the uniform pipe-and-filter style | fielding-styles | The primary example of this style is found in the Unix operating system
 
-@soft-swarm-download | Everyone who downloads also uploads | 2001 | July 2001 | The internet | soft | A big file is cut into pieces, and the people fetching it pass the pieces to each other.
+@soft-swarm-download | BitTorrent, a way to share big files | 2001 | July 2001 | The internet | soft | A big file is cut into pieces, and the people fetching it pass the pieces to each other.
+a| Everyone who downloads also uploads
 =| cohen-2003 | they upload pieces of the file
 =| bep3 | when multiple downloads of the same file happen concurrently, the downloaders
+x| BitTorrent is a set of rules by which people's computers send big files to one another over the internet. | w:BitTorrent | is a communication protocol for peer-to-peer file sharing (P2P), which enables users to distribute data and electronic files over the Internet | w:BitTorrent | one of the most common protocols for transferring large files
+x| The file is cut into pieces, and each computer tells the others which pieces it has. | cohen-2003 | BitTorrent cuts files into pieces of fixed size | cohen-2003 | Each downloader reports to all of its peers what pieces it has
+x| While you are still fetching the file, your computer already sends pieces of it to the others. | bep3 | when multiple downloads of the same file happen concurrently, the downloaders upload to each other | cohen-2003 | they upload pieces of the file
+x| With an ordinary web page, one computer has to do all the sending. | cohen-2003 | When a file is made available using HTTP, all upload ... cost is placed on the hosting machine
 d| torrentfreak-20 | Bram Cohen wrote on a Yahoo! message board on July 2, 2001
+t| thought
 s| Bram Cohen told the world in a short notice, and only one person answered, to ask what it was. | torrentfreak-20 | Bram Cohen wrote on a Yahoo! message board on July 2, 2001 | torrentfreak-20 | that post only triggered one response, which was a question
 s| You get more if you give more. | cohen-2003 | deciding which peers to upload to via a variant of tit-for-tat
 s| Three years later it was a third of all traffic on the internet, by one count. | w:BitTorrent | BitTorrent accounted for a third of all Internet traffic in 2004
 ~| web | On the web whoever offers a file pays for sending every copy, and sharing pieces among the downloaders spares that cost. | cohen-2003 | When a file is made available using HTTP, all upload ... cost is placed on the hosting machine | bep3 | making it possible for the file source to support very large numbers of downloaders with only a modest increase in its load
-<| soft-slow-down | The new net rules make a new sender start slowly, so each computer waits ten seconds before it changes partners. | cohen-2003 | Ten seconds is a long enough period of time for TCP to ramp up new transfers to their full capacity
+<| soft-slow-down | On the internet a new sender starts slowly and then speeds up, so each computer gives a partner ten seconds to reach full speed before it picks another. | cohen-2003 | Ten seconds is a long enough period of time for TCP to ramp up new transfers to their full capacity
 
 @soft-no-centre-index | An index with no center | 2001 | August 2001 | Massachusetts and California | soft | Many computers each keep a small part of one big index, and any of them can find any entry.
 =| chord-2001 | Because this information is distributed, a node resolves the hash function by communicating with a few other nodes
@@ -309,6 +421,7 @@ s| Three years later it was a third of all traffic on the internet, by one count
 d| chord-2001 | SIGCOMM'01, August 27-31, 2001, San Diego, California
 d| chord-2001 | MIT Laboratory for Computer Science
 d| chord-2001 | University of California, Berkeley
+t| thought
 s| The aim was to have no single machine that could fail or be taken over. Others were building such indexes too, Pastry among them. | chord-2001 | it can help avoid single points of failure or control | chord-2001 | Pastry, the location algorithm used in PAST
 s| Download swarms later used an index of the same family to find each other. | bep5 | BitTorrent uses a "distributed sloppy hash table" (DHT) for storing peer contact information
 ~| soft-music-sharing | The music network had one index in one place, which was a weakness, so people wanted an index with no center. | chord-2001 | single points of failure or control that systems like Napster
@@ -320,28 +433,38 @@ s| Download swarms later used an index of the same family to find each other. | 
 d| rfc3490 | A. Costello UC Berkeley March 2003
 d| tan-apnic | In 1998, we began work on internationalizing the Domain Name System (DNS), especially for the Singapore context
 d| tan-apnic | By 1998, we had derived a working solution.
+t| thought
 s| Tan Tin Wee's group began the work in Singapore, a country with four official languages. | tan-apnic | By Tan Tin Wee on 16 Sep 2022 | tan-apnic | In 1998, we began work on internationalizing the Domain Name System (DNS) | tan-apnic | Singapore has four official languages: Malay, Chinese, Tamil, and English
 s| Behind the scenes each name is spelled with plain Latin letters, so the old machines need no change. | rfc3490 | allows the non-ASCII characters to be represented using only the ASCII characters already allowed
 <| soft-names-for-machines | It is the same book of names, changed so that names can use letters of other scripts and not only English ones. | rfc3490 | no standard method for domain names to use characters outside the ASCII repertoire
 <| soft-every-script | Every letter first had to get one agreed number, and the code of many scripts gives it. | rfc3490 | IDNs use characters drawn from a large repertoire (Unicode) | tan-apnic | The lack of standardization in encoding systems was a serious problem
 
-@soft-page-without-reload | Pages that change in place | 1999 | Browser part 1999, named Ajax 2005 | Washington State and California | soft | A page fetches new pieces in the background, so a map or a mailbox moves without going blank.
+@soft-page-without-reload | Ajax (web pages that change in place) | 1999 | Browser part 1999, named Ajax 2005 | Washington State and California | soft | A page fetches new pieces in the background, so a map or a mailbox moves without going blank.
 =| garrett-ajax | everything happens almost instantly, with no waiting for pages to reload
+x| Ajax is a way of making web pages that can get something new while you go on using the page. | w:Ajax (programming) | can send and retrieve data from a server to web applications asynchronously (in the background) without interfering with the display and behavior
+x| The page asks a server, a far computer that hands out data, and shows the answer without loading itself again. | w:Server (computing) | is a computer or software system that provides data, resources, or services to other computers | w:Ajax (programming) | retrieved information without refreshing the page
+x| Before that, most websites sent a whole new page for each thing you did, and you had to wait for it. | w:Ajax (programming) | most websites were based on complete HTML pages. Each user action required a complete new page to be loaded | garrett-ajax | at every step in a task, the user waits some more
 d| hopmann-xmlhttp | I had joined Microsoft in November 1996 and moved to Redmond
 d| garrett-ajax | by Jesse James Garrett February 18, 2005
 d| garrett-ajax | 363 Brannan St. | garrett-ajax | San Francisco, CA 94107
 d| exchange-owa | In 1998 we started on the incredible task of rewriting OWA for Exchange 2000
 d| w:XMLHttpRequest | The concept was then implemented within the Internet Explorer 5 browser (1999).
 d| hopmann-xmlhttp | we totally blew the opportunity to evangelize and get out in front of this approach back in 1999
+t| thought
 s| Alex Hopmann and Shawn Bracewell made the key part at Microsoft, for reading mail in a browser. | hopmann-xmlhttp | we got Shawn Bracewell, one of the devs on the OWA team to take it over | hopmann-xmlhttp | XMLHTTP actually began its life out of the Exchange 2000 team
 s| For years few people noticed it, until Google used it. | hopmann-xmlhttp | people noticed it when Google started using it
 s| Then the designer Jesse James Garrett gave the method a name, Ajax. | garrett-ajax | by Jesse James Garrett February 18, 2005 | garrett-ajax | a new approach to web applications that we at Adaptive Path have been calling Ajax
 <| soft-page-script | A small program in the page does the fetching in the background. | garrett-ajax | JavaScript binding everything together
 
-@soft-fast-browser-engine | A fast engine in the browser | 2008 | September 2008 | Aarhus, Denmark | soft | The browser turns a page's program into the chip's own language, so web pages can do heavy work.
+@soft-fast-browser-engine | V8, the JavaScript engine of Chrome | 2008 | September 2008 | Aarhus, Denmark | soft | The browser turns a page's program into the chip's own language, so web pages can do heavy work.
+a| A fast engine in the browser
 =| w:V8 (JavaScript engine) | V8 compiles ECMAScript to native machine code
+x| V8 is the part of the Chrome web browser that runs JavaScript, the language of the programs inside web pages. | w:V8 (JavaScript engine) | engine developed by Google for its Chrome browser | w:JavaScript | Web browsers have a dedicated JavaScript engine that executes the client code | w:JavaScript | use JavaScript for client side webpage behavior
+x| Just before such a program runs, V8 turns it into machine code, the language that the computer's chip reads directly. | w:V8 (JavaScript engine) | to native machine code using just-in-time compilation before executing it | w:Machine code | it is the language that the CPU interprets directly
+x| While the program runs, V8 watches how it runs and improves the code again. | w:V8 (JavaScript engine) | additionally optimized (and re-optimized) dynamically at runtime, based on heuristics of the code's execution profile
 d| v8-ten | V8 went open-source the same day Chrome was launched: on September 2nd, 2008
 d| v8-ten | Lars had recently moved back to Aarhus, Denmark, from Silicon Valley
+t| made
 s| Lars Bak and his team did the first work on his farm. | v8-ten | Lars and several of the project's original engineers began | v8-ten | working on the project in an outbuilding on his farm
 s| In ten years it became four times as fast on the same test. | v8-ten | Our score on this benchmark went up 4× over the last ten years
 <| soft-page-script | It is an engine for JavaScript, the language of the programs inside web pages. | v8-ten | Google hired Lars Bak in the autumn of 2006 to build a new JavaScript engine
@@ -353,6 +476,7 @@ s| In ten years it became four times as fast on the same test. | v8-ten | Our sc
 =| haas-wasm | with 7 benchmarks within 10 % of native and nearly all of them within 2× of native
 d| haas-wasm | PLDI '17 Michael Holman June 19-24, 2017
 d| w:WebAssembly | first released in March 2017
+t| thought
 s| The makers of the four big browsers designed it together. | haas-wasm | Engineers from the four major browser vendors have risen to the challenge and collaboratively designed
 s| Earlier tries fell short: one was tied to one kind of chip, and one was only as safe as the people who signed the code. | haas-wasm | it is inherently not portable | haas-wasm | thus did not achieve safety through technical construction, but through a trust model
 s| In 2019 it became the fourth official language of the web. | w3c-wasm | WebAssembly becomes the fourth language for the Web
@@ -360,11 +484,17 @@ s| In 2019 it became the fourth official language of the web. | w3c-wasm | WebAs
 ~| soft-fast-browser-engine | Fast engines made people try to run heavier programs in a page, which called for faster code. | haas-wasm | rapid performance improvements in modern VMs
 <| soft-llvm | It grew from a tool, built on shared compiler parts, that turned C programs into script for the browser. | w:Emscripten | Zakai began developing Emscripten as an LLVM-to-JavaScript compiler | haas-wasm | even C and C++ programs can be compiled to a stylized low-level subset of JavaScript
 
-@soft-hypertext | Text that jumps | 1965 | 1965 to 1967 | New York and Rhode Island | soft | Text with links in it, so that a reader can jump from one place to another.
+@soft-hypertext | Hypertext | 1965 | 1965 to 1967 | New York and Rhode Island | soft | Text with links in it, so that a reader can jump from one place to another.
+a| Text that jumps
 =| barnet-hes | optional paths within a body of text - from one place to another
+x| Hypertext is text on a screen with links in it, and a link takes the reader straight to another text. | w:Hypertext | with references (hyperlinks) to other text that the reader can immediately access | w:Hypertext | is text displayed on a computer display
+x| In an early system a star marked the place of a link, and it led to a place in the same text or in another one. | barnet-hes | from a point of departure in one area (signified by an asterisk) to an entrance point in another, or the same, area
+x| The man who made up the word meant writing with so many connections that it would not fit well on paper. | nelson-1965 | interconnected in such a complex way that it could not conveniently be presented or represented on paper | nelson-1965 | Let me introduce the word
+x| The World Wide Web is built on this idea. | w:Hypertext | Hypertext is one of the key underlying concepts of the World Wide Web
 d| nelson-1965 | Proceedings of the 20th National Conference, 84-100. Ed. Lewis Winner, 1965
 d| barnet-hes | had tried to design a system at Vassar College in 1965
 d| barnet-hes | The Hypertext Editing System (HES) console at Brown University
+t| thought
 s| Ted Nelson made up the word, and in 1967 he worked on a real system at Brown University. | w:Hypertext | to develop the Hypertext Editing System (text editing) in 1967 at Brown University
 s| It was later used to write papers for the flights to the Moon. | barnet-hes | used in NASA's Houston Manned Spacecraft Center for documentation on the Apollo space program
 W| 20 | Vannevar Bush had described a desk with trails between papers in 1945, but the machines cost too much and few people saw the need. | nelson-1965 | Two decades later, this machine is still unavailable | nelson-1965 | These have been high cost, little sense of need, and uncertainty about system design
@@ -374,10 +504,15 @@ W| 20 | Vannevar Bush had described a desk with trails between papers in 1945, b
 <| picture-tube | The words appear on the glowing screen of a picture tube, which lets a reader jump about in them. | nelson-1965 | displaying their contents on CRT consoles, which far outshine desktop projectors
 <| tape-recorder | The text was stored on magnetic tape, as a tape recorder keeps sound, so huge amounts of writing could be held. | nelson-1965 | storing them on magnetic recording media
 
-@soft-network-marked-text | Tags that say what a thing is | 1969 | 1969 to 1986 | US | soft | Marks inside a text that say "this is a heading" or "this is a list", and leave the looks for later.
+@soft-network-marked-text | Markup language (GML and SGML) | 1969 | 1969 to 1986 | US | soft | Marks inside a text that say "this is a heading" or "this is a list", and leave the looks for later.
+a| Tags that say what a thing is
 =| raggett-html | marking up text into structural units such as paragraphs, headings, list items
 =| sgml-history | uses descriptive tags (for example, 'heading', rather than 'format-17')
+x| A markup language is a set of marks, called tags, that people put into a text to tell a computer what each part of it is. | w:Markup language | specifies the structure and formatting of a document and potentially the relationships among its parts
+x| One tag says that a line is a heading, another that a paragraph begins. | raggett-html | marking up text into structural units such as paragraphs, headings, list items and so on
+x| Before, the marks in a text were orders about its looks, such as "format 17" where a tag now says "heading". | sgml-history | contained control codes or macros that caused the document to be formatted in a particular way | sgml-history | 'heading', rather than 'format-17'
 d| sgml-history | In 1969, Charles Goldfarb was leading an IBM research project on integrated law office information systems
+t| thought
 s| The idea of keeping the words apart from the looks was already in the air in 1967. | sgml-history | the separation of the information content of documents from their format
 s| Charles Goldfarb, Edward Mosher and Raymond Lorie made it at IBM, and it grew into an international standard in 1986. | sgml-history | Together with Edward Mosher and Raymond Lorie he invented the Generalized Markup Language (GML) | lie-thesis | SGML became an ISO standard in 1986
 s| The web's own page language was built from it, and even took some of its tags. | raggett-html | The use of pairs of tags such as <TITLE> and </TITLE> is taken directly from SGML

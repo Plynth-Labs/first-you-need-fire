@@ -1,0 +1,255 @@
+id: hot-stones
+name: Cooking with hot stones (stone boiling)
+one_line: Stones heated in a fire and put into water heat it, so food can be cooked in containers such as a hide, a stomach or a pit.
+sources:
+  little-2023:
+    name: Little, Needham, Langley and others, 2023
+    title: An experimental study of wet-cooking in organic vessels, Archaeological and Anthropological Sciences 15:142
+    url: https://eprints.whiterose.ac.uk/id/document/2931972
+    kind: paper
+  kadas-rocks:
+    name: Kada's Research and Craft (hobby experimenters), undated
+    title: 'Experiment #ROCKS: rock heating'
+    url: https://sites.google.com/site/kadasresearch/viking-age-scandinavia/experiments/rock-heating
+    kind: maker
+  mn-earthoven:
+    name: Cummings, Minnesota DNR, 2015
+    title: Ancient Cooking (earth ovens), Minnesota Conservation Volunteer
+    url: https://dnr.state.mn.us/mcvmagazine/issues/2015/nov-dec/earth-oven-cooking.html
+    kind: museum
+  wiki-stoneboiling:
+    name: Wikipedia, citing Brink and Dawe
+    title: Stone boiling
+    url: https://en.wikipedia.org/wiki/Stone_boiling
+    kind: encyclopedia
+  codidact-explode:
+    name: Outdoors Codidact answer, about 2011
+    title: How to avoid exploding rocks
+    url: https://outdoors.codidact.com/posts/42722
+    kind: maker
+made_of:
+- id: hot-stones.m1
+  text: "Stones about the size of a fist were often used. In a test at the University of York, England, the stones were basalt, a dark volcanic rock. Stones smaller than 10 cm in any direction were thrown away, since the heat they carry was not thought worth the work of heating them."
+  found: "River stones. At Head-Smashed-In, an old bison hunting site, two researchers think they were brought from a nearby river."
+  instead: "Granite or basalt cobbles were used in earth ovens. Layered rocks such as sandstone are more likely to split, says an answer on an outdoors forum, not a study."
+  src: wiki-stoneboiling
+  quote: Rocks used in stone boiling were often fist-sized.
+  more:
+  - src: wiki-stoneboiling
+    quote: once a stone became smaller than 10 cm in any dimension, it was discarded.
+  - src: wiki-stoneboiling
+    quote: The rocks in question are hypothesized by Brink and Mr. Dawe to have been imported from a nearby river
+  - src: mn-earthoven
+    quote: line it with cobbles such as granite or basalt
+  - src: codidact-explode
+    quote: layered rocks such as sandstone are much more likely to split
+  - src: little-2023
+    quote: While the experiments made use of basalt for safety reasons
+  - src: wiki-stoneboiling
+    quote: the heat that smaller stones were capable of transferring was not worth the resources required to reach such a temperature
+- id: hot-stones.m2
+  text: 'A container that can hold water and the hot stones: here a pig stomach holding about 1 liter. The stomach shrank by about half but was still usable again.'
+  found: not known
+  instead: "A pit lined with bison hide, as at Head-Smashed-In. Peoples of the Plains are reported to have used pits because wind cooled containers above ground before the rocks could heat the water well."
+  src: little-2023
+  quote: Pig stomach (V5) was selected for testing due to their ability to hold both water and heated stones.
+  more:
+  - src: wiki-stoneboiling
+    quote: the wind cooled above-ground containers before the rocks could efficiently heat the water
+  - src: wiki-stoneboiling
+    quote: bison hides were used to line pits that held the water
+- id: hot-stones.m3
+  text: Tongs, or forked sticks, to move stones from the fire to the water and back. Log tongs lifted the 2 and 6 pound stones in a hobby trial; the 9 pound stones were first lifted with the tongs and a long shovel.
+  found: not known
+  instead: "Forked sticks."
+  src: kadas-rocks
+  quote: The log-grabbers/tongs were a perfect tool for this task!
+  more:
+  - src: wiki-stoneboiling
+    quote: heating stones in or near a hearth or fire before the rocks were transferred to a nearby water-filled container by using forked sticks
+  - src: kadas-rocks
+    quote: The 9 lbs rocks we initially picked up with BOTH the grabbers and a long handled shovel.
+  - src: kadas-rocks
+    quote: Gersvinda was able to easily pick up the 2 and 6 lbs rocks
+heat:
+- id: hot-stones.h1
+  text: Stones were brought up slowly to about 250 to 500 C (put 30 cm from the fire at first, then moved closer), to avoid thermal shock and for safety.
+  low_c: 250
+  high_c: 500
+  fire: open fire, stones moved nearer over time
+  measured: false
+  estimate_by: Little and others, 2023 (the paper says 'c.' 250 to 500, approximate)
+  src: little-2023
+  quote: placing stones c. 30 cm away from the fire and moving them closer over time to allow for controlled heating to c. 250–500 °C
+- id: hot-stones.h2
+  text: "Stones that were just above 100 C did little. Turned over in a bigger fire they reached about 200 C, which was better. On the third round they were about 300 C at the surface, which changed the water temperature much more. These are rough figures from hobby testers, taken at the surface of the stones."
+  low_c: 100
+  high_c: 300
+  fire: open wood fire, flames up around the stones
+  measured: true
+  estimate_by: null
+  src: kadas-rocks
+  quote: The first time we heated them, when the rocks got above 100 C, we were DELIGHTED, and promptly tossed them into the pots of water. That didn't do much.
+  more:
+  - src: kadas-rocks
+    quote: This time the rock was about 200 C on all sides when we put it into the water, and this was a better result.
+  - src: kadas-rocks
+    quote: The third “round” of rocks the surface was closer to 300 C
+- id: hot-stones.h3
+  text: "Granite cobbles dug up from an earth oven had reddened, crumbling surfaces. One writer says that takes heat above 900 degrees, but not whether that is F or C."
+  low_c: null
+  high_c: null
+  no_number: true
+  fire: fire tended on the rocks in a pit (the writer's description of a common earth-oven method)
+  measured: false
+  estimate_by: Cummings, Minnesota DNR, from the look of old rocks; unit not stated
+  src: mn-earthoven
+  quote: To alter granite cobbles to this degree requires heat in excess of 900 degrees.
+- id: hot-stones.h4
+  text: "Water in the stomach bag went over 100 C and boiled in the stone test, but only when the stones were swapped fast. Boiling was reached only once in these tests. When the bag was heated over a fire instead, the water stayed below boiling."
+  low_c: 100
+  high_c: 100
+  fire: fire, stones rotated in and out of the bag
+  measured: true
+  estimate_by: null
+  src: little-2023
+  quote: exceeding the boiling point threshold of 100 °C prior to termination of the experiment
+  more:
+  - src: little-2023
+    quote: boiling of water using hot stones and direct heat was only achieved once
+  - src: little-2023
+    quote: rapid rotation of heated stones was required to prevent the water cooling in between
+time:
+- id: hot-stones.t1
+  text: "One liter of water in a pig stomach went over 100 C in a 40 minute run, with six stones in rotation: two were put in the water while four heated in the fire. Six were found sufficient. When in the run it boiled is not known."
+  low: 40
+  high: 40
+  unit: minutes
+  measured: true
+  estimate_by: null
+  src: little-2023
+  quote: 'A total of six stones were found to be sufficient: two were placed into the container while four heated in the fire.'
+  more:
+  - src: little-2023
+    quote: Pig stomach 0 1000 40 100
+- id: hot-stones.t2
+  text: In a hobby test with 6 and 9 pound stones, the heat passed to the water rose for about 12 minutes, then began to fall slightly. The testers recorded the water temperature until it began to fall, judged the stone cooled enough, and put it back in the fire.
+  low: 12
+  high: 12
+  unit: minutes
+  measured: true
+  estimate_by: null
+  src: kadas-rocks
+  quote: Here, the heat increases for about 12 minutes and then begins to fall slightly.
+  more:
+  - src: kadas-rocks
+    quote: The pattern is more clear if we look only at the 6 and 9 lb rocks.
+- id: hot-stones.t3
+  text: "In a demonstration earth oven, duck with squash was served after 90 minutes (1.5 hours, converted). Food in earth ovens was left a couple of hours or, in some cases, up to 48 hours."
+  low: 1.5
+  high: 1.5
+  unit: hours
+  measured: false
+  estimate_by: Cummings, Minnesota DNR (his own demonstration; the 'couple of hours to 48 hours' is his general description, not part of this number)
+  src: mn-earthoven
+  quote: The food was left to cook for a couple of hours or, in some cases, up to 48 hours.
+  more:
+  - src: mn-earthoven
+    quote: After 90 minutes of cooking, we served moist, tender duck with squash, corn, and wild rice
+failures:
+- id: hot-stones.f1
+  name: The river stone that bursts
+  see: A wet stone heated fast can break, with shards coming off, and may explode.
+  why: Water in the stone turns to steam and puts pressure on the rock. Layered rocks like sandstone are more likely to split because the bonds between layers are weaker. Very smooth stones may have been in a river bed and have water trapped deep inside.
+  cure: Use hard, dry stones that are not layered. When in doubt, build the fire on top of the stones for the first night, under cover, to drive out the water. Wear eye cover.
+  who: An answer on the Outdoors Codidact site, and Kada's hobby experiment, which warned that river rock is a bad idea
+  src: codidact-explode
+  quote: If the rock is wet and you heat it rapidly, any water will turn to steam and put pressure on the rock, forcing shards of it to break off rapidly.
+  more:
+  - src: codidact-explode
+    quote: If you choose hard, dry, un-layered rocks then you should be fine.
+  - src: kadas-rocks
+    quote: River rock is a BAD IDEA (shatter-tastic!)
+  - src: kadas-rocks
+    quote: Impact rated safety goggles
+- id: hot-stones.f2
+  name: Stones that are only warm
+  see: Stones put in the water change its temperature very little.
+  why: The first stones were only just above 100 C when they went into the water.
+  cure: Turn the stones over and build the fire higher so flames come up around them. Hotter stones did better.
+  who: Kada's research and craft, hobby experiment on a cold, breezy day at about 6 C
+  src: kadas-rocks
+  quote: So, the next time, we tried turning the rocks OVER while they heated, and building the fire up much higher, so the flames were coming up around the rocks.
+  more:
+  - src: kadas-rocks
+    quote: when the rocks got above 100 C
+- id: hot-stones.f3
+  name: Water that cools between stones
+  see: Without fast swapping of stones, the water cooled again between stones.
+  why: "The stones were not swapped fast enough."
+  cure: 'Keep several stones going: two in the water and four in the fire. The rotation had to be fast to reach boiling.'
+  who: Little and others, University of York, 2023
+  src: little-2023
+  quote: To achieve this temperature, rapid rotation of heated stones was required to prevent the water cooling in between.
+- id: hot-stones.f4
+  name: Ash and grit in the water
+  see: The water gets ash, dirt and other particles in it.
+  why: The stones came straight from the fire, and repeated use of them from the fire contaminated the water.
+  cure: "Wash or clean the stones after they leave the fire and before they go in the container. The testers say this could have fixed it, but they do not report doing it."
+  who: Little and others, University of York, 2023
+  src: little-2023
+  quote: Stone boiling has the potential to introduce foreign objects including ash, soil, grit and other particulate matter into the food. This can be avoided by cleaning the stones after they have left the fire
+- id: hot-stones.f5
+  name: Stones that wear out with use
+  see: "Stones break from being heated again and again. Once a stone was smaller than 10 cm in any direction, it was discarded. In one trial the stones survived many rounds with little cracking."
+  why: "Repeated heating, which could take the rocks above 500 C, breaks them."
+  cure: not known
+  who: Wikipedia (the 10 cm rule is cited there to Brink and Dawe, Head-Smashed-In Buffalo Jump); Little and others, 2023, for the trial
+  src: wiki-stoneboiling
+  quote: The reason stones would break is because of their repeated reheating, a process that could heat the rocks upwards of 500 °C.
+  more:
+  - src: wiki-stoneboiling
+    quote: once a stone became smaller than 10 cm in any dimension, it was discarded.
+  - src: little-2023
+    quote: The stones themselves survived multiple rounds of heating and quenching with minimal cracking in the process.
+- id: hot-stones.f6
+  name: Too slow for long jobs
+  see: "Making maple syrup took 5 to 6 hours, an impractical amount of time to keep moving the stones."
+  why: "Heating with stones can be rapid but costs labor, so it loses its edge when cooking takes many hours."
+  cure: not known
+  who: Holman and Egan maple syrup work, quoted by Little and others
+  src: little-2023
+  quote: The time taken to make the syrup was measured at between 5 and 6 h [...] impractical amount of time to constantly rotate and manoeuvre the stones.
+noticed:
+  text: not known
+  guess: true
+  who: not known
+  src: null
+disagree:
+- text: "Whether the stones explode: a hobby test saw almost none do so (only flakes came off the largest, the first time). Old accounts and guides say stones can burst. The hobby testers say the rumors may be exaggerated, or their carefully chosen rocks may be less prone, or they were lucky."
+  values:
+  - hot-stones.f1
+not_known:
+- 'Percent of stones that break for quartzite, limestone, sandstone and granite: no open source with numbers was found.'
+- 'How many stones and minutes it takes to boil one liter in a fresh (not stomach) pot: only the one 40 minute stomach run was found.'
+- Whether the 900 degrees in the Minnesota piece is F or C is not stated.
+warning: Wet stones can burst and break off sharp pieces; keep away and cover the eyes.
+game:
+- key: stone_start_temp_c
+  value: 250
+  unit: C
+  from: hot-stones.h1
+  rule: In one trial, stones brought up slowly to about 250 to 500 C boiled a liter in a stomach bag; in a hobby test, stones just above 100 C did little.
+  made_up: false
+- key: stones_to_boil_one_liter
+  value: 6
+  unit: stones (2 in water, 4 in fire)
+  from: hot-stones.t1
+  rule: In one trial, 6 stones in rotation boiled 1 liter in a stomach bag in a 40 minute run.
+  made_up: false
+- key: stone_gives_heat_minutes
+  value: 12
+  unit: minutes
+  from: hot-stones.t2
+  rule: In one hobby test, the heat passed to the water by a 6 or 9 pound stone rose for about 12 minutes, then began to fall slightly.
+  made_up: false

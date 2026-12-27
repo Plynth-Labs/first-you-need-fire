@@ -1,0 +1,275 @@
+id: fire
+name: Fire (making it again at will)
+one_line: "Fire that you can start yourself, by spinning a stick in a board or by striking pyrite, an iron mineral, with flint, so the flame never depends on a lucky lightning strike."
+sources:
+  exarc-fire:
+    name: Clarke, Hommel, Utley and Scott, 2024
+    title: Does the Addition of Manganese Dioxide Aid in The Production of An Ember when Using Strike-A-Light Technology With Horse Hoof Fungus? EXARC Journal 2024/4
+    url: https://exarc.net/ark:/88735/10771
+    kind: experiment
+  primitiveways:
+    name: Storm (stoneageskills), PrimitiveWays
+    title: 'A Friction Fire Inquiry: Hand Drill'
+    url: https://www.primitiveways.com/hand_drill.html
+    kind: maker
+  baugh1:
+    name: Baugh, PrimitiveWays page (the 2007 follow-up says the original ran in 1993)
+    title: The Miracle of Fire-by-Friction
+    url: https://primitiveways.com/fire_Baugh.html
+    kind: maker
+  baugh2:
+    name: Baugh, 2007
+    title: The Miracle of Fire-by-Friction, Revisited
+    url: https://www.primitiveways.com/fire_Baugh2.html
+    kind: maker
+  backpacker:
+    name: Alvarez, Backpacker, 2015 (updated 2024)
+    title: Starting a Fire With a Bow Drill Is Way Harder Than it Looks
+    url: https://www.backpacker.com/survival/survival-skills/starting-fire/starting-a-fire-without-a-match-harder-than-it-looks/?scope=anon
+    kind: maker
+  sciam-fire:
+    name: Scientific American, 2025
+    title: Ancient humans were making fire 350,000 years earlier than scientists thought
+    url: https://www.scientificamerican.com/article/ancient-humans-were-making-fire-350-000-years-earlier-than-scientists/
+    kind: encyclopedia
+  colorado:
+    name: CU Museum of Natural History
+    title: Fire Starting
+    url: https://www.colorado.edu/cumuseum/programs/schools-and-groups/colorado-archaeology-classroom/fire-starting
+    kind: museum
+made_of:
+- id: fire.m1
+  text: "A spindle (the spinning stick) and a hearth board (the flat board it spins in). In one maker's tests, softer, lighter woods made better spindles, though he does not call it a strict test. The 15 best spindle woods had an average density of 0.42, so they weigh less than half as much as water."
+  found: Yarrow, horseweed, box elder, elderberry, redwood, cattail and big-leaf maple were among the easiest woods in the California tests.
+  instead: "In one small test, spindles of wood that was already dead did better than wood cut green. Sprouts from the base of a tree showed no advantage."
+  src: primitiveways
+  quote: The limited data doesn't support the advantage of nascent growth but does show the value of collecting dead wood for use as spindles.
+  more:
+  - src: primitiveways
+    quote: yarrow, horseweed, box elder, CA buckeye, mule fat, blue elderberry, coast redwood, cattail, big-leaf maple
+  - src: primitiveways
+    quote: It is interesting to observe that the aforementioned fifteen best spindle woods have an average density of 0.42.
+- id: fire.m2
+  text: "For the spark method: a lump of iron pyrite (iron sulfide) and a flint edge. Hit the flint against a groove in the pyrite. A pyrite lump with a radial (star-like) inside gave sparks much more often."
+  found: not known
+  instead: not known
+  src: exarc-fire
+  quote: The nodule with a radial structure performed much better with much more frequent sparks which also visually looked brighter in colour, indicating a higher
+    temperature.
+- id: fire.m3
+  text: Tinder (very dry stuff that takes a spark). Horse hoof fungus (Fomes fomentarius), scraped into a fluffy mass, is arguably the best at catching a spark. It
+    does not flame. It glows as an ember, and you put the ember in a bigger nest of tinder to get a flame.
+  found: It commonly occurs on standing hardwood trees.
+  instead: not known
+  src: exarc-fire
+  quote: In this case, slow burning tinders, such as horse hoof fungus (Fomes fomentarius), are prepared into a fluffy mass. When this catches a spark, it does not
+    result in a flame but rather a smouldering ember.
+  more:
+  - src: exarc-fire
+    quote: It commonly occurs on hardwood standing trees
+heat:
+- id: fire.h1
+  text: "Char, the burned dust from a bow drill, lit on a soldering iron at 800 degrees F (about 427 C, converted) but gave only a little smoke below that. Much finer char lit at 700 F (about 371 C), so the finer the dust, the lower the heat it needs."
+  low_c: 427
+  high_c: 427
+  fire: friction (bow drill)
+  measured: true
+  estimate_by: null
+  src: baugh1
+  quote: Below 800 degrees the wood dust would give off a little smoke but that's all. Above 800 it would smoke and then start to glow.
+  more:
+  - src: baugh1
+    quote: This very fine willow char would ignite almost instantaneously at 700 degrees.
+- id: fire.h2
+  text: "In later tests with a better controlled soldering iron, a small pile of dust lit at a lower heat. It took from 575 F (302 C, converted) for finely powdered charcoal to 700 F (371 C) for coarse charred dust."
+  low_c: 302
+  high_c: 371
+  fire: not a fire; dust on a heated soldering iron
+  measured: true
+  estimate_by: null
+  src: baugh2
+  quote: 'Mule fat twirled on Mule fat, coarse charred powder: 700 degrees F'
+  more:
+  - src: baugh2
+    quote: 'Finely powdered Mule fat charcoal: 575 degrees F'
+- id: fire.h3
+  text: The finer the dust, the lower the temperature at which it takes off by itself. Very fine willow char lit almost at once at 700 F (371 C, converted).
+  low_c: 371
+  high_c: 371
+  fire: friction (finely ground char)
+  measured: true
+  estimate_by: null
+  src: baugh1
+  quote: 'Conclusion: the more finely the char is divided the lower the ignition temperature.'
+- id: fire.h4
+  text: "Sparks from pyrite and flint are generally not hot enough to light birch bark. So a slow-burning tinder such as the fungus is used, which glows as an ember and gives no flame."
+  low_c: null
+  high_c: null
+  no_number: true
+  fire: pyrite and flint sparks (no number is given for the spark heat)
+  measured: false
+  estimate_by: Clarke and others, 2024 (no temperature given)
+  src: exarc-fire
+  quote: Indeed, the primitive iron sulphide method does not produce sparks generally hot enough to ignite birch bark.
+time:
+- id: fire.t1
+  text: "With pyrite and flint on hoof fungus, an ember took on average 19 seconds with the pyrite lump that is star-like inside, and 48 seconds with a second lump that is not. In some of these runs a black mineral powder was mixed into the tinder. With plain fungus and the star-like lump the average was 15 seconds. The testers had practiced, and the clock stopped whenever they checked for an ember."
+  low: 19
+  high: 48
+  unit: seconds
+  measured: true
+  estimate_by: null
+  src: exarc-fire
+  quote: The mean average of all pyrite was 48 seconds, SD. 38, and all radial pyrite 19 seconds, SD 11.9
+  more:
+  - src: exarc-fire
+    quote: rising from 15 seconds (sd. 10) when no MnO2 was present
+- id: fire.t2
+  text: "With a hand drill, one maker rated his effort by time: 1 was a minute or less, 2 about two minutes, 3 (average) three to four minutes, and 4 over about four minutes, with a second hole burned through."
+  low: 1
+  high: 4
+  unit: minutes
+  measured: false
+  estimate_by: Storm (stoneageskills), his own subjective effort rating
+  src: primitiveways
+  quote: a 2 corresponding roughly to a two minute endeavor, while a score of 3 defined what felt like an average effort (three to four minutes)
+  more:
+  - src: primitiveways
+    quote: A 4 was given to a successful attempt that took longer than around four minutes and required multiple sockets (having burned through the first one).
+- id: fire.t3
+  text: A beginner with a bow drill, using wood from the forest floor, worked at least four hours (two stretches, each called another two hours) and got no ember,
+    only a pinch of warm sawdust and one wisp of smoke.
+  low: 4
+  high: 4
+  unit: hours
+  measured: false
+  estimate_by: Alvarez, the writer, from memory; the total is not stated
+  src: backpacker
+  quote: After carving a new notch and applying another two hours of labor, I'd produced a pinch of tan sawdust
+  more:
+  - src: backpacker
+    quote: Over the course of another two hours, I received a lone, faint sign of encouragement
+strength:
+- id: fire.s1
+  text: "The push down on a hand drill that gave an ember was measured a few times on a doctor's scale. It was about 7.8 pounds with the regular method, and 4.4 pounds with the floating method, in which the hands move in flowing U shapes. The spindle was mule fat (a shrub) and the board sotol (a desert plant)."
+  low: 4.4
+  high: 7.8
+  unit: pounds of push
+  measured: true
+  estimate_by: null
+  src: primitiveways
+  quote: Using the regular technique—7.8lbs. Using solely the floating method—4.4 lbs.
+failures:
+- id: fire.f1
+  name: The beginner's bow drill that never makes an ember
+  see: The spindle pops out of the string loop, then the string slides around it. The spindle jumps in its notch, then blows the notch open and wrecks the edge of
+    the board. After hours there is only a pinch of tan, warm sawdust, not fine black powder.
+  why: "Written lessons cannot show the feel of when to speed up, slow down, back off or add pressure, says the beginner, a magazine writer. His board was also old spruce that seemed to crumble easily."
+  cure: "not known. A museum guide says to adjust the pressure if it will not smoke, and that the dust should be dark brown or black."
+  who: Ted Alvarez, Backpacker, Washington State woods, first try without a premade kit
+  src: backpacker
+  quote: Immediately, the spindle popped out of the loop in the bowstring and clattered away.
+  more:
+  - src: backpacker
+    quote: I'd produced a pinch of tan sawdust—not the fine, black powder that precedes a life-giving ember.
+  - src: colorado
+    quote: If it will not smoke, adjust the pressure applied to the spindle. The dust created by the friction should be dark brown or black.
+- id: fire.f2
+  name: The wrong wood makes gritty dust
+  see: "The char that falls in the notch is coarse and gritty, and no ember comes. Willow sapwood never worked for one maker, even after countless hours."
+  why: "The char has to be fine and get hot enough to take off. One maker strongly believes that some softwoods, such as willow and aspen, fall apart before they reach that heat."
+  cure: Rub the dust between thumb and finger. If it is gritty, reject that piece of wood. If it feels like face powder, you have a good chance.
+  who: Dick Baugh, The Miracle of Fire-by-Friction, first printed in the Bulletin of Primitive Technology, 1993
+  src: baugh1
+  quote: If it is coarse and gritty then reject that particular piece of wood. If it is very fine, like face powder, then you have a good chance of twirling up a
+    fire.
+  more:
+  - src: baugh1
+    quote: I strongly believe that some softwoods such as willow and aspen don't work because they fall apart before they reach the critical temperature.
+- id: fire.f3
+  name: Damp wood or resin cools the dust
+  see: "The dust does not get hot enough to turn into an ember."
+  why: "Water or resin in the wood cools the char as it evaporates, says one maker, so the char cannot reach the heat where it takes off."
+  cure: "Use dry wood. Rubbing wood on wood needs completely dry wood and is very sensitive to cold and damp. Striking sparks from pyrite is more reliable in cold, damp weather, if the tinder is dry."
+  who: Baugh (PrimitiveWays page) and Clarke and others (2024), who cite Lombard and Gardenfors (2023)
+  src: baugh1
+  quote: Volatile substances such as water or resin in the wood. Evaporative cooling will prevent the char from reaching the critical temperature.
+  more:
+  - src: exarc-fire
+    quote: The wood-on-wood method requires specific, completely dry, woods to be used and is extremely sensitive to environmental conditions, such as low temperature
+      and moisture
+  - src: exarc-fire
+    quote: requiring only dry tinder and being more reliable in colder damper conditions
+- id: fire.f4
+  name: The hand drill with no notch
+  see: Without a notch, an ember formed only 28 percent of the time.
+  why: not known
+  cure: Cut a notch in the socket.
+  who: Storm (stoneageskills), hand-drill tests, California
+  src: primitiveways
+  quote: Table 4 illustrates that I was able to produce an ember only 28% of the time, which re-enforces the value of the notch
+- id: fire.f5
+  name: The poor pyrite lump
+  see: "The sparks were much less effective. It took on average 48 seconds to get an ember, against 19 seconds with a lump that is star-like (radial) inside."
+  why: "The lump had no star-like structure inside, and it held a little marcasite, a related mineral. The testers think the structure matters more than the marcasite but say more work is needed."
+  cure: not known
+  who: Clarke, Hommel, Utley and Scott, University of Liverpool, 2024
+  src: exarc-fire
+  quote: This second pyrite nodule was much less effective at producing sparks than the first
+  more:
+  - src: exarc-fire
+    quote: The mean average of all pyrite was 48 seconds, SD. 38, and all radial pyrite 19 seconds, SD 11.9
+- id: fire.f6
+  name: Sparks that land on the wrong stuff
+  see: "With the better pyrite lump it took 112 strikes on average instead of 71."
+  why: "The team had mixed manganese dioxide (a black mineral powder) into the tinder half and half. Sparks often landed on the black patches and failed to light. Too much powder or poor mixing may have played a part. But the testers think it more likely that a spark is not hot for long enough to make the powder work."
+  cure: "Plain fungus did better with the same lump. An earlier study said the powder helped. It used less powder: 1 part to 3 of tinder, against 1 to 1 here. That may explain the difference."
+  who: Clarke and others, University of Liverpool, 2024
+  src: exarc-fire
+  quote: Sparks would often fall onto 'black' areas and fail to ignite, indicating that high concentrations of manganese dioxide or poor mixing of the tinder and
+    MnO2 were having an effect.
+  more:
+  - src: exarc-fire
+    quote: The mean average number of strikes without MnO2 was 71 (sd. 41.7), increasing to 112 (sd. 58) when MnO2 was added.
+  - src: exarc-fire
+    quote: Sorensen (2020) used a 1:3 ratio of MnO2 to tinder, while in this research we used a 1:1 ratio of tinder and MnO2.
+noticed:
+  text: "Nobody can say. One archaeologist, Dennis Sandgathe, thinks fire-making was found and then forgotten, probably more often forgotten, many times in many places. How the first spark or ember was noticed is not known."
+  guess: true
+  who: Dennis Sandgathe (Simon Fraser University), quoted by Scientific American, 2025
+  src: sciam-fire
+  quote: such technology would have been discovered and forgotten—probably more often the latter—many times in many places over hundreds of millennia
+disagree:
+- text: "How hot the dust must get: one maker said about 800 F (427 C) in 1993. In 2007 he measured again with a better controlled soldering iron and got 575 to 700 F (302 to 371 C). He says his first numbers were crude."
+  values:
+  - fire.h1
+  - fire.h2
+- text: "Whether a black mineral powder (manganese dioxide) in the tinder helps: in a 2024 test it made an ember harder to get. A 2020 study found that it helped. The mix ratio may explain it."
+  values:
+  - fire.f6
+not_known:
+- The temperature of the spark from pyrite and flint was not given in the sources I could open.
+- No measured temperature of a bow-drill ember with a thermocouple was found. Baugh says a thermocouple reads too low on wood dust.
+- How often a skilled maker fails with a bow drill in damp weather was not found as a number.
+- The Springer paper by Sorensen (2024) and the Heyes 2016 paper refused or were not readable, so the claim that manganese dioxide lowers wood ignition by about 100
+  C is only quoted second-hand.
+warning: null
+game:
+- key: dust_glows_between_c
+  value: 302 to 371
+  unit: C
+  from: fire.h2
+  rule: In one maker's soldering-iron tests, wood dust took off at 302 C (finely powdered charcoal) to 371 C (coarse charred dust).
+  made_up: false
+- key: spark_ember_seconds_good_stone
+  value: 19
+  unit: seconds
+  from: fire.t1
+  rule: In one lab test, a radial pyrite lump and fungus gave an ember in about 19 s on average; a second, non-radial lump took about 48 s.
+  made_up: false
+- key: ember_chance_without_notch
+  value: 28
+  unit: percent
+  from: fire.f4
+  rule: In one maker's test with no notch, only 28 percent of tries made an ember.
+  made_up: false

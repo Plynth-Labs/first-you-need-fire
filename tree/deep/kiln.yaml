@@ -1,0 +1,287 @@
+id: kiln
+name: Kiln
+one_line: A kiln is a closed oven that keeps the fire away from the pots and holds the heat in, so more pots come out good and the heat can climb higher.
+sources:
+  tomei2023:
+    name: Tomei and Jimenez Rivero, 2023
+    title: Experimenting with the Ancient Greek Pottery Production Process from Clay Selection to Firing in a (Re)constructed Updraft Kiln, EXARC Journal 2023/3
+    url: https://exarc.net/ark:/88735/10700
+    kind: experiment
+  rogier2018:
+    name: Rogier, 2018
+    title: Scientific Profit through Daily Routine, EXARC Journal 2018/3 (Campus Galli early medieval kiln, five firings in 2016 and 2017)
+    url: https://exarc.net/ark:/88735/10366
+    kind: experiment
+  tencariu2018:
+    name: Tencariu and others, 2018
+    title: Experimental (re)construction and use of a Late Cucuteni-Trypillia kiln, Arheologia Moldovei 41 (abstract)
+    url: https://journals.ub.uni-heidelberg.de/index.php/amold/article/view/92382
+    kind: paper
+made_of:
+- id: kiln.m1
+  text: "Bricks and clay. One team stacked six rows of bricks up to 0.55 m high for the firing chamber, with clay as cement. Natural clay filled the gaps and kept the heat in. The dome was a temporary one of handmade raw bricks stuck together with clay."
+  found: Not known
+  instead: Not known
+  src: tomei2023
+  quote: we placed six rows of bricks up to 0.55 m high and clay cement and filled the gaps with natural clay to ensure thermal insulation
+  more:
+  - src: tomei2023
+    quote: the handmade raw bricks cemented with natural clay
+- id: kiln.m2
+  text: "A floor with holes in it, made of clay mixed with 30 percent coarse quartz sand, so it can stand heat and flame. It was made in six pieces, so that they dry more quickly and a crack stays in the piece where it starts."
+  found: Local clay, sieved, and building sand rich in quartz
+  instead: Not known
+  src: tomei2023
+  quote: Our perforated floor was made with finely sieved local clay mixed with 30% of coarse building sand rich in quartz to produce a refractory clay body that
+    could withstand thermal expansions and contractions due to heat and flame contact.
+  more:
+  - src: tomei2023
+    quote: we decided to build it by making six portions
+  - src: tomei2023
+    quote: the portions would dry out more quickly
+  - src: tomei2023
+    quote: fractures during firing would only be limited to the sections affected and not to the whole platform
+- id: kiln.m3
+  text: "Fuel. One team used branch cuttings and planks. A workshop called Campus Galli used waste from carpenters, shingle making and land clearing, put into the firing tunnel. It took less soft fuel and more compact wood than in firings without a kiln."
+  found: "Branches and sticks can be gathered for free from local gardens and parks, as well as wooden pallets and carpentry leftovers."
+  instead: Not known
+  src: rogier2018
+  quote: For fuel we used waste from carpenters, shingle production and land cleaning, but less soft fuels than in non-kiln firings and more compact wood. The fuel
+    was put into the firing tunnel.
+  more:
+  - src: tomei2023
+    quote: abundant branches and sticks from local trees and woody plants can be gathered for free, as well as wooden pallets and carpentry leftovers
+- id: kiln.m4
+  text: A kiln door or tile of dried cob closes the fire mouth between stokings. The Campus Galli firing chamber was about 1 m across and 0.8 m high, holding between
+    310 and 340 liters, with a 13 cm thick floor and 34 vents.
+  found: "Dried cob is clay mixed with sand, straw and dung."
+  instead: Not known
+  src: rogier2018
+  quote: The domed firing chamber (See Figure 25, 26) has a diameter of approximately 1m at its base, a height of approximately 0.8 m and a capacity between 310 and
+    340 litres
+  more:
+  - src: rogier2018
+    quote: the firemouth can be closed with a kiln door or a kind of huge tile made of dried cob
+  - src: rogier2018
+    quote: a construction clay mixture including sand, straw, dung
+  - src: rogier2018
+    quote: The raised floor is 13 cm thick and perforated by 34 vents
+heat:
+- id: kiln.h1
+  text: "The kiln at Campus Galli, built in early medieval style with the heat rising from below (updraft), reached 800 to 900 C. The team read the temperature from small cones that sag in some firings and only from the color of the glow in others, so this is partly an estimate."
+  low_c: 800
+  high_c: 900
+  fire: updraft kiln, wood
+  measured: false
+  estimate_by: Rogier and team (cones in some firings, glow color in others)
+  src: rogier2018
+  quote: We reached maximum temperatures between 800 to 900 °C.
+  more:
+  - src: rogier2018
+    quote: We determined the temperature by pyrometric cones
+  - src: rogier2018
+    quote: only by estimating it by the radiant heat colour
+- id: kiln.h2
+  text: "A Greek style kiln reached between 800 and 900 C in a firing of 10 hours, measured with heat sensors. Above 700 C it climbed more slowly. Its builders blame the dome, a single layer of clay bricks that kept the heat in poorly."
+  low_c: 800
+  high_c: 900
+  fire: updraft kiln, wood, single layer dome
+  measured: true
+  estimate_by: null
+  src: tomei2023
+  quote: the firing reached temperatures ranging between 800°C and 900°C
+  more:
+  - src: tomei2023
+    quote: after 10 hours of firing, we sealed off the entrance of the kiln
+  - src: tomei2023
+    quote: after 700°C, the temperature increase was less pronounced than before
+- id: kiln.h3
+  text: "Kilns of this kind can reach a top of about 1100 C, says an earlier study, which limits the risk of firing pots too hot. The kiln's builders did not measure this themselves."
+  low_c: 1100
+  high_c: 1100
+  fire: updraft kiln, wood (reference value)
+  measured: false
+  estimate_by: Hasaki, 2002, as cited by Tomei and Jimenez Rivero
+  src: tomei2023
+  quote: they can reach a maximum temperature of ca. 1100°C, limiting the risks of overfiring the pottery (Hasaki, 2002, pp. 72–73).
+- id: kiln.h4
+  text: "A rebuilt two-chamber kiln of the ancient Cucuteni-Trypillia culture fired about 50 pots and worked perfectly. But cones that sag and X-ray tests showed that it stayed cooler than the fires that made the ancient pots. How much cooler is not known."
+  low_c: null
+  high_c: null
+  no_number: true
+  fire: updraft kiln, two chambers
+  measured: true
+  estimate_by: null
+  src: tencariu2018
+  quote: the temperatures reached in the kiln (measured with Orton temperature cones and confirmed by a series of XRD analyses) were inferior to those known (based
+    on analyses) for Cucuteni- Trypillia ceramics.
+  more:
+  - src: tencariu2018
+    quote: a first attempt was made to fire a batch of about 50 vessels of various sizes
+time:
+- id: kiln.t1
+  text: "The firing of the Greek style kiln took 10 hours. Then the kiln was sealed and left for 48 hours before opening."
+  low: 10
+  high: 10
+  unit: hours of firing
+  measured: true
+  estimate_by: null
+  src: tomei2023
+  quote: after 10 hours of firing, we sealed off the entrance of the kiln to slowly cool it down. Then we waited 48 hours to open it and check the outcome.
+- id: kiln.t2
+  text: 'Campus Galli: about 16 hours up to the top temperature, and a day more to cool before the kiln can be opened. The team says at least two days of cooling
+    is better, to avoid cooling cracks.'
+  low: 16
+  high: 16
+  unit: hours to top temperature
+  measured: true
+  estimate_by: null
+  src: rogier2018
+  quote: The firing time up to the maximum temperature and the beginning of cooling usually takes approximately 16 hours.
+- id: kiln.t3
+  text: "The rebuilt Cucuteni-Trypillia kiln fired a batch of about 50 pots for over 10 hours without a break and worked perfectly."
+  low: 10
+  high: 10
+  unit: hours
+  measured: true
+  estimate_by: null
+  src: tencariu2018
+  quote: After the kiln was finished and dried, a first attempt was made to fire a batch of about 50 vessels of various sizes. During over 10 hours of continuous
+    firing, the kiln worked perfectly
+- id: kiln.t4
+  text: "Building: the floor with holes took seven days of work to make, then up to six months to dry out completely. Its makers blame its thickness, the humid climate of Manchester, England, and the damp cellar."
+  low: 180
+  high: 180
+  unit: days of drying (up to six months)
+  measured: true
+  estimate_by: null
+  src: tomei2023
+  quote: for a total of seven days to complete it. Moreover, it took up to six months to
+  more:
+  - src: tomei2023
+    quote: due to the thickness of the platform, the humid Manchester climate and the dump cellar
+failures:
+- id: kiln.f1
+  name: The dome that cracked
+  see: "Fractures opened in the dome during the first firing. They did not make it fall, but cold air would flow into the firing chamber through them."
+  why: not known
+  cure: Patch the cracks with a soft clay coat while the kiln is firing.
+  who: Rogier, Campus Galli, first firing in 2016
+  src: rogier2018
+  quote: During the first firing, we attained fractures in the dome. They did not influence the stability of the dome, but to avoid the flow of cold air into the
+    firing chamber, the fractures had to be closed by applying a soft clay coating during the firing.
+- id: kiln.f2
+  name: Uneven heat inside
+  see: "Some parts of the kiln are colder or hotter than others. In one kiln the north and west sides stayed colder once the heat passed 150 C. In the kiln at Campus Galli, the bottom of the chamber and the area near the fire tunnel were the zones with a high risk of fractures."
+  why: "In the first kiln, the colder sides faced abundant plants that kept the soil more humid and the kiln cooler. At Campus Galli the cause is not known."
+  cure: "Learn which areas are the hottest and coldest, and arrange pots and fuel to match."
+  who: Tomei and Jimenez Rivero, 2023; Rogier, 2018
+  src: tomei2023
+  quote: At temperatures above 150°C, we observed that despite spreading the ashes and flames evenly, the temperature measured by the thermocouples diverged quite
+    remarkably and indicated that the northern and western sides of the firing chamber remained colder than the others.
+  more:
+  - src: rogier2018
+    quote: We identified zones where there was a high risk of fractures - at the bottom of the firing chamber, and in the area close to the fire tunnel.
+  - src: tomei2023
+    quote: These sides of the kiln faced abundant vegetation that kept the soil more humid and, consequently, the kiln temperature lower.
+  - src: tomei2023
+    quote: By knowing the hottest or coldest areas of the kiln, they could arrange pots and manage fuel and fire accordingly.
+- id: kiln.f3
+  name: The pots that touched the floor
+  see: "A few pans and casseroles that stood right on the floor with the holes were over-fired."
+  why: not known
+  cure: "Not known. The pots at the bottom of the load rested on small flat pieces of broken pot, so they would not block the vent holes. The testers say a potter could still have sold the flawed pots at a lower price."
+  who: Tomei and Jimenez Rivero, 2023
+  src: tomei2023
+  quote: except for a few pans and casseroles than were at direct contact with the perforated floor and became over-fired as a result
+  more:
+  - src: tomei2023
+    quote: These vessels rested on small flat sherds to not to obstruct the vent holes of the perforated floor
+- id: kiln.f4
+  name: The floor that went damp and crumbly again
+  see: "After winter under tarpaulins, the floor with holes was damp and crumbly again."
+  why: "Damp from the soil settled in it. The floor had been fired beforehand only to just above 400 C. About 600 C would have been needed, but the team could not reach that without the dome to hold the heat."
+  cure: "Let it dry in the sun for three weeks and fire it gently again before use. The first time, the team spent three hours reaching 100 C so trapped water could leave gently."
+  who: Tomei and Jimenez Rivero, 2023
+  src: tomei2023
+  quote: the following May we found out that soil humidity caused condensation that made the perforated floor humid and crumbly again. Therefore, we let it dry under
+    the sun for three weeks and pre-fired it again
+  more:
+  - src: tomei2023
+    quote: We spent the first three hours to reach 100°C because water trapped within the thick floor modules should be released gently to avoid fractures.
+  - src: tomei2023
+    quote: we pre-fired the kiln to just above 400°C
+  - src: tomei2023
+    quote: temperatures around 600°C would have been necessary to fire the perforated floor
+  - src: tomei2023
+    quote: we could not reach them due to the lack of the dome that retains the heat
+- id: kiln.f5
+  name: A kiln that was not hot enough
+  see: "The pots from a rebuilt Cucuteni-Trypillia kiln seemed to be very well fired. But cones that sag and X-ray tests showed that the heat was lower than for the ancient pots. At Campus Galli the firing took 16 hours."
+  why: "For the rebuilt kiln the cause is not known. At Campus Galli a visiting potter said that the fire tunnel is too narrow and the fire chamber small, so the fire does not have much space to develop. In a third kiln the heat rose more slowly above 700 C, and its builders blame the dome of a single layer."
+  cure: "Not known. Traditional potters kept the heat in by building kilns with two or more layers of clay bricks or stones, or by setting them against a slope."
+  who: Tencariu and others, 2018 (experiment September 2017, Moldova); Rogier, 2018; Tomei and Jimenez Rivero, 2023
+  src: tencariu2018
+  quote: it was proved that the temperatures reached in the kiln (measured with Orton temperature cones and confirmed by a series of XRD analyses) were inferior to
+    those known
+  more:
+  - src: rogier2018
+    quote: is probably one of the reasons for our quite long firing time of 16 hours
+  - src: rogier2018
+    quote: according to the potter J. Klett-Drechsel who was present at the first firing, from a technical point of view, our firing tunnel is too narrow.
+  - src: tomei2023
+    quote: traditional potters solved this issue by building their kilns with two or more layers of adobe bricks or stones or by setting them against a slope
+  - src: tomei2023
+    quote: after 700°C, the temperature increase was less pronounced than before
+- id: kiln.f6
+  name: Pots lost to the open fire
+  see: In an open pit firing at Campus Galli, about a third of the pots were waste. In the kiln, the waste rate was under 10 percent.
+  why: "Not known. The heat differed by several hundred C between spots in the small stack in the pit, but whether that caused the waste is not known."
+  cure: 'Firing in a kiln: the waste rate was under 10 percent in the kiln firings.'
+  who: Rogier, Campus Galli, pit firing July 2017 and kiln firings 2016 and 2017
+  src: rogier2018
+  quote: The waste rate was around 1/3.
+  more:
+  - src: rogier2018
+    quote: The waste rate was less than 10 percent in kiln firings.
+  - src: rogier2018
+    quote: There were large temperature differences of several hundred °C between the different positions inside the rather small stack of vessels.
+  - src: tomei2023
+    quote: double chamber kilns protect vases from direct contact with fire, and so reduce the risk of breaks and cracks.
+noticed:
+  text: not known
+  guess: true
+  who: no source
+  src: null
+disagree:
+- text: "Time to the top heat: one kiln reached 800 to 900 C in about 10 hours, while the one at Campus Galli needed about 16 hours for the same range. Its narrow fire tunnel is probably one reason."
+  values:
+  - kiln.t1
+  - kiln.t2
+not_known:
+- Weight of fuel per firing. No source weighed the wood (Tomei and Rogier do not give kilograms).
+- A measured temperature difference top to bottom in a kiln, in degrees. Tomei says only that sides diverged remarkably.
+- How long a mud kiln lasts. Rogier says the team hopes to find out by frequent use.
+- Mesopotamian or Roman kiln reconstructions with measured numbers (two searches found a Campus Galli paper and others that refused automatic fetch).
+- The top temperature in the Cucuteni-Trypillia kiln (the full paper was blocked by a bot check).
+- How someone first thought of a kiln.
+warning: null
+game:
+- key: kiln_firing_hours
+  value: 10
+  unit: hours
+  from: kiln.t1
+  rule: Tomei's kiln firing lasted 10 hours; Campus Galli's took about 16 hours to reach its top temperature.
+  made_up: false
+- key: kiln_cool_hours
+  value: 48
+  unit: hours
+  from: kiln.t1
+  rule: Tomei waited 48 hours before opening the kiln; Rogier says waiting at least two days avoids cooling cracks.
+  made_up: false
+- key: waste_pit_vs_kiln
+  value: 10
+  unit: percent lost in a kiln (about 33 percent in a pit)
+  from: kiln.f6
+  rule: A kiln loses under 10 percent of pots; an open pit loses about a third.
+  made_up: false

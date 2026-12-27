@@ -1,9 +1,15 @@
 # Counting and computing. How to write a record: tree/README.txt.
 
-@place-value | Counting by position | -1700 | By about 1700 BC | Babylon | comp | A digit is worth more or less depending on where it stands.
+@place-value | Place-value number system | -1700 | By about 1700 BC | Babylon | comp | A digit is worth more or less depending on where it stands.
+a| Counting by position
 =| mt-babnum | the Babylonians only had to learn two symbols to produce their base 60 positional system | mt-babnum | the right most position is for the units up to 59
+x| A place-value number system is a way to write numbers in which it matters where a digit stands, not only what it looks like. | w:Positional notation | the value represented by each symbol in a written numeral depends not only on its appearance but also on its position
+x| Our own numbers work this way with tens. | w:Positional notation | The most common numeral system used today, the Hindu–Arabic numeral system, is a positional system in base ten
+x| In Babylon the place on the right was for the numbers up to 59, and the next place to the left counted sixties. | mt-babnum | the right most position is for the units up to 59, the position one to the left is for 60
+x| Roman numbers do it differently: each letter always has the same value, and you add them all up. | w:Positional notation | each symbol type represents one fixed value, and the value of a numeral is the sum of the values of the separate symbols
 d| mt-zero | Many tablets from around 1700 BC survive and we can read the original texts.
 d| w:0 | By the middle of the 2nd millennium BC, Babylonian mathematics had a sophisticated base 60 positional numeral system
+t| thought
 s| They counted in sixties, and needed only two signs to write any number. | mt-babnum | only had to learn two symbols to produce their base 60 positional system
 s| For more than a thousand years they had no sign for an empty place. | mt-zero | the Babylonians had a place-value number system without this feature for over 1000 years
 s| So 1 and 60 looked exactly the same. | mt-babnum | namely 1 and 60 in decimals, had exactly the same representation
@@ -12,8 +18,12 @@ s| Around 400 BC they put two wedges into the gap. | mt-zero | It was not until 
 
 @coins | Coins | -620 | Late 600s BC | Lydia, in western Turkey | comp | A small lump of metal carries a stamp that vouches for its weight and worth.
 =| kroll-sardis | stamped, pre-weighed, and guaranteed units of the metal could be exchanged instantaneously at sight
+x| A coin is a small piece of money, usually round and flat, and coins of one kind all weigh the same. | w:Coin | is a small object, usually round and flat, used primarily as a medium of exchange or legal tender | w:Coin | They are standardized in weight
+x| To pay with coins, you only have to count them. | kroll-sardis | Total sums could be determined quickly and exactly by the simple counting out of coins
+x| Before coins, people in Lydia paid with nuggets, weighed bars and bags of metal dust, and had to weigh and test each piece. | kroll-sardis | electrum in the form of nuggets, weighed ingots, and bags of electrum “dust” must have been put to use in all sorts of payments | kroll-sardis | Instead of having to weigh out each piece of electrum and test it for fineness
 d| kroll-sardis | ninety-three electrum coins that had been deposited as offerings during the latter part of the seventh century BCE
 d| kroll-sardis | it is perfectly evident that they, too, were minted in Lydia by Lydians
+t| made
 s| The first coins were electrum, a natural mix of gold and silver found in Lydia's streams. | kroll-sardis | An alloy in which gold occurs naturally in stream-bed deposits, electrum was indigenous to the region
 s| Nobody could easily tell what a bag of such nuggets was worth, because each had a different weight and purity. | kroll-sardis | difficult to determine with any accuracy the value of an entire bag of pieces, each with a different weight and fineness
 s| A stamp moved the trust from the metal to the person who issued it. | kroll-sardis | By effectively transferring valuation from the metal itself to the issuing authority
@@ -23,8 +33,12 @@ s| King Croesus later called them in and gave out coins of pure gold and pure si
 
 @geometry | Proof in geometry | -300 | About 300 BC | Alexandria, Egypt | comp | Euclid starts from a few plain statements and proves the rest of geometry from them, one step at a time.
 =| mt-euclid | The Elements begins with definitions and five postulates. | mt-euclid | general assumptions which allow mathematics to proceed as a deductive science
+x| Geometry is the part of mathematics that deals with shapes, sizes and distances. | w:Geometry | is a branch of mathematics concerned with properties of space such as the distance, shape, size, and relative position of figures
+x| A proof is a chain of reasons: if you accept the statements at the start, you have to accept the one at the end. | w:Mathematical proof | showing that the stated assumptions logically guarantee the conclusion
+x| Before proofs, geometry was a set of rules that people had found by trying, for measuring land and for building. | w:Geometry | Early geometry was a collection of empirically discovered principles | w:Geometry | developed to meet some practical need in surveying, construction
 d| vatican-euclid | Euclid's Elements, written about 300 B.C., a comprehensive treatise on geometry, proportions, and the theory of numbers
 d| mt-euclid | little is known of Euclid's life except that he taught at Alexandria in Egypt
+t| thought
 s| Much of it was other people's work, put in order. | mt-euclid | arranging in order many of Eudoxus's theorems, perfecting many of Theaetetus's
 s| No book on mathematics has stayed in use for so long. | vatican-euclid | is the most long-lived of all mathematical works
 s| It was first printed in 1482, and more than a thousand editions have followed. | w:Euclid's Elements | since the first printing in 1482, the number reaching well over one thousand
@@ -32,8 +46,12 @@ s| It was first printed in 1482, and more than a thousand editions have followed
 
 @numbers-west | Indian numbers in Europe | 1202 | 1202 | Pisa, Italy | comp | A merchant's son shows Italy how to do sums with ten digits.
 =| w:Fibonacci | Guglielmo, an Italian merchant and customs official | mt-fib | Liber abaci introduced the Hindu-Arabic place-valued decimal system and the use of Arabic numerals into Europe.
+x| These are the numbers we still write, 0 to 9, which came from India through the Arab lands to Europe. | w:Hindu–Arabic numeral system | ten glyphs representing the numbers from zero to nine | w:Hindu–Arabic numeral system | invented between the 1st and 4th centuries by Indian mathematicians | w:Hindu–Arabic numeral system | the system was adopted by Arabic mathematicians | w:Hindu–Arabic numeral system | The system had spread to medieval Europe
+x| What a digit is worth depends on its place: the 2 in 25 means twenty, and a zero keeps an empty place open. | w:Roman numerals | place-keeping zeros enable the same digit to represent different powers of ten
+x| Europe had been writing Roman numerals, such as XXV, which have no zero and are hard to do sums with. | w:Roman numerals | remained the usual way of writing numbers throughout Europe | w:Roman numerals | there is no zero symbol | w:Fibonacci | unlike the Roman numerals used at the time, allowed easy calculation
 d| mt-fib | Fibonacci writes in his famous book Liber abaci ... (1202)
 d| mt-fib | Fibonacci ended his travels around the year 1200 and at that time he returned to Pisa.
+t| thought
 s| Fibonacci learned them as a boy, in a school of accounting in North Africa. | mt-fib | summoned me to him while I was still a child ... receive instruction in the school of accounting
 s| His book is full of problems for merchants: prices, profits and changing money. | mt-fib | They relate to the price of goods, how to calculate profit on transactions, how to convert between the various currencies
 ?| His book spread the digits, but they had been in Europe before him. The first came in through Spain. | w:Fibonacci | which popularized Hindu–Arabic numerals in Europe | mt-arabnum | coming into Europe first through Spain
@@ -43,17 +61,28 @@ s| His book is full of problems for merchants: prices, profits and changing mone
 
 @logarithms | Logarithms | 1614 | 1614 | Edinburgh, Scotland | comp | A table turns every hard multiplication into an easy addition.
 =| mt-napier | putteth other numbers in their place which perform as much as they can do, only by addition and subtraction
+x| A logarithm is a number that stands in for another number, so that you can add where you would have to multiply. | mt-napier | putteth other numbers in their place which perform as much as they can do, only by addition and subtraction
+x| In the kind built on ten, the logarithm of 1,000 is 3, because 10 x 10 x 10 is 1,000. | w:Logarithm | the logarithm of 1000 to base 10 is 3, because 1000 is 10 to the 3rd power
+x| To multiply two numbers, you look up their logarithms in a table and add them, and the sum is the logarithm of the answer. | w:Logarithm | can be replaced by table look-ups and simpler addition | w:Logarithm | the logarithm of a product is the sum of the logarithms of the factors
+x| Until there were computers, this was a great help. | w:Logarithm | a great aid to calculations before the invention of computers
 d| mt-napier | Napier's discussion of logarithms appears in Mirifici logarithmorum canonis descriptio in 1614.
 d| mt-napier | made a second journey from London to Edinburgh
+t| thought
 s| John Napier, a Scottish landowner, was tired of long sums and the mistakes in them. | mt-napier | besides the tedious expense of time are for the most part subject to many slippery errors
 s| The noise of a waterfall by his house did not bother him, but the clack of the mill did. | mt-napier | the noise of the cascade, being constant, never gave him uneasiness ... the clack of the mill, which was only occasional, greatly disturbed his thoughts | mt-napier | Adjoining the mill at Gartness are the remains of an old house
 s| Henry Briggs traveled from London to meet him, and Napier told him to rebuild the tables on the number ten. | mt-napier | I have undertaken this long journey purposely to see your person | mt-napier | Napier suggested to Briggs the new tables should be constructed with base 10
 <| sine-table | The tables were worked out from tables of sines, the best of which gave seven figures. | mt-napier | the best tables of sines available to him were given to seven decimal places
 
-@difference-engine | Calculating engine | 1822 | 1822 | London | comp | Charles Babbage designs a machine of wheels to work out tables and print them without mistakes.
+@difference-engine | Difference engine, a calculating machine | 1822 | 1822 | London | comp | Charles Babbage designs a machine of wheels to work out tables and print them without mistakes.
+a| Calculating engine
 =| sep-comphist | was a special-purpose digital computing machine for the automatic production of mathematical tables | chm-babbage | would eliminate errors in repeated printing
+x| A difference engine is a calculating machine made of brass wheels and rods, and a person turns a handle to make it work. | sep-comphist | consisted entirely of mechanical components - brass gear wheels, rods, ratchets, pinions | w:Difference engine | is an automatic mechanical calculator | w:Difference engine | was powered by cranking a handle
+x| Each wheel has ten teeth, and how far it has turned stands for a digit. | sep-comphist | Numbers were represented in the decimal system by the positions of 10-toothed metal wheels mounted in columns
+x| It was meant to fill whole tables with numbers, such as the times of the tides. | sep-comphist | for the automatic production of mathematical tables (such as logarithm tables, tide tables, and astronomical tables)
+x| Until then people worked out, copied and set such tables in type by hand. | chm-babbage | Printed tables were calculated, copied, checked and typeset by hand
 d| sep-comphist | Babbage exhibited a small working model in 1822.
 d| w:Difference engine | He announced his invention on 14 June 1822
+t| made
 s| Sailors, engineers and bankers all worked from printed tables, and the tables were full of errors. | chm-babbage | Engineers, architects, mathematicians, astronomers, bankers | chm-babbage | navigators - anyone with a need for calculation - relied on printed numerical tables for anything more than trivial calculations | chm-babbage | Babbage, finding error after error, was driven to exclaim
 s| Checking one set by hand, he wished that the sums had been done by steam. | chm-babbage | I wish to God these calculations had been executed by steam
 s| Work stopped in 1833 after a quarrel with the toolmaker, and 12,000 finished parts were later melted down. | chm-babbage | Construction was abruptly halted in 1833 when Clement downed tools | chm-babbage | following a dispute with Babbage over compensation | chm-babbage | Some 12,000 unused precision parts were later melted down for scrap.
@@ -62,30 +91,48 @@ s| The government had spent £17,500, the price of twenty-two new locomotives. |
 <| gears | Every digit is a wheel with ten teeth, so the engine is a set of fine gears. | sep-comphist | Numbers were represented in the decimal system by the positions of 10-toothed metal wheels mounted in columns.
 <| lathe | Its hundreds of near-identical parts were made on lathes that cut the same screw again and again. | sciencemuseum-de | the need for hundreds of near-identical precision parts challenged an engineering culture somewhere between craft and mass production traditions | w:Joseph Clement | main interest was the improvement of self-acting machine tools, and especially lathes
 
-@analytical-engine | The computer that was never built | 1837 | 1834 to 1837 | London | comp | Babbage draws a machine with a store for numbers, a mill that does the sums, and a program on punched cards.
+@analytical-engine | Analytical engine, a mechanical computer | 1837 | 1834 to 1837 | London | comp | Babbage draws a machine with a store for numbers, a mill that does the sums, and a program on punched cards.
+a| The computer that was never built
 =| chm-engines | The Engine had a 'Store' where numbers and intermediate results could be held, and a separate 'Mill' where the arithmetic processing was performed.
+x| The analytical engine is a plan for a computer that would work with moving parts, about a century before the first real one was built. | w:Analytical engine | was a proposed digital mechanical general-purpose computer | w:Analytical engine | Konrad Zuse built the first general-purpose computer, Z3, more than a century after Babbage had proposed
+x| Cards with holes in them were to tell it what to do and with which numbers. | w:Analytical engine | consisting of programs ("formulae") and data, was to be provided to the machine via punched cards
+x| Babbage's plan before it, the difference engine, was for a simpler machine that could only calculate. | w:Analytical engine | the successor to Babbage's difference engine, which was a design for a simpler mechanical calculator
+x| He finished neither, because he fell out with his chief engineer and there was too little money. | w:Analytical engine | Babbage was never able to complete construction of any of his machines due to conflicts with his chief engineer and inadequate funding
 d| chm-engines | Babbage conceived, in 1834, a more ambitious machine, later called Analytical Engine
 d| w:Analytical engine | It was first described in 1837 as the successor to Babbage's difference engine
+t| made
 s| Computers are still laid out like this, with the memory apart from the part that calculates. | chm-engines | The logical structure of the Analytical Engine was essentially the same as that which has dominated computer design in the electronic era
 s| It could repeat steps, and choose its next step by its own results. | chm-engines | conditional branching, looping (iteration)
 s| A large model was being built when Babbage died in 1871, and the full machine never was. | sep-comphist | under construction at the time of Babbage's death in 1871 but a full-scale version was never built
 <| difference-engine | It is the engine of wheels made greater, with a store for numbers and a mill that does the sums. | chm-engines | With the construction project stalled, and freed from the nuts and bolts of detailed construction
 <| jacquard | The punched cards came from the silk loom. | chm-engines | It was programmable using punched cards, an idea borrowed from the Jacquard loom used for weaving complex patterns in textiles.
 
-@boolean | Logic as sums | 1847 | 1847 | Lincoln, England | comp | George Boole turns logic into a kind of algebra.
+@boolean | Boolean algebra | 1847 | 1847 | Lincoln, England | comp | George Boole turns logic into a kind of algebra.
+a| Logic as sums
 =| mt-boole | George Boole approached logic in a new way reducing it to a simple algebra, incorporating logic into mathematics.
+x| Boolean algebra is a kind of mathematics in which a letter stands for true or false, and not for a number. | w:Boolean algebra | the values of the variables are the truth values true and false, usually denoted by 1 and 0
+x| In place of plus and times it has "and", "or" and "not". | w:Boolean algebra | logical operators such as conjunction (and) denoted as ∧, disjunction (or) denoted as ∨, and negation (not)
+x| "It rains and it is cold" is true only if both halves are true, and such rules can be worked like sums. | w:Logical conjunction | A∧B is true if and only if A is true and B is true | w:Boolean algebra | in the same way that elementary algebra describes numerical operations
+x| The older logic, from Aristotle in Greece, was a list of the forms of argument that hold. | sep-boole | traditional (Aristotelian) logic relied on cataloging the valid syllogisms of various simple forms
 d| w:Boolean algebra | Boolean algebra was introduced by George Boole in his first book The Mathematical Analysis of Logic (1847)
 d| mt-boole | In the summer of 1840 he had opened a boarding school in Lincoln
+t| thought
 s| Boole was a shoemaker's son who opened his own school at nineteen. | mt-boole | John opened a cobbler's shop at 34 Silver Street | mt-boole | he opened his own school in Lincoln although he was only 19 years old
 s| In his second book on it, of 1854, a letter can only be 0 or 1. | w:Boolean algebra | set forth more fully in his An Investigation of the Laws of Thought (1854) | sep-boole | admit indifferently of the values 0 and 1, and of these values alone
 s| Ninety years later Claude Shannon used it to work out circuits of relays, such as those in telephone exchanges. | mt-shannon | on the use of Boole's algebra to analyse and optimise relay switching circuits | w:Claude Shannon | the electromechanical relays that were used during that time in telephone call routing switches
 <| letters-for-numbers | It treats a statement like a letter in an equation, as algebra does with numbers. | mt-boole | He pointed out the analogy between algebraic symbols and those that represent logical forms.
 <| algebra | The steps for working with statements in this logic are those of ordinary algebra. | sep-boole | all the processes of Common Algebra are applicable to the present system
 
-@tabulator | Counting by punched card | 1890 | 1890 | United States | comp | A machine counts people by feeling for holes in cards.
+@tabulator | Tabulating machine | 1890 | 1890 | United States | comp | A machine counts people by feeling for holes in cards.
+a| Counting by punched card
 =| ibm-hollerith | When a pin passed through an open hole in the punched card it would connect with a mercury reservoir and close an electrical circuit.
+x| A tabulating machine is an electric machine that counts facts stored as holes in paper cards. | w:Tabulating machine | was an electromechanical machine designed to assist in summarizing information stored on punched cards | w:Punched card | is a stiff paper-based medium used to store digital information via the presence or absence of holes
+x| It was made for the census, the count of all the people in a country, and each fact, such as age, was one hole. | w:Tabulating machine | the machine was developed to help process data for the 1890 U.S. Census | ibm-hollerith | Each hole corresponded to a different piece of demographic data
+x| Metal pins came down on the card, and where there was a hole, a pin went through and closed an electric circuit. | ibm-hollerith | When a pin passed through an open hole in the punched card it would connect with a mercury reservoir and close an electrical circuit
+x| Each time that happened, the hand of a dial moved on by one. | w:Tabulating machine | with two indicator hands; one which stepped one unit with each counting pulse
 d| chm-hollerith | The 60 million cards punched in the 1890 United States census were fed manually into machines like this for processing.
 d| mt-hollerith | This punched card system was in use by the time of the 1890 US census
+t| made
 s| Herman Hollerith had worked at the census office and was tired of counting forms by hand. | ibm-hollerith | Herman Hollerith grew frustrated with the organization's manual process of counting questionnaires
 s| A single clerk got through about 7,000 cards a day, and the old way it had been a tenth of that at most. | chm-hollerith | An average operator could process about 7,000 cards a day, at least ten times faster than manual methods.
 s| His company was joined to two others and took the name IBM in 1924. | ibm-hollerith | which was renamed International Business Machines Corporation in 1924
@@ -95,9 +142,15 @@ s| The 1880 count took more than eight years. With his machines the 1890 count t
 <| electromagnet | Each closed circuit pulled a counter one step on with a magnet coil. | w:Tabulating machine | His tabulator used electromechanical solenoids to increment mechanical counters.
 <| relay | Relays let it count two things at once, such as married couples. | w:Tabulating machine | by using relay logic, to a combination of holes, e.g. to count married couples
 
-@turing | A machine for any sum | 1936 | 1936 | Cambridge, England | comp | Alan Turing imagines one simple machine that can do the work of all the others, if it is given the right instructions.
+@turing | Turing machine | 1936 | 1936 | Cambridge, England | comp | Alan Turing imagines one simple machine that can do the work of all the others, if it is given the right instructions.
+a| A machine for any sum
 =| sep-comphist | consisting of a limitless memory and a scanner that moves back and forth through the memory, symbol by symbol | sep-turing | anything that is computable can in fact be computed by one machine, a universal Turing machine
+x| A Turing machine is a machine that exists only as an idea: it reads and writes signs on a tape, by a list of rules. | w:Turing machine | an abstract machine that manipulates symbols on a strip of tape according to a table of rules
+x| Alan Turing thought it up to answer a question: is there a method that can tell, for any statement in mathematics, whether it can be proved? | sep-turing | Was there a method by which it could be decided, for any given mathematical proposition, whether or not it was provable
+x| With this simple machine he could show that there is no such method. | w:Turing machine | the uncomputability of the Entscheidungsproblem, or 'decision problem' (whether every mathematical statement is provable or disprovable)
+x| One such machine, given the right rules, can do every sum that any machine can do. | sep-turing | anything that is computable can in fact be computed by one machine, a universal Turing machine
 d| sep-comphist | In 1936, at Cambridge University, Turing invented the principle of the modern computer.
+t| thought
 s| He was answering a question in pure mathematics, set by David Hilbert. | sep-turing | the outstanding problem in the foundations of mathematics as posed by Hilbert
 s| He worked on it alone for a year, until April 1936. | sep-turing | Turing worked on this alone for a year until April 1936
 s| In 1936 there was no computer to picture, though he soon wanted to build one. | sep-turing | it is almost impossible to avoid imagery which did not exist in 1936: that of the computer | sep-comphist | right from the start Turing was interested in the possibility of actually building a computing machine
@@ -107,8 +160,13 @@ s| After the war he tried to build one with electronics. | sep-turing | So from 
 
 @computer | Electronic computer | 1945 | 1943 to 1945 | Bletchley, England, and Philadelphia | comp | Thousands of vacuum tubes do sums with no moving parts.
 =| sep-comphist | the feasibility of using large numbers of vacuum tubes to implement a high-speed general-purpose stored-program computer | w:ENIAC | compute, save answers, and trigger the next operation, all without any moving parts, allowing for great speed of calculation
+x| An electronic computer is a machine that works out sums with electric signals, and no wheel or lever has to move. | w:ENIAC | save answers, and trigger the next operation, all without any moving parts, allowing for great speed of calculation
+x| Before it, a computer was a person: teams of people did long and boring sums, and somebody looked for a way to do them faster. | w:Computer (occupation) | a person performing mathematical calculations, before electronic calculators became available | w:Computer (occupation) | were used to undertake long and often tedious calculations | w:ENIAC | began exploring the use of electronics to speed up these calculations
+x| The new machine was about a thousand times faster than electric calculating machines with moving parts. | w:ENIAC | It had a speed on the order of one thousand times faster than that of electro-mechanical machines
+x| The machine could be set up for many kinds of sums, not just one. | w:ENIAC | the first programmable, electronic, general-purpose digital computer, completed in 1945
 d| w:ENIAC | was the first programmable, electronic, general-purpose digital computer, completed in 1945
 d| tnmoc-col | was assembled there by Harry Fensom and Don Horwood, and was working in early February 1944
+t| made
 s| Colossus, built in England with 2,500 vacuum tubes, was kept secret for decades. | tnmoc-col | the 2500 valves of Colossus | chm-colossus | remained classified until the 1970s
 s| So for years people thought that the American ENIAC was the first. | sep-comphist | ENIAC was believed to have been the first functioning electronic digital computer, Colossus being unknown to all but a few
 s| ENIAC was built to work out tables of numbers. | sep-comphist | The primary function for which ENIAC was designed was the calculation of tables
@@ -120,11 +178,16 @@ s| Several tubes burned out almost every day, so ENIAC sat idle about half the t
 ~| relay | Computers had been tried with relays, but relays were too slow and not sure enough, so people wanted something better. | sep-comphist | Relays were too slow and unreliable a medium for large-scale general-purpose digital computation
 <| tabulator | It took in its numbers on punched cards and gave out answers on cards, using IBM machines. | w:ENIAC | Input was from an IBM card reader and output was generated from an IBM card punch.
 
-@neural-net | Machine that learns | 1958 | 1958 | Buffalo, New York | comp | A net of simple switches teaches itself to tell left from right.
+@neural-net | Perceptron, a machine that learns | 1958 | 1958 | Buffalo, New York | comp | A net of simple switches teaches itself to tell left from right.
 =| cornell-perc | After 50 trials, the computer taught itself to distinguish cards marked on the left from cards marked on the right.
+x| The perceptron is an early computer program, and later a machine, that learned to sort things into two kinds. | cornell-perc | an algorithm that classifies input into two possible categories | w:Perceptron | Mark I Perceptron machine, the first implementation of the perceptron algorithm
+x| Its maker wanted a machine that could tell by itself what it has in front of it, with no person to train it. | cornell-perc | a machine capable of perceiving, recognizing and identifying its surroundings without any human training or control
+x| The machine looked at a picture with 400 small light cells. | w:Perceptron | An array of 400 photocells arranged in a 20x20 grid
+x| It made a guess, and when the guess was wrong it changed itself a little, so that the next guess would be better. | cornell-perc | if it's wrong, tweaks itself to make a more informed
 d| w:Perceptron | Rosenblatt described the details of the perceptron in a 1958 paper.
 d| cornell-perc | the Cornell Aeronautical Laboratory in Buffalo, New York
 d| rosenblatt-pdf | The development of this theory has been carried out at the Cornell Aeronautical Laboratory
+t| made
 s| Frank Rosenblatt, who studied minds, took the idea from cells in the brain. | cornell-perc | Inspired by the way neurons work together in the brain, the perceptron is a single-layer neural network
 s| The newspapers were told that it would walk, talk and know that it exists. | w:Perceptron | expects will be able to walk, talk, see, write, reproduce itself and be conscious of its existence
 s| A New York Times headline read: NEW NAVY DEVICE LEARNS BY DOING. | cornell-perc | NEW NAVY DEVICE LEARNS BY DOING: Psychologist Shows Embryo of Computer Designed to Read and Grow Wiser
@@ -135,10 +198,15 @@ s| Its rise and fall helped bring on decades in which American government money 
 
 @home-computer | Home computer | 1977 | 1974 to 1977 | New Mexico and California, US | comp | A computer small and cheap enough for one person to own.
 =| w:Personal computer | 1974 saw the introduction of what is considered by many to be the first true personal computer, the Altair 8800
+x| A home computer is a small computer meant for one person who is not an expert. | w:Home computer | were intended for the use of a single, non-technical user
+x| Most had the keyboard and the computer in one case, and a television set could be the screen. | w:Home computer | Most had a keyboard integrated into the same case as the motherboard | w:Home computer | the use of a television set as a display almost defines the pre-PC home computer
+x| People wrote letters on it, played games and made programs of their own. | w:Home computer | Their most common uses were word processing, playing video games, and programming
+x| The computers before it were large and costly, and many people shared one. | w:Personal computer | Unlike large, costly minicomputers and mainframes, time-sharing by many people at the same time is not used
 d| chm-timeline-comp | the Altair 8800 — which sold for $297, or $395 with a case
 d| w:Altair 8800 | MITS moved into a larger building at 6328 Linn NE in Albuquerque in 1973
 d| chm-1977 | Millions of Apple IIs were sold between 1977 and 1993
 d| w:Apple Inc. | in Los Altos, California
+t| made
 s| The first came as a kit, shown on the cover of a hobby magazine. | chm-altair | hobbyist magazine Popular Electronics runs a cover story of a new computer kit
 s| You put programs in with switches and read the answer from small lamps. | w:Personal computer | Programming could be done via toggle switches to enter instructions, and output was provided by front panel lamps.
 s| Three years later you could buy one ready to use. | w:Personal computer | The Commodore PET, the Apple II, and the TRS-80 Model I. ... Mass-market, ready-assembled computers had arrived
@@ -147,9 +215,14 @@ s| Three years later you could buy one ready to use. | w:Personal computer | The
 
 @laptop | Laptop | 1982 | 1982 | Japan and the US | comp | A whole computer folds shut and runs on a battery.
 =| w:Laptop | They can be powered using either continuous wall power or a rechargeable battery, and can be folded shut for convenient storage and transportation
+x| A laptop is a computer that you can carry with you. | w:Laptop | A laptop is a portable personal computer
+x| It opens like a book: the flat screen is in the lid, and the keyboard and the machine itself are in the lower half. | w:Laptop | a flat-panel screen on the inside of the upper lid | w:Laptop | Most of the computer's internal hardware is in the lower part, under the keyboard
+x| Its battery can be charged again, so it works where there is no plug. | w:Laptop | They can be powered using either continuous wall power or a rechargeable battery
+x| The portable computers before it had to be plugged in, and one of them weighed 24 pounds. | w:Portable computer | These luggable computers still required a continuous connection to an external power source | w:Portable computer | Osborne's 24-pound (11 kg) CP/M-based Osborne 1 (1981)
 d| w:Laptop | The Epson HX-20, the first "notebook computer", was invented in 1980 and introduced in 1982.
 d| w:Epson HX-20 | first devised in July 1980 by Yukio Yokozawa, who worked for Suwa Seikosha, now the Seiko Epson subsidiary of the Japanese Seiko Group
 d| w:Laptop | The first laptops using the flip form factor appeared in the early 1980s. ... GRiD Compass 1101, released in 1982
+t| made
 s| Alan Kay described it in 1972, in a paper about children. | kay-1972 | This note speculates about the emergence of personal, portable information manipulators and their effects when used by both children and adults.
 s| He wanted it as small as a notebook, lighter than four pounds and no dearer than a television. | kay-1972 | The size should be no larger than a notebook; weight less than 4lbs. | kay-1972 | needs to cost no more than a TV
 s| Apple's PowerBook of 1991 set the shape of many that came later. | w:PowerBook | In October 1991, Apple released the PowerBook line ... its industrial design influenced later notebook computers
@@ -161,11 +234,16 @@ W| 10 | The idea was written down in 1972. The flat screen it needed did not yet
 <| screen-flat | A flat screen fits into a computer that folds shut, where a thick glass picture tube has no room. | kay-1972 | Either a flat panel display, such as the plasma panel, or a connection to an external CRT is dictated by the size requirement.
 <| nickel-battery | Most of the first laptops ran on nickel batteries. | w:Laptop | nickel–cadmium batteries used in most of the earliest laptops
 
-@picture-chip | Chip for games | 1999 | 1999 | California | comp | A second chip does the sums for the picture, so that the main chip has less to do.
+@picture-chip | Graphics chip (GPU) | 1999 | 1999 | California | comp | A second chip does the sums for the picture, so that the main chip has less to do.
+a| Chip for games
 =| chm-gpu | was designed to relieve the pressure on the central processing unit (CPU) by handling graphics calculations
+x| A GPU, or graphics processing unit, is a chip made to work out the pictures on a computer screen. | w:Graphics processing unit | is a specialized electronic circuit designed for digital image processing and to accelerate computer graphics
+x| To show a scene that looks deep, the things in it must be turned and made larger or smaller, and that takes many sums. | w:Graphics processing unit | perform the calculations needed for various graphics tasks, like rotating and scaling 3D images
+x| Before this one, the main chip of the computer had to do a part of those sums. | w:GeForce 256 | older 3D accelerators that relied on the CPU to perform these calculations
 d| w:GeForce 256 | Announced on August 31, 1999, and released on October 11, 1999
 d| w:Nvidia | headquartered in Santa Clara, California
 d| chm-gpu | The GeForce 256 is often thought of as the first consumer GPU
+t| made
 s| Its maker says that at the time hardly anybody but keen players of games noticed it. | nvidia-256 | overlooked by all but hardcore PC gamers and tech enthusiasts at the time
 s| It could draw ten million small flat shapes a second. | w:GeForce 256 | capable of processing a minimum of 10 million polygons per second
 s| It was expensive, but it sold extremely well. | chm-gpu | while expensive, it sold extremely well
@@ -175,38 +253,55 @@ s| A chip like this works on many small sums side by side, so it later suited su
 
 @smartphone | Smartphone | 2007 | 2007 | California | comp | A telephone, a music player and the web in one pocket, worked with a finger on glass.
 =| apple-iphone | combining three products—a revolutionary mobile phone, a widescreen iPod® with touch controls, and a breakthrough Internet communications device
+x| A smartphone is a mobile phone that is also a small computer. | w:Smartphone | combines the functionality of a traditional mobile phone with advanced computing capabilities
+x| Its front is one sheet of glass that you touch with your fingers to call, write, read web pages or play music. | w:Smartphone | It typically has a touchscreen interface, allowing users to access a wide range of applications and services, such as web browsing, email
+x| The one that set the pattern was the iPhone, sold as a phone, a music player and an internet machine in one. | apple-iphone | combining three products | w:Smartphone | Following the rising popularity of the iPhone in the late 2000s, the majority of smartphones have featured thin, slate-like form factors
 d| w:IPhone | June 29, 2007
 d| apple-iphone | MACWORLD SAN FRANCISCO—January 9, 2007—Apple® today introduced iPhone
 d| w:IBM Simon | IBM debuted a prototype device ... on November 16, 1992
+t| made
 s| A telephone with a computer inside had been shown fifteen years before. | w:IBM Simon | IBM debuted a prototype device ... on November 16, 1992
 s| BellSouth sold 50,000 of that phone between August 1994 and February 1995, and its battery lasted only an hour. | w:IBM Simon | selling 50,000 units | w:IBM Simon | short battery life lasting only an hour
 s| Touching glass with several fingers was older still: the CERN laboratory had such screens in the 1970s. | w:Multi-touch | CERN started using multi-touch screens as early as 1976
 s| The first iPhone could not tell where it was by satellite. | w:IPhone (1st generation) | the lack of a native GPS module
 <| glass-touch-layer | The phone is worked by fingers on a glass that feels them, as the older touch glass did. | apple-iphone | an entirely new user interface based on a large multi-touch display | w:Multi-touch | CERN started using multi-touch screens as early as 1976
 <| mobile-phone | It makes its calls over the same networks as other mobile phones. | apple-iphone | iPhone is a quad-band GSM phone
-<| chips-arm | Its processor is of the thrifty kind that began in Cambridge. | w:IPhone (1st generation) | The iPhone features a Samsung 32-bit ARM microprocessor | w:ARM architecture family | ARM started as a branch of Acorn Computer in Cambridge, England
+<| chips-arm | A phone lives on a small battery, so its processor is an ARM chip, a kind from Cambridge in England that uses little power. | w:IPhone (1st generation) | The iPhone features a Samsung 32-bit ARM microprocessor | w:ARM architecture family | low power consumption, and low heat generation, ARM processors are useful for light, portable, battery-powered devices, including smartphones | w:ARM architecture family | ARM started as a branch of Acorn Computer in Cambridge, England
 <| processor | Its brain is a computer on a chip, and the chip was slowed down on purpose to save the battery. | w:IPhone (1st generation) | underclocked from its stock 620 MHz to a slower 412 MHz to increase battery life
 <| lithium-battery | It runs on a light lithium battery that lasts, and a pocket computer must have one. | w:IPhone (1st generation) | The phone has a 3.7 V 1400 mAh lithium-ion battery built in it. | w:IBM Simon | short battery life lasting only an hour
 <| web | A phone that shows web pages as they look on a desk computer needs the web, because the pages it reads are web pages. | apple-iphone | Users can see any web page the way it was designed to be seen
+<| screen-flat | The phone's front is a liquid crystal screen. | w:IPhone (1st generation) | 3:2 aspect ratio 18-bit (262,144 colors) LCD 60 Hz refresh rate
 
-@deep-learning | Machines that see | 2012 | 2012 | Toronto, Canada | comp | An old idea gets millions of examples and a chip made for games, and learns to say what is in a photograph.
+@deep-learning | Deep learning (AlexNet) | 2012 | 2012 | Toronto, Canada | comp | An old idea gets millions of examples and a chip made for games, and learns to say what is in a photograph.
+a| Machines that see
 =| alexnet-paper | We trained a large, deep convolutional neural network to classify the 1.2 million high-resolution images
+x| Deep learning is a way to make a computer learn from examples, with a program built in many layers. | nobel-2024 | in machine learning the computer learns by example | nobel-2024 | constructed from many layers
+x| The program is a net of small units: each layer changes what it gets a little and hands it on to the next. | w:Neural network (machine learning) | Each layer performs a transformation on its inputs | w:Neural network (machine learning) | Signals travel from the first layer (the input layer) to the last layer (the output layer)
+x| This one, called AlexNet, was shown 1.2 million pictures and learned to sort them into a thousand kinds. | alexnet-paper | to classify the 1.2 million high-resolution images in the ImageNet LSVRC-2010 contest into the 1000
+x| Nobody can write down step by step how to tell what is in a picture, so the computer has to find it out from examples. | nobel-2024 | tackle problems that are too vague and complicated to be managed by step by step instructions | nobel-2024 | One example is interpreting a picture to identify the objects in it
 d| w:AlexNet | Developed in 2012 by Alex Krizhevsky in collaboration with Ilya Sutskever and his Ph.D. advisor Geoffrey Hinton at the University of Toronto
+t| made
 s| The network learned from its pictures in under a week, on two graphics cards. | alexnet-paper | and six days to train on two GTX 580 3GB GPUs
 s| It won a contest in naming pictures. With five guesses for each picture it was wrong 15 times in 100, and the next best 26 times. | alexnet-paper | achieved by far the best results ever reported on these datasets | alexnet-paper | achieved a winning top-5 test error rate of 15.3%, compared to 26.2% achieved by the second-best entry
 s| Its makers wrote that it would get better if they just waited for faster chips and more pictures. | alexnet-paper | our results can be improved simply by waiting for faster GPUs and bigger datasets to become available
 s| The net had 60 million parameters. | w:AlexNet | the model contains 60 million parameters and 650,000 neurons
 s| It was split in two, one half on each card, because it did not fit in the memory of one. | w:AlexNet | because the network did not fit the VRAM of a single Nvidia GTX 580 3GB GPU
 W| 54 | The learning machine was built in 1958. It had to wait for huge amounts of data to learn from, and for much more computing power. | nobel-2024 | through access to the vast amounts of data that can be used to train networks, and through the enormous increase in computing power | cornell-perc | but it took half a century to prove it
-<| backpropagation | A net of 1989 that was taught by backpropagation had nearly the same design, only small. | w:AlexNet | was trained by supervised learning with backpropagation algorithm, with an architecture that is essentially the same as AlexNet on a small scale
+<| backpropagation | Backpropagation is how such a net learns from its mistakes, and a smaller net of 1989 with nearly the same design had already been taught that way. | w:AlexNet | was trained by supervised learning with backpropagation algorithm, with an architecture that is essentially the same as AlexNet on a small scale | w:Backpropagation | commonly used for training a neural network
 <| neural-net | It is the machine that learns with many layers of small switches, where the first one had a single layer. | cornell-perc | Rosenblatt's perceptron had only one layer, while modern neural networks have millions
 <| picture-chip | To learn from so many large pictures cost too much until graphics chips could do the sums. | alexnet-paper | still been prohibitively expensive to apply in large scale to high-resolution images | alexnet-paper | current GPUs, paired with a highly-optimized implementation of 2D convolution, are powerful enough to facilitate the training
 <| web | The pictures to learn from came from the web, and people on the web named them. | alexnet-paper | The images were collected from the web and labeled by human labelers
 
-@root-table | Right angles in clay | -1700 | Between about 1900 and 1600 BC | Southern Iraq | comp | Clay tablets show the rule for right-angled triangles, more than a thousand years before Pythagoras.
+@root-table | Babylonian tablets on right triangles | -1700 | Between about 1900 and 1600 BC | Southern Iraq | comp | Clay tablets show the rule for right-angled triangles, more than a thousand years before Pythagoras.
+a| Right angles in clay
 =| yale-7289 | fully understood the principles of the "Pythagorean Theorem" 1300 years before Greek geometer Pythagoras was born
+x| These are clay tablets from Babylonia, with numbers about triangles that have one square corner, called right triangles. | mt-babpyth | we examine four Babylonian tablets which all have some connection with Pythagoras's theorem | w:Pythagorean theorem | a fundamental relation in Euclidean geometry between the three sides of a right triangle
+x| In such a triangle, the squares drawn on the two short sides are together as big as the square on the long side. | w:Pythagorean theorem | the area of the square whose side is the hypotenuse | w:Pythagorean theorem | is equal to the sum of the areas of the squares on the other two sides
+x| Sides of 3, 4 and 5 fit this rule. | w:Pythagorean triple | a well-known example is (3, 4, 5)
+x| The numbers were pressed into the soft clay with a pointed tool. | yale-7289 | using a sharp stylus pressed into the surface of a soft clay tablet to produce wedge-like impressions
 d| mt-babpyth | the Old Babylonian Empire which flourished in Mesopotamia between 1900 BC and 1600 BC
 d| yale-7289 | on the hot river plains of what is now southern Iraq, a Babylonian student did a bit of schoolwork
+t| thought
 s| One tablet, now at Yale, is a student's schoolwork about the size and shape of a hamburger. | yale-7289 | formed a disc about the size and shape of a hamburger
 s| It shows a square with its two diagonals, and the square root of two right to six decimal places. | mt-babpyth | It has on it a diagram of a square with 30 on one side, the diagonals are drawn in | yale-7289 | capable of calculating the square root of two to six decimal places
 s| Another tablet, Plimpton 322, lists sets of whole numbers that make right-angled triangles. | mt-babpyth | 15 of the 16 Pythagorean triples satisfying Zeeman's conditions appear in Plimpton 322
@@ -214,11 +309,17 @@ s| Another tablet, Plimpton 322, lists sets of whole numbers that make right-ang
 <| place-value | The long number on the tablet is written as a row of digits, each worth more or less by where it stands. | mt-babpyth | near the centre is written 1,24,51,10 and 42,25,35 | mt-babpyth | converting this to a decimal gives 1.414212963
 <| writing | The working is pressed into soft clay with a stylus, as writing was. | yale-7289 | using a sharp stylus pressed into the surface of a soft clay tablet to produce wedge-like impressions representing pictographic words and numbers
 
-@odd-root | A number that is no fraction | -430 | 400s BC | Greek world | comp | Some lengths, such as the side of a square of area three, cannot be written as one whole number over another.
+@odd-root | Irrational number | -430 | 400s BC | Greek world | comp | Some lengths, such as the side of a square of area three, cannot be written as one whole number over another.
+a| A number that is no fraction
 =| mt-theodorus | these roots are not commensurable in length with the unit length | w:Irrational number | irrational numbers are those that cannot be expressed as the ratio of two integers
+x| This is a discovery, not a machine: an irrational number is a number that cannot be written as a fraction of two whole numbers. | w:Irrational number | irrational numbers are those that cannot be expressed as the ratio of two integers
+x| One of them is the square root of two, the number that gives two when it is multiplied by itself. | w:Irrational number | Among irrational numbers are the ratio π | w:Irrational number | the golden ratio φ, and the square root of two
+x| Written with a decimal point, such a number never ends and never falls into a pattern that repeats. | w:Irrational number | it does not terminate or end with a repeating sequence
+x| The followers of Pythagoras, a Greek thinker, held that some small unit must always fit evenly into both of two lengths. | w:Irrational number | claimed that there must be some sufficiently small, indivisible unit that could fit evenly into one of these lengths as well as the other
 d| mt-theodorus | √2 was proved irrational before Theodorus worked on the problem
 d| mt-theodorus | [Theodorus] was proving to us a certain thing about square roots
 d| mt-theodorus | Born 465 BC
+t| thought
 s| Plato tells how Theodorus proved that the roots of three, five and others have no common measure with one. | mt-theodorus | these roots are not commensurable in length with the unit length
 s| The root of two had been settled before him, and we do not know by whom. | mt-theodorus | √2 was proved irrational before Theodorus worked on the problem, some claim this was proved by Pythagoras himself
 s| A later story says that the man who gave the secret away was drowned for it. | sep-pyth | the person who first spread knowledge of the existence of the irrational was punished by drowning
@@ -230,37 +331,54 @@ s| A later story says that the man who gave the secret away was drowned for it. 
 d| w:Salamis Tablet | is a marble counting board (an early counting device) dating from around 300 BC, that was discovered on the island of Salamis in 1846
 d| fernandes2 | The oldest surviving counting board is the Salamis tablet (originally thought to be a gaming board)
 d| w:Abacus | The earliest archaeological evidence for the use of the Greek abacus dates to the 5th century BC.
+t| made
 s| The oldest one we have is a slab of white marble a meter and a half long. | fernandes2 | The oldest surviving counting board is the Salamis tablet | w:Salamis Tablet | The marble tablet measures approximately 150 × 75 × 4.5 cm.
 s| People first took it for a gaming board. | w:Salamis Tablet | Originally thought to be a gaming board
 s| Our word "calculate" goes back to calculus, the Latin word for such a pebble. | mw-calculate | derivative of Latin calculus "pebble, pebble used for calculating on a counting board
 ?| How it was worked is a guess. No instructions have come down to us. | w:Salamis Tablet | The precise interpretation of counters and methods used with the tablet is unknown | w:Counting board | few ancient counting boards and no ancient written instructions have survived
 <| clay-tokens | A small thing, such as a pebble, first had to stand for a number before its place on a board could change its worth. | fernandes2 | various natural items like pebbles, sea shells and twigs were used to help keep count | w:Salamis Tablet | each counter represents one unit of a magnitude determined by position
 
-@chord-table | Triangles for the sky | -140 | About 140 BC | Rhodes, Greece | comp | A table gives the length of the straight line across a circle for each angle, so any triangle can be solved by looking it up.
+@chord-table | Table of chords | -140 | About 140 BC | Rhodes, Greece | comp | A table gives the length of the straight line across a circle for each angle, so any triangle can be solved by looking it up.
+a| Triangles for the sky
 =| mt-hipparchus | The purpose of this table of chords was to give a method for solving triangles which avoided solving each triangle from first principles.
+x| A table of chords is a list of lengths that saves people work when they calculate with triangles. | mt-hipparchus | a method for solving triangles which avoided solving each triangle from first principles | mt-trig | the length of the chord subtended by the angle
+x| A chord is a straight line from one point of a circle to another. | w:Ptolemy's table of chords | A chord of a circle is a line segment whose endpoints are on the circle
+x| Each angle at the middle of the circle has its own chord, and the table tells how long that chord is. | w:Ptolemy's table of chords | He tabulated the length of a chord whose endpoints are separated by an arc of n degrees
+x| Astronomers used such tables for their work on the sky. | w:Ptolemy's table of chords | extensive enough for many practical purposes, including those of astronomy
 d| mt-trig | The first known table of chords was produced by the Greek mathematician Hipparchus in about 140 BC.
 d| mt-hipparchus | in Rhodes near the end of his career in 127 BC and 126 BC
+t| thought
 s| Hipparchus was an astronomer, and his table is lost. | mt-trig | Although these tables have not survived, it is claimed that twelve books of tables of chords were written by Hipparchus.
 s| The oldest one we can still read is Ptolemy's, about three hundred years younger. | w:Ptolemy's table of chords | created by the Greek astronomer, geometer, and geographer Ptolemy in Egypt during the 2nd century AD
 s| Hipparchus also brought the circle of 360 degrees to Greece. | mt-hipparchus | He also introduced the division of a circle into 360 degrees into Greece.
 <| place-value | The parts of each length are written in digits that count by sixties, each worth less the further along it stands. | w:Ptolemy's table of chords | The fractional parts of chord lengths were expressed in sexagesimal (base 60) numerals.
 <| sky-records | The table was made with the help of sky records that the Babylonians had gathered over centuries, and that also served to foretell eclipses. | w:Hipparchus | he certainly made use of the observations and perhaps the mathematical techniques accumulated over centuries by the Babylonians
 
-@double-entry | Double-entry books | 1300 | 1299 to 1340 | Merchants of Florence, and the city of Genoa | comp | Every payment is written twice, once as a debit and once as a credit, so the two sides must agree.
+@double-entry | Double-entry bookkeeping | 1300 | 1299 to 1340 | Merchants of Florence, and the city of Genoa | comp | Every payment is written twice, once as a debit and once as a credit, so the two sides must agree.
+a| Double-entry books
 =| w:Double-entry bookkeeping | every transaction maintains two aspects, debit and credit | w:Double-entry bookkeeping | Every transaction recorded will keep this equation in balance.
+x| Double-entry bookkeeping is a way for a business to keep track of its money by writing down every payment in two places. | w:Double-entry bookkeeping | every financial transaction is recorded with equal and opposite entries
+x| Buy a machine for 100, and the books say 100 more in machines and 100 less in cash. | w:Double-entry bookkeeping | a company can buy a new piece of equipment (increasing an asset), it can spend cash (reducing an asset)
+x| The two sides must come to the same sum, so a mistake shows itself. | w:Double-entry bookkeeping | allow detection of errors or fraud
 d| w:Double-entry bookkeeping | the firm's ledger of 1299–1300 evidences full double-entry bookkeeping
 d| w:Double-entry bookkeeping | Giovannino Farolfi & Company, a firm of Florentine merchants headquartered in Nîmes
 d| peragallo-1938 | Massari of the Commune of Genoa, dating from the year 1340
+t| thought
 s| In the city books of Genoa for 1340, debits stand on the left-hand page and credits on the right. | peragallo-1938 | the credits on the right-hand page
 s| The merchants did it for almost two hundred years before a friar, Luca Pacioli, printed how in 1494. | w:Double-entry bookkeeping | first codified the system in his mathematics textbook Summa de arithmetica, geometria, proportioni et proportionalità published in Venice in 1494 | mt-pacioli | a treatise on double-entry bookkeeping
 s| It did not need the new Indian digits: the Genoa ledger is in Roman numerals from end to end. | peragallo-1938 | Roman numerals are used throughout, and the ledger is written in Latin
 ?| How old it is depends on how strict you are. A money changers' book from a fair in Bologna already has part of the method; a full example is a ledger of 1299. | w:Double-entry bookkeeping | utilizes a relatively progressed version of double-entry ... though some standardization shown in later records is missing | w:Double-entry bookkeeping | the firm's ledger of 1299–1300 evidences full double-entry bookkeeping
 <| coins | Money changers already kept books of the coins they took and paid, and the new way wrote each payment twice. | peragallo-1938 | every community had its own money of account | w:Double-entry bookkeeping | kept by money changers working at a regional fair in Bologna
 
-@cubic-equation | Impossible numbers that work | 1545 | 1545 to 1572 | Milan and Bologna, Italy | comp | The rule for a new kind of equation leads through the square root of a negative number and still comes out right.
+@cubic-equation | Complex numbers | 1545 | 1545 to 1572 | Milan and Bologna, Italy | comp | The rule for a new kind of equation leads through the square root of a negative number and still comes out right.
+a| Impossible numbers that work
 =| mt-cardan | the formula sometimes involved square roots of negative numbers even though the answer was a 'proper' number
+x| Complex numbers are an idea in mathematics: numbers made of two parts, an ordinary number and some amount of a special number called i. | w:Complex number | where a and b are real numbers, and i is the imaginary unit | w:Complex number | is called the real part of
+x| An ordinary number times itself never gives a number below zero, but i times itself gives minus one. | w:Complex number | any nonzero real number, whether positive or negative, squares to a positive number | w:Complex number | and i is the imaginary unit, a number that satisfies the equation ⁠i2=−1⁠
+x| People had thought that such a number was impossible, until it helped them to solve equations with ordinary answers. | w:Complex number | taking the square root of a negative number was historically considered impossible | w:Complex number | such square roots were found helpful for determining the real solutions of cubic equations
 d| mt-cardan | In 1545 Cardan published his greatest mathematical work Artis magnae sive de regulis algebraicis liber unus
 d| mt-bombelli | The first three were published in 1572
+t| thought
 s| Tartaglia found the general rule for cubic equations while a public contest was running. | mt-cubic | only 8 days before the problems were to be collected, Tartaglia had found the general method for all types of cubics
 s| Cardano swore on the Gospels never to publish it, and then he did. | mt-cardan | I swear to you, by God's holy Gospels, and as a true man of honour, not only never to publish your discoveries | mt-cardan | In it he gave the methods of solution of the cubic and quartic equations which he had learnt from Tartaglia.
 s| He had found out that Tartaglia was not the first to have the rule, and so felt free to print it. | mt-cardan | he had discovered in 1543 that Tartaglia was not the first to solve the cubic equation by radicals and therefore felt that he could publish
@@ -269,36 +387,55 @@ s| Rafael Bombelli, an engineer who drained marshes, wrote down how to calculate
 <| algebra | The new rule is itself algebra: a set of steps that solves every equation of one kind, as older rules did for simpler ones. | mt-cardan | the first Latin treatise devoted solely to algebra | mt-cubic | Al-Khwarizmi gives the rule for solving each type of equation, essentially the familiar quadratic formula
 <| south-asia-debt-numbers | The rule solved only one kind of equation, and numbers below zero let people turn the other kinds into that one. | mt-cubic | without the Hindu's knowledge of negative numbers, dal Ferro would not have been able to use his solution of the one case
 
-@decimal-point | Decimals for everyone | 1585 | 1585 | Leiden, Netherlands | comp | Parts of a whole are written as tenths, tenths of tenths and so on.
+@decimal-point | Decimal fractions | 1585 | 1585 | Leiden, Netherlands | comp | Parts of a whole are written as tenths, tenths of tenths and so on.
+a| Decimals for everyone
 =| mt-stevin | presented the first elementary and thorough account of decimal fractions and introduced their use in mathematics | mt-stevin | The Arts of Tenths
+x| A decimal fraction is a way to write a part of a whole with tenths, hundredths and so on, as in 4.69. | w:Fraction | is a fraction whose denominator is an integer power of ten, commonly expressed using decimal notation
+x| The point shows where the whole number ends and the part begins. | w:Decimal separator | is a symbol that separates the integer part from the fractional part of a number written in decimal form
+x| With such numbers you add and multiply just as you do with whole ones, and need no other fractions. | w:Simon Stevin | how to perform all computations whatsoever by whole numbers without fractions
+x| Others had used them long before, but Stevin's small book brought them into use in Europe. | mt-stevin | they had been used by the Arabs and the Chinese long before Stevin's time | mt-stevin | he did introduce their use in mathematics in Europe
 d| mt-stevin | In 1585 he published La Thiende ... a twenty-nine page booklet
 d| mt-stevin | he moved to Leiden in 1581 where he first attended the Latin school, then he entered the University of Leiden in 1583
+t| thought
 s| Simon Stevin wrote the little book for people who work: surveyors, carpet makers, wine gaugers and merchants. | mt-stevin | stargazers, surveyors, carpet-makers, wine-gaugers, mint-masters and all kind of merchants
 s| He was not the first, for the Arabs and the Chinese had decimals long before. | mt-stevin | they had been used by the Arabs and the Chinese long before Stevin's time
 s| In the tenth century al-Uqlidisi already had a sign for the decimal place. | mt-uqlidisi | Al-Uqlidisi uses decimal fractions as such, appreciates the importance of a decimal sign, and suggests a good one.
 s| An English translation of the booklet gave Thomas Jefferson the idea of a decimal currency. | mt-stevin | it was this translation which inspired Thomas Jefferson to propose a decimal currency
 <| numbers-west | Tenths and tenths of tenths use the ten digits with their places, and these had to reach Europe first. | mt-fib | Liber abaci introduced the Hindu-Arabic place-valued decimal system and the use of Arabic numerals into Europe.
 
-@letters-for-numbers | Letters for numbers | 1591 | 1591 | Tours, France | comp | Algebra gets letters both for the number you look for and for the numbers you know.
+@letters-for-numbers | Symbolic algebra (letters for numbers) | 1591 | 1591 | Tours, France | comp | Algebra gets letters both for the number you look for and for the numbers you know.
 =| mt-viete | He used vowels for the unknowns and consonants for known quantities.
+x| Symbolic algebra is a way of writing math in which letters stand for numbers. | mt-viete | He suggested using letters as symbols for quantities, both known and unknown
+x| Before it, a problem and its answer were written out in words and shortened words. | w:Algebra | described equations and their solutions using words and abbreviations until the 16th and 17th centuries
+x| Viète took vowels, such as A, for the numbers he was looking for, and consonants, such as B, for the numbers he knew. | mt-viete | He used vowels for the unknowns and consonants for known quantities
 d| mt-viete | the first systematic algebraic notation in his book In artem analyticam isagoge published at Tours in 1591
+t| thought
 s| François Viète was trained as a lawyer and did mathematics as an amateur. | mt-viete | was a French amateur mathematician and astronomer | mt-viete | After graduating with a law degree in 1560, Viète entered the legal profession
 s| Our habit of x for the unknown and a for the known came later, from Descartes. | mt-viete | letters near the beginning of the alphabet represent known quantities ... letters near the end represent unknown quantities was introduced later by Descartes
 <| cubic-equation | It built on the algebra of the Italians who had found rules for harder equations, even through impossible numbers. | mt-viete | based his work on the Italian mathematicians such as Cardan, and the work of ancient Greek mathematicians
 
 @slide-rule | Slide rule | 1630 | About 1622 to 1632 | England | comp | Two rulers marked with logarithms slide past each other and multiply by adding lengths.
 =| smith-slide | marked with linear or logarithmic scales, some on a moving slide and some stationary on the base of the instrument
+x| A slide rule is a tool for doing sums by hand: it looks like a ruler, with a strip in the middle that slides. | w:Slide rule | is a hand-operated mechanical calculator | w:Slide rule | similar in name and appearance to a standard ruler | w:Slide rule | a center strip that can move lengthwise relative to the frame
+x| To multiply, you slide the start of one scale to the first number on the other, and then you can read off the answer. | w:Slide rule | a number to be multiplied on one logarithmic-scale ruler can be aligned with the start of another such ruler | w:Slide rule | the product of the two numbers can be read
+x| It was faster than working on paper, but it gave only about three figures of the answer. | w:Slide rule | It made calculations faster and less error-prone than evaluating on paper | w:Slide rule | is about three decimal significant digits
+x| Then the pocket calculator came. | w:Slide rule | Before the advent of the scientific pocket calculator, it was the most commonly used calculation tool in science and engineering
 d| w:Slide rule | The slide rule was invented around 1620–1630
 d| mt-oughtred | It was published in London in 1632 under the title The Circles of Proportion and the Horizontal Instrument.
+t| made
 s| Edmund Gunter first drew the scale on one ruler two feet long. | mt-oughtred | plotted a logarithmic scale along a single straight two foot long ruler
 s| William Oughtred put two of them side by side, so that no dividers were needed. | mt-oughtred | he used two Gunter rulers so that he could do away with the dividers
 s| Engineers, scientists and navigators worked with slide rules until about 1970. | smith-slide | until about 1970, slide rules served as the principal calculating instruments for engineers, scientists, electricians, navigators
 ?| Oughtred and his pupil Delamain quarreled over the round version. Delamain was first in print. | mt-oughtred | the most famous were John Wallis, John Pell, Seth Ward, Christopher Wren and Richard Delamain | mt-oughtred | In 1630 Oughtred invented a circular slide rule. | mt-oughtred | Delamain certainly published a description of a circular slide rule before Oughtred.
 <| logarithms | The slide rule's scale is a row of logarithms drawn as lengths. | mt-oughtred | plotted a logarithmic scale along a single straight two foot long ruler | w:Slide rule | shortly after John Napier's publication of the concept of the logarithm
 
-@curves-as-sums | Curves as equations | 1637 | 1637 | Leiden, Netherlands | comp | A curve is written as an equation, so algebra can answer questions about shapes.
+@curves-as-sums | Analytic geometry (curves as equations) | 1637 | 1637 | Leiden, Netherlands | comp | A curve is written as an equation, so algebra can answer questions about shapes.
 =| mt-descartes | includes his application of algebra to geometry from which we now have Cartesian geometry
+x| Analytic geometry is a kind of mathematics in which a shape is written down as an equation. | w:Cartesian coordinate system | geometric shapes (such as curves) can be described by equations involving the coordinates of points of the shape
+x| Each point on the paper gets two numbers, which tell how far it is from two lines that cross. | w:Cartesian coordinate system | specifies each point uniquely by a pair of real numbers called coordinates | w:Cartesian coordinate system | signed distances to the point from two fixed perpendicular oriented lines
+x| Take all the points where the first number times itself plus the second number times itself makes 4, and you have a circle. | w:Cartesian coordinate system | a circle of radius 2, centered at the origin of the plane, may be described as the set of all points | w:Cartesian coordinate system | whose coordinates x and y satisfy the equation
 d| mt-descartes | The treatise was published at Leiden in 1637
+t| thought
 s| René Descartes put it in an appendix to a book about right thinking. | mt-descartes | Three appendices to this work were La Dioptrique ... Les Météores ... and La Géométrie
 s| He sorted curves by the degree of their equations. | sep-desc | an algebraic classification of curves that is based on the degree of the equations used to represent these curves
 s| Isaac Newton learned from it on the way to calculus. | mt-calculus | Descartes' method and Hudde's Rule were important in influencing Newton.
@@ -308,18 +445,28 @@ s| Isaac Newton learned from it on the way to calculus. | mt-calculus | Descarte
 
 @adding-machine | Adding machine | 1642 | 1642 to 1645 | Rouen, France | comp | Toothed wheels add numbers and carry the tens by themselves.
 =| chm-pascaline | The Pascaline was operated by inserting a stylus ... in a toothed wheel, then rotating the wheel until it hit a stop | chm-pascaline | internal carry mechanism used falling weights instead of linked gears
+x| An adding machine is a machine with wheels inside that adds numbers for you. | w:Adding machine | An adding machine is a class of mechanical calculator | chm-pascaline | a machine that could add
+x| You put a small stick into a toothed wheel at the number you want and turn the wheel until it stops. | chm-pascaline | inserting a stylus at, say, the number "3" position in a toothed wheel, then rotating the wheel until it hit a stop
+x| When one wheel is full, a falling weight inside carries one over to the next wheel. | w:Pascaline | carries to rapidly cascade from one digit to another | chm-pascaline | internal carry mechanism used falling weights instead of linked gears
+x| Pascal's father had long sums to do for his work with taxes, and the machine was meant to help him. | w:Pascaline | the laborious arithmetical calculations required by his father's
 d| mt-pascal | He worked on it for three years between 1642 and 1645.
 d| mt-pascal | the Pascal family left Paris to live in Rouen where Étienne had been appointed as a tax collector for Upper Normandy
+t| made
 s| Blaise Pascal made it to help his father, who collected taxes. | chm-pascaline | he invented for his father, a tax collector, a machine that could add
 s| Fifty trial machines were made in ten years, but few were sold. | mt-pascal | By 1652 fifty prototypes had been produced, but few machines were sold
 ?| It is often called the first. Wilhelm Schickard in Germany had built two calculators about twenty years earlier. | mt-pascal | Pascal invented the first digital calculator to help his father with his work collecting taxes. | chm-pascaline | Schickard built two calculators around 1623.
 <| gears | The machine is made of toothed wheels, and each digit is dialed on one. | chm-pascaline | in a toothed wheel, then rotating the wheel until it hit a stop | w:Pascaline | shrink and adapt for his purpose a lantern gear, used in turret clocks and water wheels
-<| mechanical-clock | A strong gear taken from very large clocks was made small and put into the machine. | w:Pascaline | he adopted a component of very large clocks, shrinking and adapting for his purpose the robust gears that can be found in a turret clock
+<| mechanical-clock | A hard push on the wheels must not break the machine, so Pascal took a strong gear from very large clocks and made it small. | w:Pascaline | shrinking and adapting for his purpose the robust gears that can be found in a turret clock mechanism | w:Pascaline | This could easily handle the strength of an operator input
 
-@chance | The sums of chance | 1654 | 1654 | Paris and Toulouse, France | comp | Two men work out by letter what an unfinished game of chance is worth to each player.
+@chance | Probability theory | 1654 | 1654 | Paris and Toulouse, France | comp | Two men work out by letter what an unfinished game of chance is worth to each player.
+a| The sums of chance
 =| fermat-pascal | the problem of the division of a stake between two players whose game was interrupted before its close
+x| Probability theory is the part of mathematics that works out how likely a thing is to happen. | w:Probability | concerns events and numerical descriptions of how likely they are to occur
+x| It gives everything that can happen a number from 0 to 1, and the larger the number, the more likely the thing is. | w:Probability | is a number between 0 and 1; the larger the probability, the more likely an event is to occur
+x| When you toss a coin, heads and tails are equally likely, so each of them gets one half. | w:Probability | the two outcomes ("heads" and "tails") are both equally probable | w:Probability | is 1/2 (which could also be written as 0.5 or 50%)
 d| fermat-pascal | The problem was proposed to Pascal and Fermat, probably in 1654, by the Chevalier de
 d| fermat-pascal | I plainly see that the truth is the same at Toulouse and at Paris.
+t| thought
 s| A gambler, the Chevalier de Méré, had asked Pascal about dice. | fermat-pascal | a gambler who is said to have had unusual ability | fermat-pascal | the problem of the dice by several persons, as M. le chevalier de Méré, who proposed the question to me
 s| The puzzle was old. Luca Pacioli had tried it in 1494 and got it wrong. | fermat-pascal | Italian writers of the fifteenth and sixteenth centuries, notably Pacioli (1494) | mt-pacioli | Pacioli studied the problem of points ... although the solution he gave is incorrect
 s| They worked out what each throw that was not played was worth in money. | fermat-pascal | that is the value of the fourth throw supposing that one has already made the preceding plays
@@ -328,7 +475,12 @@ s| These letters are where the theory of probability begins. | mt-pascal | In co
 
 @life-table | Table of deaths | 1662 | 1662 | London | comp | A shopkeeper turns fifty years of death lists into tables and finds patterns in them.
 =| morabia-2013 | he produced the first known tables of health data
+x| A table of deaths, or life table, is a list in columns that shows, age by age, how many people die. | w:Demography | a life table, which summarizes mortality separately at each age
+x| John Graunt's book of 1662 holds an early, simple form of one. | w:Demography | Bills of Mortality (1662) by John Graunt, which contains a primitive form of life table
+x| Tables of numbers were so new that he had to explain in the book how to read them. | connor-2022 | So original was his use of numerical tables that he thought it necessary to include instructions on how to read them
+x| Mathematicians such as Edmond Halley then worked the table out further, and the sums for life insurance are based on it. | w:Demography | Mathematicians, such as Edmond Halley, developed the life table as the basis for life insurance mathematics
 d| morabia-2013 | published a book in 1662 entitled Natural and Political Observations Made Upon the Bills of Mortality
+t| thought
 s| Lists of the dead in London had come out every week since 1603. | connor-2022 | The Bills were published weekly from 1603
 s| Most buyers only checked if the plague was coming, so that they could leave town. | connor-2022 | looked only at changes in the numbers of deaths, especially in time of plague ... those who could afford to leave the city might do so
 s| John Graunt, a cloth dealer, read the old sheets as one great table. | connor-2022 | a largely self-educated London draper | morabia-2013 | To make sense of the 50 years of weekly bills, maybe 2500 sheets
@@ -338,18 +490,28 @@ s| He followed how a group born together dies out year by year, which prepared t
 
 @calculus | Calculus | 1684 | 1666 to 1684 | England, and Hanover, Germany | comp | A way to do exact sums about things that change all the time, such as a moving point that draws a curve.
 =| mt-calculus | Newton thought of a particle tracing out a curve with two moving lines which were the coordinates.
+x| Calculus is the part of mathematics that deals with things that keep changing. | w:Calculus | is the branch of mathematics that studies continuous change
+x| One half of it finds how fast a thing changes at one moment, such as the speed of a ball. | w:Calculus | Differential calculus studies instantaneous rates of change and slopes of curves | w:Calculus | how the position is changing in time, that is, it is the velocity of the ball
+x| The other half adds things up, such as the area under a curved line. | w:Calculus | integral calculus studies accumulation of quantities and areas under or between curves
+x| Simple algebra tells how far a thing goes at a steady speed, and calculus can tell it also when the speed changes. | w:Calculus | In elementary algebra, one can calculate the distance traveled over time by an object moving at a constant velocity | w:Calculus | one can calculate the distance that an object travels even when the velocity varies
 d| mt-calculus | Newton wrote a tract on fluxions in October 1666.
 d| mt-leibniz | In 1684 Leibniz published details of his differential calculus
+t| thought
 s| Isaac Newton began it at home in the country, when plague closed his university. | mt-newton | when the plague closed the University in the summer of 1665 and he had to return to Lincolnshire
 s| He did not get it printed. Leibniz found it by himself and published first. | mt-newton | he laid the foundations for differential and integral calculus, several years before its independent discovery by Leibniz | mt-newton | Newton failed to get it published and it did not appear in print until John Colson produced an English translation in 1736
 s| The signs we write today are those of Leibniz. | mt-leibniz | developed the present day notation for the differential and integral calculus
 ?| Newton believed that Leibniz had stolen his method. Historians now say that each found it alone. | mt-leibniz | clearly written by Newton believing that Leibniz had stolen his methods | mt-newton | several years before its independent discovery by Leibniz
 <| curves-as-sums | The calculus works on curves that are written as equations, and that way of writing them had come a little before. | mt-newton | He then turned to Oughtred's Clavis Mathematica ... and Descartes' La Géométrie | mt-calculus | Descartes' method and Hudde's Rule were important in influencing Newton.
 
-@seven-bridges | Maps of dots and lines | 1736 | 1735 to 1736 | Königsberg, Prussia (solved in St Petersburg) | comp | Leonhard Euler turns a town into land and bridges only, and proves that a walk is impossible.
+@seven-bridges | Graph theory (maps of dots and lines) | 1736 | 1735 to 1736 | Königsberg, Prussia (solved in St Petersburg) | comp | Leonhard Euler turns a town into land and bridges only, and proves that a walk is impossible.
 =| w:Seven Bridges of Königsberg | eliminating all features except the list of land masses and the bridges connecting them
+x| Graph theory is a part of mathematics that studies how things are joined, drawn as dots with lines between them. | w:Graph theory | is a branch of mathematics that studies graphs, mathematical structures for modelling pairwise relations between objects | w:Graph theory | made up of vertices (also called nodes or points) which are connected by edges (also called arcs, links, or lines)
+x| It began with a puzzle about a town: each piece of land became a dot, and each bridge a line. | w:Seven Bridges of Königsberg | one replaces each land mass with an abstract "vertex" or node, and each bridge with an abstract connection | w:Seven Bridges of Königsberg | laid the foundations of graph theory
+x| Whether a line is straight or crooked does not matter, only which dots it joins. | w:Seven Bridges of Königsberg | whether the edges drawn are straight or curved | w:Seven Bridges of Königsberg | only serves to record which pair of vertices (land masses) is connected by that bridge
+x| Computer scientists draw networks in the same way. | w:Graph theory | are graphs that are used to represent networks of communication
 d| mt-topology | In 1736 Euler published a paper on the solution of the Königsberg bridge problem
 d| w:Seven Bridges of Königsberg | Euler's work was presented to the St. Petersburg Academy on 26 August 1735
+t| thought
 s| The question was if one could cross all seven bridges of the town once and only once. | w:Seven Bridges of Königsberg | devise a walk through the city that would cross each of those bridges once and only once
 s| Euler showed that nobody can. | w:Seven Bridges of Königsberg | Euler proved that the problem has no solution.
 s| It was a new kind of geometry, in which distance does not matter. | mt-topology | he was dealing with a different type of geometry where distance was not relevant
@@ -357,9 +519,14 @@ s| It was a new kind of geometry, in which distance does not matter. | mt-topolo
 
 @arithmometer | Office calculator | 1850 | 1820 to about 1850 | Paris | comp | A calculating machine is made in numbers and sold to offices.
 =| mhs-arith | the machine was solid, dependable and successful, an industrial product manufactured in quantity
+x| An arithmometer is a calculating machine that was strong enough for an office to use every day. | w:Arithmometer | mechanical calculator strong and reliable enough to be used daily in an office environment
+x| You set a number with sliders and turn a handle, and the machine adds that number to the result. | mhs-arith | One turn of the handle adds the value set on the sliders to the result dials
+x| To multiply the number by 5, you turn the handle five times. | mhs-arith | turning the handle, say, 5 times multiplies the given number by 5
+x| It took over sums that people had done, and a person who did sums was then called a computer. | w:Arithmometer | made it a key player in the move from human computers to calculating machines | w:Human computer | a person performing mathematical calculations, before electronic calculators became available
 d| mhs-arith | sustained production of the arithmometer – either individually or in small batches – first began seriously in about 1850
 d| mhs-arith | Thomas's arithmometer was first made public in 1820 when he was granted a five year patent
 d| mhs-arith | who actually made it, the Parisian mécanicien and clockmaker, Devrine
+t| made
 s| Its inventor, Charles Xavier Thomas, had other work: he was the director of an insurance company. | mhs-arith | he was the director of an insurance company, and was presumably preoccupied with this work for most of his professional life
 s| He patented the machine in 1820 and then left it for more than twenty years. | mhs-arith | the apparent absence of any promotional effort for over two decades
 s| He hoped to see it in banks and counting houses. | mhs-arith | it 'ought to render important services in counting houses, banks, exchanges
@@ -368,8 +535,12 @@ s| Its price kept it out of most of them. | mhs-arith | it was identified as the
 
 @cash-register | Cash register | 1879 | 1878 to 1879 | Dayton, US | comp | A machine counts each sale and shows the price to everybody in the shop.
 =| smith-cash | introduced pop-up numbers to indicate sales | smith-cash | A mechanism inside the machine recorded total sales.
+x| A cash register is a machine in a shop that keeps count of every sale and adds up the money. | w:Cash register | is a mechanical or electronic device for registering and calculating transactions at a point of sale | w:Cash register | a machine that would record each sales transaction
+x| The clerk presses keys for the price, and the price shows on the machine. | smith-cash | a row of keys for entering amounts from 5 cents to 95 cents | smith-cash | introduced pop-up numbers to indicate sales
+x| When the shop closes, the owner compares the total with the money in the drawer and sees if any is missing. | w:Cash register | producing a total at the close of the business day that could be compared to the amount of money in the till | w:Cash register | to determine if any was missing
 d| w:Cash register | invented and patented his first machine, the Ritty Model I (also known as the Ritty Dial) in 1879
 d| smith-cash | Ritty, a pub owner from Dayton, Ohio
+t| made
 s| James Ritty owned a bar and thought that his staff were putting the money in their own pockets. | w:Cash register | believed his employees were embezzling by pocketing cash from customers
 s| The story goes that he saw, on a voyage across the Atlantic, a counter for the turns of the propeller. | smith-cash | reportedly saw a counter used to count the revolutions of the propeller of a ship on an Atlantic voyage in 1878
 s| He called his machine the Incorruptible Cashier. | smith-cash | their first commercial model, sold as "Ritty's Incorruptible Cashier,"
@@ -379,6 +550,7 @@ s| He called his machine the Incorruptible Cashier. | smith-cash | their first c
 @first-program | First program on paper | 1843 | 1843 | London | comp | Ada Lovelace prints, step by step, how a machine that does not exist would work out a row of hard numbers.
 =| chm-ada | The Notes included the first published description of a stepwise sequence of operations for solving certain mathematical problems
 d| mt-lovelace | Lovelace's Notes were published in Richard Taylor's Scientific Memoirs Volume 3 in 1843
+t| thought
 s| She had translated a paper about Babbage's engine, and her own notes came out three times as long. | mt-lovelace | The notes of the Countess of Lovelace extend to about three times the length of the original memoir.
 s| She saw that such a machine could work on other things than numbers, for example music. | chm-ada | She speculated that the Engine 'might act upon other things besides number
 ?| Many call it the first computer program. Babbage wrote that he had worked out the sums for that example himself. | mt-lovelace | gave what many consider to be the first ever computer program | mt-lovelace | relating to the numbers of Bernoulli, which I had offered to do to save Lady Lovelace the trouble
@@ -387,26 +559,41 @@ s| She saw that such a machine could work on other things than numbers, for exam
 
 @correlation | Correlation | 1888 | 1888 | London | comp | One number says how closely two things go together, such as the length of an arm and the height of a person.
 =| mt-galton | He defined an index of correlation as a measure of the degree to which the two were related.
+x| Correlation is a measure in mathematics of how closely two things are linked. | mt-galton | as a measure of the degree to which the two were related
+x| It is a number between minus 1 and 1, and 1 means a perfect match. | w:Pearson correlation coefficient | the result always has a value between −1 and 1 | w:Pearson correlation coefficient | 1 would represent an unrealistically perfect correlation
+x| The ages and heights of the children in a school would give a number above 0 and below 1. | w:Pearson correlation coefficient | age and height of a sample of children from a school to have a Pearson correlation coefficient significantly greater than 0, but less than 1
+x| It does not prove that one thing causes the other. | w:Correlation | The presence of a correlation is not sufficient to infer the presence of a causal relationship
 d| mt-galton | In 1888 he also examined the size of two different organs from the same person
+t| thought
 s| Francis Galton began with sweet peas, sent to seven friends in packets sorted by weight. | stanton-2001 | Galton had distributed packets of sweet pea seeds to seven friends; each friend received seeds of uniform weight
 s| He drew the daughters' size against the mothers' size and laid a straight line through the dots by hand. | stanton-2001 | he was able to draw, by hand, a single line that fit all the data reasonably well
 s| The measure is named after Karl Pearson, who did the full mathematics, but the idea was Galton's. | stanton-2001 | it was the imagination of Sir Francis Galton that originally conceived modern notions of correlation and regression
 s| Galton also founded eugenics, and is remembered for that too. | mt-galton | famous -- or infamous -- as "the father of eugenics"
 <| curves-as-sums | Pairs of sizes are drawn as dots on a chart, as curves are, and the slope of a line through them gives the number. | mt-galton | He was able to draw the plots in such a way that the coefficient of regression became the slope of the regression line. | stanton-2001 | a two-dimensional diagram plotting the sizes of daughter peas against the sizes of mother peas
 
-@enigma | Cipher machine | 1918 | 1918 to 1923 | Berlin | comp | A keyboard, wired wheels and small lamps turn each letter into another, and the wiring changes with every key.
+@enigma | Enigma, a cipher machine | 1918 | 1918 to 1923 | Berlin | comp | A keyboard, wired wheels and small lamps turn each letter into another, and the wiring changes with every key.
 =| w:Enigma machine | The rotor mechanism changes the electrical connections between the keys and the lights with each keypress.
+x| Enigma is a machine that turns a message into secret writing, and it looks like a typewriter. | bp-enigma | resembled a typewriter | w:Enigma machine | is a cipher device developed and used in the early- to mid-20th century to protect commercial, diplomatic, and military communication
+x| You press the key of a letter, and a lamp shows the letter to write down in its place. | bp-enigma | The operator pressed the key for the plaintext letter of the message and the enciphered letter lit up on the lamp board
+x| Wheels inside turn at each press, so the same letter can come out differently the next time. | bp-enigma | interchangeable rotors, which rotated every time a key was pressed to keep the cipher changing | w:Enigma machine | every letter is encrypted with a different cryptographic key
+x| A person who sets a second machine the same way can type in the secret letters and read the message. | w:Enigma machine | Entering ciphertext transforms it back into readable plaintext | w:Enigma machine | the receiving station would have to know and use the exact settings employed by the transmitting station
 d| w:Enigma machine | patented ideas for a cipher machine in 1918 and began marketing the finished product under the brand name Enigma in 1923
 d| w:Arthur Scherbius | The machine was developed by the firm Scherbius & Ritter in Wannsee in Berlin.
+t| made
 s| Arthur Scherbius, a German engineer, meant it for business. | bp-enigma | was invented by a German engineer Arthur Scherbius shortly after WW1 | w:Enigma machine | initially targeted at commercial markets
 s| The wheels turned at every key, so the cipher never stood still. | bp-enigma | a series of interchangeable rotors, which rotated every time a key was pressed to keep the cipher changing continuously
 <| light-bulb | Each answer shows as a small lamp behind a letter, and the lamps are electric bulbs. | w:Enigma machine | a series of lamps, one for each letter
 <| dry-battery | The current that runs through the wired wheels and lights the lamps comes from a battery. | w:Enigma machine | Current, typically from a battery, flows through the pressed key
 
-@field-trials | Fair tests in a field | 1925 | 1919 to 1925 | Rothamsted, England | comp | Chance decides which plot gets which treatment, so that good soil cannot favor one side.
+@field-trials | Randomized experiment | 1925 | 1919 to 1925 | Rothamsted, England | comp | Chance decides which plot gets which treatment, so that good soil cannot favor one side.
+a| Fair tests in a field
 =| mt-fisher | There he studied the design of experiments by introducing the concept of randomisation and the analysis of variance
+x| A randomized experiment is a test in which chance decides who or what gets which treatment. | w:Randomized experiment | randomization involves randomly allocating the experimental units across the treatment groups
+x| On a farm, for example, the field is split into plots, and a draw decides what each plot gets. | w:The Design of Experiments | randomly allocating treatments to plots
+x| The soil is not the same everywhere, and chance evens out such differences, also those that nobody thought of. | mt-fisher | to minimise the disturbances due to heterogeneity of soils | w:Randomized experiment | reduces bias by equalising other factors that have not been explicitly accounted for
 d| mt-fisher | in particular Statistical Methods for Research Workers (1925) ran to many editions
 d| w:Ronald Fisher | In 1919, he began working at the Rothamsted Experimental Station in Hertfordshire, where he would remain for 14 years.
+t| thought
 s| Ronald Fisher was hired to see what could be made of a mountain of crop records that went back to 1842. | w:Ronald Fisher | to investigate the feasibility of analysing the vast amount of crop data accumulated since 1842
 s| The records came from John Bennet Lawes, a maker of artificial fertilizer, who had started trials on his own land. | w:Rothamsted Research | founded one of the first artificial fertilizer manufacturing factories in 1842, on his 16th-century estate, Rothamsted Manor
 s| His handbook carried the method into laboratories everywhere. | mt-fisher | procedures now used throughout the world | mt-fisher | It was a handbook for the methods for the design and analysis of experiments which he had developed at Rothamsted.
@@ -415,8 +602,13 @@ s| His handbook carried the method into laboratories everywhere. | mt-fisher | p
 
 @switch-logic | Logic made of switches | 1937 | 1937 | Massachusetts, US | comp | Claude Shannon shows that a circuit of switches follows Boole's sums, so any logic can be wired.
 =| quanta-shannon | applied a mathematical discipline called Boolean algebra to the analysis and synthesis of switching circuits | w:Claude Shannon | proving that these circuits could solve all problems that Boolean algebra could solve
+x| This is an idea, not a machine: electric switches, joined in the right way, can work out whether something is true or false. | w:Claude Shannon | Shannon diagramed switching circuits that could implement the essential operators of Boolean algebra | w:Boolean algebra | the values of the variables are the truth values true and false
+x| It works because the algebra of George Boole has only two values, 1 and 0, and the contacts of a switch have only two as well, closed and open. | w:Boolean algebra | the truth values true and false, usually denoted by 1 and 0 | w:Relay | uses an electromagnet to close or open the contacts
+x| Such switches can even add numbers. | w:Claude Shannon | he presented diagrams of several circuits, including a digital 4-bit full adder
+x| Before that, planning a circuit was an art; now it was something to calculate, and digital computers are built on it. | quanta-shannon | turning circuit design from an art into a science | w:Claude Shannon | thereby establishing the theory behind digital computing and digital circuits
 d| w:Claude Shannon | A Symbolic Analysis of Relay and Switching Circuits (1937)
 d| quanta-shannon | he wrote a master's thesis at the Massachusetts Institute of Technology
+t| thought
 s| Shannon was a student who worked with an early mechanical computer. | mt-shannon | he also worked on the differential analyser, an early type of mechanical computer
 s| It was only his master's thesis. | mt-shannon | Shannon wrote a Master's thesis A Symbolic Analysis of Relay and Switching Circuits
 W| 90 | Boole wrote about logic in 1847. The match with switches was seen only when telephone exchanges were full of relays and Shannon, who had studied Boole, looked at their circuits. | w:Claude Shannon | where he was introduced to the work of George Boole | w:Boolean algebra | In the 1930s, while studying switching circuits, Claude Shannon observed that one could also apply the rules of Boole's algebra in this setting
@@ -435,19 +627,31 @@ s| Alan Turing's machine worked from a guess at a few words of the message. | tn
 <| enigma | It has the same kind of turning wheels as the cipher machine, and runs through their settings until one fits. | w:Enigma machine | to search for rotor settings
 <| motor | An electric motor turned the drums through all the settings. | w:Bombe | The top drums were all driven in synchrony by an electric motor.
 
-@dice-method | Answers by rolling dice | 1946 | 1946 to 1948 | Los Alamos, US | comp | When a sum is too hard, a computer plays the game many times with random numbers and counts the results.
+@dice-method | Monte Carlo method | 1946 | 1946 to 1948 | Los Alamos, US | comp | When a sum is too hard, a computer plays the game many times with random numbers and counts the results.
+a| Answers by rolling dice
 =| mt-ulam | searched for solutions to mathematical problems using a statistical sampling method with random numbers
+x| The Monte Carlo method is a way to find an answer by trying something many times at random and counting how it comes out. | w:Monte Carlo method | computational algorithms based on repeated random sampling for obtaining numerical results
+x| To learn how often a card game can be won, for example, you deal the cards a hundred times and count the wins. | ethw-monte | he could simply lay out the cards one hundred times and count the number of successful plays
+x| The answer is close, not exact, but it can be had for problems that are too hard to work out. | w:Monte Carlo method | They can provide approximate solutions to problems too complex for mathematical analysis
+x| The name comes from a casino in Monaco. | w:Monte Carlo method | The name comes from the Monte Carlo Casino in Monaco
 d| ethw-monte | First conceived in 1946 by Stanislaw Ulam at Los Alamos
+t| thought
 s| Stanislaw Ulam was ill in bed and playing solitaire. | mt-ulam | in 1946 as I was convalescing from an illness and playing solitaires
 s| He asked himself how often a hand comes out, and saw that he could deal a hundred hands and count. | ethw-monte | he could simply lay out the cards one hundred times and count the number of successful plays
 s| It was first used in work on the hydrogen bomb. | ethw-monte | the method was first used to calculate neutron diffusion paths for the hydrogen bomb
 <| computer | It runs on a fast computer, which can play a game many times over. | ethw-monte | This was already possible to envisage with the beginning of the new era of fast computers | ethw-monte | that Ulam was thinking of was led at the time by the ENIAC
 <| chance | It works on any question that can be put as a game of chance, so the sums of chance are its base. | w:Monte Carlo method | Monte Carlo methods can be used to solve any problem having a probabilistic interpretation
 
-@stored-program | Program kept in memory | 1948 | 1948 | Manchester, England | comp | The instructions sit in the same fast memory as the numbers, so a new job no longer means new wiring.
+@stored-program | Stored-program computer | 1948 | 1948 | Manchester, England | comp | The instructions sit in the same fast memory as the numbers, so a new job no longer means new wiring.
+a| Program kept in memory
 =| mcr-baby | Access Memory was used not only to hold numbers involved in calculations, but to hold the program instructions | mcr-baby | running a different program only involved resetting part of the memory
+x| A stored-program computer is a computer that keeps its program, the list of orders it follows, in its own fast memory. | w:Stored-program computer | reads the program instructions it is executing directly from fast electronic storage
+x| To give the first one a new job, people changed part of the memory with a simple keyboard. | mcr-baby | running a different program only involved resetting part of the memory using a simple keyboard
+x| On the big computer ENIAC before it, the wiring had to be changed for each new job, and that could take days. | mcr-baby | rather than reconfiguring the electronic circuitry (this could take days on ENIAC)
+x| Almost every computer today works in the new way. | w:Manchester Baby | using the computer's memory to hold the program as well as the data | w:Manchester Baby | describing that computer architecture, still used in almost all computers
 d| mcr-baby | The world's first stored-program electronic digital computer successfully executed its first program on 21st June 1948.
 d| sep-comphist | The Manchester 'Baby', as it became known, was constructed by the engineers
+t| made
 s| The first program was seventeen instructions long. | sep-comphist | The tiny program, stored on the face of a cathode ray tube, was just seventeen instructions long.
 s| The machine was built only to test a new kind of memory. | mcr-baby | So the next step was to build a small computer around a CRT memory, to subject it to the "most effective and searching tests possible".
 s| The memory had to write every spot again all the time, and memory chips still do. | mcr-baby | Freddie Williams arranged to read the charge and then rewrite it continuously | mcr-baby | the principle is still used today to replenish charge on modern integrated circuit
@@ -459,10 +663,15 @@ s| Its maker had been a radar engineer until the end of the war. | sep-comphist 
 <| turing | The idea of a program kept in memory was in Turing's paper. | sep-comphist | Turing's 1936 paper — birthplace of the stored-program concept
 <| picture-tube | The memory was an ordinary picture tube, six inches across. | mcr-baby | 2048 bits were being stored on a standard single 6 inch diameter CRT
 
-@information-theory | The size of a message | 1948 | 1948 | New Jersey, US | comp | Any message can be measured in bits, and every line has a limit to how many it can carry.
+@information-theory | Information theory | 1948 | 1948 | New Jersey, US | comp | Any message can be measured in bits, and every line has a limit to how many it can carry.
+a| The size of a message
 =| quanta-shannon | he provided a formula for the maximum number of bits per second that can be reliably communicated in the face of noise
+x| Information theory is the mathematics of messages: how to measure them, store them and send them. | w:Information theory | the mathematical study of the quantification, storage, and communication of a particular type of mathematically defined information
+x| It measures how much a message tells you that you did not know, and the result of one toss of a coin is one bit. | w:Information theory | After looking at the coin, one gains information about the outcome | w:Information theory | with that one bit having been gained
+x| Noise on the line can spoil the signal, but a message that is sent slowly enough can still get through well. | quanta-shannon | a signal, which is corrupted by noise and then decoded by the receiver | quanta-shannon | If the flow rate is less than the capacity of the pipe, then the stream gets through reliably
 d| mt-shannon | Shannon published A Mathematical Theory of Communication in the Bell System Technical Journal (1948).
 d| mt-shannon | Shannon joined AT&T Bell Telephones in New Jersey in 1941
+t| thought
 s| A bit is one choice between two, like a switch that is on or off. | shannon-1948 | A device with two stable positions, such as a relay or a flip-flop circuit, can store one bit of information.
 s| A poem, a song and a film can all be turned into bits. | quanta-shannon | be it a Shakespeare sonnet, a recording of Beethoven's Fifth Symphony or a Kurosawa movie
 s| Shannon was the first to print the word, but he had it from John Tukey. | quanta-shannon | Shannon's paper is the first to use the word (though he said the mathematician John Tukey used it in a memo first)
@@ -470,10 +679,16 @@ s| Shannon was the first to print the word, but he had it from John Tukey. | qua
 <| logarithms | The size of a message is counted with a logarithm, so that two messages together count as the sum of both. | shannon-1948 | As was pointed out by Hartley the most natural choice is the logarithmic function.
 <| chance | The message and the noise on the line are both treated as matters of chance, so the sums of chance apply to them. | quanta-shannon | modeling both of these sources probabilistically
 
-@error-code | Code that mends itself | 1950 | 1947 to 1950 | New Jersey, US | comp | A few extra bits let a machine find a wrong bit in a message and put it right.
+@error-code | Error-correcting code (Hamming code) | 1950 | 1947 to 1950 | New Jersey, US | comp | A few extra bits let a machine find a wrong bit in a message and put it right.
+a| Code that mends itself
 =| mt-hamming | not only to determine if a single error had occurred but also, by adding extra parity checks, to detect where it had occurred
+x| An error-correcting code is a way to write a message so that small mistakes in it can be found and mended. | w:Error correction code | detect errors that may occur anywhere in the message, but often to correct a limited number of errors
+x| Computers keep everything as ones and zeros, called bits, and Hamming's code adds three check bits to every four. | w:Hamming code | which adds three parity bits to four bits of data
+x| Each check bit tells whether the number of ones in its group is even or odd, and the checks that fail point to the wrong bit. | w:Hamming code | indicates whether the number of ones (bit-positions with values of one) in the preceding data was even or odd | mt-hamming | by adding extra parity checks, to detect where it had occurred
+x| The simple check that people had before could notice a mistake but not mend it. | w:Hamming code | the simple parity code cannot correct errors
 d| mt-hamming | Error detecting and error correcting codes appeared in April 1950 in the Bell System Technical Journal
 d| mt-hamming | the offer of a position at the Bell Telephone Laboratories in New Jersey
+t| thought
 s| Richard Hamming left a job running on the computer over a weekend. | mt-hamming | Hamming set computers at Bell Labs to work on a particular problem over the weekend
 s| On Monday he found that it had hit an error and he had nothing. | mt-hamming | he discovered that an error had occurred early in the calculations and he had nothing to report
 s| If the machine can tell that something is wrong, he thought, it must be able to tell where. | mt-hamming | if the computer could detect when an error had occurred then it must be able to detect where it had occurred
@@ -482,10 +697,15 @@ s| On weekends no operators were there, so the machine simply moved on to the ne
 <| computer | A computer works out the extra bits and checks them by itself. | mt-hamming | large scale computing machines in which a large number of operations must be performed without a single error in the end result
 ~| relay | A computer built of relays made mistakes, and its user wanted it to find and mend its own wrong bits. | w:Hamming code | on the Bell Model V computer, an electromechanical relay-based machine
 
-@bayes | Learning from evidence | 1763 | 1763 | Tunbridge Wells and London | comp | A rule says how much to change your mind when new facts come in.
+@bayes | Bayes' theorem | 1763 | 1763 | Tunbridge Wells and London | comp | A rule says how much to change your mind when new facts come in.
+a| Learning from evidence
 =| mt-bayes | a method by which we might judge concerning the probability that an event has to happen, in given circumstances
+x| Bayes' theorem is a rule in mathematics for working out how likely a cause is, once you have seen what it did. | w:Bayes' theorem | allowing the probability of a cause to be found given its effect
+x| You begin with a guess, and with each new fact the rule gives you a better number for it. | w:Bayesian inference | to calculate a probability of a hypothesis, given prior evidence, and update it as more information becomes available
+x| Bayes asked it this way: something has happened so many times and failed so many times, so how likely is it to happen again? | mt-bayes | judge concerning the probability that an event has to happen, in given circumstances | mt-bayes | it has happened a certain number of times, and failed a certain other number of times
 d| w:Thomas Bayes | was read to the Royal Society in 1763 after Bayes's death
 d| mt-bayes | he became minister of the Presbyterian Chapel in Tunbridge Wells, 35 miles southeast of London
+t| thought
 s| Thomas Bayes was a country minister who never printed it. | w:Thomas Bayes | Bayes never published what would become his most famous accomplishment
 s| His friend Richard Price found it among his papers after his death. | mt-price | I now send you an essay which I have found among the papers of our deceased friend Mr Bayes
 s| It was Laplace in France who made it widely used. | w:Thomas Bayes | was in fact pioneered and popularised by Pierre-Simon Laplace
@@ -493,12 +713,18 @@ s| It was Laplace in France who made it widely used. | w:Thomas Bayes | was in f
 <| chance | Bayes asked the question of the sums of chance backwards, from what has happened, and used the same sums. | w:Thomas Bayes | These are sometimes called "inverse probability" problems. | mt-pascal | In correspondence with Fermat he laid the foundation for the theory of probability.
 <| calculus | Its answer is worked out by adding up endlessly many tiny pieces, and calculus is the way to do that. | mt-bayes | We note too the use of approximations to various integrals made here and in the Supplement by both Bayes and Price
 
-@least-squares | The best line through the dots | 1805 | 1801 to 1809 | Paris, France, and Germany | comp | When measurements do not agree, pick the answer that makes the squares of the misses as small as possible.
+@least-squares | Method of least squares | 1805 | 1801 to 1809 | Paris, France, and Germany | comp | When measurements do not agree, pick the answer that makes the squares of the misses as small as possible.
+a| The best line through the dots
 =| w:Regression analysis | computes the unique line (or hyperplane) that minimizes the sum of squared differences between the true data and that line
+x| The method of least squares is a way to find the line that fits best when measurements do not quite agree. | w:Least squares | is a method to determine the best-fit model by minimizing the sum of the squared residuals
+x| Picture dots on paper and a line drawn through them: the line misses most of the dots by a little. | w:Least squares | the differences between observed values and the values predicted by the model
+x| Multiply each miss by itself, add up the results, and take the line for which the sum is smallest. | w:Regression analysis | that minimizes the sum of squared differences between the true data and that line
+x| An older way, which Isaac Newton used in 1700, was called the method of averages. | w:Least squares | The approach was known as the method of averages | w:Least squares | used by Newton while studying equinoxes in 1700
 d| w:Least squares | The first clear and concise exposition of the method of least squares was published by Legendre in 1805.
 d| mt-legendre | Gauss published his version of the least squares method in 1809
 d| mt-legendre | Legendre lived in Paris and concentrated on research
 d| mt-gauss | Brunswick, Duchy of Brunswick (now Germany)
+t| thought
 s| In 1801 a new small planet, Ceres, was seen for forty days and then lost in the light of the sun. | w:Least squares | was able to track its path for 40 days before it was lost in the glare of the Sun
 s| Carl Friedrich Gauss worked out where to look with this method, and there it was. | mt-gauss | When Ceres was rediscovered by Zach on 7 December 1801 it was almost exactly where Gauss had predicted. | mt-gauss | Gauss had used his least squares approximation method
 s| Within ten years astronomers and map makers in three countries used the method. | w:Least squares | had been adopted as a standard tool in astronomy and geodesy in France, Italy, and Prussia
@@ -506,10 +732,14 @@ s| Within ten years astronomers and map makers in three countries used the metho
 <| letters-for-numbers | Each sighting gives one equation, and the method solves many equations with fewer unknowns. | mt-legendre | he ended up with more equations than there were unknowns
 ~| ideas-oval-orbits | Stargazers had to work out the oval paths of bodies round the Sun from sightings that did not quite agree. | w:Regression analysis | the problem of determining, from astronomical observations, the orbits of bodies about the Sun (mostly comets
 
-@wave-sums | Any shape from waves | 1822 | 1807 to 1822 | Grenoble and Paris, France | comp | Joseph Fourier says that any curve can be built by adding up smooth waves.
+@wave-sums | Fourier series (any shape from waves) | 1822 | 1807 to 1822 | Grenoble and Paris, France | comp | Joseph Fourier says that any curve can be built by adding up smooth waves.
 =| w:Fourier series | Fourier believed that such trigonometric series could represent any arbitrary function
+x| A Fourier series is a sum in mathematics that builds a repeating curve out of many smooth waves, called sines and cosines. | w:Fourier series | is a series expansion of a periodic function into a sum of trigonometric functions | w:Fourier series | By expressing a function as a sum of sines and cosines
+x| Even a square shape can be made this way: with each wave that is added, the sum comes closer to it. | w:Fourier series | As more harmonics are added, the partial sums converge to the square wave
+x| That helps with hard problems, because people know very well how the smooth waves behave. | w:Fourier series | many problems involving the function become easier to analyze because trigonometric functions are well understood
 d| mt-fourier | the Académie published his prize winning essay Théorie analytique de la chaleur ... in 1822
 d| mt-fourier | by 1807 he had completed his important memoir On the Propagation of Heat in Solid Bodies
+t| thought
 s| Joseph Fourier wanted to know how heat spreads through metal. | w:Fourier series | for the purpose of solving the heat equation in a metal plate
 s| He did the work while he governed a region of France for Napoleon. | mt-fourier | He went to Grenoble where his duties as Prefect were many and varied. | mt-fourier | It was during his time in Grenoble that Fourier did his important mathematical work on the theory of heat.
 s| His old teacher Lagrange did not accept it. | mt-fourier | He was taught by Lagrange | mt-fourier | The first objection, made by Lagrange and Laplace in 1808, was to Fourier's expansions of functions as trigonometrical series
@@ -517,10 +747,15 @@ s| How far it is true was worked out only in the many years after him. | w:Fouri
 <| calculus | Heat flow is written as an equation of the calculus, and Fourier solved it with waves. | mt-fourier | He established the partial differential equation governing heat diffusion and solved it by using infinite series of trigonometric functions.
 <| sine-table | The waves that are added up are sines and cosines. | w:Fourier series | By expressing a function as a sum of sines and cosines
 
-@compiler | Program that writes programs | 1952 | 1952 | Philadelphia, US | comp | You write what you want in a form that suits people, and the computer turns it into its own code.
+@compiler | Compiler | 1952 | 1952 | Philadelphia, US | comp | You write what you want in a form that suits people, and the computer turns it into its own code.
+a| Program that writes programs
 =| yale-hopper | translated mathematical code into machine-readable code
+x| A compiler is a computer program that translates other programs. | w:Compiler | is software that translates computer code written in one programming language (the source language) into another language
+x| A person writes in a language that people can read, and the compiler turns it into the number code that the machine follows. | spectrum-hopper | automatically translates high-level languages such as English into machine-readable binary code
+x| Before it, programmers punched that code into cards, and each hole was one digit. | spectrum-hopper | early programmers used punch cards to instruct computers what tasks to complete | spectrum-hopper | Each hole represented a single binary digit
 d| spectrum-hopper | That changed in 1952 with the A-0 compiler
 d| spectrum-hopper | worked as a senior mathematician at the Eckert-Mauchly Computer Corp., now part of Unisys, in Philadelphia
+t| made
 s| Grace Hopper said that she did it because she was lazy, and wanted to be a mathematician again. | mt-hopper | because she was lazy and hoped that the introduction of compilers would allow the computer programmer to return to being a mathematician
 s| Nobody would touch it, because they were sure that computers could only do sums. | spectrum-hopper | nobody would touch it, because they carefully told me computers could only do arithmetic; they could not do programs
 s| It took two years before her own company accepted it. | spectrum-hopper | It took two years for the company's leadership to accept the A-0.
@@ -529,10 +764,16 @@ s| Later she said her best work was not the compiler, but the young people she h
 <| stored-program | A program can only write a program if both are held in memory in the same way as numbers. | mcr-baby | not only to hold numbers involved in calculations, but to hold the program instructions
 <| tape-recorder | Ready-made pieces of program waited on magnetic tape, and the machine fetched them by number. | spectrum-hopper | Each tape stored one subroutine, which was assigned a three-number call sign so that the UNIVAC I could locate the correct tape.
 
-@core-memory | Memory of tiny rings | 1953 | 1953 | Massachusetts, US | comp | Small rings, threaded on wires, each hold one bit by the way they are magnetized.
+@core-memory | Magnetic-core memory | 1953 | 1953 | Massachusetts, US | comp | Small rings, threaded on wires, each hold one bit by the way they are magnetized.
+a| Memory of tiny rings
 =| chm-core2 | arrays of small rings of magnetized ferrite material called cores | chm-core2 | Each core stores one bit of data that may be switched from a ONE to a ZERO by changing the polarity
+x| Magnetic-core memory was the main memory of early computers, where they kept the numbers and programs in use. | chm-core2 | acceptance of core as the preferred technology for computer main memory in the early 1950s | w:Random-access memory | typically used to store working data and machine code
+x| It is a net of thin wires with a tiny ring at each crossing, and the hole in a ring is about as wide as a pencil lead. | w:Magnetic-core memory | The small black rings at the intersections of the grid wires | chm-core | thread thin wires through holes about the diameter of a pencil lead
+x| Current in the wires makes a ring into a magnet, one way round for a 1 and the other way for a 0. | w:Magnetic-core memory | Depending on the direction of the currents, the core will pick up a clockwise or counterclockwise magnetic field, storing a 1 or 0
+x| The rings keep what they hold when the power is off. | w:Magnetic-core memory | the cores maintain the last value they had, even if the power is turned off
 d| chm-core2 | demonstrated its advantages for the first time in August 1953
 d| chm-core2 | the Whirlwind computer project at Massachusetts Institute of Technology
+t| made
 s| It was made for a flight simulator, which could not wait for a slow memory. | chm-core2 | Navy real-time flight simulator replaced a troubled electrostatic CRT memory with a 32 by 32 array | chm-core | Its slow speed and unreliability led inventor Jay Forrester to use core instead.
 s| The rings were threaded by hand under a microscope, mostly by women. | chm-core | entrusted mostly to women using microscopes and steady hands to thread thin wires through holes about the diameter of a pencil lead
 ?| Four people have a claim. | chm-core2 | Viehe filed a core memory patent in 1947 followed by Harvard physicist An Wang in 1949. | chm-core2 | RCA's Jan Rajchman and MIT's Jay Forrester filed in 1950 and 1951 respectively.
@@ -542,26 +783,40 @@ s| The rings were threaded by hand under a microscope, mostly by women. | chm-co
 
 @hard-disk | Hard disk | 1956 | 1956 | San Jose, California | comp | Spinning metal plates hold data as magnetic spots, and an arm moves to the right one in under a second.
 =| ibm-ramac | a magnetic arm — akin to a record-player needle — would read the spots as the disks rotated at blinding speed | chm-ramac | moved the arm from disk to disk with an average access time of under 1 second
+x| A hard disk is the part of a computer that keeps files when the power is off. | w:Hard disk drive | retaining stored data when powered off
+x| Before it, data was kept on punched cards that had to be run through a machine in a stack, and finding something could take hours or days. | ibm-ramac | running a stack of hole-punched cards through a machine and shuffling through the data | ibm-ramac | Before RAMAC, information retrieval through a computer took hours or even days
+x| Inside, stiff round plates with a magnetic skin spin fast, and a small head on an arm reads and writes them. | w:Hard disk drive | one or more rigid rapidly rotating platters coated with magnetic material | w:Hard disk drive | magnetic heads, usually arranged on a moving actuator arm, which read and write data
 d| chm-ramac | to Zellerbach Paper, San Francisco in June 1956 as part of the IBM 305 RAMAC
 d| chm-ramac | In 1954 Reynold Johnson assembled a team at the IBM R&D Laboratory at 99 Notre Dame Ave., San Jose, California
+t| made
 s| The first one weighed over a ton and had room for five million letters and figures, less than four megabytes. | chm-ramac | unit weighed over one ton | chm-ramac | stored 5 million, 6-bit characters | chm-ramac | that is equivalent to 3.75 Megabytes of data storage capacity
 s| The arm floats on a thin layer of air, so that it never touches the plate. | ibm-ramac | blasted out compressed air to keep the contraption hovering above the disk
 <| drum-memory | A drum already held data as magnetic spots on a turning surface, and the disk made it flat. | w:Drum memory | It could be considered the precursor to the hard disk drive (HDD), but in the form of a drum (cylinder) rather than a flat disk
 
-@time-sharing | One computer, many people | 1961 | 1961 | Massachusetts, US | comp | A computer turns from one person to the next so fast that each seems to have it alone.
+@time-sharing | Time-sharing (many people, one computer) | 1961 | 1961 | Massachusetts, US | comp | A computer turns from one person to the next so fast that each seems to have it alone.
+a| One computer, many people
 =| mccarthy-ts | permits each user of a computer to behave as though he were in sole control of a computer
+x| Time-sharing is a way for many people to use one computer at the same time. | w:Time-sharing | allowing many users to interact concurrently with a single computer
+x| The computer gives each person's work a tiny slice of time, then goes on to the next, and soon comes round again. | w:Time-sharing | by giving each task or user a small slice of processing time | w:Time-sharing | This quick switch between tasks or users
+x| Computers cost a great deal then, and now people could use one that they did not own. | w:Time-sharing | The earliest computers were extremely expensive devices | w:Time-sharing | made it possible for individuals and organizations to use a computer without owning one
 d| mit-ctss | The system was first demonstrated in November of 1961.
 d| mit-ctss | CTSS being created at MIT in 1961
+t| thought
 s| Before that you handed in your work and waited, often many times for one program. | mit-ctss | typically it took repeated batch submissions to get a program working
 s| The new system had to share the machine with that old way of working, so it was called the Compatible one. | mit-ctss | it allowed the traditional batch processing system to still operate (that was the "compatible" part
 <| core-memory | The program that shares out the time sat in a fast memory made of tiny magnetic rings. | mit-ctss | set aside 5 kilowords of memory (of 32kw total) for the time-sharing supervisor | mit-ctss | a second bank of core memory
 <| tape-recorder | At first the programs and files of the users were kept on magnetic tape, which is made like a tape recorder's. | mit-ctss | CTSS used tape drives to store the programs and files of the users of the four terminals. | mit-ctss | This upgrade began in the spring of 1962 | mit-ctss | An IBM 1301 disk memory was also added which replaced tape drives for swapping user program and storing user files.
 <| typewriter | People talked to the computer through electric typewriters made into terminals. | mit-ctss | Herb Teager had made four Flexowriters into special terminals | mit-ctss | for buffering typewriter terminal input and output
 
-@fast-fourier | Wave sums done fast | 1965 | 1964 to 1965 | New Jersey and New York, US | comp | A short cut splits any signal into its waves about a hundred times faster.
+@fast-fourier | Fast Fourier transform, a computer recipe | 1965 | 1964 to 1965 | New Jersey and New York, US | comp | A short cut splits any signal into its waves about a hundred times faster.
+a| Wave sums done fast
 =| spectrum-fft | FFT was 100 times faster than the existing discrete Fourier transform.
+x| The fast Fourier transform is a recipe for computers that finds out which waves are mixed together in a signal, such as a sound. | ibm-fft | an algorithm used to quickly discern the varied frequencies in waveforms, like a prism
+x| Give it the sound of three piano keys struck at once, and it shows which three notes they were. | w:Fourier transform | applied to the waveform of a C major piano chord | w:Fourier transform | The first three peaks on the left correspond to the fundamental frequencies of the chord (C, E, G)
+x| The sums were known before, but done the plain way they were often too slow to be of use. | spectrum-fft | faster than the existing discrete Fourier transform | w:Fast Fourier transform | computing it directly from the definition is often too slow to be practical
 d| mt-tukey | In 1965, in a paper with J W Cooley published in the Mathematics of Computation
 d| ibm-fft | The algorithm was first demonstrated in 1964 at IBM's Thomas J. ... Watson Research Center in Yorktown Heights, New York.
+t| thought
 s| It was wanted to catch secret atomic tests, by listening for them in the ground from outside the Soviet Union. | spectrum-fft | seismometers could be planted in the ground in countries surrounding the Soviet Union to detect nuclear explosions
 s| James Cooley was told that it was for the study of a crystal, and found out about the bombs later. | carma-fft | his problem of determining the periodicities of the spin orientations in a 3-D crystal | carma-fft | far more interested in improving the ability to do remote seismic monitoring of nuclear explosions
 s| Pictures on the internet are now packed small with it. | ibm-fft | it's become crucial to the routine file compression that makes internet image sharing possible
@@ -569,12 +824,18 @@ s| Pictures on the internet are now packed small with it. | ibm-fft | it's becom
 <| wave-sums | It is a fast way to do the sums of Fourier's waves. | spectrum-fft | he was working on speeding up the computation of an existing method—the Fourier transform
 <| computer | It is a recipe for a computer to follow, written because the machines of the day could not get through so many signals otherwise. | ibm-fft | one that can be executed on a computer | spectrum-fft | the computing power at the time was not enough to process all of the signals
 
-@packet-switching | Messages cut in pieces | 1965 | 1962 to 1965 | California and England | word | A message is cut into small blocks that find their own way and are put together at the end.
+@packet-switching | Packet switching | 1965 | 1962 to 1965 | California and England | word | A message is cut into small blocks that find their own way and are put together at the end.
+a| Messages cut in pieces
 =| ihof-davies | long messages were split into chunks and sent separately to minimize the risk of congestion
+x| Packet switching is a way to send messages between computers by cutting them into small pieces, called packets. | ihof-davies | long messages were split into chunks and sent separately to minimize the risk of congestion | ihof-davies | The chunks he called packets
+x| Each packet carries a label that says where it must go. | w:Packet switching | The header directs the packet to its destination
+x| At every stop on the way a computer picks the best road for it and passes it on, and at the end the pieces are put back in order. | rand-baran | determines the best route to its destination, and sends it to the next node | w:Packet switching | the original message may be reassembled in the correct order
+x| The telephone network did it another way: it kept one line just for the two people as long as they talked. | w:Circuit switching | the network created a dedicated circuit between two telephones for the duration of a telephone call
 d| ihof-davies | an idea he had originated in 1965
 d| isoc-hist | at RAND (1962-1965), and at NPL (1964-1967)
 d| rand-baran | RAND in Santa Monica
 d| w:Packet switching | National Physical Laboratory (NPL) in the UK in 1965
+t| thought
 s| Paul Baran in America wanted a network that would still work after a nuclear attack. | rand-baran | neither the long-distance telephone plant, nor the basic military command and control network would survive a nuclear attack
 s| Donald Davies in England only wanted computers to talk well with each other. | ihof-davies | to achieve communication between computers a fast message-switching communication service was needed
 s| At first the groups at MIT, RAND and NPL did not know of each other. The word packet is from Davies. | isoc-hist | had all proceeded in parallel without any of the researchers knowing about the other work | ihof-davies | The chunks he called packets
@@ -586,8 +847,13 @@ s| The planners of the ARPANET took the word packet from Davies's team. They rai
 
 @mouse | Computer mouse | 1964 | 1964, shown to the public in 1968 | California | comp | A small box rolled on the table moves a pointer on the screen.
 =| engelbart-mouse | rolling the wheels around on the tabletop would plot the x,y coordinates for a cursor on a computer screen
+x| A computer mouse is a small device that you slide over the table with your hand to move a pointer on the screen. | w:Computer mouse | is a hand-held pointing device that detects two-dimensional motion relative to a surface | w:Computer mouse | translated into the motion of the pointer
+x| Under the first one were two wheels, and each told the computer about movement in one direction. | chm-mouse | The knife-edged wheels each rolled in just one direction, transmitting movement information for that direction | engelbart-mouse | Outfitted with a pair of wheels, one wheel turning horizontally, one turning vertically
+x| With the button you choose the thing that the pointer is on. | w:Computer mouse | buttons to allow operations such as the selection of a menu item
+x| Its cord looked like a tail, and the name probably comes from that. | w:Computer mouse | This likely originated from its resemblance to the shape and size of a mouse, with the cord resembling its tail
 d| engelbart-1968 | On December 9th, 1968 Doug Engelbart appeared on stage at the Fall Joint Computer Conference in San Francisco's Civic Auditorium
 d| sri-mouse | The first computer mouse prototype developed at SRI in 1964.
+t| made
 s| The first one was carved from a block of wood and had one button. | engelbart-mouse | mounted in a carved out wooden block | engelbart-mouse | with a single button on top
 s| It was tested against a joystick, a light pen, a foot pedal and a device for the knee. | engelbart-mouse | a foot pedal, a knee-operated device, and head-mounted device | engelbart-mouse | a joy stick, and a light pen
 s| Douglas Engelbart borrowed its two wheels from a measuring tool that he knew from college. | engelbart-mouse | something like the wheels on a planimeter – a tool used by engineers and geographers that he'd been exposed to in college
@@ -596,22 +862,33 @@ s| In 1968 he showed it live for ninety minutes to a full hall. | engelbart-1968
 <| picture-tube | The pointer moves on a screen, which is a picture tube, so there is something to point at. | engelbart-mouse | move the cursor on the display accordingly
 <| computer | The box only turns two wheels, and a computer adds up the turns and works out where the pointer is. | engelbart-mouse | the computer could track their combined rotations and move the cursor on the display accordingly
 
-@unix | Unix | 1969 | 1969 | Bell Labs, US | comp | An operating system made of small simple tools, each of which does one thing.
+@unix | Unix, an operating system | 1969 | 1969 | Bell Labs, US | comp | An operating system made of small simple tools, each of which does one thing.
 =| w:Unix | the operating system should provide a set of simple tools, each of which performs a limited, well-defined function
+x| Unix is an operating system, the program that runs a computer and lets all the other programs work on it. | w:Unix | is a family of multitasking, multi-user computer operating systems | w:Operating system | manages computer hardware and software resources and provides common services for computer programs
+x| It comes with many small programs, and a user joins them in a row, so that each one passes its work on to the next. | w:Unix | small programs that can be strung together through a command-line interpreter using pipes
+x| Several people can use one machine at the same time, and it can do several jobs at once. | w:Unix | multitasking, multi-user computer operating systems
+x| In 1973 almost all of it was written in a language called C, and so it could run on many kinds of computers. | w:Unix | almost the entire operating system is written in the C programming language (in 1973), which allows Unix to operate on numerous platforms
 d| ritchie-ucsd | Unix was born in 1969 not 1974
 d| w:Unix | the development of which started in 1969 at the Bell Labs research center by Ken Thompson, Dennis Ritchie, and others
+t| made
 s| Bell Labs had just left a large project called Multics that was late and costly. | ritchie-ucsd | the increasing obviousness of the failure of Multics to deliver promptly any sort of usable system | ritchie-ucsd | it could support us, albeit at exorbitant cost
 s| Ken Thompson had written a game about space travel, but each game cost about 75 dollars of time on the big computer. | ritchie-ucsd | Also during 1969, Thompson developed the game of | ritchie-ucsd | a game cost about $75 for CPU time on the big computer
 s| He found an old machine that hardly anybody used, and Unix grew up on it. | ritchie-ucsd | for Thompson to find a little-used PDP-7 computer with an excellent display processor
 s| In 1970 the team asked for a PDP-11, for about 65,000 dollars, and promised a system for editing and formatting text. | ritchie-ucsd | In early 1970 we proposed acquisition of a PDP-11 | ritchie-ucsd | the amount of money (about $65,000) was an order of magnitude less | ritchie-ucsd | create a system specifically designed for editing and formatting text
 s| The name Unix came in 1970, when Brian Kernighan made a pun on Multics. | ritchie-ucsd | not until well into 1970 that Brian Kernighan suggested the name | ritchie-ucsd | in a somewhat treacherous pun on
 ~| time-sharing | The makers had enjoyed working on a computer shared by many people, and wanted to have something like it again. | ritchie-ucsd | We didn't want to lose the pleasant niche we occupied, because no similar ones were available
-<| hard-disk | Its heart is the way it keeps files on the disk. | ritchie-ucsd | the basic design of a file system that was later to become the heart of Unix | ritchie-ucsd | The disk attached to the PDP-7 was fast for its time
+<| hard-disk | Unix grew out of a plan for keeping files, and the old machine on which it was built had a fast disk to keep them on. | ritchie-ucsd | the basic design of a file system that was later to become the heart of Unix | ritchie-ucsd | The disk attached to the PDP-7 was fast for its time
 
-@relational-database | Database in tables | 1970 | 1970 | San Jose, California | comp | Data sits in plain tables, and you ask for what you want without knowing where it is kept.
+@relational-database | Relational database | 1970 | 1970 | San Jose, California | comp | Data sits in plain tables, and you ask for what you want without knowing where it is kept.
+a| Database in tables
 =| ibm-codd | could organize information into linkable — or related — tables | ibm-codd | enable users to access information without expertise in, or even knowledge of, the database's physical blueprint
+x| A relational database is a store of facts in a computer, kept in tables with rows and columns. | w:Relational database | stores data in a structured format using rows and columns
+x| Before it, an expert often had to write a whole program just to get one fact out. | ibm-codd | computer specialists often needed to write entire programs just to access an exact bit of information
+x| A shop could have one table of customers and one of products, with a row for each customer and each product. | w:Relational database | each table/relation represents one "entity type" (such as customer or product) | w:Relational database | The rows represent instances of that type of entity
+x| Every row has its own key, and by naming it a row in one table can point to a row in another. | w:Relational database | Each row in a table has its own unique key | w:Relational database | Rows in a table can be linked to rows in other tables by adding a column for the unique key of the linked row
 d| ibm-codd | in 1970, this foundational method of data storage and retrieval was only a theory
 d| ibm-codd | working at the IBM San Jose Research Lab in San Jose, California
+t| thought
 s| Older databases made you follow set paths, like a family tree. | ibm-codd | used rigid hierarchical structures and convoluted navigational plans
 s| Ted Codd's tables could be joined to make new tables. | ibm-codd | making it possible for users to retrieve an entirely new table from data in one or more tables with a single query
 s| IBM was not the first to sell one. Others did so from 1976, and the company now called Oracle in 1979. | w:Relational database | The first system sold as an RDBMS was Multics Relational Data Store (June 1976). | w:Relational database | Oracle was released in 1979 by Relational Software, now Oracle Corporation.
@@ -621,21 +898,32 @@ s| IBM's own product on the idea, DB2, shipped in 1983. | ibm-codd | DB2 was fir
 <| hard-disk | A disk drive reaches data at random and not in tape order, and the database is built on that. | ibm-ramac | was the first computer to use a random-access disk drive | ibm-ramac | made the relational database possible and changed how businesses collected, used and applied information
 <| computer | It is data kept on a computer, and the user need not know how the machine stores it. | codd-1970 | maximal independence between programs on the one hand and machine representation and organization of data on the other
 
-@local-network | Computers in one office talk | 1973 | 1973 | Palo Alto, California | comp | All the computers in a building share one cable and wait for a gap before they speak.
+@local-network | Ethernet (local computer network) | 1973 | 1973 | Palo Alto, California | comp | All the computers in a building share one cable and wait for a gap before they speak.
+a| Computers in one office talk
 =| w:Ethernet | adapted the ALOHAnet approach to transmission over a shared coaxial cable | w:Ethernet | a sender would first listen to the channel to determine if it was already in use
+x| Ethernet is a way to join the computers of one building with cable, so that they can send each other messages and share a printer. | w:Ethernet | is a family of wired computer networking standards | w:Local area network | interconnects computers within a limited area such as a residence, campus, or building | w:Ethernet | to connect the Xerox Alto prototype PCs to Xerox's prototype high-resolution laser printers
+x| A message is cut into short pieces, and each piece carries the address of the computer it is meant for. | w:Ethernet | divide a stream of data into shorter pieces called frames | w:Ethernet | Each frame contains source and destination addresses
+x| Before a computer sends, it listens whether the cable is in use. | w:Ethernet | a sender would first listen to the channel to determine if it was already in use
 d| w:Ethernet | In a 12-page memo written on May 22, 1973, Metcalfe named the concept
 d| chm-ether | That was the assignment at Xerox's Palo Alto Research Center (PARC) in 1970
+t| thought
 s| The office had new small computers and very good printers, and wanted them joined. | w:Ethernet | to connect the Xerox Alto prototype PCs to Xerox's prototype high-resolution laser printers
 s| Robert Metcalfe took the idea from a radio network between the islands of Hawaii. | chm-ether | Familiar with ALOHANET, a pioneering digital radio network, Metcalfe realized he could adapt that radio-based model to cables. | w:Ethernet | ALOHAnet was a 4800 bit/s radio network used by the University of Hawaii.
 s| He named it after the ether, a stuff that was once thought to carry light. | w:Ethernet | the universe was filled with a "luminiferous aether" that carried electromagnetic waves
 <| packet-switching | It sends messages in small blocks too, and its maker had first worked on the network that did this between cities. | w:Ethernet | Distributed Packet Switching for Local Computer Networks | chm-ether | As a student, Metcalfe connected computers to the early ARPAnet.
 <| radio | It took over the way a radio network let many computers share one channel, and moved it to a cable. | chm-ether | a pioneering digital radio network
 
-@public-key | Secrets between strangers | 1976 | 1970 to 1977 | US and England | comp | Anybody may lock a message with your open key, but only you can unlock it.
+@public-key | Public-key cryptography | 1976 | 1970 to 1977 | US and England | comp | Anybody may lock a message with your open key, but only you can unlock it.
+a| Secrets between strangers
 =| rsa-1978 | a message can be enciphered using an encryption key publicly revealed by the intended recipient
+x| Public-key cryptography is a way to write secret messages with two keys that belong together. | w:Public-key cryptography | is the field of cryptographic systems that use pairs of related keys
+x| A key here is not a piece of metal: making a pair starts from a number, usually a very big one picked at random. | w:Public-key cryptography | (typically large and random) number is used to begin generation of an acceptable pair of keys
+x| You show one key to everybody, and anyone can scramble a message with it; the other key stays secret, and only that one brings the message back. | w:Public-key cryptography | anyone can encrypt messages using a public key, but only the holder of the paired private key can decrypt such a message
+x| Before, both people had to have the same key and keep it secret. | w:Public-key cryptography | the same cryptographic key is used with the underlying algorithm by both the sender and the recipient, who must both keep the key secret | w:Public-key cryptography | Before the mid-1970s, all cipher systems used symmetric key algorithms
 d| dh-1976 | NO. 6, NOVEMBER 1976
 d| ellis-1987 | I published the existence theorem in 1970
 d| w:RSA cryptosystem | publicly described the algorithm in 1977
+t| thought
 s| Before this, two people had to meet or send a courier before they could write in secret. | rsa-1978 | Typically a private courier is used to carry a key from the sender to the receiver.
 s| Whitfield Diffie and Martin Hellman had the idea but no lock that did it. | rsa-1978 | introduced the 2 concept of trap-door one-way functions but did not present any examples
 s| Three others found one: it is easy to multiply two large primes, and very hard to go back. | rsa-1978 | The security of the system rests in part on the difficulty of factoring the published divisor, n.
@@ -646,9 +934,13 @@ s| The first lock that worked came from Clifford Cocks, also in the British secr
 
 @spreadsheet | Spreadsheet | 1979 | 1978 to 1979 | Massachusetts, US | comp | A page of numbers on the screen works itself out again each time you change one.
 =| chm-visicalc | VisiCalc automated the recalculation of spreadsheets, allowing users to ask "What if?" questions
+x| A spreadsheet is a computer program that shows a table of boxes, called cells, for numbers and words. | w:Spreadsheet | is a computer application for computation, organization, analysis and storage of data in tabular form | w:Spreadsheet | Each cell may contain either numeric or text data
+x| A cell can also hold a sum, such as "add up these ten cells", and the program fills in the answer. | w:Spreadsheet | the results of formulas that automatically calculate and display a value based on the contents of other cells
+x| Before it, such tables stood on paper or on a blackboard, and after one mistake many numbers had to be rubbed out and written again. | w:Spreadsheet | computerized analogs of paper accounting worksheets | w:Spreadsheet | he had to tediously erase and rewrite several sequential entries in the table
 d| bricklin | while I was a student at the Harvard Business School, working on my MBA degree, in the spring of 1978
 d| bricklin2 | Software Arts was founded on January 2, 1979, by me and Bob Frankston
 d| w:VisiCalc | began selling VisiCalc in mid-1979
+t| made
 s| Dan Bricklin was a business student who daydreamed of a calculator with a ball in its back, like a mouse. | bricklin | Imagine if my calculator had a ball in its back, like a mouse
 s| He wrote the first prototype for a personal computer in one weekend, on a borrowed Apple II. | bricklin | I created that first PC prototype over a weekend on an Apple ][ I borrowed
 s| It turned the personal computer into a machine for business. | chm-visicalc | the program that turned the personal computer into a business machine
@@ -657,12 +949,18 @@ s| In 1983 Lotus 1-2-3 came out, and VisiCalc sales fell so fast that its compan
 ?| It was not the first electronic spreadsheet. LANPAR ran on big computers from 1969. VisiCalc was the first on a small computer. | w:Spreadsheet | LANPAR, introduced by Remy Landau and Rene Pardo in 1969, was the first electronic spreadsheet on mainframe and time sharing computers | w:Spreadsheet | VisiCalc (1979) was the first electronic spreadsheet on a microcomputer
 <| home-computer | It was first made for the Apple II, and it ran on that computer. | chm-visicalc | Initially developed for the Apple II, whose sales it boosted
 
-@free-software | Software anyone can change | 1991 | 1983 to 1991 | Massachusetts, and Helsinki, Finland | comp | Programs come with their inner text, and anybody may read it, change it and pass it on.
+@free-software | Free software | 1991 | 1983 to 1991 | Massachusetts, and Helsinki, Finland | comp | Programs come with their inner text, and anybody may read it, change it and pass it on.
+a| Software anyone can change
 =| gnu-hist | you must have access to the source code | gnu-hist | You have the freedom to modify the program to suit your needs. | gnu-hist | You have the freedom to redistribute copies, either gratis or for a fee.
+x| Free software is computer programs that everyone is allowed to use, study, change and give to others. | w:Free software | allow users to run the software for any purpose as well as to study, change, and distribute it
+x| To change a program you need its source code, the text that the programmer wrote, so that text must come with it. | gnu-hist | you must have access to the source code, since making changes in a program without having the source code is exceedingly difficult
+x| Companies that sell their programs usually keep that text back. | w:Free software | Proprietary software uses restrictive software licences or EULAs and usually does not provide users with the source code
+x| "Free" here means freedom and not price, and a copy may cost money. | gnu-hist | refers to freedom, not to price | gnu-hist | either gratis or for a fee
 d| gnu-1983 | Starting this Thanksgiving I am going to write a complete Unix-compatible software system called GNU
 d| gnu-hist | In 1991, Linus Torvalds developed a Unix-compatible kernel and called it Linux.
 d| torvalds-1991 | University of Helsinki
 d| torvalds-1991 | I'm doing a (free) operating system (just a hobby, won't be big and professional like gnu)
+t| thought
 s| Richard Stallman was annoyed by a printer whose program he was not allowed to see or mend. | gnu-hist | the source code for the control program for our printer | gnu-hist | The lack of certain features in this program made use of the printer extremely frustrating.
 s| Linus Torvalds, a student, wrote the missing middle part as a hobby. | gnu-hist | combining Linux with the not-quite-complete GNU system | torvalds-1991 | just a hobby, won't be big and professional like gnu
 <| unix | Stallman kept to the plan of Unix, to make the change easy for people who used it. | gnu-hist | so that Unix users could easily switch to it
@@ -671,9 +969,13 @@ s| Linus Torvalds, a student, wrote the missing middle part as a hobby. | gnu-hi
 
 @barcode | Barcode | 1974 | 1949 to 1974 | Miami Beach and Troy, Ohio, US | comp | Thick and thin lines on a packet give its number to a beam of light at the till.
 =| ibm-upc | a reliable, scalable symbol with black bars that could be scanned by lasers in a point-of-sale system
+x| A barcode is a row of black lines printed on a package, which a machine can read as a number. | w:Barcode | is a method of representing data in a visual, machine-readable symbolic form | ibm-upc | symbol comprising 30 black bars
+x| Some lines are thin and some are wide, and each digit has its own set of lines and gaps. | w:Barcode | varying the width, spacing and size of parallel lines | w:Universal Product Code | each decimal digit to be encoded consists of two bars and two spaces
+x| At the checkout a laser reads the lines, faster than a clerk could type in the price. | ibm-upc | black bars that could be scanned by lasers in a point-of-sale system | ibm-upc | far faster than a human could enter prices into a register
 d| smith-barcode | on June 26, 1974, that the first item marked with the Universal Product Code (UPC) was scanned at the checkout of Troy's Marsh Supermarket
 d| smith-barcode | he had gotten the inspiration for what became the bar code while sitting on Miami Beach
 d| smith-barcode | filed a patent in 1949, which was granted in 1952
+t| thought
 s| Joe Woodland sat on Miami Beach thinking of dots and dashes and drew four fingers through the sand. | smith-barcode | I was thinking about dots and dashes when I poked my four fingers into the sand
 s| His first reader at home needed a 500-watt bulb. | smith-barcode | A crude prototype in Woodland's own home used a powerful 500-watt incandescent bulb.
 s| The first thing sold was a pack of chewing gum, chosen because nobody was sure that so small a pack could carry the lines. | smith-barcode | nobody had been sure that a bar code could be printed on something as small as a pack of chewing gum
@@ -682,20 +984,32 @@ s| It was made to be faster than a clerk who types each price into a register. |
 W| 25 | The idea was filed as a patent in 1949. It had to wait for a light bright enough to read it and a computer small enough for a shop. | smith-barcode | they lacked the minicomputer and, critically, a very bright light with which to "read" the black and white bar code | smith-barcode | an objective evaluation judged it to be 20 years ahead of its time
 <| laser | A laser gives a thin, bright beam that reads the lines easily. | ibm-upc | newly developed laser technology enabled it to be read easily
 <| word-signal-morse | The lines are Morse code, whose short and long signals were pulled long. | smith-barcode | It was Morse Code that gave him the idea.
+<| middle-east-gas-laser | The first supermarket scanner read the lines with a helium-neon laser. | tc-si-scanner | a helium-neon laser projected a beam onto a rotating mirror
 
-@cloud | Rented computers | 2006 | 2006 | Cape Town, South Africa, for a US company | comp | You rent a computer by the hour over the internet, and give it back when you are done.
+@cloud | Cloud computing | 2006 | 2006 | Cape Town, South Africa, for a US company | comp | You rent a computer by the hour over the internet, and give it back when you are done.
+a| Rented computers
 =| aws-blog | You pay just 10 cents per clock hour | aws-ec2 | allowing you to quickly scale capacity, both up and down, as your computing requirements change
+x| Cloud computing is the use, over a network, of computers that belong to somebody else and that many customers share. | w:Cloud computing | enabling network access to a scalable and elastic pool of shareable physical or virtual resources | w:Amazon Elastic Compute Cloud | allows users to rent virtual computers on which to run their own computer applications
+x| The computers stand in data centers, which are rooms or whole buildings full of them. | w:Data center | is a facility (typically a building or room) dedicated to housing computer equipment | w:Cloud computing | Google, Meta, and Amazon build their own data centers
+x| Before it, a firm had to pay in advance for enough computers, and guess how many it would need later. | aws-blog | you had to buy or rent sufficient servers to cover your present needs | aws-blog | anticipate, forecast, and pay (in advance) for enough hardware
 d| aws-ec2 | Posted On: Aug 24, 2006
 d| w:Amazon Elastic Compute Cloud | Amazon EC2 was developed mostly by a team in Cape Town, South Africa led by Chris Pinkham.
+t| thought
 s| You could have as many as you liked, and switch them on as the work grew. | aws-blog | you can get as many virtual CPUs as you need
 s| Each one counted as a 1.7 gigahertz processor with its own memory and disk. | aws-blog | the equivalent of a 1.7 GHz Xeon processor, 1.75 GB of RAM, 160 GB of local disk
 <| soft-virtual-machine | What you rent is not a whole machine but a computer inside a computer, run by a program. | w:Amazon Elastic Compute Cloud | allows users to rent virtual computers on which to run their own computer applications
 <| web | Programs order and return the machines by calls over the web. | aws-ec2 | is a web service that provides resizable compute capacity in the cloud | aws-ec2 | simple web service interface allows you to obtain and configure capacity
 <| free-software | The program that splits one machine into many was Xen, which is free software. | aws-blog | We built Amazon EC2 using a virtual machine monitor by the name of Xen. | w:Xen | is a free and open-source type-1 (bare-metal) hypervisor
 
-@bitcoin | Money with no bank | 2009 | 2008 to 2009 | The internet | comp | Many computers keep one shared account book, so that nobody can spend the same coin twice.
+@bitcoin | Bitcoin | 2009 | 2008 to 2009 | The internet | comp | Many computers keep one shared account book, so that nobody can spend the same coin twice.
+a| Money with no bank
 =| btc-ann | a new electronic cash system that uses a peer-to-peer network to prevent double-spending
+x| Bitcoin is money that exists only as records on computers, with no bank or other office in charge of it. | w:Bitcoin | is the first decentralized cryptocurrency | btc-ann | It's completely decentralized with no server or central authority
+x| Each computer in the network keeps its own copy of a public list of all payments, called the blockchain. | w:Bitcoin | Each node maintains an independent copy of a public distributed ledger of transactions, called a blockchain
+x| You pay by sending coins straight to another person over the internet. | nakamoto | would allow online payments to be sent directly from one party to another without going through a financial institution
+x| Before it, a payment on the internet nearly always had to go through a bank or a firm like one. | nakamoto | has come to rely almost exclusively on financial institutions serving as trusted third parties to process electronic payments
 d| btc-ann | January 8, 2009 at 19:27:40 UTC
+t| thought
 s| The maker used a name, Satoshi Nakamoto, and nobody knows who that is. | w:Satoshi Nakamoto | the name used by the presumed pseudonymous person(s) who developed bitcoin | w:Satoshi Nakamoto | true identity is unknown
 s| To add a page to the book a computer must win a race to solve a puzzle, so a cheat would need more power than all the others. | nakamoto | forming a record that cannot be changed without redoing the proof-of-work | nakamoto | As long as a majority of CPU power is controlled by nodes that are not cooperating to attack the network
 s| An earlier digital money, David Chaum's DigiCash, still needed a bank to give it out. | btc-academic | David Chaum's DigiCash, which was a system that issued untraceable digital cash from a bank to a user
@@ -706,11 +1020,17 @@ s| In May 2010 a programmer paid 10,000 bitcoins for two pizzas, the first known
 <| soft-proof-of-work | To add a page to the shared book, a computer must first solve a puzzle, an idea from an older system. | nakamoto | we will need to use a proofof-work system similar to Adam Back's Hashcash
 <| internet | Every payment is called out to all the others over the network. | nakamoto | Messages are broadcast on a best effort basis, and nodes can leave and rejoin the network at will
 
-@binary | Everything from 0 and 1 | 1703 | 1679 to 1703 | Hanover, Germany | comp | Every number can be written with two signs only, and the sums become very simple.
+@binary | Binary numbers | 1703 | 1679 to 1703 | Hanover, Germany | comp | Every number can be written with two signs only, and the sums become very simple.
+a| Everything from 0 and 1
 =| w:Binary number | performing basic arithmetic operations such as addition, subtraction, multiplication, and division using binary numbers
+x| A binary number is a number written with only two signs, 0 and 1. | w:Binary number | a method for representing numbers that uses only two symbols for the natural numbers: typically 0 (zero) and 1 (one)
+x| Each place is worth twice as much as the place to its right: 1, 2, 4, 8 and so on. | w:Binary number | each bit represents an increasing power of 2, with the rightmost bit representing
+x| So two is written 10, because one and one make 0 with 1 to carry. | w:Binary number | carry 1 (since 1 + 1 = 2
+x| Almost all computers of today work with such numbers. | w:Binary number | the binary system is used by almost all modern computers and computer-based devices
 d| mt-leibniz | He perfected his system by 1679 but he did not publish anything until 1701
 d| w:Binary number | appears in his article Explication de l'Arithmétique Binaire (published in 1703)
 d| mt-leibniz | by which time Leibniz was in Hanover
+t| thought
 s| Gottfried Wilhelm Leibniz filled more than a hundred papers with it and printed almost none. | w:Binary number | Leibniz wrote in excess of a hundred manuscripts on binary, most of them remaining unpublished.
 s| Thomas Harriot in England had done the same before him and never printed it. | w:Binary number | Thomas Harriot investigated several positional numbering systems, including binary, but did not publish his results
 s| A priest in China wrote to him that the lines of the old book I Ching could be read in the same way. | w:Binary number | Bouvet demonstrated in his 1701 letters that the I Ching was an independent, parallel invention of binary notation
@@ -718,10 +1038,16 @@ s| On Mangareva, an island in the Pacific, people already counted partly in twos
 ?| Leibniz may not have been the first in Europe to print it. A book by Juan Caramuel came out in 1700. | w:Binary number | Possibly the first publication of the system in Europe was by Juan Caramuel y Lobkowitz, in 1700. | mt-leibniz | he did not publish anything until 1701
 <| numbers-west | It uses the same trick of places as our ten digits, but with two signs in place of ten. | w:Binary number | several positional numbering systems, including binary | w:Binary number | Leibniz introduced conversion between decimal and binary
 
-@backpropagation | Teaching layers | 1986 | 1970 to 1986 | Helsinki, Finland, and the US | comp | A net of many layers learns by sending its mistake back through itself and changing each link a little.
+@backpropagation | Backpropagation | 1986 | 1970 to 1986 | Helsinki, Finland, and the US | comp | A net of many layers learns by sending its mistake back through itself and changing each link a little.
+a| Teaching layers
 =| schmidhuber-bp | it is the efficient way of applying the chain rule to big networks with differentiable nodes
+x| Backpropagation is a way to teach a neural network, a computer program loosely modeled on the brain. | w:Backpropagation | commonly used for training a neural network | w:Neural network (machine learning) | connected units or nodes called artificial neurons, which loosely model the neurons in the brain
+x| Such a network has many small units in rows, joined by links that can be strong or weak. | w:Neural network (machine learning) | The strength of the signal at each connection is determined by a weight | w:Neural network (machine learning) | Groups of neurons are aggregated into layers
+x| It gives an answer, and the answer is compared with the right one. | w:Backpropagation | the difference between the predicted output | w:Backpropagation | and the target output
+x| Then the method goes back from the last row to the first and works out how much each link had to do with the mistake. | w:Backpropagation | computes the gradient of the loss with respect to the network weights | w:Backpropagation | one layer at a time, from the output layer to the input layer
 d| w:Backpropagation | then in a 1986 Nature paper an experimental analysis of the technique
 d| schmidhuber-bp | was first published in 1970 by Finnish master student Seppo Linnainmaa
+t| thought
 s| A student in Finland wrote the method down in 1970, and did not mention learning nets. | schmidhuber-bp | was first described in a 1970 master's thesis (Linnainmaa, 1970, 1976) [BP1][R7], albeit without reference to NNs
 s| Paul Werbos used it on such nets in 1982. | w:Backpropagation | In 1982, Paul Werbos applied backpropagation to MLPs in the way that has become standard.
 s| In 1986 David Rumelhart and others showed that the hidden layers find useful patterns by themselves. | schmidhuber-bp | demonstrated that backpropagation can yield useful internal representations in hidden layers of NNs
@@ -731,8 +1057,12 @@ s| In 1986 David Rumelhart and others showed that the hidden layers find useful 
 
 @search-engine | Search engine | 1998 | 1989 to 1998 | Stanford, California | comp | A machine reads the web in advance, and puts first the pages that other pages point to.
 =| brin-conf | present Google, a prototype of a large-scale search engine which makes heavy use of the structure present in hypertext | brin-conf | Google is designed to crawl and index the Web efficiently
+x| A search engine is a computer program that finds web pages for you: you type a few words, and it gives you a list of links. | w:Search engine | provides links to web pages and other relevant information on the Web (or the Internet in general) in response to a user's query
+x| Programs called crawlers go through the web all the time and keep a huge index up to date, like the one at the back of a book. | w:Search engine | a complex system of indexing that is continuously updated by automated web crawlers
+x| In the first years of the web people made such lists by hand. | w:Search engine | Before September 1993, the World Wide Web was entirely indexed by hand
 d| w:Google Search | Launched in 1998 as the company's inaugural product
 d| nsf-google | one of the graduate students funded under the NSF-supported DLI project at Stanford
+t| made
 s| A hall of fame page calls Archie of 1989 the first Internet search engine. The web ones that came next, such as Lycos and WebCrawler, ranked pages by the words on them. | archie | In 1989, Alan Emtage conceived of and implemented Archie, the world’s first Internet search engine | nsf-google | Lycos and WebCrawler, and began automatically indexing webpages, focusing on keyword-based techniques to rank search results
 s| Larry Page saw that a link is a small vote by a person. | nsf-google | the act of linking one page to another required conscious effort, which in turn was evidence of human judgment about the link's destination
 s| Scholars had long counted who quotes whom. Page and Brin used the link graph of the web, which search engines had left unused. | brin-conf | Academic citation literature has been applied to the Web | brin-conf | has largely gone unused in existing
@@ -742,9 +1072,15 @@ s| The first public model held a database of at least 24 million pages. | brin-c
 <| chance | The rank is the chance that a bored person who clicks at random ends up on the page. | brin-conf | We assume there is a "random surfer" who is given a Web page at random and keeps clicking on links
 ?| The dates given for Google Search differ: a first prototype in 1995, a final launch in 1997, and a launch in 1998. | w:Google Search | Launched 1995 (1995) (first prototype) 1997 (1997) (final launch) | w:Google Search | Launched in 1998 as the company's inaugural product
 
-@transformer-model | Machine that reads whole pages | 2017 | 2017 | Google, US | comp | A program looks at all the words of a text at once and learns which ones belong together.
+@transformer-model | Transformer (AI model) | 2017 | 2017 | Google, US | comp | A program looks at all the words of a text at once and learns which ones belong together.
+a| Machine that reads whole pages
 =| attention | a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence
+x| A transformer is a plan for building a computer program that learns to work with language. | w:Transformer (deep learning) | is a family of artificial neural network architectures | w:Transformer (deep learning) | widely adopted for training large language models (LLMs) on large (language) datasets
+x| Older programs of this kind took a text in one piece after another; this one takes many pieces at once, so it learns to translate in much less time. | w:Transformer (deep learning) | RNNs operate one token at a time from first to last | attention | Experiments on two machine translation tasks | attention | while being more parallelizable and requiring significantly less time to train
+x| It weighs every piece against the others, so that the ones that matter count more. | w:Transformer (deep learning) | allowing the signal for key tokens to be amplified and less important tokens to be diminished
+x| Chatbots such as ChatGPT are built on large language models, and most of those are transformers. | w:Large language model | They are the basis for many modern chatbots such as ChatGPT, Claude and Gemini | w:Attention Is All You Need | the Transformer architecture, which underlies most modern large language models
 d| w:Attention Is All You Need | is a 2017 research paper on machine learning authored by eight scientists and engineers working at Google
+t| made
 s| Older programs read one word after another, which could not be split over many chips. | attention | This inherently sequential nature precludes parallelization within training examples
 s| They also squeezed a whole sentence into one short list of numbers, and lost long ones. | bahdanau | encode a source sentence into a fixed-length vector | bahdanau | This may make it difficult for the neural network to cope with long sentences
 s| It was made to translate, and learned English to French in three and a half days. | attention | after training for 3.5 days on eight GPUs
@@ -752,10 +1088,12 @@ s| The paper's title is a nod to the Beatles song All You Need Is Love. | w:Atte
 s| One author, Jakob Uszkoreit, chose the name Transformer because he liked the sound of it. | w:Attention Is All You Need | The name "Transformer" was picked because Jakob Uszkoreit, one of the paper's authors, liked the sound of that word.
 <| deep-learning | It is a deep net, like those that learned to see, with a new plan for how its parts are joined. | w:Attention Is All You Need | introduced a new deep learning architecture known as the transformer
 <| picture-chip | Its work can be split up, so eight graphics chips could share it. | attention | more parallelizable and requiring significantly less time to train | attention | We trained our models on one machine with 8 NVIDIA P100 GPUs.
+<| soft-attention | The transformer keeps the idea of attention and drops the rest of the old design. | tc-arxiv-transformer | Attention mechanisms have become an integral part of compelling sequence modeling and transduction models in various tasks | tc-arxiv-transformer | We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely.
 
 @count-compute-quantum-computer | Quantum computer | 1998 | 1995 to 1998 | US and England | comp | It counts with atoms, and each one can, in a way, be 0 and 1 at the same time.
 =| cc-gizmodo-quantum | the nuclei served as qubits, the spin states were qubit values | cc-chuang-1998 | registers both 0 and 1 at once
 d| cc-gizmodo-quantum | Within days of each other back in 1998, two teams published the results of the first real-world quantum computations. | cc-gizmodo-quantum | Jonathan Jones, a physics professor at the University of Oxford who was one of the first to run quantum algorithms
+t| made
 s| Richard Feynman asked for one in 1981, because nature itself does not work like an ordinary computer. | cc-gizmodo-quantum | if you want to make a simulation of nature, you’d better make it quantum mechanical,” Feynman famously said at a 1981 conference
 s| In 1994 Peter Shor showed that one could break big numbers into their factors very fast. | cc-gizmodo-quantum | Peter Shor unveiled an algorithm in 1994 | cc-gizmodo-quantum | could factor large numbers near-exponentially faster
 s| Soon after a plan of 1995, a team in Colorado made the first working part, with charged atoms held in a trap. | cc-nist-quantum | In 1995, Cirac and Zoller at Innsbruck University | cc-nist-quantum | Boulder, Colorado, were working on laser-cooled ions stored in electromagnetic traps | cc-nist-quantum | Storage Group demonstrated the first quantum-logic gate

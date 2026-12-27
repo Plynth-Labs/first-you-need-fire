@@ -1,0 +1,194 @@
+id: steel
+name: Steel by adding carbon
+one_line: Soft iron heated for hours in a charcoal-rich place takes up carbon on its surface and becomes steel there, but only a few millimeters deep and not evenly.
+sources:
+  ginzel: {name: "Ginzel, 1995 (Kiel University materials science site)", title: "Steel in ancient Greece", url: "https://www.tf.uni-kiel.de/matwis/amat/def_en/articles/steel_greece_rome/steel_in_ancient_greece_an.html", kind: university}
+  kiel-smelt-steel: {name: "Foell, Kiel University materials science site", title: "Smelting wrought iron, steel and cast iron (section on carburization)", url: "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_a/backbone/ra_2_3.html", kind: university}
+  kiel-carb: {name: "Wagner, via Kiel University materials science site", title: "Ancient carburisation of iron to steel: a comment", url: "https://www.tf.uni-kiel.de/matwis/amat/def_en/articles/ancient_carburisation/ancient_carburisation.html", kind: paper}
+  langeid-pack: {name: "Langeid project, University of Oslo", title: "Pack carburising", url: "https://khm.uio.no/english/research/previous-projects/langeid/project/iron-steel/pack", kind: university}
+  wagner-cement: {name: "Donald Wagner", title: "Steelmaking by cementation", url: "https://donwagner.dk/arch-iron/eu/cementation-eu.html", kind: encyclopedia}
+  exarc-10719: {name: "Markewitz, EXARC Journal", title: "Bone in a bloomery smelt and what 'steel' means (Turf to Tools project)", url: "https://exarc.net/ark:/88735/10719", kind: experiment}
+  weald-bloom: {name: "Wealden Iron Research Group, England", title: "Experimental Bloomery 5: The bloom", url: "https://www.wealdeniron.org.uk/experimental-bloomery-ironmaking/exp-bloom/", kind: experiment}
+  kiel: {name: "Sauder and Williams (page at Kiel University materials science site)", title: "Lee Sauder and Skip Williams smelt iron", url: "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_a/advanced/aa_2_5.html", kind: maker}
+made_of:
+  - id: steel.m1
+    text: "Iron forged into a thin band and loosely folded, with a carbon-rich material wound round it, all sealed in clay."
+    found: "Where the iron came from is not known. Powdered charcoal was the easiest way to supply the carbon. Old writings also name burned leather and burned bone."
+    instead: "Keep the iron in the part of a forge fire that is rich in carbon monoxide, a gas that gives it carbon (case hardening)."
+    src: langeid-pack
+    quote: "A carbon-rich material is wound round the iron band before the whole thing is encased in clay."
+    more:
+      - {src: exarc-10719, quote: "Traditionally, carbon for case hardening could be most easily and effectively supplied as powdered charcoal"}
+      - {src: exarc-10719, quote: "burned leather or burned bone are suggested in various historic writings as other organic alternatives"}
+      - {src: kiel-smelt-steel, quote: "You supply a thin layer of carbon-rich iron or steel around your wrought iron inside by keeping it in your forge fire at the right place (where the carbon monoxide is produced) for a while."}
+  - id: steel.m2
+    text: "In the traditional Chinese way (men), described in a handbook from the time of the Great Leap Forward, the iron is kept hot for a long time in pots of ceramic or iron. The furnaces are much like those for smelting in pots."
+    found: not known
+    instead: not known
+    src: wagner-cement
+    quote: "The cementation pots (crucibles) are ceramic or iron."
+    more:
+      - {src: wagner-cement, quote: "The furnaces are essentially the same as those used for crucible smelting."}
+      - {src: wagner-cement, quote: "the historian Yang Kuan has given some interesting information from a handbook published in connection with the Great Leap Forward."}
+  - id: steel.m3
+    text: "A bloom, the lump of iron from a smelting furnace, can already hold carbon: up to 0.8 percent at the surface in places, judged from sparks and from the fine structure of the metal. Two smiths in the USA say that in their experience it is hard not to make steel with a lot of carbon in such a furnace, and that the challenge is to make soft iron."
+    found: "In a smelting furnace (a bloomery)."
+    instead: not known
+    src: kiel
+    quote: "In our experience it is difficult not to produce high carbon steel in a bloomery, and the challenge is, rather, to create a soft, low carbon iron."
+    more:
+      - {src: weald-bloom, quote: "with carbon contents as high as 0.8% occasionally observed at the surface and internal C values from zero to 0.5%."}
+heat:
+  - id: steel.h1
+    text: "A pack sealed in clay is held at 900 to 1000 degrees C for at least an hour in a forge. It is hard to get carbon deeper than a couple of millimeters."
+    low_c: 900
+    high_c: 1000
+    fire: "forge"
+    measured: false
+    estimate_by: "Langeid project smiths (stated procedure)"
+    src: langeid-pack
+    quote: "it is positioned in the forge where it is heated to 900–1000ºC. This temperature is maintained for at least one hour."
+  - id: steel.h2
+    text: "Hardening only the skin of the iron (case hardening) is done at about 900 degrees C, well above the critical temperature, the heat at which the iron changes its structure."
+    low_c: 900
+    high_c: 900
+    fire: "not stated (iron sealed away from oxygen in powdered carbon)"
+    measured: false
+    estimate_by: "Markewitz, citing Andrews 1994"
+    src: exarc-10719
+    quote: "it is held at temperatures well above ‘critical’ at about 900°C"
+  - id: steel.h3
+    text: "A smith may pack a half-finished knife in charcoal in a sealed container and heat it, typically at about 950 degrees C for hours. That gives a hard steel surface layer a few millimeters thick."
+    low_c: 950
+    high_c: 950
+    fire: "not stated (a sealed container in a hot fire)"
+    measured: false
+    estimate_by: "Wagner, an expert (typical figure)"
+    src: wagner-cement
+    quote: "heat it to a fairly high temperature (typically about 950°C) for a period of hours in order to produce a hard steel surface layer, a few millimetres thick."
+  - id: steel.h4
+    text: "The traditional Chinese way used low temperatures, not over 900 degrees C."
+    low_c: 900
+    high_c: 900
+    fire: "furnace like a crucible furnace"
+    measured: false
+    estimate_by: "Wagner, reporting a Chinese handbook through Yang Kuan (1960)"
+    src: wagner-cement
+    numbers_ok: "1960 is the year of Yang Kuan's book cited on the page"
+    quote: "Low temperatures are used, not over 900°C, and the annealing time ranges from 9 to 24 hours."
+time:
+  - id: steel.t1
+    text: "At 1000 degrees C, about 3 hours lets carbon reach about 3 mm deep. 6 mm takes 9 hours and 9 mm takes 27 hours. These figures come from how carbon moves into iron, and no test is named."
+    low: 3
+    high: 3
+    unit: hours (for 3 mm)
+    measured: false
+    estimate_by: "Foell, Kiel University (figures on the page, no test named)"
+    src: kiel-smelt-steel
+    quote: "you need to keep your piece of iron at 1000 oC (1832 oF) for about 3 hours if the carbon should penetrate to a depth of about 3 mm."
+    more:
+      - {src: kiel-smelt-steel, quote: "If you want to go for 6 mm in the example above, it will take 9 hours; 9 mm take 27 hours and so on."}
+  - id: steel.t2
+    text: "In the traditional Chinese way, heating took 9 to 24 hours. One researcher says such low temperatures and short times would give a steel layer of only a millimeter or two."
+    low: 9
+    high: 24
+    unit: hours
+    measured: false
+    estimate_by: "Wagner"
+    src: wagner-cement
+    quote: "the annealing time ranges from 9 to 24 hours."
+    more:
+      - {src: wagner-cement, quote: "would give a carburised layer of only a millimetre or two"}
+  - id: steel.t3
+    text: "A pack sealed in clay was kept at heat for at least one hour. Then the iron was forge-welded back into a short thick bar."
+    low: 1
+    high: 1
+    unit: hours
+    measured: false
+    estimate_by: "Langeid project smiths (stated procedure)"
+    src: langeid-pack
+    quote: "This temperature is maintained for at least one hour."
+failures:
+  - id: steel.f1
+    name: The skin that stayed thin
+    see: "It is hard to get carbon deeper than a couple of millimeters below the surface."
+    why: "The deeper the carbon goes, the slower the process."
+    cure: "Forge the iron into thin bands first, to give the carbon more surface to enter, then forge weld the band back into a thick billet for the cutting edge."
+    who: "Langeid project, Norway"
+    src: langeid-pack
+    quote: "In practice, it is difficult to achieve migration beyond a couple of millimetres below the surface."
+    more:
+      - {src: langeid-pack, quote: "The deeper the migration, the slower the process."}
+      - {src: langeid-pack, quote: "The reason why the iron is forged into thin bands, is to allow the gaseous carbon a larger metal surface to diffuse into."}
+      - {src: langeid-pack, quote: "we forge welded the thin band back into a short, thick billet"}
+  - id: steel.f2
+    name: Steel on the outside, soft iron inside
+    see: "Carbon is much higher near the surface than in the middle of the blade."
+    why: "Carbon spreads inward slowly."
+    cure: "not known. If the piece is quenched (dunked to cool it fast) after its skin has taken up carbon, the outside could be very hard steel."
+    who: "Foell, Kiel University (figures on the page)"
+    src: kiel-smelt-steel
+    quote: "Not uniformly though, mind you. The carbon concentration near to the iron surface would be much higher than in the middle of the blade."
+    more:
+      - {src: kiel-smelt-steel, quote: "If you quench and possibly even temper your piece after that, the outside or \"case\" could well be very hard steel."}
+  - id: steel.f3
+    name: The blown fire that moved
+    see: "In a hearth blown with an intermittent stream of air, the part of the fire that makes carbon moves back and forth, and the coals burn away. The workpiece has to be moved to follow it, which is not easy."
+    why: "With bursts of air, the part of the fire that gives carbon keeps growing and shrinking. The right place also moves as the coals go."
+    cure: "not known. It is not too difficult in a modern hearth with a constant air supply."
+    who: "Foell, Kiel University (reasoning)"
+    src: kiel-smelt-steel
+    quote: "ancient hearths were \"blown\" with an intermittent stream of air, and this caused the reducing part of the fire to \"breath\" - moving back and forth."
+    more:
+      - {src: kiel-smelt-steel, quote: "While this is not too difficult to achieve in a modern hearth with a constant air supply"}
+      - {src: kiel-smelt-steel, quote: "The gradual disappearance of the coals also moves the proper place around, and it is not all that easy to move your workpiece accordingly."}
+  - id: steel.f4
+    name: A hotter fire, bigger grains
+    see: "Heating much hotter to save time makes the grains (crystals) of the iron larger. It is also not easy to go much hotter in an ancient forge."
+    why: "Large grains work against the hardening that the carbon was meant to give."
+    cure: not known
+    who: "Foell, Kiel University"
+    src: kiel-smelt-steel
+    quote: "If you increase the temperature a lot (not all that easy to do in an ancient forge), the time required does come down but grains will grow larger and so on, counteracting your efforts to \"harden\" the iron with carbon."
+  - id: steel.f5
+    name: Too much carbon, too brittle
+    see: "More carbon can make metal harder but also more brittle. To be forged by hand, it cannot go much over 1 percent. In the first 11 modern smelts of two smiths in the USA, the blooms (lumps of iron) had a lot of carbon and most could not be forged."
+    why: "As carbon increases, the metal can become harder, at the cost of getting more brittle. In a smelt, too little air tends to give iron with a lot of carbon."
+    cure: "Keep the carbon from going much over 1 percent; fine carving tools can approach it. In a smelt, plenty of air tends to give iron with little carbon."
+    who: "Darrell Markewitz, EXARC Journal; Sauder and Williams"
+    src: exarc-10719
+    quote: "As carbon increases, although the metal can become harder, it is at the cost of increasing brittleness."
+    more:
+      - {src: exarc-10719, quote: "To retain the ability to be effectively hand / hot forged, the carbon content cannot exceed much over 1%."}
+      - {src: exarc-10719, quote: "for fine detailed cutting tools i.e., carving, the content may approach that 1%."}
+      - {src: kiel, quote: "low air rates tend to produce a high carbon product, and high air rates tend to produce low carbon product."}
+      - {src: kiel, quote: "Our first 11 smelting trials provided us with valuable experience but produced only the most pitiable examples of blooms."}
+      - {src: kiel, quote: "These early blooms, besides being fist-sized at best, all had elevated carbon contents that made most of them unforgeable."}
+  - id: steel.f6
+    name: Phosphorus makes iron cold short
+    see: "A little phosphorus makes iron harder and more brittle. With more of it, the iron is prone to cracking when it is worked at lower heat, which is called cold short."
+    why: "Phosphorus occurs naturally in some bog iron ores. Bone turned to ash holds a good amount of phosphorus, in the range of 16 percent."
+    cure: not known
+    who: "Markewitz, EXARC Journal (reasoning from modern chemistry; no cracking test in the paper)"
+    src: exarc-10719
+    quote: "small amounts of phosphorus will impact the quality of iron, making the metal harder, but also more brittle and at higher concentrations prone to cracking at lower functional use temperatures, what is called ‘cold short’."
+    more:
+      - {src: exarc-10719, quote: "Bone converted to ash will contain a good amount of phosphorus, in the range of 16%"}
+noticed:
+  text: "Case-hardened steel may have been an accidental by-product of charcoal packed next to the bloom, the lump of iron in the smelting furnace."
+  guess: true
+  who: "Parr, as reported by Ginzel (Kiel University site, 1995)"
+  src: ginzel
+  quote: "Parr acknowledges the ancients made a case hardened steel but considers this was an accidental by-product of the charcoal next to the bloom."
+disagree:
+  - {text: "Whether iron can take up carbon in a forge hearth: one researcher argued it cannot, because there is too little carbon monoxide, and a forge fire makes scale (a crust of oxide) and removes carbon. Another answers that it can, and cites writings from the 1700s and some later experiments. A third says a thin layer can be made but not easily, and a large solid piece cannot be done this way.", values: [steel.f2, steel.f3]}
+  - {text: "How long it takes: by calculation, 3 mm needs 3 hours at 1000 degrees C. Smiths in Norway held a pack at 900 to 1000 degrees C for at least an hour and got a couple of millimeters. In the traditional Chinese way, 9 to 24 hours at no more than 900 degrees C would give only a millimeter or two.", values: [steel.t1, steel.t2, steel.t3]}
+not_known:
+  - "Measured case depth against time in a charcoal-fired furnace. A paper on this (JOM 2016) refused to open for me, so only a search summary exists, which I did not use."
+  - "How bad uneven carbon is in a real replica blade, measured in hardness."
+  - "Steel that crumbles from too much carbon: no replica report found; the brittleness claim is general."
+warning: null
+game:
+  - {key: case_depth_mm_at_1000c_3h, value: 3, unit: "mm", from: steel.t1, rule: "Kiel University gives these figures: iron kept at 1000 C for about 3 hours takes carbon about 3 mm deep; 6 mm takes about 9 hours.", made_up: false}
+  - {key: carburize_hold_min_hours, value: 1, unit: "hours at 900 to 1000 C", from: steel.t3, rule: "The Langeid smiths held a clay pack at 900 to 1000 C for at least an hour, and say it is hard to get carbon deeper than a couple of millimeters.", made_up: false}
+  - {key: carbon_limit_percent, value: 1, unit: "percent carbon", from: steel.f5, rule: "To stay hand forgeable the carbon cannot go much over 1 percent. Fine carving tools can approach 1 percent.", made_up: false}

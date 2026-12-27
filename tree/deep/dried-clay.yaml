@@ -1,0 +1,128 @@
+id: dried-clay
+name: Dried clay and mud brick
+one_line: Wet earth shaped by hand and dried in the sun becomes a hard block, but rain and damp wear it away.
+sources:
+  beckmann: {name: "Beckmann, 2016", title: "A Minoan Experimental House - Paying Tribute to Middle Bronze Age Cretan Vernacular Architecture, EXARC Journal 2016/4", url: "https://exarc.net/ark:/88735/10264", kind: experiment}
+  bar-mudbrick: {name: "Biblical Archaeology Society, 2026 (on Littman, Lorenzon and Silverstein, Tell Timai, 2013)", title: "How to Make a Mudbrick", url: "https://www.biblicalarchaeology.org/daily/ancient-cultures/daily-life-and-practice/how-to-make-a-mudbrick/", kind: experiment}
+  nmsu-g521: {name: "New Mexico State University Extension, reviewed 2011", title: "ABCs of Making Adobe Bricks, Guide G-521", url: "https://pubs.nmsu.edu/_g/G521.pdf", kind: handbook}
+  nps-adobe: {name: "National Park Service", title: "Preservation Brief 5: The Preservation of Historic Adobe Buildings", url: "https://www.nps.gov/orgs/1739/upload/preservation-brief-05-adobe.pdf", kind: handbook}
+  nps-testwalls: {name: "National Park Service, Tumacacori", title: "Measuring the Effects of Rainstorm Intensity on Adobe Walls in the National Parks", url: "https://nps.gov/articles/sodn_adobe_test_walls.htm", kind: experiment}
+  craftsiraq2: {name: "Ochsenschlager, 2004, via Crafts of Iraq", title: "al-Hiba: Mud Brick Makers (Iraq's Marsh Arabs in the Garden of Eden, pp. 95-97)", url: "https://craftsofiraq.uvic.ca/al-hiba-mud-brick-makers/", kind: maker}
+made_of:
+  - id: dried-clay.m1
+    text: "Earth that is mostly sand with a smaller share of clay. In good soils the clay stays at or under 30 percent and the sand is at least half, says a guide from New Mexico State University. With too much clay, the brick shrinks and cracks as it dries. With too much sand, it wears away easily in wet weather. A jar test helps to choose: shake soil in water and let it settle for an hour. Sand and silt settle fast and clay slowly."
+    found: "Native soil, sometimes with a plant additive. Many of the soils used for mud brick in New Mexico have far too much clay."
+    instead: "In a test on Crete the soil was fairly pure clay. Bricks of it with straw were usable."
+    src: nmsu-g521
+    quote: "In none of the classifications does the clay content of the soil exceed 30 percent, or roughly one-third of the ingredients, and the major portion of each class (never less than 50 percent) is sand."
+  - id: dried-clay.m2
+    text: "Straw or other plant bits mixed in. One rule is half a pound of straw per cubic foot of mud. A tester on Crete used half straw and half red clayey soil by volume."
+    found: "Chaff, the husks left over from threshing grain, can be used."
+    instead: "The tester on Crete also tried pine needles and sand. Pine needles would have been the choice for lasting bricks if time had allowed. Sand bricks cracked more."
+    src: bar-mudbrick
+    quote: "add a half pound of straw for every cubic foot of mud mixture. If you have access to grain chaff (a byproduct of threshing), you can use that as temper."
+    more:
+      - {src: beckmann, quote: "filling a wooden mould with a mixture of 50% red clayey soil and 50% wheat straw, with as much water as was needed for a smooth, even consistency where all the straw was well covered in mud."}
+  - id: dried-clay.m3
+    text: "Water, enough to make a stiff mix. At Tell Timai in Egypt the workers kneaded the mud with bare feet for four days, left it for a few days, and kneaded it again on the day the bricks were formed."
+    found: "Iraqi brickmakers looked for mud near a canal or marsh."
+    instead: "Not known"
+    src: bar-mudbrick
+    quote: "Knead the mud mixture with your bare feet for four days."
+    more:
+      - {src: craftsiraq2, quote: "Ideally, this location will be near a canal or marsh"}
+      - {src: nmsu-g521, quote: "add just enough water, mixing as you"}
+      - {src: bar-mudbrick, quote: "On the day the mud-bricks were formed, the mud mixture was kneaded again."}
+  - id: dried-clay.m4
+    text: "A mold and a drying floor. Bricks were formed in wooden molds. Sand, straw or grass on the drying floor keeps the wet bricks from sticking."
+    found: "Not known"
+    instead: "Not known"
+    src: nmsu-g521
+    quote: "The drying area should be sprinkled with sand to prevent the wet blocks from binding to the surface of the drying area."
+    more:
+      - {src: nps-adobe, quote: "formed in wooden"}
+      - {src: nps-adobe, quote: "mold to dry on a level surface covered with straw or grass"}
+heat:
+  - {id: dried-clay.h1, text: "No fire is needed. The wind and the sun dry the bricks, and the bricks gain strength as they dry, if no rain or other damp reaches them. It helps to choose a time of year with a long drying season.", low_c: null, high_c: null, no_number: true, fire: "none: sun and wind", measured: false, estimate_by: "NMSU Extension (a rule of practice, no temperature given)", src: nmsu-g521, quote: "Adobe bricks gain strength with drying time, provided they are not exposed to rain or other moisture. Protect your work, but remember that the wind and the sun are your drying agents"}
+time:
+  - {id: dried-clay.t1, text: "On Crete, two workers made 90 to 100 bricks in one work session. After two days the bricks were dry enough to build with, while still soft enough to bend a little.", low: 90, high: 100, unit: "bricks per 2 workers per work session", measured: true, estimate_by: null, src: beckmann, quote: "one batch of bricks (ca. 90-100 pieces produced by the two workers in one work session) would dry out for two days and then be utilised in construction."}
+  - {id: dried-clay.t2, text: "At Tell Timai in Egypt a team made almost 2,000 mud bricks in two days. How many people worked is not known.", low: 2000, high: 2000, unit: "bricks in 2 days", measured: true, estimate_by: null, src: bar-mudbrick, quote: "In two days, the team at Tell Timai produced almost 2,000 mudbricks."}
+  - {id: dried-clay.t3, text: "Advice for New Mexico: leave the wet bricks several days (at least three) before handling. They will not be strong enough for rough handling for three or four weeks, depending on the weather.", low: 21, high: 28, unit: "days before rough handling", measured: false, estimate_by: "NMSU Extension (advice, not a trial)", src: nmsu-g521, quote: "They will not be strong enough to be handled roughly for three or four weeks, depending on weather conditions during the drying time.", more: [{src: nmsu-g521, quote: "to dry for several days (at least three) before handling"}]}
+  - {id: dried-clay.t5, text: "At Tell Timai in Egypt, the bricks came out of the molds and were to dry on the drying floor for a week.", low: 7, high: 7, unit: days, measured: false, estimate_by: "Biblical Archaeology Society staff, summarizing the Tell Timai work", src: bar-mudbrick, quote: "Let the bricks dry for a week."}
+  - {id: dried-clay.t4, text: "Marsh Arab brickmakers in Iraq in the 1960s dried bricks for 20 to 30 days, and often turned them daily after the second day. This is a report of a craft, not a measured trial.", low: 20, high: 30, unit: days, measured: false, estimate_by: "Ochsenschlager, reporting Marsh Arab brickmakers", src: craftsiraq2, quote: "Bricks need to dry for between twenty to thirty days, and are often rotated daily after the second day.", more: [{src: craftsiraq2, quote: "Date: 1960s"}]}
+failures:
+  - id: dried-clay.f1
+    name: "The brick that cracks while drying"
+    see: "Deep cracks run through the brick, or it breaks into many small pieces within about two weeks."
+    why: "Soil with too much clay shrinks and cracks severely as it dries."
+    cure: "Add straw. On Crete, straw bricks were usable and had no cracks after two years, while bricks with 30 percent sand still cracked deeply. A guide from New Mexico says to use soil that is mostly sand and to make a trial batch months before building."
+    who: "Beckmann, test bricks in Crete (EXARC 2016); NMSU Extension guide"
+    src: beckmann
+    quote: "Plain mud: These broke into many small pieces after drying after two weeks. Mud with ca. 30% sand: These also suffered several deep cracks within two weeks."
+    more:
+      - {src: nmsu-g521, quote: "They generally contain far too much clay and tend to shrink and crack severely as they dry."}
+  - id: dried-clay.f2
+    name: "The brick that melts in the rain"
+    see: "Plain mud bricks left outside for two years nearly dissolved. Cracks opened and gave the weather more surface to eat. Straw bricks lost only about half a centimeter of surface."
+    why: "Dried clay is not fired in a kiln, so it does not harden for good and stays unstable as its water content changes. Cracks widen the surface that can wear away."
+    cure: "Mix in straw or pine needles. Give the house a slight overhang to protect the walls from rain. Stack half-dry bricks under cover when showers are likely."
+    who: "Beckmann, two-year exposure of test bricks in Crete; NMSU Extension guide"
+    src: beckmann
+    quote: "Plain: Nearly totally dissolved and hardly recognizable due to the many cracks that all enlarged the erodable surface. Straw: About 0.5cm of surface eroded so that the straw temper is more visible, general shape intact (no cracks)."
+    more:
+      - {src: nps-adobe, quote: "they do not permanently harden"}
+      - {src: beckmann, quote: "a slight overhang which we decided to adopt in order to give the walls some additional protection from rain"}
+      - {src: nmsu-g521, quote: "if showers are prevalent during the brickmaking season, you should stack the partially cured adobes in loose ricks (Figure 5) and protect them as much as possible from moisture."}
+  - id: dried-clay.f3
+    name: "The wall that washes away in a storm"
+    see: "Material is lost and cavities form. In a National Park Service trial, a 30-minute shower of a once-in-a-year strength removed about half a percent of a wall's volume. A once-in-100-years shower removed 5.6 percent."
+    why: "More intense rain meant more erosion, and the loss grew faster and faster as the rain got stronger. Most of the rain ran off the walls rather than soaking in."
+    cure: "Keep water off the wall. A builder on Crete made the stone part of the wall so high that splashing winter rain would not easily harm the mud brick above it."
+    who: "National Park Service test walls at Tumacacori, Arizona (20 walls, 800 bricks)"
+    src: nps-testwalls
+    quote: "Walls subjected to the 1-year intensity treatment lost a mean of 0.51% of their total volume, while the 100-year treatment caused a 5.6% loss."
+    more:
+      - {src: beckmann, quote: "up to a height where splashing water from winter rains would not harm the mudbrick construction easily"}
+      - {src: nps-testwalls, quote: "the walls were subjected to 30-minute rain simulations at different intensities"}
+      - {src: nps-testwalls, quote: "likely because a majority of the rain ran off the walls, rather than soaking into them"}
+      - {src: nps-testwalls, quote: "The relationship between precipitation intensity and material loss was exponential"}
+      - {src: nps-adobe, quote: "Generally, adobe buildings deteriorate because of moisture, either excessive rainwater or ground water."}
+  - id: dried-clay.f4
+    name: "The brick with no straw"
+    see: "Bricks made without straw were fragile and broke easily."
+    why: "Straw helps bricks shrink more evenly, though it adds no long-term strength, says the US National Park Service. Beyond that the cause is not known."
+    cure: "Add straw or chaff. A guide from New Mexico sees it differently: it says that a brick does not need straw to hold, and that sand is preferred."
+    who: "Tell Timai team, Egypt, summer 2013"
+    src: bar-mudbrick
+    quote: "they made some bricks without straw. These bricks were fragile and easily broken, demonstrating the importance of straw in brickmaking."
+    more:
+      - {src: nps-adobe, quote: "straw and grass do help the bricks shrink more uniformly while they dry."}
+  - id: dried-clay.f5
+    name: "The brick that never dries"
+    see: "A brick with pine needles stayed damp and soft after two weeks."
+    why: "Not known. The needles filled the mix poorly. Straw soaked up much of the mixing water within hours."
+    cure: "not known. The tester would have preferred the pine needle bricks, because they last, if there had been time and space to dry them."
+    who: "Beckmann, Crete"
+    src: beckmann
+    quote: "Mud with locally sourced pine needles: These produced a stable brick which remained damp and soft after two weeks"
+    more:
+      - {src: beckmann, quote: "had we had the luxury of drying time and adequate space, the pine needle temper bricks would have been my preferred building material"}
+noticed:
+  text: "not known"
+  guess: true
+  who: "no source"
+  src: null
+disagree:
+  - {text: "How long to dry: on Crete two days was enough to build with. A team in Egypt dried bricks for a week. A guide from New Mexico says three to four weeks before rough handling, and marsh brickmakers in Iraq said 20 to 30 days. Climate and brick thickness differ, and these are different tests.", values: [dried-clay.t1, dried-clay.t3, dried-clay.t4, dried-clay.t5]}
+  - {text: "Whether bricks need straw: a team in Egypt found bricks without straw fragile. A guide from New Mexico says straw is not needed to hold the brick and sand is preferred. The US National Park Service says straw helps even shrinking but adds no long-term strength.", values: [dried-clay.m2, dried-clay.f4]}
+not_known:
+  - "How many people made the 2,000 bricks at Tell Timai, so bricks per person per day cannot be stated from that trial."
+  - "A measured shrinkage in percent for hand-made straw bricks of known clay share (searched; only lab block studies found)."
+  - "How long wet bricks take to slump back to mud in water. Not found for a single soaking."
+  - "How people first noticed that dried mud holds its shape."
+warning: null
+game:
+  - {key: bricks_per_two_workers_per_session, value: 95, unit: "bricks", from: dried-clay.t1, rule: "Two workers can mold about 90 to 100 bricks in a work session. Middle of the range used.", made_up: false}
+  - {key: brick_dry_days_min, value: 2, unit: "days", from: dried-clay.t1, rule: "In Beckmann's test, bricks were dry enough to build with after two days, while still pliable.", made_up: false}
+  - {key: max_clay_share, value: 30, unit: "percent", from: dried-clay.m1, rule: "Good adobe soils have no more than 30 percent clay; clayier soil tends to shrink and crack severely as it dries.", made_up: false}
+  - {key: rain_loss_full_storm, value: 5.6, unit: "percent of wall volume per 100-year storm", from: dried-clay.f3, rule: "In the Park Service test a 30-minute shower of once-in-100-years strength removed 5.6 percent of a wall's volume; a once-in-a-year shower removed about 0.5 percent.", made_up: false}

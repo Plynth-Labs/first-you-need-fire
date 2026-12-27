@@ -6,9 +6,12 @@ Files hold records, a blank line between them. Any order: the page sorts by year
 A RECORD
 @id | Name | year (negative = BC) | when, as shown | where | lane | what it is, in one sentence
 =| source | quote                                   proves the "what it is" sentence
+a| the older, playful name                           only when the name in the first line was mended: a second line under it. No source: both names are ours
+x| One sentence of the explanation. | source | quote   2 to 4 lines, one sentence each: what it is and what it looks like, what it does and how, what people did before it
 d| source | quote                                   proves the date and the place; repeat the line for more
 s| One sentence of the story. | source | quote      one line per sentence, 1 to 5 lines; they are shown as one paragraph
 ?| What is disputed or unknown. | source | quote | source | quote       cite both sides on one line
+t| found                                            what sort of thing it is: found, made or thought. One word, no source; every record has it (see FOUND, MADE OR THOUGHT UP)
 W| years waited | why it came so late | source | quote                  only for a true long wait
 <| earlier id | what it did to make this possible | source | quote      what made it possible: one line per link
 ~| earlier id | why it made people want this | source | quote           why people wanted it: one line per link
@@ -19,6 +22,9 @@ C| chain/node/metric | title | prefix | suffix | log or lin | bar value | bar la
 More proof on any line: add another "| source | quote" pair. A line never contains '|' except between its parts.
 Lanes (the coloured band on the page; not the same as the field): fire make food move power war time glass word comp elec chem trade play soft
 (trade = money, law and shops; play = games, toys and sport; soft = every record of the thirteen soft- fields, and only those; the page also puts the programs named in PROGRAMS in build.py there)
+
+THE EXPLANATION (x|)
+For a reader of twelve who has never heard of the thing.
 
 PARTS (P|)
 The part may be older or younger than the whole, so a P line is no need: it has no order of time, and it does not join a record to the tree. When the whole
@@ -36,6 +42,15 @@ FIGURES ($|)
 - When the figures come from more than one source, the unit says "from two sources". Say it also in a '?|' line when the two measured different things.
 - Each source has its quote, and at least one quote holds one of the figures.
 The check proves that each value is on one of the cited pages, and tells you when a year is not. It cannot see whether that value belongs to that year: you must.
+
+FOUND, MADE OR THOUGHT UP (t|)
+Judge the name and the "what it is" sentence. The first yes counts:
+  found     it was so before anybody noticed, and would be so without people: a law of nature, what a stuff does, an element, a thing in the sky
+  made      a thing, or a process that changes stuff: one can touch it, wear it, eat it, run it on a machine
+  thought   a rule or a way of doing things: signs, numbers, laws, money, units, games, mathematics, customs, services
+A need is none of the three: it is the reason for a thing, a '~|' link.
+The check refuses a record without it. Closed subjects (medicine, disease, living things, poisons, explosives, weapons) are not sorted: they have no 't|' line,
+and tree/unsorted-kinds.txt lists them by number only.
 
 WHAT COUNTS IN money-law
 A social thing (a law, a kind of contract, a money, an office, a standard) is a record only when a later tool, trade or invention depended on it, or when it had

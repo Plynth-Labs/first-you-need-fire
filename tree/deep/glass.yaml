@@ -1,0 +1,361 @@
+id: glass
+name: Glass
+one_line: "Quartz sand melts with plant ash, which lowers the heat it needs, at roughly 900 to 1100 degrees C. Cooled slowly, it makes a clear or colored solid that can be shaped when hot."
+sources:
+  rehren2005:
+    name: Rehren and Pusch, 2005
+    title: Late Bronze Age Glass Production at Qantir-Piramesses, Egypt, Science 308 (abstract)
+    url: https://doi.org/10.1126/science.1110466
+    kind: paper
+  hodgkinson-amarna:
+    name: Hodgkinson and Bertram, 2025
+    title: Experimental glasswork, Amarna Project (experiments of autumn 2023)
+    url: https://www.amarnaproject.com/our-work/material-culture/experimental-glasswork/
+    kind: experiment
+  lauermann2016:
+    name: Lauermann, Putzgruber and Gotzinger, 2016
+    title: Problems and Suggested Solutions in the Replication and Operation of a Glass Furnace based on Roman Remains, EXARC Journal 2016/1
+    url: https://exarc.net/ark:/88735/10229
+    kind: experiment
+  mitchell2025:
+    name: Mitchell and Duckworth, 2025
+    title: 'Jewels Created from Dirt: Glass Manufacturing in Late Bronze Age Egypt, EXARC Journal 2025/3'
+    url: https://exarc.net/ark:/88735/10811
+    kind: experiment
+  welham2001:
+    name: Welham, 2001
+    title: The Compositional Homogeneity of Potash-Lime-Silica Glasses in Northern Europe from 12th-17th Centuries, PhD thesis, University of Sheffield
+    url: https://etheses.whiterose.ac.uk/id/eprint/10190/2/247255_vol1.pdf
+    kind: experiment
+  hubert-anneal:
+    name: Hubert, 2015
+    title: Annealing and Tempering, Lehigh University IMI-NFG course on glass
+    url: https://www.lehigh.edu/imi/teched/GlassProcess/Lectures/Lecture09_Hubert_Annealing%20and%20Tempering.pdf
+    kind: university
+  warmglass:
+    name: Warm Glass UK
+    title: 'Knowledge base: Stress and Cracks (modern kiln-glass advice)'
+    url: https://www.warm-glass.co.uk/blogs/knowledge-base/stress-cracks
+    kind: handbook
+  cmog-faq:
+    name: Corning Museum of Glass
+    title: 'FAQ: How was the first glass believed to be made?'
+    url: https://libanswers.cmog.org/faq/143701
+    kind: museum
+  sciencedaily-amarna:
+    name: Cardiff University, 2007
+    title: Ancient Egyptian Glassmaking Recreated (ScienceDaily)
+    url: https://www.sciencedaily.com/releases/2007/12/071214094026.htm
+    kind: university
+made_of:
+- id: glass.m1
+  text: "A source of silica (what quartz is made of): crushed quartz pebbles or fine sand. Tests at Amarna in Egypt used both, from near the South Tombs and the Great Aten Temple."
+  found: Quartz pebbles and sand near the Amarna site
+  instead: Not known
+  src: hodgkinson-amarna
+  quote: 'A silica/quartz source: Both fired and ground-up quartz pebbles and fine sand from near the South Tombs and from the Great Aten Temple were used.'
+- id: glass.m2
+  text: "An alkali flux: a salt that lowers the melting heat of quartz. It also adds lime, which keeps the glass stable. At Amarna it was plants that grow in salty soil, dried and burned to ash. A team in Austria that copied Roman glass used potash, soda and lime."
+  found: Salt-tolerant plants harvested in a wadi near the Workmen's Village at Amarna
+  instead: In the Austrian tests the team changed from baking soda to washing soda, because it is closer to trona, the mineral the Romans used.
+  src: hodgkinson-amarna
+  quote: 'An alkali flux (to reduce the necessary firing temperature of the quartz and to provide further lime as a stabilizer): A variety of salt-tolerant plants
+    harvested in a wadi near the Workmen’s Village at Amarna; these were dried and incinerated prior to use.'
+  more:
+  - src: lauermann2016
+    quote: we used the more appropriate washing soda (Na2CO3.10H2O) instead of baking soda (NaHCO3)as it is closer to Trona
+- id: glass.m3
+  text: "A crucible (a clay pot that holds the melt) and a furnace. At Amarna, locally made, lime-coated clay cylinders sat in a small clay-lined furnace pit. Another team melted ready-made glass again, and a lining of lime or oyster shell helped the glass separate from the crucible."
+  found: "The lining was made from lime powder or from oyster shells fired to 950 C."
+  instead: Not known
+  src: hodgkinson-amarna
+  quote: Locally made, lime-coated cylindrical vessels (supplied by inspector Mohamed Ibrahim) and laboratory crucibles were used to hold the raw ingredients
+  more:
+  - src: mitchell2025
+    quote: the shells first needed to be fired to 950°C to produce CaO, or quicklime
+  - src: hodgkinson-amarna
+    quote: a small, clay-lined furnace pit filled with sandstone fragments
+  - src: mitchell2025
+    quote: both the lime and oyster shell layers are successful in separating the ingots from the crucibles after firing.
+- id: glass.m4
+  text: 'Fuel: in the Austrian furnace, beech clogged the firing channel with ash. Softwoods such as spruce or pine in metre-long logs were used instead, and pine
+    turned out best for generating heat.'
+  found: Not known
+  instead: Not known
+  src: lauermann2016
+  quote: At first, we used beech for firing purposes, but this led to the firing channel becoming rapidly clogged with ash. Instead, softwoods such as spruces or
+    pine were used in metre-long logs.
+  more:
+  - src: lauermann2016
+    quote: Pine turns out to be best for generating heat.
+heat:
+- id: glass.h1
+  text: "Finds at Qantir in Egypt were read as two steps. The first melt of raw materials into half-finished glass was at 900 to 950 C. A second step, for coloring and making ingots (blocks), was at 1000 to 1100 C."
+  low_c: 900
+  high_c: 1100
+  fire: furnace with crucibles (two-step)
+  measured: false
+  estimate_by: Rehren and Pusch, from analysis of finds (not a trial)
+  src: rehren2005
+  quote: The initial melting of the raw materials to semi-finished glass was done at temperatures of 900° to 950°C, followed by coloration and ingot production at
+    1000° to 1100°C.
+- id: glass.h2
+  text: "In tests at Amarna, Egypt, in a small clay-lined pit furnace, the first run reached 1300 to 1400 C for about an hour but mostly sat near 800 C. The second run stayed between 900 and 1200 C. Only the second made a thin cake, partly melted together."
+  low_c: 900
+  high_c: 1200
+  fire: small clay-lined pit furnace
+  measured: true
+  estimate_by: null
+  src: hodgkinson-amarna
+  quote: During the second experiment, the temperature was more consistently between 900 and 1,200°C.
+  more:
+  - src: hodgkinson-amarna
+    quote: between 1,300 and 1,400°C were reached for around an hour, although most of the time the temperature remained around 800°C
+- id: glass.h3
+  text: 'Austrian furnace test with a tall chimney: about 1200 C was reached without much trouble, and a little more for short spells. The clay furnace wall melts
+    away at 1250 C or more.'
+  low_c: 1200
+  high_c: 1250
+  fire: wood-fired furnace with a chimney, 4 m high in all
+  measured: true
+  estimate_by: null
+  src: lauermann2016
+  quote: It proved possible to generate temperatures of c. 1200°C without too much difficulty.
+  more:
+  - src: lauermann2016
+    quote: The furnace wall, which consists of clay and mud bricks, melts away at 1250°C or more like ice in the sun.
+- id: glass.h4
+  text: "Melting ready-made glass again in a wood-fired clay furnace at Wallington: about 950 C was reached after an hour of stoking. The crucibles taken out at that peak held ingots (blocks of glass)."
+  low_c: 950
+  high_c: 950
+  fire: traditional clay-built wood-fired furnace
+  measured: false
+  estimate_by: Mitchell and Duckworth, gauged from the stoker's experience; no thermocouples were available at Wallington
+  src: mitchell2025
+  quote: A temperature of around 950°C was achieved after an hour of stoking.
+  more:
+  - src: mitchell2025
+    quote: removed when the furnace temperature was at a peak of 950°C
+  - src: mitchell2025
+    quote: The glass used for this batch of experiments was a mix of the Murano blue canes
+- id: glass.h5
+  text: "Melting ready-made glass again in a large furnace at Torreparedones, Spain: the furnace stayed between 950 and 1050 C for about two hours on the first night and four hours on the second. Heat sensors were attached, but no precise record was kept."
+  low_c: 950
+  high_c: 1050
+  fire: large wood-fired furnace
+  measured: false
+  estimate_by: Mitchell and Duckworth (temperatures fluctuated; no precise record)
+  src: mitchell2025
+  quote: it maintained temperatures between 950°C and 1050°C for approximately 2 hours on the first night, and 4 hours on the second night.
+  more:
+  - src: mitchell2025
+    quote: no more precise record of the temperature regime was kept
+time:
+- id: glass.t1
+  text: 'Austrian test, August 2008: the firing lasted a little more than five hours and left a crucible of glass that had not quite finished melting.'
+  low: 5
+  high: 5
+  unit: hours
+  measured: true
+  estimate_by: null
+  src: lauermann2016
+  quote: The experiment lasted for a little more than five hours
+  more:
+  - src: lauermann2016
+    quote: At the end the crucible contained glass, which had not quite finished melting.
+  - src: lauermann2016
+    quote: the first attempts began in August 2008
+- id: glass.t5
+  text: 'A later Austrian event: both furnaces were fired up from 9:00 the day before, the mixture began to melt at 16:30, firing was kept up through the night in
+    shifts, and at 8:00 the next morning part of the chimney wall fell into the crucible.'
+  low: null
+  high: null
+  no_number: true
+  unit: hours
+  measured: true
+  estimate_by: null
+  src: lauermann2016
+  quote: both ovens were fired up from 9:00 the day before
+  more:
+  - src: lauermann2016
+    quote: The first successes were visible at 16:30 when the mixture began to melt.
+  - src: lauermann2016
+    quote: firing was maintained continuously by working in shifts
+  - src: lauermann2016
+    quote: at 8:00 part of the inner wall of the chimney fell into the crucible
+- id: glass.t2
+  text: "Fritting: heat the mix for several hours at 900 C so the quartz reacts with the soda and the mass froths up. The Austrian team first thought it was necessary, then found they could skip it."
+  low: null
+  high: null
+  unit: hours
+  measured: false
+  estimate_by: Lauermann team, from Wedepohl 2003, before they tested it; later found unnecessary
+  src: lauermann2016
+  quote: it had first to be fritted for several hours at 900°C. This leads to a reaction between the quartz and the soda, which causes the glass mass to froth up.
+  no_number: true
+- id: glass.t3
+  text: "Annealing is slow cooling that lets the stress out of the glass. Heat the glass to just above its annealing point and cool it slowly. At the annealing point the stress inside goes in about 15 minutes. At the strain point, which is cooler, it takes about 15 hours. Modern kiln glass is held for about one hour for 6 mm of thickness."
+  low: 15
+  high: 15
+  unit: minutes at the annealing point
+  measured: false
+  estimate_by: Lehigh lecture (industrial glass); Warm Glass UK (hobby kilns). No ancient figure found.
+  src: hubert-anneal
+  quote: At this temperature, the internal thermal stresses present in the glass are relieved by viscous relaxation within 15 minutes.
+  more:
+  - src: hubert-anneal
+    quote: (at the strain point it may last about 15 hours)
+  - src: warmglass
+    quote: Annealing should be calculated according to thickness (about 1hr for 6mm).
+failures:
+- id: glass.f1
+  name: The glass that would not melt
+  see: "After hours of fire the mix has not turned into glass. At Amarna in Egypt nothing melted together in the first run, and a thin, half-melted cake formed in the second."
+  why: "Not known. In the first run the heat was 1,300 to 1,400 C for about an hour but stayed around 800 C most of the time. In the second it was 900 to 1,200 C."
+  cure: "not known. An earlier team did get a block of glass from local sand in their own copy of an Amarna furnace."
+  who: Hodgkinson and Bertram, Amarna, autumn 2023
+  src: hodgkinson-amarna
+  quote: Unfortunately, none of the ingredients fused during the first experiment, while a small, relatively thin cake of a frit-like material formed during the second
+    experiment.
+  more:
+  - src: hodgkinson-amarna
+    quote: although most of the time the temperature remained around 800°C
+  - src: sciencedaily-amarna
+    quote: using local sand to produce a glass ingot from their own experimental reconstruction of a furnace near the site.
+  - src: hodgkinson-amarna
+    quote: The experiments conducted at Amarna in the autumn of 2023 did not result in the production of glass, although an initial product was produced.
+  - src: hodgkinson-amarna
+    quote: During the second experiment, the temperature was more consistently between 900 and 1,200°C.
+  - src: hodgkinson-amarna
+    quote: between 1,300 and 1,400°C were reached for around an hour
+- id: glass.f2
+  name: "Too little soda, so the glass is not even"
+  see: "The mix melted, but not evenly. Earlier, the glass had been too tough to work with."
+  why: "Soda makes the quartz melt, and its share was too small: 23 percent instead of 33 percent because of an arithmetic error. Even the right amount would have been too small, because the soda had not been roasted first (calcined)."
+  cure: "The team made small tests in the annealing oven (where glass cools slowly) and added fluorite, a mineral that makes the melt runny. That mixture melted well, into a very thin liquid, and gave glass they could work. Later analysis showed that fluorite remained in the glass, so they set out to develop a mix without it."
+  who: Lauermann and others, Austria, October 2008
+  src: lauermann2016
+  quote: the glass mass had again not melted homogenously due to the proportionof soda used being too small because of an arithmetical error (23% instead of 33%)
+  more:
+  - src: lauermann2016
+    quote: fluorite was also employed as liquefier (up to this point the glass had been too tough to work with)
+  - src: lauermann2016
+    quote: the mixture has melted well and is a very thin liquid
+  - src: lauermann2016
+    quote: We were thus faced with the problem of developing a new glass batch without fluorite.
+  - src: lauermann2016
+    quote: We now know that even if we had calculated the soda content correctly it would still have been too small, as at this point we were not calcinating the
+      soda.
+- id: glass.f3
+  name: The crucible that leaked, broke or stuck
+  see: Glass ran out of a crucible through a hole in the base; crucibles broke as they heated; a crucible fell off its supports; glass stuck to the pot.
+  why: "In small tests in Austria, liquid soda soaked into the crucibles and boiled, destroying them. A crucible of fireclay also broke at about 1290 C. In another team's tests, an unlined crucible stuck completely to the glass."
+  cure: A lime lining helped glass separate from the crucible in the remelts (a 1 mm lining gave promising results). The Austrian team had a new crucible ready after
+    a leak.
+  who: Lauermann and others, 2008; Mitchell and Duckworth, 2025
+  src: lauermann2016
+  quote: The liquid soda was absorbed by the crucibles and when it continued to boil they were destroyed.
+  more:
+  - src: lauermann2016
+    quote: The base had sprung a leak, the glass had run out and was now stuck at the bottom of the furnace
+  - src: lauermann2016
+    quote: fireclay breaks up when exposed to temperatures of c. 1290°C
+  - src: lauermann2016
+    quote: having thought ahead, had prepared a new crucible
+  - src: mitchell2025
+    quote: Crucible 4W, which had no lining, completely adhered to the glass, which was as expected.
+  - src: mitchell2025
+    quote: Crucible 2W, containing the 1 mm thick lime lining, showed promising results.
+- id: glass.f4
+  name: The furnace that melted itself
+  see: The inner wall of the furnace melted and a piece of the chimney fell into the crucible, spoiling a day of work.
+  why: "Great heat and ash turned the clay wall to glass. With its tall chimney the large furnace got so hot that the fire chamber was in danger of giving way."
+  cure: Keep below the 1250 C where the furnace wall melts. The small side oven worked better than the big furnace.
+  who: Lauermann and others, Austria, October 2008
+  src: lauermann2016
+  quote: The high temperatures, which the large furnace can reach with the help of the chimney are not useable, as the furnace would then melt and destroy itself.
+  more:
+  - src: lauermann2016
+    quote: melts away at 1250°C or more
+  - src: lauermann2016
+    quote: part of the inner wall of the chimney fell into the crucible containing the glass, which then broke.
+  - src: lauermann2016
+    quote: the small oven functioned considerably better than the large furnace.
+- id: glass.f5
+  name: Glass full of bubbles and seeds
+  see: Tiny bubbles (seed, less than 0.4 mm) and larger bubbles (more than 0.4 mm) stay in the glass.
+  why: Fine sand makes a very even glass quickly but traps gas between its grains, giving many tiny bubbles that are the hardest to refine away.
+  cure: "Longer melting and a higher heat may help."
+  who: Welham, 2001, Sheffield thesis on potash-lime-silica glass, reviewing earlier glass research
+  src: welham2001
+  quote: The finest sands although producing a very homogeneous glass with a fast batch free time, are therefore the most difficult to refine.
+  more:
+  - src: welham2001
+    quote: Bubbles (large gas filled inclusions >0.4mm in diameter)
+  - src: welham2001
+    quote: Seed (gas filled inclusions <0.4mm in diameter)
+  - src: welham2001
+    quote: Longer melt times and higher melt temperatures may facilitate the
+- id: glass.f6
+  name: The glass that cracks as it cools
+  see: A piece breaks after cooling. Sharp edges on the break mean cooling too fast; soft edges mean heating too fast.
+  why: "As glass cools, some parts of it are hotter than others, and this causes stress. Glass that is not annealed (cooled slowly to let the stress out) keeps that stress."
+  cure: "Heat the glass to just above the annealing point, where the stress can leave, and cool it slowly. Hold thicker glass longer. One tester let crucibles cool on the back of the furnace to reduce cracking."
+  who: Warm Glass UK (modern); Hubert, Lehigh; Welham, 2001
+  src: warmglass
+  quote: Thermal shock – This is due to heating too fast or cooling too fast. Soft edges in the break indicates heating too fast and sharp edges on the break indicates
+    cooling too fast.
+  more:
+  - src: hubert-anneal
+    quote: During cooling of glass, internal temperature gradients develop
+  - src: hubert-anneal
+    quote: In order to relieve a glass product from its internal stresses the glass has to be heated to just above the annealing point and subsequently cooled down
+      slowly.
+  - src: welham2001
+    quote: allowed to cool on the back of the furnace to decreasethe risk of cracking due to
+  - src: welham2001
+    quote: none of the experimental glasseswere subjected to annealing and therefore they would be liable to crack due to the
+noticed:
+  text: "Little is known about the first glass. The Roman writer Pliny told a story of Phoenician sailors whose cooking fire melted sand sitting on blocks of natron, a salt. The Corning Museum of Glass says glass existed as an ignored, accidental by-product of copper smelting. It asks if the first glass was a shiny coating fused on a pot in a potter's furnace, and adds that no one knows. All of these are guesses."
+  guess: true
+  who: Corning Museum of Glass (retelling Pliny the Elder)
+  src: cmog-faq
+  more:
+  - src: cmog-faq
+    quote: Although it existed as an ignored, accidental byproduct of copper smelting
+  - src: cmog-faq
+    quote: The Roman historian Pliny attributed it to Phoenician sailors.
+  quote: Could the first glass have been colorful, hard, shiny decoration fused to a clay pot's surface in the heat of the furnace? No one knows.
+disagree:
+- text: "One step or two: two researchers read the finds at Qantir in Egypt as two steps (first melt at 900 to 950 C, then 1000 to 1100 C). A team in Austria first tried a separate step at 900 C, then found it unnecessary. The team that dug at Amarna in Egypt believes glass was possibly made in a single stage."
+  values:
+  - glass.h1
+  - glass.t2
+not_known:
+- 'Temperatures and hours of the one ancient-style run that did give a glass ingot (Nicholson and Jackson): only a press text could be read. Amarna 2023 gave only
+  a frit-like cake.'
+- Annealing temperature in degrees and the hours the ancients used. The sources give viscosity points and modern kiln rules.
+- 'Devitrification (glass turning cloudy and crystalline) and how to avoid it: no quotable source.'
+- 'How the color changes with different ash: not found in the sources read.'
+- 'Sources that refused: UCL Discovery (Qantir replications), Springer, ScienceDirect.'
+warning: null
+game:
+- key: first_melt_c
+  value: 900
+  unit: C
+  from: glass.h1
+  rule: Rehren and Pusch read the finds at Qantir as a first melt at about 900 to 950 C, then 1000 to 1100 C to color it and make an ingot.
+  made_up: false
+- key: furnace_wall_melts_c
+  value: 1250
+  unit: C
+  from: glass.h3
+  rule: In the Austrian test the clay and mud brick furnace wall melted away at 1250 C or more.
+  made_up: false
+- key: soda_share_percent
+  value: 33
+  unit: percent soda in the batch
+  from: glass.f2
+  rule: In the Austrian test a batch with 23 percent soda did not melt evenly; 33 percent was intended, and the team says that would still have been too little with
+    uncalcined soda.
+  made_up: false

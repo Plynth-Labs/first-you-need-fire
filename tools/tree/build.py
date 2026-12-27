@@ -88,6 +88,10 @@ AGES = [(-10**9, "First fires", "First fires", "Before 4000 BC", "Heat, sharp ed
 ROWS = [("Food", "food"), ("Fire", "fire"), ("Making", "make chem"), ("Travel", "move"), ("Power", "power elec"), ("Light", "glass"), ("Measuring", "time"), ("Words", "word"), ("Money & play", "trade play"), ("Computers", "comp soft")]
 NOT_DRAWN = {"war", "medicine", "body"}
 # Programs that live in the older fields. On the page they stand in the lane of the programs, so that a program leads down into its machine.
+# What sort of thing a record is (the line 't|'): the word on the page, and what it means.
+SORTS = {"found": ("Found", "Nature does this already. Somebody noticed it."),
+         "made": ("Made", "A thing that somebody made, or a way to make one."),
+         "thought": ("Thought up", "A rule or a way of doing things. It lives in heads and in agreements.")}
 PROGRAMS = set("""first-program compiler time-sharing unix relational-database email public-key spreadsheet neural-net backpropagation free-software web mp3 fast-fourier
 search-engine shared-encyclopedia cloud bitcoin phone-money deep-learning transformer-model""".split())
 REGIONS = "ideas east-asia south-asia middle-east africa americas oceania".split()
@@ -139,6 +143,22 @@ def number_of(i, f):
 
 
 @functools.lru_cache(None)
+def closed_sorts():
+    """Records on closed subjects, by number only (tree/unsorted-kinds.txt). Nobody sorted them, and they carry no 't|' line."""
+    f = TREE / "unsorted-kinds.txt"
+    return frozenset(l for l in f.read_text().split("\n") if l and l[0] != "#") if f.exists() else frozenset()
+
+
+def check_sort(n):
+    """What is wrong with the 't|' line of a record, or nothing."""
+    s, shut = n.get("sort", []), number_of(n["id"], "") in closed_sorts()
+    if shut: return [f"{n['at']}: {n['id']} is on a closed subject and carries no 't|' line; take it out"] if s else []
+    if not s: return [f"{n['at']}: {n['id']} does not say what sort of thing it is; write 't| found', 't| made' or 't| thought'"]
+    if len(s) > 1 or s[0] not in SORTS: return [f"{n['at']}: {n['id']}: 't|' stands once and says found, made or thought, not {' and '.join(map(repr, s))}"]
+    return []
+
+
+@functools.lru_cache(None)
 def unsorted():
     """Links that nobody has sorted into the two kinds, by number only (tree/unsorted.txt). They stand as '<|', as they were."""
     f = TREE / "unsorted.txt"
@@ -156,7 +176,7 @@ def read_file(f, bad):
             try:
                 i, name, y, when, place, line, what = p
                 cur = dict(id=i, name=name, y=int(y), when=when, where=place, line=line, what=what, field=field, at=where,
-                           whatc=[], story=[], doubt=[], wait=None, needs=[], wants=[], dates=[], charts=[], joins=[], inside=[], prices=[])
+                           whatc=[], also="", tell=[], story=[], doubt=[], wait=None, needs=[], wants=[], dates=[], charts=[], joins=[], inside=[], prices=[])
             except ValueError:
                 bad.append(f"{where}: a record needs 7 parts (id, name, year, when, where, lane, what), this has {len(p)}, and the year must be a whole number")
                 cur = None
@@ -170,6 +190,8 @@ def read_file(f, bad):
             bad.append(f"{where}: a line starts with a mark and '|'")
         elif k == "=": cur["whatc"] += cites(p, where, bad)
         elif k == "d": cur["dates"] += cites(p, where, bad)
+        elif k == "a": cur["also"] = p[0]
+        elif k == "x": cur["tell"].append(dict(t=p[0], c=cites(p[1:], where, bad), at=where))
         elif k == "s": cur["story"].append(dict(t=p[0], c=cites(p[1:], where, bad), at=where))
         elif k == "?": cur["doubt"].append(dict(t=p[0], c=cites(p[1:], where, bad), at=where))
         elif k == "W":
@@ -192,6 +214,7 @@ def read_file(f, bad):
                 v = points(p[1], where, bad)    # s: the points for the page; raw: each value as it is written
                 cur["prices"].append(dict(t=p[0], s=[[y, float(x)] for y, x in v], raw=[x for _, x in v], c=cites(p[2:], where, bad), at=where))
         elif k == "C": cur["charts"].append(p)
+        elif k == "t": cur.setdefault("sort", []).append(p[0])
         elif k == "K": cur["joins"].append(p[0])
         else: bad.append(f"{where}: unknown mark {k!r}")
     return nodes
@@ -258,6 +281,8 @@ def threads():
 def claims(n):
     """Every claim of a record: (kind of line, words, its sources, where)."""
     yield "what it is", n["what"], n["whatc"], n["at"]
+    for s in n["tell"]:
+        yield "explanation", s["t"], s["c"], s["at"]
     if not n["dates"]:
         yield "date", n["when"], [], n["at"]
     for c in n["dates"]:
@@ -376,6 +401,8 @@ def check(nodes, quotes=True, field=None, strict=False, bad=None):
         if field and planned and me not in planned and me not in others and me not in plan_has(field) and not me.startswith((field + "-", MORE.get(field, field) + "-")):
             bad.append(f"{at}: {me} is not in the plan; an extra invention gets an id that starts with {field}-")
         if not n["dates"]: bad.append(f"{at}: {me} has no source for its date")
+        if n["tell"] and not 2 <= len(n["tell"]) <= 4: bad.append(f"{at}: {me} has {len(n['tell'])} 'x|' lines; the explanation is 2 to 4 sentences")
+        if n["also"] == n["name"]: bad.append(f"{at}: {me}: 'a|' says the name again; it is for the older, playful name")
         for l in n["inside"]:
             if l["f"] == me: bad.append(f"{l['at']}: {me} is a part of itself")
             elif l["f"] not in ids and l["f"] not in others:
@@ -383,6 +410,7 @@ def check(nodes, quotes=True, field=None, strict=False, bad=None):
                 else: bad.append(f"{l['at']}: {me} is a part of {l['f']}, which is not there" + (" and in no plan of another field" if field else ""))
         if len({l["f"] for l in n["inside"]}) != len(n["inside"]): bad.append(f"{at}: {me} is a part of the same thing twice")
         check_figures(n, quotes or me in some, bad, warn, today)
+        bad += check_sort(n)
         if strict and n["field"] == "cheap" and not n["prices"]: bad.append(f"{at}: {me} has no $ line; every record of this field shows its figures")
         for l in n["needs"] + n["wants"]:
             y = ids[l["f"]]["y"] if l["f"] in ids else others[l["f"]][0] if l["f"] in others else None
@@ -422,6 +450,7 @@ def check(nodes, quotes=True, field=None, strict=False, bad=None):
             if not cs: bad.append(f"{w}: {me}: no source for this {what}: {words[:70]}")
             elif what == "story" and sentences(words) > len(cs):
                 bad.append(f"{w}: {me}: {sentences(words)} sentences but {len(cs)} source and quote: one cited line per sentence")
+            elif what == "explanation" and sentences(words) > 1: bad.append(f"{w}: {me}: an 'x|' line is one sentence: {words[:70]}")
             m = NO_WORDS.search(words)
             if m: bad.append(f"{w}: {me}: house style, take out {m[0]!r}")
     unused = {}
@@ -454,6 +483,8 @@ def check(nodes, quotes=True, field=None, strict=False, bad=None):
     if not field:
         whole(nodes, ids, bad)
         have = {number_of(n["id"], l["f"]) for n in nodes for l in n["needs"]}
+        lost = closed_sorts() - {number_of(n["id"], "") for n in nodes}
+        if TREE == S.ROOT / "tree": bad += [f"unsorted-kinds.txt: {x} is no record of the tree; take the number out" for x in sorted(lost)]
         if TREE == S.ROOT / "tree": bad += [f"unsorted.txt: {x} is no '<|' link of the tree; take the number out" for x in sorted(unsorted() - have)]
     return bad, warn, later
 
@@ -636,7 +667,7 @@ def number(t):
 def search_words(n):
     """Words that a person may type for this record and that its name, place and headline do not hold."""
     import american
-    t = " ".join([american.ALSO.get(n["id"], ""), *(s["t"] for s in n["story"]), *(s["t"] for s in n["doubt"]), *(l["w"] for l in n["needs"] + n["wants"])])
+    t = " ".join([american.ALSO.get(n["id"], ""), n["also"], *(s["t"] for s in n["tell"]), *(s["t"] for s in n["story"]), *(s["t"] for s in n["doubt"]), *(l["w"] for l in n["needs"] + n["wants"])])
     seen = set(re.findall(r"[\w'.+-]+", f"{n['name']} {n['where']} {n['what']}".lower()))
     out = dict.fromkeys(w.strip(".'-") for w in re.findall(r"[\w'.+-]+", t))
     return " ".join(w for w in out if len(w) > 2 and w.lower() not in COMMON and w.lower() not in seen)
@@ -657,7 +688,7 @@ def famous_words(n):
 
 def out(nodes):
     """The page in parts: (what opens first, {file name: what is fetched when it is needed})."""
-    pics = json.loads((TREE / "pictures.json").read_text())
+    pics, draws = pictures()
     ch, li, fi = chains(), {k: i for i, (k, _) in enumerate(LINES)}, {k: i for i, k in enumerate(FIELDS)}
     at, core, parts, t = {n["id"]: i for i, n in enumerate(nodes)}, [], {}, threads()
     for f in {shelf_of(n) for n in nodes}:
@@ -670,6 +701,8 @@ def out(nodes):
             return o
         for n in [n for n in nodes if shelf_of(n) == f]:
             r = dict(w=n["when"], p=n["where"], t=n["what"], c=refs(n["whatc"]), d=refs([c for c in n["dates"]]))
+            if n["also"]: r["l"] = n["also"]
+            if n["tell"]: r["x"] = [[s["t"], refs(s["c"])] for s in n["tell"]]
             if n["story"]: r["s"] = [[s["t"], refs(s["c"])] for s in n["story"]]
             if n["doubt"]: r["q"] = [[s["t"], refs(s["c"])] for s in n["doubt"]]
             if n["wait"]: r["y"] = [number(n["wait"]["n"]), n["wait"]["t"], refs(n["wait"]["c"])]
@@ -685,6 +718,8 @@ def out(nodes):
             if n["inside"]: r["o"] = [[at[l["f"]], l["w"]] for l in n["inside"]]
             if n["prices"]: r["m"] = [[p["t"], p["s"], refs(p["c"])] for p in n["prices"]]
             if n["charts"]: r["h"] = [chart(c, ch) for c in n["charts"]]
+            if n["id"] in pics: r["g"] = pics[n["id"]]
+            if n["id"] in draws: r["v"] = draws[n["id"]]
             recs[n["id"]] = r
         parts[f] = dict(s=[list(x) for x in table], r=recs)
     for n in nodes:
@@ -709,7 +744,23 @@ def out(nodes):
     return dict(n=core, lines=[v for _, v in LINES], rows=[[v, [li[k] for k in ks.split()]] for v, ks in ROWS], off=[at[n["id"]] for n in nodes if n["line"] == "war" or n["field"] in NOT_DRAWN], fields=[[k, v] for k, v in FIELDS.items()], groups=shelf(), ages=[[b, c, d, e] for _, b, c, d, e in AGES],
                 from_=[a[0] for a in AGES], threads=t["threads"], start=t["start"], waits=[[at[i], number(first[i]["wait"]["n"]), first[i]["wait"]["t"]] for i in t["waits"]],
                 inside=[[at[i], c] for i, c in collections.Counter(l["f"] for n in nodes for l in n["inside"]).most_common() if c > 3],
-                allwaits=sum(bool(n["wait"]) for n in nodes), links=links, sources=len(refs_all), pics={k: v for k, v in pics.items() if k in at}), parts
+                allwaits=sum(bool(n["wait"]) for n in nodes), links=links, sources=len(refs_all), **first_pictures(nodes, t, pics, draws, at)), parts
+
+
+def pictures():
+    """The photographs and old pictures, and the drawings, of the records: each {id: what the page has to know of it}."""
+    bare = lambda f: {k: {a: b for a, b in v.items() if a not in ("title", "pilot")} for k, v in json.loads((TREE / f).read_text()).items()}
+    return bare("pictures.json"), bare("drawings.json")
+
+
+def first_pictures(nodes, t, pics, draws, at):
+    """What the page has to know before any field is there: the pictures of the trips, of the ways on the front page, of the stories' cards, and four of each age. Every other picture comes with its field."""
+    import trips, yaml
+    T = trips.read(); go = {i for w in yaml.safe_load((ROOT / "site.yaml").read_text())["follow"] for i in w} | {s["id"] for x in T for s in x["stops"]} | {x["face"] for x in T if "face" in x}
+    age = lambda n: max(k for k, a in enumerate(AGES) if n["y"] >= a[0]); kids = collections.Counter(l["f"] for n in nodes for l in n["needs"])
+    gal = [sorted(sorted((at[n["id"]] for n in nodes if age(n) == k and n["id"] in pics and n["line"] != "war" and n["field"] not in NOT_DRAWN), key=lambda i: -kids[nodes[i]["id"]])[:4]) for k in range(len(AGES))]
+    see = go | {th["pic"] for th in t["threads"]} | {nodes[i]["id"] for g in gal for i in g}
+    return dict(pics={k: v for k, v in pics.items() if k in see and k in at}, draws={k: v for k, v in draws.items() if k in go and k in at}, gal=gal)
 
 
 def shelf():
@@ -729,6 +780,7 @@ def write_page(nodes, never=(), tours=()):
     core, parts = out(nodes)
     import american, says
     core["says"] = says.packed(nodes)
+    core["sorts"], core["sort"] = [[k, *v] for k, v in SORTS.items()], "".join(n["sort"][0][0] if n.get("sort") else "-" for n in nodes)      # one letter for each record: f, m, t, or - for a closed subject
     if tours:
         import trips
         core["trips"] = trips.page(tours, {n["id"]: i for i, n in enumerate(nodes)})
@@ -743,6 +795,7 @@ def write_page(nodes, never=(), tours=()):
     for k, v in files.items(): (d / f"{k}.js").write_text(v)
     fonts = (Path(__file__).parent / "fonts.css").read_text()
     html = (Path(__file__).parent / "page.html").read_text().replace("/*FONTS*/", fonts).replace("/*LOOK*/", (ROOT / "tools/look.css").read_text()).replace("/*SPELL*/{}", json.dumps(dict(sorted(american.FORMS.items(), key=lambda x: -len(x[0]))), separators=(",", ":"))).replace("/*DATA*/", squeeze(json.dumps(core, ensure_ascii=False, separators=(",", ":"))))
+    html = re.sub(r"^[ \t]*/\*(?:(?!\*/).)*\*/[ \t]*\n", "", html, flags=re.S | re.M)      # the comments that stand on lines of their own are for us; a visitor need not fetch them
     (SITE / "index.html").write_text(html)
     size = sorted(len(v.encode()) for v in files.values())
     print(f"wrote site/history: index.html {len(html.encode()) // 1024} KB, {len(files)} parts of {size[0] // 1024} to {size[-1] // 1024} KB, {sum(size) // 1024} KB in all")

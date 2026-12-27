@@ -1,0 +1,261 @@
+id: birch-tar
+name: Birch tar
+one_line: "Birch bark heated with little air gives off a dark tar that can be used as a glue to fix tools to their handles."
+sources:
+  kozowyk2017:
+    name: Kozowyk, Soressi, Pomstra and Langejans, 2017
+    title: 'Experimental methods for the Palaeolithic dry distillation of birch bark: implications for the origin and development of Neandertal adhesive technology,
+      Scientific Reports 7:8033'
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5579016
+    kind: experiment
+  koch2022:
+    name: Koch and Schmidt, 2022
+    title: A new method for birch tar making with materials available in the Stone Age, Scientific Reports
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8748610
+    kind: experiment
+made_of:
+- id: birch-tar.m1
+  text: "Birch bark, rolled tight. One team used rolls about 10 cm long and 7 cm across under a mound of ash, and a bigger, looser roll of about 15 cm by 15 cm under a mound of earth. Another team used 30 to 132 grams of dead birch bark per run."
+  found: Birch trees; the bark rolls up by itself when peeled and curls more in heat
+  instead: Not known
+  src: kozowyk2017
+  quote: A tightly made roll of birch bark (approximately 10 cm long by 7 cm diameter) was covered in embers and ash from a long-burning fire
+  more:
+  - src: kozowyk2017
+    quote: tends to roll naturally when peeled off a tree, will curl further on exposure to heat
+  - src: kozowyk2017
+    quote: a roll of birch bark (approximately 15 cm long by 15 cm diameter) was placed on top of the screen
+  - src: koch2022
+    quote: 132 g of dead birch bark (Betula pendula)
+  - src: koch2022
+    quote: "CGCM (3)\tDead bark\t30\t22"
+- id: birch-tar.m2
+  text: 'Something that keeps air out: ash over the roll (ash mound), a small pit with embers on top (pit roll), or wet earth sealed over the bark (raised structure).
+    The raised structure also needs a pit, a birch bark cup to catch the tar, green willow sticks as a screen, pebbles, and wet earth.'
+  found: "Embers and ash from a long-burning fire."
+  instead: "A ceramic pot is not needed. Three methods work without one."
+  src: kozowyk2017
+  quote: A screen of green willow wood (Salix sp.) sticks was placed across the top of the pit, pebbles and then a roll of birch bark
+  more:
+  - src: kozowyk2017
+    quote: we have demonstrated that there are at least three successful aceramic solutions, ranging from low to high-tech.
+- id: birch-tar.m3
+  text: "Flat river cobbles (or flint pieces) to catch the tar vapor. In this method, called condensation, a bark roll is lit beside the stone. One team built a groove from 17 to 19 river cobbles, and another from 26 flint pieces."
+  found: River cobbles and flint
+  instead: "Other testers used flat, polished granite slabs. The team with the groove wanted only materials that people had in the Old Stone Age, so it used river cobbles and flint."
+  src: koch2022
+  quote: we replicated the groove with river cobbles and, in a second experiment with flint fragments, to evaluate whether similar results can be obtained
+  more:
+  - src: koch2022
+    quote: 17 cobbles, with sediment filling
+  - src: koch2022
+    quote: 19 cobbles, with sediment filling
+  - src: koch2022
+    quote: 26 flint fragments, with sediment filling
+heat:
+- id: birch-tar.h1
+  text: "In every run that made tar, some point in the fire, ash or bark went above 400 C, while the bottom of the roll or pit stayed below about 200 C. The zone between the two is suitable for tar. Other studies say that birch bark tar can form as low as 250 to 300 C and over 500 C."
+  low_c: 200
+  high_c: 400
+  fire: ash mound, pit roll or raised structure
+  measured: true
+  estimate_by: null
+  src: kozowyk2017
+  quote: there was at least one point for each method (either in the fire, ashes, or bark) that exceeded 400 °C, and another point (in the bottom of the roll or pit)
+    that was less than ~200 °C.
+  more:
+  - src: kozowyk2017
+    quote: for birch bark this can be as low as 250–300 °C
+  - src: kozowyk2017
+    quote: and over 500 °C
+- id: birch-tar.h2
+  text: In the raised structure the fire reached as high as 900 C, but the structure kept the bark at about 450 C or less and the collecting cup below 150 C.
+  low_c: 450
+  high_c: 900
+  fire: raised earth structure with fire outside
+  measured: true
+  estimate_by: null
+  src: kozowyk2017
+  quote: In the raised structures, fire temperatures fluctuated dramatically and reached as high as 900 °C, but the structure kept the birch bark closer to 450 °C
+    or less and the collection vessel below 150 °C
+- id: birch-tar.h3
+  text: "An earlier study heated bark in a single pot and found that tar forms between 350 and 400 C."
+  low_c: 350
+  high_c: 400
+  fire: single pot (earlier study cited by Koch and Schmidt)
+  measured: false
+  estimate_by: an earlier study, as cited by Koch and Schmidt
+  src: koch2022
+  quote: the temperature range at which birch tar forms in such single-pot conditions was found to lie between 350 and 400 °C
+- id: birch-tar.h4
+  text: "In the groove of cobbles, a heat sensor read between 70 and 259 C, jumping about. The 259 C came within three minutes, which could be when the flames reached the tip of the sensor. The testers say this is not enough to compare with the other methods."
+  low_c: 70
+  high_c: 259
+  fire: open cobble groove with burning bark strips
+  measured: true
+  estimate_by: null
+  src: koch2022
+  quote: temperatures documented during one of the cobble-groove experiments (experiment 6) ranged between 70 and 259 °C
+time:
+- id: birch-tar.t1
+  text: The raised structure must be run for 3 to 4 hours and the time cannot be adjusted.
+  low: 3
+  high: 4
+  unit: hours
+  measured: false
+  estimate_by: Koch and Schmidt, describing the raised structure of Kozowyk and others
+  src: koch2022
+  quote: the raised structure requires to be operated for 3–4 h and this is not adjustable
+- id: birch-tar.t2
+  text: 'Condensation method: two runs of 30 minutes each gave 0.27 g and 0.28 g of tar from 80 g and 52 g of bark.'
+  low: 30
+  high: 30
+  unit: minutes
+  measured: true
+  estimate_by: null
+  src: koch2022
+  quote: In two experiments, the traditional condensation method produced a similar amount of tar after 30 min (0.27 g and 0.28 g)
+  more:
+  - src: koch2022
+    quote: "CM (1)\tDead bark\t80\t30\t0.27"
+  - src: koch2022
+    quote: "CM (2)\tDead bark\t52\t30\t0.28"
+  - src: koch2022
+    quote: approximately 7 ± 1 min
+  - src: koch2022
+    quote: we therefore added 7 min to the burning time of each run
+- id: birch-tar.t3
+  text: 'Cobble-groove: six runs of 22 to 31 minutes each (including scraping), 0.16 to 0.48 g of tar, best session 0.93 g per hour. Setup of the groove took about
+    12 minutes.'
+  low: 22
+  high: 31
+  unit: minutes
+  measured: true
+  estimate_by: null
+  src: koch2022
+  quote: the cobble-groove proved to be more productive in experiments 3–5 after the structure was modified to include two additional cobbles that allowed increasing
+    the depth of the structure. In a full hour, the groove could have produced close to 1 g of birch tar (the most efficient session producing 0.93 g/h)
+  more:
+  - src: koch2022
+    quote: the groove structure requires an initial set up time of about 12 min
+  - src: koch2022
+    quote: "CGCM (4)\tDead bark\t50\t31\t0.48\t0.93\t0.96"
+  - src: koch2022
+    quote: "CGCM (3)\tDead bark\t30\t22\t0.27"
+  - src: koch2022
+    quote: "CGCM (1)\tDead bark\t50\t27\t0.16"
+- id: birch-tar.t4
+  text: The best raised structure run gave 15.7 g of tar, which is 9.6 g per 100 g of bark. The ash mound gave up to about 1.0 g per 100 g of bark. One pit roll run
+    gave 1.8 g.
+  low: 9.6
+  high: 9.6
+  unit: g tar per 100 g bark
+  measured: true
+  estimate_by: null
+  src: kozowyk2017
+  quote: We achieved a maximum tar yield using this technique of 9.6 g per 100 g of bark, or a total of 15.7 g from one attempt.
+  more:
+  - src: kozowyk2017
+    quote: Up to approximately 1.0 g of tar per 100 g of bark was obtained using the ash mound technique.
+  - src: kozowyk2017
+    quote: in one case (PR11) a considerable amount of tar (1.8 g) was collected
+failures:
+- id: birch-tar.f1
+  name: The burning roll that made no tar
+  see: A bark roll lit and stood burning side down in a small pit with a pebble left a blackened pebble but no tar.
+  why: The temperature was never high enough, or never sustained long enough.
+  cure: Put hot embers on top of the bark, to give continuous heat. Then tar and oils dripped out of the bottom of the roll.
+  who: Kozowyk and others, 2017
+  src: kozowyk2017
+  quote: were found to be unsuccessful. The temperature was never high enough or sustained for a long enough period of time to produce tar
+  more:
+  - src: kozowyk2017
+    quote: we were successful when hot embers were placed on top of the bark to provide continuous heat.
+- id: birch-tar.f2
+  name: The tar that burns away
+  see: Tar burns before it can be collected.
+  why: Too many embers can raise the temperature and the oxygen content, so the tar burns before it is collected. Too much ash lowers the temperature.
+  cure: Balance embers and ash. Ash keeps the oxygen out.
+  who: Kozowyk and others, 2017 (ash mound)
+  src: kozowyk2017
+  quote: Ash keeps the oxygen out, but too much will lower the temperature. Likewise, too many embers can raise the temperature and oxygen content and tar will burn
+    before being collected.
+- id: birch-tar.f3
+  name: The raised structure with the most variable yield
+  see: "The raised structure (bark sealed under wet earth) gave the most tar when it worked but had the most variable results."
+  why: not known
+  cure: not known
+  who: Kozowyk and others, 2017
+  src: kozowyk2017
+  quote: This method resulted in the most variable output of tar, but when successful it gave the highest yields by a large margin
+- id: birch-tar.f4
+  name: The tar that escaped as vapor
+  see: "A groove of cobbles whose gaps were not sealed with earth gave 0.19 g in 25 minutes. That is less than the later, sealed runs of a deeper groove, which gave 0.27 to 0.48 g."
+  why: "Some of the vapor that carries the tar may have been lost to the air."
+  cure: "Fill the gaps between the cobbles with earth, as in the other runs."
+  who: Koch and Schmidt, 2022
+  src: koch2022
+  quote: in experiment 2 of the cobble-groove condensation method, where cobbles were not sealed with sediment, the tar yield was lower (0.19 g of tar in 25 min).
+    The reason for this might be that some of the tar containing vapour was lost to the atmosphere
+  more:
+  - src: koch2022
+    quote: "CGCM (3)\tDead bark\t30\t22\t0.27"
+  - src: koch2022
+    quote: "CGCM (4)\tDead bark\t50\t31\t0.48"
+  - src: koch2022
+    quote: "17 cobbles, with sediment filling"
+- id: birch-tar.f5
+  name: Tar of different hardness
+  see: "The ash mound tar was hardest. The pit roll and raised structure tars became somewhat softer at room temperature. All would do to fix tools to handles in the weather they were made in, at about 5 C."
+  why: "In the ash mound, many of the liquids and the parts that evaporate easily escape through the porous ash."
+  cure: not known
+  who: Kozowyk and others, 2017
+  src: kozowyk2017
+  quote: The ash mound produced tar tended to be the hardest, as many of the
+  more:
+  - src: kozowyk2017
+    quote: can easily escape during production due to the porosity of the ash
+  - src: kozowyk2017
+    quote: The pit roll and raised structure methods produced softer materials.
+  - src: kozowyk2017
+    quote: All of the experimental tars would be suitable for hafting at the ambient temperature they were produced at (~5 °C), but the pit roll and raised structure
+      tars became somewhat softer at room temperature
+noticed:
+  text: "One team of testers suggests that tar was first discovered when people used birch bark close to a fire. Later steps (a pit, a catch cup, an earth structure) could each have been noticed as small improvements. No sudden flash of insight is needed."
+  guess: true
+  who: Kozowyk, Soressi, Pomstra and Langejans, 2017
+  src: kozowyk2017
+  quote: We can hypothesize that after having discovered tar while using birch bark close to a fire-place, a major improvement will be placing a bark roll in a depression
+    or pit to limit the oxygen and prevent too much of the tar or bark from burning away.
+disagree:
+- text: "How hot tar forms: one team says from 250 to 300 C up to over 500 C. An earlier lab study says 350 to 400 C."
+  values:
+  - birch-tar.h1
+  - birch-tar.h3
+not_known:
+- Hours of the ash mound and pit roll runs (the paper's supplementary tables were not read; the main text gives no hours).
+- Fuel weight per run.
+- A tested cure for tar that is too soft or too brittle (the main texts give only which method makes harder or softer tar).
+- Why the raised structure gives so variable an output.
+- A 2019 paper on the condensation method by Schmidt and others was not opened.
+warning: Burning bark and hot tar give off smoke, so work outdoors.
+game:
+- key: raised_structure_run_hours
+  value: 3.5
+  unit: hours
+  from: birch-tar.t1
+  rule: The raised structure needs 3 to 4 hours, middle value, and cannot be hurried.
+  made_up: false
+- key: raised_structure_yield
+  value: 9.6
+  unit: g per 100 g bark (best run)
+  from: birch-tar.t4
+  rule: Best case with the earth structure; the ash mound gives about 1 g per 100 g.
+  made_up: false
+- key: tar_needs_hot_spot_above_c
+  value: 400
+  unit: C
+  from: birch-tar.h1
+  rule: In every run that made tar, some point went above 400 C and the bottom of the roll or pit stayed below about 200 C. Too many embers raised the heat and
+    the oxygen, and the tar burned.
+  made_up: false

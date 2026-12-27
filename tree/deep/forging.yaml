@@ -1,0 +1,226 @@
+id: forging
+name: Forging a bloom into a bar
+one_line: "A bloom, the spongy lump of iron from a smelting furnace, is heated and hammered again and again. That squeezes out slag (glassy waste) and welds the iron into a solid bar, and a good part of its weight is lost in the process (11 to 41 percent in the trials below)."
+sources:
+  wareham: {name: "Darrell Markewitz, Wareham Forge, 2022", title: "Breakin' the Blooms (compacting blooms with a hydraulic press)", url: "https://www.warehamforge.ca/ironsmelting/iron2022/compact&cut.html", kind: maker}
+  wareham-blog: {name: "Darrell Markewitz, Wareham Forge blog, 2006", title: "Compacting blooms", url: "https://warehamforgeblog.blogspot.com/2006/04/compacting-blooms.html", kind: maker}
+  langeid: {name: "Langeid project, University of Oslo", title: "The fold-processing of bog iron", url: "https://www.khm.uio.no/english/research/projects/langeid/project/iron-steel/folding/", kind: university}
+  darkco-0608: {name: "Dark Ages Re-Creation Company, Canada", title: "Iron smelt log, 2006", url: "https://darkcompany.ca/iron/iron0608/index.php", kind: maker}
+  kiel: {name: "Sauder and Williams (page at Kiel University materials science site)", title: "Lee Sauder and Skip Williams smelt iron", url: "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_a/advanced/aa_2_5.html", kind: maker}
+  weald-2015: {name: "Herbert, Wealden Iron Research Group, 2015", title: "Smelting experiments in 2015", url: "https://wealdeniron.org.uk/?p=25", kind: experiment}
+  weald-bloom: {name: "Wealden Iron Research Group, England", title: "Experimental Bloomery 5: The bloom", url: "https://www.wealdeniron.org.uk/experimental-bloomery-ironmaking/exp-bloom/", kind: experiment}
+  kiel-weld: {name: "Kiel University materials science site (Foell)", title: "Fire welding", url: "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_b/advanced/ab_2_1.html", kind: university}
+  springer-1516-esm: {name: "Supplement to an experimental smelting paper, Archaeological and Anthropological Sciences, 2022", title: "Experiment notes (smelts and forging)", url: "https://media.springernature.com/original/springer-static/esm/art%3A10.1007%2Fs12520-022-01516-3/MediaObjects/12520_2022_1516_MOESM1_ESM.docx", kind: paper}
+made_of:
+  - id: forging.m1
+    text: "A bloom: a sponge of iron full of slag and small holes. Slag left in it makes it crack when forged."
+    found: "From the smelting furnace."
+    instead: not known
+    src: langeid
+    quote: "Pores and pockets in the sponge-like blooms contain a glass-like substance called slag."
+    more:
+      - {src: langeid, quote: "These impurities cause the formation of fractures and cracks if you try to forge the bloom straight away."}
+  - id: forging.m2
+    text: "A forge hearth with charcoal and an air blast. A team in England built a low horseshoe hearth, with an iron air pipe (tuyere), next to the furnace in a few minutes."
+    found: "Fireproof bricks, a pipe."
+    instead: "A gas forge to heat the piece through first, then a coal forge with an air blast (a modern workshop in Canada)."
+    src: weald-2015
+    quote: "This can be built-up close to the furnace in a few minutes from fireproof bricks to form a horseshoe-shaped hearth"
+    more:
+      - {src: wareham, quote: "a pre-heat soaking in a two burner propane forge"}
+  - id: forging.m3
+    text: "Hammers: first a wooden mallet on a wooden anvil, which chills the iron less, then a heavy club hammer on a steel anvil. The workshop in Canada also used a 30 ton hydraulic press."
+    found: not known
+    instead: not known
+    src: weald-bloom
+    quote: "first with a wooden mallet on a wooden anvil to reducing the chilling effect, and finally with a heavy club hammer on a steel anvil"
+    more:
+      - {src: wareham, quote: "The forming was undertaken through use of the 30 ton (actually 3000 psi) hydraulic press"}
+heat:
+  - id: forging.h1
+    text: "To weld, the iron must be at about 1300 degrees C, says a smith with a modern coal forge. A team in England says almost white heat."
+    low_c: 1300
+    high_c: 1300
+    fire: "coal forge with bottom air blast"
+    measured: false
+    estimate_by: "Darrell Markewitz, Wareham Forge"
+    src: wareham
+    quote: "the required 'welding heat' (about + 1300 C)"
+    more:
+      - {src: weald-2015, quote: "this is carried out by heating to an almost white heat and quickly hammering together"}
+  - id: forging.h2
+    text: "A bloom that cracked at the usual red heat (800 to 900 degrees C) was forged at orange-white heat, 1000 to 1100 degrees C, and its pieces still cracked and fell apart at 8 mm."
+    low_c: 1000
+    high_c: 1100
+    fire: "forge (type not stated)"
+    measured: false
+    estimate_by: "the smith (L.S.) in the paper's notes, by color"
+    src: springer-1516-esm
+    quote: "orange white heat, of 1000-1100 °C instead of normal red heat of 800-900°C"
+    numbers_ok: "800 to 900 is the smith's usual red heat, in the same quote"
+    more:
+      - {src: springer-1516-esm, quote: "after some pieces were thinned down to 8 mm, they started to severely crack and fall apart preventing any further forging attempts."}
+  - id: forging.h3
+    text: "Sand thrown on the hot surfaces makes liquid slag that cleans the weld, but only at 1200 degrees C or more. One writer says this is too high for normal smithing in ancient times, and that a lot of fire welding was done well below 1200 C."
+    low_c: 1200
+    high_c: 1200
+    fire: "open hearth"
+    measured: false
+    estimate_by: "Kiel University materials scientist (argument, not a test)"
+    src: kiel-weld
+    quote: "would only work at temperatures of at least 1200 oC (2192 oF) - too high for normal smithing in antiquity."
+  - id: forging.h4
+    text: "Heating a piece slowly in a gas forge brought its inside to 1040 degrees C before it went to the coal forge."
+    low_c: 1040
+    high_c: 1040
+    fire: "two-burner propane forge"
+    measured: false
+    estimate_by: "Darrell Markewitz, Wareham Forge (he says it has been shown, without giving the test)"
+    src: wareham
+    quote: "create internal temperatures into the range of 1040 C"
+time:
+  - id: forging.t1
+    text: "Heating a 3.4 kg piece of bloom in a gas forge to a medium orange took about 45 minutes before the work in the coal forge began."
+    low: 45
+    high: 45
+    unit: minutes
+    measured: true
+    estimate_by: null
+    src: wareham-blog
+    quote: "It was pre-heated and soaked to a medium orange - a process taking about 45 minutes."
+    more:
+      - {src: wareham-blog, quote: "On Saturday, we started with 3.4 KG."}
+  - id: forging.t2
+    text: "Each bloom was folded and welded four or five times to knead the slag out."
+    low: 4
+    high: 5
+    unit: fold-and-weld rounds per bloom
+    measured: true
+    estimate_by: null
+    src: langeid
+    quote: "This process of kneading and folding was repeated 4-5 times for every bloom."
+  - id: forging.t3
+    text: "In one modern workshop, the largest piece of bloom that can be brought to welding heat is about 2 kg, so big blooms are cut up first."
+    low: 2
+    high: 2
+    unit: kg per piece
+    measured: false
+    estimate_by: "Darrell Markewitz, Wareham Forge"
+    src: wareham
+    quote: "limits the size of a piece of bloom that can be effectively heated to the required 'welding heat' (about + 1300 C) (3), to roughly 2 kg"
+strength:
+  - id: forging.s1
+    text: "Four large blooms were pressed and cut at a workshop in Canada, before forge welding. They lost 11 to 18.7 percent of their weight, 14.5 percent on average."
+    low: 11
+    high: 18.7
+    unit: percent of weight lost
+    measured: true
+    estimate_by: null
+    src: wareham
+    quote: "loss = 1.12 kg / 14.7 %"
+    more:
+      - {src: wareham, quote: "loss = 0.66 kg / 11 %"}
+      - {src: wareham, quote: "loss = 1.55 kg / 18.7 %"}
+      - {src: wareham, quote: "loss = 1.19 kg / 14.5 %"}
+  - id: forging.s2
+    text: "A piece of bloom was pressed together by hand and with an air hammer. The smith gives a loss of 32 percent of its weight. He counts only the 2.35 kg that went into the finished block of 1.6 kg. He had started with 3.4 kg, but he cut off a second piece of 750 g and set it aside, and some fragments were lost."
+    low: 32
+    high: 32
+    unit: percent of weight lost (maker's figure, against the 2.35 kg that went into the block)
+    measured: true
+    estimate_by: null
+    src: wareham-blog
+    quote: "The finished block weighs 1.6 KG. This is a return of 68 % (loss of 32%)."
+    numbers_ok: "53 percent is 1.6 kg against 3.4 kg worked out here; 2.35 kg, 750 g and 1.6 kg are in the quotes"
+    more:
+      - {src: wareham-blog, quote: "On Saturday, we started with 3.4 KG."}
+      - {src: wareham-blog, quote: "removing a second piece at 750 gms."}
+      - {src: wareham-blog, quote: "2.35 GM of the starting weight contributed to this block."}
+  - id: forging.s3
+    text: "A quarter of a bloom was forged into a bar of 812 g. The smith notes a starting weight of 1370 g. Whether that is the whole bloom or the quarter is not known, so no loss is worked out."
+    low: null
+    high: null
+    no_number: true
+    unit: percent of weight lost (not worked out)
+    measured: true
+    estimate_by: null
+    src: springer-1516-esm
+    quote: "A quarter of bloom of an initial weight of 1370 g was forged by L.S. into bar (812 g)"
+failures:
+  - id: forging.f1
+    name: The bloom that cracked and fell apart (hot shortness)
+    see: "A piece of bloom of 1889 g showed noticeable cracks after thinning to a 3 cm bar. Forged hotter, pieces thinned to 8 mm cracked badly and fell apart, leaving 840 g of metallic waste beside a 368 g bar. In another smelt the first two bars broke at 2 cm."
+    why: "The metal cracks when it is worked hot, which smiths call hot shortness. What caused it here is not known."
+    cure: not known
+    who: "Notes on experimental smelts by the smith (L.S.), supplement to a paper in Archaeological and Anthropological Sciences, 2022"
+    src: springer-1516-esm
+    quote: "noticeable cracks have formed indicating hot shortness of the metal."
+    more:
+      - {src: springer-1516-esm, quote: "after some pieces were thinned down to 8 mm, they started to severely crack and fall apart preventing any further forging attempts."}
+      - {src: springer-1516-esm, quote: "the first and second bars broke after they were thinned down to 2 cm."}
+      - {src: springer-1516-esm, quote: "thinning of a piece of bloom (1889 g) down to 3 cm thick bar"}
+      - {src: springer-1516-esm, quote: "large amount (840 g) of various metallic forging wastes was produced alongside the main bar (368 g)."}
+  - id: forging.f2
+    name: Bloom from bad ore that would not forge
+    see: "A 3.5 kg bloom that was rich in iron and well consolidated still cracked and fractured even after repeated folding. It was scrapped."
+    why: "The team says the problem may well be linked to the quality of the ore, a bog ore from Modum."
+    cure: "The team scrapped this bloom and forged the other blooms into a single workpiece for the axe."
+    who: "Langeid project, Norway, axe forging (the bloom came from a 2015 smelting workshop)"
+    src: langeid
+    quote: "Despite the fact that this bloom was rich in iron and well consolidated, it demonstrated poor forging properties when being processed."
+    more:
+      - {src: langeid, quote: "A number of fractures and cracks appeared – even after repeated fold-processing."}
+      - {src: langeid, quote: "The iron from Veien was therefore “scrapped”"}
+      - {src: langeid, quote: "the largest one, weighing 3.5 kilograms"}
+      - {src: langeid, quote: "This problem may well be associated with the quality of the Modum bog ore that was used for the extraction process."}
+      - {src: langeid, quote: "the other blooms forged into a single workpiece for making the axe"}
+  - id: forging.f3
+    name: Slag that melts and runs into the fire
+    see: "The first heats made pockets of slag melt and flow into the forge. Charcoal use was huge and the work took a large part of the project."
+    why: "Pockets of slag in the bloom liquefied when it was heated."
+    cure: "Much of the remaining slag was hammered out, and the folding and forging spread the rest as finely as possible."
+    who: "Langeid project, Norway"
+    src: langeid
+    quote: "The first couple of times we heated the bloom, the largest pockets of slag would liquefy and flow into the forge."
+    more:
+      - {src: langeid, quote: "This proved to take large parts of the project period and vast amounts of charcoal."}
+      - {src: langeid, quote: "Much of the remaining slag was hammered out during the forging process that followed."}
+      - {src: langeid, quote: "any remaining slag had to be stretched out and distributed as finely as possible"}
+  - id: forging.f4
+    name: A bloom that crumbles
+    see: "A bloom came out crumbly, in larger blobs hanging together. Fragments splintered off the piece as it was compacted."
+    why: not known
+    cure: "not known. At one workshop the larger pieces were collected with a magnet, and the block still lost part of its weight."
+    who: "Dark Ages Re-Creation Company; Wareham Forge, Canada"
+    src: wareham-blog
+    quote: "A number of fragments did splinter off, an attempt to collect the larger pieces was made (using a magnet)."
+    more:
+      - {src: darkco-0608, quote: "It is a bit on the crumbly side, more larger blobs hanging together"}
+  - id: forging.f5
+    name: Cracks left from a weld that was not hot enough
+    see: "Cracks stayed in the iron and had to be welded again."
+    why: "Two smiths in the USA say they lacked experience forging with charcoal and had difficulty reaching a welding heat. Another problem is getting rid of the oxides (iron joined with oxygen) that cover the surfaces."
+    cure: "A team in England folds the metal at the crack to make a sandwich and welds it at almost white heat. They also hammer first with a wooden mallet on a wooden anvil, which chills the iron less."
+    who: "Sauder and Williams, USA; Wealden Iron Research Group, 2015"
+    src: kiel
+    quote: "our difficulty in attaining a welding heat left cracks that had to be rewelded in subsequent smithing."
+    more:
+      - {src: weald-2015, quote: "If a crack appears in the iron it becomes necessary to fold the metal at the crack to form a sandwich, and forge-weld it together"}
+      - {src: kiel-weld, quote: "they all concern how to get rid of the oxides that cover the surfaces to be welded."}
+      - {src: weald-bloom, quote: "first with a wooden mallet on a wooden anvil to reducing the chilling effect"}
+noticed:
+  text: not known
+  guess: true
+  who: null
+  src: null
+disagree: []
+not_known:
+  - "Hours of forging and charcoal burned from bloom to bar. The Langeid page says only that it took large parts of the project and vast amounts of charcoal."
+  - "Whether iron that burns (sparks fly) was reported in a bloom forging experiment. Sources I could open only describe sparks used to test carbon."
+  - "Cold hammering cracks: no source reports it."
+  - "How people first noticed that hot iron lumps weld together."
+warning: null
+game:
+  - {key: bloom_to_bar_loss_percent, value: 14.5, unit: "percent weight lost, large blooms, before forge welding", from: forging.s1, rule: "Four large blooms pressed and cut at Wareham, before forge welding, lost 11 to 18.7 percent of their weight; the page average is 14.5.", made_up: false}
+  - {key: welding_heat_c, value: 1300, unit: "C", from: forging.h1, rule: "The Wareham maker gives about 1300 C as welding heat. The Wealden page says almost white heat.", made_up: false}
+  - {key: fold_rounds_per_bloom, value: 4, unit: "rounds (to 5)", from: forging.t2, rule: "Each bloom needs 4 to 5 rounds of fold and weld.", made_up: false}

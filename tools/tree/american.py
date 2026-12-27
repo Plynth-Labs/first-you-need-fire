@@ -45,7 +45,7 @@ whilst=while wilful=willful woollen=woolen woollens=woolens woolly=wooly yoghurt
 del WORDS["woolly"]      # American too
 PHRASES = {"noughts and crosses": "tic-tac-toe", "per cent": "percent", "nappy": "diaper", "nappies": "diapers", "dustcart": "garbage truck", "dustcarts": "garbage trucks"}      # more than one word, or another word
 ALSO = {"heavy-plough": "heavy plow"}      # another name that people know, when our own words in that record do not have it: for Find only
-NAMES = ["called the Aeroplane"]        # names that the rule of the large letter does not settle
+NAMES = ["called the Aeroplane", "Sabre, an airline", "Sabre is a computer"]        # names that the rule of the large letter does not settle
 FORMS = PHRASES | WORDS
 FIND = re.compile(r"(?<![\w.@/])(?:" + "|".join(sorted(map(re.escape, FORMS), key=len, reverse=True)) + r")(?![\w@]|\.[a-z])", re.I)
 SAID = re.compile(r'"[^"]*"|“[^”]*”')

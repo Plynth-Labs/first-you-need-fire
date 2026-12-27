@@ -1,0 +1,161 @@
+id: basket
+name: Basket
+one_line: A basket is woven from willow or hazel rods, and the rods must be at the right dampness, or the basket goes loose or the rods break.
+sources:
+  woven: {name: "University of St Andrews and Scottish Basketmakers' Circle", title: "Willow for baskets (Woven Communities)", url: "https://wovencommunities.org/collection/willow-for-baskets/", kind: university}
+  exarc-hazel: {name: "Thomas, 2025", title: "Weaving Lost Traditions: a comparative reconstruction of a Welsh cleft hazel basket, EXARC Journal", url: "https://exarc.net/ark:/88735/10801", kind: experiment}
+  crabb-cane: {name: "Crabb, 2017", title: "Cane for shell baskets: processing by hand", url: "https://everydaylivesinwar.herts.ac.uk/2017/04/cane-for-shell-baskets-processing-by-hand/", kind: maker}
+  santa-maira: {name: "Hassan, 2026", title: "Breaking the Mould: production of early ceramic and aceramic forms at the Coves de Santa Maira, EXARC Journal", url: "https://www.exarc.net/issue-2026-3/rev/breaking-mould-production-santa-maira", kind: experiment}
+made_of:
+  - id: basket.m1
+    text: "Willow rods cut once the sap is down and the leaves have fallen, before the buds burst again in spring. The wood is most flexible then."
+    found: "Willow stools (coppiced stumps) that are cut down to the ground each year."
+    instead: not known
+    src: woven
+    quote: "Once the sap goes down the leaves fall off and it is then that the wood is at its most flexible."
+  - id: basket.m2
+    text: "Hazel rods, split into weavers (thin strips) and ribs. Each rod gave 8 to 10 weavers and about 30 weavers made one basket."
+    found: "The volunteers who made these baskets in Swansea, Wales, cut hazel in winter from a managed coppice (a wood that is cut back to the stumps so that it grows new rods). Traditional makers preferred stumps in shaded wild woodland, where the rods grow slowly."
+    instead: not known
+    src: exarc-hazel
+    quote: "Each rod yielded between eight and ten weavers, with approximately thirty needed to complete a single basket."
+    more:
+      - {src: exarc-hazel, quote: "They deliberately avoided managed coppices, which produced quick growing, brittle rods unsuitable for basketry."}
+      - {src: exarc-hazel, quote: "Instead, they favoured shaded, wild woodland stools where slower growth resulted in tightly packed growth rings"}
+      - {src: exarc-hazel, quote: "Hazel was harvested during the winter months from a traditionally managed coppice"}
+  - id: basket.m3
+    text: "Fired clay pieces from a Spanish cave, Coves de Santa Maira, carry the prints of plant fibers. They were identified as esparto grass (Stipa tenacissima)."
+    found: not known
+    instead: not known
+    src: santa-maira
+    quote: "the organic remains and impressions were identified to be of Stipa tenacissima (esparto grass)"
+  - id: basket.m4
+    text: "Clay smeared on a basket, to test whether it would hold water. It was 0.75 to 2 cm thick, the thickness estimated for the clay pieces from the Spanish cave."
+    found: "Clay that was hardly worked before use."
+    instead: "not known. In the test, one basket lined with clay and fat lost 50 percent of its water in a week, and another lined with clay alone lost 83 percent."
+    src: santa-maira
+    numbers_ok: "83 is 83.21 rounded"
+    quote: "clay was smeared onto the outside of a basket, matching the estimated 0.75-2 cm thickness"
+    more:
+      - {src: santa-maira, quote: "the minimally processed clay"}
+      - {src: santa-maira, quote: "V13, the clay and fat lined basket had 50% water loss"}
+      - {src: santa-maira, quote: "the clay lined basket had (V12) 83.21% water loss"}
+heat: []
+time:
+  - id: basket.t1
+    text: "Traditional makers needed about 3 hours for a 55 by 35 cm oval hazel basket, about one hour each for preparing material, weaving and finishing."
+    low: 3
+    high: 3
+    unit: hours (traditional makers)
+    measured: false
+    estimate_by: "Thomas (2025), figure for traditional makers; the page does not say how they were timed"
+    src: exarc-hazel
+    quote: "The construction of a 55 cm by 35 cm oval basket took traditional makers an average of three hours, compared to twelve hours for the volunteer reconstruction group."
+  - id: basket.t2
+    text: "The volunteer group (amateur basket makers, coppice workers, historians and one experienced willow basket maker) needed an average of 12 hours for a 35 by 35 cm round hazel basket: about two hours to select and prepare, five to weave, five to finish."
+    low: 12
+    high: 12
+    unit: hours (volunteer group)
+    measured: true
+    estimate_by: null
+    src: exarc-hazel
+    quote: "constructing a typical 35 cm by 35 cm circular basket took the volunteer group an average of twelve hours."
+    more:
+      - {src: exarc-hazel, quote: "The group included amateur basket makers, coppice workers, historians, and one experienced willow basket maker."}
+  - id: basket.t3
+    text: "Dried willow must be soaked again, and thick rods can need a week or more. After soaking, the rods are wrapped in a blanket for about a day to mellow."
+    low: 7
+    high: 7
+    unit: days (thick rods)
+    measured: false
+    estimate_by: "Woven Communities, a basketmakers' project (practice, not a measured test)"
+    src: woven
+    quote: "with thick rods that can mean soaking for a week or more depending on the variety."
+    more:
+      - {src: woven, quote: "The willow is taken out of the water and wrapped in an old blanket or something similar for about a day before being used in the basket."}
+  - id: basket.t4
+    text: "Freshly cut willow was left to half shrink for about 6 to 8 weeks before weaving."
+    low: 6
+    high: 8
+    unit: weeks
+    measured: false
+    estimate_by: "Woven Communities, a basketmakers' project (traditional practice)"
+    src: woven
+    quote: "So people left the willow to half shrink for about 6-8 weeks after cutting."
+failures:
+  - id: basket.f1
+    name: The basket woven from green willow
+    see: "The basket becomes wobbly and weak as the willow dries."
+    why: "Fresh willow shrinks as it dries, so the weave loosens."
+    cure: "Let cut willow half shrink for 6 to 8 weeks, then weave without soaking. Or dry it fully and soak it again before weaving."
+    who: "Basketmakers in Scotland, Woven Communities project"
+    src: woven
+    quote: "Baskets can be made from freshly cut willow but as the willow dries and shrinks the basket will become wobbly and weak."
+    more:
+      - {src: woven, quote: "So people left the willow to half shrink for about 6-8 weeks after cutting."}
+  - id: basket.f2
+    name: The hazel strips that kept snapping
+    see: "The thin strips for weaving (weavers) broke again and again, and the rods turned plastic-like. Volunteers had to overlap the ends of broken strips."
+    why: "The rods lay in storage between cutting and weaving, and that made the hazel plastic-like. Cold, shaded storage kept only basic flexibility. The volunteers also had limited skill with their hands. A willow worker's advice, to soak the rods and keep the air humid, did not fully suit hazel and helped only a little."
+    cure: "Choose hazel with care, work it fresh, or flex it by hand to bring back its flexibility. Traditional makers used their weavers at once or kept them in water troughs."
+    who: "Swansea University heritage team and twelve volunteers, Wales, January to June 2020"
+    src: exarc-hazel
+    quote: "However, while these measures offered some benefit, they provided only a partial solution."
+    more:
+      - {src: exarc-hazel, quote: "These were due in part to suboptimal storage, which caused the hazel to develop a plastic-like consistency"}
+      - {src: exarc-hazel, quote: "or physically manipulated by hand to restore flexibility"}
+      - {src: exarc-hazel, quote: "limited physical dexterity when handling the material"}
+      - {src: exarc-hazel, quote: "were either used immediately or stored in water troughs for prompt use"}
+  - id: basket.f3
+    name: The rods that fought back
+    see: "Split rods of cane, soaked for at least twelve hours, were still difficult to handle, and the joins were bulky and did not sit flat."
+    why: "The basket has sixteen uprights standing close together, so each woven rod must make tight turns. That may be why the rods were hard to handle."
+    cure: "The maker soaked the cane and kept it wrapped and damp for longer, and shaved the backs of the rods thinner. The weave was then easier, and the joins were neater."
+    who: "Mary Crabb, UK, 2017 (cane, not willow)"
+    src: crabb-cane
+    quote: "Despite soaking the split rods for at least twelve hours and wrapping them in a damp cloth to mellow, they were still difficult to handle."
+    more:
+      - {src: crabb-cane, quote: "The MERL shell basket has sixteen upright rods around the circumference of the shell."}
+      - {src: crabb-cane, quote: "Having made the decision to increase the soaking and mellowing times for the cane (to help with the flexibility) and shave the backs of the rods"}
+  - id: basket.f4
+    name: The clay-lined basket that leaked
+    see: "A basket lined with clay lost 83.21 percent of 150 ml of water in a week. With fat in the clay it lost 50 percent. Both grew mold."
+    why: "The exact cause was not found. The kind of basket, the clay, which was hardly worked before use, or the technique could be to blame. A free-standing vessel of unfired clay with fat in it lost 14.8 percent."
+    cure: "not known. The basket with fat in its clay lost less water. The testers suggest that clay-lined baskets may suit short use better than long storage."
+    who: "York University experiment, reported in EXARC Journal 2026"
+    src: santa-maira
+    numbers_ok: "83 is 83.21 rounded"
+    quote: "the clay lined basket had (V12) 83.21% water loss"
+    more:
+      - {src: santa-maira, quote: "V13, the clay and fat lined basket had 50% water loss"}
+      - {src: santa-maira, quote: "with a 14.8% water loss"}
+      - {src: santa-maira, quote: "EACH VESSEL WAS GIVEN 150ML OF WATER AND LEFT FOR A WEEK"}
+      - {src: santa-maira, quote: "could have been due to the type and material of the basket used, the minimally processed clay, or the technique used"}
+      - {src: santa-maira, quote: "This suggests that the technology of using clay to reinforce or seal basketry may be more effective in short-term use rather than long-term storage."}
+  - id: basket.f5
+    name: The beginner basket that warped
+    see: "One volunteer basket had a warped round shape, uneven and split weaving, and visible gaps. None of the volunteers managed to finish the rim, which is made by splitting the rods."
+    why: "The material was hard to control without experience. Traditional makers chose their rods and their timing as part of the craft."
+    cure: "not known for the rim. To avoid breakage, traditional makers picked rods from certain stumps at the right point in their growth."
+    who: "Swansea University volunteers, Wales, 2020"
+    src: exarc-hazel
+    quote: "Despite multiple attempts, none of the volunteers successfully completed this method, as the material proved difficult to control without prior experience."
+    more:
+      - {src: exarc-hazel, quote: "WARPED CIRCULAR FORM, UNEVEN AND SPLIT WEAVING, AND VISIBLE GAPS"}
+      - {src: exarc-hazel, quote: "selecting hazel from specific stools and locations at the optimal point in the growth cycle"}
+noticed:
+  text: not known
+  guess: true
+  who: null
+  src: null
+disagree: []
+not_known:
+  - "How people first noticed weaving. Searches for the origin of basketry found only guesses (such as nests and traps) in popular pages and no evidence."
+  - "The load a real basket carried. The sources opened give no basket weights or work rates."
+  - "A tested recipe for sealing a basket with tar or pitch was not found."
+  - "Hours for a basket by a prehistoric maker are not known. The numbers here are from modern makers."
+warning: null
+game:
+  - {key: basket_hours_expert, value: 3, unit: "hours per 55 by 35 cm basket", from: basket.t1, rule: "Traditional makers took about 3 hours for an oval basket 55 by 35 cm. The page says the volunteer group took 12 hours.", made_up: false}
+  - {key: willow_half_dry_weeks, value: 6, unit: "weeks (to 8)", from: basket.t4, rule: "Willow cut now is ready to weave after about 6 weeks. Woven fresh, the basket goes loose.", made_up: false}
+  - {key: clay_lined_basket_water_lost_percent, value: 83, unit: "percent in a week", from: basket.f4, rule: "A basket lined with clay lost 83 percent of its water in a week. With fat in the lining it lost 50 percent.", made_up: false}

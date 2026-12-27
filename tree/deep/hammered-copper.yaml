@@ -1,0 +1,150 @@
+id: hammered-copper
+name: Hammered copper
+one_line: Native copper (pure metal found as lumps) can be hammered into sheets and beads, but it hardens and cracks until it is heated again.
+sources:
+  chastain2011: {name: "Chastain, Deymier-Black, Kelly, Brown and Dunand, 2011", title: "Metallurgical analysis of copper artifacts from Cahokia (hammering and annealing replication), Journal of Archaeological Science 38", url: "https://www.dunand.northwestern.edu/pdf/chastain2011.pdf", kind: paper}
+  kiel-native-copper: {name: "University of Kiel, Faculty of Engineering (Smelting Science pages)", title: "10.1.2 Native Copper", url: "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_a/backbone/ra_1_2.html", kind: university}
+made_of:
+  - id: hammered-copper.m1
+    text: "A lump (nugget) of native copper, which is copper found as metal in the ground. The test nugget was rough with knobs, and was cut to size."
+    found: "The Mississippian people of North America likely got their copper by long-distance exchange from the Great Lakes and the Southeast. In the Near East, lumps of copper probably came along with deliveries of green stones such as malachite, says a writer at the University of Kiel in Germany."
+    instead: "not known"
+    src: chastain2011
+    quote: "Mississippian copper objects were crafted from nuggets of"
+    more:
+      - {src: chastain2011, quote: "likely procured through long distance exchange from both Southeastern and Great Lakes sources"}
+      - {src: chastain2011, quote: "The replicated samples were made using a native copper nugget"}
+      - {src: kiel-native-copper, quote: "It was probably not used intentionally but \"on the side\" when some native copper happened to come along with a new delivery of \"greenstones\" like malachite."}
+  - id: hammered-copper.m2
+    text: "A hammer and an anvil (the test used steel ones). Also a fire hot enough to soften the copper again. The testers conclude that an open wood fire was enough."
+    found: "not known"
+    instead: "not known"
+    src: chastain2011
+    quote: "hammering and annealing performed at temperatures achievable in an open wood fire"
+    more:
+      - {src: chastain2011, quote: "hammering a 10 mm thick section of native copper with a steel hammer and steel anvil"}
+      - {src: chastain2011, quote: "hammering and annealing performed at temperatures achievable in an open wood fire"}
+heat:
+  - id: hammered-copper.h1
+    text: "Annealing (heating to make hard metal soft again): 10 minutes at 650 C returned worked copper to its original soft, bendable state."
+    low_c: 650
+    high_c: 650
+    fire: "laboratory furnace; the authors say an open wood fire reaches such heat"
+    measured: true
+    estimate_by: null
+    src: chastain2011
+    quote: "Annealing the worked copper at this stage for 10 min at 650 \x02 C returned the piece to its original malleable state."
+  - id: hammered-copper.h2
+    text: "Three heats were tested: 500, 650 and 800 C, for 2 to 100 minutes. The grains (crystals) in the metal grew with time and with heat. At 500 C for 15 minutes they were still too stretched to measure. At 650 C and 800 C straight twin lines showed in them; at 500 C few or none."
+    low_c: 500
+    high_c: 800
+    fire: "laboratory furnace in air, then quenched in water"
+    measured: true
+    estimate_by: null
+    src: chastain2011
+    quote: "Three annealing temperatures were used: 500, 650, and 800 \x02 C; and times ranged from 2 min to 100 min."
+    more:
+      - {src: chastain2011, quote: "The sample annealed at 500 \x02 C for 15 min, which represented the lowest temperature and the shortest anneal"}
+      - {src: chastain2011, quote: "all of the samples annealed at 650 \x02 C and 800 \x02 C contained extensive twinning, while few to no twins were visible in the samples annealed at 500 \x02 C."}
+  - id: hammered-copper.h3
+    text: "As a rule, metal starts to soften at around two thirds of its melting temperature. For copper (melting about 1,084 C) that is around 600 C, easily reached in a regular fire. This is a textbook rule, not an experiment."
+    low_c: 600
+    high_c: 600
+    fire: "ordinary open fire"
+    measured: false
+    estimate_by: "University of Kiel, Smelting Science pages"
+    src: kiel-native-copper
+    quote: "Annealing typically commences at temperatures around 2/3 of the melting temperature. For copper (melting temperature 1084 oC; 1982 oF) this means temperatures around 600 oC"
+time:
+  - id: hammered-copper.t1
+    text: "A 10 mm thick lump was cold hammered for several minutes. When it was about 30 percent thinner, it became noticeably harder to shape. At about 50 percent it was extremely hard to work and cracks began at the edges."
+    low: null
+    high: null
+    no_number: true
+    unit: minutes (the paper says only "several minutes")
+    measured: false
+    estimate_by: "Chastain and others, 2011 (the paper says 'several minutes')"
+    src: chastain2011
+    quote: "The copper became noticeably less malleable after cold hammering to ~30% reduction, which was achievable with several minutes of hammering."
+    more:
+      - {src: chastain2011, quote: "After ~50% reduction, the copper was extremely difficult to work, and cracks began to appear at the edges of the piece."}
+      - {src: chastain2011, quote: "It proved infeasible to reduce a 10 mm thick piece of native copper to a 1 mm thick sheet using hammering alone."}
+  - id: hammered-copper.t2
+    text: "Anneal time: 10 minutes at 650 C each time. To get to 90 percent thinner (10 mm down to 1 mm) it took four or more hammer-and-anneal rounds."
+    low: 4
+    high: 4
+    unit: hammer-and-anneal cycles (or more)
+    measured: true
+    estimate_by: null
+    src: chastain2011
+    quote: "Four or more cycles of hammering and annealing were needed to achieve the desired 90% reduction in thickness."
+    more:
+      - {src: chastain2011, quote: "until it was reduced to a uniform 1 mm thickness"}
+      - {src: chastain2011, quote: "It was necessary to anneal the copper for 10 min at 650 \x02 C several times during the hammering process to maintain malleability."}
+failures:
+  - id: hammered-copper.f1
+    name: The sheet that cracks at the edge
+    see: "The copper gets harder to shape, then cracks start at the edges of the piece."
+    why: "Cold hammering hardens the metal (work hardening). Once the piece was about 50 percent thinner, it was extremely difficult to work."
+    cure: "Heat it for 10 minutes at 650 C (anneal) and go on hammering. Four or more rounds were needed to reach a thin sheet."
+    who: Chastain and others, Northwestern University, 2011
+    src: chastain2011
+    quote: "After ~50% reduction, the copper was extremely difficult to work, and cracks began to appear at the edges of the piece."
+    more:
+      - {src: chastain2011, quote: "It proved infeasible to reduce a 10 mm thick piece of native copper to a 1 mm thick sheet using hammering alone."}
+      - {src: chastain2011, quote: "Annealing the worked copper at this stage for 10 min at 650 \x02 C returned the piece to its original malleable state."}
+  - id: hammered-copper.f2
+    name: An anneal that is too cool or too short
+    see: "The grains (crystals) of the metal are still long and stretched."
+    why: "At 500 C for 15 minutes, the coolest and shortest heating tested, the grains did not get their even shape back."
+    cure: "not known. Pieces heated longer or hotter had larger, more even grains."
+    who: Chastain and others, Northwestern University, 2011
+    src: chastain2011
+    quote: "The sample annealed at 500 \x02 C for 15 min, which represented the lowest temperature and the shortest anneal at that temperature, contained grains sufficiently elongated to prevent measurement of a mean size."
+    more:
+      - {src: chastain2011, quote: "and 650 \x02 C for 6 and 15 min) displayed wide range grain size distributions"}
+      - {src: chastain2011, quote: "all of the samples annealed at 650 \x02 C and 800 \x02 C contained extensive twinning"}
+  - id: hammered-copper.f3
+    name: Black scale that flakes away
+    see: "A black layer (copper joined with oxygen) forms on the copper as it is heated to soften it. When the copper cools in air or is dunked to cool it fast, the layer flakes off as a large amount of fine black powder."
+    why: "The black layer forms when the copper is heated in air."
+    cure: not known
+    who: Chastain and others, Northwestern University, 2011
+    src: chastain2011
+    quote: "A black oxide layer formed during annealing, covering the surface of the copper. During air cooling or quenching, this oxide flaked off, producing a large amount of fine black powder."
+    more:
+      - {src: chastain2011, quote: "Hammering produced debris consisting of millimeter-sized flakes of copper."}
+  - id: hammered-copper.f4
+    name: Sheets that will not weld
+    see: "Two sheets pressed together came apart again after heating. The testers found no layered welds in the old pieces either."
+    why: "Oxide (copper joined with oxygen) formed at the joint during heating. Every sample separated back into two sheets when cooled."
+    cure: not known
+    who: Chastain and others, 2011; Kiel Smelting Science pages
+    src: chastain2011
+    quote: "none of the samples maintained their bond after being annealed. Annealing-induced oxide formation along the interface between the two layers caused every sample to separate back into two sheets"
+    more:
+      - {src: kiel-native-copper, quote: "So how about hammer-welding copper? Try it in your basement. It didn't work for me."}
+  - id: hammered-copper.f5
+    name: Hammering alone never gets far
+    see: "Hammering copper into shape, even with a bit of heating to soften it, does not get you very far."
+    why: "Melting and casting had not been invented yet, says a writer at the University of Kiel."
+    cure: not known
+    who: University of Kiel Smelting Science pages (the writer's view)
+    src: kiel-native-copper
+    quote: "Hammer shaping (including, maybe, hammer welding but probably not), even with a bit of \"pyrotechnology\" (see below) just won't get you very far."
+noticed:
+  text: "The first copper was probably not used on purpose, says a writer at the University of Kiel. It came along with green stones such as malachite that people were already collecting. This is worked out by thinking it through, not from a find."
+  guess: true
+  who: "Smelting Science pages, University of Kiel"
+  src: kiel-native-copper
+  quote: "It was probably not used intentionally but \"on the side\" when some native copper happened to come along with a new delivery of \"greenstones\" like malachite."
+disagree: []
+not_known:
+  - "Annealing temperature and time for native copper worked by stone tools in the Neolithic Near East: the experiments found used a steel hammer and furnace."
+  - "How the early workers heated copper: only the statement that an open wood fire reaches the needed heat."
+  - "Whether old workers used one or many anneal rounds on a bead: only for the Cahokia sheets."
+warning: null
+game:
+  - {key: anneal_temp_c, value: 650, unit: "C", from: hammered-copper.h1, rule: "In the Cahokia tests, 10 minutes at 650 C made worked copper malleable again; 15 minutes at 500 C left the grains still stretched.", made_up: false}
+  - {key: hammer_before_crack_percent, value: 50, unit: "percent thinner", from: hammered-copper.f1, rule: "In one test, a 10 mm native copper piece was noticeably less malleable at about 30 percent thinner and cracked at the edges at about 50 percent.", made_up: false}
+  - {key: rounds_to_thin_sheet, value: 4, unit: "hammer-and-anneal rounds (or more)", from: hammered-copper.t2, rule: "In one test, a 10 mm lump took 4 or more rounds of hammering and annealing to reach about 90 percent thinner (1 mm).", made_up: false}

@@ -1,0 +1,109 @@
+id: lime-plaster
+name: Lime plaster
+one_line: Limestone is burnt, then mixed with water and sand. The paste hardens again and was used as plaster in buildings.
+sources:
+  kfar2008: {name: "Goren and Goring-Morris, 2008", title: "Early pyrotechnology in the Near East: Experimental lime-plaster production at the Pre-Pottery Neolithic B site of Kfar HaHoresh, Israel, Geoarchaeology 23(6) (abstract)", url: "https://doi.org/10.1002/gea.20241", kind: experiment}
+  fornhammar2022: {name: "Fornhammar and Hammarstrom, 2022", title: "Copper Smelting Could Have Been Discovered in Connection with the Massive Production of Lime Plaster in the Near East During the Pre-Pottery Neolithic B, EXARC Journal 2022/1", url: "https://exarc.net/ark:/88735/10619", kind: paper}
+  mignardi2021: {name: "Mignardi and others, 2021", title: "Lime Production in the Late Chalcolithic Period: The Case of Arslantepe (Eastern Anatolia), Heritage 4", url: "https://iris.uniroma1.it/retrieve/e3835328-ffd5-15e8-e053-a505fe0a3de9/Mignardi_Lime-production_2021.pdf", kind: paper}
+  nist337: {name: "US National Bureau of Standards", title: "Circular 337, Lime: Its Properties and Uses", url: "https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular337.pdf", kind: handbook}
+  sisa2025: {name: "Sisa-Lopez de Pablo, 2025", title: "Resource use and plaster manufacture in the arid steppe: Micromorphological analysis of floor sequences at the final PPNB site of Qdeir (Syria), Archaeological and Anthropological Sciences 17:174", url: "https://ddd.uab.cat/pub/artpub/2025/318753/s12520-025-02283-7.pdf", kind: paper}
+  asbp: {name: "ASBP Lime Group", title: "Briefing Paper: Building with Lime", url: "https://asbp.org.uk/wp-content/uploads/2026/07/ASBP-Lime-Group-Briefing-Paper-Building-with-Lime.pdf", kind: handbook}
+made_of:
+  - id: lime-plaster.m1
+    text: "Limestone, which is calcium carbonate. Fire turns it into quicklime. A test at Kfar HaHoresh used about 500 kg of pebbles and stones."
+    found: "Not known"
+    instead: "Gypsum rock makes a plaster at a lower heat, but it dissolves in water more easily. It is not for outdoors except in very dry climates."
+    src: kfar2008
+    quote: "The experimental kiln was loaded in layers with ∼500 kg of limestone (pebbles and stones)"
+    more:
+      - {src: sisa2025, quote: "Gypsum plaster is more easily made than lime plaster and requires less fuel for production, but it is more soluble and susceptible to water absorption, making it unsuitable for exterior use unless in very dry climates"}
+  - id: lime-plaster.m2
+    text: "A lot of fuel. The Kfar HaHoresh test burned about 1000 kg of branches and dung for about 500 kg of limestone, so about two parts fuel to one part stone."
+    found: "Branches and dung"
+    instead: "Not known"
+    src: kfar2008
+    quote: "and ∼1000 kg of fuel (branches and dung)"
+    more:
+      - {src: kfar2008, quote: "∼500 kg of limestone (pebbles and stones)"}
+  - id: lime-plaster.m3
+    text: "Water for the quicklime to take up (slaking), and sand or ground limestone to mix in (temper). Temper makes the plaster go further and makes it stronger and last longer."
+    found: "Not known"
+    instead: "Not known"
+    src: fornhammar2022
+    quote: "Adding temper has two major advantages, namely that it reduces the amount of work required to produce lime plasters and lime mortars by increasing the volume and that it makes them stronger and more durable"
+heat:
+  - {id: lime-plaster.h1, text: "Lime burning needs about 800 to 900 C. The exact figure depends on stone size and on how much carbon dioxide is in the kiln.", low_c: 800, high_c: 900, fire: "a kiln with some ventilation", measured: false, estimate_by: "Fornhammar and Hammarstrom, citing Gourdin and Kingery 1975, and others", src: fornhammar2022, quote: "Lime burning requires a temperature of about 800-900° C (Gourdin and Kingery, 1975, p.134; Weiner, 2010, p.186; Frierman, 1971, p.213) depending on the size and characteristics of the raw materials"}
+  - {id: lime-plaster.h2, text: "The Kfar HaHoresh pit kiln reached a maximum of 870 C in a 24 hour firing and made almost 250 kg of quicklime.", low_c: 870, high_c: 870, fire: "pit kiln, branches and dung", measured: true, estimate_by: null, src: kfar2008, quote: "Fired for 24 hours, and reaching a maximum 870°C, the kiln yielded almost 250 kg of quicklime"}
+  - {id: lime-plaster.h3, text: "A small campfire in a moderate breeze can reach about 750 C. That could be enough to heat a thin layer on the outside of a stone, while heating it right through requires about 900 C. The larger and denser the stone, the higher the temperature and the longer the burning time.", low_c: 750, high_c: 900, fire: "small campfire (750 C) versus kiln with fuel and ventilation (900 C)", measured: false, estimate_by: "Fornhammar and Hammarstrom, citing Frierman 1971", src: fornhammar2022, quote: "A temperature of about 750° C could be sufficient to heat a thin layer on the outside of a stone, whereas heating it right through requires temperatures in the order of 900° C."}
+  - {id: lime-plaster.h4, text: "Gypsum plaster is made at a much lower heat, typically between about 120 and 180 C. Above 180 C gypsum takes another form (gamma-anhydrite), which still turns back into plaster when mixed with water. Above 260 C it takes a third form (beta-anhydrite), which cannot easily take water back and does not work as plaster.", low_c: 120, high_c: 180, fire: "not stated for this range", measured: false, estimate_by: "Sisa-Lopez de Pablo, summarizing earlier work (Gourdin and Kingery 1975)", src: sisa2025, quote: "Gypsum plaster, on the other hand, is obtained by heating gypsum rock (CaSO₄·2 H₂O) to a lower temperature, typically between c. 120 °C and 180 °C.", more: [{src: sisa2025, quote: "if the temperature exceeds 260 °C, the anhydrite forms insoluble β-anhydrite"}, {src: sisa2025, quote: "It is important to note that if the firing temperature exceeds 180 °C"}, {src: sisa2025, quote: "is soluble and will still revert to hemihydrate upon mixing with water"}]}
+time:
+  - {id: lime-plaster.t1, text: "The Kfar HaHoresh firing lasted 24 hours. It burned 500 kg of stone and gave almost 250 kg of quicklime.", low: 24, high: 24, unit: hours, measured: true, estimate_by: null, src: kfar2008, quote: "Fired for 24 hours, and reaching a maximum 870°C, the kiln yielded almost 250 kg of quicklime", more: [{src: kfar2008, quote: "∼500 kg of limestone (pebbles and stones)"}]}
+  - {id: lime-plaster.t2, text: "In the village of Qdeir, Syria, in the early 80s, gypsum plaster was made in shallow pits. The pit was burned for 24 to 36 hours, then left to cool for several days before the plaster was collected.", low: 24, high: 36, unit: hours, measured: false, estimate_by: "Marechal and Aurenche 1985 (village ethnography), as described by Sisa-Lopez de Pablo", src: sisa2025, quote: "covered with mixed animal dung and chaff, and burned for 24 to 36 h. Afterwards, the material was left to cool for several days before being collected.", more: [{src: sisa2025, quote: "was still used mixed with chaff in the early 80s"}]}
+failures:
+  - id: lime-plaster.f1
+    name: "Stone burnt only on the outside"
+    see: "The plaster contains lumps of stone that did not turn to lime, and sometimes charcoal."
+    why: "A temperature of about 750 C could be enough to heat a thin outer layer of a stone; heating it right through takes about 900 C. Other possible causes are uneven heat in the kilns, no sieving after the water was added, and limestone with clay in it, which is difficult to burn."
+    cure: "Not known. Some ventilation should be useful for raising the heat and breaking down the stone, say two researchers."
+    who: "Fornhammar and Hammarstrom, 2022; Mignardi and others, 2021 (plaster from Arslantepe, Turkey)"
+    src: fornhammar2022
+    quote: "A temperature of about 750° C could be sufficient to heat a thin layer on the outside of a stone, whereas heating it right through requires temperatures in the order of 900° C."
+    more:
+      - {src: fornhammar2022, quote: "some ventilation should be useful, not only for boosting the temperature but also to facilitate the disintegration of the calcium carbonate"}
+      - {src: mignardi2021, quote: "a difficulty in the calcination of the stone because of its marly composition"}
+      - {src: mignardi2021, quote: "The cooking of raw materials probably took place inside rudimentary kilns (or pits) that did not allow a complete decarbonation process"}
+      - {src: mignardi2021, quote: "Causes may be found in strong inhomogeneities in the distribution of temperature in the kilns, lack of adequate sieving of the lime after slaking"}
+      - {src: mignardi2021, quote: "The presence of both uncalcined particles and charcoal residues identified in the binder may be related to an improper quicklime extinguishing process which took place in rudimental kilns"}
+  - id: lime-plaster.f2
+    name: "Lime that burnt too hard"
+    see: "The lime is yellow or black, heavier than good lime, and takes a very long time to slake."
+    why: "Too much heat or too long in the fire. The properties are probably caused by the lime combining with impurities such as silica and by losing pore space."
+    cure: "Use the least heat that works. Handbooks say it is better to underburn than overburn, because unburnt stone can go back in the kiln and overburnt lime is useless."
+    who: "US Bureau of Standards, Circular 337 (modern industrial lime kilns)"
+    src: nist337
+    quote: "Overburned lime can be recognized by its yellow color and the extreme length of time it takes to slake"
+    more:
+      - {src: nist337, quote: "black in color and can be readily separated from good lime"}
+      - {src: nist337, quote: "erties are probably caused by the chemical combination of the lime"}
+      - {src: nist337, quote: "so that the best lime is obtained by using the minimum amount of heat"}
+      - {src: nist337, quote: "underburn than overburn the lime, for the unburned stone may be put back into the kiln while the overburned lime is useless"}
+  - id: lime-plaster.f3
+    name: "The plaster that cracks"
+    see: "Cracks in the plaster. Plaster with little sand or stone mixed in is crumbly and prone to cracking."
+    why: "Plaster that dries too fast can shrink and crack. Too much lime for the sand or stone in it also makes plaster more crumbly and prone to cracking."
+    cure: "Not known. Lime needs the right moisture and temperature while it hardens."
+    who: "ASBP Lime Group, modern guidance; Mignardi and others, 2021"
+    src: asbp
+    quote: "Too fast drying can cause shrinkage cracking"
+    more:
+      - {src: mignardi2021, quote: "The low amount of aggregates determines a high binder/aggregate ratio which leads to a finished product which is more friable and prone to cracking"}
+  - id: lime-plaster.f5
+    name: "Gypsum that was burnt too hot"
+    see: "Gypsum that was burnt too hot does not work as plaster."
+    why: "Above 260 C the gypsum takes a form (beta-anhydrite) that takes up water poorly, so it cannot easily return to what it was. Between 180 and 260 C it takes another form (gamma-anhydrite), which still sets again with water."
+    cure: "Keep the burn below 260 C. Two researchers say a higher burn gives a more durable plaster, but it takes considerably longer to set."
+    who: "Sisa-Lopez de Pablo, 2025 (summarizing others)"
+    src: sisa2025
+    quote: "if the temperature exceeds 260 °C, the anhydrite forms insoluble β-anhydrite (β-CaSO₄), which cannot easily return to its original form due to its poor capacity to absorb water, making it ineffective for use in plaster."
+    more:
+      - {src: sisa2025, quote: "It is important to note that if the firing temperature exceeds 180 °C"}
+      - {src: sisa2025, quote: "A more durable plaster can be achieved by heating the gypsum rock at a higher temperature, which slows setting time considerably"}
+noticed:
+  text: "not known"
+  guess: true
+  who: "no source found"
+  src: null
+disagree:
+  - {text: "How hot to burn lime: one study gives 800 to 900 C, another about 750 to 900 C. The kiln at Kfar HaHoresh only reached 870 C and still made quicklime. Gypsum needs only 120 to 180 C.", values: [lime-plaster.h1, lime-plaster.h2, lime-plaster.h4]}
+not_known:
+  - "How long fresh lime plaster takes to harden all through. ASBP says lime putty matures over a period of months; nothing found for a hand-made Neolithic plaster."
+  - "How hot the slaking gets in degrees (ASBP says high temperatures and steam, no number)."
+  - "A tested rule for how fast plaster may dry before it cracks."
+  - "How people first noticed that burnt limestone makes plaster. One search found no source."
+  - "Fuel needed in Neolithic practice other than the single Kfar HaHoresh test."
+  - "Sources that refused: HUJI, scite, peeref, Springer and Cambridge Core pages."
+warning: "Quicklime is toxic to handle, and slaking it gives off heat and steam."
+game:
+  - {key: quicklime_yield_per_stone, value: 0.5, unit: "kg quicklime per kg limestone", from: lime-plaster.t1, rule: "Almost 250 kg of quicklime from about 500 kg of stone, in the Kfar HaHoresh firing.", made_up: false}
+  - {key: fuel_per_stone, value: 2, unit: "kg fuel per kg limestone", from: lime-plaster.m2, rule: "About 1000 kg of branches and dung for about 500 kg of stone, in the Kfar HaHoresh firing.", made_up: false}
+  - {key: lime_firing_hours, value: 24, unit: "hours", from: lime-plaster.t1, rule: "The Kfar HaHoresh pit kiln was fired for 24 hours.", made_up: false}

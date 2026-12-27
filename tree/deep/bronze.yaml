@@ -1,0 +1,226 @@
+id: bronze
+name: Bronze
+one_line: Copper mixed with about a tenth tin melts at a lower heat and pours more easily than copper alone, but tin is easy to lose in smelting and in re-melting.
+sources:
+  soriano: {name: "Soriano Llopis and Gutierrez Saez, 2009", title: "Use-wear analysis on metal: the influence of raw material and metallurgical production processes", url: "https://ddd.uab.cat/pub/caplli/2009/bea01e83a354/2009_Soriano_Guti_rrez_Use_wear_analysis_on_metal.pdf", kind: experiment}
+  haubner: {name: "Haubner and Strobl, 2023", title: "Direct production of tin bronzes from copper and cassiterite (Materials Science Forum 1081)", url: "https://repositum.tuwien.at/bitstream/20.500.12708/177197/2/Haubner-2023-Materials%20Science%20Forum-vor.pdf", kind: experiment}
+  krismer: {name: "Krismer and Tropper, 2010", title: "Experimental archaeometallurgy of Bronze Age Sn and Cu smelting (Butser Ancient Farm course)", url: "https://opac.geologie.ac.at/ais312/dokumente/Mitt_OEMinGes_156_115-128.pdf", kind: experiment}
+  concast: {name: "Concast Metal Products", title: "C90500 tin bronze data sheet (about 9 to 11 percent tin)", url: "https://www.concast.com/c90500.php", kind: handbook}
+  getty: {name: "Getty Conservation Institute", title: "Bronze guidelines, visual atlas, copper-tin phase diagram", url: "https://www.getty.edu/publications/bronze-guidelines/visual-atlas/132/", kind: museum}
+  penn: {name: "Penn Museum, Expedition magazine", title: "Adventures in experimental smelting", url: "https://www.penn.museum/sites/expedition/adventures-in-experimental-smelting/", kind: museum}
+  bareham: {name: "Bareham, 1994", title: "Bronze casting experiments (Journal of the Historical Metallurgy Society 28/2, Flag Fen)", url: "https://hmsjournal.org/index.php/home/article/download/464/445/445", kind: experiment}
+  recycling: {name: "EXARC Journal, bronze recycling experiments (Sheffield and Cambridge)", title: "Recycling bronze in a charcoal furnace: tin loss", url: "https://exarc.net/ark%3A/88735/10311_", kind: experiment}
+  wilhelminaoord: {name: "Wilhelminaoord workshop, EXARC", title: "Bronze casting experiments in clay and soapstone moulds", url: "https://exarc.net/ark:/88735/10076", kind: experiment}
+made_of:
+  - id: bronze.m1
+    text: "Copper and tin in a ratio of 9 to 1 (10 percent tin). Copper goes in first. Tin was added about five minutes before pouring."
+    found: "In the British Isles, prehistoric people used copper ores such as malachite and chalcopyrite, and a tin ore called cassiterite. One lab test used cassiterite from Cornwall, England."
+    instead: "Metal tin (one test used tin from old gas piping). Other tests used 5 percent and 15 to 17 percent tin."
+    src: wilhelminaoord
+    quote: "Tin – with a ratio of 1 to 9 – was not added until about five minutes before the cast."
+    more:
+      - {src: krismer, quote: "The most important ore minerals of the British Isles used in Prehistory were Cu-carbonates such as malachite"}
+      - {src: haubner, quote: "cassiterite from Cornwall contained about 81 wt. % SnO2"}
+      - {src: wilhelminaoord, quote: "The 10% tin bronze was cast at about 1100°C"}
+      - {src: bareham, quote: "the tin from old gas piping"}
+      - {src: krismer, quote: "Sn-oxides such as cassiterite (SnO2 )"}
+      - {src: soriano, quote: "pure copper and bronze (5 and 15-17% tin)"}
+  - id: bronze.m2
+    text: "Cassiterite (tin ore) can also be put straight onto molten copper under charcoal. In one lab test at 1090 degrees C, 5 g of Cornwall cassiterite on 50 g of molten copper gave about 6 percent tin in the metal."
+    found: "Cassiterite from Cornwall."
+    instead: "Metal tin. Tin ore from another place, Schlaggenwald, gave no tin when it was added after the copper had melted. Mixed in before melting, it gave about 5 percent tin."
+    src: haubner
+    quote: "An average Sn content of about 6 wt. % was measured in the alloy by SEM-EDX."
+    more:
+      - {src: haubner, quote: "50 g of metallic Cu were placed in the crucible and after melting at 1090 °C 5 g of cassiterite ore (Cornwall) and some charcoal were added"}
+heat:
+  - id: bronze.h1
+    text: "To melt and pour pure copper, the testers needed 1050 degrees C or more, and even then it did not pour well. With tin added, the metal melted at a considerably lower heat."
+    low_c: 1050
+    high_c: 1050
+    fire: "open furnace with electric ventilation and charcoal, small graphite crucible with a lid"
+    measured: false
+    estimate_by: "Soriano and Gutierrez, who say 'quite an elevated temperature (1050 C or more)'"
+    src: soriano
+    quote: "it was necessary to reach quite an elevated temperature (1050 ºC or more) and the resulting smelted metal had a low viscosity index."
+    more:
+      - {src: soriano, quote: "Melting point was considerably lower when tin was added to copper."}
+      - {src: soriano, quote: "The metallic tools were melted in a open furnace provided with electrical ventilation and charcoal using a small graphite crucible covered with a lid."}
+  - id: bronze.h2
+    text: "Copper melted at 1090 degrees C under charcoal, then cassiterite and more charcoal went in. Heating went on about 15 minutes. This was a modern box-type furnace in a lab, not a charcoal fire."
+    low_c: 1090
+    high_c: 1090
+    fire: "box-type furnace in a lab, crucible covered with charcoal"
+    measured: true
+    estimate_by: null
+    src: haubner
+    quote: "Metallic copper, covered with charcoal was molten at 1090 °C."
+    more:
+      - {src: haubner, quote: "heating was continued for about 15 minutes before the furnace was switched off"}
+      - {src: haubner, quote: "heated to 1090 °C in a box-type furnace"}
+  - id: bronze.h3
+    text: "A shaft furnace with a bag bellows easily went above 1200 degrees C. That can be too hot: on the same course some tin was lost, and the team thinks the heat turned it into vapor."
+    low_c: 1200
+    high_c: 1200
+    fire: "shaft furnace, 80 cm high and 20 cm wide, with bag bellows"
+    measured: true
+    estimate_by: null
+    src: krismer
+    quote: "Temperatures above 1200°C were easily reached with a bag bellow."
+  - id: bronze.h4
+    text: "In an electric furnace, bronze with 10 percent tin was held molten at 1200 degrees C for three hours and lost tin. An earlier test at 1175 degrees C lost tin too. In a charcoal furnace with bellows no tin loss was found, but how hot that furnace was is not known."
+    low_c: 1200
+    high_c: 1200
+    fire: "electric furnace"
+    measured: true
+    estimate_by: null
+    src: recycling
+    quote: "A final melt was done in which the metal was melted at 1200°C for three hours."
+    more:
+      - {src: recycling, quote: "samples of bronze were melted in an electric furnace at 1175°C for increasingly extended periods of time."}
+  - id: bronze.h5
+    text: "A bronze with 10 percent tin is fully liquid at about 1000 degrees C and fully solid below about 830 degrees C. Pure copper melts at 1083 degrees C, so tin lowers the heat needed by about 80 degrees."
+    low_c: 1000
+    high_c: 1000
+    fire: "any furnace (reference values, not a test)"
+    measured: false
+    estimate_by: "Getty Conservation Institute, from the copper-tin phase diagram; a modern data sheet gives 999 liquidus and 854 solidus"
+    src: getty
+    quote: "an alloy with 10% tin melts fully at ~1000°C, once the liquidus line is passed"
+    numbers_ok: "80 degrees is 1083 minus 1000, worked out here"
+    more:
+      - {src: getty, quote: "It solidifies fully at ~830°C, once the solidus line is crossed."}
+      - {src: penn, quote: "copper can be smelted at temperatures below its melting point of 1083°C"}
+      - {src: concast, quote: "Melting point - liquidus 1830 °F 999 °C"}
+time:
+  - id: bronze.t1
+    text: "Adding the tin ore and heating on took about 15 minutes in the lab melt."
+    low: 15
+    high: 15
+    unit: minutes
+    measured: true
+    estimate_by: null
+    src: haubner
+    quote: "heating was continued for about 15 minutes before the furnace was switched off and the crucible was cooled slowly."
+  - id: bronze.t2
+    text: "Bronze was held molten for half an hour, one hour and an hour and a half in an open charcoal hearth, to copy the melting times of several castings."
+    low: 0.5
+    high: 1.5
+    unit: hours
+    measured: true
+    estimate_by: null
+    src: recycling
+    quote: "the first for one-half hour, the second for one hour, and the third piece for one and a half hours."
+  - id: bronze.t3
+    text: "Tin goes in about five minutes before pouring."
+    low: 5
+    high: 5
+    unit: minutes before the pour
+    measured: true
+    estimate_by: null
+    src: wilhelminaoord
+    quote: "Tin – with a ratio of 1 to 9 – was not added until about five minutes before the cast."
+strength:
+  - id: bronze.s1
+    text: "Modern cast bronze with about 10 percent tin has a typical hardness of 75 on the Brinell scale, which measures how deep a pressed ball dents the metal. The figure is from a data sheet, not from a copy of an ancient tool."
+    low: 75
+    high: 75
+    unit: Brinell hardness (500 kg load)
+    measured: false
+    estimate_by: "Concast data sheet, with figures from the Copper Development Association"
+    src: concast
+    quote: "44 303 25 172 10 75"
+    more:
+      - {src: concast, quote: "Brinell hardness (500 kg load)"}
+failures:
+  - id: bronze.f1
+    name: Tin lost in the smelter
+    see: "A shaft furnace given about 1000 g of tin ore made only 150 g of tin."
+    why: "The team thinks the furnace was too hot, so that the liquid tin turned into vapor."
+    cure: not known
+    who: "Krismer and Tropper, Butser Ancient Farm course, England, reported 2010"
+    src: krismer
+    quote: "The output of the experiment was only 150 g of metallic Sn since high furnace temperatures of >>500°C let to the vaporization of liquid Sn during smelting."
+    more:
+      - {src: krismer, quote: "a shaft furnace was used to smelt ca. 1000 g cassiterite."}
+  - id: bronze.f2
+    name: A bowl furnace that made no metal
+    see: "A bowl furnace fed with copper ore and tin ore gave neither copper nor tin."
+    why: "The furnace burned a lot of charcoal but stayed at low heat, and there was a lot of oxygen in its gas."
+    cure: "not known. A tall, narrow shaft furnace with a bag bellows, used in another test, made 425 g of copper from 1000 g of malachite and used little charcoal."
+    who: "Krismer and Tropper, England, reported 2010"
+    src: krismer
+    quote: "This furnace-type was characterized by high charcoal consumptions, low temperatures and high oxygen fugacities. This experimental setup produced neither metallic Cu nor metallic Sn."
+    more:
+      - {src: krismer, quote: "ca. 1000 g of malachite were smelted."}
+      - {src: krismer, quote: "The output of 425 g of metallic Cu was relative high."}
+      - {src: krismer, quote: "the shaft was relatively high (80 cm in experiment 1, slightly less high in experiment 2) and had a small diameter of 20 cm."}
+  - id: bronze.f3
+    name: Tin ore that gave no tin
+    see: "Tin ore from one place, Schlaggenwald, gave no tin when it was added to molten copper. Ore from Cornwall, England, gave about 6 percent."
+    why: "The Schlaggenwald ore was about a quarter tungsten oxide. Tungsten, another metal, is known to lower the yield of tin, and the testers name it as one possible reason. They say it should not have mattered in the Bronze Age, because only the Cornwall deposits were then known in Europe."
+    cure: "Use ore from Cornwall, or mix the Schlaggenwald ore in with the copper before melting. That gave about 5 percent tin."
+    who: "Haubner and Strobl, Vienna, 2023, lab furnace"
+    src: haubner
+    quote: "However, no bronze was obtained in this experiment because no Sn could be detected in the copper by means of SEM-EDX."
+    more:
+      - {src: haubner, quote: "cassiterite from Schlaggenwald contained about 25 wt. % WO3"}
+      - {src: haubner, quote: "An average Sn content of about 6 wt. % was measured in the alloy by SEM-EDX."}
+      - {src: haubner, quote: "One reason for this could be the presence of tungsten."}
+      - {src: haubner, quote: "the presence of tungsten reduces the yield of Sn"}
+      - {src: haubner, quote: "SEM-EDX measurements showed approximately 5 wt. % Sn in the bronze"}
+  - id: bronze.f4
+    name: Tin lost to oxidation in re-melting
+    see: "Bronze with 10 percent tin, melted again in an electric furnace, measured about 4 percent tin after the first melt, with a crust (dross) on top. The measuring tool cannot tell metal from oxide (metal joined with oxygen), so the testers put the true share of metal lower. An earlier electric test went from 10 to 1 percent."
+    why: "The testers link the loss to the air in the electric furnace, which let the tin join with oxygen. Crystals of tin oxide and a crust formed."
+    cure: "Use a charcoal furnace with bellows. No tin loss was found there over eight re-melts. The testers say there was so little free oxygen around the metal that the tin could not oxidize."
+    who: "Sheffield and Cambridge experiments, reported in EXARC Journal; Mary Wilde, 2007"
+    src: recycling
+    quote: "At the end of the first melt, the amount of tin had lowered to an average of 4%."
+    more:
+      - {src: recycling, quote: "when a 10% tin bronze was repeatedly re-melted in an electric muffle furnace, the tin content dropped from 10% to 1%"}
+      - {src: recycling, quote: "over the course of eight melt cycles there was no detectable loss of tin"}
+      - {src: recycling, quote: "Most modern furnaces are highly oxidizing"}
+      - {src: recycling, quote: "because pXRF technology does not distinguish between different forms of metal"}
+      - {src: recycling, quote: "the conditions in the furnace still created an atmosphere so reduced that the tin could not oxidize"}
+  - id: bronze.f5
+    name: Bronze axes that cracked
+    see: "Copies of old axes with 15 to 17 percent tin got notches and cracks while being made. Bronze tools were harder and brittle during forging, and sometimes broke."
+    why: not known
+    cure: "Use less tin. Tools with about 5 percent tin had no such marks. Copper tools could be hammered cold easily but had the worst finish."
+    who: "Soriano and Gutierrez, Spain, 2009, replica axes"
+    src: soriano
+    quote: "bronze tools appeared to be harder and brittle during forging and they some times broke"
+    more:
+      - {src: soriano, quote: "when tin proportion increases (15-17%) there appear notches and cracks during the technological process."}
+      - {src: soriano, quote: "Axes made with a low tin content (5%) did not show any technological trace"}
+      - {src: soriano, quote: "Copper tools could be easily cold forged."}
+  - id: bronze.f6
+    name: Copper that would not pour well
+    see: "Pure copper axes had rounded borders with some irregularities."
+    why: "Copper needed 1050 degrees C or more, and even then the molten metal did not pour well."
+    cure: "Add tin. The metal was very fluid and the edges were sharp."
+    who: "Soriano and Gutierrez, Spain, 2009"
+    src: soriano
+    quote: "For this reason copper axes shows rounded borders with some irregularities."
+    more:
+      - {src: soriano, quote: "The smelted metal was very fluid and the cast pieces had well defined borders and cutting edges"}
+      - {src: soriano, quote: "the resulting smelted metal had a low viscosity index"}
+      - {src: soriano, quote: "quite an elevated temperature (1050 ºC or more)"}
+noticed:
+  text: not known
+  guess: true
+  who: null
+  src: null
+disagree:
+  - {text: "How much tin is lost: electric lab furnaces lost most of the tin when bronze was melted again (10 to 1 percent in an earlier test, to about 4 percent in another). Charcoal furnaces, with the crucible in the charcoal, lost none over eight re-melts. The heat and the air were not the same.", values: [bronze.f4, bronze.h4]}
+not_known:
+  - "How people first came to mix tin with copper. Searches found the main routes (co-smelting, cementation, co-melting) but no account of a first moment."
+  - "Hardness of hand-hammered ancient bronze against pure copper: the axe test table was garbled, and the Brinell 75 value is a modern casting spec. No pure-copper value was found."
+  - "How tin gravel was collected by streaming in a real test. No source was found."
+  - "The temperature range for tin smelting that avoids boiling tin away."
+warning: "Melting metals and burning charcoal makes smoke and fumes, so work in the open air."
+game:
+  - {key: copper_pour_temp_c, value: 1050, unit: "C or more", from: bronze.h1, rule: "In the axe test, pure copper needed 1050 C or more and the metal had a low viscosity index. Adding tin lowered the melting point.", made_up: false}
+  - {key: tin_share_percent, value: 10, unit: "percent tin", from: bronze.m1, rule: "Mix nine parts copper to one part tin. At 15 to 17 percent tools cracked when forged.", made_up: false}
+  - {key: tin_crack_percent, value: 15, unit: "percent tin (tools crack from about 15 to 17)", from: bronze.f5, rule: "Keep tin near 10 percent. At 15 percent or more, tools got notches and cracks while being made.", made_up: false}

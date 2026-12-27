@@ -1,0 +1,266 @@
+id: faience
+name: Faience
+one_line: Ground quartz mixed with a little salt, lime and copper is fired until a blue-green glassy skin grows on it, the first made glaze and the step toward glass.
+sources:
+  yamahana2022:
+    name: Yamahana, 2022
+    title: Historical consideration of Ancient Egyptian faience through a craftsman's point of view, Journal of the Ceramic Society of Japan 130(8)
+    url: https://www.jstage.jst.go.jp/article/jcersj2/130/8/130_22062/_pdf
+    kind: experiment
+  met-faience:
+    name: Riccardelli, Metropolitan Museum of Art, 2017
+    title: 'Egyptian Faience: Technology and Production'
+    url: https://www.metmuseum.org/essays/egyptian-faience-technology-and-production
+    kind: museum
+  wiki-faience:
+    name: Wikipedia
+    title: Egyptian faience
+    url: https://en.wikipedia.org/wiki/Egyptian_faience
+    kind: encyclopedia
+made_of:
+- id: faience.m1
+  text: "Fine quartz powder makes up most of the mix. One potter's mix by weight was 87 percent silica (quartz), 6 percent lime, 5 percent soda and 2 percent copper oxide. She used modern powders to keep out unwanted dirt. The ancient makers' mix is not known."
+  found: "White quartz pebbles from the desert seem the most likely source of silica in Egypt. Quartz sand of the purity needed is extremely rare."
+  instead: Not known
+  src: yamahana2022
+  quote: The weight ratio of ingredients is 87 % silica, 6 % calcium carbonate, 5 % sodium carbonate, and 2 % copper oxide.
+  more:
+  - src: met-faience
+    quote: White quartz pebbles seem the most likely source of silica for faience, as they are plentiful in the desert and easy to acquire.
+  - src: met-faience
+    quote: Quartz sand of the purity contained in faience cores is extremely rare.
+- id: faience.m2
+  text: "Salt for the glaze. It was either natron or plant ash, and Egyptian soil also holds niter, another salt. Natron is collected from the salty crusts of dry lake beds at Wadi Natrun in the Nile Delta."
+  found: Egyptian soil is rich in salty minerals including niter and natron
+  instead: "Plant ash. In a workshop in Qom, Iran, the glazing powder contained plant ash."
+  src: met-faience
+  quote: Natron is collected from the saline encrustations of dry lakebeds of Wadi Natrun in the west of the Nile Delta.
+  more:
+  - src: met-faience
+    quote: Egyptian soil is rich in saline substances such as niter, natron, alum, rock salt, and sea salts
+  - src: met-faience
+    quote: the source of which was either natron or plant ash
+  - src: yamahana2022
+    quote: three parts of plant ash
+- id: faience.m3
+  text: "Copper for the blue-green color: metal shavings or crushed copper-rich stones such as malachite. In one potter's trials, a sheet of copper metal placed between the piece and the lid also gave the blue-green color."
+  found: Metal shavings or malachite
+  instead: "A sheet of copper metal in the closed container worked in one potter's trials."
+  src: met-faience
+  quote: copper originating from metal shavings or crushed copper-rich stones such as malachite
+  more:
+  - src: yamahana2022
+    quote: A metallic copper sheet was inserted between the body and the container’s lid
+- id: faience.m4
+  text: "Gum arabic, a tree resin. It made the paste easier to shape in one potter's trials with pieces fired inside glazing powder. When the glaze was to grow out of the paste itself, gluey additives did little to help shaping and gave a poor glaze."
+  found: "Gum arabic comes from the acacia of North Africa and was widely used in ancient Egypt."
+  instead: Not known
+  src: yamahana2022
+  quote: Adding a certain amount of Gum Arabic to the faience paste increases plasticity.
+  more:
+  - src: yamahana2022
+    quote: it did little to improve plasticity
+  - src: yamahana2022
+    quote: Gum Arabic is a resin from acacia senegal, which is indigenous to North Africa
+heat:
+- id: faience.h1
+  text: "One potter set the top temperature of her modern kiln at 850 C for 180 minutes. She chose that because, she writes, a bonfire could reach as high as 850 to 900 C."
+  low_c: 850
+  high_c: 850
+  fire: modern kiln (she writes a bonfire could reach 850 to 900 C)
+  measured: false
+  estimate_by: Yamahana (the kiln setting she chose)
+  src: yamahana2022
+  quote: Considering that a bonfire could reach as high as 850­900 °C, the maximum kiln temperature was set at 850 °C for 180 min.
+  more:
+  - src: yamahana2022
+    quote: The highest temperature that a bonfire could achieve was around 900 °C
+- id: faience.h2
+  text: "In the method from Qom, Iran, pieces are fired inside glazing powder, in a container with a lid: about 1000 C for 12 hours, says a field study."
+  low_c: 1000
+  high_c: 1000
+  fire: kiln, lidded container of glazing powder
+  measured: false
+  estimate_by: Wulff and others, Iranian Qom ware, as cited by Yamahana 2022
+  src: yamahana2022
+  quote: The maximum firing temperature was approximately 1000 °C, with a firing duration of 12 h.
+- id: faience.h4
+  text: "The potter's own trial of firing inside powder, in a container with a lid: top temperature 980 C for 10 minutes. The faience came out wrapped in a shell of quartz powder that had baked together."
+  low_c: 980
+  high_c: 980
+  fire: kiln, lidded container of glazing powder
+  measured: true
+  estimate_by: null
+  src: yamahana2022
+  quote: The maximum temperature was 980 °C for 10 min.
+  more:
+  - src: yamahana2022
+    quote: After cooling down, the faience body is enveloped in a sintered quartz capsule
+- id: faience.h3
+  text: "Glaze mixed with water and put on a piece that was fired first: 850 C for 90 minutes gave glassy blue-green surfaces on all three pastes tested."
+  low_c: 850
+  high_c: 850
+  fire: kiln
+  measured: true
+  estimate_by: null
+  src: yamahana2022
+  quote: The adequate firing temperature was 850 °C for 90 min. As a result, all examples came out with glassy blue-green surfaces
+time:
+- id: faience.t1
+  text: "The glaze can grow out of the paste itself. For that the shaped paste must dry until the salts that make the glaze come to the surface (efflorescence). How many days that takes is not known."
+  low: null
+  high: null
+  no_number: true
+  unit: days
+  measured: false
+  estimate_by: Yamahana (a description of the step)
+  src: yamahana2022
+  quote: leave it dry until the efflorescence appears
+- id: faience.t2
+  text: "Pieces whose glaze grows out of the paste: the kiln was held at 850 C for 180 minutes."
+  low: 180
+  high: 180
+  unit: minutes
+  measured: false
+  estimate_by: Yamahana (the kiln setting she chose)
+  src: yamahana2022
+  quote: the maximum kiln temperature was set at 850 °C for 180 min
+- id: faience.t3
+  text: "Glaze put on a fired piece: 850 C for 90 minutes was enough on all three pastes tested."
+  low: 90
+  high: 90
+  unit: minutes
+  measured: true
+  estimate_by: null
+  src: yamahana2022
+  quote: The adequate firing temperature was 850 °C for 90 min.
+- id: faience.t4
+  text: "Firing inside glazing powder in the workshop in Qom, Iran: 12 hours."
+  low: 12
+  high: 12
+  unit: hours
+  measured: false
+  estimate_by: Wulff and others, as cited by Yamahana 2022
+  src: yamahana2022
+  quote: with a firing duration of 12 h.
+failures:
+- id: faience.f1
+  name: The paste that slumps
+  see: The paste sags under gravity when shaped, making it impossible to build a wall of even thickness. This shows most when making a three-dimensional shape such
+    as a vase.
+  why: "Quartz powder does not hold a shape the way clay does. The paste looks solid and gets runny as it is worked."
+  cure: "Use finer quartz powder (300 mesh instead of 100 mesh; mesh counts the holes in a sieve). Swapping 1 to 2 percent of the lime for plaster hardened the paste faster and prevented sagging, but less salt came to the surface to make the glaze. The potter says a mold is needed to control the shape."
+  who: Yamahana, 2022, a potter's replication; Riccardelli, 2017
+  src: yamahana2022
+  quote: The paste sags according to gravity, making it impossible to build a wall of even thickness.
+  more:
+  - src: met-faience
+    quote: Faience is thixotropic, which means that the paste appears to be a solid, but becomes more fluid and slumps as it is modeled.
+  - src: yamahana2022
+    quote: 'Replacing #100 mesh silica powder with [...] #300 mesh [...] reduces slumping of the faience body to a certain degree.'
+  - src: yamahana2022
+    quote: of mold is inevitably necessary to regulate the faience shape.
+  - src: yamahana2022
+    quote: By substituting 1­2 % of in place of calcium carbonate, the faience paste hardened faster and prevented sagging.
+- id: faience.f2
+  name: The glaze that does not grow
+  see: "The fired surface is less glassy where too little salt came to the surface as the paste dried. Where the paste touched a mold, little or none came."
+  why: "The salts come out only where the paste is open to the air as it dries. The potter says that plaster blocks the salty water from flowing to the surface, and gluey additives get in the way of the water rising through the paste."
+  cure: "Put on glaze and fire a second time to get a glaze all over. A glaze that grows out of the paste is best for hand-formed or flat pieces, not for solid shapes made in a mold."
+  who: Yamahana, 2022
+  src: yamahana2022
+  quote: Adding calcium hydroxide blocks alkali-containing water from flowing to the surface and results in incomplete eﬄorescence.
+  more:
+  - src: yamahana2022
+    quote: The eﬄorescence method is best used for hand-formed or two-dimensional products
+  - src: yamahana2022
+    quote: The paste within a mold eﬄorescences only where the paste is exposed to the air
+  - src: yamahana2022
+    quote: The paste mixed with gluey ingredients showed poor eﬄorescence because the alkali-containing water moving upward toward the surface through capillary tracts
+      was obstructed by the gluey substance.
+  - src: yamahana2022
+    quote: if one needs to have the faience product with throughout glaze coating, it is essential to apply glaze and fire for the second time.
+- id: faience.f3
+  name: The bubbly, uneven glaze
+  see: "The glaze that grew out of the paste has bubbles and craters, and is thicker at the bottom."
+  why: "Soda in the paste makes bubbles rise to the surface."
+  cure: "Fire the piece inside glazing powder. That gave a smooth, even glaze with almost no bubbles, but it needs more powder, so it costs more."
+  who: Yamahana, 2022
+  src: yamahana2022
+  quote: The surface glaze with the eﬄorescence method tends to be bubbly and uneven
+  more:
+  - src: yamahana2022
+    quote: It is because sodium carbonate, one of the ingredients of the body, makes bubbles rise from the body to the surface.
+  - src: yamahana2022
+    quote: The glaze with even thickness surrounds the body.
+  - src: yamahana2022
+    quote: it must be considered an expensive method in terms of cost-effectiveness.
+- id: faience.f4
+  name: The paler blue from an open container
+  see: Without a lid, blue-green color spread over the inside of the kiln and the piece came out paler.
+  why: "The color comes from copper that turns to vapor in the heat. Without the lid it spread through the kiln."
+  cure: "Fire such pieces inside a container with a lid."
+  who: Yamahana, 2022
+  src: yamahana2022
+  quote: in the case of the unlidded experiment, the blue-green color spread over the inner chamber of the kiln, making the product look paler.
+  more:
+  - src: yamahana2022
+    quote: The coloring mechanism is due to copper vaporization
+- id: faience.f5
+  name: "The body of pure quartz under the glaze"
+  see: "On a body of pure silica (quartz), the glaze came out blue-green but unevenly colored. After the first firing that body held its shape but was easily damaged by touch."
+  why: not known
+  cure: "Not known. A body of silica with 5 percent soda gave a glaze with more bubbles. A body with feldspar, soda, lime and bentonite (a clay) also took the glaze well."
+  who: Yamahana, 2022
+  src: yamahana2022
+  quote: 2) retained its shape but was vulnerable to touch.
+  more:
+  - src: yamahana2022
+    quote: a body with 95 % silica powder and 5 % sodium carbonate
+  - src: yamahana2022
+    quote: Applying glaze slurry over white faience (exp. No. 3) was also successful
+  - src: yamahana2022
+    quote: the body with sodium carbonate [Fig. 3(a)] was bubblier than the one without sodium carbonate [Fig. 3(b)]. The glaze coloring was uneven in the latter
+      example.
+noticed:
+  text: "Some scholars have proposed that it began with waste. Drilling or sawing hard stone with copper tools and sand left a powder of quartz, lime and bits of copper, the raw materials of faience. This is a proposal, not shown."
+  guess: true
+  who: Some scholars named only generally by the Metropolitan Museum essay (Riccardelli, 2017)
+  src: met-faience
+  quote: Some scholars have proposed that the raw materials for faience were obtained as a by-product of hard stone drilling.
+  more:
+  - src: met-faience
+    quote: potentially providing a ready source for the materials to make faience
+disagree:
+- text: "How hot to fire: one potter used 850 C when the glaze grew out of the paste or was put on, and 980 C when the piece lay inside glazing powder. The workshop in Qom, Iran, fired inside powder at about 1000 C."
+  values:
+  - faience.h1
+  - faience.h2
+  - faience.h4
+not_known:
+- How many days an efflorescence piece must dry before firing.
+- A tested temperature at which a faience paste slumps or melts in the kiln. A laboratory replication study of faience (Journal of Cultural Heritage, 2008) could
+  not be opened.
+- Why a pure silica body glazes unevenly.
+- 'Archaeological kiln details: the Met says there is little evidence for how faience was stacked in the kiln.'
+- 'Sources that refused: ScienceDirect, Academia, ResearchGate, Springer, MDPI, Cambridge Core and the Portuguese repository pages.'
+warning: null
+game:
+- key: efflorescence_fire_c
+  value: 850
+  unit: C
+  from: faience.h1
+  rule: Yamahana held efflorescence ware at 850 C for 180 minutes.
+  made_up: false
+- key: cementation_fire_c
+  value: 980
+  unit: C
+  from: faience.h4
+  rule: Yamahana's cementation trial reached 980 C for 10 minutes in a lidded container; the Qom workshop she cites fired to about 1000 C for 12 hours.
+  made_up: false
+- key: sodium_share_percent
+  value: 5
+  unit: percent soda by weight
+  from: faience.m1
+  rule: Soda was 5 percent of the dry weight in Yamahana's modern efflorescence mix.
+  made_up: false

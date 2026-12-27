@@ -2,8 +2,13 @@
 
 @soft-weather-by-hand | Weather worked out by hand | 1922 | Published 1922 | France | soft | The air is cut into a grid of boxes, and the weather a few hours ahead is worked out box by box with sums.
 =| aip-climate-models | His idea was to divide up a territory into a grid of cells, each with its own set of numbers describing its air pressure
+x| Working the weather out by hand means making a forecast with sums, done with pencil and paper. | w:Lewis Fry Richardson | propose a scheme for weather forecasting by solution of differential equations | aip-climate-models | The effort cost him six weeks of pencil-work
+x| The map is cut into boxes, and each box has its own numbers, such as how warm the air is, how hard it presses and how fast it moves. | aip-climate-models | to divide up a territory into a grid of cells, each with its own set of numbers describing its air pressure, temperature, wind velocity
+x| From the numbers of two boxes side by side, one can work out how the wind will blow between them. | aip-climate-models | He could calculate wind speed and direction, for example, from the difference in pressure between two adjacent cells
+x| Until then a forecaster went by experience, local knowledge and guesses. | lynch-origins | crude techniques of extrapolation, knowledge of local climatology and guesswork based on intuition
 d| aip-climate-models | In 1922, the British mathematician and physicist Lewis Fry Richardson published a more complete numerical system for weather prediction.
 d| richardson-1922 | worked out in France in the intervals of transporting wounded in 1916 - 1918
+t| thought
 s| Lewis Fry Richardson carried wounded men in the First World War, and worked the sums out between journeys. | richardson-1922 | worked out in France in the intervals of transporting wounded in 1916 - 1918 | aip-climate-models | done in 1917 as a relief from his duties as an ambulance-driver amid the horrors of the Western Front
 s| He wrote that his office was a heap of hay. | richardson-1922 | My office was a heap of hay in a cold rest billet.
 s| In a battle the working copy was sent to the rear and lost, and it turned up months later under a heap of coal. | richardson-1922 | the working copy was sent to the rear, where it became lost, to be re-discovered some months later under a heap of coal
@@ -14,10 +19,16 @@ s| A later study blamed his starting measurements, which were out of balance. To
 <| balloon | The sums began from real measurements of the air at many heights, and balloons had taken those at one moment. | aip-climate-models | scientists had coordinated balloon-launchings to measure the atmosphere simultaneously at various levels
 <| telegraph | Weather offices already ran on reports sent in by wire, and the sums used them. | richardson-1922 | The observing stations telegraph the elements of present weather.
 
-@soft-computed-weather | A computer works out the weather | 1950 | 1950 | Maryland, US | soft | From real weather data of one chosen day, a computer works out the next day's weather, and the answer is checked against what the air really did.
+@soft-computed-weather | First weather forecast by computer | 1950 | 1950 | Maryland, US | soft | From real weather data of one chosen day, a computer works out the next day's weather, and the answer is checked against what the air really did.
+a| A computer works out the weather
 =| aip-climate-models | Starting with real weather data for a particular day, the computer solved all the equations for how the air should respond
+x| A computer weather forecast takes the weather of now and works out with sums what the air will do next. | w:Numerical weather prediction | uses mathematical models of the atmosphere and oceans to predict the weather based on current weather conditions
+x| The map is cut into a grid of boxes, and the computer works out how the air in each box acts on the boxes beside it. | aip-climate-models | how the air should respond to the differences in conditions between each pair of adjacent cells | aip-climate-models | divided the atmosphere into a grid of cells
+x| The answer is the weather three hours later, and the computer starts from that and does it all again. | aip-climate-models | it stepped forward in time (using a step of three hours) and computed all the cells again
+x| Before such sums, a forecaster went by experience, memory and rules of thumb. | lynch-origins | used his experience, memory and a variety of empirical rules to produce a forecast map
 d| aip-climate-models | They ran it on the ENIAC in 1950.
 d| yang-weather | obtain time on the ENIAC machine, now located in Maryland
+t| made
 s| Working 33 days and nights on ENIAC, the team made the first weather forecast by computer. | yang-weather | Working 33 days and nights, the team demonstrated the first Numerical Weather Prediction using the ENIAC
 s| A forecast for the next 24 hours took about 24 hours to make. | aip-climate-models | the calculation time for a 24-hour forecast was about 24 hours, that is, we were just able to keep pace with the weather
 s| The results were rough, but good enough to go on. | aip-climate-models | The resulting forecasts were far from perfect, but they turned up enough features of what the weather had actually done
@@ -27,10 +38,16 @@ W| 28 | The method was in print in 1922. Its author reckoned that 64,000 people 
 <| computer | An electronic computer did the very many sums, and work on it began soon after the first one ran. | aip-climate-models | soon after his pioneering computer ENIAC became operational, he began to advocate using computers for numerical weather prediction
 <| soft-weather-by-hand | It cuts the air into boxes and does the sums box by box, as was done by hand before. | aip-climate-models | Their model, like Richardson's, divided the atmosphere into a grid of cells
 
-@soft-random-walk-sampling | Sampling by a clever walk | 1953 | 1953 | Los Alamos, US | soft | A program tries many random arrangements of molecules, but spends its time on the likely ones.
+@soft-random-walk-sampling | Metropolis algorithm (sums done by chance) | 1953 | 1953 | Los Alamos, US | soft | A program tries many random arrangements of molecules, but spends its time on the likely ones.
+a| Sampling by a clever walk
 =| aps-rosenbluth | Instead of generating completely random configurations, their algorithm forced the computer to sample configurations weighted by their probability.
+x| The Metropolis algorithm is a method by which a computer finds an answer from a great many random tries. | w:Monte Carlo method | based on repeated random sampling for obtaining numerical results | metropolis-1953 | the method we employ is actually a modified Monte Carlo scheme
+x| It was made for a crowd of molecules: the computer shifts one of them a little and works out the energy. | metropolis-1953 | substances consisting of interacting individual molecules | metropolis-1953 | Then we move each of the particles in succession | metropolis-1953 | if the move would bring the system to a state of lower energy
+x| If the energy goes down, the shift stands; if it goes up, a random number decides. | metropolis-1953 | to a state of lower energy, we allow the move and put the particle in its new position | metropolis-1953 | we allow the move with probability | metropolis-1953 | we take a random number
+x| Purely random arrangements were of little use, because most of them hardly counted. | metropolis-1953 | is not practical for close-packed configurations, since with high probability we choose a | metropolis-1953 | hence a configuration of very low weight
 d| metropolis-1953 | VOLUME 21, NUMBER 6 JUNE, 1953 Equation of State Calculations by Fast Computing Machines
 d| metropolis-1953 | have been obtained on the Los Alamos MANIAC
+t| thought
 s| The question was how a solid melts. | aps-rosenbluth | Arianna and Marshall proposed using the MANIAC to study how solids melt.
 s| Arianna and Marshall Rosenbluth ran the machine in the middle of the night. | aps-rosenbluth | The two ran the MANIAC during the midnight shift.
 s| She wrote all of the program. | aps-rosenbluth | Arianna did all the programming, as she and Marshall both recounted later.
@@ -43,6 +60,7 @@ s| She wrote all of the program. | aps-rosenbluth | Arianna did all the programm
 d| fermi-1953 | calculations of the so-called Fermi-Pasta-Ulam-Tsingou experiment are started
 d| w:Fermi–Pasta–Ulam–Tsingou problem | In the summer of 1953 Enrico Fermi, John Pasta, Stanislaw Ulam, and Mary Tsingou conducted computer simulations of a vibrating string
 d| fermi-1955 | LOS ALAMOS SCIENTIFIC LABORATORY
+t| thought
 s| The authors expected the energy to spread out evenly among all the ways the row can shake, and it did not. | fermi-1955 | the rate of approach to the equipartition of energy among the various degrees | fermi-1955 | Instead of a gradual, continuous flow of energy from the first mode to the higher modes, all of the problems show an entirely different behavior.
 s| The authors wrote that it surprised them. | fermi-1955 | which were, from the beginning, surprising to us
 s| Mary Tsingou wrote and ran the program, and for fifty years few people knew it. | fermi-1955 | Miss Mary Tsingou for efficient coding of the problems | dauxois-tsingou | After 50 years of omission, it is time for a proper recognition of her decisive contribution
@@ -50,10 +68,16 @@ s| Mary Tsingou wrote and ran the program, and for fifty years few people knew i
 <| computer | The authors knew no exact formula that would answer it, so a computer worked it out step by step. | fermi-1955 | The problems in question do not seem to admit of analytic solutions in closed form
 <| wave-sums | The shaking was read as a sum of simple waves. | fermi-1955 | The results are analyzed into Fourier components and plotted as a function of time.
 
-@soft-small-pieces | Wings and dams cut into small pieces | 1954 | Shown in January 1954 | Seattle, US, and London | soft | A shape too hard to work out whole is cut into small triangles, and the triangles are worked out together.
+@soft-small-pieces | Finite element method (testing by computer) | 1954 | Shown in January 1954 | Seattle, US, and London | soft | A shape too hard to work out whole is cut into small triangles, and the triangles are worked out together.
+a| Wings and dams cut into small pieces
 =| liu-elements | Turner, Clough, Martin, and Topp developed FEM interpolants for triangular elements
+x| The finite element method is a way to work out on a computer how a thing such as a car or a bridge will bend. | w:Finite element method | Visualization of how a car deforms in an asymmetrical crash using finite element analysis | liu-elements | automobiles, aircraft, marine structures, bridges
+x| The thing is cut, in thought, into small simple pieces that are joined at certain points. | w:Finite element method | subdivides a large system into smaller, simpler parts called finite elements | clough-wilson | a system of elements interconnected at joints or nodes
+x| Each piece gets an easy sum, and all the sums together tell about the whole. | w:Finite element method | The simple equations that model these finite elements are then assembled into a larger system of equations that models the entire problem
+x| Before 1952 such sums worked only for parts joined at two points. | clough-wilson | Prior to 1952 structural analysis was restricted to elements connected to only two points in space
 d| clough-wilson | Turner presented the Boeing pioneering work at the January 1954 meeting
 d| liu-elements | J. H. Argyris (1954) at the Imperial College London, and M. J. Turner (1950-1956) at Boeing Company
+t| thought
 s| It began with aircraft wings at Boeing. | clough-wilson | asked to calculate the bending and torsional flexibility influence coefficients on low aspect wings
 s| Ray Clough gave the method its name. | clough-wilson | Clough coined the terminology finite element method
 s| His group then used it on a dam. | clough-wilson | the report to the Corps of Engineers on the analysis of Norfork Dam
@@ -65,6 +89,7 @@ W| 13 | A mathematician showed the idea with triangles in 1941. A real wing need
 =| alder-1959 | this many-body problem is carried out by an electronic computer
 d| alder-1957 | Submitted: 12 August 1957
 d| pnas-alder | Teller recruited Alder to the just-founded Lawrence Radiation Laboratory (later, the Lawrence Livermore National Laboratory)
+t| thought
 s| The balls were made simple on purpose, and they still answered real questions. | pnas-alder | though at first seemingly oversimplified, repeatedly got to the heart of key physical questions
 s| Berni Alder and Thomas Wainwright saw the pressure jump suddenly between two states. | alder-1957 | calculation proceeds the pressure is seen to jump
 s| In one, each ball is hemmed in by its neighbors, and in the other the balls are free to change places. | alder-1957 | confined to the narrow region in space | alder-1957 | the particles have acquired enough freedom to exchange
@@ -75,17 +100,24 @@ s| In one, each ball is hemmed in by its neighbors, and in the other the balls a
 =| nasa-filter | presenting a sequential solution to the time-varying linear filtering problem | w:Kalman filter | produce estimates of unknown variables that tend to be more accurate than those based on a single measurement
 d| nasa-filter | In 1960, Dr. Kalman published his now-famous paper
 d| mactutor-kalman | Research Mathematician at the Research Institute for Advanced Studies in Baltimore, Maryland | nasa-filter | at the Research Institute for Advanced Study (RIAS)
+t| thought
 s| A NASA team was working out how to steer on the way to the Moon when Rudolf Kalman happened to visit. | nasa-filter | midcourse navigation and guidance for the circumlunar mission | nasa-filter | unaware of the work we were doing, called and arranged to visit Dr. Schmidt to discuss topics of mutual interest
 s| NASA's Moon studies were its first known use. | nasa-filter | The first publicly known application was made at NASA Ames Research Center in the early 1960s
 ?| Others had much of it already. Peter Swerling in the US described a filter like it in 1958, and Ruslan Stratonovich in the Soviet Union was printing some of the same equations at about the same time. | w:Kalman filter | first described and developed partially in technical papers by Swerling (1958), Kalman (1960) and Kalman and Bucy (1961) | w:Kalman filter | some of the special case linear filter's equations appeared in papers by Stratonovich that were published before the summer of 1961
 <| least-squares | It is the fitting of measurements by least squares, made so that it updates with each new measurement on a small computer. | nasa-filter | least-squares estimator in use by JPL and decided that it was not only too complex for state-of-the-art on-board computers
 <| computer | It had to run on a computer inside the spacecraft, with considerable memory and speed. | nasa-filter | on-board digital computer with considerable memory and relatively high computational speed
 
-@soft-chaos | Small change, other weather | 1961 | Winter of 1961 | Massachusetts, US | soft | A tiny change at the start gives completely different weather later, even when the rules are exact.
+@soft-chaos | Butterfly effect (chaos theory) | 1961 | Winter of 1961 | Massachusetts, US | soft | A tiny change at the start gives completely different weather later, even when the rules are exact.
+a| Small change, other weather
 =| aps-lorenz | Yet in Lorenz's particular system of equations, such small errors proved catastrophic. | aps-lorenz | Lorenz's computer used a purely deterministic system of equations
+x| The butterfly effect is a discovery, not a machine: in some things, such as the weather, a tiny change now can make a huge difference later. | w:Butterfly effect | a small change in one state of a deterministic nonlinear system can result in large differences in a later state
+x| The name comes from a picture in words: a butterfly that flaps its wings may change where a tornado goes weeks later. | w:Butterfly effect | being influenced by minor perturbations such as a distant butterfly flapping its wings several weeks earlier | w:Butterfly effect | the exact path taken
+x| Scientists are often taught the opposite: that a small change at the start makes only a small change later. | aps-lorenz | Scientists are often taught that small initial perturbations lead to small changes in behavior
+x| That is why nobody can say exactly what such things will do far ahead. | w:Chaos theory | rendering long-term prediction of their behavior impossible in general
 d| aps-lorenz | One day in the winter of 1961, Lorenz wanted to examine one particular sequence at greater length
 d| motter-chaos | Lorenz published his serendipitous discovery in a March 1963 paper titled "Deterministic nonperiodic flow"
 d| motter-chaos | In 1963 an MIT meteorologist revealed deterministic predictability to be an illusion
+t| found
 s| Edward Lorenz had just bought his first computer, a Royal McBee LGP-30, with a memory of 4096 words. | motter-chaos | a Royal McBee LGP-30 with an internal memory of 4096 32-bit words
 s| He typed in .506 from a printout, where the machine itself had held .506127. | aps-lorenz | Six decimal places were stored in the computer's memory: .506127. To save space on the printout, only three appeared: .506.
 s| He went for coffee, and came back to different weather. | motter-chaos | I went down the hall for a cup of coffee and returned after about an hour
@@ -98,6 +130,7 @@ s| At first he blamed the machine. | motter-chaos | I immediately suspected a we
 =| tomlinson-maps | these could be digitally overlaid and that I could measure the resulting areas | tomlinson-maps | the fundamental idea of using computers to ask questions of maps and to render useful information from them
 d| tomlinson-maps | delivered to the Agricultural Rehabilitation and Development Administration (ARDA) in August 1963
 d| tomlinson-maps | Spartan Air Services of Ottawa, Canada
+t| made
 s| Canada planned about 1,500 maps of what its land was good for, and had no quick way to study so many. | tomlinson-maps | The CLI planned to create about 1,500 maps of the commercially productive parts of Canada | tomlinson-maps | faced the problem of how to efficiently analyze a large number of maps
 s| The date here is that of the plan, which Roger Tomlinson wrote. | tomlinson-maps | The outcome of that study was the Feasibility Report of Computer Mapping System that I prepared
 s| Building it took more than 40 people the rest of the decade, and a scanner big enough for maps had to be built too. | tomlinson-maps | More than 40 people worked on the development teams throughout the rest of the decade. | tomlinson-maps | engineered the first cartographic-size digital scanner specifically for the project
@@ -116,6 +149,7 @@ s| The hospital let a computer maker have it for nothing, and it spread. | green
 =| aip-radiation | the new model predicted that if the amount of CO2 doubled, temperature would rise a plausible
 d| aip-radiation | Manabe and Wetherald (1967)
 d| aip-climate-models | In 1968, the group moved from the Washington, DC area to Princeton
+t| made
 s| To make it small enough to run, Syukuro Manabe shrank the whole sky to one column of air. | nobel-climate | he chose to reduce the model to one dimension - a vertical column, 40 kilometres up into the atmosphere
 s| Many experts took it as the first solid sign that such warming could happen. | aip-radiation | gave the first reasonably solid evidence that greenhouse warming really could happen
 s| Richard Wetherald worked it out with him. | aip-radiation | the Manabe-Wetherald onedimensional radiative-convective model
@@ -127,6 +161,7 @@ s| Richard Wetherald worked it out with him. | aip-radiation | the Manabe-Wether
 =| w:SPSS | A processing run read a command file of SPSS commands | spss-history | keep its software easy to use for those who were not computer savvy
 d| spss-history | by 1968 the Statistical Package for the Social Sciences (SPSS) was born
 d| spss-history | Nie and Hull left Stanford to pursue careers at the University of Chicago
+t| made
 s| Norman Nie was a student with survey answers from five countries, and the program he had was made for biologists. | spss-history | frustrated trying to use a computer to analyze data describing the political culture of five nations | spss-history | was created for biologists, not social scientists
 s| It took off when its manual reached college bookshops. | spss-history | Once the manual was available in college bookstores, demand for the program took off.
 <| computer | It ran on the big shared computers that universities had. | spss-history | enabled colleges and universities to use it on a variety of mainframe computer systems
@@ -136,6 +171,7 @@ s| It took off when its manual reached college bookshops. | spss-history | Once 
 =| eyles-moon | Our contract to design and program the Apollo Primary Guidance Navigation and Control System | nasa-apollo-software | The solution was to provide for restarts in case of software failures.
 d| w:Apollo 11 | Landing date July 20, 1969
 d| eyles-moon | fallen to the MIT Instrumentation Laboratory in Cambridge, Massachusetts
+t| made
 s| On the way down, alarms showed that the computer was overloaded. | eyles-moon | This was an alarm issued when the computer was overloaded - when it had more work to do than it had time for.
 s| A fault in the link to a radar meant for the trip back up was stealing some of its time. | eyles-moon | An uncorrected problem in the rendezvous radar interface stole approximately 13% of the computer's duty cycle | eyles-moon | needed the rendezvous radar (RR) to measure the range
 s| The restarts did their work, and the landing went on. | nasa-apollo-software | the restart software successfully handled the situation
@@ -144,10 +180,16 @@ s| Hal Laning had cut its work into jobs of any size, with no earlier example to
 <| core-memory | The program was wired into magnetic cores like a woven rope, so late mistakes mostly had to be lived with. | eyles-moon | which resembled a rope of woven copper wire | nasa-apollo-machine | could be fixed at the factory58, but most others had to be endured
 <| machines-moon-ship | It is the program of this small computer that flew to the Moon. | eyles-moon | Our contract to design and program the Apollo Primary Guidance Navigation and Control System
 
-@soft-life-game | Life from three rules | 1970 | October 1970 | Cambridge, England | soft | Squares on a grid live or die by the number of their neighbors, and lively patterns grow.
+@soft-life-game | Conway's Game of Life | 1970 | October 1970 | Cambridge, England | soft | Squares on a grid live or die by the number of their neighbors, and lively patterns grow.
+a| Life from three rules
 =| gardner-life | Every counter with two or three neighboring counters survives for the next generation.
+x| The Game of Life is a game without players: you set it up, and then it runs by itself. | w:Conway's Game of Life | It is a zero-player game, meaning that its evolution is determined by its initial state, requiring no further input
+x| On a board of squares, each square is live or dead, and what happens to it depends on the eight squares around it. | w:Conway's Game of Life | each cell being in one of two states: live or dead | w:Conway's Game of Life | Every cell interacts with its eight neighbours
+x| At each step, a live square with two or three live neighbors stays alive, and one with fewer or more dies. | w:Conway's Game of Life | Any live cell with two or three live neighbours lives on to the next generation | w:Conway's Game of Life | Any live cell with fewer than two live neighbours dies | w:Conway's Game of Life | Any live cell with more than three live neighbours dies
+x| A dead square with exactly three live neighbors comes to life. | w:Conway's Game of Life | Any dead cell with exactly three live neighbours becomes a live cell
 d| gardner-life | Scientific American 223 (October 1970): 120-123
 d| gardner-life | Gonville and Caius College of the University of Cambridge
+t| thought
 s| John Conway's group worked it out on boards made for the game of Go. | plus-life | Conway's research group used Go boards to develop Life
 s| Fans then used up a great deal of costly computer time on it. | asu-life | many Game of Life enthusiasts spent much of the expensive computing time playing the game
 s| John von Neumann had made such a grid world before, but it needed 29 kinds of square. | plus-life | Von Neumann's system was incredibly complicated - requiring 29 states
@@ -176,6 +218,7 @@ s| Nearly every journal came to ask for the shape to be handed in before it woul
 =| nagel-1973 | A new circuit simulation program, SPICE, is described. | nagel-1973 | design, build, and test circuits in a fraction of the time and expense
 d| nagel-1973 | Memorandum No. UCB/ERL M382 12 April 1973
 d| nagel-life | SPICE was announced to the world thirty-one years ago in Waterloo, Canada
+t| made
 s| It began as a class project, and the class would pass if Professor Pederson approved of the program. | nagel-life | The rule was that as long as Don Pederson approved of the program, we all passed.
 s| It spread because it was free to all, and students took it to work with them. | nagel-life | SPICE was developed at a public university and was public domain from the beginning | nagel-life | they would write to Berkeley to obtain a copy of SPICE to use on their job
 s| Nearly every chip since has been designed with it or a program that came from it. | berkeley-spice | has been used in the design of almost every integrated circuit since its invention
@@ -186,16 +229,23 @@ s| Nearly every chip since has been designed with it or a program that came from
 =| mactutor-colours | The Four Colour Theorem was the first major theorem to be proved using a computer
 d| mactutor-colours | The year 1976 saw a complete solution to the Four Colour Conjecture
 d| w:Four color theorem | Kenneth Appel and Wolfgang Haken at the University of Illinois announced, on June 21, 1976, that they had proved the theorem
+t| thought
 s| The two authors cut every possible map down to about 1,500 cases, and a computer checked them one by one. | mactutor-colours | eventually they constructed an unavoidable set with around 1500 configurations | w:Four color theorem | had to be checked one by one by computer and took over a thousand hours
 W| 124 | The question was asked in 1852, and a well-known proof was shown in 1890 to be wrong. The one that worked needed 1,200 hours of computer time. | mactutor-colours | on 23 October 1852, the same day he was asked the question, he wrote to Hamilton in Dublin | mactutor-colours | Heawood showed that Kempe's proof was wrong | mactutor-colours | Appel and Haken used 1200 hours of computer time to work through the details of the final proof.
 ?| Not every mathematician accepted a proof that nobody could check by hand. In 2005 two others wrote it out again inside a program made for checking proofs. | w:Four color theorem | this proof was not accepted by all mathematicians because the computer-assisted proof was infeasible for a human to check by hand | w:Four color theorem | formalized a proof of the theorem inside the Coq proof assistant | gonthier-proof | This we finally achieved in 2005.
 <| computer | A computer did the huge checking, and an earlier try had stopped for lack of time on a big enough computer. | w:Four color theorem | he was unable to procure the necessary supercomputer time to continue his work
 <| seven-bridges | The question is simpler once a map is turned into dots for the regions and lines for the borders, and the proof works on such nets. | w:Four color theorem | A simpler statement of the theorem uses graph theory | w:Four color theorem | can be represented more abstractly as an undirected graph that has a vertex for each region and an edge for every pair of regions | w:Four color theorem | some necessary conditions for being a minimal non-4-colorable triangulation
 
-@soft-statistics-language | A language for statistics | 1976 | 1976 | New Jersey, US | soft | A person types a short line about some data, sees the answer or a graph at once, and asks again.
+@soft-statistics-language | S, a programming language for statistics | 1976 | 1976 | New Jersey, US | soft | A person types a short line about some data, sees the answer or a graph at once, and asks again.
+a| A language for statistics
 =| becker-s | An important precondition for an interactive computing system was a good graphics facility. | becker-s | we wanted to be able to interact with our data
+x| S is a programming language made for statistics, the work of collecting facts and finding out what they say. | becker-s | was not the first statistical computing language designed at Bell Laboratories, but it was the first one to be implemented | w:Statistics | the collection, organization, analysis, interpretation, and presentation of data
+x| Before, people had the computer print everything that might help, because the next answer could be hours away. | becker-s | print out everything that might be relevant to the problem at hand because it could be several hours | becker-s | Up to that time, most of our statistical computing
+x| Its makers wished to put a question, get the answer and go on from there, without writing a program each time. | becker-s | we simply wanted an interactive interface | becker-s | routine data analysis should not require writing Fortran programs
+x| R, a later language for the same work, was modeled on it. | w:R (programming language) | The language was inspired by the S programming language
 d| becker-s | S grew up in 1975-1976 in the statistics research departments at Bell Laboratories.
 d| becker-s | AT&T Bell Laboratories Murray Hill, New Jersey
+t| made
 s| Before it, one more look at the numbers could take hours. | becker-s | it could be several hours before the statistician could get another set of output
 s| The language is called S. | becker-s | The S language has been in use for more than 15 years now
 ~| soft-fortran | Every small question about data cost a whole Fortran program, and people wanted to ask by a short line instead. | becker-s | It was the realization that routine data analysis should not require writing Fortran programs that really got S going.
@@ -205,25 +255,37 @@ s| The language is called S. | becker-s | The S language has been in use for mor
 =| efron-1983 | independent random sampling from F. In other words, | efron-1983 | random draws with replacement from
 d| efron-1979 | The Annals of Statistics, Vol. 7, No. 1. (Jan., 1979), pp. 1-26.
 d| efron-1979 | ANOTHER LOOK AT THE JACKKNIFE Stanford University
+t| thought
 s| Bradley Efron called it the bootstrap. | efron-1979 | This article attempts to explain the jackknife in terms of a more primitive method, named the "bootstrap"
 s| It swaps clever mathematics for plain computer power. | efron-1983 | raw computing power for theoretical analysis
 ?| Others had drawn samples again long before, for example P. C. Mahalanobis, to guess the size of jute crops in Bengal. Efron made it a general tool. | hall-bootstrap | Mahalanobis, whose development in the 1930s and 1940s of | hall-bootstrap | for the Bengali jute crop anticipated today's | hall-bootstrap | into the realm of a universal statistical methodology
 <| computer | It became easy only when computers made sums quick and cheap. | efron-1983 | in these days of fast and
 <| dice-method | It finds answers by rolling dice, with random numbers that draw again and again from real data. | hall-bootstrap | It was by marrying the power of Monte Carlo
 
-@soft-matrix-library | Matrix sums everyone shares | 1979 | 1979 | United States | soft | A tested set of ready programs for big tables of numbers, so that nobody has to write them again.
+@soft-matrix-library | LINPACK, a library of number programs | 1979 | 1979 | United States | soft | A tested set of ready programs for big tables of numbers, so that nobody has to write them again.
+a| Matrix sums everyone shares
 =| dongarra-linpack | The LINPACK package is a collection of Fortran subroutines for solving various systems of linear equations.
+x| LINPACK is a software library, a set of small ready-made programs that other programs can borrow. | w:LINPACK | is a software library for performing numerical linear algebra on digital computers | w:Library (computing) | is a collection of resources that can be used during software development to implement a computer program
+x| Its programs solve linear equations: several unknown numbers must be found that make several sums come out right at the same time. | netlib-linpack | is a collection of Fortran subroutines that analyze and solve linear equations | w:System of linear equations | is an assignment of values to the variables such that all the equations are simultaneously satisfied
+x| A person who uses a library must know how to ask it for a sum, but not how it does the work inside. | w:Library (computing) | a programmer only needs to know how to use that library's application programming interface (API) without understanding its internal mechanics
 d| dongarra-linpack | The first "LINPACK Benchmark" report appeared as an appendix in the LINPACK Users' Guide in 1979.
+t| made
 s| The guide also told people how long one test took on different machines, and that became a famous speed test for computers by accident. | dongarra-linpack | The original LINPACK Benchmark is, in some sense, an accident. | dongarra-linpack | commonly used to assess performance of computer systems
 s| The first test was small, because memory was. | dongarra-linpack | a matrix of size 100 was originally used because of memory limitations with the computers that were in use in 1979
 <| soft-fortran | The programs are written in Fortran, as a collection of Fortran subroutines. | dongarra-linpack | a collection of Fortran subroutines
 <| east-asia-many-unknowns | It finds many unknowns at once by clearing them away one by one, a way first seen in an old Chinese book. | w:LINPACK benchmarks | The solution is obtained by Gaussian elimination with partial pivoting | w:Gaussian elimination | appears – albeit without proof – in the Chinese mathematical text
 <| computer | It was built to run on the supercomputers of the 1970s and early 1980s. | netlib-linpack | LINPACK was designed for supercomputers in use in the 1970s and early 1980s.
 
-@soft-chip-design-rules | Chips a small team can draw | 1977 | 1977 | Xerox PARC, California | soft | Two pages of simple rules, in sizes that shrink with the chip, let students and small teams draw working chips.
+@soft-chip-design-rules | Mead-Conway chip design rules | 1977 | 1977 | Xerox PARC, California | soft | Two pages of simple rules, in sizes that shrink with the chip, let students and small teams draw working chips.
+a| Chips a small team can draw
 =| conway-memoir | the rule set remained small at only two pages in length, easy to teach, learn, apply, and check | invent-conway | allowing small teams of individuals to design powerful chips
+x| The Mead-Conway rules are a short list of rules for drawing microchips, which are electric circuits on a thin piece of silicon. | conway-memoir | the rule set remained small at only two pages in length, easy to teach, learn, apply, and check | w:Integrated circuit | fabricated onto a thin, flat piece ("chip") of semiconductor material, most commonly silicon
+x| They say how wide a line must be and how far apart lines must stay, in multiples of one small unit. | conway-memoir | set line widths and separations on the MET layer to 3λ | conway-memoir | multiples of a basic length unit in microns
+x| For a finer way of making chips, only the size of the unit changes. | conway-memoir | Such dimensionless rules could then be scaled to any process as multiples of a basic length unit
+x| The first chip designers had worked beside the factories; now a chip could be drawn in one place and made in another. | w:Mead–Conway VLSI chip design revolution | the initial chip designers were co-located with the physicists, engineers and factories that understood integrated circuit technology | invent-conway | used the chip fabricator as a silicon foundry to produce designs developed elsewhere
 d| conway-memoir | Mead's jaw drop that spring morning in 1977 as I presented my strategy
 d| chm-conway | Recruited by Xerox PARC in 1973, Lynn invented scalable design rules for VLSI chip design
+t| thought
 s| Before that, each new way of making chips came with its own rule book, often 40 pages or more. | conway-memoir | produced large books of layout design rules unique to | conway-memoir | each new process, often running 40 pages or more
 s| Lynn Conway worked with Carver Mead, and they put the rules in a textbook. | chm-conway | became principal author of the famous Mead-Conway text Introduction to VLSI systems
 s| In 1978 she taught a course at MIT, and sent the students' designs over the network to be made into chips. | conway-memoir | student design files to PARC via the ARPANET on December 6, 1978
@@ -242,10 +304,15 @@ s| Japan had opened a third store by February 1987, and the three share what the
 <| dna-reading | As more laboratories learned to read DNA, the results piled up and needed a home. | lanl-genes | sequencing was becoming widespread in the scientific community | lanl-genes | realized that the accumulating sequence data would need a repository
 <| computer | It was meant to be shared and compared by computer, not only read. | lanl-genes | developing the computational framework to efficiently share this collection with the greater scientific community for comparative analysis
 
-@soft-matrix-lab | A desk calculator for matrices | 1979 | First shown in February 1979 | New Mexico, US | soft | A student types a sum on whole tables of numbers in one line, and gets the answer without programming.
+@soft-matrix-lab | MATLAB, a program for sums on tables | 1979 | First shown in February 1979 | New Mexico, US | soft | A student types a sum on whole tables of numbers in one line, and gets the answer without programming.
+a| A desk calculator for matrices
 =| chm-moler | he wrote the first version of MATLAB as a simple, interactive matrix calculator
+x| MATLAB is a computer program for sums on matrices, which are tables of numbers in rows and columns. | chm-moler | as a simple, interactive matrix calculator | w:Matrix (mathematics) | is a rectangular array of numbers or other mathematical objects with elements or entries arranged in rows and columns
+x| The first one was like a pocket calculator for such tables, with 71 ready-made sums in it. | w:MATLAB | Early versions of MATLAB were simple matrix calculators with 71 pre-built functions
+x| Otherwise a student had to write a whole program, hand it to the big shared computer, and go around again for every repair. | matlab-history | the remote batch processing and the repeated edit-compile-link-load-execute process that was ordinarily required on the campus central mainframe computer
 d| w:MATLAB | The software was disclosed to the public for the first time in February 1979 at the Naval Postgraduate School in California.
 d| chm-moler | while at the University of New Mexico as a quick calculator for his students
+t| made
 s| Its name, MATLAB, is short for Matrix Laboratory. | chm-moler | the original MATLAB program, short for "Matrix Laboratory,"
 s| Cleve Moler gave it away, and it turned out to help engineers in fields he had never thought of. | chm-moler | Moler made MATLAB freely available. | chm-moler | useful in other fields of science and engineering that he had not anticipated
 <| soft-matrix-library | The sums are done by the shared library of ready programs, which a student can now reach with one typed line. | chm-moler | He wanted students to be able to access these packages without writing Fortran programs
@@ -255,6 +322,7 @@ s| In 1984 two others wrote it anew for desk computers, and it went on sale. | c
 @soft-crash-test | Cars crashed in a computer | 1986 | 1986 | West Germany | soft | A whole car crashes head-on inside a computer, to see how its body bends.
 =| w:Crash simulation | These simulation codes recreated a frontal impact of a full passenger car structure (Haug 1986) | w:Crash simulation | mostly by plastic deformation (plasticity) of the car body material
 d| chm-crash | The first car crash simulation from a major car manufacturer was Volkswagen's test of its Polo car in 1986.
+t| made
 s| One crash ran overnight, so an engineer could change the car and try again next day. | w:Crash simulation | they ran to completion on a computer overnight
 s| The car was cut into 5,600 pieces, and today's models have millions. | chm-crash | The simulation had only 5,600 elements. Today simulations have millions of elements.
 s| Car makers had been told of the idea after a study of a fighter plane falling on a nuclear power station. | w:Crash simulation | accidental crash of a military fighter plane into a nuclear power plant
@@ -275,6 +343,7 @@ s| The makers hoped that surgeons could plan hard operations on the screen. | ge
 @soft-shuttle-lands-itself | A shuttle that landed itself | 1988 | 15 November 1988 | Baikonur, Kazakhstan | soft | A space shuttle with nobody on board comes back from orbit and lands on a runway by itself.
 =| tass-buran | Everybody worried about the landing, which was to be wholly computer-controlled for the first time.
 d| w:Buran (spacecraft) | occurred at 03:00:02 UTC on 15 November 1988 from Baikonur Cosmodrome
+t| made
 s| On its way to the runway the Buran suddenly turned off its expected path, and some in the control room thought its controls had failed. | tass-buran | made a sudden sharp turn away from the expected flight path | tass-buran | suspicious the control system had broken down
 s| The program had been told of strong side wind, and was taking a safer way in. | tass-buran | promptly opted for a safer route of approach
 s| It touched down one second early. | tass-buran | touching the runway just one second ahead of the estimated time
@@ -282,10 +351,15 @@ s| It never flew again. | spectrum-buran | the Soviet Union achieved its first a
 <| computer | Four computers ran the same program together, so that two could fail and the others still guide the flight. | mit-buran | based on four computers, which executed the same program simultaneously | mit-buran | the remaining two computers would guide the flight
 <| space-shuttle | It copies the shape and the way of flying of the American space shuttle. | tass-buran | in such a rush to come up with a world-class rival to America's space shuttles
 
-@soft-maths-notebook | Math, words and pictures on one page | 1988 | 23 June 1988 | California and Illinois, US | soft | One page on the screen holds the words, the sums and the graphs, and the sums can be run again.
+@soft-maths-notebook | Mathematica notebook | 1988 | 23 June 1988 | California and Illinois, US | soft | One page on the screen holds the words, the sums and the graphs, and the sums can be run again.
+a| Math, words and pictures on one page
 =| w:Wolfram Mathematica | allows the creation and editing of notebook documents that can contain code, plaintext, images, and graphics
+x| A Mathematica notebook is a page on a computer screen where you write text and sums, and the answers and graphs appear on the same page. | wolfram-thirty | mixed text, input and output | w:Wolfram Mathematica | notebook documents that can contain code, plaintext, images, and graphics
+x| Behind the page a second program works out the sums and sends the answers back to be shown. | w:Wolfram Mathematica | returns result expressions, which can then be displayed by the front end | wolfram-thirty | a kernel doing computations, and a front end supporting the notebook interface
+x| In other programs of the time, a graph usually came up in a window of its own, or even on another screen. | wolfram-thirty | which more usually were generated in a separate window or even on a separate screen
 d| wolfram-before | June 23, 1988-the day Mathematica was launched
 d| w:Wolfram Mathematica | released on June 23, 1988 in Champaign, Illinois and Santa Clara, California
+t| made
 s| Theodore Gray was taken out of his university studies to work on it, and spent more than a year making it feel right on the Macintosh. | wolfram-impatient | whom Wolfram plucked out of graduate school at the University of California, Berkeley, who spent more than a year
 s| The program is called Mathematica. | wolfram-before | starting up Mathematica in public for the first time
 ?| Mathcad did much of this two years before. In 1986 it already mixed words with sums that worked themselves out again. | w:Mathcad | It was the first system to support WYSIWYG editing and recalculation of mathematical calculations mixed with text.
@@ -302,10 +376,15 @@ s| It was about ten times faster than earlier programs that searched about as we
 <| soft-gene-lining-up | The exact way of lining up two pieces was too slow for a whole store. | blast-1990 | algorithms are impractical for searching large
 <| computer | Quick, rough methods let ordinary computers search big stores. | blast-1990 | to be searched on commonly available computers
 
-@soft-many-forecasts | Many forecasts at once | 1992 | December 1992 | Europe and the United States | soft | A weather center runs the same forecast many times from slightly different starts, to see how sure it can be.
+@soft-many-forecasts | Ensemble weather forecasting | 1992 | December 1992 | Europe and the United States | soft | A weather center runs the same forecast many times from slightly different starts, to see how sure it can be.
+a| Many forecasts at once
 =| ecmwf-ensemble | estimates of the range of possible future scenarios, and not just with a single realisation of the future
+x| Ensemble forecasting is a way to work out the coming weather many times instead of once, and to compare the answers. | w:Numerical weather prediction | This approach analyzes multiple forecasts created with an individual forecast model or multiple models
+x| Nobody can measure today's weather without some error, so each run on the computer starts from slightly different numbers. | w:Weather forecasting | the error involved in measuring the initial conditions | ecmwf-ensemble | with initial conditions perturbed
+x| The answers together show the range of what may happen, and how far the forecast can be trusted. | ecmwf-ensemble | estimates of the range of possible future scenarios, and not just with a single realisation of the future | w:Numerical weather prediction | to help gauge the confidence in the forecast
 d| ecmwf-ensemble | testing of more promising methods both at ECMWF and at the US National Centers for Environmental Predictions (NCEP). 1992 saw the implementation of the first
 d| ecmwf-ensemble | Dec 1992: the ensemble starts running three days
+t| thought
 s| A good set of runs stays close together and still turns out right. | ecmwf-ensemble | A good ensemble forecast is as sharp as possible while still being reliable
 s| The first European version ran 33 forecasts, and in 1996 the number grew to 51. | ecmwf-ensemble | the number of members ... from 33 to 51
 s| At first it made 99 forecasts a week (three runs of 33); a report of 2017 counts 1428. | ecmwf-ensemble | in 1992 we produced 99 ensemble forecasts each week (3x33), while today we produce 1428 ensemble forecasts each week
@@ -319,6 +398,7 @@ s| A forecast is only worth having if it is ready in about an hour, so a center 
 =| ihaka-r | we agreed to make the source code available by ftp under the terms of the Free Software Foundation's GNU general license
 d| ihaka-r | make a small announcement on the s-news mailing list in August of 1993
 d| ihaka-r | at Auckland we were paying for e-mail
+t| made
 s| Ross Ihaka and Robert Gentleman first made it for their own students. | ihaka-r | we began preparing it for use in our teaching laboratory
 s| A user in Zurich talked them into making it free software in 1995. | ihaka-r | Martin's arguments were persuasive | ihaka-r | This happened in June of 1995.
 <| soft-statistics-language | It is based on the language S, which gives short lines about data, and its makers were not asked. | chambers-r | a free, open-source language based on S | chambers-r | None of us at Bell Labs was consulted
@@ -349,6 +429,7 @@ s| Agreeing on what to count took nine months of talks. | braa-hisp | after abou
 =| lintott-zoo | inviting the general public to visually inspect and classify these galaxies via the internet
 d| fortson-zoo | Galaxy Zoo was launched on July 11, 2007
 d| fortson-zoo | Chris Lintott (a researcher at Oxford also involved in MOSES)
+t| thought
 s| Kevin Schawinski had sorted 50,000 galaxies by eye, and there were nearly a million. | fortson-zoo | started by inspecting 50,000 SDSS galaxies | lintott-zoo | nearly one million galaxies, extracted from the Sloan Digital Sky Survey
 s| So many people came in the first three hours that the computers could not keep up. | fortson-zoo | hosting the site and SDSS images were unable to meet the demand
 ?| It was not the first site of this kind. Clickworkers had people count craters on Mars from 2001, and Stardust@Home had them look for dust from space. | fortson-zoo | asked the public to count the number of craters on maps of the Martian surface | fortson-zoo | one of the inspirations for Galaxy Zoo was the Stardust@Home project
@@ -358,6 +439,7 @@ s| So many people came in the first three hours that the computers could not kee
 =| eso-hole | unveiling the first direct visual evidence of a supermassive black hole and its shadow
 d| eso-hole | at the heart of the galaxy Messier 87 10 April 2019
 d| eso-hole | a planet-scale array of eight ground-based radio telescopes
+t| made
 s| Even many telescopes leave gaps, and the programs fill them in. | mit-chirp | Filling in those gaps is the purpose of algorithms like Bouman's.
 s| So as not to fool themselves, four teams made the picture separately, without seeing each other's work. | eht-image | four teams, each blind to the others' work, produced images of M87
 <| radio-telescope | It joins radio telescopes, the kind of instrument that hears radio hiss from the sky, from eight places on Earth. | mit-chirp | we would need a telescope with a 10,000-kilometer diameter, which is not practical

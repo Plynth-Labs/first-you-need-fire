@@ -1,0 +1,288 @@
+id: copper-smelting
+name: Copper from ore (smelting)
+one_line: Green malachite stone, heated with charcoal and strong air, turns to copper metal.
+sources:
+  exarc-10862:
+    name: Sevcik, Kmosek and Foucek, 2026
+    title: Experimental Smelting of Local Copper Ores from Moravia, EXARC Journal 2026/3
+    url: https://exarc.net/ark:/88735/10862
+    kind: experiment
+  rose-2021:
+    name: Rose, 2021
+    title: Shedding New Light on the Pure Copper Metallurgy of the Chalcolithic Southern Levant Through an Archaeological Experiment, EXARC Journal
+    url: https://exarc.net/ark:/88735/10601
+    kind: experiment
+  exarc-10619:
+    name: Fornhammar and Hammarstrom, 2022
+    title: Copper Smelting Could Have Been Discovered in Connection with the Massive Production of Lime Plaster in the Near East During the PPNB, EXARC Journal 2022/1
+    url: https://exarc.net/ark:/88735/10619
+    kind: experiment
+  kiel-smelting:
+    name: University of Kiel, Faculty of Engineering (Smelting Science pages)
+    title: 'Smelting Science: blowpipes and bellows'
+    url: https://www.tf.uni-kiel.de/matwis/amat/iss/kap_a/illustr/sa_2_1d.html
+    kind: university
+  psu-egypt:
+    name: Penn State, MATSE 81 course page
+    title: Egyptian Copper Processing
+    url: https://courses.ems.psu.edu/matse81/node/2124
+    kind: university
+made_of:
+- id: copper-smelting.m1
+  text: Malachite, a green copper carbonate stone. The best test ore, from China, was about 53 percent copper by weight. The two local Czech ores averaged 34 and 30
+    percent. Pieces were crushed on a granite block with river pebbles, aiming for the finest fraction possible.
+  found: "In the upper part of copper deposits, the so-called oxidation zone. At one site in Moravia nearly all of the ore was malachite. The Czech ore was collected on site; the Chinese malachite was bought from a private collector."
+  instead: not known
+  src: exarc-10862
+  quote: In all cases, the minerals were secondary copper minerals, which occur in the upper, so-called oxidation zone of copper deposits, especially copper carbonates.
+  more:
+  - src: exarc-10862
+    quote: A granite block was used as the base, and river pebbles as the pestle (See Figure 11).
+  - src: exarc-10862
+    quote: an average copper content of 53%
+  - src: exarc-10862
+    quote: "Cu (%)\t55\t55\t48\t53\t32\t42\t27\t34\t33\t29\t29\t30"
+  - src: exarc-10862
+    quote: The third copper ore consisted of very pure malachite samples from the Shilu site in China.
+  - src: exarc-10862
+    quote: these samples were not obtained through field prospecting but were purchased from a private collector
+  - src: exarc-10862
+    quote: where the material was obtained through prospecting activities of the main author
+- id: copper-smelting.m2
+  text: "Coarsely crushed charcoal, packed on top of the ore in the crucible (melting pot). It helps to make a gas that takes the oxygen off the copper. When the ore was smelted in a ball of clay, charcoal that was too fine made the copper form tiny drops instead of a lump."
+  found: not known
+  instead: not known
+  src: exarc-10862
+  quote: In the first step, the crucible was filled with crushed ore, and the remaining volume was topped up with coarsely crushed charcoal to promote a reducing
+    atmosphere
+  more:
+  - src: exarc-10862
+    quote: This granulation was caused by the overly fine fraction of charcoal that had been added to the clay balls to create a reducing atmosphere.
+- id: copper-smelting.m3
+  text: "A vessel to hold the ore. A team in Moravia used a modern graphite crucible, or a ball of clay with the ore inside. The clay ball was stable and easy to handle, nothing was lost if it tipped, and it held heat well. The furnace was a bowl-shaped pit, 40 cm across, lined with clay and straw. In another test, which only melted copper, the clay crucibles were about 12 cm across."
+  found: Local clay.
+  instead: "Put the ore straight into the furnace. That makes more metal at once, but a smaller share of the copper comes out, and the furnace must cool before you can get it."
+  src: exarc-10862
+  quote: The first method involved a standard modern graphite crucible. Another method used was to charge in a clay ball, which created a partially isolated environment
+    that reduced contamination of the molten ore by material from the furnace.
+  more:
+  - src: exarc-10862
+    quote: we constructed a partially sunken, hemispherical furnace with an outer diameter of 40 cm
+  - src: rose-2021
+    quote: about 12 cm diameter, 7 cm inner depth and a wall thickness of 0.9 to 1.2 cm
+  - src: exarc-10862
+    quote: They were quite stable, very easy to handle.
+  - src: exarc-10862
+    quote: The first method involved a standard modern graphite crucible.
+heat:
+- id: copper-smelting.h1
+  text: "Malachite first breaks down at 200 to 300 C, depending on how fine the pieces are, and fastest at about 380 C. It loses carbon dioxide and water."
+  low_c: 200
+  high_c: 380
+  fire: textbook values quoted in the experiment paper
+  measured: false
+  estimate_by: Sevcik, Kmosek and Foucek, quoting published chemistry
+  src: exarc-10862
+  quote: This calcination begins at relatively low temperatures (200–300°C), depending on the particle size
+  more:
+  - src: exarc-10862
+    quote: with the maximum reaction rate occurring around 380°C
+  - src: exarc-10862
+    quote: The resulting metallic copper melts upon reaching its melting point of 1085°C.
+  - src: exarc-10862
+    quote: At temperatures around 1200°C, the smelting process is accompanied by the formation of a significant byproduct – slag.
+- id: copper-smelting.h2
+  text: "In a bowl furnace with lever bellows, smelts reached about 1,200 C, and once up to about 1,300 C. This was measured near the air nozzle, about 10 cm from the furnace bottom, not inside the crucible. Of 12 smelts, 10 made copper."
+  low_c: 1200
+  high_c: 1300
+  fire: bowl furnace, charcoal, lever bellows
+  measured: true
+  estimate_by: null
+  src: exarc-10862
+  quote: In our experiments, temperatures of around 1200°C were commonly reached, sufficient for the reduction reaction, although in some cases (Smelt Three), we
+    were able to achieve temperatures of up to approximately 1300°C
+  more:
+  - src: exarc-10862
+    quote: Out of a total of 12 smelts, ten were successful.
+  - src: exarc-10862
+    quote: The temperature was not measured directly in the crucible or clay balls, but circa 10 cm from the bottom of the furnace.
+- id: copper-smelting.h3
+  text: "In a small lab furnace, malachite turned into almost pure copper over 2 hours at only 800 and 850 C, when it was packed together with limestone and charcoal. The testers think the most probable cause is a gas. Carbon dioxide from the limestone and malachite reacted with the charcoal to make carbon monoxide, and that took the oxygen off the copper. They say it happened without melting. About 96 to 99 percent of the copper was found again in the product."
+  low_c: 800
+  high_c: 850
+  fire: lab furnace imitating a lime kiln, nitrogen gas flow
+  measured: true
+  estimate_by: null
+  src: exarc-10619
+  quote: 'After loading the steel pipe in the furnace, it was heated to the final temperatures: 800 and 850º C, followed by heat treatment at constant temperature
+    for 2 hours.'
+  more:
+  - src: exarc-10619
+    quote: about 96-99 % was found in the derived products
+  - src: exarc-10619
+    quote: The concentration of copper increased from 57.7 % (presented in the previous section) in malachite to almost pure copper in all cases.
+  - src: exarc-10619
+    quote: The mechanism behind the successful smelting was most probably the reaction between the carbon in the solid fuel and the carbon-dioxide released from malachite
+      and limestone when they were heated up.
+  - src: exarc-10619
+    quote: Converting malachite to copper may have been the earliest example of copper smelting in a solid-state process.
+- id: copper-smelting.h4
+  text: "A small campfire in a moderate breeze can reach about 750 C, while 900 C takes lots of fuel, a kiln and some ventilation. A normal open fire would not get hot enough to melt a lump of malachite, says a writer at Penn State University."
+  low_c: 750
+  high_c: 900
+  fire: small campfire with a breeze, versus a kiln
+  measured: false
+  estimate_by: Fornhammar and Hammarstrom (citing Frierman, 1971)
+  src: exarc-10619
+  quote: A temperature of about 750° C is attainable in a small campfire ventilated by a moderate breeze (Frierman, 1971, p.213) but attaining 900° C requires lots
+    of fuel, a kiln and some ventilation.
+  more:
+  - src: psu-egypt
+    quote: While a normal open fire would not reach the temperatures required to melt bulk malachite
+time:
+- id: copper-smelting.t1
+  text: A crucible smelt took roughly one hour in the furnace for the ore to fully react. After 20 minutes it was partly reacted but no copper had formed yet. The
+    ten smelts that made copper ran 37 to 135 minutes.
+  low: 37
+  high: 135
+  unit: minutes
+  measured: true
+  estimate_by: null
+  src: exarc-10862
+  quote: Complete reaction in our test smelts typically occurred after approximately one hour in the furnace
+  more:
+  - src: exarc-10862
+    quote: the crucibles were removed after roughly 20 minutes to check their contents
+  - src: exarc-10862
+    quote: "Smelt No. 10\tŠtěpánov nad Svratkou\tCrucible\t37\t1264\t125\t42,5\t16\t38"
+  - src: exarc-10862
+    quote: "Smelt No. 1\tChina\tCrucible\t135\t1200\t188\t99,64\t85\t85"
+- id: copper-smelting.t2
+  text: "In a test that only melted copper, the furnace was heated slowly, with glowing charcoal heaped to the top of the wall. The first run began after nearly two hours of pre-heating."
+  low: 2
+  high: 2
+  unit: hours (pre-heating)
+  measured: true
+  estimate_by: null
+  src: rose-2021
+  quote: After nearly two hours of pre-heating, the first of two runs with Negev loess crucibles began
+- id: copper-smelting.t3
+  text: "Of 12 smelts, 10 worked. Overall they gave 66 percent of the copper that could have come out, going by an X-ray test of the ore (1,598 g of ore gave 538 g of copper). The best ore, from China, gave about 68 percent. One local ore gave 38 percent in the one smelt that worked, and another gave only 19 percent."
+  low: 19
+  high: 96
+  unit: percent of the copper in the ore
+  measured: true
+  estimate_by: null
+  src: exarc-10862
+  quote: The overall yield reached 66%.
+  more:
+  - src: exarc-10862
+    quote: Out of a total of 12 smelts, ten were successful.
+  - src: exarc-10862
+    quote: The ore from China achieved the highest average yield of 68%.
+  - src: exarc-10862
+    quote: The successful attempt reached a yield of 38% relative to the theoretical maximum.
+  - src: exarc-10862
+    quote: A total of 1598 g of ore was used for all successful smelts, while theoretically 816 g of metal could have been obtained. The actual total yield reached
+      538 grams.
+  - src: exarc-10862
+    quote: the highest yield, approaching the theoretical maximum, was 96% in Smelt Six. On the other hand, the lowest yield among the successful smelts was only
+      19% in Smelt 11.
+  - src: exarc-10862
+    quote: The percentage yields are expressed relative to the theoretical maximum yield, which was calculated as the weight of the initial ore charge multiplied
+      by the average copper concentration obtained from XRF measurements
+failures:
+- id: copper-smelting.f1
+  name: Copper trapped in the slag
+  see: "Little round beads of copper (prills) stay trapped in the slag, the glassy waste."
+  why: "The slag was likely too thick, which kept the copper drops from joining. Bits of quartz left in it suggest that the heat did not last long enough to melt the slag fully."
+  cure: "not known. Low and changing heat more often than not gives just copper beads trapped in thick slag, says a writer at the University of Kiel in Germany."
+  who: Sevcik and others, EXARC Journal 2026; University of Kiel Smelting Science pages
+  src: exarc-10862
+  quote: The presence of copper prills within the slag matrix demonstrates that, although the reduction process was successful, metal separation remained incomplete.
+    This is likely related to slag properties, particularly viscosity
+  more:
+  - src: exarc-10862
+    quote: the presence of relict quartz suggests these conditions were not sustained long enough for complete melting and homogenisation of the slag
+  - src: exarc-10862
+    quote: including maintaining a temperature that again oscillated around 1200°C
+  - src: exarc-10862
+    quote: Complete reaction in our test smelts typically occurred after approximately one hour in the furnace
+  - src: kiel-smelting
+    quote: more often than not produced just some copper prills, little roundish pieces, entrapped in a viscous slag.
+- id: copper-smelting.f2
+  name: Fine charcoal leaves tiny copper drops
+  see: Many small copper drops inside the clay balls, not a compact lump.
+  why: Overly fine charcoal had been added to the clay balls; it let the reaction go but kept the drops from forming a lump.
+  cure: "not known. The smelts in a crucible used coarsely crushed charcoal."
+  who: Sevcik and others, EXARC Journal 2026
+  src: exarc-10862
+  quote: This granulation was caused by the overly fine fraction of charcoal that had been added to the clay balls to create a reducing atmosphere.
+  more:
+  - src: exarc-10862
+    quote: it prevented the individual droplets from forming a more compact copper lump
+- id: copper-smelting.f3
+  name: Two hours and no copper
+  see: A clay ball opened after more than two hours held no metal.
+  why: not known
+  cure: "The team tried a crucible (melting pot) so that they could watch the process, and got copper in 37 minutes."
+  who: Sevcik and others, EXARC Journal 2026 (Štěpánov ore, with less copper than the China ore)
+  src: exarc-10862
+  quote: However, even after more than two hours, no metallic copper was found when the balls were broken.
+  more:
+  - src: exarc-10862
+    quote: after 37 minutes, molten copper was poured from the crucible
+- id: copper-smelting.f4
+  name: Blowpipes that cannot get hot enough
+  see: Six elder blowpipes got the furnace only to about 1,100 C. The crucible contents had reacted but had not fully melted, the operators tired, and the pipes began
+    to burn and break near the clay tips.
+  why: "Heat was lost between the furnace and the crucible. The work also took considerable effort, and the blowpipes gave way."
+  cure: The team finished the job with a lever bellows and about 1,200 C. They say this does not prove blowpipes cannot work.
+  who: Sevcik and others, EXARC Journal 2026
+  src: exarc-10862
+  quote: the contents of the crucible had reacted but had not fully melted
+  more:
+  - src: exarc-10862
+    quote: About 30 minutes after the start of the process, the temperature reached approximately 1100°C.
+  - src: exarc-10862
+    quote: With the bellows, we were able to raise the temperature to around 1200°C and complete the reaction.
+  - src: exarc-10862
+    quote: Even though our experiment using elder blowpipes was not successful in the end, it does not prove the unusability of wooden blowpipes in general.
+  - src: exarc-10862
+    quote: due to heat losses between the crucible and the furnace interior
+noticed:
+  text: "There are two guesses, and neither is proved. In the first, small copper balls formed when powdered malachite, used as eye paint, fell on a fire. Or, more likely, they formed when a malachite glaze was fired in a pottery kiln, and the kiln workers noticed them after cooling. In the second, malachite lay in lime kilns near limestone and was changed to copper there. Two researchers tested the chemistry of that at 800 and 850 C."
+  guess: true
+  who: Penn State MATSE 81 page; Fornhammar and Hammarstrom, 2022
+  src: psu-egypt
+  quote: Small balls of copper could have been formed in the pottery kiln during firing, and then noticed by kiln workers after cooling.
+disagree:
+- text: "Where smelting began: in a pottery kiln with malachite paint or glaze, or in a lime kiln with limestone, charcoal and malachite. Neither was shown to have been the true start. The lab test of the lime kiln idea used a small steel pipe with gas flowing through it, not an old kiln."
+  values:
+  - copper-smelting.h3
+  - copper-smelting.h4
+not_known:
+- 'A real trial of malachite in a pottery kiln or a plain campfire with measured result: not found. Only the statements that an open fire is too cool.'
+- 'How many smelts failed because of a block in the air supply: the Moravia paper does not say why Smelt Five gave no copper.'
+- 'Days of work to dig, crush and smelt for one kilogram of copper: not given.'
+- 'Slag fluid at what exact heat for a given clay: only ''around 1,200 C''.'
+warning: Smelting makes carbon monoxide gas; work outdoors with plenty of air.
+game:
+- key: smelt_temp_c
+  value: 1200
+  unit: C
+  from: copper-smelting.h2
+  rule: In the Moravia tests, charcoal and bellows reached about 1,200 C, and a crucible smelt typically needed about an hour in the furnace to react fully.
+  made_up: false
+- key: yield_percent_of_copper_in_ore
+  value: 66
+  unit: percent
+  from: copper-smelting.t3
+  rule: In the 10 working Moravia smelts, 66 percent of the theoretical copper came out as metal; the lowest was 19 percent.
+  made_up: false
+- key: smelts_that_worked
+  value: 10
+  unit: of 12
+  from: copper-smelting.h2
+  rule: In the Moravia tests, 10 of 12 smelts made copper.
+  made_up: false

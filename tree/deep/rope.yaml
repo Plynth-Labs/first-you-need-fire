@@ -1,0 +1,226 @@
+id: rope
+name: String and rope
+one_line: "Cord for tying and hauling can be twisted from the inner bark (bast) of lime trees or from nettle stems. People who made it again found lime bast cord weaker than hemp and stretchy."
+sources:
+  la-draga: {name: "Herrero-Otal et al., 2023", title: "Describing the Neolithic cord production process: raw materials, techniques and experimental archaeology (La Draga)", url: "https://ddd.uab.cat/pub/artpub/2023/7df72699be6e/1-s2.0-S2352409X23002675-main.pdf", kind: paper}
+  hjortspring-cord: {name: "Hjortspring Boat Guild (Tilia Alsie)", title: "Sewing cord", url: "https://www.hjortspring.dk/index.php/en/the-reconstructions/the-hjortspring-boat/building-tilia/sewing-cord", kind: maker}
+  gislinge: {name: "Viking Ship Museum, Roskilde, 2015", title: "Lime bast rope for the Gislinge Boat's rig", url: "https://www.vikingeskibsmuseet.dk/en/calendar/events/lime-bast-rope-for-the-gislinge-boats-rig-1", kind: museum}
+  vsm-forestay: {name: "Viking Ship Museum, Roskilde, 2015", title: "Finishing the forestay", url: "https://www.vikingeskibsmuseet.dk/en/calendar/events/finishing-the-forestay-1", kind: museum}
+  smithsonian-twine: {name: "Smithsonian Magazine", title: "Archaeologists are reconstructing the invisible technologies of the Stone Age", url: "https://smithsonianmag.com/science-nature/archaeologists-are-reconstructing-the-invisible-technologies-of-the-stone-age-from-rope-to-thread-and-twine-180989534", kind: encyclopedia}
+  nettle-rc: {name: "Research Catalogue exhibition, Estonia", title: "Experimenting with nettle for fiber", url: "https://www.researchcatalogue.net/view/3093081/3322214", kind: maker}
+made_of:
+  - id: rope.m1
+    text: "Inner bark (bast) of young small-leaved lime trees. It is cut in June, when sap makes the bark easy to peel. The trees were 30 to 40 years old at a ship museum in Denmark, and 10 to 12 cm thick for a Danish group that rebuilt an old boat."
+    found: "Lime (linden) trees in the forest, cut in June."
+    instead: "Hemp or flax, which are cultivated. Rope from lime bast is relatively simple and economical to make compared with those, says the ship museum."
+    src: gislinge
+    quote: "The bark is harvested in June as turgor pressure in the tree's cells during the early summer makes it easier to prise large pieces of bark off without excessive damage to the bast layer."
+    more:
+      - {src: hjortspring-cord, quote: "The trees, which had a diameter of 10-12 cm, were felled and cut into lengths of 1.5 metres."}
+      - {src: gislinge, quote: "The trees are felled when they are between 30 to 40 years old."}
+      - {src: gislinge, quote: "In comparison to ropes of skin, horse hair or cultivated plant materials such as hemp or flax, the manufacture of rope from lime bast is relatively simple and economical"}
+  - id: rope.m2
+    text: "How much bark makes how much cord: one piece of lime bark 130 by 4 cm gave 6 m of cord, 6 to 7 mm thick."
+    found: "From the lime bark above."
+    instead: not known
+    src: la-draga
+    quote: "A piece of 130x4 cm of bark was stripped into thin threads by the hand"
+    more:
+      - {src: la-draga, quote: "The resultant cord measured 6 m long and 6-7 mm thick"}
+  - id: rope.m3
+    text: "Nettle stems. The fibers sit in the outer layer of the stem and can be peeled off. Nettles grow wild, unlike flax or hemp, which have to be grown. In Estonia the stalks start to hold fiber after they have made seeds, at the beginning of June. One maker there finds June and early July the best time."
+    found: "Wild, along a fence in Estonia."
+    instead: "Flax or hemp, which have to be grown. Nettle has more pectin (natural glue) than flax and shorter fibers, so the maker finds it slow to process."
+    src: nettle-rc
+    quote: "Compared to flax, nettle stems contain significantly more pectin, which binds the fibers tightly to the woody core."
+    more:
+      - {src: nettle-rc, quote: "In my experience, June and the beginning of July is the best time for fiber processing"}
+      - {src: nettle-rc, quote: "Nettle stalks usually start to contain fibers after they have produced seeds, which happens here in the beginning of June."}
+      - {src: nettle-rc, quote: "Unlike flax or hemp, which require cultivation, nettles grow wild and abundantly."}
+      - {src: nettle-rc, quote: "All I had to do was step outside and harvest the plants growing along my fence."}
+heat: []
+time:
+  - id: rope.t1
+    text: "Soaking (retting) lime bark in water until the glue between the layers rots: one month in vats, for a boat rebuilt in Denmark."
+    low: 1
+    high: 1
+    unit: months
+    measured: true
+    estimate_by: null
+    src: hjortspring-cord
+    quote: "The strips of bark were then soaked in water for a month in vats."
+  - id: rope.t2
+    text: "Leaving nettle stalks on the ground so that the dew loosens the fibers (dew retting): two to three weeks, depending on the weather."
+    low: 2
+    high: 3
+    unit: weeks
+    measured: true
+    estimate_by: null
+    src: nettle-rc
+    quote: "Within two to three weeks, depending upon climatic conditions, the fibre can be separated."
+  - id: rope.t3
+    text: "Lime bark that had been stored dry from June to September was soaked about 12 hours until soft enough to handle, then stripped into threads (about 25 minutes, with four people)."
+    low: 12
+    high: 12
+    unit: hours
+    measured: true
+    estimate_by: null
+    src: la-draga
+    quote: "The raw material was submerged in water for approximately 12 h until it was soft enough to be manipulated."
+    more:
+      - {src: la-draga, quote: "The preparation of the threads involved four people."}
+      - {src: la-draga, quote: "This first part was about 25 min, and one hour to twist 6 m of cord."}
+  - id: rope.t4
+    text: "Twisting 6 m of two-strand cord took one hour, with three people (two twist the strands, one twists the cord)."
+    low: 6
+    high: 6
+    unit: meters per hour (three people)
+    measured: true
+    estimate_by: null
+    src: la-draga
+    quote: "This first part was about 25 min, and one hour to twist 6 m of cord."
+    more:
+      - {src: la-draga, quote: "which needed the participation of three people."}
+  - id: rope.t5
+    text: "Neanderthals at Abri du Maras made their cord from the inner bark of pine or another conifer. Such bark must soak for about two weeks before it can be broken up into fibers."
+    low: 2
+    high: 2
+    unit: weeks
+    measured: false
+    estimate_by: "Smithsonian Magazine writer, summarizing the researchers"
+    src: smithsonian-twine
+    quote: "the bark must be soaked in water for about two weeks before it can be broken up into usable fibers."
+strength:
+  - id: rope.s1
+    text: "Two-strand lime bast cord, 6.8 g per meter, broke at 25 to 30 kg (250 to 300 newtons)."
+    low: 250
+    high: 300
+    unit: newtons
+    measured: true
+    estimate_by: null
+    src: hjortspring-cord
+    quote: "Breaking strength: 250-300 N (25-30 kg)."
+    more:
+      - {src: hjortspring-cord, quote: "A series of measurements were taken with two-stranded cord with a density of 6.8 g/m."}
+  - id: rope.s2
+    text: "After the makers used 3 to 4 bast strips in the cords instead of 2 to 3, the two-strand cord weighed 11 g per meter and broke at 40 to 50 kg."
+    low: 40
+    high: 50
+    unit: kg (weight that breaks it)
+    measured: true
+    estimate_by: null
+    src: hjortspring-cord
+    quote: "This increased the density of the two-stranded cords to 11 g/m, corresponding to a breaking strength of 40-50 kg"
+    more:
+      - {src: hjortspring-cord, quote: "we increased the number of bast strips in the cords from 2-3 to 3-4."}
+  - id: rope.s3
+    text: "Hemp can carry three times the load of lime bast before it breaks, says a ship museum in Denmark. It names no test."
+    low: 3
+    high: 3
+    unit: times stronger than lime bast
+    measured: false
+    estimate_by: "Viking Ship Museum, Roskilde (a statement on its page, no test described)"
+    src: gislinge
+    quote: "hemp has a breaking load that is three times higher than bast."
+failures:
+  - id: rope.f1
+    name: The cord that was too weak
+    see: "A two-strand cord with 2 or 3 bast strips present at a time (6.8 g per meter) broke under about 25 to 30 kg."
+    why: "The number of strips present at any place in the cord determines how strong it is."
+    cure: "Add more strips while twisting: 3 to 4 gave a heavier cord (11 g per meter) that held 40 to 50 kg."
+    who: "Hjortspring Boat Guild, Denmark, boat replica"
+    src: hjortspring-cord
+    quote: "The number of bast strips simultaneously present somewhere on the cord determines how strong the cord will be."
+    more:
+      - {src: hjortspring-cord, quote: "Breaking strength: 250-300 N (25-30 kg)."}
+      - {src: hjortspring-cord, quote: "corresponding to a breaking strength of 40-50 kg"}
+      - {src: hjortspring-cord, quote: "two-stranded cord with a density of 6.8 g/m"}
+      - {src: hjortspring-cord, quote: "This increased the density of the two-stranded cords to 11 g/m"}
+      - {src: hjortspring-cord, quote: "We found that the breaking strength was on the lower side, which is why we increased the number of bast strips in the cords from 2-3 to 3-4."}
+  - id: rope.f2
+    name: Bast that had to be thrown away
+    see: "Bark pulled from the water smelled bad, felt soft and slimy, and the bundles tended to fall apart. After the bast was split into strips, rinsed and dried, stiff and rough bast, or bast with many small damaged spots, was discarded."
+    why: "not known for the bad pieces. Pectin, the natural glue between the layers, is the first thing to break down in the rot. Soaking in freshwater worked better than in saltwater."
+    cure: "Split the bast into strips 8 to 10 cm wide, rinse and dry them, and grade them: discard the stiff, rough or damaged ones."
+    who: "Viking Ship Museum, Roskilde, Denmark, 2015 (bundles raised from a forest lake on 24 August)"
+    src: gislinge
+    quote: "It was dirty work: the bark was well on the way with the decaying process and smelled vile. It had also become soft and slimy and the bundles had a tendency to fall apart."
+    more:
+      - {src: gislinge, quote: "If the bast is stiff and rough or has too many small damaged areas, it's discarded."}
+      - {src: gislinge, quote: "The first thing that breaks down during the process of decay is pectin"}
+      - {src: gislinge, quote: "The bast is divided into strips ca. 8 – 10cm wide, rinsed in the harbour and hung to dry in bundles."}
+      - {src: gislinge, quote: "retting in freshwater IS more effective than in saltwater."}
+  - id: rope.f3
+    name: Nettle fibers that broke from soaking
+    see: "Nettle stalks left too long on the ground or in water give fibers that break."
+    why: "Bacteria that rot the stem also damage the fibers if the stalks are left too long, and the rot is faster in water."
+    cure: "Watch the timing. One maker likes to use fresh nettles best for hand work: peel the stems and dry the fiber strips for 24 hours."
+    who: "A maker in Estonia, 2021 to 2024"
+    src: nettle-rc
+    quote: "This method works well when you don't accidentaly leave the stalks retting for too long. When this happens, the fibers get damaged"
+    more:
+      - {src: nettle-rc, quote: "This method hasn't been very successful for me, because it is very easy to over ret the stems."}
+      - {src: nettle-rc, quote: "Retting process happens faster in water"}
+      - {src: nettle-rc, quote: "Timing is very important here."}
+      - {src: nettle-rc, quote: "Then I separate the fiber bundles into thinner strips and leave them to dry for 24h."}
+  - id: rope.f4
+    name: The cord that stretched
+    see: "A finished forestay (a rope that holds up the mast) of lime bast, 4.65 m long, grew to nearly 5 m once set under tension and was 5.2 m after one night under tension."
+    why: "Lime bast has a lot of give as a material."
+    cure: "Stretch the rope under tension before it goes on the boat as rigging. The museum left this one under tension overnight."
+    who: "Viking Ship Museum, Roskilde, 2015"
+    src: vsm-forestay
+    quote: "The forestay measured 4.65m when Carsten finished laying the rope, and once it was set under tension, it had already stretched to nearly 5m."
+    more:
+      - {src: vsm-forestay, quote: "Lime bast has a lot of give in it as a material"}
+      - {src: vsm-forestay, quote: "final length clocked in at 5.2m"}
+  - id: rope.f5
+    name: The cord that ran out
+    see: "The third strand was 20 cm too short to reach the end of the rope."
+    why: "Not known. The third strand was slightly thicker than the other two, without anyone meaning it to be."
+    cure: "Lime bast lets you push new fibers into the end of the strand and keep twisting."
+    who: "Viking Ship Museum, Roskilde, 2015"
+    src: vsm-forestay
+    quote: "the third cord proved to be just 20cm too short. This is no problem when working with lime bast though"
+    more:
+      - {src: vsm-forestay, quote: "this length was (unintentionally) ever so slightly thicker than the other two cords"}
+  - id: rope.f6
+    name: Bast that does not twist well
+    see: "Hemp rope takes knots easily, but lime bast does not respond well to being twisted. So the lime bast ropes of a ship must have been made fast another way."
+    why: not known
+    cure: "In the forestay (the rope that holds up the mast), a strand was twisted round the end loop and passed through it. The twists of the cords hold themselves, so no knot is needed."
+    who: "Viking Ship Museum, Roskilde, 2015"
+    src: gislinge
+    quote: "lime bast does not respond well to being twisted, so if the rig was made of lime bast, it must have been made fast in another way."
+    more:
+      - {src: vsm-forestay, quote: "There is no need to tie any kind of knot"}
+      - {src: gislinge, quote: "With hemp rope, you can easily tie a succession of knots"}
+  - id: rope.f7
+    name: Fresh nettle cord that dried stiff
+    see: "Cord made from freshly peeled nettle with the green still on turns brown when it dries and might not be very flexible."
+    why: not known
+    cure: "Another way gives soft fibers: peel the stems, dry the strips for a day, rub and comb them, and let the sun whiten them."
+    who: "A maker in Estonia, 2024"
+    src: nettle-rc
+    quote: "after drying, the cordage turns brown and might not be very flexible"
+    more:
+      - {src: nettle-rc, quote: "This process is relatively easy, because you don't have to get rid of the green plant material."}
+      - {src: nettle-rc, quote: "After getting sunlight the fibers turn natural white."}
+      - {src: nettle-rc, quote: "Next day, I rub the fiber containing strips by hand to make the plant material softer."}
+noticed:
+  text: not known
+  guess: true
+  who: null
+  src: null
+disagree: []
+not_known:
+  - "How people first noticed that fibers can be twisted into cord. A search for accidental discovery found only the age of the oldest cord (a Neanderthal three-ply fragment, about 50,000 years old) and a baton with spiral grooves that may have helped twist fibers, no account of a first moment."
+  - "Breaking strength of nettle, flax or willow rope made by hand was not found in a source I could open."
+  - "Meters per hour for one person alone were not found. The Hjortspring makers say fingers alone were slower than a machine but give no number."
+  - "How long lime bast rope lasts before it rots was not found."
+  - "How a rope's strength changes with the number of twists per meter was not found."
+warning: null
+game:
+  - {key: lime_cord_breaks_at_kg, value: 25, unit: "kg, cord of 6.8 g per meter", from: rope.s1, rule: "A two-strand lime cord of 6.8 g per meter broke at 25 to 30 kg. A heavier cord of 11 g per meter held 40 to 50 kg.", made_up: false}
+  - {key: rope_stretch_percent, value: 12, unit: "percent after a night under load", from: rope.f4, rule: "A lime bast forestay grew from 4.65 m to 5.2 m after a night under tension. That is 0.55 m more, about 12 percent (our arithmetic).", made_up: false}
+  - {key: cord_meters_per_hour, value: 6, unit: "m per hour, three people", from: rope.t4, rule: "Three people twisted 6 m of cord in an hour, after about 25 minutes of stripping the bark into threads.", made_up: false}

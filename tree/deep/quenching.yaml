@@ -1,0 +1,276 @@
+id: quenching
+name: Quenching and tempering a steel tool
+one_line: Steel heated until it turns non-magnetic and then dunked in water or oil becomes very hard and brittle, and a gentler second heating (tempering) takes the
+  brittleness out of a chisel, knife or axe.
+sources:
+  knifenerds:
+    name: Thomas, Knife Steel Nerds, 2019
+    title: 'Austenitizing and magnetism: can you trust your magnet during heat treating?'
+    url: https://knifesteelnerds.com/2019/03/18/magnet-heat-treating/
+    kind: maker
+  kiel-quench:
+    name: Foell, Kiel University materials science site
+    title: Quenching and martensite (Myths and bullshit around quenching)
+    url: https://www.tf.uni-kiel.de/matwis/amat/iss/kap_8/backbone/r8_4_1.html
+    kind: university
+  wiki-quench:
+    name: Wikipedia
+    title: Quenching
+    url: https://en.wikipedia.org/wiki/Quenching
+    kind: encyclopedia
+  wiki-temper:
+    name: Wikipedia
+    title: Tempering (metallurgy)
+    url: https://en.wikipedia.org/wiki/Tempering_(metallurgy)
+    kind: encyclopedia
+  eureka-chisel:
+    name: University of Freiburg press release, 2023 (via EurekAlert)
+    title: Steel was already used in Europe 2,900 years ago (on Araque Gonzalez et al., Journal of Archaeological Science 152)
+    url: https://www.eurekalert.org/news-releases/981118
+    kind: university
+  tpub:
+    name: US Navy Steelworker training manual (NAVEDTRA 14250)
+    title: Quenching media and tempering
+    url: https://constructionmanuals.tpub.com/14250/css/Quenching-Media-34.htm
+    kind: handbook
+  cam-oxide:
+    name: Peet and Bhadeshia, University of Cambridge
+    title: Oxide on steel and tempering colours
+    url: https://www.phase-trans.msm.cam.ac.uk/2008/Oxide/Oxide.html
+    kind: university
+  ls-chisel:
+    name: Pare (Live Science), 2023, on Araque Gonzalez et al., Journal of Archaeological Science
+    title: Bronze Age craftspeople tempered steel more than 1,000 years before the Romans did it
+    url: https://www.livescience.com/bronze-age-craftspeople-tempered-steel-more-than-1000-years-before-the-romans-did-it
+    kind: university
+  ehrenreich:
+    name: Ehrenreich, JOM 2005
+    title: Metallurgy of Merovingian, Iron Age, Roman and medieval iron objects (TMS)
+    url: https://www.tms.org/pubs/journals/jom/0508/Ehrenreich-0508.html
+    kind: paper
+  wagner-cement:
+    name: Donald Wagner
+    title: Steelmaking by cementation
+    url: https://donwagner.dk/arch-iron/eu/cementation-eu.html
+    kind: encyclopedia
+made_of:
+- id: quenching.m1
+  text: Steel with enough carbon. The 2,900-year-old chisel from Portugal had more than 0.30 percent carbon, enough to count as steel.
+  found: Iron mineral was found in the same settlement, so the makers may have used local material.
+  instead: not known
+  src: ls-chisel
+  quote: Not only did the chisel contain enough carbon to be considered steel (more than 0.30%)
+  more:
+  - src: ls-chisel
+    quote: suggesting that craftspeople may have sourced the material locally.
+  - src: ls-chisel
+    quote: a tempered steel replica of the 2,900-year-old chisel
+- id: quenching.m2
+  text: "A bath to dunk the hot steel in (quenching). Water is among the best for the greatest hardness, with a small chance of bending and tiny cracks. Mineral oils are used when some hardness can be given up."
+  found: not known
+  instead: Mineral oil, or a clay coat on the parts that should cool more slowly.
+  src: wiki-quench
+  quote: Water is one of the most efficient quenching media where maximum hardness is desired, but there is a small chance that it may cause distortion and tiny cracking.
+  more:
+  - src: wiki-quench
+    quote: When hardness can be sacrificed, mineral oils are often used.
+  - src: kiel-quench
+    quote: you make sure that parts of it cool down more slowly - by coating it with some clay or whatever.
+heat:
+- id: quenching.h1
+  text: "A knife steel called 1095, heated slowly (under 20 degrees F per second), changes to the form that can be hardened (austenite) at about 750 degrees C. Some knifemakers who heat in a forge or with a torch, without tight temperature control, use a magnet: the steel stops sticking near the temperature to quench."
+  low_c: 750
+  high_c: 750
+  fire: forge or torch
+  measured: false
+  estimate_by: Larrin Thomas, from a published heating diagram for 1095 steel
+  src: knifenerds
+  quote: the transformation temperature is flat around 750°C (1382°F).
+  more:
+  - src: knifenerds
+    quote: the point at which the steel becomes nonmagnetic is near the temperature at which the steel should be quenched to achieve high hardness.
+  - src: knifenerds
+    quote: this TTA diagram for 1095 steel
+  - src: knifenerds
+    quote: With heating rates slower than 20°F/s
+- id: quenching.h2
+  text: "Pure iron stops being magnetic at 770 degrees C, which is called its Curie point. Tool steels with only a little of other metals in them more commonly stop because they change to austenite, the form that can be hardened."
+  low_c: 770
+  high_c: 770
+  fire: forge
+  measured: false
+  estimate_by: Larrin Thomas, a reference value for pure iron
+  src: knifenerds
+  quote: These changes are relative to the base Curie temperature of 770°C as in pure iron.
+  more:
+  - src: knifenerds
+    quote: Transformation to austenite is the more common reason for becoming nonmagnetic with low alloy tool steels
+- id: quenching.h3
+  text: "When steel is warmed a second time (tempering), its surface changes color, and the color tells the heat. On carbon steel, light straw means 204 degrees C, brown 260, dark blue 310 and light blue 337. The colored layer also gets thicker as time passes."
+  low_c: 204
+  high_c: 337
+  fire: not stated
+  measured: false
+  estimate_by: Wikipedia article (temperature chart)
+  src: wiki-temper
+  quote: Light straw indicates 204 °C (399 °F) and light blue indicates 337 °C (639 °F).
+  more:
+  - src: wiki-temper
+    quote: Brown – 260 °C (500 °F) – taps, dies, drill bits, hammers, cold chisels
+  - src: wiki-temper
+    quote: Dark blue – 310 °C (590 °F) – screwdrivers, wrenches
+  - src: wiki-temper
+    quote: The layer will also increase in thickness as time passes
+  - src: tpub
+    quote: These oxide colors progress from pale yellow, to a straw color, and end in blue colors.
+  - src: cam-oxide
+    quote: it was accepted in 1925 that the colours of thin films of oxide are interference effects
+- id: quenching.h4
+  text: "Warming a quenched steel again to 148 to 205 degrees C relieves much of the stress inside it with only a slight loss of hardness."
+  low_c: 148
+  high_c: 205
+  fire: not stated
+  measured: false
+  estimate_by: Wikipedia article
+  src: wiki-temper
+  quote: Tempering at higher temperatures, from 148 to 205 °C (298 to 401 °F), will produce a slight reduction in hardness, but will primarily relieve much of the
+    internal stresses.
+- id: quenching.h5
+  text: "Warning: some steels with a little of other metals in them get more brittle, not less, when they are tempered at 260 to 340 degrees C."
+  low_c: 260
+  high_c: 340
+  fire: not stated
+  measured: false
+  estimate_by: Wikipedia article
+  src: wiki-temper
+  quote: tempering in the range of 260 and 340 °C (500 and 644 °F) causes a decrease in ductility and an increase in brittleness
+time:
+- id: quenching.t1
+  text: A tempered steel replica of a 2,900-year-old chisel carved stone, but a blacksmith had to sharpen it every five minutes.
+  low: 5
+  high: 5
+  unit: minutes between sharpenings
+  measured: true
+  estimate_by: null
+  src: ls-chisel
+  quote: A blacksmith had to sharpen it every five minutes, however
+  more:
+  - src: ls-chisel
+    quote: a tempered steel replica of the 2,900-year-old chisel
+failures:
+- id: quenching.f1
+  name: The tool that cracked or bent in the quench
+  see: A piece quenched in water has a small chance of distortion and tiny cracks.
+  why: "Each steel can only be cooled so fast before it cracks or warps, says a US Navy manual, and this guides the choice of quenching liquid. Oil cools much more slowly than water."
+  cure: Use oil if less hardness is fine, or coat parts that must stay softer with clay so they cool slower.
+  who: US Navy training manual; Wikipedia; a Kiel University metallurgist on clay coats
+  src: tpub
+  quote: The composition of the metal determines the maximum cooling rate possible without the danger of cracking or warping.
+  more:
+  - src: wiki-quench
+    quote: Water is one of the most efficient quenching media where maximum hardness is desired, but there is a small chance that it may cause distortion and tiny
+      cracking.
+  - src: wiki-quench
+    quote: The cooling rate of oil is much less than water.
+  - src: kiel-quench
+    quote: you make sure that parts of it cool down more slowly - by coating it with some clay or whatever.
+- id: quenching.f2
+  name: Hard as glass, then snaps
+  see: A fully hardened piece is very hard but brittle, like glass.
+  why: "Quenching turns the steel into a form called martensite, which is perfectly brittle."
+  cure: "Temper it: heat it a little in a second step and cool it. It gets less hard, but it can bend more before it breaks. Stop at the right moment."
+  who: Foell, Kiel University materials scientist
+  src: kiel-quench
+  quote: It is also perfectly brittle like glass or granite
+  more:
+  - src: kiel-quench
+    quote: Hardness then decreases but ductility increases.
+  - src: kiel-quench
+    quote: Stop tempering at the right moment and you have the compromise between hardness and ductility that is best for you.
+- id: quenching.f3
+  name: The magnet test that lies
+  see: Some steels stop sticking to a magnet well below the best quenching heat, so a quench at that moment would be too cool.
+  why: "Steel stops being magnetic in one of two ways. It changes to austenite, the form that can be hardened, or it passes a certain heat called the Curie point. Some steels (such as those with chromium) pass the Curie point well below the best quenching heat. Fast heating delays the change to austenite."
+  cure: "For the steels called 1075 and 1080, the extra time or extra heat needed after the magnet lets go is small, so a magnet works well. Steels with chromium let go of the magnet too early."
+  who: Larrin Thomas, knife steel metallurgist, 2019
+  src: knifenerds
+  quote: Some alloy additions, like chromium, raises the austenite transformation temperatures so that the Curie point is reached first and therefore the steel becomes
+    nonmagnetic significantly below its optimum austenitizing temperature.
+  more:
+  - src: knifenerds
+    quote: Heating rate can also affect this transition as heating rapidly will lead to delayed austenite transformation
+  - src: knifenerds
+    quote: A pearlitic starting microstructure transforms to austenite more rapidly than an annealed microstructure
+  - src: knifenerds
+    quote: the required hold time at nonmagnetic temperature or the necessary extra temperature above nonmagnetic is relatively small
+  - src: knifenerds
+    quote: Therefore, 1075/1080 is well suited for heat treating with the help of a magnet
+- id: quenching.f4
+  name: The chisel that was never tempered
+  see: A stonemason could not carve hard stone with stone or bronze chisels, or with an iron chisel with an untempered point. A tempered steel replica could.
+  why: "The rock is an extremely hard sandstone made of quartz, and the testers conclude it can only be worked with tempered steel."
+  cure: A tempered steel replica of the chisel carved the stone, though it needed sharpening every five minutes.
+  who: Araque Gonzalez and colleagues, Freiburg, 2023, replica tests with a stonemason
+  src: eureka-chisel
+  quote: or even using an iron chisel with an untempered point.
+  more:
+  - src: eureka-chisel
+    quote: The stonemason could not work the stone with either the stone or the bronze chisels
+  - src: eureka-chisel
+    quote: this is an extremely hard rock that cannot be worked with bronze or stone tools, but only with tempered steel
+  - src: ls-chisel
+    quote: The steel instrument was the only one able to carve the rock, according to the study.
+  - src: ls-chisel
+    quote: The researchers worked with a professional stonemason to imitate the ancient engravings with tools made from different materials, including bronze, stone
+      and a tempered steel replica of the 2,900-year-old chisel.
+- id: quenching.f5
+  name: Too soft, because carbon was too low or the quench missing
+  see: "Four of seven old axes tested had a hardness of only 100 to 200 on the Vickers scale, a measure of hardness. Only two woodworking axes reached 300 to 400, and one showed that it had been quenched."
+  why: "The carbon in the axes ran from low to 0.7 percent, and quenching was used only a little. One axe with little carbon showed signs of too much heat during forging."
+  cure: not known
+  who: Ehrenreich, JOM 2005, museum axes of possible Merovingian date (a find study, not a replica test)
+  src: ehrenreich
+  quote: with carbon contents ranging from low to 0.7% and evidence of the limited use of quenching.
+  more:
+  - src: ehrenreich
+    quote: two of the woodworking axes in the 300-400 Hv range
+  - src: ehrenreich
+    quote: four (i.e., two belt axes and two woodworking types) in the 100–200 Hv range
+  - src: ehrenreich
+    quote: One of the woodworking axes (1924.02.0312) revealed a martensitic structure indicative of quench hardening.
+  - src: ehrenreich
+    quote: One of the low-carbon axes (1924.02.0315) revealed some spheroidization (Figure 7), indicative of over-heating during forging.
+noticed:
+  text: not known
+  guess: true
+  who: null
+  src: null
+disagree: []
+not_known:
+- 'A time for tempering: no source gave minutes or hours for it. Wikipedia says tempering was usually judged by color.'
+- How people first noticed that quenching hardens steel. A Kiel writer says people made all kinds of recipes for quenching fluids because they wrongly thought the fluid
+  gave the steel something, but gives no first moment.
+- 'Red heat as a color for hardening, with a measured temperature: no source I could open gave it for early iron. The 750 degree figure is a modern lab value for
+  slow heating.'
+- 'Experiments quenching bloomery steel: a JOM paper on carburizing in a charcoal furnace refused to open, and the Durham thesis on Iron Age tools was not read.'
+- How often cracks or warps happen in water versus oil for tools of early-iron steel.
+warning: null
+game:
+- key: quench_heat_c
+  value: 750
+  unit: C (about where a magnet lets go)
+  from: quenching.h1
+  rule: 'A forge smith without a thermometer can use a magnet: the page says the steel stops sticking near the temperature to quench.'
+  made_up: false
+- key: temper_light_straw_c
+  value: 204
+  unit: C (light straw color)
+  from: quenching.h3
+  rule: A Wikipedia chart pairs light straw (about 205 C) with rock drills and metal saws, brown (260 C) with cold chisels and light blue (337 C) with springs.
+  made_up: false
+- key: chisel_sharpen_minutes
+  value: 5
+  unit: minutes of stone carving per sharpening
+  from: quenching.t1
+  rule: Even a tempered steel chisel needs sharpening every five minutes of carving hard stone.
+  made_up: false

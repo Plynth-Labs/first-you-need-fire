@@ -1,9 +1,14 @@
 # Cloud, phones, the web, open source, data and building software, 2010 to 2026. How to write it: README.txt.
 
-@soft-now-most-alike | Find the most alike, fast | 2016 | 2016 | Nizhny Novgorod, Russia | soft | Pictures or texts are turned into long rows of numbers, and a program finds the ones most like yours without looking at them all.
+@soft-now-most-alike | HNSW, a quick search for similar things | 2016 | 2016 | Nizhny Novgorod, Russia | soft | Pictures or texts are turned into long rows of numbers, and a program finds the ones most like yours without looking at them all.
+a| Find the most alike, fast
 =| malkov-2016 | aims at finding the K elements from the dataset which minimize the distance to a given query | malkov-2016 | image features matching in large scale databases [1] and semantic document retrieval | w:Hierarchical navigable small world | an item such as a document, image, song, or user profile is represented by a list of numbers called a vector
+x| HNSW is a method by which a computer finds things that are like a given one, for example pictures or songs. | w:Hierarchical navigable small world | It is used to find items that are similar to a query item in a large collection | w:Hierarchical navigable small world | an item such as a document, image, song, or user profile
+x| Lines join each thing to some that are near it, and this net has several layers, with fewer things in the higher ones. | w:Hierarchical navigable small world | links connect it to some nearby vectors | w:Hierarchical navigable small world | upper layers contain fewer nodes and act like a rough map, while the bottom layer contains all nodes
+x| The search starts high up, follows the lines to whatever is closer, and then does the same further down. | w:Hierarchical navigable small world | starts in an upper layer, follows links toward nodes that are closer to the query, and then repeats the process in lower layers
 d| malkov-2016 | Institute of Applied Physics of the Russian Academy of Sciences, 46 Ul'yanov Street, 603950 Nizhny Novgorod, Russia
 d| malkov-abs | Submitted on 30 Mar 2016 (v1)
+t| thought
 s| Comparing your item with every other one takes too long when there are very many. | malkov-2016 | making it infeasible for large-scale datasets
 s| Yury Malkov and Dmitry Yashunin joined each item to its near neighbors and put a few long jumps on top, so a search leaps first and takes small steps later. | malkov-2016 | Starting search from the upper layer together with utilizing the scale separation boosts the performance
 s| The answer may now and then be a little wrong, and that is the price of the speed. | malkov-2016 | relaxes the condition of the exact search by allowing a small number of errors
@@ -14,6 +19,7 @@ s| A year later a team at Facebook, in Paris and New York, linked up a billion i
 =| why-react | React approaches building user interfaces differently by breaking them into components | why-react | When your data changes, the render method is called again
 d| w:React (software) | The initial public release of React in May 2013
 d| w:Meta Platforms | headquartered in Menlo Park, California
+t| made
 s| Facebook's advert pages had grown so tangled that Jordan Walke tried another way as a side project. | react-stars | The story begins in our ads org | react-stars | our Bolt codebases got pretty complicated | react-stars | Jordan Walke started experimenting with a side-project called FaxJS
 s| Drawing the whole thing again after every change sounds wasteful. | why-react | the render method is called again
 s| The trick is to compare the new drawing with the old one and touch only what is different. | why-react | we diff the return value from the previous call to render with the new one, and generate a minimal set of changes
@@ -21,10 +27,16 @@ s| It got its first job outside when Facebook bought Instagram, whose site share
 <| soft-page-script | The parts are programs that run inside the page. | why-react | JavaScript is a flexible, powerful programming language with the ability to build abstractions
 <| soft-diff | It works out what differs between two versions of the page and changes only that. | why-react | we diff the return value from the previous call to render with the new one
 
-@soft-now-page-with-types | Page programs that are checked first | 2012 | 1 October 2012 | US | soft | A language like the one in web pages, but the computer checks what kind of thing each name holds before the program runs.
+@soft-now-page-with-types | TypeScript, a programming language | 2012 | 1 October 2012 | US | soft | A language like the one in web pages, but the computer checks what kind of thing each name holds before the program runs.
+a| Page programs that are checked first
 =| ts-ten | simply being a type-checker for JavaScript, adding only syntax that's necessary for type-checking | ts-ten | Type-checking, catching bugs before you even save your file
+x| TypeScript is a programming language, a way of writing down what a computer must do, and it is meant for large programs. | w:TypeScript | is a high-level programming language that adds static typing with optional type annotations to JavaScript | w:TypeScript | It is designed for developing large applications
+x| In it each name can carry a type, which says what it stands for, such as a number or a piece of text. | w:Type system | associates a data type (for example, integer, floating point, string) with each term
+x| If something does not fit, the computer points it out while you are still writing. | ts-handbook | it can highlight unexpected behavior in your code, lowering the chance of bugs | ts-ten | catching bugs before you even save your file
+x| The finished program is turned into JavaScript, the language of web pages. | w:TypeScript | can be invoked to convert TypeScript to JavaScript | w:JavaScript | is a programming language and core technology of the Web
 d| w:TypeScript | First appeared 1 October 2012
 d| w:Microsoft | headquartered in Redmond, Washington
+t| made
 s| Teams with big programs were having a hard time with the language of web pages. | ts-ten | having huge challenges with complex JavaScript codebases
 s| Some people who wrote for the web thought that types were a bad joke. | ts-ten | might have sounded like an evil plot or a joke
 s| So the makers gave it away, and every old program stayed a good program. | ts-ten | TypeScript had to be free and open source | ts-ten | Untyped JavaScript had to work the same when pasted into a TypeScript file
@@ -36,6 +48,7 @@ s| When the check is done, the types are simply taken out again. | ts-ten | conv
 =| marcotte-2010 | adapting our design to better respond to changes in the display | marcotte-2010 | we can treat them as facets of the same experience
 d| w:Responsive web design | in a May 2010 article in A List Apart
 d| marcotte-2010 | his clientele has included New York Magazine, the Sundance Film Festival, The Boston Globe
+t| thought
 s| Firms had begun to ask Ethan Marcotte for "an iPhone website" beside the ordinary one. | marcotte-2010 | meeting with more companies that request "an iPhone website" as part of their project
 s| He asked where that would end, with a new site for every new gadget. | marcotte-2010 | Can we really continue to commit to supporting each new user agent with its own bespoke experience?
 s| The name came from architects, who were trying out walls that bend when people come near. | marcotte-2010 | an emergent discipline called "responsive architecture" | marcotte-2010 | wall structures that bend, flex, and expand as crowds approach them
@@ -45,6 +58,7 @@ s| The name came from architects, who were trying out walls that bend when peopl
 =| alvestrand-2011 | an open source software package for real-time voice and video on the web that we will be integrating in Chrome
 d| alvestrand-2011 | Received on Tuesday, 31 May 2011
 d| w:Google | Mountain View, California
+t| made
 s| Google had bought a firm that knew how to take the echo out of calls, and then gave the work away. | w:WebRTC | In May 2010, Google bought Global IP Solutions | w:WebRTC | components required for RTC, such as codecs and echo cancellation techniques | alvestrand-2011 | Today, Google made available WebRTC, an open source software package
 s| Ericsson's laboratory had already built a first version of its own that January. | w:WebRTC | In January 2011, Ericsson Labs built the first implementation of WebRTC using a modified WebKit library
 s| The aim was one way of calling for every browser, whoever made it. | alvestrand-2011 | making audio and video available in all browsers, through a uniform standard set of APIs
@@ -56,6 +70,7 @@ s| The aim was one way of calling for every browser, whoever made it. | alvestra
 =| le-2014 | Anyone who owns a domain can get a certificate validated for that domain at zero cost | le-2014 | renewal occurs automatically in the background
 d| le-first | September 14, 2015 | le-first | passed another major milestone by issuing our first certificate
 d| le-2014 | a California public benefit corporation, to deliver this much-needed infrastructure in Q2 2015
+t| made
 s| Browsers and servers could all talk in secret, but most sites did not, because of the paperwork. | le-2014 | Every browser in every device supports it. Every server in every data center supports it. | le-2014 | getting even a basic server certificate is just too much of a hassle
 s| It cost money, was easy to get wrong and had to be done again and again. | le-2014 | It usually costs money. It's tricky to install correctly. It's a pain to update.
 s| It was started by two people at Mozilla, one from a group that defends rights on the net and one from a university. | w:Let's Encrypt | started in 2012 by two Mozilla employees, Josh Aas and Eric Rescorla, together with Peter Eckersley at the Electronic Frontier Foundation | w:Let's Encrypt | J. Alex Halderman at the University of Michigan
@@ -67,6 +82,7 @@ s| Ten years later it often gave out ten million a day. | le-ten | as of late 20
 =| w3c-webauthn | biometrics or other secrets like passwords never leave the user's device and are never stored on a server
 d| w3c-webauthn | the Web Authentication (WebAuthn) specification is now an official web standard
 d| w3c-webauthn | 4 March 2019
+t| thought
 s| By the count of one firm that sells such keys, people spent eleven hours a year on typing and changing passwords. | w3c-webauthn | According to a recent Yubico study, users spend 10.9 hours per year entering and/or resetting passwords
 s| Each website gets a key of its own, so two sites cannot compare notes about you. | w3c-webauthn | Because FIDO keys are unique for each Internet site, they cannot be used to track you across sites
 s| Makers of rival browsers and telephones took it up together. | w3c-webauthn | supported in Windows 10, Android, and Google Chrome, Mozilla Firefox, Microsoft Edge and Apple Safari
@@ -74,11 +90,17 @@ s| By 2026 the group behind it reckoned that five billion such keys were in use.
 <| public-key | The site holds only the open half of a pair of keys, and your device signs with the secret half. | w:WebAuthn | The Authenticator uses public-key cryptography to sign a declaration to the website
 <| soft-picture-browser | The browser carries the question from the site to your key. | w3c-webauthn | is a browser/platform standard for simpler and stronger authentication
 
-@soft-now-tables-in-seconds | A trillion lines read in seconds | 2010 | In use inside Google from 2006, described 2010 | California | soft | One question is split over thousands of machines, and each reads only the columns it needs.
+@soft-now-tables-in-seconds | Dremel, a search program for huge tables | 2010 | In use inside Google from 2006, described 2010 | California | soft | One question is split over thousands of machines, and each reads only the columns it needs.
+a| A trillion lines read in seconds
 =| dremel-2010 | it is capable of running aggregation queries over trillion-row tables in seconds | dremel-2010 | The system scales to thousands of CPUs and petabytes of data
+x| Dremel is a computer program of the firm Google that answers questions about very large tables of facts. | w:Dremel (software) | is a distributed system developed at Google for interactively querying large datasets
+x| A question goes to one computer at the top, which passes it down to the computers below. | dremel-2010 | A root server receives incoming queries, reads metadata from the tables, and routes the queries to the next level in the serving tree
+x| Each column of a table is stored by itself, so there is less to read from the disks. | dremel-2010 | uses a column-striped storage representation, which enables it to read less data from secondary
+x| Without it, many of the questions would take several programs run one after another, and far more time. | dremel-2010 | that would ordinarily require a sequence of | dremel-2010 | jobs, but at a fraction of the execution time
 d| dremel-2010 | Dremel has been in production since 2006 and has thousands of users within Google
 d| dremel-2010 | September 13-17, 2010, Singapore
 d| w:Google | Mountain View, California
+t| made
 s| The older way took one job after another and much longer. | dremel-2010 | would ordinarily require a sequence of MapReduce (MR [12]) jobs, but at a fraction of the execution time
 s| They named it Dremel, after a make of power tool that works by speed and not by force. | dremel-2010 | Dremel is a brand of power tools that primarily rely on their speed as opposed to torque
 s| It was used on crash reports, on spam and on the pieces of maps. | dremel-2010 | Crash reporting for Google products ... Spam analysis. ... Debugging of map tiles on Google Maps
@@ -90,6 +112,7 @@ s| It was used on crash reports, on spam and on the pieces of maps. | dremel-201
 =| spark-2010 | Users can explicitly cache an RDD in memory across machines and reuse it in multiple MapReduce-like parallel operations
 d| spark-2010 | University of California, Berkeley
 d| w:Apache Spark | started by Matei Zaharia at UC Berkeley's AMPLab in 2009, and open sourced in 2010 under a BSD license
+t| made
 s| Programs that learn go over the same data again and again, and the old way read it all from disk each time. | spark-2010 | each job must reload the data from disk, incurring a significant performance penalty
 s| Matei Zaharia and his group let it stay in memory, and such jobs ran up to ten times faster. | spark-2010 | Spark can outperform Hadoop by 10x in iterative machine learning jobs
 s| If a machine dies, no copy is needed: the others know how its part was made and make it again. | spark-2010 | the RDD has enough information about how it was derived from other RDDs to be able to rebuild just that partition
@@ -100,6 +123,7 @@ s| If a machine dies, no copy is needed: the others know how its part was made a
 =| parquet-twitter | instead of storing millions of records row by row (employee name, employee age, employee address, employee salary…) store the records column by column | parquet-why | Parquet is built to be used by anyone
 d| w:Apache Parquet | The first version, Apache Parquet 1.0, was released in July 2013
 d| w:Twitter | Twitter, Inc. was based in San Francisco, California
+t| thought
 s| Twitter and a firm called Cloudera made it together. | parquet-twitter | the result of a collaboration between Twitter and Cloudera intended to create an open-source columnar storage format library
 s| All the names lie together and all the pay lies together, and like things pack well. | parquet-twitter | Since all the values in a given column have the same type, generic compression tends to work better
 s| Two years later Twitter said it had cut the room for some big sets of data by a third. | parquet-apache | reducing storage requirements by one third on large datasets
@@ -110,6 +134,7 @@ s| Two years later Twitter said it had cut the room for some big sets of data by
 =| snowflake-2016 | allows users to match resource consumption to their momentary needs. For these reasons and others, Snowflake separates storage and compute | snowflake-2016 | Storage is provided through Amazon S3
 d| snowflake-2016 | Implementation began in late 2012 and Snowflake has been generally available since June 2015
 d| w:Snowflake Inc. | was founded on July 23, 2012, in San Mateo, California
+t| thought
 s| The big databases of the time were built for a fixed set of machines that you owned. | snowflake-2016 | they have been designed for fixed resources and are thus unable to leverage the cloud's elasticity
 s| Many people with huge data were then turning to Hadoop, and this team chose not to. | snowflake-2016 | parts of the data warehousing community have turned to "Big Data" platforms such as Hadoop or Spark | snowflake-2016 | In contrast to many other systems in the cloud data management space, Snowflake is not based on Hadoop
 <| cloud | Both the store and the computers are rented by use, from a cloud. | snowflake-2016 | Storage is provided through Amazon S3 [5], though in principle any type of blob store would suffice
@@ -120,6 +145,7 @@ s| Many people with huge data were then turning to Hadoop, and this team chose n
 =| duckdb-2019 | designed to execute analytical SQL queries while embedded in another process | duckdb-2019 | does not have a client protocol interface or a server process
 d| duckdb-2019 | June 30-July 5, 2019, Amsterdam, Netherlands
 d| duckdb-2019 | Mark Raasveldt ... CWI, Amsterdam
+t| made
 s| The best known small database is quick at noting one sale and slow at sums over many. | duckdb-2019 | SQLite's performance on analytical (OLAP) workloads is very poor
 s| Their first try was a big database squeezed small, and people from the Dutch central bank to the New Zealand police used it. | duckdb-2019 | used all around the world from the Dutch central bank to the New Zealand police
 s| It showed them so many troubles that Mark Raasveldt and Hannes Mühleisen began again. | duckdb-2019 | its success also uncovered several issues that proved very complex to address
@@ -131,6 +157,7 @@ s| It showed them so many troubles that Mark Raasveldt and Hannes Mühleisen beg
 =| graphql-2015 | GraphQL queries mirror their response | graphql-2015 | The shape of the returned data is determined entirely by the client's query
 d| graphql-2015 | we were able to build full-featured native News Feed on iOS in 2012
 d| w:Meta Platforms | headquartered in Menlo Park, California
+t| thought
 s| Facebook's phone apps were the web site in a thin wrapper, and they were slow and kept falling over. | graphql-2015 | our iOS and Android apps were thin wrappers around views of our mobile website | graphql-2015 | they suffered poor performance and frequently crashed
 s| Real apps had to fetch each thing by itself, with many trips over a weak phone line. | graphql-2015 | a RESTful service may require multiple round-trips (resource-intensive on mobile networks)
 s| Old apps go on working, because each one says for itself what it needs. | graphql-2015 | We still support three years of released Facebook applications on the same version of our GraphQL API
@@ -141,6 +168,7 @@ s| Old apps go on working, because each one says for itself what it needs. | gra
 =| crdt-2011 | an update does not require synchronisation, and CRDT replicas provably converge to a correct common state | crdt-2011 | despite high network latency, faults, or disconnection
 d| crdt-2011 | Submitted on 27 Aug 2011
 d| crdt-2011 | Marc Shapiro, INRIA & LIP6, Paris, France Nuno Preguiça, CITI, Universidade Nova de Lisboa, Portugal Carlos Baquero, Universidade do Minho, Portugal
+t| thought
 s| Take a counter: it does not matter in which order you add and take away, the sum is the same. | crdt-2011 | converges because its increment and decrement operations commute
 s| Marc Shapiro and three others asked which other things can be built so that order does not matter. | crdt-2011 | leverages simple mathematical properties that ensure absence of conflict
 s| Eight years later a group used it for programs where your work stays on your own machine and you can still write together. | local-first | CRDTs have the potential to be a foundational technology for realizing local-first software | local-first | 2019 ACM SIGPLAN International Symposium on New Ideas
@@ -151,6 +179,7 @@ s| They wanted something surer than the usual home-made ways, such as Amazon's b
 =| ratchet-2013 | she hashes her encryption key to get her next encryption key | ratchet-2013 | immediately destroys her encryption key and replaces it with her next encryption key | w:Signal Protocol | provide end-to-end encryption
 d| ratchet-2013 | on 26 Nov 2013
 d| w:Open Whisper Systems | San Francisco, CA
+t| thought
 s| A chat on a phone can go on for years, and the other person may not answer for days. | ratchet-2013 | Asynchronous chat sessions tend to be extremely long-lived (perhaps even years long)
 s| One older way threw keys away quickly, the other could recover after a theft, and this one does both. | ratchet-2013 | We wanted a ratchet that combines the best of both worlds | ratchet-2013 | Trevor Perrin did most of the heavy lifting
 s| WhatsApp took it over, for every message and call. | w:Signal Protocol | WhatsApp and Open Whisper Systems announced that they had finished adding end-to-end encryption to "every form of communication" on WhatsApp
@@ -160,6 +189,7 @@ s| WhatsApp took it over, for every message and call. | w:Signal Protocol | What
 =| totp-2011 | A time-based variant of the OTP algorithm provides short-lived OTP values | totp-2011 | X represents the time step in seconds (default value X = 30 seconds)
 d| totp-2011 | Category: Informational S. Machani ISSN: 2070-1721 Diversinet Corp. M. Pei Symantec J. Rydell Portwise, Inc. May 2011
 d| totp-2011 | 685 E. Middlefield Road Mountain View, CA 94043
+t| thought
 s| The website need not send you the number, because both sides can do the sum. | totp-2011 | MUST either share the same secret or the knowledge of a secret transformation to generate a shared secret
 s| An older kind counted how many codes you had used, and this one looks at the clock. | totp-2011 | The present work bases the moving factor on a time value
 s| Everybody was allowed to build it, so one phone app can serve many sites. | totp-2011 | enabling interoperability across commercial and open-source implementations
@@ -170,6 +200,7 @@ s| Everybody was allowed to build it, so one phone app can serve many sites. | t
 =| simian-2011 | a tool that randomly disables our production instances to make sure we can survive this common type of failure without any customer impact
 d| netflix-lessons | Dec 16, 2010 | netflix-lessons | One of the first systems our engineers built in AWS is called the Chaos Monkey.
 d| w:Netflix | Los Gatos, California, US
+t| made
 s| Netflix was moving to rented computers, and it knew that single ones would fail there more often than in its own halls. | netflix-lessons | We're about one year into our transition to AWS from our own data centers | netflix-lessons | I knew to expect higher rates of individual instance failure in AWS
 s| They compared it to poking a hole in your own tire on a Sunday, to practice changing it. | simian-2011 | poke a hole in your tire once a week in your driveway on a Sunday afternoon
 s| The name is a wild monkey let loose among the machines, chewing the cables. | simian-2011 | unleashing a wild monkey with a weapon in your data center
@@ -182,6 +213,7 @@ s| Soon there were more such animals. The gorilla acts as if a whole zone of the
 =| dapper-2010 | All spans associated with a specific trace also share a common trace id | dapper-2010 | collection of message identifiers and timestamped events for every message sent and received at each server
 d| dapper-2010 | Google Technical Report dapper-2010-1, April 2010
 d| w:Google | Mountain View, California
+t| made
 s| One web search could wake thousands of machines, looked after by many teams. | dapper-2010 | thousands of machines and many different services might be needed to process one universal search query
 s| When it was slow, nobody could say which part was to blame. | dapper-2010 | may not be able to guess which service is at fault, nor why it is behaving poorly
 s| Noting everything would slow the machines, and it turned out that one question in thousands was enough. | dapper-2010 | a sample of just one out of thousands of requests provides sufficient information for many common uses of the tracing data
@@ -191,6 +223,7 @@ s| Noting everything would slow the machines, and it turned out that one questio
 =| prometheus-2015 | Prometheus servers scrape metrics from instrumented jobs | prometheus-2015 | run rules over this data to either record new timeseries from existing data or generate alerts
 d| prometheus-2015 | a colleague started an ambitious pet project in 2012
 d| w:SoundCloud | founded in Stockholm and headquartered in Berlin
+t| made
 s| SoundCloud, a site for music, had cut its one big program into hundreds of small ones, and its old gauges could not keep up. | prometheus-2015 | Soon we had hundreds of services, with many thousand instances running and changing at the same time
 s| Two men had just come from Google, and wanted what they had been used to there. | prom-ten | Proud and myself had just left Google to join SoundCloud | prom-ten | qualities that we had gotten used to from Borgmon, Google's own internal monitoring system
 s| So a better one began as a pet project, and the firm took it over. | prometheus-2015 | Shortly thereafter, we decided to develop it into SoundCloud's monitoring system
@@ -202,6 +235,7 @@ s| It was free for all from the start, but they kept rather quiet about it. | pr
 d| w:Elasticsearch | He released the first version of Elasticsearch in February 2010
 d| es-15 | It all started back in February 2010 with the announcement blog post
 d| w:Elastic NV | the company was founded in 2012 in Amsterdam, Netherlands
+t| made
 s| Years before, Shay Banon was out of work in a one-room flat in London, and his wife was learning to be a chef. | banon-2012 | sitting in a one room apartment in London, with no job
 s| He began a program to search her recipes. | banon-2012 | writing "iCook" for my wife while she was studying to be a Chef at the Cordon Bleu
 s| It led him to a first search program in 2004, and years later to this. | w:Elasticsearch | Shay Banon created the precursor to Elasticsearch, called Compass, in 2004
@@ -213,6 +247,7 @@ s| The firm gave up its free license in 2021, and offered one again in 2024. | w
 =| infoq-terraform | Terraform uses a declarative language to describe resources' configurations | infoq-terraform | Providers translate Terraform configurations to low-level API interactions with the service providers
 d| hashimoto-tf | in July of 2014, we released Terraform 0.1
 d| w:HashiCorp | 101 Second Street, San Francisco, California, United States
+t| made
 s| In 2011 Amazon showed such a thing for its own computers only. | hashimoto-tf | In 2011, AWS introduced CloudFormation
 s| Mitchell Hashimoto wrote the next day that somebody should make a free one for every cloud. | hashimoto-tf | The very next day I posted a blog post on Tumblr | hashimoto-tf | I basically gave the idea for Terraform away
 s| Nobody did, so three years later his firm built it, and for a year and a half the number who fetched it hardly grew. | hashimoto-tf | So we decided to solve it ourselves | hashimoto-tf | Downloads were mostly stagnant for the first 18 months
@@ -224,6 +259,7 @@ s| In 2023 the firm put it under a stricter license, and others carried on a fre
 =| firecracker-2020 | boots to application code in less than 125ms, and allows creation of up to 150 MicroVMs per second per host
 d| firecracker-2020 | Firecracker has been used in production in Lambda since 2018, where it powers millions of workloads
 d| firecracker-2020 | Amazon Web Services
+t| made
 s| Jobs of many strangers ran on the same machine, and there were two ways to keep them apart: one safe and heavy, the other light and less safe. | firecracker-2020 | a choice between virtualization with strong security and high overhead, and container technologies with weaker security and minimal overhead
 s| "We didn't want to choose", the makers wrote. | firecracker-2020 | We built Firecracker because we didn't want to choose
 s| They threw out nearly everything a pretend computer can do and kept what a small job needs. | firecracker-2020 | are simply not implemented because they are not needed by typical serverless container and function workloads
@@ -233,6 +269,7 @@ s| They threw out nearly everything a pretend computer can do and kept what a sm
 @soft-now-state-abroad | A country that keeps a copy of itself abroad | 2017 | Treaty of June 2017 | Estonia and Luxembourg | soft | Estonia keeps copies of its most important records in a guarded room in Luxembourg that counts as Estonian ground.
 =| nbc-embassy | storing data essential to keep the Estonian government and its core public services running should the country's main servers get wiped out back home | nbc-embassy | The agreement we have with Luxembourg is that it's our territory, our jurisdiction
 d| nbc-embassy | In June 2017, the two countries signed a bilateral agreement guaranteeing that the premises of Estonia's data embassy inside Luxembourg would be "inviolable,"
+t| thought
 s| In 2007 attacks over the net had put websites of the state and of firms out of action. | nbc-embassy | In 2007, Estonia suffered a series of crippling cyberattacks that shut down private and government websites
 s| Ten lists were to go there first, such as those of people, of firms and of land. | err-embassy | covers ten priority databases | err-embassy | the business register, the population register, the cadaster
 s| The first four went over in June 2019, two years after the treaty. An American reporter was not told where the room stands. | nbc-embassy | In early June, Estonia transferred four core databases of information | nbc-embassy | the exact location of which was not disclosed to NBC News
@@ -245,6 +282,7 @@ s| No police officer of Luxembourg may go in without leave. | nbc-embassy | no L
 =| w:Diia | allows Ukrainian citizens to use digital documents on their smartphones instead of physical ones for identification and sharing purposes
 d| w:Diia | On February 6, 2020, the mobile app Diia was officially launched
 d| kyivpost-diia | presentation of the Diia mobile application developed by the Ministry of Digital Transformation to provide public services online on Feb. 6, 2020
+t| thought
 s| It began with driving licenses and car papers for nine million people. | w:Diia | 9 million Ukrainians now have access to their driver's license and car registration documents on their phones
 s| A year later parliament made the passport in the phone as good as the one in the pocket. | kyivpost-diia | The Ukrainian parliament in the second reading on March 30 passed the bill on digital passports
 ?| Ukraine is called the first country to do this with passports. India had made papers in its state app equal to paper ones in 2017, but those were licenses and certificates. | kyivpost-diia | Ukraine will become the first country in the world to make its digital and physical passports interchangeable | w:DigiLocker | Amendments made to the Information Technology Act, 2000 in February 2017 state that the documents provided and shared through DigiLocker are at par
@@ -255,6 +293,7 @@ s| A year later parliament made the passport in the phone as good as the one in 
 =| cgap-mshwari | customer airtime/M-PESA usage history to enable CBA's account opening and credit scoring | cgap-mshwari | a combined savings-and-loan product
 d| cgap-mshwari | the impressive growth of M-Shwari since its launch in November 2012
 d| cgap-mshwari | Offered as a collaboration between the Commercial Bank of Africa (CBA) and mobile network operator (MNO) Safaricom
+t| thought
 s| For many people it was the first bank account of their lives, so no bank knew anything about them. | cgap-mshwari | opening this bank account (for many, the first in their lives) takes less than a minute
 s| The telephone company did: how they bought talk time and how they sent money. | cgap-mshwari | provides access to both its know your customer (KYC) data and customer airtime/M-PESA usage history
 s| Two years on there had been more than twenty million loans. | cgap-mshwari | 20.6 million cumulative loans since launch
@@ -265,6 +304,7 @@ s| Two years on there had been more than twenty million loans. | cgap-mshwari | 
 =| tribune-mini | "mini programs," embedded apps which require no download or install
 d| technode-mini | the long-awaited WeChat mini-apps were officially launched today, January 9th, 2017
 d| w:WeChat | WeChat began as a project at Tencent Guangzhou Research and Project center in October 2010
+t| made
 s| They may not be called apps, because Apple did not allow the word. | tribune-mini | Tencent chose to use "mini programs" because Apple would not permit the use of the word "app"
 s| One of the first told you when the next bus would come. | tribune-mini | live timings for nearby bus routes
 s| A reporter who tried them on the first day found that it did not feel like fetching anything. | technode-mini | It even felt like there were no 'download' per se
@@ -275,16 +315,23 @@ s| A reporter who tried them on the first day found that it did not feel like fe
 =| w:Siri | It uses voice queries, gesture based control, focus-tracking and a natural-language user interface to answer questions, make recommendations, and perform actions
 d| sri-siri | in October 2011, Siri was unveiled as an integrated feature of the Apple iPhone 4S
 d| w:SRI International | headquarters in Menlo Park, California
+t| made
 s| It came out of a huge study, paid for by the research office of the American defense ministry, to build a helper that learns. | sri-siri | project within DARPA's Personalized Assistant that Learns (PAL) program | sri-siri | the largest-known AI project in U.S. history
 s| That helper was meant to take notes in meetings and find things on the net. | cmu-siri | find information on the Internet and perform tasks such as taking notes of meetings
 s| The people whose voices it used had recorded them years before, and did not know what for. | w:Siri | recorded their respective voices around 2005, unaware of the recordings' eventual usage
 <| smartphone | It was made to live in the smartphone, and it came as a feature of the iPhone. | sri-siri | Siri was unveiled as an integrated feature of the Apple iPhone 4S
 <| soft-speech-by-chance | Its speech recognition came from a firm that grew out of the lab where speech was worked out by asking which word a sound most likely was. | sri-speech | allowing computers to determine the probability that a sound was, in fact, a word | sri-speech | resulted in a spin-off company, Corona Corporation (renamed, Nuance Communications) | w:Siri | Siri's speech recognition engine was provided by Nuance Communications, a speech technology company
 
-@soft-now-language-of-an-island | The language named after an island | 2011 | July 2011 | Saint Petersburg | soft | A shorter and safer language that works side by side with old Java programs.
+@soft-now-language-of-an-island | Kotlin, a programming language | 2011 | July 2011 | Saint Petersburg | soft | A shorter and safer language that works side by side with old Java programs.
+a| The language named after an island
 =| kotlin-oracle | a general-purpose language that can serve as a useful tool that is safe, concise, flexible, and 100 percent Java-compatible
+x| Kotlin is a programming language, a way of writing down what a computer must do. | w:Kotlin | general-purpose high-level programming language
+x| It is made so that new pieces written in it work together with programs written in another language, Java. | w:Kotlin | is designed to interoperate fully with Java
+x| The same thing takes less writing than in Java, and one common kind of mistake happens less often. | w:Kotlin | allows for more concise syntax than Java, while null-safety features reduce a common class of runtime errors
+x| Nearly all of the best-known apps for Android phones now have some Kotlin in them. | w:Kotlin | over 95% of the top 1,000 Android apps on Google Play contain Kotlin code
 d| w:Kotlin | In July 2011, JetBrains unveiled Project Kotlin, a new JVM language
 d| kotlin-oracle | named after a Russian island off the coast of St. Petersburg, where Kotlin's Andrey Breslav and the Kotlin team reside
+t| made
 s| Java is also the name of an island, so the team picked the one in the sea near their own town. | w:Kotlin | decided to name it after an island, in imitation of the Java programming language
 s| They made tools for programmers and built the language and its tools at the same time. | kotlin-2011 | we're building first-class IDE support for Kotlin in parallel with the language itself
 s| Old programs could stay as they were: their own big tool was ten years old, and new pieces would be written beside the old ones. | kotlin-oracle | we are not going to rewrite the whole 10-year-old code base in another language
@@ -297,6 +344,7 @@ s| In 2019 Google named it the language it liked best for apps on Android phones
 =| julia-2012 | We want the speed of C with the dynamism of Ruby | w:Julia (programming language) | Performance approaching that of statically typed languages like C | julia-2012 | It already delivers on 90% of our ungracious demands
 d| w:Julia (programming language) | On 14 February 2012, the team launched a website
 d| w:Julia (programming language) | Alan Edelman, professor of applied mathematics at MIT
+t| made
 s| The four makers used a different language for every part of their work, and each was good at one thing and bad at others. | julia-2012 | each one is perfect for some aspects of the work and terrible for others
 s| Their reason for a new one began: "In short, because we are greedy." | julia-2012 | In short, because we are greedy
 s| They wanted to write sums as they stand in a book, and still use every bit of the machine. | julia-2012 | obvious, familiar mathematical notation like Matlab | julia-2012 | tight machine code using just the registers on a single CPU
@@ -309,6 +357,7 @@ s| They wanted to write sums as they stand in a book, and still use every bit of
 =| duda-2013 | entropy coding combining speed of Huffman coding with compression rate of arithmetic coding
 d| duda-abs | Submitted on 11 Nov 2013 (v1)
 d| w:Asymmetric numeral systems | introduced by Jarosław (Jarek) Duda from Jagiellonian University
+t| thought
 s| For decades you had to choose between a quick way that wasted room and a slow way that did not. | duda-2013 | allows to end this tradeoff between speed and rate
 s| Jarek Duda, a Polish scholar, found that one whole number can hold the message, where the slow way needed two. | duda-2013 | using single natural number as the state, instead of two to represent a range
 s| Yann Collet, a project manager in Paris who squeezed files as a hobby, made it run fast. | corecursive | starts very simply as a hobby and it starts in Paris in the 1990s | corecursive | Yann was a project manager who went from being burnt out on corporate life | duda-2013 | recent Yann Collet implementation [1] has 50% faster decoding than fast implementation of Huffman coding
@@ -316,20 +365,31 @@ s| Duda gave it to everybody, and was not pleased when Google later asked for a 
 <| soft-prefix-code | It is a wider form of the old short codes for common things, which it gives back when the shares are halves, quarters or eighths. | w:Asymmetric numeral systems | If symbols are assigned in ranges of lengths being powers of 2, we would get Huffman coding | duda-2013 | entropy coding combining speed of Huffman coding with compression rate of arithmetic coding
 <| binary | It bends the way of writing numbers with 0 and 1, so that the common sign takes up less room than the rare one. | duda-2013 | Two ways to asymmetrize binary numeral system
 
-@soft-now-one-helper-many-editors | One helper for every editor | 2016 | 27 June 2016 | Told in San Francisco | soft | The part that knows a programming language is a program of its own, and any editor can ask it for help.
+@soft-now-one-helper-many-editors | Language Server Protocol (for code editors) | 2016 | 27 June 2016 | Told in San Francisco | soft | The part that knows a programming language is a program of its own, and any editor can ask it for help.
+a| One helper for every editor
 =| lsp-2016 | enables a given language server to be implemented once and have different tools take advantage of it
+x| The Language Server Protocol is a set of rules by which two programs talk: a code editor and a helper that knows a programming language. | w:Language Server Protocol | the editor or IDE acts as a client and communicates with a language server that analyzes code and provides language specific functionality
+x| A code editor is the program in which people write other programs. | w:Source-code editor | is a text editor program designed specifically for editing the source code of computer programs
+x| The helper can finish a word that you have begun, and it marks mistakes. | w:Language Server Protocol | features like code completion, syntax highlighting and marking of warnings and errors
+x| Because all follow the same rules, one helper can serve many editors. | w:Language Server Protocol | lets a single language server provide language support to multiple editors
 d| lsp-2016 | June 27, 2016 by The VS Code Team
 d| lsp-2016 | Today at the DevNation conference in San Francisco
+t| thought
 s| Before, the help for each language had to be made again for each editor. | w:Language Server Protocol | rather than requiring each editor to implement its own language specific tooling
 s| The editor tells the helper about each change, and the helper answers with the mistakes it sees. | lsp-2016 | analyses this information and notifies the tool with the errors and warnings (diagnostics) that are found
 s| Microsoft gave the rules away, and makers of rival editors took them up. | lsp-2016 | The complete specification for this protocol is available in a public GitHub repository | lsp-2016 | have added it to the next generation Eclipse IDE
 <| soft-now-page-with-types | The rules began as the ones that the helper for TypeScript already used. | lsp-history | The protocol used the TypeScript server protocol as a starting point
 
-@soft-now-eleven-lines | Eleven lines that stopped the web's builders | 2016 | 22 March 2016 | Oakland, California | soft | One man takes his tiny programs off a shared shelf, and thousands of projects can no longer be put together.
+@soft-now-eleven-lines | Left-pad incident | 2016 | 22 March 2016 | Oakland, California | soft | One man takes his tiny programs off a shared shelf, and thousands of projects can no longer be put together.
+a| Eleven lines that stopped the web's builders
 =| npm-leftpad | This impacted many thousands of projects | npm-leftpad | all failed when requesting the now-unpublished | npm-leftpad | Azer unpublished his kik package and 272 other packages
+x| This is an event, not a machine: a tiny program was taken off the internet, and thousands of bigger programs that used it could not be built. | w:Npm left-pad incident | thousands of software projects that used left-pad as a dependency | w:Npm left-pad incident | were unable to be built or installed | w:Npm left-pad incident | rendering it no longer publicly accessible on npm
+x| The tiny program, left-pad, did one small job: it put extra letters or signs in front of a piece of text. | w:Npm left-pad incident | The package repetitively prepends characters to a string using a loop
+x| It lay in npm, a store on the internet from which programmers fetch ready-made parts. | w:Npm | an online database of public and paid-for private packages, called the npm registry | w:Npm | The registry is accessed via the client
 d| npm-leftpad | Shortly after 2:30 PM (Pacific Time) on Tuesday, March 22, we began observing hundreds of failures per minute
 d| w:Npm left-pad incident | On March 22, 2016, programmer Azer Koçulu took down the left-pad package
 d| w:Npm left-pad incident | Azer Koçulu, an independent programmer based in Oakland, California
+t| thought
 s| A firm called Kik wanted the name of one of his programs, and the keepers of the shelf gave it to the firm. | npm-leftpad | we concluded that the package name "kik" ought to be maintained by Kik
 s| He took all his programs away, and one of them was left-pad, which only fills up a word on the left. | npm-leftpad | One of those was left-pad | w:Npm left-pad incident | The package repetitively prepends characters to a string using a loop
 s| It had eleven lines, and it had come into many projects by way of other parts. | w:Npm left-pad incident | consisting of only 11 lines of code in the final version | npm-leftpad | dependent projects — and their dependents, and their dependents… — all failed
@@ -343,6 +403,7 @@ s| So the keepers of the shelf brought the old one back from a stored copy. Afte
 d| lwn-bpf | May 21, 2014
 d| lwn-bpf | This latter-day work has been done by Alexei Starovoitov
 d| plumgrid | The company is headquartered in Sunnyvale, California
+t| made
 s| It began in 1992 as a tiny language for picking out packets on a network. | lwn-bpf | it got its start as a simple language for writing packet-filtering code for utilities like tcpdump | w:Berkeley Packet Filter | written by Steven McCanne and Van Jacobson in 1992 while at Lawrence Berkeley Laboratory
 s| Alexei Starovoitov, at a young firm for networks, had learned from a fault that he could not trust even the program that makes programs. | isovalent-ebpf | PLUMgrid was one of several startups working on SDN solutions at the time | isovalent-ebpf | Alexei realized that even the compiler cannot be fully trusted
 s| So he made a new set of orders that the system can check before it obeys. | isovalent-ebpf | Alexei decided to invent a new instruction set based on x86 assembly and get the kernel to verify the instruction set for safety
@@ -353,6 +414,7 @@ s| So he made a new set of orders that the system can check before it obeys. | i
 =| lbl-jupyter | combined codes, results, graphics, and text in a single document, but unlike some of its predecessors, it was open-source
 d| lbl-jupyter | in 2011 the team released the first version of what became the successful, browser-based IPython Notebook
 d| lbl-jupyter | an associate professor in statistics at the University of California, Berkeley
+t| made
 s| Fernando Pérez had begun it ten years before, one afternoon when he should have been doing something else. | lbl-jupyter | one afternoon, in the throes of procrastination | cdss-jupyter | when you created IPython In 2001
 s| Several tries at a page of this kind came first. | lbl-jupyter | These collaborative efforts included several prototypes of Notebooks for IPython
 s| Later it learned other languages and got a name that honors Galileo's notes on the moons of Jupiter. | w:Project Jupyter | Its name and logo are an homage to Galileo's discovery of the moons of Jupiter
@@ -363,6 +425,7 @@ s| Later it learned other languages and got a name that honors Galileo's notes o
 @soft-now-ask-the-earth | Forty years of the Earth, ready for questions | 2010 | 2 December 2010 | Shown in Cancún, Mexico | soft | Satellite pictures of the whole Earth lie ready beside Google's own computers, and a researcher sends in a question.
 =| nasa-ee | a cloud computing platform for accessing and processing Landsat images of the planet going back about 40 years
 d| usgs-ee | On December 2, 2010, Google.org launched their new Earth Engine in Cancun, Mexico
+t| made
 s| One picture had once cost up to 4,400 dollars, and few could pay that. | nasa-ee | their cost per scene had gone up as high as $4,400, which very few people could afford
 s| In 2008 the American survey gave them all away. | nasa-ee | to distribute those data at no cost to those requesting it
 s| To show how the land had changed, the makers went through two million pictures and picked the best view of every spot. | nasa-ee | sifted through more than 2 million Landsat images to find the best representation of every individual pixel
@@ -372,6 +435,7 @@ s| To show how the land had changed, the makers went through two million picture
 @soft-now-page-without-net | A web page that works with no net | 2014 | First draft 8 May 2014 | A draft for all browsers | soft | A small helper program stays in the browser and answers for the website when there is no connection.
 =| archibald-draft | It's like having a proxy server running on the client | archibald-draft | get to first render with cached trains without hitting the network
 d| archibald-draft | Posted 08 May 2014 with an unbecoming amount of excitement
+t| made
 s| Older ways gave the browser a list of what to keep, and they had failed one after another. | sw-explainer | the long lineage of declarative-only solutions (Google Gears, Dojo Offline, and HTML5 AppCache) have failed to deliver on their promise
 s| So this time the maker of the site writes the rules as a program. | sw-explainer | a largely-imperative system that puts developers firmly in control
 s| Jake Archibald showed it with pictures of trains that came up without the net, on a day when no browser could do it yet. | archibald-draft | a silly little demo app that pulls pictures of trains from Flickr | archibald-draft | the browser doesn't support service workers (which is all of them at the moment)
@@ -381,6 +445,7 @@ s| Jake Archibald showed it with pictures of trains that came up without the net
 @soft-now-identity-kit | A kit to build a country's identity cards | 2018 | 2018 | Bangalore, India | soft | A free set of programs with which any country can give its people a proof of who they are, and own the system.
 =| gates-mosip | an open-source, customizable digital identity solution called Modular Open Source Identity Platform (MOSIP) that is available to all countries for free
 d| iiitb-mosip | is a IIIT-Bangalore project, established in 2018
+t| made
 s| India's own system could not be handed on, because it belonged to the state. | gates-mosip | because those systems were owned by the governments that developed them
 s| Countries that bought one from a firm could not change it or leave. | gates-mosip | governments could not customize it without tying themselves—financially and functionally—to a given vendor
 s| Morocco said yes before a line of it was written. | gates-mosip | Morocco signed up before the MOSIP programmers had written a single line of code
@@ -392,6 +457,7 @@ s| By early 2026 it had signed papers with 29 countries. | mosip-2026 | MOSIP is
 @soft-now-many-small-networks | Social networks that talk to each other | 2018 | 23 January 2018 | Agreed across the world | soft | You join one small site, and still follow people on thousands of others, as with e-mail.
 =| activitypub-2018 | so decentralized websites can share information
 d| activitypub-2018 | W3C Recommendation 23 January 2018
+t| thought
 s| One that uses these rules is Mastodon, begun in 2016 by Eugen Rochko, who had studied in Jena in Germany. | mastodon-2y | Mastodon was first announced to the public through Hacker News, a link aggregator site for programmers, on October 6, 2016 | w:Eugen Rochko | studied computer science at the University of Jena
 s| The older rules for such talk were a patchwork that was hard to build and fit only for short posts. | w:ActivityPub | prompted by the complexity of OStatus, the most commonly used protocol at the time | w:ActivityPub | OStatus was also only designed to work with microblogging services
 s| Each person has an inbox and an outbox, like a desk. | activitypub-2018 | An inbox: How they get messages from the world | activitypub-2018 | An outbox: How they send messages to others
@@ -405,6 +471,7 @@ d| quic-2017 | We launched an early version of QUIC as an experiment in 2013
 d| w:QUIC | It was first implemented and deployed in 2012 and was publicly announced in 2013
 d| chromium-2013 | Thursday, June 27, 2013
 d| w:Google | Mountain View, California
+t| thought
 s| The old rules for the net sit deep inside every computer and in boxes on the way, so changing them takes ten years. | quic-2017 | simple protocol changes are now expected to take upwards of a decade to see significant deployment
 s| Jim Roskind and others at Google went round that: they built on the plainest kind of packet and put the new rules on top. | w:QUIC | initially designed by Jim Roskind at Google | chromium-quic | QUIC is a new multiplexed transport built on top of UDP
 s| They hid nearly all of it by a cipher, so that no box on the way could change it or come to lean on how it looked. | quic-2017 | preventing modification and limiting ossification of the protocol by middleboxes
@@ -416,15 +483,21 @@ s| In 2021 it became a rule for the whole net. | w:QUIC | In May 2021, the IETF 
 =| raft-2014 | log entries only flow from the leader to other servers | raft-2014 | Raft is a consensus algorithm for managing a replicated log
 d| raft-2014 | Published May 20, 2014
 d| raft-2014 | Diego Ongaro and John Ousterhout Stanford University
+t| thought
 s| The method in use was so hard that people who built with it, and their students, got lost. | raft-2014 | both system builders and students struggle with Paxos
 s| Diego Ongaro and John Ousterhout set out to make one that is easy to understand, which is a rare aim. | raft-2014 | Our approach was unusual in that our primary goal was understandability
 s| They tested it like a school lesson: 43 students learned both, and 33 did better on the new one. | raft-2014 | A user study with 43 students at two universities | raft-2014 | 33 of these students were able to answer questions about Raft better than questions about Paxos
 <| soft-agreement | It gives the same result as the older way of agreeing by votes, with the parts laid out plainly. | raft-2014 | It produces a result equivalent to (multi-)Paxos, and it is as efficient as Paxos
 
-@soft-now-same-to-the-bit | Two bakers, the same loaf | 2013 | 15 August 2013 | Vaumarcus, Switzerland | soft | Anybody can make a program again from its text and get exactly the same file, so it shows when somebody has slipped something in.
+@soft-now-same-to-the-bit | Reproducible builds of software | 2013 | 15 August 2013 | Vaumarcus, Switzerland | soft | Anybody can make a program again from its text and get exactly the same file, so it shows when somebody has slipped something in.
+a| Two bakers, the same loaf
 =| repro-def | any party can recreate bit-by-bit identical copies of all specified artifacts | w:Reproducible builds | deterministic compilation can prove that the binary was compiled from trusted source code
+x| Reproducible builds are a way of making software so that anybody who makes it again gets exactly the same file. | repro-def | any party can recreate bit-by-bit identical copies of all specified artifacts
+x| People write a program as text that they can read, and then another program, the compiler, turns it into a form for the computer. | w:Source code | is human readable plain text | w:Compiler | translates a program from high-level source code to a lower-level representation
+x| If your file differs from the one on offer, somebody may have slipped something harmful into that one. | w:Reproducible builds | provide a reliable method to detect insertion of malicious code into distributed binaries
 d| debconf-talk | DebConf day 5 (2013-08-15)
 d| w:DebConf | August 11–18 Vaumarcus, Switzerland
+t| thought
 s| It had been proposed for the free system Debian twice before, and hardly anybody cared. | repro-history | The reactions were unfortunately not really enthusiastic both times
 s| Then users of bitcoin wanted to be sure that nobody had tampered with the program they fetched. | repro-history | Users of bitcoins needed a way to trust that they were not downloading corrupted software
 s| At a summer meeting thirty people came to a talk put on at the last minute. | repro-history | Even scheduled at the last minute, there was still about thirty attendees who were very much interested
@@ -433,4 +506,4 @@ s| In the first big trial, soon after, 24 in 100 of some 5,000 programs came out
 ?| The meeting of 2013 was not the beginning. The builders of bitcoin had a program for it in 2011. | repro-history | The interest on reproducible builds picked up again with Bitcoin | repro-history | Initial versions of Gitian were written in 2011 to solve the problem
 W| 20 | It had been done in the early 1990s for some tools, but the people of Debian learned of that only in 2017. | repro-history | implemented for GNU tools in the early 1990s (which we learned, much later in 2017)
 <| free-software | You must have the text of the program to make it again. | repro-def | given the same source code, build environment and build instructions
-<| compiler | It asks that the program which makes programs gives the same answer each time. | w:Reproducible builds | the compilers must not introduce non-determinism themselves
+<| compiler | A compiler turns the text of a program into the file that runs, so it must turn the same text into the same file every time. | w:Compiler | translates a program from high-level source code to a lower-level representation | w:Reproducible builds | the compilers must not introduce non-determinism themselves

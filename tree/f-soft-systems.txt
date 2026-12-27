@@ -1,8 +1,13 @@
 # Operating systems. How to write it: README.txt.
 
-@soft-interrupt | The machine can be interrupted | 1954 | 1954 | United States | soft | A way for a printer or a tape to break into a running program, get served, and let the program carry on.
+@soft-interrupt | Interrupt (signal to a computer) | 1954 | 1954 | United States | soft | A way for a printer or a tape to break into a running program, get served, and let the program carry on.
+a| The machine can be interrupted
 =| beast | the program under execution is interrupted after the current instruction and in such a fashion that it can be resumed at a later moment
+x| An interrupt is a signal that makes a computer stop what it is doing for a moment and take care of something else. | w:Interrupt | the processor will suspend its current activities, save its state, and execute a function called an interrupt handler
+x| When you press a key, the keyboard sends one, the computer reads the key, and then it goes on where it was. | w:Interrupt | pressing a keyboard key or moving a mouse plugged into a PS/2 port triggers hardware interrupts | w:Interrupt | allowing the software to resume normal activities after the interrupt handler finishes
+x| Without interrupts, a computer has to ask each device again and again if it is ready. | w:Interrupt | eliminating unproductive waiting time in polling loops waiting for external events | w:Polling (computer science) | waits for an external device to check for its readiness or state
 d| interrupts | The DYSEAC was delivered to the Army in 1954, and papers describing the DYSEAC were published that same year.
+t| made
 s| The DYSEAC was a computer for the US Army that rode in two truck trailers. | interrupts | DYSEAC was a mobile computer (carried in two tractor trailers at 12 and 8 tons, respectively!) built for the US Army Signal Corps.
 s| Before this, a program had to keep stopping to ask if a device was done, and asking often slowed the work. | beast | probing with high frequency could noticeably slow down the computation
 s| The Dutch programmer Edsger Dijkstra panicked when he first heard of the idea, in about 1957, because the machine would no longer do the same thing twice. | beast | I guess early 1957 ... I remember that I panicked, being used to machines with reproducible behaviour
@@ -10,10 +15,15 @@ s| The Dutch programmer Edsger Dijkstra panicked when he first heard of the idea
 <| computer | What gets interrupted is a program that is already running in a computer. | beast | it is a pity to force for that whole period the calculator to idleness
 <| stored-program | The programs sit in the machine's memory, so it can leave one there, run another, and come back to its place. | interrupts | DYSEAC had two program counters, and an I/O signal caused execution to switch from one PC to the other.
 
-@soft-batch-monitor | One job after another by itself | 1956 | 1956 | General Motors and North American Aviation, US | soft | A small program that stays in the computer and starts the next person's job as soon as the last one ends.
+@soft-batch-monitor | Batch monitor, an early operating system | 1956 | 1956 | General Motors and North American Aviation, US | soft | A small program that stays in the computer and starts the next person's job as soon as the last one ends.
+a| One job after another by itself
 =| w:GM-NAA I/O | The main function of GM-NAA I/O was to automatically execute a new program once the one that was being executed had finished
+x| A batch monitor is a computer program that runs a pile of other programs one after another. | w:Batch processing | Programs called monitors, the forerunners of operating systems, were developed which could process a series, or "batch", of programs
+x| It is loaded first and starts the first job; when that job ends, it takes over again and starts the next one. | w:Batch processing | The monitor would be loaded into the computer and run the first job of the batch | w:Batch processing | At the end of the job it would regain control and load and run the next until the batch was complete
+x| On early computers each person had the whole machine for a set time, and much of that time went into getting ready. | w:Batch processing | Early computers were capable of running only one program at a time | w:Batch processing | Each user had sole control of the machine for a scheduled period of time | evolution | Each user was allocated a minimum 15-minute slot, of which time he usually spent 10 minutes in setting up the equipment
 d| patrick | It first ran production in 1956 and greatly increased the number of jobs per day a 704 could process.
 d| patrick | resulted in a joint operating system development project between GMR and North American Aviation
+t| made
 s| In 1954 each programmer came in person and worked the computer by hand. | patrick | In 1954, the mode of operation was: programmer present and (personally) operating the control console.
 s| At General Motors a person got at least 15 minutes and spent about 10 of them setting up. | evolution | Each user was allocated a minimum 15-minute slot, of which time he usually spent 10 minutes in setting up the equipment
 s| The wasted time cost 146,000 dollars a month. | evolution | The cost of the wasted computer time was $146,000 per month
@@ -23,10 +33,16 @@ s| With the new system, a job that failed no longer stopped the line. | patrick 
 <| tape-recorder | Jobs were first copied from slow card readers to magnetic tape, which the computer could read faster. | evolution | used a satellite computer to input a batch of jobs from punched cards to a magnetic tape
 <| soft-user-group | It was built as a joint project of the members of the club of computer owners who swapped programs. | patrick | My design was presented at SHARE (7), and resulted in a joint operating system development project
 
-@soft-multiprogramming | Several programs at once | 1961 | 1961 | Manchester, England | soft | One computer keeps several programs in memory and works on another while one of them waits for a slow device.
+@soft-multiprogramming | Multiprogramming (computer multitasking) | 1961 | 1961 | Manchester, England | soft | One computer keeps several programs in memory and works on another while one of them waits for a slow device.
+a| Several programs at once
 =| evolution | Interrupts enabled a processor to simulate concurrent execution of multiple programs and control simultaneous input/output operations. This form of concurrency became known as multiprogramming.
+x| Multiprogramming is a way to let one computer work on several programs in turn. | w:Computer multitasking | enables multiple programs to be concurrently loaded and executed into a computer's memory, allowing the CPU to switch between them swiftly
+x| A program often has to wait, for a person or for a slow device, and the computer uses that time for another program. | w:Computer multitasking | when a program is waiting for some external event such as a user input | w:Computer multitasking | the central processor can still be used with another program
+x| It notes where it stopped, so that it can go on from there later. | w:Computer multitasking | automatically interrupts the running program, saving its state
+x| Before, the costly machine stood still while a slow device did its part. | w:Computer multitasking | CPU time was expensive, and peripherals were very slow | w:Computer multitasking | would have to stop executing program instructions while the peripheral processed the data
 d| evolution | The Atlas supervisor. Tom Kilburn, R. Bruce Payne and David J. Howarth (1961)
 d| evolution | pioneered on the Atlas computer at Manchester University in the early 1960s
+t| made
 s| Christopher Strachey had set out the idea in 1959, to stop computers from waiting for slow devices. | evolution | Christopher Strachey (1959) wrote the first seminal paper on multiprogramming. | evolution | It was mainly about multiprogramming (to avoid waiting for peripherals)
 s| On the Atlas, a program called the supervisor ran the machine with little help from people. | londonatlas | which drove the system with a minimum of human intervention
 s| The plan was printed in 1961, but the finished supervisor was only put in place in January 1964. | evolution | The Atlas supervisor. Tom Kilburn, R. Bruce Payne and David J. Howarth (1961) | w:Atlas (computer) | It was not until January 1964 that the final version of Supervisor was installed
@@ -39,10 +55,16 @@ s| One historian called the Atlas supervisor the first operating system we would
 <| core-memory | Several programs can sit in memory together only if the memory is large and fast, and big core memories gave that. | evolution | In the 1960s large core memories, secondary storage with random access, data channels, and hardware interrupts changed operating systems radically.
 ~| soft-batch-monitor | Even when jobs started by themselves, the computer ran only one at a time and the rest waited, so people wanted several at once. | evolution | And the first computers could only execute one program at a time.
 
-@soft-virtual-memory | Memory that looks bigger than it is | 1962 | 1962 | Manchester, England | soft | The computer moves pieces of a program between small fast memory and big slow storage by itself, so the programmer sees one large memory.
+@soft-virtual-memory | Virtual memory | 1962 | 1962 | Manchester, England | soft | The computer moves pieces of a program between small fast memory and big slow storage by itself, so the programmer sees one large memory.
+a| Memory that looks bigger than it is
 =| londonatlas | the user programmed the machine as if all the store was immediate access store
+x| Virtual memory is a trick that lets a computer act as if it had more memory than it really has. | w:Virtual memory | reference more memory than is physically present in the computer
+x| Only a part of a program lies in the memory, and the rest waits in a larger store, such as a disk. | w:Virtual memory | utilizing, e.g., disk storage, to provide a virtual address space that can exceed the capacity of real memory | w:Virtual memory | combines active RAM and inactive memory on DASD to form a large range
+x| The memory is cut into equal pages, and the computer brings each one in from the larger store when it is needed. | evolution | The core store is divided into 512 word "pages" | evolution | transfers blocks of information between the core and drum store as required
+x| Before, the programmer had to plan all that moving to and fro. | w:Virtual memory | had to contain logic for managing primary and secondary storage
 d| w:Virtual memory | The first Atlas was commissioned in 1962 but working prototypes of paging had been developed by 1959.
 d| evolution | pioneered on the Atlas computer at Manchester University in the early 1960s
+t| made
 s| The Atlas had a small fast memory and a drum six times as large. | evolution | demand paging between a core memory of 16 K and a drum of 96 K words
 s| It cut its memory into equal pages, and moving them to and from the drum was automatic. | evolution | The core store is divided into 512 word "pages" ... drum transfers are performed automatically
 s| Les Comeau later studied paging and decided that thrashing had been the basic problem of the Atlas. | varian | Les Comeau later spent some time studying thrashing | varian | concluded that thrashing had been the basic problem with the Ferranti Atlas machine
@@ -51,9 +73,15 @@ s| Virtual memory also ended a chore: planning the moves of data between main an
 ~| core-memory | Fast core memory was small, so people wanted the drum to stand in for the rest. | evolution | the supervisor transfers blocks of information between the core and drum store as required
 <| soft-multiprogramming | The program that shared out the machine also decided where each page sat. | evolution | the physical location of each block of information is not specified by the program, but is controlled by the supervisor
 
-@soft-locks | A flag that keeps programs apart | 1963 | 1962 or 1963 | Netherlands | soft | A shared flag, called a semaphore, that makes one program wait while another uses the same thing.
+@soft-locks | Semaphore (programming) | 1963 | 1962 or 1963 | Netherlands | soft | A shared flag, called a semaphore, that makes one program wait while another uses the same thing.
+a| A flag that keeps programs apart
 =| ewd123 | represent the only way in which the concurrent processes may access the semaphores ... used to solve the mutual exclusion problem
+x| A semaphore is a number that computer programs check before they use something that they share. | w:Semaphore (programming) | used to control access to a common resource by multiple threads or processes | ewd123 | The semaphores are essentially non-negative integers
+x| Think of a library with ten study rooms, where a clerk at the desk knows how many are free. | w:Semaphore (programming) | a physical library has ten identical study rooms, to be used by one student at a time | w:Semaphore (programming) | the clerk at the front desk knows only the number of free rooms available
+x| The clerk takes one off the number when a student gets a room, and adds one when the room is given back. | w:Semaphore (programming) | When a student requests a room, the clerk decreases this number | w:Semaphore (programming) | When a student releases a room, the clerk increases this number
+x| When no room is free, the next student has to wait. | w:Semaphore (programming) | If no rooms are free, students wait at the desk until someone relinquishes a room
 d| w:Semaphore (programming) | invented by Dutch computer scientist Edsger Dijkstra in 1962 or 1963
+t| thought
 s| When two programs share something, only one may be in the risky part of its work at any moment. | ewd123 | at any moment at most one of the two is engaged in its critical section
 s| At first people doubted that the problem could be solved, until the mathematician Dekker did it. | ewd123 | started to doubt whether it could be solved at all | ewd123 | To the Dutch mathematician Th.J.Dekker the credit is due for the first correct solution.
 s| But a waiting program had to keep asking if it was its turn, and that wasted the machine. | ewd123 | there are at least two ways in which this active way of waiting can be very expensive
@@ -61,22 +89,33 @@ s| Edsger Dijkstra took the words from the railway: the flags were first called 
 ~| soft-interrupt | Interrupts came at moments nobody could foresee and made the machine hard to control, a fault the flag puts right. | beast | the interrupt mechanism turned the computer into a nondeterministic machine with a nonreproducible behavior
 <| soft-multiprogramming | It makes programs that share one machine wait for each other, so there had to be such sharing. | beast | one wants to avoid in a multiprogramming system the so-called
 
-@soft-folders | Files in folders | 1965 | planned in 1965, running by 1968 | Massachusetts and New Jersey, US | soft | Files kept by name inside folders, and folders inside other folders, like branches of a tree.
+@soft-folders | File folders (directories) | 1965 | planned in 1965, running by 1968 | Massachusetts and New Jersey, US | soft | Files kept by name inside folders, and folders inside other folders, like branches of a tree.
+a| Files in folders
 =| daley | the file structure may be thought of as a tree of files, some of which are directories
+x| A folder, or directory, is a place in a computer that holds files, and it can hold more folders too. | w:Directory (computing) | contains references to other computer files, and possibly other directories | w:Directory (computing) | directories are known as folders or drawers
+x| All folders together are like a tree: from one root, branches lead to folders, and from those to more folders and files. | daley | may be thought of as a tree of files, some of which are directories | daley | The exception is the root directory, or root
+x| Things that belong together go in the same folder, as in an office cabinet. | w:Directory (computing) | Files are organized by storing related files in the same directory | w:Directory (computing) | the traditional office filing cabinet
 d| daley | 1965 Fall Joint Computer Conference
 d| daley | P. G. Neumann Bell Telephone Laboratories, Inc. Murray Hill, New Jersey
 d| daley | supported (in part) by Project MAC, an M.I.T. research program
 d| chrono | 10/68 Demonstrable Initial Multics milestone (8 users).
+t| thought
 s| The plan was made for Multics, a big shared computer system. | daley | as implemented in the Multics system
 s| A name only had to be unique inside its own folder. | daley | An entry name need be unique only within the directory in which it occurs.
 s| The person no longer had to know where on the disk a file sat. | daley | All physical addressing of a multilevel complex of secondary storage devices is done by the file system, and is not seen by the user.
 <| hard-disk | Files can be kept in the machine only if big storage that the machine reaches by itself, such as a disk, is there. | daley | all users are to be able to retain as much information as they wish in machine-accessible secondary storage
 ~| time-sharing | With many people on one computer at once, boxes of cards and tapes no longer did, so files kept inside the machine were wanted. | daley | During on-line interaction, user owned off-line detachable storage media such as cards and tape become highly undesirable.
 
-@soft-command-shell | The shell | 1965 | end of 1964 or early 1965 | Massachusetts, US | soft | A program that takes the commands you type and runs them, and can run a whole list of them while you are away.
+@soft-command-shell | Shell, a program that takes commands | 1965 | end of 1964 or early 1965 | Massachusetts, US | soft | A program that takes the commands you type and runs them, and can run a whole list of them while you are away.
+a| The shell
 =| pouzin | a sort of shell driving the execution of command scripts, with argument substitution | ritchie | a simple command interpreter (shell)
+x| A shell is the program that stands between you and the inside of a computer: you type a command, and it has the computer do it. | w:Shell (computing) | is a computer program that provides relatively broad and direct access to the system on which it runs | w:Shell (computing) | Most shells are command-line interface (CLI) programs
+x| It is called a shell because it lies like a thin skin around the operating system, the program that runs the computer. | w:Shell (computing) | how it is a relatively thin layer around an operating system
+x| You can also write many commands in a list, called a script, and the shell runs them all. | w:Unix shell | can be used either interactively or for writing a shell script
+x| That is handy for a dull job that must be done over and over. | pouzin | It was quite neat for boring and repetitive tasks
 d| pouzin | And I coined the word "shell" to name it. It must have been at the end of 64 or beginning of 65.
 d| pouzin | I was at MIT on the computer center staff at that time.
+t| made
 s| Louis Pouzin wrote dozens of commands for a shared computer at MIT and wanted to build new ones out of old ones. | pouzin | commands should be usable as building blocks for writing more commands
 s| People loved his first version, called RUNCOM, because it worked through the night for them. | pouzin | it became possible to go home in the evening while leaving behind long runcoms executing overnight
 s| He then coined the word "shell" in a plan for the next system, Multics, and Glenda Schroeder of MIT and a man from General Electric built it after he left. | pouzin | And I coined the word "shell" to name it. | pouzin | It was used after I left for writing the first Multics shell. | pouzin | Glenda Schroeder (MIT) and a GE man did it.
@@ -85,9 +124,14 @@ s| For the command language he took a plan from Christopher Strachey, a British 
 <| time-sharing | The first version was written for CTSS, the shared computer at MIT where people typed and got answers. | pouzin | After having written dozens of commands for CTSS
 <| soft-subroutine-library | Commands can be put together into new commands, an idea taken from the library of ready-made program parts. | pouzin | commands should be usable as building blocks for writing more commands, just like subroutine libraries
 
-@soft-one-system-many-machines | One system for a family of machines | 1966 | 1966 | United States | soft | IBM's OS/360, one operating system meant for a whole family of computers, small and large.
+@soft-one-system-many-machines | OS/360, an operating system | 1966 | 1966 | United States | soft | IBM's OS/360, one operating system meant for a whole family of computers, small and large.
+a| One system for a family of machines
 =| w:OS/360 and successors | batch processing operating system developed by IBM for their then-new System/360 mainframe computer, announced in 1964
+x| OS/360 is an operating system, the program that manages a computer and serves all the other programs on it. | w:OS/360 and successors | is a discontinued batch processing operating system developed by IBM | w:Operating system | manages computer hardware and software resources and provides common services for computer programs
+x| It was written for the IBM System/360, a family of computers that ran from small ones to very large ones. | w:OS/360 and successors | for their then-new System/360 mainframe computer | w:IBM System/360 | a complete range of sizes from small, entry-level machines to large mainframes
+x| It took in jobs in batches and worked through them with hardly any help from people. | w:OS/360 and successors | enable the system to operate with virtually no manual intervention
 d| w:OS/360 and successors | Initial release March 31, 1966
+t| made
 s| Before, a customer who bought a new computer often had to throw the old programs away and start again. | ibm360 | anyone buying a new computer system had to scrap their existing programs and start from scratch
 s| IBM decided that all its new machines should run the same programs. | chm360 | from smallest to largest models, these machines would run the same programs and use the same tapes, disks, and printers
 s| The system needed more memory than IBM had planned. | w:OS/360 and successors | IBM failed to meet OS/360's memory usage goal, and it required 44 KiB for even limited production.
@@ -96,10 +140,15 @@ s| So the smaller machines got simpler systems of their own, and the one system 
 <| hard-disk | It required at least one disk or drum from which a program could reach any piece at once. | w:OS/360 and successors | one of the earliest operating systems to require the computer hardware to include at least one direct access storage device
 <| machines-one-family | It was written for the System/360 family of computers, which was new. | w:OS/360 and successors | batch processing operating system developed by IBM for their then-new System/360 mainframe computer, announced in 1964
 
-@soft-virtual-machine | A computer inside a computer | 1967 | 1967 | Cambridge, Massachusetts, US | soft | A program that gives each user what looks like a whole computer of their own, inside one real computer.
+@soft-virtual-machine | Virtual machine | 1967 | 1967 | Cambridge, Massachusetts, US | soft | A program that gives each user what looks like a whole computer of their own, inside one real computer.
+a| A computer inside a computer
 =| varian | Each user would have a complete System/360 virtual machine
+x| A virtual machine is a computer that is only pretended by a program, but works like a real one. | w:Virtual machine | is the virtualization or emulation of a computer system | w:Virtual machine | provide the functionality of a physical computer
+x| One real computer can carry several of them, and each is kept apart from the others. | w:Virtual machine | allowing for multiple environments that are isolated from one another
+x| Each can run its own operating system, the program that runs a computer, and to have several of those on one machine was the first reason for it. | w:Virtual machine | The desire to run multiple operating systems was the initial motive for virtual machines
 d| varian | CP-40 and CMS were put into production with a regular user schedule in January, 1967.
 d| varian | IBM Cambridge Scientific Center Report 320-2007, Cambridge, Mass.
+t| made
 s| Robert Creasy and Les Comeau worked out the design in the last week of 1964. | varian | Back during that last week of 1964, when they were happily working out the design for the Control Program, Creasy and Comeau
 s| The idea had been talked about before, but nobody had really built it. | varian | had been bruited about a bit before then, but it had never really been implemented
 s| It turned out to need little new hardware and little software. | varian | with really very minor hardware changes and not much software
@@ -108,12 +157,13 @@ s| Bob Adair said that if they could run two virtual machines they could run any
 s| Creasy said he made the choice to build it on a bus from Arlington to Cambridge, in the last days of 1964. | varian | after making the decision while on an MTA bus from Arlington to Cambridge | varian | I launched the effort between Xmas 1964 and year's end
 ~| time-sharing | Many people shared one computer, and a pretend computer for each was the cleanest way to keep them safe from one another. | varian | One of the CTSS programmers was Robert Creasy, who was later to become the leader of the CP-40 project. | varian | the cleanest way to protect users from one another
 <| soft-virtual-memory | It took the idea of pretend memory further, and gave each user a whole pretend computer. | varian | a system that would provide not only virtual memory, but also virtual machines
-<| soft-one-system-many-machines | The pretend machine copied IBM's new family of computers, as its manual described them. | varian | use the System/360 Principles of Operations manual to describe the user's interface to the Control Program | varian | OS/360 had been made to run in a virtual machine by then
+<| soft-one-system-many-machines | The pretend machine had to behave just like a real one, and the manual of IBM's new family of computers said exactly what a real one does. | varian | use the System/360 Principles of Operations manual to describe the user's interface to the Control Program | varian | OS/360 had been made to run in a virtual machine by then
 
 @soft-besm-system | Operating systems for the BESM-6 | 1967 | 1967 | Moscow | soft | The Soviet system Dispatcher-68, which let the big BESM-6 computer hold several programs at once and share out its memory.
 =| korolev | multi-program mode of problem solution, paged memory organisation with dynamic distribution of main memory
 d| korolev | In 1967 his own group produced the first operating system for BESM-6, later named "Dispatcher- 68"
 d| besm6 | Moscow Plant of Calculating and Analyzing Machines
+t| made
 s| Lev Korolev helped to design the machine and then led the group that wrote its system. | korolev | Korolev was also among the main collaborators in the creative team of BESM-6 designers.
 s| The BESM-6 could do up to a million steps a second. | besm6 | up to 1 million single-address instructions per second
 s| Later a physics institute in Dubna and Moscow State University made another system for it. | govorun | jointly developed one more operating system for BESM-6 - OS "Dubna"
@@ -125,6 +175,7 @@ s| Later a physics institute in Dubna and Moscow State University made another s
 =| denning | defined to be the collection of its most recently used pages, provides knowledge vital to the dynamic management of paged memories | denning | Before running a process we insure that there are enough pages of memory free to contain its working set
 d| denning | Gatlinburg, Tenn., October 1-4, 1967; revised November, 1967.
 d| denning | Project MAC, an M.I.T. research project
+t| thought
 s| When too many programs share a small memory, each throws out the pages of the others. | denning | displacing another's pages in an attempt to have its own pages present
 s| The machine then spends its time moving pages, which is called thrashing. | denning | This phenomenon, known as "thrashing," can easily result in a large number of programs stalled
 s| Peter Denning's cure was to look at what each program had used in the recent past. | denning | enabling us to decide which information is in use by a running program and which is not
@@ -135,6 +186,7 @@ s| Peter Denning's cure was to look at what each program had used in the recent 
 =| the | each time adding (a portion of) the next level only after the previous level has been thoroughly tested
 d| the | ACM 11 (1968), 5: 341-346.
 d| ewd123 | Department of Mathematics Technological University P.O. Box 513 EINDHOVEN
+t| made
 s| Dijkstra's team was six people, working about half their time on it. | the | a group of six people of, on the average, half time availability
 s| They wanted to know that the plan was right before they tested it. | the | its logical soundness can be proved a priori and that its implementation admits exhaustive testing
 s| Testing found only small slips, about one in every 500 instructions. | the | occurring with a density of only one error per 500 instructions
@@ -143,19 +195,30 @@ s| The bottom layer shares out the processor, so the layers above never have to 
 <| soft-virtual-memory | It moved pages between a drum and a small memory by itself, so programs saw one large memory. | evolution | It used softwareimplemented demand paging between a 512 K-word drum and a 32 K-word memory.
 <| soft-multiprogramming | It was built to keep several programs going at once, so that short jobs came back sooner. | the | A multiprogramming system has been chosen with the following objectives in mind | the | a reduction of turn around time for programs of short duration
 
-@soft-small-kernel | The nucleus of a system | 1969 | 1969 | Denmark | soft | A very small core that only starts jobs, stops them and carries messages, so that different operating systems can be built on top.
+@soft-small-kernel | RC 4000 kernel (Monitor) | 1969 | 1969 | Denmark | soft | A very small core that only starts jobs, stops them and carries messages, so that different operating systems can be built on top.
+a| The nucleus of a system
 =| nucleus | simulation of processes; communication among processes; creation, control, and removal of processes
+x| An operating system is the program that runs a computer and all the other programs on it, and its innermost part is called the kernel. | w:Operating system | is system software that manages computer hardware and software resources | w:Kernel (operating system) | is a computer program at the core of a computer's operating system
+x| The kernel of the RC 4000 computer has a few basic jobs: it starts programs, stops them and passes messages between them. | nucleus | communication among processes; creation, control, and removal of processes
+x| Everything else is an ordinary program on top, which can be changed without touching the core. | nucleus | that can be extended with a hierarchy of operating systems to suit diverse requirements
 d| evolution | RC 4000 Software: Multiprogramming System. Per Brinch Hansen (1969)
 d| nucleus | The multiprogramming system developed by Regnecentralen for the RC 4000 computer
+t| made
 s| Per Brinch Hansen saw that most systems of the day were made for one way of working. | nucleus | Most of them are based exclusively on a single mode of operation
 s| Changing to another way meant replacing the whole system, which was close to impossible. | nucleus | in most computers a serious, if not impossible
 s| So he and his colleagues Jørn Jensen and Søren Lauesen planned only a core, and let other systems grow from it. | nucleus | The design philosophy was developed by Jørn Jensen, Søren Lauesen, and the author. | nucleus | supply a system nucleus that can be extended with new operating systems in an orderly manner
 <| soft-multiprogramming | The core exists to run many jobs side by side and let them talk to each other. | nucleus | program execution and input/output are handled uniformly as parallel, cooperating processes
 ~| soft-batch-monitor | A queue of jobs run one after another was one fixed way of working, and the core was made so that other ways could be built. | nucleus | such as batch processing, priority scheduling, real-time scheduling, or conversational access
 
-@soft-pipes | Programs joined by pipes | 1972 | 1972 or 1973 | New Jersey, US | soft | A way to feed what one program prints straight into the next, so small tools can be joined into a bigger one.
+@soft-pipes | Unix pipe (joins programs) | 1972 | 1972 or 1973 | New Jersey, US | soft | A way to feed what one program prints straight into the next, so small tools can be joined into a bigger one.
+a| Programs joined by pipes
 =| ritchie | a command into which the output of the preceding command is directed as input
+x| A pipe is a link between two computer programs: the text that comes out of the first goes straight into the second. | w:Pipeline (Unix) | so that the output text of each process (stdout) is passed directly as input (stdin) to the next one
+x| You type the names of the programs in a row, with an upright bar between them. | w:Pipeline (Unix) | is to list multiple commands, separated by vertical bars
+x| One program can list your files, the next can keep only the names with a certain word, and a third can show them page by page. | w:Pipeline (Unix) | to list files in the current directory | w:Pipeline (Unix) | retain only the lines of ls output containing the string "key" | w:Pipeline (Unix) | view the result in a scrolling page
+x| Without pipes, the first program had to write its text into a file, and the second had to read that file. | w:Pipeline (Unix) | much of the time command shells passed the output file from one program as input to another
 d| ritchie | Pipes appeared in Unix in 1972, well after the PDP-11 version of the system was in operation
+t| thought
 s| Doug McIlroy asked for this in a memo in 1964 and compared it to a garden hose. | hose | We should have some ways of connecting programs like garden hose--screw in another segment
 s| He explained it on a blackboard at Bell Labs, and nothing happened. | ritchie | explained one afternoon on a blackboard, intrigued us but failed to ignite any immediate action
 s| When pipes came at last, they were an easy job. | ritchie | pipes were finally installed in the operating system (a relatively simple job)
@@ -171,15 +234,21 @@ W| 8 | The memo is from 1964, but when he explained the idea, colleagues found t
 =| liu | an optimum fixed priority scheduler possesses an upper bound
 d| liu | Journal of the Association for Computing Machinery, Vol. 20, No. 1, January 1973
 d| liu | Project MAC, Massachusetts Institute of Technology ... Jet Propulsion Laboratory, California Institute of Technology
+t| thought
 s| Some jobs must be done by a fixed time, such as turning an antenna to follow a spacecraft. | liu | Each of the tasks must be completed before some fixed time has elapsed | liu | The pointing of an antenna to track a spacecraft in its orbit is one example of such functions.
 s| If each job has a fixed rank, the safe limit can be as low as 70 percent of the machine. | liu | which may be as low as 70 percent for large task sets
 s| If the job with the nearest deadline always goes first, the machine can be filled completely. | liu | full processor utilization can be achieved by dynamically assigning priorities
 <| soft-multiprogramming | It is a proof about scheduling many programs on a single processor, a question that only arises when jobs share one. | liu | The problem of multiprogram scheduling on a single processor
 <| soft-interrupt | Real machines let an urgent job break into a running one, and the proof counts on that. | liu | the interrupt hardware of present day computers acts as a fixed priority scheduler
 
-@soft-micro-system | A system for small computers | 1974 | 1974 | Pacific Grove, California | soft | CP/M, a small operating system that let a tiny computer keep its programs and files on floppy disks.
+@soft-micro-system | CP/M, an early operating system | 1974 | 1974 | Pacific Grove, California | soft | CP/M, a small operating system that let a tiny computer keep its programs and files on floppy disks.
+a| A system for small computers
 =| cpm | allowed microprocessor designers to replace slow paper tape storage with the new fast 8′′ floppy disks
+x| CP/M is an operating system, the program that manages a computer's parts and helps its other programs do their work. | w:CP/M | is a mass-market operating system created in 1974 | cpm | the software that manages the computer hardware and provides commonly used services for application programs
+x| It keeps files in order on a disk, and it loads programs from the disk and runs them. | w:CP/M | to organize files on a magnetic storage medium, and to load and run programs stored on a disk
+x| It was made to work on computers of many makers, so a program needed far less change to run on another one. | cpm | CP/M could be ported to run on many different personal computers | w:CP/M | greatly reducing the amount of programming required to port an application to a new manufacturer's computer
 d| cpm | prototype demonstration in Kildall's backyard tool shed in Pacific Grove in the fall of 1974
+t| made
 s| Gary Kildall had a disk drive on his desk before he had any way to connect it. | cpm | I realized I had no cabinet, no cables, no power supplies, no controller, and most distressing of all, no hardware design experience
 s| So he first wrote the system on a big shared computer that pretended to be the small one. | cpm | Kildall proceeded to develop CP/M using a timesharing simulator
 s| John Torode, who had been at the same university, then improved the controller that joins the disk to the computer. | cpm | John Torode redesigned and refined our original controller
@@ -192,6 +261,7 @@ s| He later put everything that depends on one machine into a small part that ot
 =| portable | moved the UNIX system kernel, together with much of its software, from its original host machine (DEC PDP-11) to a very different machine
 d| interdata | In April 28, 1977, Unix Version 6 was booting.
 d| twoports | Reinfelds and his research team ported UNIX to Interdata 7/32 at the University of Wollongong in Australia
+t| made
 s| Two teams did it at nearly the same time, and at first neither knew of the other. | twoports | ports of UNIX at about the same time, only to find out about each other when the ports were finished
 s| In Wollongong, Richard Miller moved the core of the system on his own. | twoports | single handedly porting the kernel code and most applications
 s| The computer that ran Unix was in Sydney, 100 kilometers away. | portable | made necessary by the 100 kilometers separating the PDP-11 in Sydney from the Interdata in Wollongong
@@ -199,20 +269,30 @@ s| At Bell Labs, about 95 percent of the core of the system stayed the same, apa
 <| unix | Unix was the system that they moved to another make of computer. | twoports | so well designed that it could be picked up and ported without any consultations with the authors of the code
 <| soft-c | Almost all of Unix was written in the language C, so most of it could be kept when it moved to another machine. | portable | Almost all the programs involved are written in the C language | twoports | Porting Unix required that C "get serious" about portability.
 
-@soft-berkeley-unix | Berkeley's Unix | 1977 | 1977 | Berkeley, California | soft | A collection of extra programs for Unix, later a whole system, that students at a university put together and sent out.
+@soft-berkeley-unix | Berkeley Unix (BSD), an operating system | 1977 | 1977 | Berkeley, California | soft | A collection of extra programs for Unix, later a whole system, that students at a university put together and sent out.
+a| Berkeley's Unix
 =| mckusick | This first distribution included the Pascal system, and, in an obscure subdirectory of the Pascal source, the editor ex. | mckusick | sent out about thirty free copies of the system
+x| Berkeley Unix, or BSD, is an operating system, the program that runs a computer and all its other programs. | w:Berkeley Software Distribution | is a discontinued Unix based operating system | w:Operating system | manages computer hardware and software resources and provides common services for computer programs
+x| It grew out of Unix, a system from Bell Labs that came with its source code, the text that programmers write, so others could change it. | w:Berkeley Software Distribution | It began as an improved derivative of AT&T's original Unix developed at Bell Labs | w:Berkeley Software Distribution | included the source code to operating system, allowing university researchers to modify and extend Unix
+x| One thing Berkeley added was an editor that worked on the whole screen, where the one before worked line by line. | mckusick | Joy was finally able to write vi, bringing screen-based editing to Berkeley | mckusick | they worked to produce the line-at-a-time editor ex
 d| mckusick | Early in 1977, Joy put together the "Berkeley Software Distribution."
 d| mckusick | Professor Bob Fabry, of the University of California at Berkeley
+t| made
 s| The student Bill Joy made the tapes, answered the phone and took in people's ideas. | mckusick | Bill Joy single-handedly put together distributions, answered the phone, and incorporated user feedback into the system
 s| At first the size of a program was limited by the real memory in the machine, so the group added memory that looks bigger than it is. | mckusick | the process address space was limited by the size of the physical memory
 s| The US defense research agency wanted its research centers on one system, and it paid the group to improve theirs. | mckusick | the planners at DARPA decided that the best solution was to unify at the operating systems level | mckusick | Bob Fabry was able to get an 18-month contract with DARPA beginning in April 1980
 <| unix | It is a set of extra programs for Unix, and a Berkeley professor asked for a copy of Unix to experiment with. | mckusick | immediately became interested in obtaining a copy of the system to experiment with at Berkeley
 ~| soft-pascal | People asked for copies of Berkeley's version of the Pascal compiler, so the collection was put together and sent out. | mckusick | interest in the error recovery work in the Pascal compiler brought in requests for copies of the system
 
-@soft-chroot | A program shut in one folder | 1979 | 1979 | New Jersey, US | soft | A way to make one folder look like the whole disk to a program, so that it sees only the files inside.
+@soft-chroot | chroot (a program shut in one folder) | 1979 | 1979 | New Jersey, US | soft | A way to make one folder look like the whole disk to a program, so that it sees only the files inside.
 =| v7chroot | sets the root directory, the starting point for path names beginning with `/' | jail | a process's visibility of the file system name-space is limited to a single subtree
+x| Chroot is an order for a computer that runs the Unix system, and it shuts a program inside one folder. | w:Chroot | is a shell command and a system call on Unix and Unix-like operating systems | w:Chroot | cannot access) files outside the designated directory tree
+x| On such a computer there is one top folder, the root, and a program starts from there to find a file. | w:Root directory | the root directory is the first or top-most directory | v7chroot | sets the root directory, the starting point for path names
+x| Chroot gives the program another folder as its top, so as a rule it cannot reach any file outside. | w:Chroot | changes the apparent root directory for the current running process | w:Chroot | cannot access) files outside the designated directory tree
+x| Such a shut folder is called a jail. | w:Chroot | The modified environment is called a chroot jail
 d| chrootorigin | All derivatives of 7th edition have chroot(2) for at least 2 decades after the 7th Edition release in 1979.
 d| chrootorigin | chroot is system call 61 in 7th Edition Unix from Bell Labs
+t| made
 s| It was not made as a lock, but people used it as one. | jail | chroot(2) was never intended to be security mechanism as such
 s| Public file servers used it to keep strangers in one folder. | jail | the ftp daemon largely depended on the security provided by chroot(2)
 s| The FreeBSD system later built a stronger version on top of it, called a jail. | jail | we describe the new FreeBSD ''Jail'' facility, which provides a strong partitioning solution, leveraging existing mechanisms, such as chroot(2)
@@ -220,10 +300,15 @@ s| The FreeBSD system later built a stronger version on top of it, called a jail
 <| unix | It is one call added to the seventh edition of Unix. | chrootorigin | chroot(2) came from 7th Edition Unix
 <| soft-folders | It only makes sense where all files hang from one top folder, as in a tree of folders. | v7chroot | the starting point for path names beginning with `/'
 
-@soft-pc-dos | The system of the IBM PC | 1981 | 1981 | Seattle, US | soft | PC DOS, the program that ran the first IBM PC and its floppy disks. Microsoft sold it to other makers as MS-DOS.
+@soft-pc-dos | PC DOS, an operating system | 1981 | 1981 | Seattle, US | soft | PC DOS, the program that ran the first IBM PC and its floppy disks. Microsoft sold it to other makers as MS-DOS.
+a| The system of the IBM PC
 =| msdos | PC DOS version 1.0, which supported only floppy disks, was shipped when IBM first released their PC in August 1981. | msdos | was released to other computer manufacturers as MS-DOS 2.0
+x| PC DOS is an operating system, the program that runs a computer and lets the other programs work on it. | w:IBM PC DOS | is a discontinued disk operating system for the IBM Personal Computer | w:Operating system | manages computer hardware and software resources and provides common services for computer programs
+x| It has no pictures to click: you type a command, and it looks for the program of that name on the disk and starts it. | w:MS-DOS | A command is processed by matching input text with either a built-in command or an executable file located on the current drive
+x| Its twin MS-DOS was the main system for computers of this kind in the 1980s, until systems with pictures and windows took over. | w:MS-DOS | was the main operating system for IBM PC compatibles during the 1980s | msdos | other advanced operating systems with graphical user interfaces had taken over
 d| msdos | Version 1.0 of PC-DOS was released with the first IBM PC in August 1981.
 d| msdos | written by Tim Paterson at Seattle Computer Products (SCP)
+t| made
 s| Microsoft signed a contract with IBM for a system it did not have. | msdos | When Microsoft signed the contract with IBM in November 1980, they had no such operating system.
 s| It paid a small Seattle company 25,000 dollars for the use of one, and later 50,000 more to own it. | msdos | Microsoft originally licensed 86-DOS in December 1980 for a flat fee of $25,000. | msdos | they purchased all rights for an additional $50,000
 s| Owning it let Microsoft sell the same system to other makers of similar computers. | msdos | being able to license it to other companies making IBM-PC clones
@@ -238,6 +323,7 @@ s| The Seattle system was called QDOS, for Quick and Dirty Operating System, and
 =| qnxstory | it handled task scheduling, message passing, and task priority. | qnxstory | Everything else was implemented in services that used the microkernel's message passing to communicate with each other
 d| w:QNX | In 1982, the first version of QUNIX was released for the Intel 8088 CPU.
 d| qnxdocs | founded in 1980 by Dan Dodge and Gordon Bell (both graduates of the University of Waterloo in Ontario, Canada)
+t| made
 s| Two students in Waterloo had to build such a system for a course. | qnxstory | students were expected to implement a real-time system of their own
 s| They thought businesses would buy one and started a company. | w:QNX | Both were convinced there was a commercial need for such a system
 s| They called it QUNIX, until the owners of the name Unix wrote to them. | qnxdocs | After a polite letter from AT&T's lawyers (who owned the "UNIX" trademark at the time), the product's name changed
@@ -248,15 +334,22 @@ s| They called it QUNIX, until the owners of the name Unix wrote to them. | qnxd
 =| w:ITRON project | targeted for consumer electronic devices, such as mobile phones and fax machines | w:ITRON project | Various vendors sell their own implementations of the RTOS. | tron | making open specification and open source code available
 d| tron | TRON1 Project is a computer architecture development project by collaboration of industry and academia, and started in 1984.
 d| w:TRON project | The project was started by Ken Sakamura of the University of Tokyo in 1984.
+t| thought
 s| The University of Tokyo calls it an open project with companies, which was rare at the time. | tokyo | 当時としては珍しいオープンイノベーション型のプロジェクトでした
 s| It wrote down how a system should behave, and each company made its own version. | w:TRON project | In 1985, NEC announced the first ITRON implementation based on the ITRON/86 specification.
 s| A yearly survey, taken by the group behind it at a trade show in Japan, put its systems at about 60 percent of the market for such devices in 2016. | w:ITRON project | conducted every year by TRON Forum at the Embedded Technology | w:ITRON project | in the FY 2016 survey, TRON OSs (including ITRON specification OS and T-Kernel) accounted for around 60% of the embedded systems market
 <| processor | It was made for the small computers inside other things, and one version was cut down to fit a single chip. | tron | real-time OSs (RTOSs) for embedded systems | w:ITRON project | a subset specification for small-scale 8-16-bit single-chip microprocessors
 
-@soft-mach | Micro-kernel | 1986 | 1986 | Pittsburgh, US | soft | Mach, a system whose core offers jobs, memory and messages, so that other parts of the system can be ordinary programs.
+@soft-mach | Mach, a microkernel | 1986 | 1986 | Pittsburgh, US | soft | Mach, a system whose core offers jobs, memory and messages, so that other parts of the system can be ordinary programs.
+a| Micro-kernel
 =| machvm | Mach permits system services and resources to be managed by user-state tasks
+x| Mach is a kernel, the core of an operating system, and an operating system is the program that runs a computer. | w:Mach (kernel) | is an operating system kernel developed at Carnegie Mellon University | w:Kernel (operating system) | is a computer program at the core of a computer's operating system | w:Operating system | is system software that manages computer hardware and software resources
+x| A microkernel is a core that does as little as it can. | w:Microkernel | is the near-minimum amount of software that can provide the mechanisms needed to implement an operating system
+x| Other work, such as looking after files, is done by programs outside the core. | w:Microkernel | file systems, are typically removed from the microkernel and are instead run in user space
+x| In older systems that work sat inside one big core, and it took great care to change anything there. | w:Microkernel | This code was normally located in the monolithic kernel, and thus required considerable work and careful code management to work on
 d| machvm | The first relatively stable VAX version was available within CMU in February, 1986.
 d| machhome | operating systems research project of the Carnegie Mellon University School of Computer Science from 1985 to 1994
+t| made
 s| It was made to run on many kinds of computer, also those with several processors. | machvm | Mach runs on more than half a dozen uniprocessors and multiprocessors
 s| In the part that looks after memory, only one small piece had to be written again for each new machine. | machvm | the machine-dependent portion of Mach virtual memory consists of a single code module and its related header file
 s| Early versions still carried most of Unix inside the core, and only version 3 was truly small. | w:Mach (kernel) | These early Mach versions included the majority of 4.3BSD in the kernel | w:Mach (kernel) | ending with Mach 3.0, which is a true microkernel
@@ -268,6 +361,7 @@ s| Mach later became the bottom layer of the system on Apple's Mac. | minix30 | 
 =| minix30 | in order to provide a UNIX-compatible operating system my students could study in a course or on their own | minix30 | distribute the system, including all source code, as an adjunct to the book
 d| w:Minix | Initial release 1987
 d| minix30 | teaching at the Vrije Universiteit (VU) in Amsterdam
+t| made
 s| Andrew Tanenbaum wrote it in his spare time. | minix30 | I decided to rewrite V7 in my spare time
 s| It had to fit on one floppy disk, because early PCs had no hard disk. | minix30 | run on an IBM PC with 256kB RAM and a single 360kB 5¼-inch floppy disk
 s| Tanenbaum tells that Linus Torvalds learned from its code and used it as a base to write Linux. | minix30 | Linus Torvalds learned about operating systems by studying the MINIX source code in minute detail and using it as a base to write Linux
@@ -280,6 +374,7 @@ W| 8 | From 1979 the owners of Unix no longer let anyone teach from its code. So
 d| gingell | SunOS 4 in May 1988
 d| sharris | I went back and checked the paper "Shared Libraries in SunOS" in the Summer 1987 USENIX proceedings
 d| sunlib | Sun Microsystems, Inc. 2550 Garcia Ave. Mountain View, CA 94043
+t| made
 s| Sun's paper of 1987 told how, and customers got it with the system SunOS 4 in May 1988. | sharris | the paper "Shared Libraries in SunOS" in the Summer 1987 USENIX proceedings | gingell | SVR3 shipped in 1987, SunOS 4 in May 1988.
 s| Until then, a busy machine held as many copies of a common piece of code as it had programs running. | sunlib | there are as many copies of these routines competing for system resources as there are different active programs
 s| Sun expected sharing to save about 24,000 bytes for each program. | sunlib | the average per-program savings from the use of shared libraries will be approximately 24K bytes
@@ -291,6 +386,7 @@ s| One user wrote that the gain was very real with many windows open. | sundefau
 @soft-posix | One standard for many Unixes | 1988 | 1988 | United States | soft | A written standard for what a Unix-like system must offer, so that a program written for one also works on another.
 =| posixfaq | promote application portability at the source code level
 d| posixfaq | The first edition of IEEE Std 1003.1 was published in 1988.
+t| thought
 s| The name came from Richard Stallman, who did not want people to call the standard "Unix". | posixname | So I put the initials of "Portable Operating System" together with the same suffix "ix", and came up with "POSIX".
 s| It grew from an older standard that a club of Unix users had printed in 1984. | lycklama | The /usr/group Standard published in November 1984
 s| Some printed drafts still carried an uglier name, IEEEIX. | posixpost | there exist bound draft copies of the Trial Use Standard that say IEEEIX on the cover
@@ -302,6 +398,7 @@ s| Some printed drafts still carried an uglier name, IEEEIX. | posixpost | there
 =| lfs | writes all modifications to disk sequentially in a log-like structure, thereby speeding up both file writing and crash recovery
 d| lfs | We began the implementation of Sprite LFS in late 1989 and by mid-1990 it was operational
 d| lfs | Berkeley, CA 94720
+t| made
 s| After a crash, the Unix systems of the time had to read through the whole disk to find what was broken. | lfs | current Unix file systems typically must scan the entire disk to restore consistency after a crash
 s| With a log, only the last part needs a look. | lfs | a log-structured file system need only examine the most recent portion of the log
 s| Old systems also spent most of their writing time moving the disk arm. | lfs | Unix systems can only utilize 5-10% of a disk's raw bandwidth for writing new data; the rest of the time is spent seeking
@@ -314,6 +411,7 @@ s| Logs beside the files were already in use; here the log is all there is. | lf
 =| ban | so that the flash memory appears to the computer operating system as a data storage device
 d| ban | Filing date 1993-03-08
 d| w:M-Systems | Dov Moran and Aryeh Mergi, based in Kfar Saba, Israel
+t| made
 s| Flash has to be wiped before it can be written again, and wiping was slow. | kawaguchi | it must be erased before new data can be stored. Unfortunately, this erase operation usually takes about one second.
 s| Each spot also wears out after a number of wipes. | flashsurvey | can be written to only a limited number of times, between 10,000 and 1,000,000, after which they wear out
 s| Amir Ban's patent keeps a map, so new data goes to a fresh place and the computer never notices. | ban | a flash memory, virtual mapping system that allows data to be continuously written | ban | in order to track the location of data in the memory
@@ -323,11 +421,17 @@ s| A team at Hitachi in Japan did a similar thing for Unix, with one long log. |
 <| flash-memory | It is software that hides what a flash chip cannot do, such as being written over. | kawaguchi | To avoid the limitations due to flash memory's restricted number of write cycles and its inability to be overwritten
 <| hard-disk | Operating systems expected a store that can be written over anywhere, as a disk can, so the chip was made to act like one. | ban | flash memories are not compatible with typical existing operating system programs | ban | so that the flash memory 12 emulates a random access memory, such as a disk memory
 
-@soft-pc-virtual-machine | Two systems on one PC | 1999 | 1999 | California | soft | A program that lets an ordinary PC run a second operating system in a window, as if it were another computer.
+@soft-pc-virtual-machine | VMware, a pretend computer in a real one | 1999 | 1999 | California | soft | A program that lets an ordinary PC run a second operating system in a window, as if it were another computer.
+a| Two systems on one PC
 =| w:VMware Workstation | set up virtual machines (VMs) on a single physical machine and use them simultaneously along with the host machine
+x| VMware is a program that makes a virtual machine, a pretend computer that works inside a real one. | w:VMware Workstation | enables users to set up virtual machines (VMs) on a single physical machine | w:Virtual machine | provide the functionality of a physical computer
+x| The pretend computer can have an operating system of its own, the program that runs a computer, such as Windows or Linux. | w:VMware Workstation | can execute its own operating system, including versions of Microsoft Windows, Linux, BSD, and MS-DOS
+x| Its disk is only a file on the real computer. | w:VMware Workstation | virtual hard disk drives are implemented as .vmdk files
+x| With it nobody has to divide the disk, or start the computer again, to use two systems. | vmware99 | to run concurrently on a single machine, without disk partitioning or re-booting
 d| vmware99 | May 12, 1999 | vmware99 | available for purchase beginning this Saturday, May 15th
 d| w:VMware Workstation | VMware was first released on 15 May 1999.
 d| techtarget | rented space in Bungion's Menlo Park apartment to work on the project
+t| made
 s| Mendel Rosenblum of Stanford and his students brought back an idea from the age of big computers. | disco | Our approach brings back an idea popular in the 1970s, virtual machine monitors.
 s| They then made it work on the common PC chip and started a company, VMware. | techtarget | Diane Greene, Mendel Rosenblum, Scott Devine, Edward Wang and Edouard Bugnion saw the commercial potential
 s| Their trick was to change the awkward steps of a program while it ran. | agesen | the ability to intercept any guest instruction and modify its execution
@@ -336,10 +440,16 @@ W| 32 | IBM's big computers did this in 1967, but most experts thought that the 
 <| soft-virtual-machine | It uses the old idea of a program that gives a pretend whole computer inside a real one, on a small machine. | disco | an idea popular in the 1970s, virtual machine monitors
 <| processor | It runs on the ordinary PC chip, which had no help for this, so software had to do all of it. | agesen | the x86 architecture had no hardware support for virtualization
 
-@soft-hypervisor | Many servers in one box | 2003 | 2003 | Cambridge, England | soft | Xen, a thin layer of software that lets one server run many separate systems, each safe from the others.
+@soft-hypervisor | Xen, a program that splits up a computer | 2003 | 2003 | Cambridge, England | soft | Xen, a thin layer of software that lets one server run many separate systems, each safe from the others.
+a| Many servers in one box
 =| xen | allows multiple commodity operating systems to share conventional hardware in a safe and resource managed fashion
+x| Xen is a hypervisor, a program that makes one real computer act as several separate ones. | w:Xen | is a free and open-source type-1 (bare-metal) hypervisor | xen | to present the illusion of many smaller virtual machines
+x| Each of these pretend computers runs its own operating system, such as Linux or Windows. | xen | each running a separate operating system instance | xen | we allow operating systems such as Linux and Windows XP to be hosted simultaneously
+x| Xen shares out the memory and the working time of the chip among them. | w:Xen | Responsibilities of the hypervisor include memory management and CPU scheduling of all virtual machines
+x| So the work of several servers can go into one machine, which keeps costs down. | w:Hypervisor | Efforts to control costs and to simplify management through consolidation of servers
 d| xen | SOSP'03, October 19-22, 2003
 d| xen | University of Cambridge Computer Laboratory
+t| made
 s| Common computers had become strong enough to be shared out. | xen | Modern computers are sufficiently powerful to use virtualization to present the illusion of many smaller virtual machines
 s| The team changed the guest systems a little, so that they worked with the layer and lost almost no speed. | xen | at most a few percent compared with the unvirtualized case
 s| The aim was a hundred systems on one machine. | xen | Our design is targeted at hosting up to 100 virtual machine instances simultaneously on a modern server.
@@ -351,6 +461,7 @@ s| The aim was a hundred systems on one machine. | xen | Our design is targeted 
 =| zfsguide | When a bad data block is detected, ZFS fetches the correct data from another redundant copy and repairs the bad data | w:ZFS | Each block of data is checksummed
 d| w:ZFS | Source code for ZFS was integrated into the main trunk of Solaris development on October 31, 2005
 d| w:ZFS | It began as part of the Sun Microsystems Solaris operating system in 2001.
+t| made
 s| A disk, a cable or a driver can spoil data and say nothing. | zfslast | Any defect in disk, controller, cable, driver, or firmware can corrupt data silently
 s| Checking everything had seemed to cost too much, and the makers of ZFS found that it did not. | zfslast | Historically considered "too expensive" ... Turns out, no it isn't
 s| The check is kept apart from the data, so a block written to the wrong place is noticed as well. | zfslast | Checksum stored in parent block pointer ... ZFS validates the entire I/O path | w:ZFS | misdirected reads/writes (the disk accesses the wrong block)
@@ -362,6 +473,7 @@ s| It helps much less when the computer's own memory goes wrong. | zfsstudy | ZF
 =| spectrum | connect an Arduino to all kinds of sensors, lights, motors, and other devices and use easy-to-learn software to program
 d| spectrum | The first prototype board, made in 2005, was a simple design, and it wasn't called Arduino.
 d| wiring | at the Interaction Design Institute Ivrea (IDII) in Italy
+t| made
 s| The boards that the students used before could cost 100 dollars. | spectrum | a board plus basic parts could cost about US $100
 s| The team set the price first: 30 dollars, about as much as a dinner out. | spectrum | the group had a specific, student-friendly price as their goal: $30 | spectrum | It had to be the equivalent of going out to dinner at a pizza place
 s| The school was about to close, and that was one reason to give the design away. | spectrum | IDII was running out of funds and was going to close its doors | spectrum | Faculty members feared their projects would not survive or would be misappropriated.
@@ -369,10 +481,16 @@ s| The school was about to close, and that was one reason to give the design awa
 <| processor | It is built around a whole computer on one cheap chip. | wiring | added support for the cheaper ATmega8 microcontroller to Wiring
 <| free-software | It was built from open code, so Arduino, Wiring and all their libraries had to be open too. | wiring | as well as all the libraries, Wiring, and hence Arduino, had to be open source
 
-@soft-containers | Programs shipped in a sealed box | 2013 | 2013 | Santa Clara, California | soft | Docker, a tool that packs a program with all it needs into a Linux container, so that it is easy to build, share and run anywhere.
+@soft-containers | Docker (software containers) | 2013 | 2013 | Santa Clara, California | soft | Docker, a tool that packs a program with all it needs into a Linux container, so that it is easy to build, share and run anywhere.
+a| Programs shipped in a sealed box
 =| sdtimes | was a way of turning an application into a Linux container, complete with all of its dependencies | dockernine | more easily build, share, and run any app, anywhere
+x| Docker is a computer tool that puts a program into a closed package, called a container, together with everything the program needs. | w:Docker (software) | to deliver software in packages called containers | sdtimes | turning an application into a Linux container, complete with all of its dependencies
+x| A program inside a container sees only what is in there and nothing else on the computer. | w:OS-level virtualization | Programs running inside a container can only see the container's contents and devices assigned to the container
+x| So the program runs the same way on one computer as on another. | w:Docker (software) | enabling them to run consistently across different computing environments
+x| Its makers wanted that because moving a finished program to the computer where it has to run was hard. | dockernine | shipping to the server is hard," and thus he and the early team designed Docker
 d| dockernine | March 15, 2013, Solomon Hykes, the founder of Docker, first demoed Docker publicly to the world at PyCon
 d| w:Docker (software) | Docker debuted to the public in Santa Clara at PyCon in 2013.
+t| made
 s| It was made as a helper tool inside a small company that ran other people's programs. | sdtimes | a simple tool his staff constructed to help adoption of their Linux container-based Platform-as-a-Service offering
 s| Solomon Hykes gave the code away, although his board had doubts. | sdtimes | was hesitant. But Hykes went ahead and made the project's code open
 s| Containers share one system instead of each carrying its own, so they are lighter than virtual machines. | lwn | containerized systems all run on the host's kernel | lwn | they tend to be quite a bit more efficient
@@ -384,6 +502,7 @@ s| Within months the company dropped its old name, DotCloud, and its old plan, a
 @soft-container-fleet | One boss for thousands of containers | 2014 | 2014 | Google, US | soft | Kubernetes, a program that decides which computer runs which container, and keeps them all running.
 =| w:Kubernetes | selects the node that an unscheduled pod (the basic unit of workloads to be scheduled) runs on | w:Kubernetes | If the Deployment controller finds that only two instances are running ... it schedules the creation of an additional instance
 d| k8sten | on June 6th, 2014, the first commit of Kubernetes was pushed to GitHub | k8sten | the subsequent announcement of the project in a June 10th keynote
+t| made
 s| Google had run its own services this way for years, with a private system called Borg. | k8sorigin | We built a cluster management system called Borg, which runs hundreds of thousands of jobs
 s| When the makers asked to give such a system away in 2013, the first answer was no. | k8sorigin | The one we don't even talk about externally. And, on top of that, you want to open source it? | k8sorigin | Even though we had been rejected before
 s| The new one is open to all, unlike the two before it. | borg | Kubernetes is open source-a contrast to Borg and Omega, which were developed as purely Google-internal systems.

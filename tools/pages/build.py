@@ -50,7 +50,10 @@ if __name__ == "__main__" and ({"--all", "--fresh"} & set(sys.argv) or not (ROOT
         if subprocess.run([sys.executable, str(ROOT / "tools/tree/build.py"), *step], stdin=subprocess.DEVNULL).returncode: raise SystemExit("stopped: nothing was built")
 
 nodes = B.read(); N = {n["id"]: n for n in nodes}
-PICS = {k: v for k, v in json.loads((TREE / "pictures.json").read_text()).items() if k in N and (B.SITE / "img" / v["f"]).exists()}
+PHOTOS = {k: v for k, v in json.loads((TREE / "pictures.json").read_text()).items() if k in N and (B.SITE / "img" / v["f"]).exists()}
+DRAWN = {k: v for k, v in json.loads((TREE / "drawings.json").read_text()).items() if k in N}
+PICS = DRAWN | PHOTOS                                 # the one picture of a thing where there is room for one
+where = lambda v: v["f"] if "/" in v["f"] else "img/" + v["f"]
 KID, WISHED = collections.defaultdict(list), collections.defaultdict(list)      # what each thing made possible, and what people wanted because of it
 for _n in nodes:
     for _l in _n["needs"]: KID[_l["f"]].append((_n, _l))
@@ -148,11 +151,11 @@ class Page:
         T = [s.text(t, count) for t in L]
         s.h.append(f'<ul{f" class={cls}" if cls else ""}>' + "".join(f"<li>{h}</li>" for h, _ in T) + "</ul>"); s.m.append("\n".join("- " + m for _, m in T))
 
-    def pic(s, i, first=False, small=False):
-        v = PICS[i]; s.pics.append(v); c = credit(v)
-        img = f'<img src="{s.up}img/{v["f"]}" width="{v["w"]}" height="{v["h"]}" alt="{E(v["alt"])}"{"" if first else " loading=lazy"}>'
+    def pic(s, i, first=False, small=False, v=None):
+        v = v or PICS[i]; s.pics.append(v); c = credit(v)
+        img = f'<img src="{s.up}{where(v)}"{" class=ink" if v["alt"].startswith("Drawing: ") else ""} width="{v["w"]}" height="{v["h"]}" alt="{E(v["alt"])}"{"" if first else " loading=lazy"}>'
         s.h.append(f'<figure{" class=small" if small else ""}>{img}<figcaption>{s.text(c, False)[0]}</figcaption></figure>')
-        s.m.append(f'![{v["alt"]}]({ADDRESS}img/{v["f"]})\n\n{s.text(c, False)[1]}')
+        s.m.append(f'![{v["alt"]}]({ADDRESS}{where(v)})\n\n{s.text(c, False)[1]}')
 
     def proof(s, cs, field):
         """The words of each source, and where they stand."""
@@ -167,7 +170,8 @@ def credit(v, tile=False):
     cut = re.search(r",? cropped", who, re.I); who = re.sub(r",? cropped", "", who, flags=re.I)
     cut = cut or tile                                                     # a tile of the front page shows a part of its picture
     law, u = SITE.SAY.get(v["lic"], v["lic"]), SITE.LAW[v["lic"]]
-    o = [stop(v["alt"]) + " Picture: ", (who, v["u"]), ", ", (law, u) if u else law]
+    old = v["alt"].startswith("Drawing: ") and v["lic"] != "own"
+    o = [stop(v["alt"]) + (" From: " if old else " " if v["lic"] == "own" else " Picture: "), (who, v["u"]), *([" after ", tuple(v["s"])] if v.get("s") else []), ", ", (law, u) if u else law]
     if v["lic"].startswith("CC BY"): o.append(", cropped and made smaller" if cut else ", made smaller")
     elif cut: o.append(", cropped")
     return o + ["."]
@@ -340,8 +344,9 @@ def invention(id, slug, name, title):
     pg.raw(f'<div class="intro{" pic" if id in PICS else ""}"><div class=words>'); pg.p(lead, "lead"); pg.raw("</div>")
     if id in PICS: pg.pic(id, first=True)
     pg.raw("</div>")
+    if id in PHOTOS and id in DRAWN: pg.pic(id, v=DRAWN[id])
     pg.head("When and where")
-    pg.ul([["When: " + n["when"]], ["Where: " + n["where"]], *([["In our tree it is called: " + n["name"]]] if n["name"].lower() != re.sub("^the ", "", name).lower() else [])], "facts", False)
+    pg.ul([["When: " + n["when"]], ["Where: " + n["where"]], *([[": ".join(B.SORTS[n["sort"][0]])]] if n.get("sort") else []), *([["In our tree it is called: " + n["name"]]] if n["name"].lower() != re.sub("^the ", "", name).lower() else [])], "facts", False)
     pg.head("The story"); pg.p(" ".join(stop(s["t"]) for s in n["story"]))
     if n["wait"]: pg.p([f"It could have come {B.number(n['wait']['n'])} years sooner. {n['wait']['t']}"])
     def card(l, cls=""):
@@ -352,7 +357,7 @@ def invention(id, slug, name, title):
     pg.raw("<div class=kinds>"); pg.head("What made it possible"); pg.p("Without these it could not have been made in this way.", count=False)
     for l in needs: card(l)
     if wants:
-        pg.raw("<div class=want>"); pg.head("Why people wanted it"); pg.p(f"It could have been built without {'this' if len(wants) == 1 else 'these'}, but here is the reason why somebody did.", count=False)
+        pg.raw("<div class=want>"); pg.head("Why people wanted it"); pg.p(f"It could have been { {'found': 'found', 'thought': 'thought up'}.get((n.get('sort') or [''])[0], 'built')} without {'this' if len(wants) == 1 else 'these'}, but here is the reason why somebody did.", count=False)
         for l in wants: card(l)
         pg.raw("</div>")
     pg.raw("</div>")
@@ -372,6 +377,57 @@ def invention(id, slug, name, title):
     end(pg, f"@i/{id}", "See it in the tree")
     if pg.own < MIN_WORDS: bad.append(f"{pg.own} words of its own, not {MIN_WORDS}")
     pg.age = age(n); pg.group, pg.id, pg.bad, pg.face, pg.name, pg.field = "soft", id, bad, id if id in PICS else None, cap(name), n["field"]
+    return pg
+
+
+# ---- the first inventions in depth: what people who made the thing again found out
+
+def the_deep():
+    """tree/deep/LIST.txt: (id, record in the tree or "", address, name)."""
+    L = [[x.strip() for x in l.split("|")] for l in (TREE / "deep/LIST.txt").read_text().splitlines() if l.strip() and l[0] != "#"]
+    if (x := {p.stem for p in (TREE / "deep").glob("*.yaml")} ^ {l[0] for l in L}): raise SystemExit(f"tree/deep: not both in LIST.txt and a file: {x}")
+    if (x := [t for _, t, _, _ in L if t != "-" and t not in N]): raise SystemExit(f"tree/deep/LIST.txt: no record {x}")
+    return [(i, "" if t == "-" else t, s, n) for i, t, s, n in L]
+
+
+def deep(id, tree, slug, name):
+    d = yaml.safe_load((TREE / f"deep/{id}.yaml").read_text()); src = d["sources"]
+    say = lambda t: re.sub(r"(?<=\d|d) (?:degrees )?C\b", " °C", re.sub(r"\b(\d) (?=\d{3}\b)", r"\1,", " ".join(str(t).split())))
+    def known(t):
+        """What is said after "not known", or nothing."""
+        t = re.sub(r"^not (?:known|given)[^.;:(]*[.;:]?\s*", "", say(t or ""), flags=re.I); t = t[1:-1] if t[:1] == "(" and t[-1:] == ")" else t
+        return stop(t[0].upper() + t[1:]) if len(t) > 3 else ""
+    by = lambda e: [" (", (src[e["src"]]["name"], src[e["src"]]["url"]), ")"]
+    lead = stop(say(d["one_line"])); title = f"{name}: how it is done, and how it goes wrong"
+    pg = Page(slug, title, clip(lead if len(lead) > 60 else lead + " " + stop(say(d["failures"][0]["see"])))); pg.raw('<div class="sign">'); pg.head(name, 1); pg.raw("</div>")
+    pg.raw(f'<div class="intro{" pic" if tree in PICS else ""}"><div class=words>'); pg.p(lead, "lead"); pg.p("People have made it again with old means and written down what happened. These are their numbers and their mistakes.", count=False); pg.raw("</div>")
+    if tree in PICS: pg.pic(tree, first=True)
+    pg.raw("</div>")
+    pg.head("How it goes wrong")
+    for f in d["failures"]:
+        pg.raw('<section class="card">'); pg.head(say(f["name"]), 3); pg.p([stop(say(f["see"])), *by(f)])
+        if (t := known(f["why"])): pg.p(["Why: " + t])
+        if (t := known(f["cure"])): pg.p(["What helps: " + t])
+        pg.raw("</section>")
+    pg.head("What it is made of")
+    for e in d["made_of"]:
+        pg.p([stop(say(e["text"])), *by(e)]); more = " ".join(x for x in (known(e["found"]), known(e["instead"])) if x)
+        if more: pg.p(more, "soft")
+    for k, h in (("heat", "How hot"), ("time", "How long"), ("strength", "How strong")):
+        L = d.get(k) or []
+        if L: pg.head(h); pg.ul([[stop(say(e["text"])), *by(e), *([" An estimate, not measured."] if e["measured"] is False else [])] for e in L])
+    pg.head("Who noticed it first?"); w = d["noticed"]
+    pg.p([stop(say(w["text"])), *(by(w) if w.get("src") else [])] if known(w["text"]) else "Nobody knows. We found no source that says it.")
+    if d["disagree"]: pg.head("Where the sources do not agree", id="disputed"); pg.ul([stop(say(x["text"])) for x in d["disagree"]])
+    qs = collections.OrderedDict()
+    for e in [*d["made_of"], *d["heat"], *d["time"], *(d.get("strength") or []), *d["failures"], *([w] if w.get("quote") else [])]:
+        for x in [e, *(e.get("more") or [])]:
+            if x["quote"] not in qs.setdefault(x["src"], []): qs[x["src"]].append(x["quote"])
+    pg.head("Sources", id="sources"); pg.p("Each number here has a source, and these are the words we took from it.", count=False); pg.nsrc = len(qs)
+    h = "".join(f'<li><a href="{E(src[k]["url"])}" rel=noopener>{E(src[k]["name"] + ": " + str(src[k]["title"]), quote=False)}</a>' + "".join(f"<q>{E(' '.join(q.split()), quote=False)}</q>" for q in v) + "</li>" for k, v in qs.items())
+    pg.raw(f"<details><summary>Show the {len(qs)} sources and their words</summary><ol class=sources>{h}</ol></details>", "\n".join(f"- [{src[k]['name']}: {src[k]['title']}]({src[k]['url']})" + "".join(f'\n  - "{" ".join(q.split())}"' for q in v) for k, v in qs.items()))
+    if tree: end(pg, f"@i/{tree}", "See it in the tree")
+    pg.age = age(N[tree]) if tree else 0; pg.group, pg.id, pg.bad, pg.face, pg.name, pg.card = "deep", tree, [], None, name, "page"
     return pg
 
 
@@ -434,7 +490,7 @@ def stories(pages):
         for q in L:
             pg.raw('<article class=tile>')
             v = PICS.get(q.face)
-            if v: pg.pics.append(v); pg.raw(f'<a class=face href="../{q.slug}/" tabindex=-1 aria-hidden=true><img src="../img/{v["f"]}" width="{v["w"]}" height="{v["h"]}" alt="{E(v["alt"])}" loading=lazy></a>')
+            if v: pg.pics.append(v); pg.raw(f'<a class=face href="../{q.slug}/" tabindex=-1 aria-hidden=true><img src="../{where(v)}" width="{v["w"]}" height="{v["h"]}" alt="{E(v["alt"])}" loading=lazy></a>')
             pg.raw(f'<div><h3><a href="../{q.slug}/">{E(q.title)}</a></h3>', f"### [{q.title}]({ADDRESS}{q.slug}/)")
             pg.p(q.tease)
             if v: pg.p(credit(v, True), "credit", False)
@@ -454,6 +510,10 @@ def stories(pages):
     if hard:
         pg.head("And before the computer itself?"); pg.p(f"{len(hard)} machines and parts, each with its story.")
         pg.ul([[(p.name, p.slug + "/"), f" ({short(N[p.id])})"] for p in sorted(hard, key=lambda p: N[p.id]["y"])], "row")
+    first = [p for p in pages if p.group == "deep"]
+    if first:
+        pg.head(f"The first {len(first)}, by those who made them again", id="first"); pg.p("How hot, how long, out of what, and above all how it goes wrong: told by people who tried it with old means.")
+        pg.ul([[(p.name, p.slug + "/")] for p in first], "row")
     end(pg, "@", "Open the whole tree")
     pg.group, pg.id, pg.card = "stories", "", "site"
     return pg
@@ -465,6 +525,9 @@ def about():
     pg.head("About", 1); pg.p(sentence(), "lead"); pg.p(list(MADE))
     pg.head("What a link means"); pg.p("A link says one of two things. What made it possible: the later invention could not have been made in that way without the earlier one. Why people wanted it: it could have been built without the earlier one, but that one gave the reason. A gas lamp burns gas that came out of coal, so the coal mine made it possible. Nobody would dig for coal without a fire to burn it in, so fire is why people wanted the mine.")
     pg.p("The front page, the trips, the stories and the puzzle follow only what made a thing possible. A person who paid for it, or a tale about it, is in the story and not in the links."+(f" {left:,} links, most of them about medicine and war, have not been sorted yet; they stand with what made a thing possible." if (left := B.count(nodes)["not_sorted"]) else ""))
+    by = collections.Counter(x["sort"][0] for x in nodes if x.get("sort"))
+    pg.head("Found, made or thought up", id="sorts"); pg.p(f"Each entry says which of three it is. {by['found']:,} were found: nature does it already, and somebody noticed, as when light changed how selenium lets electricity through. {by['made']:,} were made: a thing, or a way to make one, such as a pot, a kiln or a light bulb. {by['thought']:,} were thought up: a rule or a way of doing things, such as the alphabet, the credit card or the co-op shop.")
+    pg.p(f"What people needed is no entry. It is the reason for one, and stands under \"Why people wanted it\". Two AI readers sorted every entry without seeing each other's answer, and a third decided where they differed. {len(nodes) - sum(by.values()):,} entries, most of them about medicine, living things and war, have not been sorted.")
     pg.head("How it is made and checked")
     pg.p(f"The tree holds {n:,} inventions, {links:,} links between them and {src:,} sources. AI agents write the records. Each fact, each date and each link has a source, with the words that were taken from it. A program checks that those words are on the page they came from.")
     pg.p("Each record that has a page here, or a place in a trip or a story, was read again against its sources by a second agent that did not write it. The second reading found mistakes, and they were mended. There will be more. Where historians disagree, the page says so.")
@@ -479,9 +542,12 @@ def about():
 
 def credits():
     art = json.loads((ROOT / "tools/first/art.json").read_text())
-    pg = Page("credits", "Credits: pictures and lettering", f"Who made the {len(PICS)} pictures in the tree and the {len(art)} drawings in the puzzle, under which license each one is free to use, and the lettering.", "WebPage")
+    pg = Page("credits", "Credits: pictures and lettering", f"Who made the {len(PHOTOS)} pictures and {len(DRAWN)} drawings in the tree and the {len(art)} drawings in the puzzle, under which license each is free to use.", "WebPage")
     pg.head("Credits", 1); pg.p("Every picture here is free to use, and each one names its maker.", "lead")
-    pg.head("Pictures in the tree"); pg.ul([credit(v) for v in PICS.values()], "small", False)
+    pg.head("Pictures in the tree"); pg.ul([credit(v) for v in PHOTOS.values()], "small", False)
+    mine = [v for v in DRAWN.values() if v.get("s")]
+    pg.head("Drawings made for the tree", id="made"); pg.p(f"{len(mine)} drawings in the tree were made for this site, by a program that an AI wrote, from the words of the source beside each. A drawing shows how a thing works. It is not a record of what one of them looked like. {len(DRAWN) - len(mine)} more are drawings of the puzzle, which stand below.")
+    pg.ul([credit(v) for v in mine], "small", False)
     pg.head("Drawings in the puzzle", id="drawings"); pg.p("Some drawings on the stamps are patent drawings and engravings from before 1931, or pictures of the United States government; all of those are free to use. The others were drawn for this puzzle. In the round of the things that were never built, all three stamps are drawn by the same hand, so a drawing gives nothing away. Where a thing has no body, such as a postcode, something stands for it. Numbers and dates were taken off, and all were made smaller.")
     pg.ul([[stop(v["what"]) + " ", (v["src"], v["url"])] if v.get("url") else [stop(v["what"]) + " " + stop(v["src"])] for v in art.values()], "small", False)
     pg.head("Lettering"); pg.p([("Besley", "fonts/OFL-besley.txt"), " and ", ("Public Sans", "fonts/OFL-public-sans.txt"), ", both under the SIL Open Font License."])
@@ -506,13 +572,13 @@ HOME_SHELF = {"web": "soft-network", "email": "soft-network", "packet-switching"
 def data(pg):
     """schema.org, with nothing that the page does not show. The publisher is a person."""
     url = ADDRESS + (pg.slug + "/" if pg.slug else ""); site = {"@type": "WebSite", "@id": ADDRESS + "#website", "name": TITLE, "url": ADDRESS, "publisher": {"@id": WHO["@id"]}}
-    crumbs = [(TITLE, ADDRESS)] + ([("Stories", ADDRESS + "stories/")] if pg.group in ("trip", "theme", "soft") else []) + ([(pg.title, url)] if pg.slug else [])
+    crumbs = [(TITLE, ADDRESS)] + ([("Stories", ADDRESS + "stories/")] if pg.group in ("trip", "theme", "soft", "deep") else []) + ([(pg.title, url)] if pg.slug else [])
     a = {"@type": pg.kind, "@id": url + "#page", "headline" if pg.kind == "Article" else "name": pg.title, "description": pg.desc, "url": url, "mainEntityOfPage": url, "inLanguage": "en",
          **(dict(datePublished=DAY["published"], dateModified=DAY["updated"]) if DAY else {}), "author": {"@id": WHO["@id"]}, "publisher": {"@id": WHO["@id"]}, "isPartOf": {"@id": ADDRESS + "#website"}}
     if pg.kind != "Article": a.pop("mainEntityOfPage")
     ims = []
     for v in pg.pics:
-        im = {"@type": "ImageObject", "contentUrl": f"{ADDRESS}img/{v['f']}", "caption": v["alt"], "width": v["w"], "height": v["h"], "creditText": v["c"], "acquireLicensePage": v["u"]}
+        im = {"@type": "ImageObject", "contentUrl": ADDRESS + where(v), "caption": v["alt"], "width": v["w"], "height": v["h"], "creditText": v["c"], "acquireLicensePage": v["u"] if v["u"].startswith("http") else ADDRESS + v["u"]}
         if SITE.LAW[v["lic"]]: im["license"] = SITE.LAW[v["lic"]]
         if im not in ims: ims.append(im)
     if ims: a["image"] = ims
@@ -522,7 +588,7 @@ def data(pg):
 ICON = re.search(r'<meta name="theme-color"[^>]*>\n<link rel="icon"[^>]*>', (ROOT / "tools/tree/page.html").read_text())[0]
 LOOK = (ROOT / "tools/look.css").read_text()      # the colors, the lettering and the bar: one file for every page
 FONTS = (ROOT / "tools/tree/fonts.css").read_text().replace("url(fonts/", "url(../fonts/")
-KIND = dict(trip="trip", theme="story", soft="page")
+KIND = dict(trip="trip", theme="story", soft="page", deep="page")
 
 
 def head(title, desc, path, card, up, kind="website"):
@@ -590,7 +656,7 @@ def tree(out, pages, first):
     t = SITE.once(t, "<!--FOOT-->", foot(""))
     t = SITE.once(t, ".catch(()=>{document.getElementById('m').innerHTML=", ".catch(()=>{document.documentElement.className='';document.getElementById('m').innerHTML=")
     if not t.rstrip().endswith("</script>\n</body>\n</html>"): raise SystemExit("the tree's page does not end as expected")
-    to = dict(i={p.id: p.slug for p in pages if p.group == "soft"}, t={p.id: p.slug for p in pages if p.group == "trip"}, thread={p.id: p.slug for p in pages if p.group == "theme"})
+    to = dict(i={p.id: p.slug for g in ("deep", "soft") for p in pages if p.group == g and p.id}, t={p.id: p.slug for p in pages if p.group == "trip"}, thread={p.id: p.slug for p in pages if p.group == "theme"})
     t = t[:t.rindex("</body>")] + f'<script>const PAGES={json.dumps(to, separators=(",", ":"))},REPO={json.dumps(REPO)}</script>\n<script src="extra.js"></script>\n</body>\n</html>\n'
     f.write_text(t); SITE.public_missed(out / "d/missed.js"); shutil.copy(HERE / "tree-extra.js", out / "extra.js")
 
@@ -645,7 +711,7 @@ def check(out, pages):
             if not to.exists(): bad.append(f"{pg.slug}: {a} leads nowhere"); continue
             home = to == out / "index.html"
             if h and to == f and not home and h not in L.ids: bad.append(f"{pg.slug}: no place #{h}")
-            if h and to != f and not home: bad.append(f"{pg.slug}: {a} is no place in the tree")
+            if h and to != f and not home and f'id={h}>' not in to.read_text(): bad.append(f"{pg.slug}: {a} is no place on that page")
             if h and home:
                 b = h.split("/")
                 if not (h in ("find", "time", "fields", "missed", "waits") or b[0] == "i" and b[1] in ids or b[0] == "t" and b[1] in trips or b[0] == "thread" and b[1] in threads): bad.append(f"{pg.slug}: the tree has no #{h}")
@@ -666,7 +732,7 @@ def main():
     soft = [invention(*x) for x in LIST["soft"]]
     for p in soft:
         if p.bad: thin += 1; print(f"BAD {p.id}: {'; '.join(p.bad)}")
-    pages += soft; first = front(pages); all_ = pages + [stories(pages), about(), credits()]
+    pages += soft + [deep(*x) for x in the_deep()]; first = front(pages); all_ = pages + [stories(pages), about(), credits()]
     if (x := {p.slug for p in all_} & {"d", "img", "fonts", "assets", "cards", "game", "tree"}): raise SystemExit(f"these addresses are taken by the site itself: {x}")
     tree(out, pages, first); puzzle(out)
     (out / "assets").mkdir(); (out / "assets/pages.css").write_text(FONTS + LOOK + (HERE / "pages.css").read_text())
@@ -694,7 +760,7 @@ def main():
     (out / "llms.txt").write_text(f"# {TITLE}\n\n> {sentence()} Made by {MAKER}. Each fact has a source and the words quoted from it.\n\nEach page has a Markdown copy: take off the trailing slash and add `.md`. The front page's copy is {copy(ADDRESS)}\n\n## Pages\n\n"
         + "".join(f"- [{p.title}]({url(p)}): {p.desc}\n" for p in [first, *all_]) + f"- [{GAME}]({ADDRESS}game/): a small puzzle for every day; it needs JavaScript\n")
     if DAY: (out / "feed.xml").write_text(f'<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">\n<title>{E(TITLE)}</title>\n<subtitle>{E(sentence())}</subtitle>\n<id>{ADDRESS}</id>\n<link href="{ADDRESS}"/>\n<link rel="self" href="{ADDRESS}feed.xml"/>\n<updated>{up}T00:00:00Z</updated>\n<author><name>{E(MAKER)}</name><uri>{SET["maker_site"]}</uri></author>\n'
-        + "".join(f'<entry><title>{E(p.title)}</title><id>{url(p)}</id><link href="{url(p)}"/><published>{DAY["published"]}T00:00:00Z</published><updated>{up}T00:00:00Z</updated><summary>{E(p.desc)}</summary></entry>\n' for p in pages if p.group != "soft") + "</feed>\n")
+        + "".join(f'<entry><title>{E(p.title)}</title><id>{url(p)}</id><link href="{url(p)}"/><published>{DAY["published"]}T00:00:00Z</published><updated>{up}T00:00:00Z</updated><summary>{E(p.desc)}</summary></entry>\n' for p in pages if p.group in ("trip", "theme")) + "</feed>\n")
     (out / "_headers").write_text(SITE.HEADERS); (out / ".assetsignore").write_text(".made-here\n")
     (out / "_redirects").write_text("".join(f"{base}{a} {base}{b} 301\n" for a, b in (("tree", ""), ("tree/", ""), ("tree/index.html", ""), ("tree/*", ":splat"))))
     # ---- the checks

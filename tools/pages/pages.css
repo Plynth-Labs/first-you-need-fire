@@ -7,7 +7,7 @@ h1{font-size:min(clamp(42px,7.4vw,112px),calc((100vw - 2*var(--side))/var(--w,9)
 h2{font-size:clamp(28px,3.2vw,46px)}main>h2,.tail>h2{margin-top:clamp(56px,6vw,84px)}h2+p,main>p+p,.words>p+p,.tail>p+p{margin-top:13px}
 .kinds>h2,.want>h2{margin-top:clamp(56px,6vw,84px)}.kinds h2::before{content:"";display:inline-block;width:.9em;height:0;margin-right:.32em;vertical-align:.27em;border-top:3px solid var(--ink)}.kinds .want h2::before{border-top:3px dashed var(--want)}
 .soft{color:var(--soft)}main>p.soft,.words>p.soft{margin-top:14px}
-figure{margin:26px 0 0}figure img{display:block;width:auto;height:auto;max-width:100%;max-height:640px}
+figure{margin:26px 0 0}figure img.ink{background:#fff}figure img{display:block;width:auto;height:auto;max-width:100%;max-height:640px}
 figcaption,.credit{font-size:14px;line-height:1.45;color:var(--soft);margin-top:9px}
 .facts{list-style:none;margin:12px 0 0;padding:0}
 main>ul:not(.facts),.tail>ul{margin:14px 0 0;padding-left:1.1em}main>ul:not(.facts) li,.tail>ul li{margin-top:10px}main li::marker{color:var(--soft)}
@@ -50,11 +50,11 @@ main>ul.row{max-width:none;columns:4 260px;column-gap:38px;margin-top:18px}
 @media(max-width:999px){.intro{display:flex;flex-direction:column}}
 /* a page to read: on a wide window each heading stands at the left of its own words */
 @media(min-width:1000px){
- .is-soft main,.is-about main{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:5vw;align-items:start}
- :is(.is-soft,.is-about) :is(.kinds,.want){display:contents}
- :is(.is-soft,.is-about) main>*,.is-soft .kinds>*,.is-soft .want>*{grid-column:2}
- :is(.is-soft,.is-about) main>:is(h1,.sign,.intro,.lead){grid-column:1/-1}
- :is(.is-soft,.is-about) main h2,.is-soft main .kinds>h2,.is-soft main .want>h2{grid-column:1;font-size:clamp(26px,2.7vw,38px);margin-top:clamp(52px,5vw,72px)}
- :is(.is-soft,.is-about) main h2+*,.is-soft main .kinds>h2+*,.is-soft main .want>h2+*{margin-top:calc(clamp(52px,5vw,72px) + .35em)}
+ .is-soft main,.is-about main,.is-deep main{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:5vw;align-items:start}
+ :is(.is-soft,.is-about,.is-deep) :is(.kinds,.want){display:contents}
+ :is(.is-soft,.is-about,.is-deep) main>*,.is-soft .kinds>*,.is-soft .want>*{grid-column:2}
+ :is(.is-soft,.is-about,.is-deep) main>:is(h1,.sign,.intro,.lead){grid-column:1/-1}
+ :is(.is-soft,.is-about,.is-deep) main h2,.is-soft main .kinds>h2,.is-soft main .want>h2{grid-column:1;font-size:clamp(26px,2.7vw,38px);margin-top:clamp(52px,5vw,72px)}
+ :is(.is-soft,.is-about,.is-deep) main h2+*,.is-soft main .kinds>h2+*,.is-soft main .want>h2+*{margin-top:calc(clamp(52px,5vw,72px) + .35em)}
 }
 @media print{.top,.site,.go,.more{display:none}}

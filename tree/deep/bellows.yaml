@@ -1,0 +1,244 @@
+id: bellows
+name: Bellows and blowpipe
+one_line: Air pushed into a fire on demand, by breath through a pipe or by a squeezed bag.
+sources:
+  exarc-10862: {name: "Sevcik, Kmosek and Foucek, 2026", title: "Experimental Smelting of Local Copper Ores from Moravia, EXARC Journal 2026/3", url: "https://exarc.net/ark:/88735/10862", kind: experiment}
+  rose-2021: {name: "Rose, 2021", title: "Shedding New Light on the Pure Copper Metallurgy of the Chalcolithic Southern Levant Through an Archaeological Experiment, EXARC Journal", url: "https://exarc.net/ark:/88735/10601", kind: experiment}
+  kiel-smelting: {name: "University of Kiel, Faculty of Engineering (Smelting Science pages)", title: "Smelting Science: blowpipes and bellows", url: "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_a/illustr/sa_2_1d.html", kind: university}
+  wareham-bellows: {name: "Markewitz and Peterson (Wareham Forge, hobby smelters), 2007", title: "Revised Air Delivery Test, Norse double chamber bellows, October 2007", url: "https://warehamforge.ca/ironsmelting/bellowstest.html", kind: maker}
+  oemg: {name: "Krismer and Tropper, 2010", title: "Mineralogy meets archaeology: experimental archaeometallurgy of Bronze Age Sn and Cu smelting, Mitt. Oesterr. Mineral. Ges. 156", url: "https://opac.geologie.ac.at/ais312/dokumente/Mitt_OEMinGes_156_115-128.pdf", kind: paper}
+made_of:
+  - id: bellows.m1
+    text: "A bag bellows, sewn from cow leather with an awl (a pointed tool that pierces leather) and waxed polyester thread. Wooden rails keep the inlet steady. Its makers say it gave about 10 liters of air per stroke, with leaks and different operators taken into account."
+    found: "Cow leather, wood and thread. A team in Moravia used a bellows worked by a lever instead, about 70 by 40 by 20 cm and about 20 liters."
+    instead: "Blowpipes. Bowl bellows (a clay bowl with a hole and a skin) are another form."
+    src: rose-2021
+    quote: "Bag bellows were sewn from cow leather with a sewing awl and waxed polyester thread."
+    more:
+      - {src: rose-2021, quote: "about 10 l of air were delivered per stroke"}
+      - {src: exarc-10862, quote: "The lever-operated bellows (See Figure 9) were available from previous experiments with dimensions circa 70x40x20 cm and volume circa 20 l."}
+      - {src: oemg, quote: "Two possible construction principles are possible, namely bowl bellows and bag bellows."}
+  - id: bellows.m2
+    text: "A blowpipe: a hollow stick (elder wood in the test) with a cone of clay on the fire end to make a nozzle that stands the fire. Elder is not hollow, but its young branches have a soft core. Pushing the core out only packed it tighter. In the end the testers burned it out with hot copper rods."
+    found: "Young elder branches (soft core). Bamboo was much easier to hollow but is not from Central Europe."
+    instead: "A hollow reed with clay smeared on the hot end."
+    src: exarc-10862
+    quote: "Although elder branches are not naturally hollow, their core contains a soft, 'spongy' material that can be removed."
+    more:
+      - {src: exarc-10862, quote: "Initially, we tried using smaller branches to push out the core, but this only compacted it further."}
+      - {src: exarc-10862, quote: "The final procedure involved heating copper rods in a fire and burning out the inner parts of the branches."}
+      - {src: kiel-smelting, quote: "Blowpipes are easy to make. Just take a hollow reed and smear some clay on the hot side."}
+  - id: bellows.m3
+    text: "A clay nozzle (tuyere) with an air channel 1.5 to 2.0 cm wide. The bellows nozzle was plugged into another clay nozzle that went into the furnace. The nozzles were dried for several days, the last couple of days in the sun, to avoid cracking when heated."
+    found: "Loess, a fine clay soil, from the Negev desert, mixed one to one by volume with chaff (the husks of grain), in the test."
+    instead: "not known"
+    src: rose-2021
+    quote: "The 1.5 to 2.0 cm diameter of the tuyères’ draught channels followed the reconstructed diameters of two recently identified tuyère fragments"
+    more:
+      - {src: rose-2021, quote: "Chaff and clay were mixed in a 1:1 volume ratio for the crucibles and tuyères."}
+      - {src: rose-2021, quote: "Crucibles and tuyères were dried for several days, the last couple of days directly in the sun, to remove as much humidity as possible to avoid cracking when heated."}
+heat:
+  - id: bellows.h1
+    text: "In a small pit furnace of charcoal, the furnace was slowly heated to 900 C. Then the bag bellows raised it to about 1,200 C. The heat was read from a distance with an infrared thermometer, and the tester calls the figures estimates."
+    low_c: 900
+    high_c: 1200
+    fire: "charcoal in a pit furnace, bag bellows"
+    measured: false
+    estimate_by: "Rose, 2021 (pyrometer readings the author calls estimates)"
+    src: rose-2021
+    quote: "When it reached 900°C, the bellows were used to increase the temperature to about 1200°C."
+    more:
+      - {src: rose-2021, quote: "the furnace was slowly heated"}
+  - id: bellows.h2
+    text: "Lever bellows and charcoal in a bowl-shaped furnace, partly sunk in the ground, commonly gave around 1,200 C at 10 cm from the bottom, and up to about 1,300 C in one run. The heat rose and fell with each stroke and dropped when new fuel was added."
+    low_c: 1200
+    high_c: 1300
+    fire: "partly sunken bowl-shaped furnace, lever bellows"
+    measured: true
+    estimate_by: null
+    src: exarc-10862
+    quote: "In our experiments, temperatures of around 1200°C were commonly reached, sufficient for the reduction reaction, although in some cases (Smelt Three), we were able to achieve temperatures of up to approximately 1300°C"
+    more:
+      - {src: exarc-10862, quote: "but circa 10 cm from the bottom of the furnace"}
+      - {src: exarc-10862, quote: "showing oscillations caused by the bellows operation and temporary drops when new fuel was added"}
+  - id: bellows.h3
+    text: "With six elder blowpipes, the furnace reached about 1,100 C after 30 minutes. In the team's tests, blowpipes gave only between 1,000 and 1,100 C. Copper melts at 1,085 C. But heat was lost between the furnace and the crucible (the melting pot), so the contents had reacted but not fully melted."
+    low_c: 1000
+    high_c: 1100
+    fire: "partly sunken bowl-shaped furnace, six elder blowpipes"
+    measured: true
+    estimate_by: null
+    src: exarc-10862
+    quote: "About 30 minutes after the start of the process, the temperature reached approximately 1100°C."
+    more:
+      - {src: exarc-10862, quote: "The resulting metallic copper melts upon reaching its melting point of 1085°C."}
+      - {src: exarc-10862, quote: "The crucible was placed approximately halfway into the furnace, which had a temperature of around 1000°C at the time of insertion."}
+      - {src: exarc-10862, quote: "Furnace temperatures with their use ranged only between 1000°C and 1100°C."}
+      - {src: exarc-10862, quote: "the contents of the crucible had reacted but had not fully melted"}
+  - id: bellows.h4
+    text: "Breath has less oxygen than plain air (14 percent against 21) and more carbon dioxide and water. So blowpipes reach only about 1 300 to 1 500 C, against about 2 000 C with plenty of plain air. A writer at the University of Kiel in Germany gives these figures but does not say where they come from."
+    low_c: 1300
+    high_c: 1500
+    fire: "blowpipes (estimate)"
+    measured: false
+    estimate_by: "University of Kiel, Smelting Science pages (no source or test given)"
+    src: kiel-smelting
+    quote: "The maximum temperatures achievable therefore are only around (1 500 - 1 300) oC, quite low compared to the achievable 2 000 oC with a sufficient supply of regular air."
+    more:
+      - {src: kiel-smelting, quote: "(1 500 - 1 300) oC"}
+      - {src: kiel-smelting, quote: "achievable 2 000 oC"}
+      - {src: kiel-smelting, quote: "Exhaled air contains considerably less oxygen than normal air, something like 14 % instead of 21 %."}
+  - id: bellows.h5
+    text: "In a course on Bronze Age tin smelting, a bowl furnace could only be kept above 1,100 C by pumping the bag bellows hard."
+    low_c: 1100
+    high_c: 1100
+    fire: "charcoal in a bowl furnace, bag bellows"
+    measured: true
+    estimate_by: null
+    src: oemg
+    quote: "Smelting temperatures > 1100°C could only be kept by intense pumping with the bellows."
+time:
+  - id: bellows.t1
+    text: "Six blowpipes ran about 30 minutes to get to about 1,100 C, and the operators tired. The team then finished the job with lever bellows to reach about 1,200 C."
+    low: 30
+    high: 30
+    unit: minutes (six blowpipes)
+    measured: true
+    estimate_by: null
+    src: exarc-10862
+    quote: "Subsequently, six blowpipes were arranged in a circular pattern (See Figure 22) and air supply was initiated."
+    more:
+      - {src: exarc-10862, quote: "About 30 minutes after the start of the process, the temperature reached approximately 1100°C."}
+      - {src: exarc-10862, quote: "With the bellows, we were able to raise the temperature to around 1200°C and complete the reaction."}
+      - {src: exarc-10862, quote: "Combined with the considerable physical effort required, particularly the fatigue experienced by the operators due to insufficient oxygen"}
+  - id: bellows.t2
+    text: "With the bellows worked all the time, runs at the pit furnace lasted 65 to 81 minutes each. The first run began after nearly two hours of pre-heating."
+    low: 65
+    high: 81
+    unit: minutes
+    measured: true
+    estimate_by: null
+    src: rose-2021
+    quote: "After nearly two hours of pre-heating, the first of two runs with Negev loess crucibles began"
+    more:
+      - {src: rose-2021, quote: "heated for 65 min"}
+      - {src: rose-2021, quote: "heated for 81 min"}
+  - id: bellows.t3
+    text: "A small crucible about 25 cm across needs about four well-worked blowpipes to melt copper, by the estimate of a writer at the University of Kiel. In a course on tin smelting, each group of two people built one bag bellows."
+    low: 2
+    high: 4
+    unit: people
+    measured: false
+    estimate_by: "University of Kiel (four blowpipes); Krismer and Tropper (groups of two)"
+    src: kiel-smelting
+    quote: "A small crucible with about 25 cm inner diameter (a salad bowl) needs about four well-operated blowpipes if you want to smelt / melt copper or melt gold."
+    more:
+      - {src: oemg, quote: "three groups, each consisting of two people performed different smelting experiments"}
+strength:
+  - id: bellows.s1
+    text: "The air a man can blow through a pipe is at best about 75 liters per minute, says a writer at the University of Kiel. The same writer works out that an early clay pot bellows would move about 3.6 cubic meters per minute, about 50 times more. That assumes a bellows that is 15 percent efficient and a well-trained worker giving 120 watts of power."
+    low: 75
+    high: 3600
+    unit: liters per minute
+    measured: false
+    estimate_by: "University of Kiel, Smelting Science pages (calculation)"
+    src: kiel-smelting
+    quote: "Even a trained (male) adult will not get a substantial amount of air into the fire; at best around 75 liters per minute (0.075 m3/min) are possible."
+    more:
+      - {src: kiel-smelting, quote: "That is about 50 times more than what a guy with a blowpipe can do!"}
+      - {src: kiel-smelting, quote: "that produces about 3.6 m3 airflow per minute!"}
+      - {src: kiel-smelting, quote: "The earliest clay pot bellows come up with a meager 15 % efficiency."}
+      - {src: kiel-smelting, quote: "A well-trained slave can deliver a mechanical power of 120 W"}
+  - id: bellows.s2
+    text: "A rebuilt Viking Age double bag bellows was tried by several people, one after another. With nothing in the way it gave on average 209 liters of air a minute at 88 strokes a minute. These liters are worked out from the speed of the air, assuming a pipe 2 cm wide. With one, two and three layers of cloth in the way, to copy the resistance inside a furnace, it gave 139, 128 and 88 liters a minute. The cloth was not matched to a real furnace."
+    low: 88
+    high: 209
+    unit: liters per minute
+    measured: true
+    estimate_by: null
+    src: wareham-bellows
+    quote: "AVERAGE: 88 11.15 (209) 7.4 (139) 6.8 (128) 4.7 (88)"
+    more:
+      - {src: wareham-bellows, quote: "L/min figures below assume a pipe with 2 cm interior diameter"}
+      - {src: wareham-bellows, quote: "(Note that there was no attempt to actually match these filters against the real resistance of a working smelter.)"}
+failures:
+  - id: bellows.f1
+    name: The nozzle melts and fuses to the crucible
+    see: "The clay nozzle (tuyere) lost length by melting. In one run it melted and stuck to the crucible (the melting pot), and added to the slag (glassy waste) on the rim."
+    why: "The hot zone sits right at the nozzle. The nozzle was made of loess, a fine clay soil that melts at a lower heat than some other clays. The charcoal also heated the whole nozzle and the outside of the crucible."
+    cure: "not known. The testers say the loess crucible can be used if the hottest place is at its opening and the outside is kept cool. They expect that the cooler air from the bellows might then cool the nozzle."
+    who: Rose, EXARC Journal, 2021 (Negev, four runs)
+    src: rose-2021
+    quote: "The tuyère melted and affixed itself to the crucible, contributing to the slag on the rim of the tuyère-facing crucible side"
+    more:
+      - {src: rose-2021, quote: "None of the tuyères became blocked at any time."}
+      - {src: rose-2021, quote: "With a proper hot zone, it is to be expected that the cooler air from the bellows might act as an adequate coolant for the tuyère and prevent it from significantly melting."}
+      - {src: rose-2021, quote: "Negev loess can be effectively used if the hot zone is concentrated on the opening of the crucible and the outside of the crucible is kept cool enough to prevent melting."}
+  - id: bellows.f2
+    name: Crumbled charcoal blocks the air
+    see: The hot zone stays right at the nozzle while charcoal farther away burns hotly without any extra air.
+    why: "This charcoal burned very slowly and crumbled into many small pieces, compared with the beech charcoal that one tester had used before. The pieces effectively blocked the airflow to the crucible."
+    cure: not known
+    who: Rose, EXARC Journal, 2021
+    src: rose-2021
+    quote: "This effectively blocked the airflow towards the crucible, keeping the hot zone immediately in front of the tuyère."
+    more:
+      - {src: rose-2021, quote: "Compared to beech charcoal, used by one of the authors in a previous experiment, it burned very slowly and crumbled into large numbers of small pieces over time."}
+  - id: bellows.f3
+    name: Blowpipes that tire out the team and burn
+    see: "The operators tired, and the blowpipes began to burn and break near the clay tips. The crucible contents had reacted but had not fully melted."
+    why: "The work took considerable physical effort, and the pipes themselves gave way."
+    cure: "The team switched to the lever bellows and reached about 1,200 C. They say this does not prove that wooden blowpipes are unusable, only that bellows are a plausible alternative."
+    who: Sevcik, Kmosek and Foucek, EXARC Journal 2026
+    src: exarc-10862
+    quote: "the gradual mechanical failure of the blowpipes, which began to burn and break near the clay tips"
+    more:
+      - {src: exarc-10862, quote: "With the bellows, we were able to raise the temperature to around 1200°C and complete the reaction."}
+      - {src: exarc-10862, quote: "It just shows that bellows are a plausible alternative to the usually assumed use of blowpipes"}
+      - {src: exarc-10862, quote: "Combined with the considerable physical effort required, particularly the fatigue experienced by the operators due to insufficient oxygen"}
+  - id: bellows.f4
+    name: Air sucked back when the bellows opens
+    see: "When the bellows is opened it can suck out the air just blown in."
+    why: "Without a valve there is nothing to stop this. A valve closes when you blow out the air and opens when you fill the bellows."
+    cure: A valve (hard to make with early leather and wood). A two-stroke bellows gives a steadier stream than a one-stroke one, but is harder to make.
+    who: University of Kiel, Smelting Science pages (a design discussion, not an experiment)
+    src: kiel-smelting
+    quote: "A valve avoids sucking out the air from where you just blew it in when you open up your bellows."
+    more:
+      - {src: kiel-smelting, quote: "Two-stroke bellows are clearly much better because they deliver a more steady airstream."}
+  - id: bellows.f5
+    name: Too much oxygen stops the metal forming
+    see: Two wheelbarrows of charcoal were used up in one hour. The making of metal suffered.
+    why: "There was too much oxygen in the furnace gas. That kept the tin ore from giving up its own oxygen and turning into metal. Where the extra oxygen came from is not known."
+    cure: not known
+    who: Krismer and Tropper, Innsbruck, 2010
+    src: oemg
+    quote: "The metal production of the experiment suffered from too high oxygen fugacities, which prohibited the reduction of Sn."
+    more:
+      - {src: oemg, quote: "The charcoal consumption was very high and after only one hour two wheel barrows of charcoal were already consumed."}
+  - id: bellows.f6
+    name: The fire pushes back and the air falls off
+    see: "With layers of cloth held over the bellows tube to copy resistance, the air that moved fell sharply. One tester said that as bag pressure rose, strokes got shorter and faster."
+    why: "Any resistance gave a big drop: output fell by 33 percent, then 8 percent, then 31 percent as layers were added. The testers say that perhaps the bellows was nearing its limit. They used cloth, not real charcoal."
+    cure: not known
+    who: Markewitz, Peterson and Martin, Wareham Forge test, 2007
+    src: wareham-bellows
+    quote: "The drops are 33%, 8%, 31%."
+    more:
+      - {src: wareham-bellows, quote: "As bag pressure increases stroke length shortens and stroke rate increases proportionately."}
+noticed:
+  text: not known
+  guess: true
+  who: not known
+  src: null
+disagree: []
+not_known:
+  - "Air in liters a minute for a working bellows in a real fire: only open-air tests (209 liters a minute) and cloth-resistance tests were found."
+  - "Measured heat of a charcoal fire with and without a blast, side by side: not found."
+  - "How often a nozzle blocks from slag: none blocked in the Negev tests; other experiments were not found."
+  - "Number of people for a bellows used all day: only small groups of two are given."
+warning: null
+game:
+  - {key: temp_with_bellows_c, value: 1200, unit: "C", from: bellows.h1, rule: "In one test, a charcoal furnace at 900 C was raised to about 1,200 C when the bag bellows were used.", made_up: false}
+  - {key: temp_with_six_blowpipes_c, value: 1100, unit: "C", from: bellows.h3, rule: "In one test, six blowpipes got a furnace to about 1,100 C in 30 minutes and tired the team; the crucible contents reacted but did not fully melt.", made_up: false}
+  - {key: air_per_bellows_stroke_l, value: 10, unit: "liters", from: bellows.m1, rule: "In one test, a leather bag bellows delivered about 10 liters of air per stroke, counting leaks and different operators.", made_up: false}

@@ -1,0 +1,218 @@
+id: iron
+name: Iron from ore (the bloomery)
+one_line: Iron ore and charcoal in a clay furnace with a steady blast of air make a spongy lump of iron (a bloom) without ever melting it, and beginners often get slag, a blocked air pipe or a lump too hard to forge.
+sources:
+  greekreporter-iron: {name: "Greek Reporter, 2026, on Robert Downes (Oxford)", title: "How Bronze Age metalworkers may have accidentally created iron", url: "https://greekreporter.com/2026/05/14/bronze-age-metalworkers-accidentally-created-iron/", kind: encyclopedia}
+  weald-smelt: {name: "Wealden Iron Research Group, England", title: "Experimental Bloomery 4: The smelt", url: "https://www.wealdeniron.org.uk/experimental-bloomery-ironmaking/exp-smelt/", kind: experiment}
+  weald-bloom: {name: "Wealden Iron Research Group, England", title: "Experimental Bloomery 5: The bloom", url: "https://www.wealdeniron.org.uk/experimental-bloomery-ironmaking/exp-bloom/", kind: experiment}
+  weald-2015: {name: "Herbert, Wealden Iron Research Group, 2015", title: "Smelting experiments in 2015", url: "https://wealdeniron.org.uk/?p=25", kind: experiment}
+  penn: {name: "Penn Museum, Expedition magazine", title: "Adventures in experimental smelting (a workshop run by Skip Williams)", url: "https://www.penn.museum/sites/expedition/adventures-in-experimental-smelting/", kind: museum}
+  kiel: {name: "Sauder and Williams (page at Kiel University materials science site)", title: "Lee Sauder and Skip Williams smelt iron", url: "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_a/advanced/aa_2_5.html", kind: maker}
+  exarc-bloomery: {name: "EXARC Journal, issue 2020/2", title: "Smelting conditions and smelting products: experimental insights into the development of iron bloomery furnaces", url: "https://exarc.net/sites/default/files/2026-02/Smelting%20Conditions%20and%20Smelting%20Products_%20Experimental%20Insights%20into%20the%20Development%20of%20Iron%20Bloomery%20Furnaces%20_%20The%20EXARC%20Journal.pdf", kind: experiment}
+made_of:
+  - id: iron.m1
+    text: "Iron ore, roasted first and broken to pieces about 10 mm or smaller. Roasting in a wood fire drives off water and makes the stones easier to break."
+    found: "A team in England uses iron ore dug locally. A workshop in the USA used an ore called goethite from old mine piles, left on the surface in a state park."
+    instead: "Hammer scale (the flakes that fall off hot iron when it is forged) was added in recent English smelts as extra iron oxide. It gave the slag (glassy waste) closest to Roman slag that the group has made."
+    src: weald-smelt
+    quote: "the roasted ore broken to a maximum size of about 10mm"
+    more:
+      - {src: penn, quote: "the organizers had roasted the ore-stones in a wood fire in order to drive off any water and increase the friability of the rocks."}
+      - {src: weald-2015, quote: "The furnace is supplied with locally dug iron ore"}
+      - {src: penn, quote: "The goethite ore we used was originally mined in Virginia in 1827 by a mining company that had gone bankrupt."}
+      - {src: penn, quote: "the mined ore was left in piles on the surface, free for the taking for those who had permits from the park system."}
+      - {src: weald-smelt, quote: "The resulting compositions of the slags are the closest we have produced to Roman slags."}
+      - {src: weald-smelt, quote: "Hammer scale is the 'waste' produced as the bloom is hammered during forging and consists of 100% iron oxides."}
+  - id: iron.m2
+    text: "Charcoal, in about equal weight to the ore, broken to pieces of 20 mm or less and sieved."
+    found: not known
+    instead: not known
+    src: weald-smelt
+    quote: "Usually, equal weights of ore and charcoal are added, 1kg of each per charge."
+    more:
+      - {src: weald-smelt, quote: "the charcoal is broken into pieces not larger than about 20mm"}
+  - id: iron.m3
+    text: "A clay furnace, 1.5 m high in an English copy of a Roman one, with a pipe (tuyere) for the air blast and an arch to let the slag run out. The workshop in the USA used a two-foot ceramic chimney pipe instead, coated with an inch of insulating clay and wrapped in chicken wire."
+    found: "Clay, or a ready-made ceramic chimney pipe."
+    instead: "A bowl-shaped hearth made the right gas for smelting in one test in Sheffield, England, if it was loaded in a certain way. But the furnace was small, and that limited the amount of iron."
+    src: weald-2015
+    quote: "Outside dimensions: 1.5m high, 1.2m outer diameter at bottom, 0.6m at the top."
+    more:
+      - {src: penn, quote: "we used a two-foot tall rectangular ceramic chimney flue"}
+      - {src: penn, quote: "we mixed sieved clay with cellulose insulation and water and then smeared an inch-thick layer of this insulated clay all over the flue"}
+      - {src: exarc-bloomery, quote: "an experimental campaign undertaken in Sheffield in 2012 showed that the bowl furnace could create a suitable reducing atmosphere for smelting iron if it was loaded in a certain way."}
+      - {src: exarc-bloomery, quote: "showed that the amount of iron which could be produced was limited due to the size of the furnace."}
+heat:
+  - id: iron.h1
+    text: "Smelting is run at about 1050 degrees C, measured low in the furnace. Blooms (spongy lumps of iron) came from smelts anywhere from 950 to 1125 degrees C."
+    low_c: 950
+    high_c: 1125
+    fire: "charcoal shaft furnace with a blower"
+    measured: true
+    estimate_by: null
+    src: weald-smelt
+    quote: "Typically, this is around 1050°C, but temperatures between 950°C to 1125°C have all successfully yielded blooms."
+  - id: iron.h2
+    text: "The ore starts to give up its oxygen above about 680 degrees C but only goes fast above about 900. The iron stays solid. The slag melts."
+    low_c: 900
+    high_c: 900
+    fire: "charcoal shaft furnace"
+    measured: false
+    estimate_by: "Wealden Iron Research Group (theory, stated in the page)"
+    src: weald-smelt
+    quote: "Reduction of the ore with charcoal can, in theory, start at temperatures above about 680°C, but it only reaches an appreciable rate at temperatures above about 900°C."
+  - id: iron.h3
+    text: "The ideal temperature for smelting iron is 1100 to 1400 degrees C, says an article from the Penn Museum in the USA. This is more than any other metal of ancient times needs. It will not melt iron (1540 degrees C) but will melt the slag."
+    low_c: 1100
+    high_c: 1400
+    fire: "charcoal furnace with air blown in"
+    measured: false
+    estimate_by: "Penn Museum article writer"
+    src: penn
+    quote: "The ideal temperature for smelting iron is between 1100°C and 1400°C"
+    more:
+      - {src: penn, quote: "While these temperatures will not melt iron—which melts at 1540°C—they will melt the non-metallic minerals"}
+  - id: iron.h4
+    text: "In an 80 cm clay furnace, the bottom went above 1200 degrees C, the heat at which slag turns liquid and separates from the bloom. Higher up, heat sensors stayed at 800 to 1000 degrees C. The furnace was fed by a blast of air."
+    low_c: 1200
+    high_c: 1200
+    fire: "clay shaft furnace with an air blast"
+    measured: true
+    estimate_by: null
+    src: exarc-bloomery
+    quote: "the temperature at the bottom of the furnace exceeded the temperature required for the slag to liquefy and separate from the bloom of iron (1200°C)."
+    more:
+      - {src: exarc-bloomery, quote: "The temperatures for thermocouples 2, 3, and 4 (See Table 1) remained between 800°C and 1000°C during the 2 hours of smelting."}
+      - {src: exarc-bloomery, quote: "Smelt 1 (height of 80 cm)"}
+time:
+  - id: iron.t1
+    text: "A smelt runs about five hours, charging 15 to 20 kg each of ore and charcoal. A fresh charge goes in every 10 to 15 minutes."
+    low: 5
+    high: 5
+    unit: hours
+    measured: true
+    estimate_by: null
+    src: weald-smelt
+    quote: "The smelt proceeds for about five hours, during which time typically 15 – 20kg each of ore and charcoal are added."
+    more:
+      - {src: weald-smelt, quote: "a fresh charge being added every 10 to 15 minutes, depending on the airflow rate"}
+  - id: iron.t2
+    text: "Warming the English furnace with charcoal to over 750 degrees C before smelting could start took about 2 hours."
+    low: 2
+    high: 2
+    unit: hours
+    measured: true
+    estimate_by: null
+    src: weald-2015
+    quote: "the 2-hour-long time to pre-heat the furnace with charcoal to >750°C when smelting can start"
+    more:
+  - id: iron.t3
+    text: "The slag has to be let out for the first time after about three hours of smelting."
+    low: 3
+    high: 3
+    unit: hours
+    measured: true
+    estimate_by: null
+    src: weald-smelt
+    quote: "The first slag tapping is normally required after about three hours of smelting."
+  - id: iron.t4
+    text: "From 15 kg of ore the English team usually gets a bloom of 1.5 kg, a 10 percent yield. In 2015 two forged bars weighed 1.7 and 1.85 kg. They took 34 and 43 kg of ore and 64 and 73 kg of charcoal."
+    low: 1.5
+    high: 1.5
+    unit: kg of bloom from 15 kg of ore
+    measured: true
+    estimate_by: null
+    src: weald-bloom
+    numbers_ok: "2015 is the year of the Wealden smelts (page title)"
+    quote: "Generally, from 15kg of ore we produce a bloom weighing 1.5kg, ie a 10% yield from the ore."
+    more:
+      - {src: weald-2015, quote: "1.85kg billet of 0.1% carbon wrought iron. From 43kg of ore & using 73kg of charcoal."}
+      - {src: weald-2015, quote: "1.7kg billet of 0.43% carbon wrought iron. From 34kg of ore & using 64kg of charcoal."}
+failures:
+  - id: iron.f1
+    name: Eleven pitiful blooms
+    see: "The first eleven smelts gave fist-sized lumps at best, all with high carbon, and most of them could not be forged."
+    why: "People commonly fail by not blowing hard and hot enough, using bad ore, or stopping too soon, say the two smiths. Too little air tends to give blooms with a lot of carbon. Their own first fix, less fuel for the ore, less air and less heat, gave disappointing results."
+    cure: "Their first truly satisfactory bloom came when they made the furnace higher, used more fuel for the same ore and, perhaps most of all, blew in more air."
+    who: "Lee Sauder and Skip Williams, USA, a series of smelts"
+    src: kiel
+    quote: "Our first 11 smelting trials provided us with valuable experience but produced only the most pitiable examples of blooms."
+    more:
+      - {src: kiel, quote: "These early blooms, besides being fist-sized at best, all had elevated carbon contents that made most of them unforgeable."}
+      - {src: kiel, quote: "they're not blowing hard and hot enough, they're using bad ore, or they're stopping the smelt too soon"}
+      - {src: kiel, quote: "We attempted to deal with these problems by reducing both the fuel:ore ratio, and lowering the airflow and temperature, with disappointing results."}
+      - {src: kiel, quote: "Our first truly satisfactory bloom resulted from an attempt to make cast iron by increasing shaft height, fuel:ore ratio and, perhaps most significantly, air flow."}
+  - id: iron.f2
+    name: Lumps in slag, no bloom
+    see: "Instead of one bloom, the furnace holds small unjoined chunks of iron lost in slag, the glassy waste."
+    why: "The ore was too poor, or the amount of fuel, the heat, the slag or the gas was wrong."
+    cure: not known
+    who: "Penn Museum article, describing smelting workshops"
+    src: penn
+    quote: "the end result might not be a single bloom but, rather, numerous unconsolidated chunks of iron dissolved uselessly in slag."
+  - id: iron.f3
+    name: The slow, thick slag that blocked the air
+    see: "Midway through one smelt, a slow, thick, light and cindery slag leaked out. In another smelt, slag formed at the air pipe and blocked it, the temperature fell and the charcoal burned down slowly."
+    why: "Slag can thicken when its mix changes. In the second smelt it cooled at the air pipe and blocked it. What caused the first is not known."
+    cure: "Tap the slag, and clear the pipe with a rod. In the first smelt the team kept going, and the smelt healed itself. The second was ended at 160 minutes and the bloom pulled out."
+    who: "Skip Williams workshop (Penn Museum); EXARC Journal 2020 clay furnace test; Wealden Iron Research Group"
+    src: penn
+    quote: "Midway through our smelt, a slow, thick slag began leaking out of the bottom of the furnace. When it solidified, it was very light and cindery—a bad sign."
+    more:
+      - {src: penn, quote: "Much to our relief, it did."}
+      - {src: exarc-bloomery, quote: "Slag cooling and forming inside the furnace, where the tuyère was positioned, blocked the latter."}
+      - {src: exarc-bloomery, quote: "160 minutes into the smelt"}
+      - {src: weald-smelt, quote: "it is necessary to disconnect the air supply and force a rod down the tuyere to clear it of slag."}
+      - {src: weald-smelt, quote: "to prevent the thickening of the slag due to composition change which prevents its free flow through the bloom, a phenomenon we have observed"}
+  - id: iron.f4
+    name: A bloom that cannot be forged
+    see: "A bloom with too much carbon is hard to hammer. Iron whose slag holds little iron welds badly and fractures easily."
+    why: "There is too much carbon in the bloom, which makes it cast iron or steel, or the slag has lost its iron."
+    cure: "Keep a steady flow of slag that is rich in iron across the bloom, and blow strongly. Too little air gave blooms with a lot of carbon."
+    who: "Penn Museum article; Sauder and Williams"
+    src: penn
+    quote: "this hammering can be very difficult or even impossible if the proportion of carburized iron (cast iron or steel) is too high."
+    more:
+      - {src: kiel, quote: "We find the most important technique for the control of carbon content is ensuring a constant flow of high-iron slag across the bloom."}
+      - {src: kiel, quote: "low air rates tend to produce a high carbon product, and high air rates tend to produce low carbon product."}
+      - {src: kiel, quote: "if you end up with an iron-depleted slag in your bloom, you have a metal that welds poorly and fractures easily"}
+  - id: iron.f5
+    name: The furnace that cracked
+    see: "A ceramic chimney pipe used as a furnace tends to crack when heated for a long time. A used clay furnace had become vitrified (glassy) and had gained fractures and cracks."
+    why: not known
+    cure: "One team coated the pipe with an inch of insulating clay and wrapped it in chicken wire and more clay. Another dried its clay furnace for 3 hours and heated it for an hour with a wood fire. That let it warm slowly and kept it from cracking."
+    who: "Skip Williams workshop (Penn Museum); EXARC Journal 2020"
+    src: penn
+    quote: "The flues are pretty good insulators, but tend to crack when heated for a long time."
+    more:
+      - {src: penn, quote: "we mixed sieved clay with cellulose insulation and water and then smeared an inch-thick layer of this insulated clay all over the flue"}
+      - {src: exarc-bloomery, quote: "it will have become vitrified and will have gained fractures and cracks."}
+      - {src: exarc-bloomery, quote: "furnace for 3 hours to allow the clay to dry."}
+      - {src: exarc-bloomery, quote: "the furnace was pre-heated, for an hour, with a wood fire. This allowed for slow warming and for cracking from thermal shock to be prevented."}
+  - id: iron.f6
+    name: Slow warm-up and a stopping blower
+    see: "The pre-heat took two hours and used up a lot of expensive charcoal. The blower kept stopping."
+    why: "The furnace must reach more than 750 degrees before smelting can start. The generator that powered the blower kept stopping for some unknown reason."
+    cure: "A new gasoline generator was bought for the next year's smelts. The warm-up cost still had to be solved."
+    who: "Brian Herbert, Wealden Iron Research Group, 2015"
+    src: weald-2015
+    quote: "The former problem of quickly pre-heating the furnace with charcoal must be resolved as it consumes excessive, expensive charcoal."
+    more:
+      - {src: weald-2015, quote: "the temperamental generator (powering the blower), which is always stopping for some unknown reason."}
+      - {src: weald-2015, quote: "the 2-hour-long time to pre-heat the furnace with charcoal to >750°C when smelting can start"}
+noticed:
+  text: "Iron may first have appeared as an unintended by-product in copper smelting furnaces of the Near East, and slowly became more visible."
+  guess: true
+  who: "Robert Downes, University of Oxford, 2026 (as reported by Greek Reporter)"
+  src: greekreporter-iron
+  quote: "There, iron was an unintended but increasingly visible byproduct, long before anyone set out to produce it deliberately."
+disagree:
+  - {text: "The best heat: an article from the Penn Museum says 1100 to 1400 degrees C is ideal. A team in England says about 1050 is typical, and 950 to 1125 worked. Both agree that the iron does not melt.", values: [iron.h1, iron.h3]}
+not_known:
+  - "A cast iron lump made by mistake that shatters under the hammer: the Penn article says a high-carbon bloom is hard or impossible to hammer, but I found no report of it shattering."
+  - "Hours for a first-time smelt from digging to bloom. The sources give about five hours of smelting after about two hours of warm-up, but no total for the whole job."
+warning: "Burning charcoal makes carbon monoxide, a gas that is harmful to breathe."
+game:
+  - {key: smelt_hours, value: 5, unit: "hours", from: iron.t1, rule: "The Wealden smelt ran about five hours of charging, after a warm-up of about 2 hours.", made_up: false}
+  - {key: bloom_percent_of_ore, value: 10, unit: "percent of ore weight", from: iron.t4, rule: "15 kg of roasted ore makes about a 1.5 kg bloom, so 10 kg of ore makes about 1 kg.", made_up: false}
+  - {key: charcoal_to_ore_ratio, value: 1, unit: "kg charcoal per kg ore per charge", from: iron.m2, rule: "Add ore and charcoal in equal weights each charge. Over a whole smelt with warm-up the totals were higher (73 kg of charcoal for 43 kg of ore).", made_up: false}

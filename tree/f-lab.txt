@@ -3,6 +3,7 @@
 @peer-review | Experts read it first | 1832 | By the early 1830s | London | word | Before a paper is printed, someone who knows the subject writes down what they think of it.
 =| rs-referee | explicit, written opinions from referees as part of its pre-publication decision-making process since the early 1830s
 d| rs-referee | Peer review has been a cornerstone of the Royal Society publishing process since the early 1830s
+t| thought
 s| For almost a century the editor alone had decided what went into the Royal Society's journal. | rs-review17 | For almost a hundred years, editorial power lay solely with the journal Editor
 s| By 1830 a committee voted, and critics said that some of its members knew nothing of the subject. | rs-referee | not the smallest pretension to any knowledge whatever of the subject under consideration
 s| One of the critics also warned that relying on the opinions of individuals might be "vastly objectionable". | rs-referee | relying on the opinions of individuals ... might be ‘vastly objectionable’
@@ -12,6 +13,7 @@ s| One of the critics also warned that relying on the opinions of individuals mi
 @ruled-grating | Grating of fine lines | 1821 | 1821 | Bavaria, Germany | glass | Many fine lines, set very close, spread light into its colors and let you measure each one.
 =| fsu-fraunhofer | used the gratings to measure the wavelengths of specific colors and the dark lines in the solar spectrum
 d| fsu-fraunhofer | building the first diffraction grating, made up of 260 close parallel wires, in 1821
+t| made
 s| Joseph Fraunhofer's first one was fine wire wound across two screws. | pt-grating | he mounted parallel fine-thread screws on a frame and wrapped fine wire across them
 s| Then he built a machine to scratch the lines, up to 10,000 to the inch. | fsu-fraunhofer | possessing up to 10,000 parallel lines per inch, and were ruled by a specially constructed dividing engine
 ?| Fraunhofer is often called the first. David Rittenhouse in Philadelphia had strung hairs between two fine screws about 1785. | fsu-fraunhofer | building the first diffraction grating, made up of 260 close parallel wires, in 1821 | w:Diffraction grating | The first human-made diffraction grating was made around 1785 by Philadelphia inventor David Rittenhouse, who strung hairs between two finely threaded screws
@@ -22,6 +24,7 @@ s| Then he built a machine to scratch the lines, up to 10,000 to the inch. | fsu
 @galvanometer-mirror | Mirror that shows a tiny current | 1858 | 1858 | Glasgow, Scotland, and Valentia Island, Ireland | elec | A spot of light, thrown by a small moving mirror, shows a current too weak for any needle.
 =| smg-galvo | A beam of light shone on the mirror is reflected on to a scale card some distance away, thus magnifying any movement of the mirror
 d| smg-galvo | made by White and Barr, Glasgow, Scotland, 1858
+t| made
 s| It was used at the Valentia Island end of the first Atlantic cable, in 1858. | smg-galvo | This instrument was used at the Valentia Island end of the 1858 transatlantic telegraph cable
 s| In 1857 it had become clear that the other detectors were not good enough. | linda-kelvin | it became evident that Whitehouse’s detectors were not sensitive enough
 s| The cable died in less than a month. | smg-galvo | the cable failed after less than a month
@@ -34,6 +37,7 @@ s| The instrument lived on as the normal way to read a sea cable. | smg-galvo | 
 @lab-glass | Glass that stands a flame | 1893 | 1893 | Jena, Germany | glass | Glass made with boron that can be heated, cooled and filled with acid without breaking.
 =| schott-history | extraordinary resistance to heat, strong resistance to chemicals, and exceptional resistance to abrupt changes in temperature
 d| tib-schott | In summer 1893 ... the Glastechnisches Laboratorium put borosilicate laboratory glassware on the market for the first time
+t| made
 s| Otto Schott's first use for it was thermometers for great heat. | schott-history | technical thermometers (from 1891), which enabled temperature measurements up to 500
 s| The big money came from another place: chimneys for gas lamps. | fsu-schott | particularly valuable for Auer incandescent gas lamps, which were first sold in 1894
 ?| Glass with some boron in it had been made now and then since the Middle Ages. Schott was the one who understood it. | tib-schott | Although glass containing boron had been manufactured occasionally since the Middle Ages
@@ -43,16 +47,23 @@ s| The big money came from another place: chimneys for gas lamps. | fsu-schott |
 @t-test | Sums for small samples | 1908 | 1908 | Dublin and London | word | A way to say how far you can trust a few measurements when you cannot get many.
 =| dsb-gosset | He had to estimate the mean value of some characteristic in a population on the basis of very small samples
 d| usu-gosset | Mean and was published in 1908
+t| thought
 s| William Gosset worked for the Guinness brewery, where the data came in small samples. | sciam-gosset | interpreting its data in the face of small sample sizes
 s| Guinness would not let its staff publish, so he used the name "Student". | usu-gosset | strict no publishing policy resulting from a previous employee spilling trade secrets | usu-gosset | they decided to publish them under the pseudonym Student
 <| least-squares | The old error sums hold only for many measurements, so he mended them for a few. | dsb-gosset | the customary measure of accuracy is invalid for small samples
 ~| beer | A brewery had to judge the quality of its hops from only a few samples. | sciam-gosset | To assess the quality of hops, brewers measured the plants' soft resin content
 <| correlation | Its maker learned the new statistics of correlation before he worked out his own sums. | dsb-gosset | In 1906 he was therefore sent to work under Karl Pearson at University College, London
 
-@particle-counter | Counting single rays | 1908 | 1908 | Manchester, England | elec | A tube with a wire down the middle that gives a kick each time one particle flies through it.
+@particle-counter | Geiger counter | 1908 | 1908 | Manchester, England | elec | A tube with a wire down the middle that gives a kick each time one particle flies through it.
+a| Counting single rays
 =| maglab-geiger | Geiger built a device that automatically counted individual particles | aps-geiger | a thin wire running through the middle of the tube as a second electrode
+x| A Geiger counter is an instrument that finds and counts the tiny, invisible particles that shoot out of radioactive matter. | w:Geiger counter | is an electronic instrument for detecting and measuring ionizing radiation | aps-geiger | to count radioactive alpha particles automatically in normal light
+x| Its main part is a tube of gas with a thin wire down the middle, and the tube and the wire are under electric voltage. | aps-geiger | with a thin wire running through the middle of the tube as a second electrode | aps-geiger | When a voltage was applied, any alpha radiation passing through ionized the gas
+x| A particle that flies through sets off a burst of electrons, which are tiny bits of electricity, and a meter shows it. | aps-geiger | giving rise to an avalanche of electrons | aps-geiger | An electrometer would then register each passing particle
+x| The first one noticed only one kind of particle, and a better tube of 1928 noticed several. | maglab-geiger | This early form of what became known as the Geiger counter detected only alpha particles | w:Geiger–Müller tube | in 1928 to produce a practical tube that could detect a number of different radiation types
 d| maglab-geiger | In 1908, hoping to reduce the time, strain and imprecision involved in the work
 d| aps-geiger | An electrical method of counting the number of α particles from radioactive substances
+t| made
 s| Before it, people sat in the dark and counted tiny flashes by eye, for about a minute at a time. | aps-geiger | one had to sit in a dark laboratory ... an observer could usually manage only about one minute
 s| One particle tears a few electrons loose, and the voltage turns them into an avalanche. | aps-geiger | any alpha radiation passing through ionized the gas, giving rise to an avalanche of electrons
 <| radioactivity | What it counts are the rays that radioactive matter throws out. | aps-geiger | a device to count radioactive alpha particles automatically
@@ -61,6 +72,7 @@ s| One particle tears a few electrons loose, and the voltage turns them into an 
 @x-ray-spectrum | Every element has its number | 1913 | 1913 | Manchester, England | glass | Each element gives X-rays of its own, and they put all the elements in one counted row.
 =| nist-moseley | established the equations between the frequency of the elements’ X-ray spectra and the atomic number
 d| nist-moseley | In 1913, a hypothesis was put forward ... So, Moseley built an X-ray apparatus and used it to analyze the properties of 12 elements
+t| found
 s| Until then the number of an element was only its place in a list. | nist-moseley | Atomic number was not known to be associated with any measurable physical quantity
 s| Henry Moseley could see where elements were missing: 43, 61, 72 and 75. | aps-moseley | predicting that there should be elements with atomic numbers 43, 61, 72, and 75
 s| He was killed in the war in 1915. | aps-moseley | August 10, 1915: Henry G.J. Moseley Killed in Action
@@ -71,6 +83,7 @@ s| He was killed in the war in 1915. | aps-moseley | August 10, 1915: Henry G.J.
 @diffusion-pump | Pump with no moving parts | 1915 | 1915 to 1916 | Germany and New York, US | power | A jet of mercury vapor drags the last air out of a vessel.
 =| w:Diffusion pump | use high-speed vapor jets to direct gas molecules to the exhaust | w:Diffusion pump | The original design used mercury as the working fluid
 d| wiley-vacuum | In the years 1915 and 1916, Gaede and Langmuir developed the mercury diffusion pump
+t| made
 s| Oil took the place of mercury twelve years later. | wiley-vacuum | 12 years later, the oil diffusion pump followed
 s| Oil pumps were the most widespread until the turbomolecular pump came in 1958. | wiley-vacuum | In 1958, however, Becker utilized the principle and invented the turbomolecular pump ... which was the most widespread pump until the turbomolecular pump was developed
 <| better-vacuum | It cannot start in open air, so another pump has to take most of the air out first. | w:Diffusion pump | Because they cannot discharge directly into the atmosphere, they require a mechanical backing pump
@@ -78,13 +91,20 @@ s| Oil pumps were the most widespread until the turbomolecular pump came in 1958
 @ion-gauge | Gauge for almost nothing | 1916 | 1916 | US | elec | A vacuum tube in which electrons hit the last bits of gas, and the current tells how much gas is left.
 =| w:Hot-filament ionization gauge | Most of the electrons pass through the grid and collide with gas molecules in the enclosed volume, causing a fraction of them to be ionized
 d| avs-timeline | Oliver Ellsworth Buckley ... “ionization manometer” high vacuum gauge 1916
+t| made
 s| After World War II people believed that diffusion pumps could not make a pressure below 10-8 Torr, and the triode gauges that read it showed the same limit. | wiley-vacuum | it was generally believed that diffusion pumps would not be able to generate pressures below 10-8 Torr
 s| In 1947 Nottingham suggested that X-rays hitting the collector of the triode gauge caused this lower limit, and in 1950 Bayard and Alpert won the race to a better gauge with a simple idea. | wiley-vacuum | the impingement of X-ray photons on the collector of the triode causing secondary electrons might be the reason for this lower pressure limit | wiley-vacuum | in 1950, Bayard and Alpert succeeded with an idea as simple as ingenious
 <| amplifier-valve | It is built as a triode, a three-part vacuum tube. | w:Hot-filament ionization gauge | It is a triode, with the filament being the cathode
 
-@cloud-chamber | Tracks in a cloud | 1911 | 1911 | Cambridge, England | glass | Damp air is suddenly stretched, and a thread of mist forms along the path of each particle.
+@cloud-chamber | Cloud chamber | 1911 | 1911 | Cambridge, England | glass | Damp air is suddenly stretched, and a thread of mist forms along the path of each particle.
+a| Tracks in a cloud
 =| nobel-1927 | the expansion method of rendering visible the tracks of electrically charged particles
+x| A cloud chamber is a closed box of damp air that shows the paths of flying particles of radiation. | w:Cloud chamber | is a particle detector used for visualizing the passage of ionizing radiation | w:Cloud chamber | consists of a sealed environment containing a supersaturated vapor of water or alcohol
+x| The air in it is made to spread out, which cools it, and the water in it is ready to turn into drops. | w:Cloud chamber | to expand the air inside the chamber (adiabatic expansion), cooling the air and starting to condense water vapor
+x| A flying particle damages the bits of gas that it hits, and small drops form on them, so its path becomes a line of mist. | w:Cloud chamber | knocking electrons off gas molecules | w:Cloud chamber | The resulting ions act as condensation centers around which a mist-like trail of small droplets form
+x| The line tells which particle it was: some lines are thick and straight, others thin and wispy. | w:Cloud chamber | an alpha particle track is thick and straight, while a beta particle track is wispy
 d| nobel-wilson | Early in 1911, however, he was the first person to see and photograph the tracks of individual alpha- and beta-particles
+t| made
 s| Charles Wilson first wanted to copy, in the laboratory, the colored rings that he saw from the top of Ben Nevis. | nobel-wilson | he decided to imitate these natural phenomena in the laboratory
 s| It was 1911, sixteen years after the first mist, before he saw the tracks. | nobel-wilson | in the laboratory (early 1895) ... Early in 1911
 <| x-ray | X-rays sent through the damp air made many more drops, and that showed that the drops grow on electric charges. | nobel-wilson | supported after exposure (early 1896) of his primitive cloud chamber to the newly discovered (end of 1895) X-rays
@@ -95,32 +115,51 @@ s| It was 1911, sixteen years after the first mist, before he saw the tracks. | 
 =| w:Van de Graaff generator | uses a moving belt to accumulate electric charge on an insulated, hollow metal terminal
 d| aps-vandegraaff | in 1929, when he joined Princeton’s Palmer Physics Laboratory
 d| aps-vandegraaff | By November 1931, he had sufficiently improved his design to produce over 1 million volts
+t| made
 s| The belt of the first one was a silk ribbon from a cheap shop. | aps-vandegraaff | used a silk ribbon from the local five-and-dime store as a charge transport belt
 s| Machines with a belt had been built since 1872. | w:Van de Graaff generator | The first electrostatic machine that used an endless belt to transport charge was constructed in 1872 by Augusto Righi
 <| spark-machine | It is the old machine for making sparks, made far stronger, with a silk ribbon on two wheels. | aps-vandegraaff | Rouland had invented an electrostatic generator that used a silk ribbon running continuously between two pulleys
 <| silk | The charge rode up on a silk ribbon. | aps-vandegraaff | used a silk ribbon from the local five-and-dime store
 <| motor | A small motor drove the belt. | w:Van de Graaff generator | built his first model from a tin can, a silk ribbon, and a small motor
 
-@first-atom-smasher | Atom split by a machine | 1932 | 14 April 1932 | Cambridge, England | power | Protons pushed by high voltage hit lithium, and each lithium atom breaks into two of helium.
+@first-atom-smasher | Cockcroft-Walton particle accelerator | 1932 | 14 April 1932 | Cambridge, England | power | Protons pushed by high voltage hit lithium, and each lithium atom breaks into two of helium.
+a| Atom split by a machine
 =| nobel-1951 | a lithium nucleus into which a hydrogen nucleus has penetrated breaks up into two helium nuclei
+x| The Cockcroft-Walton accelerator is a machine that shoots tiny particles at atoms to break them. | cern-cockcroft | to build a high-voltage accelerator to split the atom
+x| It builds up a very high voltage, a strong electric push, of about 600,000 volts. | nobel-1951 | could produce a nearly constant voltage of about six hundred thousand volts
+x| In a tube, that push speeds up protons, the cores of hydrogen atoms, and they strike a layer of lithium, a soft metal. | nobel-1951 | a discharge tube in which hydrogen nuclei were accelerated | nobel-1951 | Causing these particles to strike a lithium layer | w:Proton | the name was given to the hydrogen nucleus | w:Lithium | It is a soft, silvery-white alkali metal
+x| Before it, scientists used particles that radioactive stuff throws out by itself, and those broke very few atoms. | nobel-1951 | only a very few nuclear transmutations could be produced by these natural projectiles, the helium nuclei from radioactive substances
 d| cern-cockcroft | 14 April 1932 when Cockcroft and Walton split the lithium atom with a proton beam
+t| made
 s| New sums by George Gamow showed that a few hundred thousand volts might do. | cern-cockcroft | an energy of 300 keV might be sufficient for protons to penetrate a nucleus of boron, and even less for lithium
 s| In the end little more than a hundred thousand volts was enough. | nobel-1951 | In order to get a detectable transmutation of lithium, a voltage of little more than one hundred thousand volts was required
 <| transformer | Its high voltage came from transformers supplied by a firm that made power equipment. | cern-cockcroft | Metrovick supplied the high-voltage transformers for what became the Cockcroft–Walton generator
-<| long-power-line | The firm that supplied its high-voltage parts built equipment for power grids at very high voltage. | cern-cockcroft | pioneering equipment for the UK electrical grid at transmission voltages up to 130 kV
+<| long-power-line | A firm that built parts for the high voltage of Britain's power lines could also supply the high-voltage transformers for this machine. | cern-cockcroft | pioneering equipment for the UK electrical grid at transmission voltages up to 130 kV | cern-cockcroft | Metrovick supplied the high-voltage transformers for what became the Cockcroft–Walton generator
 
-@ph-meter | Acid measured by a needle | 1934 | 1934 | California, US | chem | A box that reads how sour a liquid is and shows it as a number.
+@ph-meter | pH meter (acid meter) | 1934 | 1934 | California, US | chem | A box that reads how sour a liquid is and shows it as a number.
+a| Acid measured by a needle
 =| shi-beckman | In 1934 Beckman invented the first commercially successful electronic pH meter
+x| A pH meter is an instrument that measures how acid a watery liquid is, lemon juice for example. | w:PH meter | is a scientific instrument that measures the hydrogen-ion activity in water-based solutions, indicating its acidity or alkalinity expressed as pH | shi-beckman | measuring the acidity of lemon juice
+x| It compares the electricity at two contacts, and the difference between them depends on the acid. | w:PH meter | measures the difference in electrical potential between a pH electrode and a reference electrode | w:PH meter | The difference in electrical potential relates to the acidity or pH of the solution
+x| Factories have to know this, because many products come out right only with the right amount of acid. | shi-beckman | Close control of acidity is critical in the manufacture of many industrial products
+x| Well into the 1900s, chemists still tested for acid by color. | shi-beckman | industrial chemists had continued to use traditional color tests for acidity well into the 20th century
 d| shi-beckman | In 1934 Beckman invented the first commercially successful electronic pH meter
+t| made
 ?| The first meter was built in 1934, and the Beckman G model was made from 1935 to 1950. | shi-beckman | In 1934 Beckman invented the first commercially successful electronic pH meter | shi-beckman | The Beckman G pH meter was produced from 1935 until 1950
 s| It began with lemons: a friend had to measure the acid in lemon juice and wanted something sturdier. | shi-beckman | who had the job of measuring the acidity of lemon juice for the California Fruit Growers’ Association, asked Beckman to devise a sturdier electrical instrument
 s| Chemists had gone on using paper and dyes long after the scale for acid was invented. | shi-beckman | industrial chemists had continued to use traditional color tests for acidity well into the 20th century
 <| amplifier-valve | A vacuum tube, which lets a weak current steer a strong one, made the meter sturdy. | shi-beckman | To make his original pH meter sturdy, he used the then recently invented vacuum tube
 <| acid-scale | The number on the dial is the pH scale of 1909. | shi-beckman | the introduction of the pH scale by Søren Sørensen in 1909
 
-@science-journal | Journal of science | 1665 | March 1665 | London | word | A printed paper, out every month, in which people tell each other what they have just found.
+@science-journal | Scientific journal | 1665 | March 1665 | London | word | A printed paper, out every month, in which people tell each other what they have just found.
+a| Journal of science
 =| w:Philosophical Transactions of the Royal Society | be printed the first Monday of every month, if he have sufficient matter for it
+x| A scientific journal is a magazine in which researchers write about what they have found out. | w:Scientific journal | is a periodical publication in which scholarship relating to a particular academic discipline is published | w:Scientific journal | the articles are mostly written by researchers
+x| Before that, much of this news went from one scientist to another by letter. | w:Scientific journal | scientists wrote letters to each other and included scientific ideas with them | w:Philosophical Transactions of the Royal Society | The printed journal replaced much of Oldenburg's letter-writing to correspondents
+x| This one came out once a month and cost one shilling. | rs-phil | The journal appeared monthly, selling for one shilling
+x| It also put on record who had found a thing, and when. | w:Philosophical Transactions of the Royal Society | regist'ring the person and time of any new matter
 d| rs-phil | It was launched in March 1665 by Henry Oldenburg
+t| thought
 s| Before it, Henry Oldenburg passed on much of the news by writing letters. | w:Philosophical Transactions of the Royal Society | The printed journal replaced much of Oldenburg's letter-writing to correspondents
 s| He hoped to earn a little from it. | rs-phil | perhaps make some money on the side
 s| Oldenburg wrote that the journal should record the person and time of any new find. | w:Philosophical Transactions of the Royal Society | regist'ring the person and time of any new matter
@@ -132,43 +171,62 @@ s| Oldenburg wrote that the journal should record the person and time of any new
 d| linda-bunsen | They succeeded in 1855 with the now famous Bunsen burner
 d| w:Bunsen burner | While the building was under construction in late 1854, Bunsen suggested certain design principles to the university's mechanic, Peter Desaga
 d| w:Bunsen burner | When the building opened early in 1855, Desaga had made 50 burners for Bunsen's students
+t| made
 s| Gas lamps gave more light than heat, and left soot. | linda-bunsen | the gas burners available tended to create more light than heat, and were somewhat sooty as well
 s| The flame has almost no color of its own, so you can see the color that a metal gives it. | shi-bunsen | its nonluminous flame did not interfere with the colored flame given off by the test material
 s| The town was laying gas pipes for street lamps, and the new laboratory got a pipe too. | w:Bunsen burner | The city of Heidelberg had begun to install coal-gas street lighting, and the university laid gas lines to the new laboratory
 s| Robert Bunsen gave the idea, and the university's mechanic, Peter Desaga, built it. | w:Bunsen burner | suggested certain design principles to the university's mechanic, Peter Desaga, and asked him to construct a prototype
 <| gas-light | The burner runs on coal gas, which came into laboratories by the pipes first laid for gas lighting. | linda-bunsen | coal-gas was made available at German universities, and it was a real boon to the chemical laboratory | w:Bunsen burner | The designers of the building intended to use the gas not just for lighting, but also as fuel for burners
 
-@liquid-helium | The coldest liquid | 1908 | 1908 | Leiden, Netherlands | chem | Helium, the last gas that nobody could turn to liquid, becomes one a few degrees above the coldest cold.
+@liquid-helium | Liquid helium | 1908 | 1908 | Leiden, Netherlands | chem | Helium, the last gas that nobody could turn to liquid, becomes one a few degrees above the coldest cold.
+a| The coldest liquid
 =| nobel-1913 | Kamerlingh Onnes, who then prepared liquid helium for the first time
+x| Liquid helium is helium, the gas in party balloons, made so cold that it turns into a liquid. | w:Liquid helium | exists in a liquid form only at the extremely low temperature of −269 °C | w:Helium | as a lifting gas in balloons and airships
+x| All other known gases turn liquid more easily, for helium has the lowest boiling point of all the elements. | nobel-1913 | all known gases can easily be condensed, except for helium | w:Helium | Its boiling point is the lowest among all the elements
+x| Today it cools the very strong magnets in big machines for physics. | w:Liquid helium | The Large Hadron Collider contains superconducting magnets that are cooled with 120 tonnes of liquid helium
 d| nobel-onnes | culminated in the liquefaction of helium in 1908
+t| made
 s| Several people had tried and failed, and many thought that it could not be done. | nobel-1913 | using a variety of met hods it was generally assumed that it was impossible
 s| It let people test how things behave a few degrees from the coldest cold. | nobel-1913 | cold baths with liquid helium which permit research to be done into the properties of substances
 <| liquid-air | Cold is a staircase: liquid air first, then hydrogen, then helium. | nobel-1913 | After Olszewski, Linde, and Hampson had prepared liquid oxygen and air ... Dewar ... had succeeded in condensing hydrogen
-<| noble-gas | Helium, a gas that joins with nothing, had been found in the air only in 1895. | nobel-1913 | except for helium, which was discovered in the atmosphere in the year 1895
+<| noble-gas | Nobody can cool a gas that nobody has, and helium had been found in the air only in 1895. | nobel-1913 | except for helium, which was discovered in the atmosphere in the year 1895
+<| chemistry-helium | The first liquid helium was made from helium gas, which had first been found on Earth thirteen years before. | w:Helium | In 1908, helium was first liquefied by Dutch physicist Heike Kamerlingh Onnes by cooling the gas | w:William Ramsay | had not previously been found on earth
 
-@paper-strip | Sorting on paper | 1944 | 1944 | Leeds, England | chem | A drop dries on a strip of filter paper, a liquid creeps past it, and the drop splits into its parts.
+@paper-strip | Paper chromatography | 1944 | 1944 | Leeds, England | chem | A drop dries on a strip of filter paper, a liquid creeps past it, and the drop splits into its parts.
+a| Sorting on paper
 =| nobel-1952 | allowed to fall onto a strip of filter paper, where it forms a little spot ... resolution of the mixture into its component parts
+x| Paper chromatography is a way to take a mixture apart on a piece of paper, to see what is in it. | w:Paper chromatography | is an analytical method used to separate colored chemicals or substances | w:Paper chromatography | a support medium (the paper)
+x| A small spot of the mixture is put on the paper, the paper soaks up a liquid, and the liquid carries the mixture along. | nobel-1952 | fall onto a strip of filter paper, where it forms a little spot | w:Paper chromatography | by capillary action, carrying the sample with it
+x| Some parts travel faster than others, so one spot becomes several. | nobel-1952 | gradually segregates into several spots, some of which rapidly follow
+x| Parts that have no color can be made to show with a stain. | w:Paper chromatography | can also be used for colorless chemicals that can be located by a stain
 d| consden-1944 | Biochem J . 1944;38(3):224–232
 d| consden-1944 | Qualitative analysis of proteins: a partition chromatographic method using paper
 d| nobel-martin | in 1938 he moved to the Wool Industries Research Association at Leeds
+t| made
 s| It came from a laboratory for wool. | nobel-martin | At the Wool Industries Research Association he worked on the felting of wool
 s| Others had put drops on filter paper long before. | nobel-1952 | several investigators, among them Runge, Schönbein, and Goppelsroeder, had used filter paper for a kind of chromatographic analysis
 s| What was new was to let each substance choose between two liquids. | nobel-1952 | This can now be formulated as the partition of a substance between two liquids
 <| chromatography | It is the old color sorting in a tube of powder, done instead on a strip of paper. | nobel-1952 | Tsvett and many of his successors used mainly tubes packed with various finely powdered, active substances
-<| paper-west | The whole instrument is a sheet of paper that drinks. | nobel-1952 | This paper is then caused to draw up some suitable mixture of liquids
+<| paper-west | The spot moves only because the paper soaks up a liquid that carries it along, so the paper itself does the work. | nobel-1952 | This paper is then caused to draw up some suitable mixture of liquids | w:Paper chromatography | by capillary action, carrying the sample with it
 
 @triggered-scope | Oscilloscope that stands still | 1947 | June 1947 | Portland, Oregon, US | elec | The screen waits for the signal and starts to draw at the same point each time, so the picture does not run away.
 =| w:Oscilloscope | A triggered sweep starts at a selected point on the signal, providing a stable display
 d| tekwiki-511 | introduced in June 1947
+t| made
 s| The Tektronix 511 had a trigger input. | tekwiki-511 | Trigger 0.5 to 50 V (peak) sine or pulse
 s| It cost 795 dollars, less than half the price of a rival made mostly of pre-war parts. | tekwiki-511 | compared to $1,800 for a two-piece DuMont scope that was mostly pre-war technology
 s| Howard Vollum built it on the second floor, above a radio shop. | oregon-vollum | Vollum worked on the second floor developing an oscilloscope
 <| picture-tube | The screen is a picture tube, fifty years old by then. | w:Oscilloscope | used a cathode-ray tube (CRT) as its display element
 <| radar | Its designer had learned his electronics by building radar in the war. | oregon-vollum | His research and development work on radar served, for him, as a graduate education in electronics
 
-@synchrotron | Synchrotron | 1945 | 1944 to 1945 | Los Alamos, US, and the USSR | power | A ring in which the push and the magnets change in step with the speeding particles, so they can go on gaining.
+@synchrotron | Synchrotron, a particle accelerator | 1945 | 1944 to 1945 | Los Alamos, US, and the USSR | power | A ring in which the push and the magnets change in step with the speeding particles, so they can go on gaining.
 =| w:Synchrotron | being synchronized to the increasing kinetic energy of the particles
+x| A synchrotron is a machine that drives tiny bits of atoms round and round a ring, faster and faster. | w:Synchrotron | in which the accelerating particle beam travels around a fixed closed-loop path | w:Particle accelerator | uses electromagnetic fields to propel ions to very high speeds
+x| Magnets bend their path into the ring, and as the bits speed up, the magnets are made stronger to hold them there. | w:Synchrotron | The strength of the magnetic field which bends the particle beam into its closed path increases during the accelerating process
+x| The older machine, the cyclotron, let them run in a spiral, and there was a limit to how much push it could give them. | w:Cyclotron | along a spiral path | w:Cyclotron | there was a practical limit on the beam energy that could be achieved with the traditional cyclotron design
+x| Scientists make the bits crash into matter to find out how the core of an atom is built. | w:Particle accelerator | with the goal being to create collisions with their nuclei in order to investigate nuclear structure
 d| mcmillan-1984 | The beginning, for me, was in the spring of 1945, when I was on the staff at Los Alamos
+t| made
 s| Edwin McMillan thought of it at the atomic bomb laboratory. | mcmillan-1984 | Los Alamos, the wartime atomic‐bomb laboratory
 s| Vladimir Veksler in the Soviet Union had the same idea, a little earlier and on his own. | w:Synchrotron | The synchrotron principle was proposed by Vladimir Veksler in 1944 | w:Synchrotron | arriving at the idea independently, having missed Veksler's publication
 <| cyclotron | It is the ring machine made better: the push and the magnets change in step, so particles near light speed can still gain energy. | lbl-synch | The mass of particles in a cyclotron grows as the energy increases into the relativistic range | mcmillan-1984 | I had a reasonably good understanding of the limits on the particle energies attainable by cyclotrons
@@ -178,6 +236,7 @@ s| Vladimir Veksler in the Soviet Union had the same idea, a little earlier and 
 =| lbl-synch | The Synchrotron Radiation Source (SRS) at the Daresbury Laboratory in the UK was the first fruit of this movement
 d| lbl-synch | in 1974. The same year the INS-SOR group ... generally considered the first machine designed from the start specifically for the
 d| lbl-synch | Experiments began at the new facility in 1981
+t| made
 s| In 1947 a technician at General Electric saw the light through the clear coating of the electron tube. | lbl-synch | the coating on the doughnut-shaped electron tube was transparent, which allowed a technician to look around the shielding with a large mirror | lbl-synch | Advances on another accelerator front led to the 1947 visual observation of synchrotron radiation at GE
 s| Before that it had shown up only as a loss: the fast electrons ran down just as the sums foretold. | lbl-synch | measurements reported in 1946 of the electron-orbit radius as it shrunk with energy were in accord with predicted losses
 s| In 1968 the first spectrum was measured at Tantalus I, a ring in Wisconsin that was first meant for other work. | lbl-synch | the University of Wisconsin took on the responsibility of completing the storage ring, known as Tantalus I | lbl-synch | The first spectrum was measured in 1968
@@ -189,6 +248,7 @@ s| The Daresbury ring in England was the first fruit of the call for rings made 
 =| nas-hofstadter | a scintillation counter using naphthalene developed by Hartmut Kallmann in Germany | pt-kallmann | when used in conjunction with an electronmultiplier phototube it should be possible to detect a single electron
 d| pt-kallmann | The invention of the scintillation counter, which Kallmann announced in 1947
 d| nas-hofstadter | He filed a patent on this for the detection of ionizing radiation in 1948
+t| made
 s| A friend sent Hartmut Kallmann 10,000 cigarettes, and with them he bought all the moth powder in Berlin. | pt-kallmann | a gift of 10 000 cigarettes from an American friend enabled Kallmann to purchase all the moth powder (naphthalene) in Berlin
 s| Robert Hofstadter then found a salt crystal that worked far better. | nas-hofstadter | was far more effective in detecting gamma rays than was naphthalene or anthracene
 ?| Samuel Curran is also named as the first, with a counter of 1944 in the atomic bomb project. | w:Scintillation counter | The first electronic scintillation counter was invented in 1944 by Sir Samuel Curran | pt-kallmann | The invention of the scintillation counter, which Kallmann announced in 1947
@@ -198,6 +258,7 @@ s| Robert Hofstadter then found a salt crystal that worked far better. | nas-hof
 @gas-sorting | Sorting a gas | 1952 | 1952 | London | chem | A gas carries a mixture through a long tube, and each part comes out at its own time.
 =| james-gc | with nitrogen gas passed through as mobile phase
 d| james-gc | The first full paper was published in 1952 in the Biochemical Journal
+t| made
 s| Archer Martin suggested it out of kindness, to cheer up a young colleague whose work was failing. | james-gc | Out of kindness to me, he suggested: “Why don’t we have a go at the gas chromatogram?”
 s| The first trial sorted fatty acids, because the man in the next laboratory, George Popjak, was working on them. | james-gc | who had the laboratory next to us was working on the biosynthesis
 W| 11 | Martin had said in print in 1941 that a gas should work. Nobody took it up. | james-gc | the mobile phase need not be a liquid but may be a vapour | james-gc | clear indication of a new technique was in the paper in 194l | james-gc | no one heeded the suggestion
@@ -208,6 +269,7 @@ W| 11 | Martin had said in print in 1941 that a gas should work. Nobody took it 
 =| walsh-memoir | thus establishing the principle of the atomic absorption method of chemical analysis
 d| walsh-memoir | On a Sunday morning in March 1952 Walsh was working in the vegetable garden of his home in the Melbourne bayside suburb of Brighton
 d| walsh-memoir | This was published in early 1955
+t| made
 s| The first trial used a coal gas flame and table salt. | walsh-memoir | When a water solution containing a few milligrams of sodium chloride was sprayed into the air supply of the flame
 s| It is often told as a flash in the garden, but a colleague thought that he had seen it far earlier. | walsh-memoir | I think that he [Alan] envisaged atomic absorption far earlier
 W| 93 | Kirchhoff had read the Sun's dark lines as absorption, but for almost a hundred years chemists measured the light that hot metal gives. Walsh thought one reason was a misunderstanding of Kirchhoff's law. | walsh-memoir | atomic absorption spectra had remained largely unexplored for almost one hundred years since Kirchhoff | walsh-memoir | a misunderstanding regarding the implications of Kirchhoff's law
@@ -217,6 +279,7 @@ W| 93 | Kirchhoff had read the Sun's dark lines as absorption, but for almost a 
 @one-point-microscope | Microscope that sees one layer | 1955 | 1955 | Harvard, Massachusetts, US | glass | It lights and reads one point at a time through a pinhole, so the blur from above and below never arrives.
 =| minsky-memoir | it is easy to remove all rays not initially aimed at the focal point
 d| minsky-memoir | inventing the confocal scanning microscope in 1955
+t| made
 s| Marvin Minsky wanted to see how brain cells are joined, in a piece of brain too crowded to look into. | minsky-memoir | if only you knew how those brain cells were connected to each other
 s| It found little interest at first. | fsu-minsky | microscope originally generated little interest
 s| Lasers and fast computers made it useful, years later. | fsu-minsky | with the advent of such applicable devices as lasers, sensitive low-noise photodetectors, and fast microcomputers
@@ -226,31 +289,44 @@ s| Lasers and fast computers made it useful, years later. | fsu-minsky | with th
 @light-absorber | Light meter for molecules | 1941 | 1941 | California, US | glass | It sends light of one color, even invisible light, through a liquid and reads how much is missing.
 =| beckman-uv | exposing the sample to individual wavelengths of ultraviolet light | beckman-uv | Chemicals can be identified by which wavelengths of light they absorb
 d| beckman-uv | was sold to the Chemistry Department of the University of California of Los Angeles in February 1941
+t| made
 s| It grew out of the meter for acid, made by the same firm. | beckman-uv | the amplifier of the Beckman pH meter was well suited for use with vacuum-type phototubes
 <| ph-meter | It uses the amplifier of the pH meter, which also suits light-sensing tubes. | beckman-uv | the amplifier of the Beckman pH meter was well suited for use with vacuum-type phototubes
 <| split-light | A prism inside sorts the light into colors. | beckman-uv | A prism separates visible light into color bands based on the wavelength of the incoming light
 
-@lock-in | Finding a signal in noise | 1941 | Described in 1934 and 1941 | Bryn Mawr, Pennsylvania, US | elec | It listens only to what beats in step with your own switch, and throws the rest of the noise away.
+@lock-in | Lock-in amplifier (finds a signal in noise) | 1941 | Described in 1934 and 1941 | Bryn Mawr, Pennsylvania, US | elec | It listens only to what beats in step with your own switch, and throws the rest of the noise away.
+a| Finding a signal in noise
 =| w:Lock-in amplifier | uses a multiplier and a low pass filter to compare a reference signal against a noisy signal
+x| A lock-in amplifier is an instrument that finds a weak electric signal, even when it is hidden in noise that is far stronger. | w:Lock-in amplifier | is a type of amplifier that can extract a signal with a known carrier wave from an extremely noisy environment | w:Lock-in amplifier | signals up to a million times smaller than noise components
+x| Noise here is not a sound: it is any unwanted disturbance in the signal. | w:Noise (electronics) | In electronics, noise is an unwanted disturbance in an electrical signal
+x| The instrument also gets a second, clean signal that beats exactly as fast as the wanted one, and it compares the two. | w:Lock-in amplifier | requires a strong, clean reference signal with the same frequency as the received signal | w:Lock-in amplifier | to compare a reference signal against a noisy signal
+x| Scientists at Princeton used such amplifiers to watch over weak signals, for example when they measured the shape of the Sun. | dicke-2016 | used for precision phase locking and monitoring weak signals | dicke-2016 | Lock-in amplifiers were also used in the Gravity Group measurement | dicke-2016 | the measurement of the shape of the Sun
 d| w:Lock-in amplifier | This could have been a 1941 article by Michels and Curtis, which in turn cites a 1934 article by C.
 d| w:Lock-in amplifier | Walter C. Michels, a professor at Bryn Mawr College
+t| made
 s| Robert Dicke, often named as the inventor, believed that he had read about it. | w:Lock-in amplifier | he believes that he read about it in a review of scientific equipment
 s| His company sold the first ready-made ones, in 1962. | dicke-2016 | The first commercial lock-in amplifiers were produced in 1962 by the then privately held company, Princeton Applied Research
 <| amplifier-valve | Its amplifier is built around a vacuum tube, which makes the weak signal strong. | w:Lock-in amplifier | A Pentode Lock-In Amplifier of High Frequency Selectivity
 
 @weather-balloon | Balloon that radios the weather | 1929 | 7 January 1929 | France | move | A small balloon carries instruments up and sends down heat, damp and pressure by radio.
 =| w:Radiosonde | The first true radiosonde that sent precise encoded telemetry from weather sensors was invented in France by Robert Bureau
+x| This is a radiosonde: a set of instruments with a battery and a radio that a balloon carries up into the air. | w:Radiosonde | is a battery-powered telemetry instrument carried into the atmosphere usually by a weather balloon
+x| On the way up it measures the air and sends the numbers by radio to people on the ground. | w:Radiosonde | that measures various atmospheric parameters and transmits them by radio to a ground receiver
+x| Before, balloons carried an instrument that wrote the numbers down, and it came back to Earth when the balloon burst. | nws-upper | After the balloon burst, the meteorograph returned to Earth and preserved the recorded data for days or weeks until it was found | nws-upper | By the end of the 1800's, meteorographs had developed to a point where they could be carried aloft by free, unmanned balloons
+x| Somebody had to find it first, so the numbers were not there in time to help with a forecast. | nws-upper | the data was not readily available for weather forecasting and was lost if the meteorograph could not be recovered
 d| w:Radiosonde | flew the first instrument on January 7, 1929
+t| made
 s| A year later Pavel Molchanov flew his own in the Soviet Union, without knowing of it. | w:Radiosonde | Developed independently a year later, Pavel Molchanov flew a radiosonde on January 30, 1930
 s| His sent its numbers in Morse, so anyone with a radio could write them down. | w:Radiosonde | it converted sensor readings to Morse code, making it easy to use without special equipment or training
 <| radio | The instruments send their readings down by radio, where before they had to be found after they fell. | nws-upper | preserved the recorded data for days or weeks until it was found
 s| Kites had been used before. They reached about 3 km, and could break away. | nws-upper | The average altitude reached was only about 3 km | nws-upper | There was danger of the kite breaking away and endangering lives and property
 <| hydrogen-balloon | A gas balloon carries the instruments to heights that kites cannot reach. | nws-upper | reached the stratosphere that was a much greater height than that achieved with manned balloons or kites
-<| telegraph | The readings were turned into Morse code, as in the telegraph. | w:Radiosonde | it converted sensor readings to Morse code
+<| telegraph | The readings went out in Morse code, the code of the telegraph, so nobody needed special equipment to understand them. | w:Radiosonde | it converted sensor readings to Morse code, making it easy to use without special equipment or training
 
 @bubble-chamber | Tracks in bubbles | 1952 | 1952 | Michigan, US | glass | A liquid about to boil shows the path of a particle as a string of tiny bubbles.
 =| nobel-1960 | Particle tracks in Glaser’s chamber are composed of small gas bubbles in a liquid
 d| nobel-glaser | Donald Glaser's invention of the bubble chamber in 1952 made it possible to study particles with higher energies
+t| made
 s| The prize speech explained it with a bottle of soda water: open it, and bubbles rise from certain points. | nobel-1960 | If we ease up on the pressure in the bottle by removing the cap, bubbles will rise from the liquid
 <| cloud-chamber | It is the cloud chamber the other way round: gas in a liquid, not drops in a gas. | nobel-1960 | One could say that Glaser’s bubble chamber is an anti-Wilson chamber
 ~| synchrotron | Giant accelerators such as synchrotrons made very fast particles, and a chamber was wanted to show where they went. | nobel-1960 | is required in order to exploit the gigantic atomic accelerators which in recent years have been constructed
@@ -259,6 +335,7 @@ s| The prize speech explained it with a bottle of soda water: open it, and bubbl
 =| nobel-1989 | made it possible to study a single electron or a single ion with extreme precision
 d| nobel-1989 | The first experiments on trapping atoms and ions were made in the laboratory of Wolfgang Paul in Bonn in the 1950s
 d| w:Quadrupole ion trap | Paul W., Steinwedel H. (1953). "Ein neues Massenspektrometer ohne Magnetfeld"
+t| made
 s| It began as a sieve that sorts atoms by weight. | nobel-1989 | The “Paul trap” now used in ion-trap spectroscopy is a further development of this mass filter
 <| mass-spectrometer | Atoms had been weighed with magnets, and this does it with electric fields alone. | nobel-1989 | ions with different masses could be separated by a four-pole electrical field
 <| radio | The field flips back and forth as fast as a radio wave. | nobel-1989 | with a radio-frequency field superimposed
@@ -266,6 +343,7 @@ s| It began as a sieve that sorts atoms by weight. | nobel-1989 | The “Paul tr
 @wire-chamber | Wires that see particles | 1968 | 1968 | Geneva, Switzerland | elec | Rows of fine wires feel each passing particle and tell a computer at once.
 =| nobel-1992 | Charpak used modern electronics and realised the importance of connecting the detector directly to a computer
 d| nobel-1992 | The pioneering work was published in 1968
+t| made
 s| Until then most tracks were photographed, about one picture a second. | nobel-1992 | pictures can only be taken about once per second
 s| It gathered data a thousand times faster. | nobel-1992 | increase the data collection speed with a factor of a thousand
 <| particle-counter | Each fine wire works as a counter that gives a kick for each particle, like the old tube with a wire. | nobel-1992 | each wire would behave as a proportional counter
@@ -274,15 +352,22 @@ s| It gathered data a thousand times faster. | nobel-1992 | increase the data co
 @light-tweezers | Holding things with light | 1986 | 1986 | New Jersey, US | glass | A sharp beam of laser light pulls a small thing to its middle and holds it there.
 =| nobel-2018 | optical tweezers that grab particles, atoms and molecules with their laser beam fingers | nobel-2018 | when they came close to the laser beam, they were caught in the light trap
 d| w:Optical tweezers | Ashkin A, Dziedzic JM, Bjorkholm JE, Chu S (1986). "Observation of a single-beam gradient force optical trap for dielectric particles"
+t| made
 s| Arthur Ashkin began to try it as soon as lasers existed. | nobel-2018 | Immediately after the invention of the first laser in 1960, Ashkin began to experiment with the new instrument
 s| Bacteria that came close to his laser beam were caught in the light. | nobel-2018 | when they came close to the laser beam, they were caught in the light trap
 s| In invisible light they stayed alive in the trap and had young. | nobel-2018 | In invisible infrared light the bacteria stayed unharmed and were able to reproduce in the trap
 <| laser | The light of a laser goes one way and can push a small thing, so it can pull it to its middle and hold it. | nobel-2018 | Ashkin realised that a laser would be the perfect tool for getting beams of light to move small particles
 <| microscope | The laser beam is brought to a point through the lens of a microscope. | w:Optical tweezers | The beam is typically focused by sending it through a microscope objective.
 
-@laser-cooling | Atoms slowed by light | 1985 | About 1985 | New Jersey, US | glass | Laser beams from six sides slow flying atoms, which makes the atoms cold.
+@laser-cooling | Laser cooling of atoms | 1985 | About 1985 | New Jersey, US | glass | Laser beams from six sides slow flying atoms, which makes the atoms cold.
+a| Atoms slowed by light
 =| nobel-1997 | They used six laser beams opposed in pairs and arranged in three directions at right angles to each other | nobel-1997 | using laser light to cool gases to the μK temperature range
+x| Laser cooling is a way to make atoms very cold by shining laser light on them. | w:Laser cooling | atoms, molecules, and small mechanical systems are cooled with laser light | w:Laser cooling | sample temperatures approaching absolute zero
+x| Cold means slow: at room temperature the atoms of the air fly about at some 4,000 kilometers (2,500 miles) an hour. | nobel-1997 | At room temperature the atoms and molecules of which the air consists move in different directions at a speed of about 4,000 km/h | nobel-1997 | By lowering the temperature one can reduce the speed
+x| Light is a stream of tiny grains, and a grain that hits an atom gives it a push, so light from the front slows the atom down. | nobel-1997 | Light may be described as a stream of particles, photons | nobel-1997 | a photon that collides with an atom can transfer all its momentum to that atom | nobel-1997 | Slowing down atoms with photons | nobel-1997 | first stopped by an opposed laser beam
+x| Slow atoms can be studied one by one, and very exactly. | nobel-1997 | Individual atoms can be studied there with very great accuracy
 d| nobel-1997 | The method was developed around 1985 by Steven Chu and his co-workers at the Bell Laboratories in Holmdel, New Jersey
+t| made
 s| The atoms move as if through syrup, so it is called optical molasses. | nobel-1997 | The laser light functions as a thick liquid, dubbed optical molasses, in which the atoms are slowed down
 s| Ordinary cooling does not help here, because the gas would turn to liquid and freeze first. | nobel-1997 | when gases are cooled down they normally first condense into liquids and then freeze into a solid form
 <| laser | Slowing an atom needs a strong beam of light that goes one way, and a laser gives it. | nobel-1997 | To slow down an atom an intensive laser beam is needed
@@ -292,6 +377,7 @@ s| Ordinary cooling does not help here, because the gas would turn to liquid and
 =| nobel-2001 | they have caused atoms to “sing in unison” – thus discovering a new state of matter
 d| nobel-2001 | in 1995, succeeded in achieving this extreme state of matter
 d| nobel-2001 | Eric A. Cornell JILA and National Institute of Standards and Technology (NIST), Boulder, Colorado, USA | nobel-2001 | Wolfgang Ketterle Massachusetts Institute of Technology (MIT), Cambridge, Massachusetts, USA
+t| found
 s| It was 20 billionths of a degree above the coldest cold. | nobel-2001 | about 2 000 rubidium atoms at 20 nK (nanokelvin)
 W| 70 | The theory was worked out in the 1920s. Atoms had to be slowed with light first, and then cooled once more by letting the fastest ones leave. | nobel-2001 | Seventy years were to pass | nobel-2001p | The magneto-optical trap (MOT) has become specially important | nobel-2001p | a further cooling technique proved necessary, evaporative cooling
 <| laser-cooling | Laser light had brought the atoms close to the cold that was needed. | nobel-1997 | using laser light to cool gases to the µK temperature range and keeping the chilled atoms floating or captured
@@ -301,6 +387,7 @@ W| 70 | The theory was worked out in the 1920s. Atoms had to be slowed with ligh
 =| nobel-2005 | based on a range of evenly distributed frequencies, more or less like the teeth of a comb or the marks on a ruler
 d| nobel-2005 | a real breakthrough did not occur until around 1999, when Hänsch realised
 d| nobel-2005 | THEODOR W. HÄNSCH Ludwig-Maximilians-Universität, Schellingstr. 4, 80799 Munich Germany | nobel-2005 | Fellow, JILA, University of Colorado, Boulder, CO, USA
+t| made
 s| Light beats about a hundred thousand times faster than the best clocks of the time. | nobel-2005 | the cesium clock had approximately 105 times slower oscillations
 <| laser | The ruler is made by a laser that sends extremely short flashes. | nobel-2005 | the lasers with extremely short pulses that were available at that time could be used to measure optical frequencies
 <| atomic-clock | The beats of light are counted against the cesium atomic clock. | nobel-2005 | to measure optical frequencies directly with respect to the cesium clock
@@ -309,14 +396,20 @@ s| Light beats about a hundred thousand times faster than the best clocks of the
 =| nobel-2014 | Scanning over the sample, nanometre for nanometre, yields an image with a resolution better than Abbe’s stipulated limit | nobel-2014 | letting just a few interspersed molecules glow each time
 d| nobel-2014 | developed by Stefan Hell in 2000
 d| nobel-2014 | In 2006 Eric Betzig utilized this method for the first time
+t| made
 s| There were two ways, found apart from each other. | nobel-2014 | Eric Betzig and William Moerner, working separately, laid the foundation for the second method
 W| 127 | In 1873 Ernst Abbe worked out how small a thing a light microscope can ever show, and people took it as the end. The way round it needed molecules that light can switch on and off. | nobel-2014 | In 1873, the microscopist Ernst Abbe stipulated a physical limit | nobel-2014 | Helped by fluorescent molecules the Nobel Laureates in Chemistry 2014 ingeniously circumvented this limitation
 <| laser | One laser beam makes the molecules glow, and a second beam cancels the glow except in a tiny spot. | nobel-2014 | Two laser beams are utilized; one stimulates fluorescent molecules to glow, another cancels out all fluorescence except for that in a nanometre-sized volume
 <| microscope | It is still a light microscope, now past the limit that had long held it back. | nobel-2014 | For a long time optical microscopy was held back by a presumed limitation
 
-@gas-trough | Catching a gas over water | 1727 | Described in 1727 | Teddington, England | chem | A gas bubbles up through water into an upturned bottle, so that you can keep it and test it.
+@gas-trough | Pneumatic trough | 1727 | Described in 1727 | Teddington, England | chem | A gas bubbles up through water into an upturned bottle, so that you can keep it and test it.
+a| Catching a gas over water
 =| linda-hales | as the gas bubbled up into the bottle, it would displace the water
+x| A pneumatic trough is a dish of water with an upside-down bottle in it, used in a laboratory to catch a gas. | w:Pneumatic trough | is a piece of laboratory apparatus used for collecting gases | w:Pneumatic trough | The bottle is filled with water, inverted, and placed into the pneumatic trough already containing water
+x| The bottle is full of water at first, and a tube leads the gas into it from below. | w:Pneumatic trough | is inserted into the opening of the bottle so that gas can bubble up through it | linda-hales | If the bottle were filled with water to begin with
+x| The bubbles push the water out, until the bottle is full of gas and can be corked and carried away. | linda-hales | it would displace the water, and soon you would have a vessel filled with the gas, which you could cork and carry elsewhere to test
 d| linda-hales | he published an account of his experiments in a book called Vegetable Staticks (1727)
+t| made
 s| Stephen Hales wanted to know what plants give off. | linda-hales | He needed some way to collect gases being given off by plants
 s| The gases found later in the century, oxygen among them, were caught this way. | linda-hales | hydrogen, oxygen, and nitrogen—would not have been possible without it
 <| clear-glass | The gas goes through a glass tube into a bottle. | linda-hales | conducting these gases, via a glass tube, to a bottle that was inverted over a water bath
@@ -324,6 +417,7 @@ s| The gases found later in the century, oxygen among them, were caught this way
 @precise-balance | Balance for a hair's weight | 1788 | 1788 | Paris | time | A long beam on a steel knife edge shows a weight too small to feel.
 =| dsb-fortin | sensitive to weights as slight as 1/400 ounce | whipple-balance | steel centre knife
 d| whipple-balance | Lavoisier commissioned a precision balance from instrument maker Fortin, which was completed in 1788
+t| made
 s| The arm was a meter long. | dsb-fortin | a precision balance made in 1788, which had an arm one meter long
 s| The same maker built balances for the new metric weights. | dsb-fortin | For the Commission of Weights and Measures he made a similar precision balance
 ?| Joseph Black in Scotland is often named as the maker of the first fine balance, some decades before. | w:Analytical balance | was developed in the mid-18th century by Joseph Black | whipple-balance | the commerical balances available to him were not sufficiently accurate
@@ -333,6 +427,7 @@ s| The same maker built balances for the new metric weights. | dsb-fortin | For 
 =| mt-biot | analysis of saccharine solutions using an instrument called a polarimeter which he invented | w:Optical rotation | the observed rotation can be used to calculate the concentration
 ?| The sources give no year for the instrument itself; 1816 is the year of Biot's sugar test. | dsb-biot | In 1816 Biot suggested that the equal effect of polarized light on respective solutions of cane sugar and beet sugar | mt-biot | analysis of saccharine solutions using an instrument called a polarimeter which he invented
 d| dsb-biot | In 1816 Biot suggested that the equal effect of polarized light on respective solutions of cane sugar and beet sugar
+t| found
 s| It gave one more proof that sugar from beet and sugar from cane are the same thing. | dsb-biot | cane sugar and beet sugar constituted an additional proof of their identity
 s| It worked in liquids, so the twist had to come from the molecules themselves. | dsb-biot | this was a property of liquids, it must be a property of the molecules
 s| It became an important tool of the sugar trade. | w:Optical rotation | a tool of great importance to those trading in or using sugar syrups in bulk
@@ -341,6 +436,7 @@ s| It became an important tool of the sugar trade. | w:Optical rotation | a tool
 @carbon-weighing | Five bulbs that weigh carbon | 1831 | 1831 | Giessen, Germany | chem | A stuff is burned, and its carbon is caught as carbon dioxide in a glass device of five bulbs, so that it can be weighed.
 =| w:Kaliapparat | for measuring the amount of carbon in organic compounds | w:Kaliapparat | containing a strong base (for instance potassium hydroxide) to absorb carbon dioxide
 d| w:Kaliapparat | invented in 1831 by Justus von Liebig (1803–1873)
+t| made
 s| Liebig and Wöhler made model teaching laboratories, and the world copied them. | shi-liebig | created model teaching laboratories that became imitated around the world
 s| It became the sign of the American Chemical Society. | w:Kaliapparat | was used in the American Chemical Society logo from 1909
 <| fixed-air | The carbon is caught as carbon dioxide gas, in a strong base. | w:Kaliapparat | containing a strong base (for instance potassium hydroxide) to absorb carbon dioxide
@@ -349,6 +445,7 @@ s| It became the sign of the American Chemical Society. | w:Kaliapparat | was us
 @oil-lens | Oil between lens and glass | 1877 | August 1877 | Jena, Germany | glass | A drop of oil fills the space between the object and the lens of a microscope.
 =| dsb-abbe | If the space between object and objective is filled with a substance (immersion fluid) | smecc-oil | by August of 1877, Zeiss produced Abbe's oil immersion objectives
 d| smecc-oil | by August of 1877, Zeiss produced Abbe's oil immersion objectives
+t| made
 s| Robert Koch saw the germ of tuberculosis with such a lens. | smecc-oil | He used a Zeiss oil objectives & Abbe's condenser
 W| 6 | Robert Tolles had made such a lens in Boston in 1871. The only liquid known to fit was a sticky balsam, so nobody used it until a better oil was found. | smecc-oil | at that time Canada balsam was the only fluid known to possess the same refractive index as crown glass, his discovery remained useless until 1877
 <| microscope | It is a lens for the microscope, and it could not be used without one. | zeiss-micro | Microscopes with homogeneous immersion, calculated by Abbe
@@ -357,6 +454,7 @@ W| 6 | Robert Tolles had made such a lens in Boston in 1871. The only liquid kno
 @chi-square | Is it only chance? | 1900 | 1900 | London | comp | One sum tells how likely it is that counts differ from what you expected by chance alone.
 =| usu-pearson | created the chi-square goodness of fit test
 d| stigler-2008 | Pearson introduced the Chi-square test in 1900
+t| thought
 s| Karl Pearson made a mistake in it, and putting that right gave Ronald Fisher a new idea. | stigler-2008 | Pearson erred, but the error led to Fisher’s discovery of degrees of freedom
 <| correlation | The sum was worked out for things that go together, and correlation is the number that says how closely they do. | w:Karl Pearson | Deviations from the Probable in the Case of a Correlated System of Variables
 <| chance | It asks whether counts could reasonably have arisen from random sampling. | w:Karl Pearson | reasonably supposed to have arisen from Random
@@ -364,14 +462,21 @@ s| Karl Pearson made a mistake in it, and putting that right gave Ronald Fisher 
 @sampling-survey | Asking a few to know the many | 1934 | 1934 | London | comp | A survey takes a sample from each part of a population, and the answers stand for the whole.
 =| w:Stratified sampling | it could be advantageous to sample each subpopulation (stratum) independently
 d| w:Jerzy Neyman | given at the Royal Statistical Society on 19 June 1934, was the groundbreaking event leading to modern scientific sampling
+t| thought
 s| It led to the opinion poll. | mt-neyman | His paper on sampling stratified populations paved the way for a statistical theory which, among other things, gave us the Gallup Poll
 s| In 1936 the Literary Digest predicted a Republican win in the presidential election, and was badly wrong. | w:Sampling (statistics) | the 1936 Literary Digest prediction of a Republican win in the presidential election went badly awry, due to severe bias
 s| The wish was old: in 1786 a sample was used to work out how many people lived in France. | w:Sampling (statistics) | In 1786, Pierre Simon Laplace estimated the population of France by using a sample
 <| chance | Only when chance picks the people can you work out the error. | w:Sampling (statistics) | the selection of elements is nonrandom, nonprobability sampling does not allow the estimation of sampling errors
 
-@scanning-electron | Microscope that draws a surface | 1937 | 1937, sold from 1965 | Berlin and Cambridge, England | glass | A fine beam of electrons runs over a thing line by line, and a screen draws its surface.
+@scanning-electron | Scanning electron microscope | 1937 | 1937, sold from 1965 | Berlin and Cambridge, England | glass | A fine beam of electrons runs over a thing line by line, and a screen draws its surface.
+a| Microscope that draws a surface
 =| nobel-1986 | extremely sharply focused electron beam strikes the object. The secondary electrons emitted are collected by a detector
+x| A scanning electron microscope is a microscope that makes pictures of a surface with a thin beam of electrons, where other microscopes use light. | w:Scanning electron microscope | produces images of a sample by scanning the surface with a focused beam of electrons | nobel-1986 | that of the conventional light microscope
+x| Electrons are tiny particles that carry electricity. | w:Electron | is a subatomic particle whose electric charge is negative one elementary charge
+x| Where the beam strikes, the thing gives off other electrons, and the machine catches and measures them. | nobel-1986 | The secondary electrons emitted are collected by a detector and the current is recorded
+x| Some places give off more than others, and from that the picture is built up. | nobel-1986 | The variations in the emission of secondary electrons can be used to build up an image
 d| w:Scanning electron microscope | Manfred von Ardenne who in 1937 invented a microscope with high resolution by scanning a very small raster
+t| made
 s| It took until 1965 before anyone could buy one. | w:Scanning electron microscope | marketing of the first commercial instrument by Cambridge Scientific Instrument Company as the "Stereoscan" in 1965
 <| electron-microscope | It too uses a beam of electrons in place of light, but runs the beam over the thing line by line. | w:Scanning electron microscope | in an attempt to surpass the resolution of the transmission electron microscope (TEM)
 <| tv | It works like television, and its maker had also scanned slides and film with a moving spot. | everhart-caltech | In essence, the scanning electron microscope is a closed-circuit television system | w:Manfred von Ardenne | using the CRT instead as a flying-spot scanner to scan slides and film
@@ -379,12 +484,14 @@ s| It took until 1965 before anyone could buy one. | w:Scanning electron microsc
 @turbo-pump | Pump like a jet engine | 1958 | 1958 | Germany | power | Fast blades hit single molecules of air and knock them out of a chamber.
 =| w:Turbomolecular pump | the rotor, which has a number of angled blades, hits the molecules
 d| wiley-vacuum | In 1958, however, Becker utilized the principle and invented the turbomolecular pump
+t| made
 W| 45 | Wolfgang Gaede had made a pump that drags molecules along in 1913. The gap between its wall and its wheel had to be finer than anyone could make. | w:Turbomolecular pump | older molecular drag pumps developed by Wolfgang Gaede in 1913 | wiley-vacuum | these requirements, which were too stringent for the technology available at the time
 <| air-pump | It cannot work alone, so an ordinary pump must take away most of the air first. | w:Turbomolecular pump | compressed to the level of the fore-vacuum (backing pump) pressure
 
 @particle-collider | Two beams that meet | 1961 | 27 February 1961, first beam stored | Frascati, Italy | power | Particles and their opposites run round one ring in opposite directions and hit head-on.
 =| bonolis-2011 | opposite charges can be stored in one single ring, and made to collide head-on
 d| bonolis-2011 | on February 27, 1961, only one year after Touschek’s proposal, the first electrons had been accumulated in AdA
+t| made
 s| Bruno Touschek named it AdA. His aunt Ada had just died. | bonolis-2011 | My aunt Ada (which is short for Adele) had just died | bonolis-2011 | When the name AdA was chosen
 s| Rolf Widerøe had thought of beams that meet head-on during the war, and had patented it. | bonolis-2011 | first thought of having two beams of particles collide head-on in order to maximize the energy available, and even patented his idea
 s| On that day in 1961 the first electrons were stored in it. | bonolis-2011 | the first electrons had been accumulated in AdA
@@ -396,6 +503,7 @@ s| In July 1962 AdA moved to Orsay, and there it proved that electron and positr
 =| garfield-1955 | bibliographic system for science literature that can eliminate the uncritical citation of fraudulent, incomplete, or obsolete data
 d| garfield-2007 | When the Science Citation Index was launched in 1964
 d| garfield-1955 | In this paper I propose a bibliographic system for science literature
+t| thought
 s| Eugene Garfield took it from the lawyers. They had looked up court cases like this since 1873. | garfield-1955 | Since 1873 the legal profession has been provided with an invaluable research tool known as Shepard's Citations | garfield-1955 | a listing of individual American court cases
 s| He wanted people to see when a paper had been shown to be wrong. | garfield-1955 | making it possible for the conscientious scholar to be aware of criticisms of earlier papers
 <| tabulator | It was planned as a list on punched cards, which a machine could read and sort. | garfield-1955 | it would be facilitated by a mechanical approach using punched cards
@@ -405,6 +513,7 @@ s| He wanted people to see when a paper had been shown to be wrong. | garfield-1
 @ice-core | Air from old ice | 1966 | 1966 | Camp Century, Greenland | time | A long rod of ice, drilled out of an ice sheet, holds snow and air from as far back as 100,000 years.
 =| aip-co2 | The long cylinders of ice extracted by the drills contained tiny bubbles with samples of ancient air
 d| w:Ice core | the deepest reaching the base of the ice sheet at 1387 m in July 1966
+t| made
 s| The drillers were guests of an army base. It was built to see if missiles could be hidden in the ice. | aip-cycles | Their secret aim was to test whether it was practical to hide ballistic missiles there | aip-cycles | the public face was innocent scientific research
 s| The hole went down 1.4 kilometers. | aip-cycles | The hole reached down some 1.4 kilometers (7/8 of a mile), bringing up ice as much as 100,000 years old
 s| Willi Dansgaard had found that ice remembers how warm the clouds were. | aip-cycles | measured the temperature of the clouds at the time the snow had fallen
@@ -416,6 +525,7 @@ s| Only in 1980 did it give a clear answer, once people cleaned the ice and crus
 @sea-floor-drill | Mud that tells the ages | 1968 | August 1968 | The Atlantic and all oceans | time | A ship drills holes in the sea floor and brings up long rods of it, called cores.
 =| dsdp-about | The crew drilled 17 holes at 10 different sites along a oceanic ridge between South America and Africa
 d| dsdp-about | DSDP accepted the ship on August 11, 1968
+t| made
 s| The floor of the oceans turned out to be young, probably no more than 200 million years old. | dsdp-about | the ocean floor is probably no older than 200 million years
 s| On the first trip they found salt domes, which may hold oil. | dsdp-about | core samples revealed the existence of salt domes
 <| offshore-oil | The ship drills in the sea floor the way oil platforms had learned to drill at sea. | dsdp-about | Global Marine, Inc. conducted the drilling operations
@@ -424,6 +534,7 @@ s| On the first trip they found salt domes, which may hold oil. | dsdp-about | c
 @paper-server | Papers free before they are printed | 1991 | 14 August 1991 | Los Alamos, US | word | Physicists send their papers to one central computer, and anyone may ask it for the full text.
 =| ginsparg-2011 | a centralized automated repository and alerting system, which would send full texts only on demand
 d| ginsparg-2011 | received its first email submission on 14 Aug 1991
+t| made
 s| It began with a man whose mailbox filled up while he was traveling. | ginsparg-2011 | concerned about emailed articles overrunning his disk allocation while traveling
 s| Before, copies went by post to a few friends, and the rest had to wait. | ginsparg-2011 | authors at the time used to mail photocopies of their newly minted articles to only a small number of people
 s| Paul Ginsparg expected 100 papers a year. In half a year there were 400. | ginsparg-2011 | It was originally intended for about 100 submissions per year | ginsparg-2011 | receiving 400 submissions in its first half year
@@ -434,15 +545,21 @@ s| Paul Ginsparg expected 100 papers a year. In half a year there were 400. | gi
 @ice-calorimeter | Measuring heat with ice | 1782 | 1782 to 1783 | Paris | time | A warm thing sits inside a jacket of ice, and the water that melts off tells how much heat it gave.
 =| dsb-lavoisier | was measured by the amount of water produced by the melting of ice
 d| dsb-lavoisier | the two soon undertook (1782-1783) a famous series of experiments, using a piece of apparatus—the ice calorimeter
+t| made
 s| They put a guinea pig in it for hours. | dsb-lavoisier | measured the heat produced by a guinea pig confined for several hours in their apparatus
 s| It showed that breathing is a form of burning. | mt-laplace | with the aid of an ice calorimeter that they had invented, showed respiration to be a form of combustion
 s| Outside the ice was a layer of snow, to keep the warmth of the room away. | smith-pig | nested in a bucket filled with snow–which was just there to insulate the ice
 <| hidden-heat | It measures heat by the ice that melts, which works because melting ice takes in heat without getting warmer. | dsb-lavoisier | as yet unaware of Joseph Black’s unpublished discoveries concerning latent heat ... observed that when ice melts, although heat is steadily applied to it
 
-@burette | Measuring by drops | 1791 | 1791 to 1855 | France and Germany | chem | A marked glass tube measures out a liquid, to find how strong a sample is.
+@burette | Burette (glass tube that measures drops) | 1791 | 1791 to 1855 | France and Germany | chem | A marked glass tube measures out a liquid, to find how strong a sample is.
+a| Measuring by drops
 =| w:Titration | developed the first burette (which was similar to a graduated cylinder) in 1791 | w:Titration | to determine the concentration of a substance in a given sample
+x| A burette is a long glass tube with a scale on its side and a tap at the bottom. | w:Burette | It is a long, graduated glass tube, with a stopcock at its lower end
+x| A chemist lets the liquid in it run into a flask, a little at a time, until the liquid in the flask changes color. | w:Titration | Small volumes of the titrant are then added to the analyte and indicator until the indicator changes color | w:Titration | placed underneath a calibrated burette
+x| The scale shows how much was used, and that tells how strong the liquid in the flask is. | w:Burette | carries graduated marks from which the dispensed volume of the liquid can be determined | w:Titration | to determine the concentration of an identified analyte
 d| w:Titration | François-Antoine-Henri Descroizilles developed the first burette (which was similar to a graduated cylinder) in 1791
 d| dsb-mohr | Lehrbuch der chemisch-analytischen Titriermethode (1855)
+t| made
 s| Joseph Louis Gay-Lussac gave it its name in 1824. | dsb-gaylussac | His 1824 paper is important, as it contains the first use of the terms pipette and burette
 s| He later used the method to test silver, more exactly than the old way with fire. | dsb-gaylussac | much more accurate than the centuries-old method of cupellation
 s| Karl Friedrich Mohr's book of 1855 was the first successful handbook of titration, and it had eight more editions by 1913. | dsb-mohr | was the first successful compendium in this new field of analytical chemistry ... went through eight new editions between 1856 and 1913
@@ -450,9 +567,15 @@ s| Karl Friedrich Mohr's book of 1855 was the first successful handbook of titra
 ~| chlorine-bleach | Bleachers wanted to know how strong a batch of bleach was, and counting drops was a way to find out. | dsb-gaylussac | extended earlier methods for the estimation of hypochlorite or chlorinated lime solution using indigo solution
 <| clear-glass | It is a glass tube, clear so that you can read the edge of the liquid inside. | w:Burette | is a graduated glass tube with a tap at one end | w:Burette | the burette must be observed at eye level straight to the bottom of the meniscus
 
-@science-academy | Club where claims are tested | 1660 | 28 November 1660 | London, England | word | People who study nature meet, do experiments and discuss what came out.
+@science-academy | Royal Society, a science academy | 1660 | 28 November 1660 | London, England | word | People who study nature meet, do experiments and discuss what came out.
+a| Club where claims are tested
 =| royal-society-history | conduct experiments, discuss their outcomes, and eventually publish the results
+x| The Royal Society is a society of scientists, and it is the national academy of sciences of the United Kingdom. | w:Royal Society | is a learned society and the United Kingdom's national academy of sciences | royal-society-history | made up of many of the world's most eminent scientists
+x| In its early days the members met every week, did experiments, talked about them and printed the results. | royal-society-history | brought together by a common interest at the Royal Society's weekly meetings | royal-society-history | conduct experiments, discuss their outcomes, and eventually publish the results
+x| Those first members had other work: they were lawyers, merchants, doctors and landowners. | royal-society-history | They were not professional scientists; but lawyers, merchants, physicians, aristocrats, and landowners
+x| New members are chosen by the old ones. | w:Royal Society | who are themselves elected by existing Fellows
 d| royal-society-history | From its first meeting, on 28 November 1660, following a lecture by the Professor of Astronomy at Gresham College in London
+t| thought
 s| Robert Hooke was put in charge of the experiments. | royal-society-history | a Curator of Experiments, Robert Hooke, to oversee demonstrations
 s| Rome had a smaller club from 1603, named after the lynx for its sharp eyes. Galileo was at its center. | w:Accademia dei Lincei | established in Rome in 1603 by Federico Cesi | w:Accademia dei Lincei | Galileo Galilei was the intellectual centre of the academy
 ?| It is the oldest that has never stopped. Naples had a club before both of them. | w:Royal Society | the oldest continuously existing scientific academy in the world | w:Accademia dei Lincei | replaced the first scientific community ever, Giambattista della Porta's Academia Secretorum Naturae in Naples

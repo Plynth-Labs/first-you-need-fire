@@ -1,0 +1,287 @@
+id: charcoal
+name: Charcoal
+one_line: Wood heated with only a little air turns into charcoal, a fuel.
+sources:
+  fao-charcoal-05:
+    name: FAO, Forestry Paper 41 (Simple technologies for charcoal making), ch. 4
+    title: Carbonisation processes
+    url: https://www.fao.org/3/x5328e/x5328e05.htm
+    kind: handbook
+  fao-charcoal-06:
+    name: FAO, Forestry Paper 41, ch. 5
+    title: Earth pits for charcoal making
+    url: https://www.fao.org/3/x5328e/x5328e06.htm
+    kind: handbook
+  fao-charcoal-07:
+    name: FAO, Forestry Paper 41, ch. 6
+    title: Making charcoal in earth mounds
+    url: https://www.fao.org/3/x5328e/x5328e07.htm
+    kind: handbook
+  clark-1990:
+    name: Clark, 1990 (University of Cape Town thesis)
+    title: Low cost, small-scale charcoal production in the Western Cape
+    url: https://open.uct.ac.za/bitstreams/58e3a455-e105-4424-8e93-e1460ad94b95/download
+    kind: university
+  rebuilding-charcoal:
+    name: Rebuilding Tech (Substack)
+    title: Charcoal
+    url: https://rebuildingtech.substack.com/p/charcoal
+    kind: maker
+  fao-charcoal-04:
+    name: FAO, Forestry Paper 41, ch. 3
+    title: Harvesting and transporting fuelwood
+    url: https://www.fao.org/3/x5328e/x5328e04.htm
+    kind: handbook
+made_of:
+- id: charcoal.m1
+  text: Sound hardwood of medium to high density that is as dry as possible, split so that no piece is more than 20 cm thick. Very dense woods can shatter into crumbly
+    charcoal.
+  found: not known
+  instead: Firewood that only burns up inside the mound to heat the rest can be poor and thin wood.
+  src: fao-charcoal-05
+  quote: generally the best results will be obtained by using sound hardwood of medium to high density. The wood should be as dry as possible and usually be split
+    to eliminate pieces more than 20 cm thick.
+  more:
+  - src: fao-charcoal-05
+    quote: very dense woods sometimes produce a friable charcoal because the wood tends to shatter during carbonization
+  - src: fao-charcoal-05
+    quote: Firewood which will be burned up inside the kiln or pit to dry out and start carbonization of the remainder can be of inferior quality and smaller in cross
+      section.
+- id: charcoal.m2
+  text: Earth to cover the pile and keep air out. A village mound is about 4 meters wide at the base and 1 to 1.5 meters high, a flattened half ball, with six to
+    ten air inlets at the base and a 20 cm hole at the top for smoke. A grid of crossed logs about 10 cm thick under the pile lets the fire and hot gas move.
+  found: Soft deep soil, found along creek banks, for a pit.
+  instead: A pit dug in the ground, which needs deep, soft soil.
+  src: fao-charcoal-07
+  quote: The typical village type charcoal burning mound is about four metres in diameter at the base and about 1 to 1.5 m high, approximately a flattened hemisphere.
+  more:
+  - src: fao-charcoal-07
+    quote: About six to ten air inlets are made at the base and an opening at the top about 20 cm in diameter allows exit of smoke during burning.
+  - src: fao-charcoal-07
+    quote: A grid of crossed small logs about 10 cm diameter is first laid on the ground
+  - src: fao-charcoal-06
+    quote: A stratum of deep soil is needed for this method. Suitable deposits of soft soil will usually be found along the banks of a creek.
+- id: charcoal.m3
+  text: Grass and sand to plug holes that open as the mound sinks, and sand to cover fresh charcoal to prevent ignition.
+  found: not known
+  instead: not known
+  src: fao-charcoal-07
+  quote: As carbonization advances the mound sinks progressively and holes may appear which should be immediately blocked with grass and sand.
+  more:
+  - src: fao-charcoal-07
+    quote: The fresh charcoal from the mound should be covered with sand to prevent ignition.
+heat:
+- id: charcoal.h1
+  text: Wood first dries out at 100 C or below. When dry and heated to about 280 C, it starts to break down by itself and give off heat, and charcoal forms. With
+    no more outside heat, the temperature tops out near 400 C.
+  low_c: 280
+  high_c: 400
+  fire: covered mound or pit with a little air let in
+  measured: false
+  estimate_by: FAO handbook (engineering textbook values)
+  src: fao-charcoal-05
+  quote: When the wood is dry and heated to around 280°C, it begins to spontaneously break down to produce charcoal plus water vapour
+  more:
+  - src: fao-charcoal-05
+    quote: the process stops and the temperature reaches a maximum of about 400°C
+  - src: fao-charcoal-05
+    quote: drying out of the wood at 100°C or below to zero moisture content
+- id: charcoal.h2
+  text: "Good charcoal needs a final temperature around 500 C. At 450 to 500 C it has the best balance: not too crumbly, and with a high share of fixed carbon (the solid part that burns). In an earth mound the wood begins to give off heat of its own at 270 C, and the mound reaches 500 to 700 C when all of it has turned to charcoal."
+  low_c: 450
+  high_c: 700
+  fire: earth mound with vents
+  measured: false
+  estimate_by: FAO Forestry Paper 41 (Casamance mound, as described there)
+  src: fao-charcoal-07
+  quote: Exothermic stage which begins at 270°C, reaching 500 to 700°C when carbonization is complete.
+  more:
+  - src: fao-charcoal-05
+    quote: A temperature of 450 to 500°C gives an optimum balance between friability and the desire for a high fixed carbon content.
+- id: charcoal.h3
+  text: "At a lower final temperature you get more charcoal, but of poor grade. At 300 C, 42 percent of the weight of the dry wood is left, and 68 percent of that is fixed carbon. At 700 C only 30 percent is left, but 92 percent of it is fixed carbon."
+  low_c: 300
+  high_c: 700
+  fire: kiln carbonizing to different final temperatures
+  measured: false
+  estimate_by: FAO handbook table (the source of the data is not shown)
+  src: fao-charcoal-05
+  quote: Table 4. Effect of carbonisation temperature on yield and composition of charcoal Carbonisation Temperature Chemical analysis of charcoal Charcoal yield
+    based on oven dry wood °C % of fixed charcoal % volatile material (0% moisture) 300 68 31 42 500 86 13 33 700 92 7 30
+time:
+- id: charcoal.t1
+  text: "In one design, the Casamance mound, the central hole is closed once the fire has started (15 to 20 minutes). In a village mound, dense white smoke shows that the fire has caught. Over a few days the smoke turns bluish and finally almost clear. How long the burn takes depends on how damp the wood is and how evenly the gas moves."
+  low: 15
+  high: 20
+  unit: minutes of lighting
+  measured: false
+  estimate_by: FAO handbook (field reports); it gives no number of days
+  src: fao-charcoal-07
+  quote: When the fire has started (15 to 20 minutes) the central hole should be closed.
+  more:
+  - src: fao-charcoal-07
+    quote: Dense white smoke issues from the top indicating that the fire has taken hold. Over a few days the smoke turns bluish and finally becomes practically clear.
+- id: charcoal.t2
+  text: After the burn a small mound cools in two or three days. A pit can take about 40 days, depending on the weather.
+  low: 2
+  high: 40
+  unit: days
+  measured: false
+  estimate_by: FAO handbook (field reports)
+  src: fao-charcoal-07
+  quote: The mound will cool in about two or three days, if small.
+  more:
+  - src: fao-charcoal-06
+    quote: the pit allowed to cool, which can take 40 days approximately, depending on the weather
+- id: charcoal.t3
+  text: "A Casamance mound has 3 burners who watch it all the time, from lighting until the wood has turned to charcoal. In a village mound the operator feels the walls for cold and hot spots and opens or closes the air vents below them."
+  low: 3
+  high: 3
+  unit: people per mound
+  measured: false
+  estimate_by: FAO handbook (Casamance mound design)
+  src: fao-charcoal-07
+  quote: 'Manpower: 3 burners per mound.'
+  more:
+  - src: fao-charcoal-07
+    quote: Once the fire is started constant supervision by the burners (3) is needed until carbonization has finished.
+  - src: fao-charcoal-07
+    quote: The operator must feel for cold or hot spots on the walls and open or close the air vents below them.
+- id: charcoal.t4
+  text: 'Yield by weight: 1 ton of charcoal from 4 tons of air-dry wood is good work. 1 ton from 6 tons is more usual.'
+  low: 4
+  high: 6
+  unit: tons of wood per ton of charcoal
+  measured: false
+  estimate_by: FAO handbook (field practice)
+  src: fao-charcoal-07
+  quote: Yields of 1 ton of charcoal from 4 tons of air dry fuelwood represent good practice. Yields of 1 ton from 6 tons fuelwood are more common.
+- id: charcoal.t5
+  text: "Reported yields vary from 10 to 30 percent for mounds and from 12 to 30 percent for pits. Some makers earn a living with 6 percent or less. On average, mounds gave 15 to 17 percent and pits 5 to 15 percent by weight. These numbers come from many reports, not from a single burn."
+  low: 5
+  high: 30
+  unit: percent of the wood (only the averages are said to be by mass)
+  measured: false
+  estimate_by: Clark, 1990, quoting Foley (1986) and Kristoferson and others (1984)
+  src: clark-1990
+  quote: A large variation in yields is reported for the mound kilns varying from 10 to 30%.
+  more:
+  - src: clark-1990
+    quote: In some cases charcoal makers using mound kilns make a living with yields of 6% or less
+  - src: clark-1990
+    quote: report average yields according to mass as 15-17% for mound kilns and 5-15% for pit kilns
+  - src: clark-1990
+    quote: with reports from 12-30%
+failures:
+- id: charcoal.f1
+  name: Air leaks burn the charcoal to ash
+  see: In places the pile turns to ash while other parts are not yet charcoal. Charcoal burns away where air gets in.
+  why: A leak in the earth cover lets in air, so the charcoal itself burns. Leaks are hard to find and hard to mend on big piles.
+  cure: Constant watching by the burners. Cracks in the covering are filled with soft sandy soil, holes that open as the mound sinks are blocked with grass and sand,
+    and if red heat shows through a vent, the vent is closed.
+  who: FAO Forestry Paper 41 (handbook)
+  src: fao-charcoal-07
+  quote: The problem of obtaining and maintaining over the whole period of the burn effective sealing against air, and good circulation, are the main factors limiting
+    the size of pit and mound burning systems.
+  more:
+  - src: fao-charcoal-07
+    quote: the charcoal is reduced to ashes in some parts of the pile
+  - src: fao-charcoal-07
+    quote: Red heat must not be visible through them at any stage. If this appears, the vent must be closed. Cracks which may form in the covering must be filled
+      with soft sandy soil.
+  - src: fao-charcoal-07
+    quote: Once the fire is started constant supervision by the burners (3) is needed until carbonization has finished.
+  - src: fao-charcoal-07
+    quote: As carbonization advances the mound sinks progressively and holes may appear which should be immediately blocked with grass and sand.
+- id: charcoal.f2
+  name: Half-burned brands
+  see: Pieces of wood that are not turned to charcoal (brands), from cold spots in the pile.
+  why: Air circulation and cooling are irregular, mainly in pits, so cold spots occur.
+  cure: Pick them out and burn them again in the next kiln.
+  who: FAO Forestry Paper 41
+  src: fao-charcoal-05
+  quote: These produce "brands" of uncarbonised wood.
+  more:
+  - src: fao-charcoal-07
+    quote: The brands should be carbonised in the next kiln.
+  - src: fao-charcoal-05
+    quote: usually results in burning part of the charcoal to ashes, while leaving other parts of the charge only partly carbonised
+  - src: fao-charcoal-05
+    quote: With pits this is difficult since the air circulation and cooling effects are irregular and cold spots occur.
+- id: charcoal.f3
+  name: Wet wood wastes the wood
+  see: A lower yield of charcoal.
+  why: "Fire has to drive the water out of the wood first. The drier the wood, the less fuel is used up inside the kiln or pit to do that."
+  cure: "Dry the wood first. Wood that is about 60 percent water when the tree is cut may be down to 30 to 35 percent after three months in a stack. Big dense blocks can take more than a year to reach 20 percent."
+  who: FAO Forestry Paper 41
+  src: fao-charcoal-04
+  quote: Drying fuelwood has a big influence on charcoal yield. The drier the wood the less fuel is used up inside the carbonising equipment
+  more:
+  - src: fao-charcoal-04
+    quote: After stacking three months moisture content may be reduced to 30-35%.
+  - src: fao-charcoal-04
+    quote: Moisture content at felling may be say, 60%.
+  - src: fao-charcoal-04
+    quote: Large diameter blocks of dense hardwood may take more than a year to reach 20%.
+- id: charcoal.f4
+  name: Charcoal that catches fire again
+  see: Fresh charcoal from the mound can ignite.
+  why: not known
+  cure: "Cover the fresh charcoal with sand. Water would lower its quality. Mounds can be left to cool fully before opening, and 100 liters of water should be at hand to put out any fires."
+  who: FAO Forestry Paper 41
+  src: fao-charcoal-07
+  quote: The fresh charcoal from the mound should be covered with sand to prevent ignition. This avoids loss in quality caused by extinguishing it with water.
+  more:
+  - src: fao-charcoal-07
+    quote: About 100 litres of water must be available to extinguish any fires.
+  - src: fao-charcoal-07
+    quote: Since high productivity is not normally associated with earth mounds, they can usually be left long enough to fully cool down before they are opened.
+- id: charcoal.f5
+  name: Charcoal that smokes
+  see: Charcoal that does not burn with a clean, smoke-free flame, or makes unpleasant smoke when heavy rain has fallen on a pit.
+  why: "When the final heat is low, the charcoal keeps acidic tars. In a pit, rain can wash acids that came out of the wood from the cover back down into the charcoal."
+  cure: "Bring the whole pile to a final heat of around 500 C. Keep pits not too big and use skilled workers."
+  who: FAO Forestry Paper 41
+  src: fao-charcoal-05
+  quote: Low carbonization temperatures give a higher yield of charcoal but this charcoal is low grade, is corrosive due to its content of acidic tars, and does not
+    burn with a clean smoke-free flame.
+  more:
+  - src: fao-charcoal-05
+    quote: this calls for a final carbonising temperature of around 500°C
+  - src: fao-charcoal-06
+    quote: When heavy rain falls they are washed back down and are absorbed by the charcoal.
+  - src: fao-charcoal-06
+    quote: skilled operators using pits which are not too big can make excellent quality charcoal
+noticed:
+  text: "A blog writer guesses that charcoal was found by accident when campfires were covered with soil or ash to hold the flame or keep embers overnight. People may have found black, light pieces of partly burned wood that burned longer than ordinary wood. We found no archaeologist who backs this; it is a guess."
+  guess: true
+  who: Rebuilding Tech (Substack blog writer, name not given on the page)
+  src: rebuilding-charcoal
+  quote: Charcoal was likely discovered accidentally, as a byproduct of campfires covered with soil or ash to control the flame or preserve embers overnight.
+disagree: []
+not_known:
+- 'Days, wood weight and yield of one heritage or experimental-archaeology burn, told by the maker (EXARC, Weald and Downland, Forest of Dean, Lejre): a second search
+  found none that could be opened. The sources are the FAO handbooks and a thesis review of field reports.'
+- 'Heat of burning charcoal with and without an air blast: one source suggests blowpipe limits near 1200 C but no measured pair was found (see the bellows part).'
+- The smoke colors are given for a village mound (white, then blue, then almost clear). Other smoke signs for pits are not given.
+- How long a mound burns in days is given only as 'a few days'; the FAO book gives no exact range for a small mound.
+warning: Smoke and tars from charcoal burning are harmful to lungs. Stay upwind.
+game:
+- key: carbonizing_final_temp_c
+  value: 500
+  unit: C
+  from: charcoal.h2
+  rule: The FAO book says good charcoal needs a final temperature of around 500 C through the whole charge; cooler gives more charcoal of poorer grade.
+  made_up: false
+- key: wood_to_charcoal_ratio
+  value: 6
+  unit: kg wood per kg charcoal (4 if done well)
+  from: charcoal.t4
+  rule: Usual yield is 1 part charcoal from 6 parts air-dry wood by weight; a good burner gets 1 from 4.
+  made_up: false
+- key: cooling_days_small_mound
+  value: 3
+  unit: days
+  from: charcoal.t2
+  rule: A small mound cooled in about two or three days.
+  made_up: false

@@ -3,6 +3,7 @@
 @soft-rented-computer-by-the-hour | A share of a computer for rent | 1965 | 18 October 1965 | New York and Phoenix, Arizona | soft | A company that cannot buy a computer joins one by telephone line, and pays for what it uses.
 =| ge-hour | pricing was directly related to the resources being consumed
 d| ge-hour | started on Monday, October 18, 1965 with the simultaneous openings of time-sharing services in New York and Phoenix
+t| thought
 s| At a show before the start, people stood in line for a turn at the six typing machines. | ge-hour | three or more people to be lined up at each of the six teletypes waiting for a chance to try out our time-sharing system
 s| The bill counted three things: the time you were joined, the work the machine did and the room your files took. | ge-hour | (1) time physically connected, (2) CPU resources consumed, and (3) storage required
 s| Few people thought that it could make money. | ge-hour | only a small number of people who had the vision and believed that time-sharing could be a commercial success
@@ -14,6 +15,7 @@ s| Steve Wozniak, who helped to start Apple, thinks that the machine in his scho
 @soft-rented-shop-in-a-page | A program you use inside a web page | 1995 | summer of 1995 | United States | soft | You build your own online shop by filling in web pages, and the program itself stays on the maker's computer.
 =| shop-graham | it ran on our server, using ordinary Web pages as the interface
 d| shop-graham | In the summer of 1995, my friend Robert Morris and I started a startup called Viaweb.
+t| thought
 s| The shopkeeper had nothing to install, because the program did not run on the desk. | shop-graham | our software worked via the Web, instead of running on your desktop computer
 s| The idea seemed so new to the two friends that they named the firm after it: by way of the web. | shop-graham | It seemed such a novel idea to us that we named the company after it
 s| They wrote it in Lisp, a language that lived mostly in universities. | shop-graham | written primarily in a programming language called Lisp | shop-graham | up till then had been used mostly in universities and research labs
@@ -24,6 +26,7 @@ s| They wrote it in Lisp, a language that lived mostly in universities. | shop-g
 @soft-rented-help-list | No call for help gets lost | 1996 | 12 February 1996 | Wesleyan University, United States | soft | Every request for help goes on one shared list in the browser, and stays there until somebody has dealt with it.
 =| ticket-vincent | Wesleyan's helpdesk started using req to track support requests | ticket-vincent | building a web interface to req
 d| ticket-vincent | On 12 February 1996, I released the first public version of WebReq
+t| made
 s| Before that, the student helpers shared one screen with a mail program, and some requests were simply forgotten. | ticket-vincent | Lots of things fell through the cracks, but we did ok.
 s| The list itself came from a computer keeper in Boston, who had seen urgent little problems push out the important ones. | ticket-evard | important problems may go unsolved while immediate yet trivial problems get all the attention
 s| It needed typed commands, so a student taught himself to program and put it on a web page. | ticket-vincent | Not all of the CS types were so comfortable with the command line tools | ticket-vincent | teaching myself enough perl to put together a CGI interface to req
@@ -34,6 +37,7 @@ s| To set up the computer for it he fed in 25 floppy disks until three in the mo
 =| mail-telangana | anyone, anywhere, could open an email account through a web browser
 d| mail-telangana | On July 4, 1996, two engineers with a combined bank balance of few thousand dollars launched a free, web-based email service
 d| mail-telangana | out of a small office in Silicon Valley
+t| made
 s| The two makers worked at the same firm, and its mail system gave them no way to write to each other in private. | mail-telangana | a corporate email system that would not let them communicate privately outside the firm's network
 s| One rang the other with the idea in the evening, and by morning there was a plan on paper. | mail-telangana | Bhatia stayed up through the night writing the business plan
 s| The name Hotmail hides the letters HTML, the language of web pages. | mail-telangana | settling on one that quietly embedded the initials of the language used to build web pages
@@ -46,6 +50,7 @@ s| Until then your address belonged to the firm that sold you the line. | mail-h
 =| meeting-rfc | a common format for openly exchanging calendaring and scheduling information across the Internet
 d| meeting-rfc | RFC 2445 iCalendar November 1998
 d| meeting-rfc | Raleigh, NC 27613-3502 ... Redmond, WA 98052-6399
+t| thought
 s| Before that, each maker of calendars sent its meetings in its own way. | meeting-rfc | are being extended for use across the Internet, today, in proprietary ways
 s| The form can ask for a meeting, answer, call it off or suggest another time. | meeting-rfc | reply to an event request, send a cancellation notice for an event | meeting-rfc | provide a counter proposal for an original event request
 s| It can also say only when you are free and when you are busy. | meeting-rfc | It also can be used to convey free/busy time information.
@@ -57,16 +62,22 @@ s| It grew out of an older form called vCalendar. | meeting-rfc | This memo is b
 =| customers-raises | completely Web-based sales force automation service is free for a year for the first five users, and costs $50 per user per month
 d| customers-launch | The site officially launched on February 7, 2000 with 200 customers
 d| customers-raises | The San Francisco, Calif.-based
+t| thought
 s| The firm began in a flat in March 1999. The programmers had one floor, and the people who sold and hired had to stay on the lower one. | customers-chronicle | The programmers coded on one floor of the apartment, while salespeople and recruiters had to stick to the lower floor. | customers-ben | Salesforce began its life in March 1999 from a one-bedroom apartment
 s| A first rough model was ready within a month, with tabs across the top like those of a well-known bookshop. | customers-ben | modelled to have a similar look as Amazon with tabs across the top
 s| The firm once paid actors to stand as protesters in front of another software firm's meeting. | customers-chronicle | The company paid actors to pose as protesters in front of a rival software company's conference.
 s| Paying by the month was hard on the seller, who paid his salespeople at once and got the money slowly. Later he offered a lower price to those who signed for a year. | customers-chronicle | it paid salespeople commissions up-front but businesses paid Salesforce monthly | customers-chronicle | By dangling discounts for annual contracts
 <| web | The program reached the customer as a website, and nothing had to be put on the customer's own machines. | customers-chronicle | installed on a server, not the kind Salesforce delivered over the web
 
-@soft-rented-side-door | A side door for programs | 2000 | November 2000 | California | soft | A website opens a second entrance, where other people's programs can ask for things and get plain answers.
+@soft-rented-side-door | Web API of eBay | 2000 | November 2000 | California | soft | A website opens a second entrance, where other people's programs can ask for things and get plain answers.
+a| A side door for programs
 =| door-history | a way for web developers to connect to a website and programmatically pull down content
+x| An API is a set of fixed questions that one computer program can ask another; a web API does this over the web. | w:API | is a connection between computers or between computer programs | w:Web API | a defined request–response message system
+x| A web page is made for a person to look at; an API is made for other programs. | w:API | a user interface, which connects a computer to a person | w:API | an application programming interface connects computers or pieces of software to each other
+x| A program sends its question to eBay, the auction site, and the answer comes back as data that the program can use. | door-directions | The requested data are returned as XML records to the application
 d| w:EBay | company based in San Jose, California
 d| door-directions | In response, eBay announced the "eBay API" in Nov. 2000.
+t| made
 s| People were already copying the pages of the auction site eBay with programs of their own, whether it liked that or not. | door-history | people were pulling their content and embedding it all over the web
 s| Other firms had programs that put things up for sale by themselves. When eBay changed a form on its pages, such a program could break. | door-directions | automatically post items for auction on eBay's sites | door-directions | modifying the forms that sellers use to post auction listings-these third-party applications could break
 s| So the site made a proper door for them, with fixed questions and fixed answers. | door-history | Once their data was standardized, it allowed for things like uniform widgets
@@ -81,6 +92,7 @@ s| Its first users were a few chosen partners. Within a few years such doors ope
 =| road-cyber | the communication between government entities
 d| road-cyber | the initial pilot, which was launched in 2001
 d| road-history | Estonian public administration databases were in isolation
+t| thought
 s| Joining the lists of two offices was slow and dear. | road-history | establishing new connections between governmental databases and systems was time-consuming and expensive
 s| The first trial joined just three lists. | road-history | Three databases were interconnected
 s| Many of the lists hold private facts, so the locks were planned from the first day. | road-history | security of the system had to be built in by design
@@ -89,9 +101,14 @@ s| The builders had to choose between a big firm's own technology and free progr
 <| internet | The offices reach each other over the internet, which governments had hardly used until then. | road-history | Governmental information systems were not taking advantage of the opportunities the internet presented | road-history | Such a renewed Internet-based public administration is called e-State.
 <| soft-network-marked-text | Questions and answers traveled as text with tags that say what each part is. | road-history | data was exchanged using the XML-RPC protocol
 
-@soft-rented-tax-sees-bill | The tax office sees every bill | 2006 | April to September 2006 | Brazil | soft | A firm sends its bill to the tax office first, and only when the office has said yes may the goods leave.
+@soft-rented-tax-sees-bill | Electronic invoicing in Brazil | 2006 | April to September 2006 | Brazil | soft | A firm sends its bill to the tax office first, and only when the office has said yes may the goods leave.
+a| The tax office sees every bill
 =| bill-ciat | return a reception protocol, valid as a use authorization, without which the goods may not be transported
+x| An electronic invoice is a bill for goods or work that exists only as a computer file. | bill-ciat | which only exists in the digital format, with the purpose of documenting a transaction involving the trade of goods and services
+x| In Brazil the seller's file goes to the tax office, and without its answer the goods may not be moved. | bill-ciat | valid as a use authorization, without which the goods may not be transported | bill-ciat | The Secretariat of Finance of the taxpayer's jurisdiction (or virtual service) shall pre-validate the
+x| It took the place of tax bills on paper, and it lets the tax office follow each sale as it happens. | bill-ciat | replaces the current system based on the issue of tax documents in paper | bill-ciat | enabling the real time follow-up of the commercial transactions by the administrations
 d| bill-rs | Em setembro de 2006, a empresa gaúcha Dimed foi responsável pela emissão da primeira NF-e do país
+t| thought
 s| Nineteen firms in six states tried it first, of their own free will. For some months the old paper bill still went out beside it, and only that one counted. | bill-es | abril de 2006 com 19 (dezenove) empresas voluntárias autorizadas por seis Secretarias de Fazenda | bill-es | Nesta fase, as NF-e e os respectivos DANFES não têm validade tributária.
 s| Joining was not cheap: the first firms spent from 150 thousand to 1.2 million reais each. | bill-ciat | ranged between R$150 thousand and R$1.2 million
 s| The bill is a file, and the paper that rides along with the goods is only a copy. | bill-ciat | which only exists in the digital format | bill-ciat | copy of the Electronic Invoice shall be printed
@@ -104,6 +121,7 @@ s| Twenty years on, the computers of one southern state, which work for other st
 @soft-rented-key-for-one-room | A key that opens only one room | 2007 | October 2007 | on the web | soft | You let one website use a part of your account on another, and never tell it your password.
 =| key-rfc | authorize third- party access to their server resources without sharing their credentials
 d| key-rfc | The resulting OAuth protocol was stabilized at version 1.0 in October 2007
+t| thought
 s| Before, you simply gave the other site your password, and it could do everything that you could do. | key-oauth | simply give it your password and allow it to act as you
 s| It could even change your password. | key-oauth | having access to capabilities such as changing the user's password
 s| To take your trust back from one site, you had to change the password for all. | key-oauth | the only way you'd be able to revoke that access was by changing your password
@@ -115,6 +133,7 @@ s| The rules tell it with a story: Jane wants a print shop to fetch her holiday 
 =| hook-lindsay | A web hook is essentially a user specified callback via HTTP POST.
 d| hook-lindsay | May 3rd, 2007
 d| hook-lindsay | Web hooks to revolutionize the web
+t| thought
 s| Until then a program had to ask again and again whether there was news, like a child in the back of a car. | hook-lindsay | Polling is just dumb when you don't have to.
 s| Most of the answers were no. | hook-wiki | continually polling for that data and receiving nothing valuable most of the time
 s| The idea came from the old habit of joining small programs end to end, so that one feeds the next. | hook-lindsay | chaining commands together, piping output of one to the input of another
@@ -127,6 +146,7 @@ s| The idea came from the old habit of joining small programs end to end, so tha
 d| w:Twilio | was based initially in Seattle and San Francisco
 d| phone-techcrunch | November 20, 2008
 d| phone-techcrunch | Twilio is launching today in private beta
+t| made
 s| It opened first to invited people. | phone-techcrunch | Twilio is launching today in private beta
 s| Five words of command did most of the work: say, play, record, dial and gather. | phone-techcrunch | 5 commonly used phone actions (Say, Play, Record, Dial, and Gather a phone number)
 s| Before, only a few engineers knew how to make a computer handle calls. | phone-techcrunch | the small sliver of engineers trained in the dark magic of phone calls
@@ -137,6 +157,7 @@ s| To show it off, the makers rang the boss of a news site with a joke call that
 @soft-rented-hidden-switch | New parts behind a hidden switch | 2009 | By December 2009 | on the web | soft | Unfinished parts of a program are already on the computers that everyone uses, but turned off until somebody flips a switch.
 =| switch-flickr | Flags allow us to restrict features to certain environments, while still using the same code base on all servers.
 d| switch-flickr | Posted on December 2, 2009 by Ross Harmes
+t| thought
 s| The people of a photo site put out a new version several times a day, though some new parts took months. | switch-flickr | head is pushed to production several times a day | switch-flickr | a new feature that takes several months to complete
 s| On the big day nobody copies anything, because one word changes from false to true. | switch-flickr | we simply change a single false to true, which enables the code that has already been on the servers for months
 s| Their example was a switch for unicorn polo. | switch-flickr | if ($cfg.enable_unicorn_polo) { // do something new and amazing here.
@@ -148,6 +169,7 @@ s| The switch can also open a new part for one person only, to try it. | switch-
 =| card-stripe | reducing the integration to only a few lines of code
 d| w:Stripe, Inc. | Stripe launched publicly in September 2011 after an extensive private beta.
 d| w:Stripe, Inc. | founded Stripe in Palo Alto, California, in 2010
+t| thought
 s| A magazine cover made "seven lines of code" famous, and even the firm is not sure which seven were meant. | card-stripe | To this day, it's not entirely clear which seven lines the article referenced.
 s| The example on its first page had nine. | card-stripe | In 2011, the code snippet featured on our landing page was nine lines long.
 s| The shop never holds the card number, only a token that stands for it. | card-stripe | securely store them with Stripe, represented as a Token
@@ -159,6 +181,7 @@ s| The shop never holds the card number, only a token that stands for it. | card
 =| glue-missouri | an automation system connecting thousands of applications
 =| w:Zapier | allowing users to create automated workflows with limited programming knowledge
 d| glue-missouri | In October of 2011, the two teamed up with a local developer, Mike Knopp, to build the initial prototype of Zapier
+t| made
 s| Two of the makers did small jobs for firms, and saw that they kept building the same few joints. | w:Zapier | they noticed they were frequently using the same connectors
 s| They built the first version for a weekend contest in their town, and won. | glue-missouri | won the first Startup Weekend held in Columbia
 s| A well-known school for new firms turned them down at first. | w:Zapier | applied to Y Combinator, a Silicon Valley startup incubator, but were initially rejected
@@ -169,15 +192,22 @@ s| A well-known school for new firms turned them down at first. | w:Zapier | app
 d| chat-launch | August 14, 2013
 d| w:Slack (software) | In August 2013, Slack was launched to the public
 d| chat-nira | four people spread out across New York, San Francisco, and Vancouver
+t| made
 s| The team was making an online game called Glitch, and built the chat only for itself. | chat-origin | Tiny Speck's engineers constructed a messaging tool for internal use
 s| The game failed, but the team did not want to work without such a chat again. | chat-origin | we wouldn't work without a system like this again
 s| Each part was added on the day that somebody missed it, such as the search for old messages. | chat-nira | the team needed to be able to find old messages, they built an archive search tool
 <| soft-net-chat | It grew out of the named rooms of the old internet chat, which its makers used at work. | chat-nira | used Internet Relay Chat (better known as IRC) | chat-nira | hacking together its internal "IRC-like" tool
 
-@soft-rented-sheet-database | A database that looks like a sheet | 2014 | 2014, for invited people | San Francisco | soft | You fill in rows on a screen like a table of numbers, and underneath is a database that knows how the rows belong together.
+@soft-rented-sheet-database | Airtable, a database like a spreadsheet | 2014 | 2014, for invited people | San Francisco | soft | You fill in rows on a screen like a table of numbers, and underneath is a database that knows how the rows belong together.
+a| A database that looks like a sheet
 =| sheet-techcrunch | a sort of spreedsheet display of information, with a powerful relational database underneath
+x| Airtable is a program on the web for keeping lists, such as things to do, workers or goods. | sheet-techcrunch | making it available both on the web and via mobile app | sheet-techcrunch | stuff like to-do lists, or making directories of employees or product inventory
+x| On the screen it looks like a spreadsheet, a page of rows and columns, and a column can hold pictures too. | sheet-techcrunch | The app uses a sort of spreedsheet display of information | sheet-techcrunch | add rich media like images and video into columns
+x| Behind the page is a database, a store of tables in which a row of one can point to a row of another. | sheet-techcrunch | with a powerful relational database underneath | w:Relational database | Rows in a table can be linked to rows in other tables
+x| Most databases of this kind had been made for people who knew some programming. | sheet-nira | the programming and scripting skills necessary to work with SQL databases | sheet-techcrunch | those databases are difficult to use
 d| w:Airtable | cloud collaboration service company headquartered in San Francisco
 d| sheet-nira | officially launched as part of an invite-only open beta in 2014
+t| made
 s| One of the makers saw at his old job that people used number tables just to keep lists. | sheet-nira | how many people were using spreadsheets as purely organizational tools
 s| He says that nearly nine tables in ten held no sum at all. | sheet-nira | almost 90% of spreadsheets don't have formulas
 s| Databases were made for such lists, but were hard to use. | sheet-techcrunch | the types of applications relational databases were designed for, but those databases are difficult to use
@@ -187,6 +217,7 @@ s| Databases were made for such lists, but were hard to use. | sheet-techcrunch 
 @soft-rented-drawing-in-browser | A drawing office in the browser | 2015 | 2015 | United States | soft | People who design screens draw in a web page, and there is no program to install.
 =| draw-figma | a collaborative interface design tool
 d| draw-webgpu | When Figma Design launched in 2015, most rich design tools were still native desktop apps.
+t| made
 s| The builders worked on it for three years and told nobody. | draw-figma | after three years of silence and hard work, I finally get to announce the launch
 s| Web pages were made for text, so the team had to build much of what a drawing needs by itself. | draw-figma | started off as a technology primarily for documents | draw-figma | we've basically ended up building a browser inside a browser
 s| It borrowed a part of the browser that was meant for things in space, with width, height and depth. | draw-webgpu | a browser graphics API originally designed for 3D applications

@@ -1,35 +1,64 @@
 # The pictures: maker, source and license
 
-## The 128 pictures of the tree (`site/history/img/`)
+## The 207 pictures of the tree (`site/history/img/`)
 
 All were made smaller, and some were cropped. "Public domain" and the other words are what the page of the source says. The licenses of the pictures from Wikimedia Commons were looked up there again on 27 December 2026. A picture under CC BY-SA stays under CC BY-SA, also when you change it.
 
 | File | What | Maker and page | License |
 |---|---|---|---|
 | `africa-91-mirrors.webp` | The mirror in South Africa. A man hangs in front of it | [Mark J. Roe / Janusz Kałużny](https://commons.wikimedia.org/wiki/File:Salt_mirror.jpg) | free to use, says the owner |
+| `africa-people-dam.webp` | The Grand Ethiopian Renaissance Dam | [Prime Minister Office Ethiopia](https://commons.wikimedia.org/wiki/File:GERD_2.jpg) | Public domain |
 | `air-pump.webp` | Two teams of horses pull at the empty copper ball, engraved in the 1600s | [Gaspar Schott](https://commons.wikimedia.org/wiki/File:Magdeburg.jpg) | Public domain |
+| `alphabet.webp` | The letters of the Phoenician alphabet | [Luca](https://commons.wikimedia.org/wiki/File:Phoenician_alphabet.svg) | Public domain |
 | `americas-grass-bridge.webp` | The grass bridge at Q’eswachaka, Peru | [Aga Khan (IT)](https://commons.wikimedia.org/wiki/File:Inka_suspension_bridge_Qeswachaka_DSC_2730.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | `anaesthesia.webp` | Ether is used on a dentist's patient, 1846 | [Wellcome Collection](https://wellcomecollection.org/works/nyt37bss) | Public domain |
 | `analytical-engine.webp` | Babbage’s plan of his engine | [ArnoldReinhold](https://commons.wikimedia.org/wiki/File:Babbage_Analytical_Engine_Plan_1840_CHM.agr.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `andes-amazon-chicha-poster.webp` | Chicha posters on a wall in Peru | [Ursula Stalder](https://commons.wikimedia.org/wiki/File:Lima_-_Comas_15P1020088.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| `aqueduct.webp` | The Roman aqueduct of Segovia | [Bernard Gagnon](https://commons.wikimedia.org/wiki/File:Aqueduct_of_Segovia_08.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `asphalt-road.webp` | Workers spread asphalt today | [Yellowstone National Park](https://commons.wikimedia.org/wiki/File:Asphalt_recycling_pavement_project_at_Old_Faithful.jpg) | Public domain |
+| `assembly-line.webp` | Workers at a moving line at Ford, 1913 | [photographer not known](https://commons.wikimedia.org/wiki/File:Ford_assembly_line_-_1913_%28restored%29.jpg) | Public domain |
+| `atom-trap.webp` | Grains of flour hang in an ion trap, lit green | [Jan Pavelka](https://commons.wikimedia.org/wiki/File:Paul_quadrupole_trap.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | `atomic-clock.webp` | The first cesium clock and the two men who built it | [National Physical Laboratory](https://commons.wikimedia.org/wiki/File:Atomic_Clock-Louis_Essen.jpg) | Public domain |
+| `austral-possum-cloak.webp` | Two people in possum skin cloaks | [Fred Kruger](https://commons.wikimedia.org/wiki/File:Victorian_Aboriginals_and_war_implements_%28c._1883%29_by_Fred_Kruger.jpg) | Public domain |
+| `balloon.webp` | The balloon of the Montgolfier brothers, drawn in 1786 | [maker not known](https://commons.wikimedia.org/wiki/File:1783_balloonj.jpg) | Public domain |
+| `ballpoint.webp` | A ballpoint pen | [Trounce](https://commons.wikimedia.org/wiki/File:03-BICcristal2008-03-26.jpg) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
+| `barcode.webp` | A barcode | [Terryburton](https://commons.wikimedia.org/wiki/File:Issn_barcode.png) | Public domain |
+| `barometer.webp` | Men read the mercury in a tube near the top of a mountain, a later drawing of a test in 1648 | [Yan Dargent, in a book by Louis Figuier](https://commons.wikimedia.org/wiki/File:Florin_P%C3%A9rier_measuring_the_mercury_level_in_a_Torricelli_barometer_near_the_top_of_the_Puy_de_D%C3%B4me.jpg) | Public domain |
+| `basket.webp` | A basket of coiled grass | [Steve Marlett](https://commons.wikimedia.org/wiki/File:Seri_olla_basket_1.JPG) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `battery.webp` | Volta's drawing of his piles, 1800 | [Alessandro Volta, copy by Kurzon](https://commons.wikimedia.org/wiki/File:Volta_batteries.jpg) | Public domain |
 | `blown-glass.webp` | A blown glass bottle from the first century | [Art Institute of Chicago](https://www.artic.edu/artworks/532) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `boat.webp` | Boats made of hollowed tree trunks | [i_pinz](https://commons.wikimedia.org/wiki/File:Boats_at_the_shore_of_the_malawi_lake.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| `bread.webp` | Flat bread, from the dough to the loaf out of the embers | [Claudio.Núñez](https://commons.wikimedia.org/wiki/File:Tortillas_de_rescoldo.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
 | `broadcasting.webp` | People at a radio station, from a book of 1922 | [Radio for Everybody](https://commons.wikimedia.org/wiki/File:Radio_for_everybody;_being_a_popular_guide_to_practical_radio-phone_reception_and_transmission_and_to_the_dot-and-dash_reception_and_transmission_of_the_radio_telegraph,_for_the_layman_who_wants_to_%2814777715583%29.jpg) | Public domain |
 | `bronze.webp` | A bronze wine vessel from China, about 1200 BC | [Cleveland Museum of Art](https://clevelandart.org/art/1960.42) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | `cable-gum.webp` | Taking the gum from the trees | [Louis Figuier, Jules Férat](https://commons.wikimedia.org/wiki/File:Les_merveilles_de_l%27industrie,_1873_%22R%C3%A9colte_de_la_gutta-percha_dans_une_f%C3%B4ret_de_la_malaisie%22._%284726556841%29.jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
 | `caisson.webp` | People dig at the foot of a shaft full of pressed air | [Amédée Burat](https://commons.wikimedia.org/wiki/File:Proc%C3%A9d%C3%A9_Triger.png) | Public domain |
 | `cannon.webp` | A model field gun, 1595 | [Art Institute of Chicago](https://www.artic.edu/artworks/106300) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `caribbean-rain-roof.webp` | White stepped roofs in Bermuda | [Acroterion](https://commons.wikimedia.org/wiki/File:Bermuda_roof.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `cementation-steel.webp` | A furnace for blister steel, cut open | [maker not named](https://commons.wikimedia.org/wiki/File:Four_cementation_anglais.jpg) | Public domain |
 | `central-asia-horse-post.webp` | A rider of the Mongol post | [Diez Albums, Staatsbibliothek zu Berlin](https://commons.wikimedia.org/wiki/File:Rider_on_the_Yam_%28Postal%29_System._SBB-PK,_Diez_A_fol._71,_p._28,_no._1.jpg) | Public domain |
 | `central-asia-iron-bridge.webp` | A drawing of an old chain bridge over the Tsangpo in Tibet | [Drawing from an old book](https://commons.wikimedia.org/wiki/File:Chaksam_%28Iron_Bridge_in_transliteration_from_Tibetan_to_English%29.png) | Public domain |
 | `central-asia-lost-letters.webp` | An old watchtower near Dunhuang | [The Real Bear](https://commons.wikimedia.org/wiki/File:Summer_Vacation_2007,_263,_Watchtower_In_The_Morning_Light,_Dunhuang,_Gansu_Province.jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| `chair.webp` | A chair on a Greek gravestone, about 430 BC | [photographer not named](https://commons.wikimedia.org/wiki/File:Tombstone_Xanthippos_BM_Sc628.jpg) | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) |
 | `chariot.webp` | A chariot on a Greek vase | [Cleveland Museum of Art](https://clevelandart.org/art/1991.1) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `cheap-flash.webp` | The flash memory chip inside a USB stick | [Nrbelex](https://commons.wikimedia.org/wiki/File:USB_flash_drive.JPG) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `cheese.webp` | Making cheese, drawn in the Middle Ages | [painter not known](https://commons.wikimedia.org/wiki/File:9-alimenti,_formaggi,Taccuino_Sanitatis,_Casanatense_4182..jpg) | Public domain |
 | `chip.webp` | One of the early chips from the computer that flew to the Moon | [NASA](https://commons.wikimedia.org/wiki/File:Agc_nor2.jpg) | Public domain |
 | `chips-arm.webp` | The Acorn Archimedes, a desk computer with a chip of this kind | [PaulVernon1974, CC0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:AcornArchimedes-Wiki.jpg) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `chips-borrowed-plan.webp` | The Datapoint 2200 | [KenShirriff](https://commons.wikimedia.org/wiki/File:Datapoint-2200.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `chocolate.webp` | Cacao pods on the tree | [Medicaster](https://commons.wikimedia.org/wiki/File:Cocoa_Pods.JPG) | Public domain |
 | `chronometer.webp` | Harrison's sea clock in Greenwich | [Colonel Warden](https://commons.wikimedia.org/wiki/File:Harrison_H4_chronometer.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `cinema.webp` | A Cinematograph of the Lumiere brothers | [Victorgrigas](https://commons.wikimedia.org/wiki/File:Institut_Lumi%C3%A8re_-_CINEMATOGRAPHE_Camera.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | `clear-glass.webp` | A Roman glass in the shape of a head | [Prof saxx](https://commons.wikimedia.org/wiki/File:Roman_glass_2nd_cent.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 | `code-of-life.webp` | The two strands of DNA | [Peter Artymiuk, Wellcome Collection](https://wellcomecollection.org/works/xqjw3c8q) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `coffee.webp` | Two cups of coffee | [Bex Walton](https://commons.wikimedia.org/wiki/File:Latte_and_dark_coffee.jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| `coins.webp` | One of the first coins, from Lydia | [CNG coins](https://commons.wikimedia.org/wiki/File:Electrum_trite,_Alyattes,_Lydia,_620-563_BC.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 | `coke.webp` | A coal mine, above and below ground | [Wellcome Collection](https://wellcomecollection.org/works/scjsdnue) | Public domain |
 | `computer.webp` | ENIAC, with people who set it up | [US Army](https://commons.wikimedia.org/wiki/File:Glen_Beck_and_Betty_Snyder_program_the_ENIAC_in_building_328_at_the_Ballistic_Research_Laboratory.jpg) | Public domain |
+| `concrete.webp` | The concrete dome of the Pantheon in Rome, from inside | [Jean-Christophe BENOIST](https://commons.wikimedia.org/wiki/File:Rome-Pantheon-Interieur1.jpg) | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) |
+| `cooking.webp` | Pots over a wood fire | [Vasanth bantakal](https://commons.wikimedia.org/wiki/File:Cooking_in_Villages.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | `crankshaft.webp` | A page from al-Jazari's book of machines | [Cleveland Museum of Art](https://clevelandart.org/art/1945.383.a) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `dishwasher.webp` | A dishwasher turned by hand, 1917 | [Keith's Magazine](https://commons.wikimedia.org/wiki/File:Hand_power_dishwasher,_1917.jpg) | Public domain |
 | `draisine.webp` | A joke about the new machine: a chemist rides a pestle | [Wellcome Collection](https://wellcomecollection.org/works/ukseadah) | Public domain |
 | `dynamo.webp` | Generators at the World's Fair in St Louis, 1904 | [Wellcome Collection](https://wellcomecollection.org/works/fxe2wuab) | Public domain |
 | `east-asia-season-clock.webp` | A Japanese clock with two swinging bars, one for day and one for night | [Momotarou2012, cropped](https://commons.wikimedia.org/wiki/File:Japanese_Lantern_Clock.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
@@ -37,51 +66,87 @@ All were made smaller, and some were cropped. "Public domain" and the other word
 | `east-asia-striking-water-clock.webp` | What is left of the later clock in Seoul | [Gapo](https://commons.wikimedia.org/wiki/File:BoRuGak_Jagyeongnu.JPG) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 | `east-asia-tea-doll.webp` | A tea doll, dressed and undressed | [World Imaging](https://commons.wikimedia.org/wiki/File:TeaAutomatAndMechanism.jpg) | Public domain |
 | `electric-car-old.webp` | Thomas Edison with a Detroit Electric car, 1913 | [Smithsonian](https://commons.wikimedia.org/wiki/File:EdisonElectricCar1913.jpg) | Public domain |
+| `elevator.webp` | Elisha Otis has the rope cut and does not fall, New York, 1854 | [maker not known](https://commons.wikimedia.org/wiki/File:Elisha_OTIS_1854.jpg) | Public domain |
+| `escalator.webp` | Escalators in a station today | [Andrzej Barabasz (Chepry)](https://commons.wikimedia.org/wiki/File:Metro_Centrum_Nauki_Kopernik_Schody-AB.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | `farming.webp` | Plowing and harvest, cut in stone in ancient Egypt | [Art Institute of Chicago](https://www.artic.edu/artworks/64332) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `fire-clay-crucible.webp` | Small crucibles of clay and graphite today | [Skatebiker](https://commons.wikimedia.org/wiki/File:Copper-crucibles.jpg) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | `first-program.webp` | The program, printed in 1843 | [Ada Lovelace](https://commons.wikimedia.org/wiki/File:Diagram_for_the_computation_of_Bernoulli_numbers.jpg) | Public domain |
+| `gas-engine.webp` | A gas engine by Crossley, who built Otto's engine in England | [Malcolma](https://commons.wikimedia.org/wiki/File:Crossley_engine.jpg) | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) |
+| `gears.webp` | The biggest piece of the bronze gears from Antikythera | [Logg Tandy](https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_A_%28Front%29.webp) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | `glass.webp` | A small two-handled glass flask from the ancient world | [Smithsonian, Smithsonian American Art Museum](https://americanart.si.edu/collections/search/artwork/?id=30875) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | `gps.webp` | A GPS satellite, as an artist sees it | [NASA](https://commons.wikimedia.org/wiki/File:GPS_Satellite_NASA_art-iif.jpg) | Public domain |
+| `grinding-stone.webp` | A flat grinding stone with its rubbing stone | [Editor at Large](https://commons.wikimedia.org/wiki/File:CMOC_Treasures_of_Ancient_China_exhibit_-_millstone_and_roller.jpg) | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) |
 | `hard-disk.webp` | The first hard disk: a stack of plates, and the arm beside it | [ArnoldReinhold, cropped](https://commons.wikimedia.org/wiki/File:IBM_350_RAMAC_disk_mechanism.agr.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 | `heavy-plough.webp` | Four oxen pull a plow | [Cleveland Museum of Art](https://clevelandart.org/art/2015.452) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `helicopter.webp` | One of the first flights of Sikorsky's VS-300 | [photographer not known](https://commons.wikimedia.org/wiki/File:Igor_Sikorsky_300.jpg) | Public domain |
 | `home-computer.webp` | The Altair 8800, which came as a kit of parts | [Maksym Kozlenko](https://commons.wikimedia.org/wiki/File:2019-08-04_Altair_8800_Computer.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | `hurricane-warning.webp` | The same hurricane on a weather map, five days after the warning | [NOAA Library](https://commons.wikimedia.org/wiki/File:1875_Indianola_hurricane_9-16-1875_%28601178%29.jpg) | Public domain |
 | `ideas-growing-universe.webp` | The telescope with the 2.5 meter mirror, in California | [Ken Spencer](https://commons.wikimedia.org/wiki/File:100_inch_Hooker_Telescope_900_px.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `ideas-oval-orbits.webp` | A planet on an oval path round the Sun, more oval than any real one | [Mkwadee](https://commons.wikimedia.org/wiki/File:Ellipitical_orbit_of_planet_with_an_eccentricty_of_0.8.gif) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | `ideas-star-yardstick.webp` | Henrietta Leavitt at her desk | [Margaret Harwood](https://commons.wikimedia.org/wiki/File:Leavitt_henrietta_b1.jpg) | Public domain |
+| `induction.webp` | Faraday's test: a small coil moves in and out of a big one, and a needle swings | [J. Lambert](https://commons.wikimedia.org/wiki/File:Induction_experiment.png) | Public domain |
+| `iron.webp` | A hot sponge of iron, just out of the furnace | [Morgan Riley](https://commons.wikimedia.org/wiki/File:Iron_bloom.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 | `jacquard.webp` | A chain of punched cards on a loom | [Stephencdickson](https://commons.wikimedia.org/wiki/File:A_Jacquard_loom_showing_information_punchcards,_National_Museum_of_Scotland.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | `jet.webp` | A German jet engine from the war, on a test bench | [NASA, GRC](https://images.nasa.gov/details/GRC-1946-C-14617) | Public domain |
+| `kite.webp` | Flying a kite, a print from Japan | [Suzuki Harunobu](https://commons.wikimedia.org/wiki/File:Kite_Flying_by_Suzuki_Harunobu_%28%E9%88%B4%E6%9C%A8_%E6%98%A5%E4%BF%A1%29.jpg) | Public domain |
+| `laptop.webp` | A GRiD Compass laptop | [Steve Elliott](https://commons.wikimedia.org/wiki/File:GRiD_Compass_II_1129.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| `latin-america-golf-art-schools.webp` | The brick domes of the art schools near Havana | [DuendeThumb](https://commons.wikimedia.org/wiki/File:Loomis_school_ballet.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 | `light-printing.webp` | A later machine that lays a mask over a coated chip and shines light through it | [James Friend](https://commons.wikimedia.org/wiki/File:S%C3%9CSS_MicroTec_MA6_Mask_Aligner.jpg) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
+| `lighthouse.webp` | The lighthouse of Alexandria, as somebody imagined it in 1572 | [Philip Galle](https://commons.wikimedia.org/wiki/File:Philip_Galle_-_Lighthouse_of_Alexandria_%28Pharos_of_Alexandria%29_-_1572.jpg) | Public domain |
 | `liquid-rocket.webp` | Robert Goddard and his rocket, March 1926 | [NASA, GSFC](https://images.nasa.gov/details/GSFC_20171208_Archive_e002224) | Public domain |
 | `lithium-battery.webp` | The inside of a lithium battery, before its case is closed, with a small coin beside it | [RudolfSimon](https://commons.wikimedia.org/wiki/File:Lithium-Ion_Cell_cylindric.JPG) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `locomotive.webp` | Trevithick's locomotive of 1804, rebuilt | [Chris55](https://commons.wikimedia.org/wiki/File:TrevithicksEngine.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 | `mechanical-clock.webp` | An old clock with no face, in Salisbury, England | [Immanuel Giel](https://commons.wikimedia.org/wiki/File:Clock_Salisbury_Cathedral_02.JPG) | Public domain |
+| `microscope.webp` | A microscope made for Robert Hooke in the 1600s | [photographer not named](https://commons.wikimedia.org/wiki/File:Hooke_Microscope-03000276-FIG-4.jpg) | Public domain |
+| `microwave.webp` | A microwave oven for the home, 1970s | [Pamperchu](https://commons.wikimedia.org/wiki/File:1971rr4.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | `middle-east-bent-light-rule.webp` | A page of Ibn Sahl's book, with his drawing | [Ibn Sahl](https://commons.wikimedia.org/wiki/File:Ibn_Sahl_manuscript.jpg) | Public domain |
 | `middle-east-self-playing-flute.webp` | Another machine by the same three brothers | [Book of Ingenious Devices](https://commons.wikimedia.org/wiki/File:An_invention_from_the_Book_of_Ingenious_Devices.png) | Public domain |
+| `middle-east-two-continent-tunnel.webp` | Inside a railway tunnel of the Marmaray line | [Kayra](https://commons.wikimedia.org/wiki/File:Marmaray_t%C3%BCp_ge%C3%A7i%C5%9F_t%C3%BCneli_30112024_2.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | `mirror-telescope.webp` | A copy of Newton's first telescope with a mirror | [The Science Museum UK](https://commons.wikimedia.org/wiki/File:Newton_telescope_replica_1668.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | `moon.webp` | The rocket that went to the Moon | [NASA, MSFC](https://images.nasa.gov/details/6901000) | Public domain |
 | `more-south-asia-trail-bridge.webp` | A footbridge in Nepal | [Andrew Hyde](https://commons.wikimedia.org/wiki/File:Suspension_bridge,_Annapurna,_Nepal-2.jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| `mouse.webp` | A copy of the first computer mouse, from below | [Science Museum Group](https://commons.wikimedia.org/wiki/File:Computer_mouse_prototype_bottom.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | `musical-box.webp` | Inside a musical box | [Rama](https://commons.wikimedia.org/wiki/File:Baud_museum_mg_8548.jpg) | [CC BY-SA 2.0 fr](https://creativecommons.org/licenses/by-sa/2.0/fr/) |
 | `neural-net.webp` | The Mark I Perceptron and its camera, from the operators' manual of 1960 | [John C. Hay and Albert E. Murray](https://commons.wikimedia.org/wiki/File:Mark_I_Perceptron,_Figure_2_of_operator%27s_manual.png) | Public domain |
 | `newcomen.webp` | Newcomen's steam pump, drawn in the 1740s | [Wellcome Collection](https://wellcomecollection.org/works/gwv62367) | Public domain |
 | `newspaper.webp` | The title page of the Strasbourg paper, 1609 | [Heidelberg University Library](https://commons.wikimedia.org/wiki/File:Relation_Aller_Fuernemmen_und_gedenckwuerdigen_Historien_%281609%29_%28cropped%29.jpg) | Public domain |
+| `oceania-lapita-pots.webp` | A cast of a piece of a Lapita pot, with its pressed pattern | [The Metropolitan Museum of Art](https://commons.wikimedia.org/wiki/File:Cast_of_a_Pot_Sherd_MET_vs1980_153_2.jpg) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `padlock.webp` | A padlock of an American railroad, 1884, front and back | [Centpacrr](https://commons.wikimedia.org/wiki/File:Central_Pacific_Railroad_of_Cal_brass_car_lock_1884.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `painters-dark-room.webp` | A small dark tent with a lens on top, and a man inside who draws what falls on the paper, 1858 | [Gagniet and J. Quartley](https://commons.wikimedia.org/wiki/File:1858_-_Gagniet_%28d%29_Quarteley_%28g%29_-_Cours_de_Physique_%28A._Ganot%29.jpg) | Public domain |
 | `paper.webp` | A man lifts a sheet of paper from the vat | [Wellcome Collection](https://wellcomecollection.org/works/b4ghzrup) | Public domain |
+| `pencil.webp` | A wooden pencil from the 1800s | [Daderot](https://commons.wikimedia.org/wiki/File:Pencil,_perhaps_made_by_Henry_David_Thoreau_-_Concord_Museum_-_Concord,_MA_-_DSC05641.JPG) | Public domain |
 | `pendulum-clock.webp` | A drawing from Huygens' own book, 1673 | [Christiaan Huygens](https://commons.wikimedia.org/wiki/File:Huygens_clock.png) | Public domain |
 | `penicillin.webp` | The drawing for a flask to grow the mold in | [Wellcome Collection](https://wellcomecollection.org/works/sumvpnd3) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `persia-arab-soap-tower.webp` | Towers of soap in a soap factory in Nablus | [American Colony, Jerusalem, photo department](https://commons.wikimedia.org/wiki/File:Nablus_soap.jpg) | Public domain |
+| `phonograph.webp` | Edison's drawing of a phonograph for his patent, 1880 | [US National Archives](https://commons.wikimedia.org/wiki/File:Drawing_for_a_Phonograph_-_NARA_-_595515_%28cropped%29.jpg) | Public domain |
 | `photograph.webp` | One of the first photographs: a horse called Cleveland, about 1842 | [Cleveland Museum of Art](https://clevelandart.org/art/1991.38) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `piano.webp` | A piano by Bartolomeo Cristofori, 1720 | [Shriram Rajagopalan](https://commons.wikimedia.org/wiki/File:Pianoforte_Cristofori_1720.jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
 | `plank-boat.webp` | A boat on the Nile, painted in an Egyptian tomb | [Charles K. Wilkinson](https://commons.wikimedia.org/wiki/File:Journey_to_Abydos,_Tomb_of_Pairy_MET_DT10886.jpg) | Public domain |
 | `polished-lens.webp` | The crystal from Nimrud, held up in a museum | [Geni](https://commons.wikimedia.org/wiki/File:Nimrud_lens_British_Museum.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | `porcelain.webp` | A white bowl from China, about AD 900 | [Cleveland Museum of Art](https://clevelandart.org/art/1918.470) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `pottery.webp` | An early clay pot from Japan | [photographer not named](https://commons.wikimedia.org/wiki/File:JomonPottery.JPG) | Public domain |
 | `prestressed-concrete.webp` | A concrete bridge beam, with its steel, before the pour | [Apelbaum at English Wikipedia](https://commons.wikimedia.org/wiki/File:AASHTO_Girder.jpg) | Public domain |
 | `printing.webp` | Printers at work, about 1568 | [Wellcome Collection](https://wellcomecollection.org/works/j5mg28du) | Public domain |
 | `processor.webp` | The drawing of the Intel 4004, the plan for a chip with 2,300 transistors | [Wolfgang Stief, cropped, CC0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chip_layout_from_the_development_phase_of_the_Intel_4004_from_1971,_the_first_microprocessor_of_the_world_%28cropped_and_edited_image%29.jpg) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `propeller-tunnel.webp` | Bubbles round a model propeller in a water tunnel | [U.S. Navy](https://commons.wikimedia.org/wiki/File:Cavitating-prop.jpg) | Public domain |
+| `pyramid.webp` | The step pyramid of King Djoser | [Olaf Tausch](https://commons.wikimedia.org/wiki/File:Sakkara_01.jpg) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
 | `quartz-clock.webp` | One of the first quartz clocks. The crystal is under the glass dome | [Unknown photographer](https://commons.wikimedia.org/wiki/File:Marrisons_quartz_crystal_clock.jpg) | Public domain |
 | `radio-telescope.webp` | A copy of the dish from behind the house | [Jarek Tuszyński](https://commons.wikimedia.org/wiki/File:Green_Banks_-_Grote_Reber_Radio_Telescope.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `radio-voice.webp` | The radio mast at Brant Rock, on an old postcard | [photographer not known](https://commons.wikimedia.org/wiki/File:Brant_rock_radio_tower_1910.jpg) | Public domain |
 | `radio.webp` | Marconi with his instruments, 1901 | [LIFE](https://commons.wikimedia.org/wiki/File:Guglielmo_Marconi_1901_wireless_signal.jpg) | Public domain |
 | `railway-time.webp` | A clock in Bristol with two minute hands: one for the town, one for London | [Chris Mitchell, cropped](https://commons.wikimedia.org/wiki/File:Corn_Exchange_clock_in_Bristol.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | `railway.webp` | A railway arrives, 1864 | [Art Institute of Chicago](https://www.artic.edu/artworks/4583) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | `safety-bicycle.webp` | Mrs Bell and her bicycle, South Africa, 1896 | [Wellcome Collection](https://wellcomecollection.org/works/bb9tmwnq) | Public domain |
+| `sahara-fez-clock.webp` | The wall of the water clock in Fez, with its row of brass bowls | [photographer not named](https://commons.wikimedia.org/wiki/File:Dar_al-Magana.jpg) | Public domain |
+| `sail.webp` | A sailing boat with one big sail, an old print | [Louis Le Breton](https://commons.wikimedia.org/wiki/File:Atlas_pittoresque_pl_096.jpg) | Public domain |
+| `satellite.webp` | A copy of Sputnik 1 | [NASA](https://commons.wikimedia.org/wiki/File:Sputnik_asm.jpg) | Public domain |
 | `sea-cable.webp` | The Great Eastern and the Atlantic cable, 1865 | [Harper’s Weekly](https://commons.wikimedia.org/wiki/File:The_Atlantic_Telegraph_Cable_-_Harper%27s_weekly_%281865%29.jpg) | Public domain |
 | `semaphore.webp` | A signal tower and its alphabet | [Rees’s Cyclopaedia](https://commons.wikimedia.org/wiki/File:Rees%27s_Cyclopaedia_Chappe_telegraph_%28proposed_edit%29.png) | Public domain |
+| `sewing-machine.webp` | Elias Howe's sewing machine | [Frank Puterbaugh Bachman](https://commons.wikimedia.org/wiki/File:Elias_Howe_sewing_machine.png) | Public domain |
 | `silk.webp` | Making silk in China, drawn in 1750 | [Wellcome Collection](https://wellcomecollection.org/works/kdzfzd25) | Public domain |
+| `skyscraper.webp` | The Home Insurance Building in Chicago | [Chicago Architectural Photographing Company](https://commons.wikimedia.org/wiki/File:Home_Insurance_Building.JPG) | Public domain |
 | `smartphone.webp` | The first iPhone | [Carl Berkeley](https://commons.wikimedia.org/wiki/File:IPhone_First_Generation_8GB_%283677961514%29.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| `soap.webp` | A bar of soap | [Malene Thyssen, simplified by HLHJ](https://commons.wikimedia.org/wiki/File:Handmade_soap_cropped_and_simplified.jpg) | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) |
 | `soft-arduino.webp` | An Arduino Uno, a later board of the same family | [SparkFun Electronics](https://commons.wikimedia.org/wiki/File:Arduino_Uno_-_R3.jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
 | `soft-black-hole-picture.webp` | The picture of the black hole in the galaxy M87, 2019 | [Event Horizon Telescope](https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87_crop_max_res.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | `soft-chaos.webp` | The path that Lorenz's three rules draw. It never repeats | [Wikimol](https://commons.wikimedia.org/wiki/File:Lorenz_system_r28_s10_b2-6666.png) | Public domain |
@@ -90,8 +155,10 @@ All were made smaller, and some were cropped. "Public domain" and the other word
 | `soft-computed-weather.webp` | ENIAC in 1946, with two of its programmers, Betty Jennings and Frances Bilas | [US Army](https://commons.wikimedia.org/wiki/File:Two_women_operating_ENIAC_%28full_resolution%29.jpg) | Public domain |
 | `soft-computer-tune.webp` | The Sydney computer, now in a museum | [Dysprosia](https://commons.wikimedia.org/wiki/File:CSIRAC.jpg) | [BSD](https://opensource.org/license/bsd-3-clause) |
 | `soft-home-console.webp` | The Magnavox Odyssey of 1972 | [Evan-Amos](https://commons.wikimedia.org/wiki/File:Magnavox-Odyssey-Console-Set.jpg) | Public domain |
+| `soft-instrument-language.webp` | The round MIDI sockets on the back of an instrument | [Pretzelpaws](https://commons.wikimedia.org/wiki/File:Midi_ports_and_cable.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 | `soft-learning-draughts.webp` | An IBM 704 | [Lawrence Livermore National Laboratory](https://commons.wikimedia.org/wiki/File:IBM_704_mainframe.gif) | free to use with this credit |
 | `soft-light-gun.webp` | A radar desk of the American air defense of the 1950s | [Joi Ito](https://commons.wikimedia.org/wiki/File:SAGE_console.jpeg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| `soft-merge-sort.webp` | How merging puts numbers in order | [VineetKumar](https://commons.wikimedia.org/wiki/File:Merge_sort_algorithm_diagram.svg) | Public domain |
 | `soft-minitel.webp` | A Minitel terminal | [Marcin Wichary](https://commons.wikimedia.org/wiki/File:Minitel_terminal_%282295678654%29.jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
 | `soft-moon-lander-program.webp` | Margaret Hamilton beside the printed programs for the Moon flights, 1969 | [Draper Laboratory; restored by Adam Cuerden](https://commons.wikimedia.org/wiki/File:Margaret_Hamilton_-_restoration.jpg) | Public domain |
 | `soft-music-streaming.webp` | A telephone with headphones | [kaboompics, CC0, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Auriculares_movil.jpg) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
@@ -102,15 +169,18 @@ All were made smaller, and some were cropped. "Public domain" and the other word
 | `soft-scanned-photo.webp` | One of the first scanned pictures, 1957: Walden, the son of Russell Kirsch | [Russell A. Kirsch](https://commons.wikimedia.org/wiki/File:NBSFirstScanImage.jpg) | Public domain |
 | `soft-screen-tennis.webp` | Tennis for Two at Brookhaven, 1958 | [Brookhaven National Laboratory](https://commons.wikimedia.org/wiki/File:Tennis_For_Two_in_1958.jpg) | Public domain |
 | `soft-shiny-light.webp` | The teapot that computer artists use for their tests, in a modern drawing | [Dhatfield](https://commons.wikimedia.org/wiki/File:Utah_teapot_simple_2.png) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `soft-shuttle-lands-itself.webp` | The shuttle Buran on the back of an airplane, 1989 | [Dave Casey, US Air Force](https://commons.wikimedia.org/wiki/File:Buran_on_An-225_%28Le_Bourget_1989%29_%28cropped%29.JPEG) | Public domain |
 | `soft-smart-phone-first.webp` | The IBM Simon on its charging stand | [Bcos47](https://commons.wikimedia.org/wiki/File:IBM_Simon_Personal_Communicator.png) | Public domain |
 | `soft-spacewar.webp` | Spacewar on the round screen of a PDP-1 | [Joi Ito](https://commons.wikimedia.org/wiki/File:Spacewar!-PDP-1-20070512.jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
 | `soft-thinking-robot.webp` | Shakey, the robot of 1969, in the Computer History Museum | [The wub](https://commons.wikimedia.org/wiki/File:SRI_Shakey_robot,_1969,_Computer_History_Museum.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | `soft-weather-by-hand.webp` | Lewis Fry Richardson | [NOAA](https://commons.wikimedia.org/wiki/File:Lewis_Fry_Richardson.png) | Public domain |
 | `soft-window-computer.webp` | A Macintosh with its windows and pictures | [Grm wnr](https://commons.wikimedia.org/wiki/File:Macintosh_128k_transparency.png) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `south-asia-roller-gin.webp` | A woman works a roller gin in India | [maker not known](https://commons.wikimedia.org/wiki/File:Indian_woman_gining_cotton.jpg) | Public domain |
 | `space-telescope.webp` | The telescope above the air, seen from a space shuttle | [NASA Hubble Space Telescope](https://commons.wikimedia.org/wiki/File:View_of_Hubble_after_Being_Released_from_the_Shuttle_Atlantis_%2828223588012%29.jpg) | Public domain |
 | `spectacles.webp` | The first known picture of spectacles, painted in 1352 | [Tommaso da Modena](https://commons.wikimedia.org/wiki/File:Tommaso_da_modena,_ritratti_di_domenicani_%28Ugo_di_Provenza%29_1352_150cm,_treviso,_ex_convento_di_san_niccol%C3%B2,_sala_del_capitolo.jpg) | Public domain |
 | `spinning-wheel.webp` | A cotton spinning wheel | [Wellcome Collection](https://wellcomecollection.org/works/msfqwt9v) | Public domain |
 | `spring.webp` | A coiled spring and its cone, wound and unwound | [Dionysius Lardner](https://commons.wikimedia.org/wiki/File:Fusee.png) | Public domain |
+| `steamboat.webp` | A copy of Fulton's steamboat, built in 1909 | [Detroit Publishing Co](https://commons.wikimedia.org/wiki/File:Clermont_replica.jpg) | Public domain |
 | `stirred-glass.webp` | Guinand's own drawing of his glass furnace | [Pierre-Louis Guinand](https://commons.wikimedia.org/wiki/File:Pierre-Louis_Guinand_dessin_d%E2%80%99un_four_destin%C3%A9_%C3%A0_la_pr%C3%A9paration_du_verre_optique.jpg) | Public domain |
 | `stirrup.webp` | A pair of stirrups, 1600s | [Cleveland Museum of Art](https://clevelandart.org/art/1919.49) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | `stone-tools.webp` | A flint hand axe | [Cleveland Museum of Art](https://clevelandart.org/art/1915.42) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
@@ -124,16 +194,31 @@ All were made smaller, and some were cropped. "Public domain" and the other word
 | `telephone.webp` | Listening to the telephone at an exhibition | [Wellcome Collection](https://wellcomecollection.org/works/s36dd2yh) | Public domain |
 | `telescope.webp` | Galileo with his telescope in Venice | [Wellcome Collection](https://wellcomecollection.org/works/ddkpgknd) | Public domain |
 | `tilted-windmill.webp` | Rembrandt's windmill, 1641 | [Cleveland Museum of Art](https://clevelandart.org/art/1941.657) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `trampoline.webp` | Jumping on a trampoline | [Ludraman](https://commons.wikimedia.org/wiki/File:Hometrampoline.jpg) | Public domain |
 | `transistor.webp` | A copy of the first transistor, under a glass cover | [Mister rf, cropped](https://commons.wikimedia.org/wiki/File:A_replica_of_the_first_working_transistor.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `tv.webp` | John Logie Baird with his television, 1931 | [H. Winfield Secor](https://commons.wikimedia.org/wiki/File:John_Logie_Baird_and_mechanical_television.jpg) | Public domain |
+| `typewriter.webp` | The typewriter of Sholes and Glidden | [George Iles](https://commons.wikimedia.org/wiki/File:Sholes_typewriter.jpg) | Public domain |
 | `v2.webp` | A V-2 rocket | [NASA, MSFC](https://images.nasa.gov/details/9131496) | Public domain |
 | `vaccine.webp` | Edward Jenner vaccinates a child | [Wellcome Collection](https://wellcomecollection.org/works/d6ubuvur) | Public domain |
+| `vacuum-cleaner.webp` | Booth's vacuum cleaner on its wagon in the street, 1901 | [maker not known](https://commons.wikimedia.org/wiki/File:Hubert_Cecil_Booth_Stra%C3%9Fenstaubsauger_von_1901.jpg) | Public domain |
 | `water-clock.webp` | How water clocks work, 1809 | [Wellcome Collection](https://wellcomecollection.org/works/cheymsrc) | Public domain |
 | `water-mill.webp` | A grinding mill driven by water, 1600s | [Wellcome Collection](https://wellcomecollection.org/works/yvau969k) | Public domain |
 | `watt.webp` | A Boulton and Watt engine, cut open | [Wellcome Collection](https://wellcomecollection.org/works/y5k3gduv) | Public domain |
 | `web.webp` | The computer that was the first web server | [Coolcaesar](https://commons.wikimedia.org/wiki/File:First_Web_Server.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `windmill.webp` | Windmills with upright posts at Nashtifan, Iran | [Hadidehghanpour](https://commons.wikimedia.org/wiki/File:Ancient_Windmills_of_Nashtifan_2021-07-17.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `wine.webp` | Big clay jars for wine in Georgia | [Levan Totosashvili](https://commons.wikimedia.org/wiki/File:Georgian_Kvevri.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| `wing-and-groove-stage.webp` | The stage of the palace theater of Drottningholm, 1966 | [photographer not named](https://commons.wikimedia.org/wiki/File:Drottningholms_slottsteater_scen_1966.jpg) | Public domain |
 | `wire-bridge.webp` | Painters on the wires of the Brooklyn Bridge, 1914 | [Eugene de Salignac (1861–1943)](https://commons.wikimedia.org/wiki/File:Painters_suspended_on_cables_of_the_Brooklyn_Bridge,_on_07_October_1914.png) | Public domain |
 | `work-net.webp` | A flying boat passes the towers of the Golden Gate Bridge, still without a road | [US Army](https://commons.wikimedia.org/wiki/File:Aerial_view_of_plane_flying_over_the_Golden_Gate_Bridge_before_completion.jpg) | Public domain |
+| `writing.webp` | A clay tablet with early writing from Sumer | [maker not known](https://commons.wikimedia.org/wiki/File:Sales_contract_Shuruppak_Louvre_AO3766.jpg) | Public domain |
 | `x-ray.webp` | The door of Röntgen's laboratory, seen by X-ray | [Wellcome Collection](https://wellcomecollection.org/works/p63529hq) | Public domain |
+| `zeppelin.webp` | The first Zeppelin over Lake Constance, 1900 | [Peter Scherer](https://commons.wikimedia.org/wiki/File:First_Zeppelin_ascent.jpg) | Public domain |
+
+## The 49 drawings of the tree (`draw-*.webp` in `site/history/img/`)
+
+Drawn for this site by a program, in 2026. CC BY 4.0, as our words: "First You Need Fire, by Jono Matusky". Some were drawn after a source that describes the thing; the source stands in `tree/drawings.json`.
+
+`draw-africa-gum-glue.webp`, `draw-amplifier-valve.webp`, `draw-arch.webp`, `draw-bellows.webp`, `draw-bessemer.webp`, `draw-better-vacuum.webp`, `draw-binary.webp`, `draw-compiler.webp`, `draw-core-memory.webp`, `draw-crane.webp`, `draw-diesel.webp`, `draw-distilling.webp`, `draw-electromagnet.webp`, `draw-error-code.webp`, `draw-force-pump.webp`, `draw-freezing-machine.webp`, `draw-geometry.webp`, `draw-hydro-station.webp`, `draw-ideas-gravity.webp`, `draw-kiln.webp`, `draw-laser.webp`, `draw-lost-wax.webp`, `draw-microphone.webp`, `draw-more-south-asia-rock-fountain.webp`, `draw-motor.webp`, `draw-optical-fibre.webp`, `draw-packet-switching.webp`, `draw-painters-dark-room.webp`, `draw-persia-arab-soap-tower.webp`, `draw-petrol-engine.webp`, `draw-picture-tube.webp`, `draw-public-key.webp`, `draw-qanat.webp`, `draw-radio-valve.webp`, `draw-reinforced-concrete.webp`, `draw-relational-database.webp`, `draw-silicon-junction.webp`, `draw-soft-merge-sort.webp`, `draw-soft-sound-as-numbers.webp`, `draw-soft-virtual-memory.webp`, `draw-split-light.webp`, `draw-steam-turbine.webp`, `draw-strong-steam.webp`, `draw-time-sharing.webp`, `draw-transformer.webp`, `draw-turing.webp`, `draw-wave-sums.webp`, `draw-weaving.webp`, `draw-wing-and-groove-stage.webp`
 
 ## The 89 old drawings of the puzzle (`site/first/art/`)
 

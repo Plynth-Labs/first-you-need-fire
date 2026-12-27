@@ -1,0 +1,334 @@
+id: fired-pot
+name: Fired pot
+one_line: Clay that has been heated to a few hundred degrees C no longer turns back to mud when it gets wet, so a shaped pot keeps its form.
+sources:
+  rogier2018:
+    name: Rogier, 2018
+    title: Scientific Profit through Daily Routine, EXARC Journal 2018/3
+    url: https://exarc.net/ark:/88735/10366
+    kind: experiment
+  archaeology-natkiln:
+    name: Archaeology magazine, 2026
+    title: Study tests natural kiln hypothesis (on Frumkin, Geomorphology)
+    url: https://archaeology.org/news/2026/09/11/study-tests-natural-kiln-hypothesis/
+    kind: encyclopedia
+  maggetti:
+    name: Maggetti, Neururer and Ramseyer, 2010 (published 2011)
+    title: Temperature evolution inside a pot during experimental surface (bonfire) firing, Applied Clay Science 53(3)
+    url: https://folia.unifr.ch/unifr/documents/301729
+    kind: paper
+  sidoroff:
+    name: Sidoroff, 2019
+    title: Experimental Bonfirings of Pottery with Camel Dung Fuel, Jordan, July 2018, EXARC Journal 2019/2
+    url: https://exarc.net/sites/default/files/2026-02/Experimental%20Bonfirings%20of%20Pottery%20with%20Camel%20Dung%20Fuel%2C%20Jordan%2C%20July%202018%20_%20The%20EXARC%20Journal.pdf
+    kind: experiment
+  amicone2021:
+    name: Amicone and others, 2021
+    title: 'Playing with Fire: Exploring ceramic pyrotechnology in Late Neolithic Balkans, Journal of Archaeological Science: Reports'
+    url: https://discovery.ucl.ac.uk/id/eprint/10125726/1/Amicone%20et%20al.%20Playing%20with%20Fire%20manuscript_final%20accepted.pdf
+    kind: experiment
+  florida-clay8:
+    name: Florida Museum Ceramic Technology Lab
+    title: Clay Chronicles VIII (a backyard pit firing)
+    url: https://www.floridamuseum.ufl.edu/ceramiclab/blog/clay-chronicles-viii
+    kind: university
+  florida-calcium:
+    name: Florida Museum Ceramic Technology Lab
+    title: Calcium in pottery
+    url: https://www.floridamuseum.ufl.edu/ceramiclab/blog/calcium-in-pottery/
+    kind: university
+  pinto2016:
+    name: Allegretta, Pinto and Eramo, 2016
+    title: Lime spalling in kaolinitic clay with limestone temper
+    url: https://ricerca.uniba.it/retrieve/dd9e0c6c-9027-1e9c-e053-3a05fe0a45ef/Pinto_2016_11586_171920_proof.pdf
+    kind: paper
+  digitalfire-dehyd:
+    name: Hansen, Digitalfire
+    title: 'Ceramic Glossary: Dehydration'
+    url: https://digitalfire.com/glossary/dehydration
+    kind: handbook
+  greek-updraft:
+    name: Tomei and Jimenez Rivero, 2023
+    title: Experimenting with the Ancient Greek Pottery Production Process from Clay Selection to Firing in a (Re)constructed Updraft Kiln, EXARC Journal 2023/3
+    url: https://exarc.net/ark:/88735/10700
+    kind: experiment
+made_of:
+- id: fired-pot.m1
+  text: "Clay that has dried first. In one team's trials the shaped pots were left to dry for several days, then heated."
+  found: "The team dug 40 kg of clay and dried it in the open air."
+  instead: Not known
+  src: amicone2021
+  quote: A total of 40 kg of clay was excavated. The clay was spread and dried in the open air.
+  more:
+  - src: amicone2021
+    quote: all the experimental vessels were left to dry for several days
+- id: fired-pot.m2
+  text: "Temper: grit mixed into the clay so that steam can leave and the pot does not tear itself apart. One team added finely sieved quartz sand. Another used 20 percent grog (crushed old pots) in one recipe and straw in another. A third used 30 percent crushed limestone."
+  found: Not known
+  instead: Crushed shell, limestone and bone appear as temper in Florida pots; but shell and limestone turn to quicklime above about 700 C.
+  src: greek-updraft
+  quote: we added finely sieved quartz sand to increase clay porosity and make it more resistant to expansion and contraction.
+  more:
+  - src: maggetti
+    quote: tempered with 30% vol. of oolithic limestone
+  - src: florida-calcium
+    quote: above around 700°C, the calcium carbonate (CaCO3) converts into quicklime (CaO)
+  - src: amicone2021
+    quote: 'recipe A: tempered with grog (20%'
+  - src: amicone2021
+    quote: 'S: straw tempered'
+- id: fired-pot.m3
+  text: "Fuel. One team used birch logs and dried branches, 72.45 kg in the first firing and 64 kg in the second. A tester in Jordan used camel dung and some sheep dung, typically 6.5 buckets (about 0.8 kg each) per firing. A potter in Florida found that damp wood kept the fire too cool."
+  found: "The team chose birch because it was abundant in the region in the New Stone Age."
+  instead: "Dung. The tester in Jordan says it prevents the damage from sudden heat that is common in wood-fired bonfires."
+  src: sidoroff
+  quote: The average weight of one dung filled bucket was 0.8 kg with median number of 6.5 buckets of dung used in each firing
+  more:
+  - src: amicone2021
+    quote: A total of 72.45 kg of birch was used during the first experiment and a total of 64 kg during the second firing.
+  - src: amicone2021
+    quote: Both logs and dried branches were used
+  - src: amicone2021
+    quote: because of its abundance in this region in Neolithic times
+  - src: sidoroff
+    quote: prevents damage from thermal shock, as is common in wood fueled bonfirings
+  - src: florida-clay8
+    quote: my wood was damper than I thought, which meant that I would have a hard time getting the hot clean fire I had wanted
+heat:
+- id: fired-pot.h1
+  text: "One team says that 750 to 850 C gives usable pots. Their two pit firings got there in about two hours and about three hours."
+  low_c: 750
+  high_c: 850
+  fire: open pit with birch wood, pots in the fire
+  measured: true
+  estimate_by: null
+  src: amicone2021
+  quote: we gradually reached the temperatures necessary to produce usable vessels (750-850ºC) in about two hours and three hours respectively.
+- id: fired-pot.h2
+  text: "Ten bonfires of camel dung in Jordan: the highest temperatures were 552 to 688.9 C (one was not recorded), and the middle value was 596 C. The tester says this fuel fires the pots hard."
+  low_c: 552
+  high_c: 689
+  fire: open bonfire with camel and sheep dung
+  measured: true
+  estimate_by: null
+  src: sidoroff
+  quote: Observations at ten pottery bonfirings confirm camel dung fuel hard fires clay vessels with the highest experimental temperature of 688.9°C
+  more:
+  - src: sidoroff
+    quote: median highest temperature was 596°C
+  - src: sidoroff
+    quote: 552°
+- id: fired-pot.h3
+  text: "Open firings like this generally reach 600 or 700 C. One in Florida, built with damp wood, reached about 500 to 600 C. Its potter says 100 degrees makes a big difference to strength and color."
+  low_c: 600
+  high_c: 700
+  fire: open backyard pit fire
+  measured: false
+  estimate_by: Florida Museum potter, judged by how the fire burned (no thermometer)
+  src: florida-clay8
+  quote: We know from experiments that 600 or 700 degrees celsius was the general range of this type of pottery firing.
+  more:
+  - src: florida-clay8
+    quote: my fire was probably in the 500-600 range. 100 degrees makes a big difference in terms of the strength and color of the finished vessel.
+- id: fired-pot.h4
+  text: "Other reports give 600 to 900 C for bonfires without a kiln, and 675 to 862 C for sheep dung."
+  low_c: 600
+  high_c: 900
+  fire: open bonfire, various fuels (reports gathered by Sidoroff)
+  measured: false
+  estimate_by: Sidoroff, citing Matson 1971, Rice 1987 and Gosselain 1992
+  src: sidoroff
+  quote: Temperatures recorded in non-kiln bonfirings range between 600°C and 900°C
+  more:
+  - src: sidoroff
+    quote: specifies the range of sheep dung temperatures 675°C - 862°C
+- id: fired-pot.h5
+  text: "The change that makes clay permanent happens at about 350 to 500 C, says one potter's handbook. After it, the clay will not turn back to mud in water. The same handbook lists a higher span of 450 to 650 C for two kinds of clay, kaolin and ball clay."
+  low_c: 350
+  high_c: 500
+  fire: not tied to one fire (a handbook value)
+  measured: false
+  estimate_by: Hansen, Digitalfire glossary (a reference, not an experiment)
+  src: digitalfire-dehyd
+  quote: At approximately 350°C-500°C (662°F-932°F), chemically combined water within the clay molecule is driven off. This is an irreversible chemical change; the
+    clay will no longer turn back into plastic mud if water is added.
+  more:
+  - src: digitalfire-dehyd
+    quote: Dehydroxylation in kaolin, ball clay (450-650)
+time:
+- id: fired-pot.t1
+  text: "With dung in Jordan, the firing itself typically took 2.20 hours, after a warming fire of typically 20 minutes. The total times for ten firings ran from 01:30 to 03:25 (hours:minutes)."
+  low: 1.5
+  high: 3.4
+  unit: hours
+  measured: true
+  estimate_by: null
+  src: sidoroff
+  quote: Median duration of warming fire was 20 minutes, median duration of pottery firing was 2.20 hours
+  more:
+  - src: sidoroff
+    quote: 01:30
+  - src: sidoroff
+    quote: 03:25
+- id: fired-pot.t2
+  text: "One crew of four kept the pots glowing red for about 30 minutes, then let the temperature fall. Pots left to cool in the open were collected about two hours later. Pots in the pit, smothered with earth, came out after about six hours."
+  low: 30
+  high: 30
+  unit: minutes at red heat
+  measured: true
+  estimate_by: null
+  src: amicone2021
+  quote: This was kept up for approximately 30 minutes to ensure the production of usable ceramics. A total of four people were involved in the process.
+  more:
+  - src: amicone2021
+    quote: The vessels were collected about two hours as soon as the temperature was low enough to avoid cracking.
+  - src: amicone2021
+    quote: the vessels were collected after about six hours
+- id: fired-pot.t3
+  text: "In three bonfires with heat sensors in them, the top temperature was reached after 12 to 22 minutes."
+  low: 12
+  high: 22
+  unit: minutes
+  measured: true
+  estimate_by: null
+  src: maggetti
+  quote: Tmax. was reached after 12-22 min and differed between the firings as well as inside individual vessels
+- id: fired-pot.t4
+  text: "In a pit fire in Florida, the pots were warmed around the fire for about an hour, until the wood had burned down to coals. Then they were moved into the coals, and the fire was stoked for about 45 minutes."
+  low: 1
+  high: 1
+  unit: hours
+  measured: false
+  estimate_by: the Florida Museum potter, by feel and watch (no thermometer)
+  src: florida-clay8
+  quote: After about an hour, once the wood had burned down to hot coals, I moved the pots directly into the coals.
+  more:
+  - src: florida-clay8
+    quote: For the next 45 minutes, I stoked different parts of the fire
+failures:
+- id: fired-pot.f1
+  name: The pot that burst
+  see: A pot cracks or explodes while it heats.
+  why: Water left in the clay turns to steam and swells. Heating too fast builds steam inside the wall faster than it can escape. Around the temperature of boiling
+    water you can sometimes see pots smoking as they give off water vapor.
+  cure: "Dry the pots well, warm them around the fire for about an hour, turn them often and move them closer little by little. Potters in Florida did this, and even so one pot cracked when it went into the coals. Another team added sieved quartz sand to the clay, so that steam can escape."
+  who: Florida Museum Ceramic Technology Lab, backyard firing; Tomei and Jimenez Rivero, 2023
+  src: florida-clay8
+  quote: as water vaporizes, it expands. Heating too quickly can cause the steam to build up inside the walls and explode the pot.
+  more:
+  - src: greek-updraft
+    quote: Porosity is particularly important when firing pottery in wood-fed kilns because water needs an easy escape in form of steam when the pots warm up to 200°C.
+      Otherwise, pots would easily explode
+- id: fired-pot.f2
+  name: The pot shocked by the coals
+  see: "In a firing in Florida a loud plink was heard when the pots were moved into the coals. Afterwards one pot had flaked inside where a crack was developing, and another had a piece broken off. The potter thinks the plink was probably the first of the two."
+  why: The jump from warm to glowing coals is the biggest temperature jump of the whole firing.
+  cure: "Dry the pots gradually and heat them slowly. One team did that, and only a few small pots had fine surface cracks. They think that was probably the reason. A tester in Jordan says dung as fuel prevents this damage."
+  who: Florida Museum potter; Amicone and others, 2021; Sidoroff, 2019
+  src: florida-clay8
+  quote: I moved the pots directly into the coals. This was the biggest temperature jump for the pots, and the trickiest part of the whole endeavor. My heart sank
+    as I heard a loud plink.
+  more:
+  - src: amicone2021
+    quote: Only a few small vessels displayed limited and superficial microfractures. This achievement was probably due to the gradual drying and relatively slow
+      increase of temperature obtained in the pit
+  - src: sidoroff
+    quote: prevents damage from thermal shock, as is common in wood fueled bonfirings, and there are no wasters
+- id: fired-pot.f3
+  name: The fire that is hot on one side
+  see: "Heat sensors showed that the heat differed a lot inside one fire and inside one pot."
+  why: "The heat was uneven by up to 390 C within one firing, and by up to 220 C across one pot. The coolest place was not always in the core of the pot, as one would expect."
+  cure: "Practice. One team says it takes experience to arrange the pots in the pit, and that success may depend on the fuel and on good teamwork."
+  who: Maggetti and others (three firings, Applied Clay Science); Amicone and others, 2021
+  src: maggetti
+  quote: the range of the thermal variation within one single firing was found to be as high as 390 °C, and up to 220 °C on a specific cross-section
+  more:
+  - src: amicone2021
+    quote: sufficient control of firing temperatures requires experience in organising the distribution of the vessels within the pit.
+- id: fired-pot.f4
+  name: The pot that was not fired enough
+  see: "One fire in Florida stayed cooler than planned because the wood was damp. Carbon from burned Spanish moss did not burn away and left black trails on the pot."
+  why: "The fire was cooler than planned. The potter judged it at about 500 to 600 C and says 100 degrees makes a big difference to the strength and color of the pot."
+  cure: "not known. The potter says the damp wood made it hard to get a hot, clean fire. Another team got usable pots at 750 to 850 C."
+  who: Florida Museum potter, backyard pit firing
+  src: florida-clay8
+  quote: The low temperature of the firing meant that that the carbon from the burned Spanish moss hadn’t fully burnt away, leaving black trails behind.
+  more:
+  - src: digitalfire-dehyd
+    quote: the clay will no longer turn back into plastic mud if water is added.
+  - src: florida-clay8
+    quote: my fire was probably in the 500-600 range. 100 degrees makes a big difference in terms of the strength and color of the finished vessel.
+  - src: amicone2021
+    quote: temperatures necessary to produce usable vessels (750-850ºC)
+- id: fired-pot.f5
+  name: The pot that falls to dust later
+  see: Pots with quicklime in them slowly take up water, become more fragile and crack. In the most severe cases they end as a pile of dust.
+  why: "Above about 700 C, limestone and shell turn to quicklime. Quicklime takes water from the air, swells and cracks the pot. One study found such damage already at 750 C."
+  cure: "not known. With shell mixed into the clay, hotter is not better: the opposite is true."
+  who: Florida Museum Ceramic Technology Lab; Allegretta, Pinto and Eramo, 2016
+  src: florida-calcium
+  quote: Most devastating, quicklime readily combines with water, including the water suspended in our humid Florida air. Over time, that means that the quicklime
+    particles begin to expand, taking on water.
+  more:
+  - src: florida-calcium
+    quote: above around 700°C, the calcium carbonate (CaCO3) converts into quicklime (CaO) and carbon dioxide (CO2).
+  - src: florida-calcium
+    quote: We usually think that hotter is better to make a stronger pot, but in this case it's the opposite.
+  - src: pinto2016
+    quote: Lime spalling already [...] fired at 750 °C
+- id: fired-pot.f6
+  name: One pot in three lost
+  see: "In a small pit firing at a workshop called Campus Galli, about a third of the pots were waste. The pit stack had very different heat from spot to spot."
+  why: "The heat differed by several hundred C between places in one small stack."
+  cure: "In the same workshop a kiln lost under 10 percent. The potters started by warming the pots beside the fire for several hours."
+  who: Rogier, Campus Galli pit firing, July 2017
+  src: rogier2018
+  quote: The waste rate was around 1/3.
+  more:
+  - src: rogier2018
+    quote: There were large temperature differences of several hundred °C between the different positions inside the rather small stack of vessels.
+  - src: rogier2018
+    quote: The waste rate was less than 10 percent in kiln firings.
+  - src: rogier2018
+    quote: We started with preheating the pots next to the fire for several hours.
+noticed:
+  text: "One researcher, Amos Frumkin, suggests that early farmers may have found patches of clay that wildfires had already baked, and then copied nature. This is a guess, and he says researchers still need to test whether ancient wildfires were hot enough to bake clay."
+  guess: true
+  who: Amos Frumkin, Hebrew University of Jerusalem (reported by Archaeology magazine, 2026)
+  src: archaeology-natkiln
+  quote: He thinks that early farmers who lived in these valleys may have discovered patches of clay that had been baked in wildfires.
+disagree:
+- text: "How hot clay must get to turn permanent: one potter's handbook gives 350 to 500 C in its text, and 450 to 650 C for kaolin and ball clay in its table. Others, such as potters in Florida, say 600 to 700 C is the usual open firing. Dung bonfires made hard pots at only 552 to 689 C."
+  values:
+  - fired-pot.h5
+  - fired-pot.h3
+  - fired-pot.h2
+- text: "How hot is hot enough: one team says 750 to 850 C for usable pots. A tester in Jordan made hard pots with highest temperatures near 600 C."
+  values:
+  - fired-pot.h1
+  - fired-pot.h2
+not_known:
+- A loss rate for open firings from more than one experiment. Only the Campus Galli pit firing gives one (about a third); other sources report single pots broken.
+- A tested heating rate in degrees per hour below which clay never bursts. Sources say gradual, not a number.
+- A trial where a pot fired below the change point was put in water and dissolved. The handbook only says clay heated past the change point does not go back to mud.
+- How the first potters found out that fired clay lasts.
+warning: null
+game:
+- key: preheat_hour_before_coals
+  value: 1
+  unit: hour
+  from: fired-pot.t4
+  rule: The Florida potter warmed pots around the fire for about an hour before moving them into the coals. Even so, a pot broke with a loud plink.
+  made_up: false
+- key: fire_target_low
+  value: 750
+  unit: C
+  from: fired-pot.h1
+  rule: Amicone's team says 750 to 850 C gave usable vessels. The Florida fire, judged at 500 to 600 C, left black carbon trails.
+  made_up: false
+- key: shell_temper_limit
+  value: 700
+  unit: C
+  from: fired-pot.f5
+  rule: Above about 700 C, shell and limestone turn to quicklime, which can later crack the pot and in the worst cases leave dust.
+  made_up: false
