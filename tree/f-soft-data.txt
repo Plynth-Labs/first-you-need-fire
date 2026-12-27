@@ -1,7 +1,11 @@
 # Databases and big stores. How to write it: README.txt.
 
-@soft-report-maker | Reports without writing a program | 1959 | 1950s, shared from 1959 | Washington state, US | soft | You describe the report you want and how the file is laid out, and the machine prints it.
+@soft-report-maker | Report generator | 1959 | 1950s, shared from 1959 | Washington state, US | soft | You describe the report you want and how the file is laid out, and the machine prints it.
+a| Reports without writing a program
 =| haigh-bucket | programmers fed a descriptions of the output desired and of the organization of the data
+x| A report generator is a computer program that takes stored records and prints them as a list or table that people can read. | w:Report generator | is a computer program whose purpose is to take data from a source | w:Report generator | use it to produce a document in a format which satisfies a particular human readership
+x| Until then, every special list needed a new program, or somebody had to count through the printed pages by hand. | haigh-bucket | the only way to obtain a special report was to write another program | haigh-bucket | wade through the printout tallying records manually
+x| Now the programmer only told it what the list should look like and how the records were arranged. | haigh-bucket | programmers fed a descriptions of the output desired and of the organization of the data
 d| haigh-bucket | 9PAC SHARE 1959 Consisted of generalized File Maintenance and Report Generation systems.
 d| haigh-bucket | The work of General Electric's team at the Hanford Nuclear Reservation on its IBM 702
 t| made
@@ -52,6 +56,7 @@ s| Tests kept showing that ranking worked better, yet almost every search servic
 a| A parts list for the Moon rocket
 =| ibm-ims | a database management system centered on a hierarchical data model | haigh-bucket | to handle the proliferation of parts involved in the Apollo program
 x| IMS, short for Information Management System, is a computer program that stores large amounts of facts and keeps them in order. | w:IBM Information Management System | The IBM Information Management System (IMS) is a joint hierarchical database and information management system | ibm-ims | the system tracked bills of material for millions of parts
+x| The builders of the Apollo moon ships needed it to keep track of millions of parts and of all the changes to them. | ibm-ims | the prime contractor for the Apollo spacecraft | ibm-ims | the system tracked bills of material for millions of parts | ibm-ims | It also managed versioning for engineering changes
 x| The facts hang together like a tree: under each customer come the orders, and under each order the things that were bought. | ibm-ims | the system's treelike data structure | w:IBM Information Management System | order segments under each customer segment, representing orders placed by customers, with further child segments for individual items on each order
 x| Before it, businesses and governments had to make such programs for themselves. | ibm-ims | Before IMS, businesses and governments built their own database and transaction-processing tools
 d| ibm-ims | broadcast its first "READY" message on August 14, 1968, at the Rockwell Space Division at NASA in Downey, California
@@ -63,8 +68,12 @@ s| IBM then sold it to everyone as IMS, and it was later used for cash machines 
 ~| liquid-rocket | It was made to log the parts of a rocket, a plain but important job. | ibm-ims | It was built to log rocket parts, a mundane if vital job
 <| soft-one-system-many-machines | It ran as a program under the one operating system that IBM made for its whole new family of computers. | haigh-bucket | a new version created to run as an application under OS/360 on the new System 360 machines
 
-@soft-rare-words | Rare words count more | 1972 | 1972 | Cambridge, England | soft | A match on a word few documents use counts for more than a match on a common word.
+@soft-rare-words | Inverse document frequency (rare words count) | 1972 | 1972 | Cambridge, England | soft | A match on a word few documents use counts for more than a match on a common word.
+a| Rare words count more
 =| sparck-jones | matches on less frequent, more specific, terms are of greater value than matches on frequent terms
+x| Inverse document frequency is a rule for search programs: the fewer texts a word appears in, the more it counts. | search-history | the frequency of occurrence of a word in a document collection was inversely proportional to its significance in retrieval | sparck-jones | matches on less frequent, more specific, terms are of greater value than matches on frequent terms
+x| A word that stands in very many texts does not help to pick out the few that you want. | sparck-jones | A frequently used term thus functions in retrieval as a nonspecific term | sparck-jones | it may no longer be sufficiently useful in itself as a device for distinguishing the typically small class of documents relevant to a request
+x| An earlier rule only counted how often a word stands inside one text, and the two were soon used together. | search-history | based on the occurrence of words within a document | search-history | were complemented with Spärck Jones's work on word occurrence across the documents of a collection | search-history | The idea of combining these two weights | search-history | was quickly adopted
 d| sparck-jones | previously from Journal of Documentation Volume 28 Number 1 1972
 d| sparck-jones | Karen Spärck Jones Computer Laboratory, University of Cambridge, Cambridge, UK
 t| thought
@@ -97,7 +106,8 @@ s| Its makers hoped that people who are not programmers would use it, but it did
 @soft-university-database | Ingres, a database program | 1974 | 1973 to 1976 | Berkeley, California | soft | A working table database that a university wrote for a small computer.
 =| ingres-paper | a relational database system which is implemented on top of the UNIX operating system developed at Bell Telephone Laboratories for Digital Equipment Corporation PDP 11/40
 x| Ingres is a database program, which means that it keeps facts on a computer and finds them again when you ask. | ingres-paper | INGRES (Interactive Graphics and Retrieval System) is a relational database system
-x| The facts stand in tables with rows and columns, like a class list. | ingres-paper | This multiuser system gives a relational view of data | w:Relational database | stores data in a structured format using rows and columns
+x| In older databases a program had to follow links from one fact to the next to find what it was looking for. | w:Database | The two main early navigational data models | w:Database | departed from this tradition by insisting that applications should search for data by content, rather than by following links
+x| Here the facts stand in tables with rows and columns, like a class list. | ingres-paper | This multiuser system gives a relational view of data | w:Relational database | stores data in a structured format using rows and columns
 x| You type a question in a language made for questions, and the rows that fit appear on your screen. | w:Ingres (database) | providing QUEL as a query language | ingres-paper | qualifying tuples are written in display format on the user's terminal
 d| w:Ingres (database) | with an early prototype in 1974 followed by major revisions
 d| stonebraker-chm | All three prototypes were developed at the University of California at Berkeley
@@ -108,8 +118,13 @@ s| Anyone could have the program text on a tape for a small fee, and about a tho
 <| relational-database | The team began after reading IBM's papers about data in tables. | w:Ingres (database) | became interested in the concept after reading the papers
 <| unix | It ran as a set of programs on top of Unix, the system from Bell Laboratories. | ingres-paper | runs as a collection of user processes on top of the UNIX operating system
 
-@soft-entity-diagram | A drawing of the data | 1975 | September 1975, printed 1976 | Massachusetts, US | soft | Before you build a database, you draw the things in it and the lines between them.
+@soft-entity-diagram | Entity-relationship diagram | 1975 | September 1975, printed 1976 | Massachusetts, US | soft | Before you build a database, you draw the things in it and the lines between them.
+a| A drawing of the data
 =| chen-paper | the entity-relationship diagram, is introduced as a tool for database design
+x| An entity-relationship diagram is a drawing that shows which things a database must keep and how they belong together. | chen-paper | the entity-relationship diagram, is introduced as a tool for database design | w:Entity–relationship model | describes interrelated things of interest in a specific domain of knowledge
+x| The things are whatever a business has to remember to do its work. | w:Entity–relationship model | to represent things a business needs to remember in order to perform business processes
+x| Many firms wanted one single way to plan both their files and their databases. | chen-history | a common need of many organization to have a unified methodology for file structure and database design
+x| The drawing comes first, and a database can then be built from it. | w:Entity–relationship model | defines a data or information structure that can be implemented in a database
 d| chen-paper | Vol. 1, No. 1. March 1976
 d| chen-paper | was presented at the International Conference on Very Large Data Bases, Framingham, Mass., Sept. 22-24, 1975
 d| chen-paper | Alfred P. Sloan School of Management, Massachusetts Institute of Technology, Cambridge, MA
@@ -140,9 +155,9 @@ s| Gray later wrote that the idea is much older, and comes from the law of contr
 a| Before and after without a clock
 =| lamport-clocks | synchronizing a system of logical clocks which can be used to totally order the events
 x| Lamport clocks are counters in computer programs, and they put in order what happens on many computers that work together. | lamport-clocks | a clock is just a way of assigning a number to an event | lamport-clocks | synchronizing a system of logical clocks which can be used to totally order the events
-x| Each computer adds to its own count between one event and the next, and it writes the count on every message that it sends. | lamport-clocks | increments Ci between any two successive events | lamport-clocks | then the message m contains a timestamp
+x| The order matters: a seat on a plane may go only to somebody who asked before the plane was full, and ordinary clocks are never perfectly right. | lamport-clocks | a request for a reservation should be granted if it is made before the flight is filled | lamport-clocks | there is still the problem that such clocks are not perfectly accurate and do not keep precise physical time
+x| Each computer adds to its own count between events, and it writes the count on every message. | lamport-clocks | increments Ci between any two successive events | lamport-clocks | then the message m contains a timestamp
 x| A computer that gets a message moves its own count past the count on the message. | lamport-clocks | sets Ci greater than or equal to its present value and greater than Tin
-x| Ordinary clocks would not do, because they are never perfectly right. | lamport-clocks | there is still the problem that such clocks are not perfectly accurate and do not keep precise physical time
 d| lamport-clocks | Massachusetts Computer Associates, Inc.
 d| lamport-clocks | Communications of the ACM July 1978
 t| thought
@@ -153,8 +168,12 @@ s| Jim Gray told him that some people found the paper trivial and others found i
 ~| internet | Far-apart computers on a network such as the ARPA net must agree on which event came first, and this tells them. | lamport-clocks | A network of interconnected computers, such as the ARPA net, is a distributed system.
 <| ideas-relativity | It takes over the idea that far-off events may have no true order, which Einstein had shown for light and time. | lamport-writings | I happen to have a solid, visceral understanding of special relativity ... Special relativity teaches us that there is no invariant total ordering of events
 
-@soft-sold-database | A table database for sale | 1979 | 1977 to 1979 | California | soft | A small company sells the table idea before the big one that thought of it.
+@soft-sold-database | Oracle Database | 1979 | 1977 to 1979 | California | soft | A small company sells the table idea before the big one that thought of it.
+a| A table database for sale
 =| oracle-timeline | he soon learned that no company had committed to commercializing the technology | sql-reunion | SQL/DS came out after Oracle came out
+x| Oracle Database is a program that keeps facts in tables with rows and columns, so that they can be looked up. | w:Oracle Database | is a proprietary multi-model database management system | oracle-manual | in the form of rows (tuples) and columns (attributes)
+x| Every firm has facts that it must keep and find again, for example about the people who work there. | oracle-manual | Every organization has information that it must store and manage to meet its requirements | oracle-manual | could store information about company employees in an employee table
+x| A paper from IBM described a trial database of this kind that worked, but no firm had set out to sell one. | oracle-timeline | routinely scanning the IBM Journal of Research and Development | oracle-timeline | a research paper that described a working prototype for a relational database management system | oracle-timeline | no company had committed to commercializing the technology
 d| oracle-timeline | 1979 Oracle Version 2, the first commercial SQL relational database management system, is released.
 d| w:Oracle Corporation | Co-founded in Santa Clara, California, in 1977 by Bob Miner, Ed Oates
 t| made
@@ -167,8 +186,12 @@ s| Version 1 was never sold, so the first one buyers saw was called version 2. |
 <| soft-query-language | It used the language that IBM had published for asking questions of tables. | sql-reunion | he basically used some of the ideas from that paper to good advantage
 <| relational-database | It is a database in tables, built to be sold after its maker had read about a working one. | oracle-timeline | a working prototype for a relational database management system (RDBMS)
 
-@soft-traitor-generals | Agreeing when some lie | 1980 | 1978 to 1982 | California | soft | A rule that lets good computers agree even when a broken one tells each of them something different.
+@soft-traitor-generals | Byzantine fault tolerance | 1980 | 1978 to 1982 | California | soft | A rule that lets good computers agree even when a broken one tells each of them something different.
+a| Agreeing when some lie
 =| byzantine-paper | give conflicting information to different parts of the system | byzantine-paper | an algorithm to ensure that the loyal generals will reach agreement
+x| Byzantine fault tolerance is a way for a group of computers to agree even when some of them are broken and send out false reports. | byzantine-paper | give conflicting information to different parts of the system | byzantine-paper | The problem is to find an algorithm to ensure that the loyal generals will reach agreement
+x| It was wanted for computers that would fly passenger planes, which must not fail. | lamport-writings | computers were going to be flying commercial aircraft, NASA began funding research to figure out how to make them reliable enough for the task
+x| A simple vote is not enough, because a bad one can tell each of the others something different. | byzantine-paper | the final decision can be based upon a majority vote among them | byzantine-paper | However, this does not work | byzantine-paper | a traitorous general may send different values to different generals
 d| byzantine-paper | No. 3, July 1982
 d| lamport-writings | Journal of the Association for Computing Machinery 27, 2 (April 1980)
 d| lamport-clocks | SRI International, 333 Ravenswood Ave., Menlo Park CA
@@ -186,7 +209,7 @@ s| He first called them Albanian, because Albania was then closed to the world. 
 a| One question, many machines
 =| parallel-paper | an operator can often be split into many independent operators each working on a part of the data
 x| The DBC/1012 is a computer made for one job: to be a database, an orderly store of facts. | w:Teradata | released its DBC/1012 database machine in 1984 | w:Database | is an organized collection of data
-x| Inside it, many processors, the chips that do the computing, work at the same time. | teradata-manual | harnessing the cost-efficient power of multiple microprocessors operating in parallel
+x| A main processor, the part that does the computing, can hold up all the rest, so this machine has many cheap ones that work at the same time. | teradata-manual | breaks the central processing unit bottleneck by harnessing the cost-efficient power of multiple microprocessors operating in parallel
 x| The facts are spread evenly over the disks of all of them. | teradata-manual | Data is distributed evenly across the DSUs of all AMPs
 x| So one big job falls apart into many small ones, each done on a part of the facts. | parallel-paper | can often be split into many independent operators each working on a part of the data
 d| w:Teradata | Teradata released its DBC/1012 database machine in 1984, with Citibank as an early customer.
@@ -200,8 +223,13 @@ s| By 1992 such machines were starting to take over the largest jobs. | parallel
 <| relational-database | A question about a table can be cut into many small jobs of the same kind, one for each share. | parallel-paper | Relational queries are ideally suited to parallel execution
 <| local-network | The machines pass their results to each other over a fast network that joins the parallel processors. | parallel-paper | requires a high-speed network to interconnect the parallel processors
 
-@soft-network-files | Files on somebody else's disk | 1984 | 1984 | California | soft | You open a file as if it were on your own computer, but it sits on another one.
+@soft-network-files | Network File System | 1984 | 1984 | California | soft | You open a file as if it were on your own computer, but it sits on another one.
+a| Files on somebody else's disk
 =| nfs-rfc | provides transparent remote access to shared files across networks
+x| The Network File System is a set of rules that lets one computer use files that are stored on another. | w:Network File System | is a distributed file system protocol | w:Network File System | allowing a user on a client computer to access files over a computer network much like local storage is accessed
+x| Its makers wanted the programs people already had to work with such far-away files, with no change to the programs. | nfs-paper | making remote files available to local programs without having to modify, or even relink, those programs
+x| One computer, the server, keeps the files on its disks and sends them when another asks. | ostep-nfs | the server stores the data on its disks, and clients request data
+x| So several people can share the same files. | ostep-nfs | this setup allows for easy sharing of data across clients
 d| nfs-paper | Implementation of NFS started in March 1984.
 d| nfs-paper | We started using NFS at Sun in September 1984
 d| nfs-paper | 2550 Garcia Ave. Mountain View, CA. 94043
@@ -254,6 +282,7 @@ s| With a hundred small disks, one would break every two weeks or so, so they ha
 @soft-warehouse | Data warehouse | 1988 | 1988 | Europe | soft | A firm copies its daily records into one big store that is only for asking questions.
 =| devlin-page | EBIS proposes an integrated warehouse of company data based firmly in the relational database environment. | w:Data warehouse | The data stored in the warehouse is uploaded from operational systems
 x| A data warehouse is not a building but a store in a computer, where a company brings together facts from many places. | w:Data warehouse | are central repositories of data integrated from disparate sources
+x| Computers had first been set to do the daily business; that workers could search through all the facts of a company was still quite new. | devlin-page | in which companies maintain their operational databases was the original target for computerization | devlin-page | access to company information on a large scale by an end user for reporting and data analysis is relatively new
 x| The computers that handle the sales, for example, pass on what they have written down. | w:Data warehouse | The data stored in the warehouse is uploaded from operational systems (such as marketing or sales)
 x| Old facts are kept beside new ones, so that managers can study them and decide what to do. | w:Data warehouse | They store current and historical data | w:Data warehouse | intended to be used by analysts and managers to help make organizational decisions
 d| devlin-page | "An architecture for a business and information system", B. A. Devlin, P. T. Murphy, IBM Systems Journal, Volume 27, Number 1, Page 60 (1988)
@@ -291,9 +320,9 @@ s| Other researchers thought the problem was already solved. | aries-later | eve
 a| A free database for websites
 =| mysql-journal | many sites use MySQL as a back end for dynamic web pages | mysql-journal | for normal (even commercial) internal use on UNIX systems, MySQL costs nothing
 x| MySQL is a free database program: it keeps facts in tables and finds them again when it is asked. | w:MySQL | is a free and open-source relational database management system | w:MySQL | organizes data into one or more data tables
+x| Its makers wrote it because another database that they had tried, called mSQL, was not fast enough for them. | mysql-manual | we came to the conclusion that mSQL was not fast enough or flexible enough for our needs
 x| Many websites run on it. | w:MySQL | is used by many database-driven web applications
 x| When you open a page, the website asks the database for what belongs on it, perhaps ten or twenty times for one page. | mysql-journal | many sites use MySQL as a back end for dynamic web pages | mysql-journal | every page does somewhere between 10 and 20 queries to the database
-x| The questions are written in SQL, a language for making tables, changing them and getting facts out. | w:MySQL | is a language that programmers use to create, modify and extract data from the relational database
 d| w:MySQL | The first version of MySQL appeared on 23 May 1995.
 d| mysql-journal | In May 1996, MySQL version 1.0 was released
 d| w:MySQL | MySQL was created by a Swedish company, MySQL AB
@@ -305,8 +334,12 @@ s| By 1999 one Linux site asked it ten to twenty questions for every page it sho
 <| soft-query-language | It speaks SQL, the language in which you ask a table database for what you want in plain words. | mysql-journal | we started looking at making an SQL (an appropriate buzzword) front end to our low-level libraries
 ~| web | Many websites build each page from stored data, and they use it as their back end because it costs nothing. | mysql-journal | In the Linux community, many sites use MySQL as a back end for dynamic web pages.
 
-@soft-copy-differences | Send only what differs | 1996 | 1996 | Canberra, Australia | soft | Two computers bring a file up to date by sending only the parts that changed.
+@soft-copy-differences | rsync, a file-copying program | 1996 | 1996 | Canberra, Australia | soft | Two computers bring a file up to date by sending only the parts that changed.
+a| Send only what differs
 =| rsync-method | only the pieces of A that are not found in B
+x| Rsync is a computer program that makes a file on one computer the same as a file on another. | w:Rsync | is a utility for transferring and synchronizing files between a computer and a storage drive and across networked computers
+x| Copying a large file whole over a slow telephone line took long, even when the two files were nearly alike. | rsync-problem | connected by a slow communications link, for example a dial up IP link | rsync-problem | If A is large, copying A onto B will be slow
+x| Older ways of sending only the changes needed both files on one computer; rsync sends only the pieces that the other computer lacks. | rsync-problem | the normal methods for creating a set of differences between two files rely on being able to read both files | rsync-method | only the pieces of A that are not found in B
 d| w:Rsync | first announced on 19 June 1996
 d| tridgell-thesis | for the degree of Doctor of Philosophy at The Australian National University
 t| made
@@ -332,8 +365,12 @@ s| Think of a ring: each machine has a place on it and looks after the stretch n
 ~| web | Popular web pages made hot spots on single machines, so a way to spread pages over many machines was sought. | hash-ring-paper | Our work was originally motivated by the problem of hot spots on the World Wide Web.
 <| soft-hash-table | It is a new kind of the old trick of hashing, which scatters things evenly into buckets. | hash-ring-paper | Like most hashing schemes, consistent hashing assigns a set of items to buckets
 
-@soft-nearby-copies | Pages kept near the reader | 1998 | 1998 | Massachusetts, US | soft | Copies of a web page wait in many cities, and you get the one near you.
+@soft-nearby-copies | Content delivery network | 1998 | 1998 | Massachusetts, US | soft | Copies of a web page wait in many cities, and you get the one near you.
+a| Pages kept near the reader
 =| akamai-paper | caching static site content at the edge of the Internet, close to end users
+x| A content delivery network is a large group of computers in many places that keep copies of web pages. | w:Content delivery network | is a geographically distributed network of proxy servers and corresponding data centers | akamai-paper | improved website performance by caching static site content at the edge of the Internet, close to end users
+x| Before it, a page often had to come from far away over crowded lines, and people had to wait for it. | akamai-paper | the distance between server and end user can become the overriding bottleneck in download speeds | leighton-fame | what was becoming a frustrating problem for internet users known as the "World Wide Wait."
+x| The network sends the copy from a computer close to the reader, so the page does not have to cross the busy middle of the internet. | akamai-paper | close to end users, in order to avoid middle mile bottlenecks as much as possible
 d| w:Akamai Technologies | Akamai Technologies was incorporated on August 20, 1998
 d| w:Akamai Technologies | Headquarters in Cambridge, Massachusetts
 t| made
@@ -350,8 +387,8 @@ s| By 2010 the firm had more than 61,000 servers in 70 countries. | akamai-paper
 a| Agreement among failing machines
 =| paxos-paper | The legislators maintained consistent copies of the parliamentary record, despite their frequent forays from the chamber
 x| Paxos is a set of rules by which a group of computers agrees on one answer, even when some of them break down. | w:Paxos (computer science) | is a family of protocols for solving consensus in a network of unreliable or fallible processors | w:Paxos (computer science) | the process of agreeing on one result among a group of participants
+x| Several computers may keep copies of the same file, and agreeing on what it says is hard when a computer or a message fails. | w:Paxos (computer science) | to replicate a file or a database | w:Paxos (computer science) | This problem becomes difficult when the participants or their communications may experience failures
 x| Its inventor described it as a parliament: every member kept a record book, and no two books could contradict each other. | paxos-paper | legislator maintained a ledger in which he recorded the numbered sequence of decrees that were passed | paxos-paper | no two ledgers could contain contradictory information
-x| At Google, copies of one program vote in this way for a leader, and the leader needs the votes of more than half. | chubby-paper | the master must obtain votes from a majority of the replicas | chubby-paper | Asynchronous consensus is solved by the Paxos protocol
 d| paxos-paper | ACM Transactions on Computer Systems 16, 2 (May 1998), 133-169
 d| lamport-writings | This paper was first submitted in 1990
 d| paxos-paper | Digital Equipment Corporation, 130 Lytton Avenue, Palo Alto, CA
@@ -364,8 +401,13 @@ s| The referees wanted the Greek story taken out, he was annoyed, and he let the
 <| soft-order-of-events | It keeps the older idea that machines agree by numbering what happens, so that all take the same steps in the same order. | paxos-paper | is an instance of the state machine approach, first proposed in [Lamport 1978]
 ~| internet | On networks such as the internet, messages get lost, come late or arrive in the wrong order, and the machines must still agree. | chubby-paper | real networks, such as Ethernet or the Internet, which allow packets to be lost, delayed, and reordered
 
-@soft-borrowed-computers | Millions of borrowed computers | 1999 | 1995 to 1999 | Berkeley, California | soft | People lend the idle time of their home computers to one huge sum.
+@soft-borrowed-computers | Volunteer computing | 1999 | 1995 to 1999 | Berkeley, California | soft | People lend the idle time of their home computers to one huge sum.
+a| Millions of borrowed computers
 =| seti-paper | SETI@home uses computers in homes and offices around the world to analyze radio telescope signals
+x| Volunteer computing is a way to do a giant calculation on the computers of thousands of people, who lend them for free. | w:Volunteer computing | in which people donate their computers' unused resources to a research-oriented project | seti-paper | large numbers of Internet-connected computers
+x| The project SETI@home searches radio noise from space for a signal that another civilization might have sent. | w:SETI@home | to analyze radio signals with the aim of searching for signs of extraterrestrial intelligence
+x| Earlier searches had to use special supercomputers, and those cost a great deal. | seti-paper | Previous radio SETI projects have used special-purpose supercomputers | w:Volunteer computing | Supercomputers that have huge computing power are extremely expensive
+x| A home computer has little to do most of the time, so it can work on a small piece. | w:Volunteer computing | Common tasks such as word processing or web browsing leave the computer mostly idle | seti-science | subdivide them into small work units
 d| seti-paper | In May 1999 we released the Windows and Macintosh versions of the client.
 d| seti-paper | Space Sciences Laboratory U.C. Berkeley
 t| thought
@@ -403,9 +445,8 @@ s| It is named after his wife's middle name. | w:Apache Lucene | The name Lucene
 a| A database in one file
 =| sqlite-paper | A SQLite database is stored in a single file, which can be freely copied
 x| SQLite is a database, an orderly store of facts, so small that it is built into other programs. | w:Database | is an organized collection of data | sqlite-paper | as a small library of data management functions | sqlite-paper | is embedded in the process of the host application
-x| Many other databases are a server, a separate program that must be running and that others have to call. | sqlite-paper | Unlike client-server database systems, which typically occupy dedicated processes
+x| Its maker had used a database that was a server, a separate program that others have to call, and when it went down, his own program could not run. | sqlite-paper | Unlike client-server database systems, which typically occupy dedicated processes | hipp-interview | sometimes the server would go down, and then our application wouldn't run
 x| With SQLite the program simply looks after its own store. | sqlite-paper | Instead of communicating with a database server across process boundaries, applications manage a SQLite database by calling SQLite library functions
-x| The store can be copied to a different kind of computer. | sqlite-paper | which can be freely copied between 32-bit and 64-bit machines
 d| sqlite-paper | SQLite was initially released in August 2000 as a small library of data management functions
 d| w:SQLite | D. Richard Hipp designed SQLite in the spring of 2000 while working for General Dynamics on contract with the United States Navy.
 t| made
@@ -454,9 +495,9 @@ s| The largest one then held hundreds of terabytes on more than a thousand machi
 a| Split the work, then gather it
 =| mapreduce-paper | automatically parallelized and executed on a large cluster of commodity machines
 x| MapReduce is a way to write a program so that thousands of computers can work on one job together. | mapreduce-paper | is a programming model and an associated implementation for processing and generating large data sets | mapreduce-paper | processes many terabytes of data on thousands of machines
-x| Say the job is to count how often each word stands in a great pile of texts: in the first step, map, every word is noted with a 1. | mapreduce-paper | counting the number of occurrences of each word in a large collection of documents | mapreduce-paper | The map function emits each word plus an associated count of occurrences
+x| Google had so much data that one job needed many computers to be done in time, and programs for that were long and tangled. | mapreduce-paper | the input data is usually large | mapreduce-paper | have to be distributed across hundreds or thousands of machines in order to finish in a reasonable amount of time | mapreduce-paper | obscure the original simple computation with large amounts of complex code
+x| Say the job is to count words in many texts: in the first step, map, every word is noted with a 1. | mapreduce-paper | counting the number of occurrences of each word in a large collection of documents | mapreduce-paper | The map function emits each word plus an associated count of occurrences
 x| In the second step, reduce, the notes for the same word are added up. | mapreduce-paper | The reduce function sums together all counts emitted for a particular word
-x| If a computer breaks down, its share is given out again. | mapreduce-paper | in progress on a failed worker is also reset to idle and becomes eligible for rescheduling
 d| mapreduce-paper | To appear in OSDI 2004
 d| mapreduce-paper | We wrote the first version of the MapReduce library in February of 2003
 d| mapreduce-paper | many others at Google have implemented hundreds of special-purpose computations
@@ -487,8 +528,13 @@ s| It is called Hadoop, after his son's toy elephant. | w:Apache Hadoop | named 
 <| soft-huge-files | It is a free copy of the plan in Google's paper on keeping huge files. | hadoop-story | equally impressed by the Google File System and MapReduce papers
 ~| search-engine | The world wanted a better open source search engine that anybody could use and change, and the work began for that. | hadoop-story | the world just wanted a better open-source search engine
 
-@soft-always-on-store | A shopping basket that never closes | 2007 | Built 2004 to 2007, described 2007 | US | soft | A store that always lets you add to your basket, and sorts out any mix-up later.
+@soft-always-on-store | Amazon Dynamo | 2007 | Built 2004 to 2007, described 2007 | US | soft | A store that always lets you add to your basket, and sorts out any mix-up later.
+a| A shopping basket that never closes
 =| dynamo-paper | customers should be able to view and add items to their shopping cart even if disks are failing | dynamo-paper | the divergent versions are reconciled later
+x| Dynamo is a system for storing data on many computers at once, built by the web shop Amazon. | dynamo-paper | a highly available key-value storage system that some of Amazon's core services use
+x| In so big a shop some computer is always broken, and a buyer who cannot fill a cart loses trust in the shop. | dynamo-paper | there are always a small but significant number of server and network components that are failing at any given time | dynamo-paper | even the slightest outage has significant financial consequences and impacts customer trust
+x| The usual kind of database would have made this harder. | dynamo-paper | the common pattern of using a relational database would lead to inefficiencies and limit scale and availability
+x| Dynamo keeps copies on several machines, so that the cart still works when one of them fails. | dynamo-paper | Data is partitioned and replicated | dynamo-paper | customers should be able to view and add items to their shopping cart even if disks are failing
 d| dynamo-paper | SOSP'07, October 14-17, 2007
 d| infoq-dynamo | It was between 2004 to 2007, where Dynamo was created.
 d| dynamo-paper | one of the biggest challenges we face at Amazon.com
@@ -519,8 +565,13 @@ s| By 2024 about 1.38 billion people had a number. | w:Aadhaar | 138.3 crore (1.
 <| fingerprint-case | It tells people apart by their fingerprints, as the police had done before. | spectrum-aadhaar | use fingerprints and iris scans to assign every person in the country a unique 12-digit ID number
 <| internet | The number was made to be checked online, over the internet. | spectrum-aadhaar | a unique 12-digit ID number that can be verified online
 
-@soft-event-log | A river of events | 2011 | 2011 | California | soft | Every click is written to one long list, and any other program can read along at its own pace.
+@soft-event-log | Apache Kafka, an event log | 2011 | 2011 | California | soft | Every click is written to one long list, and any other program can read along at its own pace.
+a| A river of events
 =| kreps-log | act as a central pipeline first for all activity data, and eventually for many other uses | kafka-paper | each consumer can retrieve the messages at the maximum rate it can sustain
+x| Kafka is a program that collects reports of what happens on a big website, such as clicks and searches, and passes them on. | kafka-paper | collecting and delivering high volumes of log data with low latency | kafka-paper | logins, pageviews, clicks
+x| The older tools were made to store such reports for study later. | kafka-paper | primarily designed for collecting and loading the log data into a data warehouse or Hadoop [8] for offline consumption
+x| LinkedIn, the social network site where Kafka was made, also wanted to use them on its site within a few seconds. | kafka-paper | with delays of no more than a few seconds | kafka-paper | we needed to support most of the real-time applications | kafka-paper | (a social network site), we found that
+x| New reports go at the end of a list, and each reading program takes them as fast as it can. | kreps-log | Records are appended to the end of the log | kafka-paper | each consumer can retrieve the messages at the maximum rate it can sustain
 d| kafka-paper | NetDB'11, Jun. 12, 2011
 d| kafka-paper | Kafka: a Distributed Messaging System for Log Processing Jay Kreps LinkedIn Corp.
 d| w:LinkedIn | Mountain View, California, U.S.
@@ -531,8 +582,12 @@ s| Jay Kreps, who made it with Neha Narkhede and Jun Rao, saw that many of the s
 <| soft-write-ahead-log | It takes the log idea from databases, which note each change first, and makes the log the main thing. | kreps-log | with the log concept popular in databases and distributed system internals
 ~| soft-open-cluster | Firms ran the free copy of Google's system on many machines, but without a steady flow of data those machines were of little use. | kreps-log | without a reliable and complete data flow, a Hadoop cluster is little more than a very expensive and difficult to assemble space heater
 
-@soft-world-clock-database | One database for the whole world | 2011 | On trial from early 2011, paper 2012 | California | soft | Copies on several continents act as one database, because every site knows the time and how wrong its clock may be.
+@soft-world-clock-database | Spanner, a worldwide database | 2011 | On trial from early 2011, paper 2012 | California | soft | Copies on several continents act as one database, because every site knows the time and how wrong its clock may be.
+a| One database for the whole world
 =| spanner-paper | the first system to distribute data at global scale and support externally-consistent distributed transactions
+x| Spanner is Google's database, a program that keeps records on many computers in many parts of the world. | spanner-paper | a scalable, globally-distributed database designed, built, and deployed at Google | spanner-paper | in datacenters spread all over the world
+x| The records of Google's advertising business had been split by hand into many parts, and splitting them anew once took more than two years. | spanner-paper | based on a MySQL database that was manually sharded many ways | spanner-paper | The last resharding took over two years of intense effort
+x| Spanner spreads the records by itself, and because it keeps copies far apart, it can go on working after a great natural disaster. | spanner-paper | automatically reshards data across machines as the amount of data or the number of servers changes | spanner-paper | even in the face of wide-area natural disasters, by replicating their data within or even across continents
 d| spanner-paper | Published in the Proceedings of OSDI 2012
 d| spanner-paper | started being experimentally evaluated under production workloads in early 2011
 d| spanner-paper | designed, built, and deployed at Google
@@ -545,8 +600,12 @@ s| Its first customer was Google's own advertising business. | spanner-paper | O
 <| gps | Most of the machines that keep the time take it from the satellites that give the place and time. | spanner-paper | The majority of masters have GPS receivers with dedicated antennas | spanner-paper | TrueTime uses two forms of time reference because they have different failure modes.
 <| soft-agreement | Each piece of data is kept by a small group of machines that vote, as in the older agreement method. | spanner-paper | shards data across many sets of Paxos state machines in datacenters spread all over the world
 
-@soft-rented-functions | Rent one function at a time | 2014 | 2014 | Seattle, US | soft | You hand over a few lines of program, and pay only for the moments when they run.
+@soft-rented-functions | Serverless computing | 2014 | 2014 | Seattle, US | soft | You hand over a few lines of program, and pay only for the moments when they run.
+a| Rent one function at a time
 =| lambda-press | Developers pay only for the requests served and compute time required to run their code.
+x| Serverless computing is a way to rent a computer's work: you hand in a program, and the owner of the computers looks after everything else. | w:Serverless computing | without the customer having to provision, deploy and manage either hardware or software resources, other than providing customer application code
+x| Before, programmers who rented machines had a long list of chores to do on them, and people with simple programs asked for an easier way. | serverless-view | developers had to manage virtual machines themselves | serverless-view | long list of low-level virtual machine management responsibilities inspired customers with simpler applications to ask for an easier path to the cloud
+x| AWS Lambda, such a service from Amazon, charged for running time in tenths of a second. | lambda-press | AWS Lambda charges for compute time in increments of 100 milliseconds
 d| lambda-blog | by Jeff Barr on 13 NOV 2014
 d| lambda-press | SEATTLE--(BUSINESS WIRE)--Nov. 13, 2014
 t| thought

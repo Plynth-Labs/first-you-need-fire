@@ -4,9 +4,8 @@
 a| Counting by position
 =| mt-babnum | the Babylonians only had to learn two symbols to produce their base 60 positional system | mt-babnum | the right most position is for the units up to 59
 x| A place-value number system is a way to write numbers in which it matters where a digit stands, not only what it looks like. | w:Positional notation | the value represented by each symbol in a written numeral depends not only on its appearance but also on its position
-x| Our own numbers work this way with tens. | w:Positional notation | The most common numeral system used today, the Hindu–Arabic numeral system, is a positional system in base ten
+x| It makes sums much easier than the older ways of writing numbers did, and the Babylonians had to learn only two signs. | w:Positional notation | arithmetical computations are much simpler than with any older numeral system | mt-babnum | the Babylonians only had to learn two symbols to produce their base 60 positional system
 x| In Babylon the place on the right was for the numbers up to 59, and the next place to the left counted sixties. | mt-babnum | the right most position is for the units up to 59, the position one to the left is for 60
-x| Roman numbers do it differently: each letter always has the same value, and you add them all up. | w:Positional notation | each symbol type represents one fixed value, and the value of a numeral is the sum of the values of the separate symbols
 d| mt-zero | Many tablets from around 1700 BC survive and we can read the original texts.
 d| w:0 | By the middle of the 2nd millennium BC, Babylonian mathematics had a sophisticated base 60 positional numeral system
 t| thought
@@ -34,8 +33,9 @@ s| King Croesus later called them in and gave out coins of pure gold and pure si
 @geometry | Proof in geometry | -300 | About 300 BC | Alexandria, Egypt | comp | Euclid starts from a few plain statements and proves the rest of geometry from them, one step at a time.
 =| mt-euclid | The Elements begins with definitions and five postulates. | mt-euclid | general assumptions which allow mathematics to proceed as a deductive science
 x| Geometry is the part of mathematics that deals with shapes, sizes and distances. | w:Geometry | is a branch of mathematics concerned with properties of space such as the distance, shape, size, and relative position of figures
-x| A proof is a chain of reasons: if you accept the statements at the start, you have to accept the one at the end. | w:Mathematical proof | showing that the stated assumptions logically guarantee the conclusion
 x| Before proofs, geometry was a set of rules that people had found by trying, for measuring land and for building. | w:Geometry | Early geometry was a collection of empirically discovered principles | w:Geometry | developed to meet some practical need in surveying, construction
+x| A proof is a chain of reasons: if you accept the statements at the start, you have to accept the one at the end. | w:Mathematical proof | showing that the stated assumptions logically guarantee the conclusion
+x| So a proof makes a statement certain, while trying things out only makes it likely. | w:Mathematical proof | that establish logical certainty, to be distinguished from empirical arguments or non-exhaustive inductive reasoning that establish "reasonable expectation"
 d| vatican-euclid | Euclid's Elements, written about 300 B.C., a comprehensive treatise on geometry, proportions, and the theory of numbers
 d| mt-euclid | little is known of Euclid's life except that he taught at Alexandria in Egypt
 t| thought
@@ -94,10 +94,10 @@ s| The government had spent £17,500, the price of twenty-two new locomotives. |
 @analytical-engine | Analytical engine, a mechanical computer | 1837 | 1834 to 1837 | London | comp | Babbage draws a machine with a store for numbers, a mill that does the sums, and a program on punched cards.
 a| The computer that was never built
 =| chm-engines | The Engine had a 'Store' where numbers and intermediate results could be held, and a separate 'Mill' where the arithmetic processing was performed.
-x| The analytical engine is a plan for a computer that would work with moving parts, about a century before the first real one was built. | w:Analytical engine | was a proposed digital mechanical general-purpose computer | w:Analytical engine | Konrad Zuse built the first general-purpose computer, Z3, more than a century after Babbage had proposed
-x| Cards with holes in them were to tell it what to do and with which numbers. | w:Analytical engine | consisting of programs ("formulae") and data, was to be provided to the machine via punched cards
-x| Babbage's plan before it, the difference engine, was for a simpler machine that could only calculate. | w:Analytical engine | the successor to Babbage's difference engine, which was a design for a simpler mechanical calculator
-x| He finished neither, because he fell out with his chief engineer and there was too little money. | w:Analytical engine | Babbage was never able to complete construction of any of his machines due to conflicts with his chief engineer and inadequate funding
+x| The analytical engine is a plan for a computer that would work with moving parts. | w:Analytical engine | was a proposed digital mechanical general-purpose computer
+x| Making tables of numbers took much time and money, so the English mathematician Charles Babbage first planned a simpler machine that could only work out such tables. | w:Difference engine | producing tables was time-consuming and expensive | w:Analytical engine | the difference engine, was a special-purpose machine designed to tabulate logarithms and trigonometric functions | w:Analytical engine | designed by the English mathematician and computer pioneer Charles Babbage
+x| Then he saw that one machine could do many kinds of sums, if cards with holes in them told it what to do and with which numbers. | w:Analytical engine | Babbage realised that a much more general design, the analytical engine, was possible | w:Analytical engine | consisting of programs ("formulae") and data, was to be provided to the machine via punched cards
+x| He finished neither, because he quarreled with his chief engineer and had too little money. | w:Analytical engine | Babbage was never able to complete construction of any of his machines due to conflicts with his chief engineer and inadequate funding
 d| chm-engines | Babbage conceived, in 1834, a more ambitious machine, later called Analytical Engine
 d| w:Analytical engine | It was first described in 1837 as the successor to Babbage's difference engine
 t| made
@@ -111,9 +111,9 @@ s| A large model was being built when Babbage died in 1871, and the full machine
 a| Logic as sums
 =| mt-boole | George Boole approached logic in a new way reducing it to a simple algebra, incorporating logic into mathematics.
 x| Boolean algebra is a kind of mathematics in which a letter stands for true or false, and not for a number. | w:Boolean algebra | the values of the variables are the truth values true and false, usually denoted by 1 and 0
+x| Later it let engineers plan electric circuits full of switches with signs and rules, as in a sum, and digital electronics is built on it. | w:Boolean algebra | as a way to analyze and design circuits by algebraic means | w:Boolean algebra | while studying switching circuits | w:Boolean algebra | has been fundamental in the development of digital electronics
 x| In place of plus and times it has "and", "or" and "not". | w:Boolean algebra | logical operators such as conjunction (and) denoted as ∧, disjunction (or) denoted as ∨, and negation (not)
 x| "It rains and it is cold" is true only if both halves are true, and such rules can be worked like sums. | w:Logical conjunction | A∧B is true if and only if A is true and B is true | w:Boolean algebra | in the same way that elementary algebra describes numerical operations
-x| The older logic, from Aristotle in Greece, was a list of the forms of argument that hold. | sep-boole | traditional (Aristotelian) logic relied on cataloging the valid syllogisms of various simple forms
 d| w:Boolean algebra | Boolean algebra was introduced by George Boole in his first book The Mathematical Analysis of Logic (1847)
 d| mt-boole | In the summer of 1840 he had opened a boarding school in Lincoln
 t| thought
@@ -297,8 +297,7 @@ a| Right angles in clay
 =| yale-7289 | fully understood the principles of the "Pythagorean Theorem" 1300 years before Greek geometer Pythagoras was born
 x| These are clay tablets from Babylonia, with numbers about triangles that have one square corner, called right triangles. | mt-babpyth | we examine four Babylonian tablets which all have some connection with Pythagoras's theorem | w:Pythagorean theorem | a fundamental relation in Euclidean geometry between the three sides of a right triangle
 x| In such a triangle, the squares drawn on the two short sides are together as big as the square on the long side. | w:Pythagorean theorem | the area of the square whose side is the hypotenuse | w:Pythagorean theorem | is equal to the sum of the areas of the squares on the other two sides
-x| Sides of 3, 4 and 5 fit this rule. | w:Pythagorean triple | a well-known example is (3, 4, 5)
-x| The numbers were pressed into the soft clay with a pointed tool. | yale-7289 | using a sharp stylus pressed into the surface of a soft clay tablet to produce wedge-like impressions
+x| With this rule you can work out a length that you do not know, and one tablet asks: the length is 4 and the diagonal is 5, so what is the breadth? | mt-babpyth | 4 is the length and 5 the diagonal. What is the breadth | mt-babpyth | 3 is the breadth
 d| mt-babpyth | the Old Babylonian Empire which flourished in Mesopotamia between 1900 BC and 1600 BC
 d| yale-7289 | on the hot river plains of what is now southern Iraq, a Babylonian student did a bit of schoolwork
 t| thought
@@ -328,6 +327,9 @@ s| A later story says that the man who gave the secret away was drowned for it. 
 
 @counting-board | Counting board | -300 | About 300 BC, and probably older | Salamis, Greece | comp | Pebbles on a lined board stand for numbers, and moving them does the sum.
 =| w:Salamis Tablet | Pebbles (Latin: calculi) were placed at various locations and could be moved as calculations were performed.
+x| A counting board is a flat board with lines on it, on which people did sums by moving pebbles. | fernandes2 | is a piece of wood, stone or metal with carved grooves or painted lines between which beads, pebbles or metal discs were moved
+x| Merchants had to keep count of the goods they bought and sold, and ten fingers and ten toes were soon not enough. | fernandes2 | Merchants who traded goods needed a way to keep count (inventory) of the goods they bought and sold | fernandes2 | greater than ten fingers and toes could represent
+x| The place of a pebble tells what it is worth: two pebbles in the column for tens make 20. | fernandes2 | place-holders representing numbers | fernandes2 | 10s column would indicate 20
 d| w:Salamis Tablet | is a marble counting board (an early counting device) dating from around 300 BC, that was discovered on the island of Salamis in 1846
 d| fernandes2 | The oldest surviving counting board is the Salamis tablet (originally thought to be a gaming board)
 d| w:Abacus | The earliest archaeological evidence for the use of the Greek abacus dates to the 5th century BC.
@@ -407,7 +409,8 @@ s| An English translation of the booklet gave Thomas Jefferson the idea of a dec
 =| mt-viete | He used vowels for the unknowns and consonants for known quantities.
 x| Symbolic algebra is a way of writing math in which letters stand for numbers. | mt-viete | He suggested using letters as symbols for quantities, both known and unknown
 x| Before it, a problem and its answer were written out in words and shortened words. | w:Algebra | described equations and their solutions using words and abbreviations until the 16th and 17th centuries
-x| Viète took vowels, such as A, for the numbers he was looking for, and consonants, such as B, for the numbers he knew. | mt-viete | He used vowels for the unknowns and consonants for known quantities
+x| With letters you do the whole sum once, and at the end you put in the numbers you have. | w:François Viète | the operations act on the letters and the results can be obtained at the end of the calculations by a simple replacement
+x| The French mathematician François Viète took vowels, such as A, for the numbers he was looking for, and consonants, such as B, for the numbers he knew. | mt-viete | He used vowels for the unknowns and consonants for known quantities | w:François Viète | was a French mathematician whose work on new algebra
 d| mt-viete | the first systematic algebraic notation in his book In artem analyticam isagoge published at Tours in 1591
 t| thought
 s| François Viète was trained as a lawyer and did mathematics as an amateur. | mt-viete | was a French amateur mathematician and astronomer | mt-viete | After graduating with a law degree in 1560, Viète entered the legal profession
@@ -432,8 +435,8 @@ s| Engineers, scientists and navigators worked with slide rules until about 1970
 @curves-as-sums | Analytic geometry (curves as equations) | 1637 | 1637 | Leiden, Netherlands | comp | A curve is written as an equation, so algebra can answer questions about shapes.
 =| mt-descartes | includes his application of algebra to geometry from which we now have Cartesian geometry
 x| Analytic geometry is a kind of mathematics in which a shape is written down as an equation. | w:Cartesian coordinate system | geometric shapes (such as curves) can be described by equations involving the coordinates of points of the shape
+x| With it a question about a shape can be answered by calculating: how big a circle is inside, for example, or how long its edge is. | w:Cartesian coordinate system | allowing the expression of problems of geometry in terms of algebra and calculus | w:Cartesian coordinate system | the area, the perimeter and the tangent line at any point can be computed from this equation
 x| Each point on the paper gets two numbers, which tell how far it is from two lines that cross. | w:Cartesian coordinate system | specifies each point uniquely by a pair of real numbers called coordinates | w:Cartesian coordinate system | signed distances to the point from two fixed perpendicular oriented lines
-x| Take all the points where the first number times itself plus the second number times itself makes 4, and you have a circle. | w:Cartesian coordinate system | a circle of radius 2, centered at the origin of the plane, may be described as the set of all points | w:Cartesian coordinate system | whose coordinates x and y satisfy the equation
 d| mt-descartes | The treatise was published at Leiden in 1637
 t| thought
 s| René Descartes put it in an appendix to a book about right thinking. | mt-descartes | Three appendices to this work were La Dioptrique ... Les Météores ... and La Géométrie
@@ -462,7 +465,8 @@ s| Fifty trial machines were made in ten years, but few were sold. | mt-pascal |
 a| The sums of chance
 =| fermat-pascal | the problem of the division of a stake between two players whose game was interrupted before its close
 x| Probability theory is the part of mathematics that works out how likely a thing is to happen. | w:Probability | concerns events and numerical descriptions of how likely they are to occur
-x| It gives everything that can happen a number from 0 to 1, and the larger the number, the more likely the thing is. | w:Probability | is a number between 0 and 1; the larger the probability, the more likely an event is to occur
+x| It began with a gambler's question: how should two players share the money when their game is broken off before the end? | mt-pascal | In correspondence with Fermat he laid the foundation for the theory of probability | fermat-pascal | the problem of the division of a stake between two players whose game was interrupted before its close | fermat-pascal | by the Chevalier de Méré, a gambler
+x| The theory gives everything that can happen a number from 0 to 1, and a larger number means more likely. | w:Probability | is a number between 0 and 1; the larger the probability, the more likely an event is to occur
 x| When you toss a coin, heads and tails are equally likely, so each of them gets one half. | w:Probability | the two outcomes ("heads" and "tails") are both equally probable | w:Probability | is 1/2 (which could also be written as 0.5 or 50%)
 d| fermat-pascal | The problem was proposed to Pascal and Fermat, probably in 1654, by the Chevalier de
 d| fermat-pascal | I plainly see that the truth is the same at Toulouse and at Paris.
@@ -477,8 +481,8 @@ s| These letters are where the theory of probability begins. | mt-pascal | In co
 =| morabia-2013 | he produced the first known tables of health data
 x| A table of deaths, or life table, is a list in columns that shows, age by age, how many people die. | w:Demography | a life table, which summarizes mortality separately at each age
 x| John Graunt's book of 1662 holds an early, simple form of one. | w:Demography | Bills of Mortality (1662) by John Graunt, which contains a primitive form of life table
-x| Tables of numbers were so new that he had to explain in the book how to read them. | connor-2022 | So original was his use of numerical tables that he thought it necessary to include instructions on how to read them
-x| Mathematicians such as Edmond Halley then worked the table out further, and the sums for life insurance are based on it. | w:Demography | Mathematicians, such as Edmond Halley, developed the life table as the basis for life insurance mathematics
+x| He worked from London's lists of deaths, and where people had only guessed how many lived in a place, he could give a careful estimate. | connor-2022 | based on a pioneering analysis of the London Bills of Mortality, he replaced guesswork with reasoned estimates of population sizes
+x| In 1693 Edmond Halley wrote about a better table, and it told the state what to charge people of each age for a yearly payment for life. | w:Edmond Halley | In 1693 Halley published an article on life annuities | w:Edmond Halley | to sell life annuities at an appropriate price based on the age of the purchaser | w:Edmond Halley | The construction of the life-table for Breslau, which followed more primitive work by John Graunt
 d| morabia-2013 | published a book in 1662 entitled Natural and Political Observations Made Upon the Bills of Mortality
 t| thought
 s| Lists of the dead in London had come out every week since 1603. | connor-2022 | The Bills were published weekly from 1603
@@ -506,8 +510,8 @@ s| The signs we write today are those of Leibniz. | mt-leibniz | developed the p
 @seven-bridges | Graph theory (maps of dots and lines) | 1736 | 1735 to 1736 | Königsberg, Prussia (solved in St Petersburg) | comp | Leonhard Euler turns a town into land and bridges only, and proves that a walk is impossible.
 =| w:Seven Bridges of Königsberg | eliminating all features except the list of land masses and the bridges connecting them
 x| Graph theory is a part of mathematics that studies how things are joined, drawn as dots with lines between them. | w:Graph theory | is a branch of mathematics that studies graphs, mathematical structures for modelling pairwise relations between objects | w:Graph theory | made up of vertices (also called nodes or points) which are connected by edges (also called arcs, links, or lines)
-x| It began with a puzzle about a town: each piece of land became a dot, and each bridge a line. | w:Seven Bridges of Königsberg | one replaces each land mass with an abstract "vertex" or node, and each bridge with an abstract connection | w:Seven Bridges of Königsberg | laid the foundations of graph theory
-x| Whether a line is straight or crooked does not matter, only which dots it joins. | w:Seven Bridges of Königsberg | whether the edges drawn are straight or curved | w:Seven Bridges of Königsberg | only serves to record which pair of vertices (land masses) is connected by that bridge
+x| It began with a puzzle: could a person walk through the town of Königsberg and cross each of its bridges exactly once? | w:Seven Bridges of Königsberg | asking for a walking tour through the bridges of the city of Königsberg | w:Seven Bridges of Königsberg | where each of the city's bridges is crossed exactly once | w:Seven Bridges of Königsberg | laid the foundations of graph theory
+x| To find out, each piece of land became a dot and each bridge a line, and only which dots a line joins matters. | w:Seven Bridges of Königsberg | one replaces each land mass with an abstract "vertex" or node, and each bridge with an abstract connection | w:Seven Bridges of Königsberg | only serves to record which pair of vertices (land masses) is connected by that bridge
 x| Computer scientists draw networks in the same way. | w:Graph theory | are graphs that are used to represent networks of communication
 d| mt-topology | In 1736 Euler published a paper on the solution of the Königsberg bridge problem
 d| w:Seven Bridges of Königsberg | Euler's work was presented to the St. Petersburg Academy on 26 August 1735
@@ -520,9 +524,9 @@ s| It was a new kind of geometry, in which distance does not matter. | mt-topolo
 @arithmometer | Office calculator | 1850 | 1820 to about 1850 | Paris | comp | A calculating machine is made in numbers and sold to offices.
 =| mhs-arith | the machine was solid, dependable and successful, an industrial product manufactured in quantity
 x| An arithmometer is a calculating machine that was strong enough for an office to use every day. | w:Arithmometer | mechanical calculator strong and reliable enough to be used daily in an office environment
+x| Banks and other offices had to do many sums quickly, and people did them; with the machine, a person without special training could work for hours. | mhs-arith | every place where frequent and rapid calculations are necessary | w:Arithmometer | made it a key player in the move from human computers to calculating machines | w:Arithmometer | simple enough to be used for hours by an operator without any special qualifications
 x| You set a number with sliders and turn a handle, and the machine adds that number to the result. | mhs-arith | One turn of the handle adds the value set on the sliders to the result dials
 x| To multiply the number by 5, you turn the handle five times. | mhs-arith | turning the handle, say, 5 times multiplies the given number by 5
-x| It took over sums that people had done, and a person who did sums was then called a computer. | w:Arithmometer | made it a key player in the move from human computers to calculating machines | w:Human computer | a person performing mathematical calculations, before electronic calculators became available
 d| mhs-arith | sustained production of the arithmometer – either individually or in small batches – first began seriously in about 1850
 d| mhs-arith | Thomas's arithmometer was first made public in 1820 when he was granted a five year patent
 d| mhs-arith | who actually made it, the Parisian mécanicien and clockmaker, Devrine
@@ -549,6 +553,10 @@ s| He called his machine the Incorruptible Cashier. | smith-cash | their first c
 
 @first-program | First program on paper | 1843 | 1843 | London | comp | Ada Lovelace prints, step by step, how a machine that does not exist would work out a row of hard numbers.
 =| chm-ada | The Notes included the first published description of a stepwise sequence of operations for solving certain mathematical problems
+x| A computer program is a list of steps for a machine to follow, and this one was made for a machine that was never built. | chm-ada | the first published description of a stepwise sequence of operations | w:Note G | the analytical engine was never built
+x| The machine was Charles Babbage's analytical engine, a plan for a computer that would work with moving parts and do many kinds of sums. | w:Analytical engine | was a proposed digital mechanical general-purpose computer designed by the English mathematician and computer pioneer Charles Babbage
+x| Lovelace's notes explained how to give it orders, and the program was her example. | mt-lovelace | Ada Lovelace described how the Analytical Engine could be programmed and gave what many consider to be the first ever computer program
+x| Each number that it finds is used to find the next one. | w:Note G | it used the previous values in an equation to generate the next one
 d| mt-lovelace | Lovelace's Notes were published in Richard Taylor's Scientific Memoirs Volume 3 in 1843
 t| thought
 s| She had translated a paper about Babbage's engine, and her own notes came out three times as long. | mt-lovelace | The notes of the Countess of Lovelace extend to about three times the length of the original memoir.
@@ -560,8 +568,8 @@ s| She saw that such a machine could work on other things than numbers, for exam
 @correlation | Correlation | 1888 | 1888 | London | comp | One number says how closely two things go together, such as the length of an arm and the height of a person.
 =| mt-galton | He defined an index of correlation as a measure of the degree to which the two were related.
 x| Correlation is a measure in mathematics of how closely two things are linked. | mt-galton | as a measure of the degree to which the two were related
+x| It began with a hard question: how strongly do the features of parents, such as size, show up again in the next generation? | stanton-2001 | a then vexing problem of heredity | stanton-2001 | understanding how strongly the characteristics of one generation of living things manifested in the following generation | mt-galton | heights of parents and the heights of their adult children
 x| It is a number between minus 1 and 1, and 1 means a perfect match. | w:Pearson correlation coefficient | the result always has a value between −1 and 1 | w:Pearson correlation coefficient | 1 would represent an unrealistically perfect correlation
-x| The ages and heights of the children in a school would give a number above 0 and below 1. | w:Pearson correlation coefficient | age and height of a sample of children from a school to have a Pearson correlation coefficient significantly greater than 0, but less than 1
 x| It does not prove that one thing causes the other. | w:Correlation | The presence of a correlation is not sufficient to infer the presence of a causal relationship
 d| mt-galton | In 1888 he also examined the size of two different organs from the same person
 t| thought
@@ -574,8 +582,8 @@ s| Galton also founded eugenics, and is remembered for that too. | mt-galton | f
 @enigma | Enigma, a cipher machine | 1918 | 1918 to 1923 | Berlin | comp | A keyboard, wired wheels and small lamps turn each letter into another, and the wiring changes with every key.
 =| w:Enigma machine | The rotor mechanism changes the electrical connections between the keys and the lights with each keypress.
 x| Enigma is a machine that turns a message into secret writing, and it looks like a typewriter. | bp-enigma | resembled a typewriter | w:Enigma machine | is a cipher device developed and used in the early- to mid-20th century to protect commercial, diplomatic, and military communication
+x| It was first offered to businesses, and later armies and governments too used it to protect their messages. | w:Enigma machine | initially targeted at commercial markets | w:Enigma machine | used commercially from the early 1920s, and adopted by military and government services of several countries | w:Enigma machine | to protect commercial, diplomatic, and military communication
 x| You press the key of a letter, and a lamp shows the letter to write down in its place. | bp-enigma | The operator pressed the key for the plaintext letter of the message and the enciphered letter lit up on the lamp board
-x| Wheels inside turn at each press, so the same letter can come out differently the next time. | bp-enigma | interchangeable rotors, which rotated every time a key was pressed to keep the cipher changing | w:Enigma machine | every letter is encrypted with a different cryptographic key
 x| A person who sets a second machine the same way can type in the secret letters and read the message. | w:Enigma machine | Entering ciphertext transforms it back into readable plaintext | w:Enigma machine | the receiving station would have to know and use the exact settings employed by the transmitting station
 d| w:Enigma machine | patented ideas for a cipher machine in 1918 and began marketing the finished product under the brand name Enigma in 1923
 d| w:Arthur Scherbius | The machine was developed by the firm Scherbius & Ritter in Wannsee in Berlin.
@@ -589,8 +597,9 @@ s| The wheels turned at every key, so the cipher never stood still. | bp-enigma 
 a| Fair tests in a field
 =| mt-fisher | There he studied the design of experiments by introducing the concept of randomisation and the analysis of variance
 x| A randomized experiment is a test in which chance decides who or what gets which treatment. | w:Randomized experiment | randomization involves randomly allocating the experimental units across the treatment groups
-x| On a farm, for example, the field is split into plots, and a draw decides what each plot gets. | w:The Design of Experiments | randomly allocating treatments to plots
-x| The soil is not the same everywhere, and chance evens out such differences, also those that nobody thought of. | mt-fisher | to minimise the disturbances due to heterogeneity of soils | w:Randomized experiment | reduces bias by equalising other factors that have not been explicitly accounted for
+x| Earlier farm tests could not be trusted, because the soil in one place is richer than in another, and nobody allowed for that. | w:The Design of Experiments | revealed the unreliability of earlier experiments that failed to account for natural variability, such as differences in soil fertility
+x| So the field is split into plots, and a draw decides what each plot gets. | w:The Design of Experiments | randomly allocating treatments to plots
+x| Chance evens out such differences, also those that nobody thought of. | w:Randomized experiment | reduces bias by equalising other factors that have not been explicitly accounted for
 d| mt-fisher | in particular Statistical Methods for Research Workers (1925) ran to many editions
 d| w:Ronald Fisher | In 1919, he began working at the Rothamsted Experimental Station in Hertfordshire, where he would remain for 14 years.
 t| thought
@@ -666,9 +675,10 @@ s| Its maker had been a radar engineer until the end of the war. | sep-comphist 
 @information-theory | Information theory | 1948 | 1948 | New Jersey, US | comp | Any message can be measured in bits, and every line has a limit to how many it can carry.
 a| The size of a message
 =| quanta-shannon | he provided a formula for the maximum number of bits per second that can be reliably communicated in the face of noise
-x| Information theory is the mathematics of messages: how to measure them, store them and send them. | w:Information theory | the mathematical study of the quantification, storage, and communication of a particular type of mathematically defined information
+x| Information theory is the mathematics of messages: how to measure, store and send them. | w:Information theory | the mathematical study of the quantification, storage, and communication of a particular type of mathematically defined information
+x| Before it, engineers tried to rebuild each signal that the line had spoiled, as exactly as they could. | quanta-shannon | Before Shannon, the problem of communication was primarily viewed as a deterministic signal-reconstruction problem | quanta-shannon | how to transform a received signal, distorted by the physical medium, to reconstruct the original as accurately as possible
+x| The theory gives every line a speed limit, and a message sent more slowly than that gets through well in spite of noise. | quanta-shannon | effectively making it the speed limit for communication | quanta-shannon | the maximum number of bits per second that can be reliably communicated in the face of noise
 x| It measures how much a message tells you that you did not know, and the result of one toss of a coin is one bit. | w:Information theory | After looking at the coin, one gains information about the outcome | w:Information theory | with that one bit having been gained
-x| Noise on the line can spoil the signal, but a message that is sent slowly enough can still get through well. | quanta-shannon | a signal, which is corrupted by noise and then decoded by the receiver | quanta-shannon | If the flow rate is less than the capacity of the pipe, then the stream gets through reliably
 d| mt-shannon | Shannon published A Mathematical Theory of Communication in the Bell System Technical Journal (1948).
 d| mt-shannon | Shannon joined AT&T Bell Telephones in New Jersey in 1941
 t| thought
@@ -701,8 +711,9 @@ s| On weekends no operators were there, so the machine simply moved on to the ne
 a| Learning from evidence
 =| mt-bayes | a method by which we might judge concerning the probability that an event has to happen, in given circumstances
 x| Bayes' theorem is a rule in mathematics for working out how likely a cause is, once you have seen what it did. | w:Bayes' theorem | allowing the probability of a cause to be found given its effect
+x| Before it, people could solve the easy direction: you know how many white and black balls are in a jar, so how likely is a black one? | w:Thomas Bayes | many problems concerning the probability of certain events, given specified conditions, were solved | w:Thomas Bayes | given a specified number of white and black balls in an urn, what is the probability of drawing a black ball
+x| Bayes went the other way: you have drawn some balls, so what can you say about the jar? | w:Thomas Bayes | the converse: given that one or more balls has been drawn, what can be said about the number of white and black balls
 x| You begin with a guess, and with each new fact the rule gives you a better number for it. | w:Bayesian inference | to calculate a probability of a hypothesis, given prior evidence, and update it as more information becomes available
-x| Bayes asked it this way: something has happened so many times and failed so many times, so how likely is it to happen again? | mt-bayes | judge concerning the probability that an event has to happen, in given circumstances | mt-bayes | it has happened a certain number of times, and failed a certain other number of times
 d| w:Thomas Bayes | was read to the Royal Society in 1763 after Bayes's death
 d| mt-bayes | he became minister of the Presbyterian Chapel in Tunbridge Wells, 35 miles southeast of London
 t| thought
@@ -717,9 +728,9 @@ s| It was Laplace in France who made it widely used. | w:Thomas Bayes | was in f
 a| The best line through the dots
 =| w:Regression analysis | computes the unique line (or hyperplane) that minimizes the sum of squared differences between the true data and that line
 x| The method of least squares is a way to find the line that fits best when measurements do not quite agree. | w:Least squares | is a method to determine the best-fit model by minimizing the sum of the squared residuals
+x| With it Carl Friedrich Gauss told astronomers where to look for the small planet Ceres, lost in the glare of the Sun. | w:Least squares | was able to track its path for 40 days before it was lost in the glare of the Sun | w:Least squares | to relocate Ceres were those performed by the 24-year-old Gauss using least-squares analysis
 x| Picture dots on paper and a line drawn through them: the line misses most of the dots by a little. | w:Least squares | the differences between observed values and the values predicted by the model
-x| Multiply each miss by itself, add up the results, and take the line for which the sum is smallest. | w:Regression analysis | that minimizes the sum of squared differences between the true data and that line
-x| An older way, which Isaac Newton used in 1700, was called the method of averages. | w:Least squares | The approach was known as the method of averages | w:Least squares | used by Newton while studying equinoxes in 1700
+x| Multiply each miss by itself, add them up, and take the line with the smallest sum. | w:Regression analysis | that minimizes the sum of squared differences between the true data and that line
 d| w:Least squares | The first clear and concise exposition of the method of least squares was published by Legendre in 1805.
 d| mt-legendre | Gauss published his version of the least squares method in 1809
 d| mt-legendre | Legendre lived in Paris and concentrated on research
@@ -735,8 +746,8 @@ s| Within ten years astronomers and map makers in three countries used the metho
 @wave-sums | Fourier series (any shape from waves) | 1822 | 1807 to 1822 | Grenoble and Paris, France | comp | Joseph Fourier says that any curve can be built by adding up smooth waves.
 =| w:Fourier series | Fourier believed that such trigonometric series could represent any arbitrary function
 x| A Fourier series is a sum in mathematics that builds a repeating curve out of many smooth waves, called sines and cosines. | w:Fourier series | is a series expansion of a periodic function into a sum of trigonometric functions | w:Fourier series | By expressing a function as a sum of sines and cosines
+x| Joseph Fourier wanted to work out how heat spreads through a metal plate, and before him people could do that only for simple cases. | w:Fourier series | Fourier introduced the series for the purpose of solving the heat equation in a metal plate | w:Fourier series | solutions were known if the heat source behaved in a simple way, in particular, if the heat source was a sine or cosine wave
 x| Even a square shape can be made this way: with each wave that is added, the sum comes closer to it. | w:Fourier series | As more harmonics are added, the partial sums converge to the square wave
-x| That helps with hard problems, because people know very well how the smooth waves behave. | w:Fourier series | many problems involving the function become easier to analyze because trigonometric functions are well understood
 d| mt-fourier | the Académie published his prize winning essay Théorie analytique de la chaleur ... in 1822
 d| mt-fourier | by 1807 he had completed his important memoir On the Propagation of Heat in Solid Bodies
 t| thought
@@ -768,8 +779,8 @@ s| Later she said her best work was not the compiler, but the young people she h
 a| Memory of tiny rings
 =| chm-core2 | arrays of small rings of magnetized ferrite material called cores | chm-core2 | Each core stores one bit of data that may be switched from a ONE to a ZERO by changing the polarity
 x| Magnetic-core memory was the main memory of early computers, where they kept the numbers and programs in use. | chm-core2 | acceptance of core as the preferred technology for computer main memory in the early 1950s | w:Random-access memory | typically used to store working data and machine code
-x| It is a net of thin wires with a tiny ring at each crossing, and the hole in a ring is about as wide as a pencil lead. | w:Magnetic-core memory | The small black rings at the intersections of the grid wires | chm-core | thread thin wires through holes about the diameter of a pencil lead
-x| Current in the wires makes a ring into a magnet, one way round for a 1 and the other way for a 0. | w:Magnetic-core memory | Depending on the direction of the currents, the core will pick up a clockwise or counterclockwise magnetic field, storing a 1 or 0
+x| One big computer was first planned with memory in cathode ray tubes, the glass tubes of old televisions, but that was slow and often failed. | chm-core | Whirlwind was originally designed to use cathode ray tube (CRT) memory | w:Cathode-ray tube | a frame of video on an analog television set (TV) | w:Cathode-ray tube | The tube is a glass envelope | chm-core | Its slow speed and unreliability led inventor Jay Forrester to use core instead
+x| It is a net of thin wires with a tiny ring at each crossing, with a hole about as wide as a pencil lead. | w:Magnetic-core memory | The small black rings at the intersections of the grid wires | chm-core | thread thin wires through holes about the diameter of a pencil lead
 x| The rings keep what they hold when the power is off. | w:Magnetic-core memory | the cores maintain the last value they had, even if the power is turned off
 d| chm-core2 | demonstrated its advantages for the first time in August 1953
 d| chm-core2 | the Whirlwind computer project at Massachusetts Institute of Technology
@@ -848,9 +859,8 @@ s| The planners of the ARPANET took the word packet from Davies's team. They rai
 @mouse | Computer mouse | 1964 | 1964, shown to the public in 1968 | California | comp | A small box rolled on the table moves a pointer on the screen.
 =| engelbart-mouse | rolling the wheels around on the tabletop would plot the x,y coordinates for a cursor on a computer screen
 x| A computer mouse is a small device that you slide over the table with your hand to move a pointer on the screen. | w:Computer mouse | is a hand-held pointing device that detects two-dimensional motion relative to a surface | w:Computer mouse | translated into the motion of the pointer
-x| Under the first one were two wheels, and each told the computer about movement in one direction. | chm-mouse | The knife-edged wheels each rolled in just one direction, transmitting movement information for that direction | engelbart-mouse | Outfitted with a pair of wheels, one wheel turning horizontally, one turning vertically
+x| Its inventor, Douglas Engelbart, wanted a fast and exact way to point at words on a screen, and he tested the mouse against a joystick and a light pen. | w:Computer mouse | Inventor Douglas Engelbart holding the first computer mouse | engelbart-mouse | to evaluate the speed and accuracy of various devices for pointing at text on a display screen | engelbart-mouse | then popular devices like the joy stick, light pen, and track ball were tested
 x| With the button you choose the thing that the pointer is on. | w:Computer mouse | buttons to allow operations such as the selection of a menu item
-x| Its cord looked like a tail, and the name probably comes from that. | w:Computer mouse | This likely originated from its resemblance to the shape and size of a mouse, with the cord resembling its tail
 d| engelbart-1968 | On December 9th, 1968 Doug Engelbart appeared on stage at the Fall Joint Computer Conference in San Francisco's Civic Auditorium
 d| sri-mouse | The first computer mouse prototype developed at SRI in 1964.
 t| made
@@ -865,9 +875,8 @@ s| In 1968 he showed it live for ninety minutes to a full hall. | engelbart-1968
 @unix | Unix, an operating system | 1969 | 1969 | Bell Labs, US | comp | An operating system made of small simple tools, each of which does one thing.
 =| w:Unix | the operating system should provide a set of simple tools, each of which performs a limited, well-defined function
 x| Unix is an operating system, the program that runs a computer and lets all the other programs work on it. | w:Unix | is a family of multitasking, multi-user computer operating systems | w:Operating system | manages computer hardware and software resources and provides common services for computer programs
+x| It was meant to make work easy for people who write programs, after a big system called Multics had failed to give them one they could use soon. | w:Unix | Unix was originally meant to be a convenient platform for programmers developing software | ritchie-ucsd | the failure of Multics to deliver promptly any sort of usable system
 x| It comes with many small programs, and a user joins them in a row, so that each one passes its work on to the next. | w:Unix | small programs that can be strung together through a command-line interpreter using pipes
-x| Several people can use one machine at the same time, and it can do several jobs at once. | w:Unix | multitasking, multi-user computer operating systems
-x| In 1973 almost all of it was written in a language called C, and so it could run on many kinds of computers. | w:Unix | almost the entire operating system is written in the C programming language (in 1973), which allows Unix to operate on numerous platforms
 d| ritchie-ucsd | Unix was born in 1969 not 1974
 d| w:Unix | the development of which started in 1969 at the Bell Labs research center by Ken Thompson, Dennis Ritchie, and others
 t| made
@@ -1005,9 +1014,9 @@ s| Each one counted as a 1.7 gigahertz processor with its own memory and disk. |
 a| Money with no bank
 =| btc-ann | a new electronic cash system that uses a peer-to-peer network to prevent double-spending
 x| Bitcoin is money that exists only as records on computers, with no bank or other office in charge of it. | w:Bitcoin | is the first decentralized cryptocurrency | btc-ann | It's completely decentralized with no server or central authority
-x| Each computer in the network keeps its own copy of a public list of all payments, called the blockchain. | w:Bitcoin | Each node maintains an independent copy of a public distributed ledger of transactions, called a blockchain
-x| You pay by sending coins straight to another person over the internet. | nakamoto | would allow online payments to be sent directly from one party to another without going through a financial institution
 x| Before it, a payment on the internet nearly always had to go through a bank or a firm like one. | nakamoto | has come to rely almost exclusively on financial institutions serving as trusted third parties to process electronic payments
+x| The bank's work costs money, so very small payments were not worth making. | nakamoto | The cost of mediation increases transaction costs | nakamoto | cutting off the possibility for small casual transactions
+x| Each computer in the network keeps its own copy of a public list of all payments, called the blockchain. | w:Bitcoin | Each node maintains an independent copy of a public distributed ledger of transactions, called a blockchain
 d| btc-ann | January 8, 2009 at 19:27:40 UTC
 t| thought
 s| The maker used a name, Satoshi Nakamoto, and nobody knows who that is. | w:Satoshi Nakamoto | the name used by the presumed pseudonymous person(s) who developed bitcoin | w:Satoshi Nakamoto | true identity is unknown
@@ -1024,9 +1033,9 @@ s| In May 2010 a programmer paid 10,000 bitcoins for two pizzas, the first known
 a| Everything from 0 and 1
 =| w:Binary number | performing basic arithmetic operations such as addition, subtraction, multiplication, and division using binary numbers
 x| A binary number is a number written with only two signs, 0 and 1. | w:Binary number | a method for representing numbers that uses only two symbols for the natural numbers: typically 0 (zero) and 1 (one)
+x| That suits computers, because two different voltages can stand for the two signs, and circuits that work this way are simple to make. | w:Binary number | the numeric values may be represented by two different voltages | w:Binary number | Because of its straightforward implementation in digital electronic circuitry using logic gates, the binary system is used by almost all modern computers
 x| Each place is worth twice as much as the place to its right: 1, 2, 4, 8 and so on. | w:Binary number | each bit represents an increasing power of 2, with the rightmost bit representing
 x| So two is written 10, because one and one make 0 with 1 to carry. | w:Binary number | carry 1 (since 1 + 1 = 2
-x| Almost all computers of today work with such numbers. | w:Binary number | the binary system is used by almost all modern computers and computer-based devices
 d| mt-leibniz | He perfected his system by 1679 but he did not publish anything until 1701
 d| w:Binary number | appears in his article Explication de l'Arithmétique Binaire (published in 1703)
 d| mt-leibniz | by which time Leibniz was in Hanover
@@ -1058,8 +1067,8 @@ s| In 1986 David Rumelhart and others showed that the hidden layers find useful 
 @search-engine | Search engine | 1998 | 1989 to 1998 | Stanford, California | comp | A machine reads the web in advance, and puts first the pages that other pages point to.
 =| brin-conf | present Google, a prototype of a large-scale search engine which makes heavy use of the structure present in hypertext | brin-conf | Google is designed to crawl and index the Web efficiently
 x| A search engine is a computer program that finds web pages for you: you type a few words, and it gives you a list of links. | w:Search engine | provides links to web pages and other relevant information on the Web (or the Internet in general) in response to a user's query
+x| In the first years of the web people made such lists by hand, but so many new sites came that the list could not keep up. | w:Search engine | Before September 1993, the World Wide Web was entirely indexed by hand | w:Search engine | as more and more web servers went online the central list could no longer keep up
 x| Programs called crawlers go through the web all the time and keep a huge index up to date, like the one at the back of a book. | w:Search engine | a complex system of indexing that is continuously updated by automated web crawlers
-x| In the first years of the web people made such lists by hand. | w:Search engine | Before September 1993, the World Wide Web was entirely indexed by hand
 d| w:Google Search | Launched in 1998 as the company's inaugural product
 d| nsf-google | one of the graduate students funded under the NSF-supported DLI project at Stanford
 t| made
@@ -1092,6 +1101,9 @@ s| One author, Jakob Uszkoreit, chose the name Transformer because he liked the 
 
 @count-compute-quantum-computer | Quantum computer | 1998 | 1995 to 1998 | US and England | comp | It counts with atoms, and each one can, in a way, be 0 and 1 at the same time.
 =| cc-gizmodo-quantum | the nuclei served as qubits, the spin states were qubit values | cc-chuang-1998 | registers both 0 and 1 at once
+x| A quantum computer is a computer that works by quantum physics, the rules for the smallest things in nature. | w:Quantum computing | is a computer that represents and processes information using quantum states | cc-gizmodo-quantum | the laws of physics at the smallest scale are rooted in a set of rules called quantum mechanics
+x| A bit in an ordinary computer is one of two things, but a quantum bit can be a mix of both until somebody measures it. | w:Quantum computing | Unlike a classical bit, which can be in one of two states (a binary), a qubit can exist in a linear combination of states | cc-gizmodo-quantum | once you measure these quantum bits, each one immediately snaps into a single state
+x| Scientists wanted to copy nature in a computer, and the physicist Richard Feynman thought that ordinary bits were wrong for that. | cc-gizmodo-quantum | Scientists have long used computers to simulate the laws of physics | cc-gizmodo-quantum | But using bits to simulate physics didn’t make much sense to famed physicist Richard Feynman
 d| cc-gizmodo-quantum | Within days of each other back in 1998, two teams published the results of the first real-world quantum computations. | cc-gizmodo-quantum | Jonathan Jones, a physics professor at the University of Oxford who was one of the first to run quantum algorithms
 t| made
 s| Richard Feynman asked for one in 1981, because nature itself does not work like an ordinary computer. | cc-gizmodo-quantum | if you want to make a simulation of nature, you’d better make it quantum mechanical,” Feynman famously said at a 1981 conference

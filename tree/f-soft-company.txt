@@ -1,7 +1,11 @@
 # Software that companies run on, from punched cards to the 1990s. How to write it: README.txt.
 
-@soft-company-time-clock | A clock that notes when you come to work | 1888 | 1888 | Binghamton, New York | soft | Each worker puts a special key in a clock, and the clock prints the worker's number and the time.
+@soft-company-time-clock | Time clock | 1888 | 1888 | Binghamton, New York | soft | Each worker puts a special key in a clock, and the clock prints the worker's number and the time.
+a| A clock that notes when you come to work
 =| time-ibm | it printed the exact time and an employee’s number on a paper tape when prompted by the insertion of a specially designed key
+x| A time clock is a clock at work that prints when each worker comes and goes. | time-ibm | it printed the exact time and an employee’s number on a paper tape | time-wskg | allowed workers to record their hours
+x| Firms had trouble measuring working time well enough to work out the pay, and that led to mistakes and quarrels. | time-ibm | accurately measuring and expressing the passage of time to improve payroll processing | time-ibm | largely eliminated inaccuracies and disputes in payroll processing
+x| Each worker had a key; when it was put in, small wheels driven by the clock printed the time and the worker's number. | time-ibm | Powered by a series of typewheels driven by a clock movement | time-ibm | when prompted by the insertion of a specially designed key
 d| time-wskg | In 1888, while living in Binghamton, New York, Willard Bundy invented and patented a new mechanical time recorder
 t| made
 s| It put an end to most quarrels about pay. | time-ibm | was a mechanical time recorder that largely eliminated inaccuracies and disputes in payroll processing
@@ -13,9 +17,9 @@ a| A card file for 26 million workers
 =| collator-ibm | the 077 simultaneously fed and compared two groups of punched cards: records already in file and those yet to be filed
 =| ssa-ibm | required the issuance of Social Security Numbers to 26 million American workers
 x| A collator is a machine that takes two piles of cards and puts them together into one pile in the right order. | collator-ibm | simultaneously fed and compared two groups of punched cards | collator-ibm | It then merged the groups in numerical or alphabetical sequence
+x| Until then other machines did much of the work with such cards, but this step still needed people's hands. | collator-ibm | heretofore has been accepted as requiring manual assistance to the otherwise automatic machine procedure of the punched card system
 x| The cards are stiff paper with holes in them, and the places of the holes hold the information. | w:Punched card | is a stiff paper-based medium used to store digital information via the presence or absence of holes in predefined positions
 x| Two piles go in, the machine reads the holes, and the cards drop into bins. | collator-columbia | reads two decks of cards from its two input hoppers and sends the cards to any of five output bins | collator-ibm | identify data from punched-out holes
-x| Another machine, the sorter, does the opposite: it splits one pile into many. | collator-columbia | A collator is the opposite of a sorter | collator-columbia | a sorter separates a deck of cards into lots of little piles
 d| collator-columbia | introduced in 1937 for the Social Security contract
 d| ssa-ibm | This was a machine developed by IBM expressly for the new Social Security program and deployed to this task in early 1937
 t| made
@@ -27,9 +31,14 @@ s| An IBM salesman said that the head of the firm had it built because he feared
 <| tabulator | It reads and moves punched cards, as the older counting machine did. | collator-ibm | which would identify data from punched-out holes then feed the output to one of a handful of bins
 <| electromagnet | Wire brushes feel the holes, and small electric magnets take up the numbers that are to be compared. | collator-manual | the brushes for proper reading; the setup magnets, selector contacts, and stop pawls | collator-manual | the brush input to the magnets
 
-@soft-company-payroll-service | Somebody else's computer works out your wages | 1957 | 1949 to 1957 | Paterson, New Jersey | soft | Firms hand their time sheets to an outside office, and its computer helps to work out the wages.
+@soft-company-payroll-service | Payroll service bureau | 1957 | 1949 to 1957 | Paterson, New Jersey | soft | Firms hand their time sheets to an outside office, and its computer helps to work out the wages.
+a| Somebody else's computer works out your wages
 =| adp-universe | often utilizing public transportation to pick up time sheets and return the finished payroll
 =| adp-universe | the switch that year from manual bookkeeping machines to an early IBM computer
+x| A payroll service is a firm that works out the wages of other firms' workers. | adp-inquirer | one of the world's largest payroll-processing firms | w:Payroll | can outsource aspects to a payroll processing company
+x| Small employers found it a big headache to work out the pay and keep all the records that go with it. | adp-universe | preparing payrolls and maintaining the necessary supporting data were a major headache for smaller employers
+x| So Henry Taub picked up their time sheets, did the sums in his office and brought the finished payroll back. | adp-universe | often utilizing public transportation to pick up time sheets and return the finished payroll | adp-universe | From a small office in Paterson, Taub solicited accounts in the surrounding area
+x| The customers still signed the checks or filled the pay envelopes themselves. | adp-universe | signing the checks or placing cash in the pay envelopes was left for the employer to do on site
 d| adp-universe | By the June 1957 fiscal year, operating revenues had grown to $150,000
 d| adp-universe | From a small office in Paterson, Taub solicited accounts in the surrounding area
 d| adp-inquirer | Taub was a 21-year-old accountant when he started Automatic Data Processing in 1949
@@ -46,7 +55,7 @@ a| A factory's wages by computer
 =| ge-cw | this one was going to run payroll and manufacturing applications at General Electric Co.’s major appliance division in Louisville
 x| The UNIVAC at General Electric was the first computer installed at an American business, and one of its jobs was the payroll. | ge-cw | the very first installation of an electronic computer at a U.S. business | ge-cw | this one was going to run payroll and manufacturing applications
 x| A payroll is the list of all the people a company pays, and how much each one gets. | w:Payroll | is a list of employees of a company who are entitled to compensation and other work benefits, along with the amounts each should receive
-x| The machine was so big that technicians walked inside it to work on its more than 5,000 vacuum tubes. | ge-cw | technicians actually walked inside to work on it | ge-cw | more than 5,000 vacuum tubes
+x| The people who set it up thought it could work out the pay of 10,000 workers in two hours. | ge-cw | we thought this was a machine that could run a payroll the size of GE’s at that time—10,000 employees—in two hours
 x| In time it did much of the work that payroll clerks had done. | ge-cw | sharply reducing the need for payroll clerks
 d| ge-cw | succeeded in writing a payroll application that worked in October 1954, but performance was far from satisfactory
 d| ge-cw | it was the very first installation of an electronic computer at a U.S. business
@@ -60,8 +69,12 @@ s| By one account, the wages did not run properly until late 1956. | ge-cw | it 
 <| computer | It was one of the first electronic computers that anybody could buy. | ge-cw | GE got the eighth one off the assembly line of Remington Rand Inc.
 <| in-out-computer-tape | The records lay on magnetic tape, and the machine ran through a reel to find the right one. | ge-cw | ability to scan through a reel of tape, find the correct record or set of records, perform some process in it
 
-@soft-company-critical-path | Which job holds up all the others | 1957 | 1956 to 1957 | Newark, Delaware | soft | A computer reads the list of jobs in a building project and finds the longest chain, the one where a late day makes the whole project late.
+@soft-company-critical-path | Critical path method (project planning) | 1957 | 1956 to 1957 | Newark, Delaware | soft | A computer reads the list of jobs in a building project and finds the longest chain, the one where a late day makes the whole project late.
+a| Which job holds up all the others
 =| cpm-pmi | the duration of the most time consuming, connected chain of activities in the network
+x| The critical path method is a way to plan a big project: you list its jobs, note which must wait for which, and look for the longest chain. | cpm-pmi | the duration of the most time consuming, connected chain of activities in the network | cpm-pmi | developed to resolve the concerns and problems of scheduling and implementing engineering and construction projects
+x| That chain sets the shortest time in which the whole project can be done. | cpm-pmi | there is a shortest project duration which equals the duration of the most time consuming, connected chain
+x| Until then, a project that ran late got more workers for every job; now a boss could speed up only the jobs in the chain. | cpm-pmi | a suspected slippage was dealt with by | cpm-pmi | This across-the-board expenditure was commonplace and stupid | cpm-pmi | Begin by expediting the particular critical job
 d| cpm-pmi | These first efforts were completed July 24,1957
 d| cpm-pmi | they proposed that the UNIVAC I computer -- we had one at Newark -- be tied into Du Pont's scheduling process
 t| thought
@@ -71,8 +84,12 @@ s| They called it the main chain, and the better name, critical path, came from 
 <| soft-simplex | It grew out of linear programming, a way to find the best plan under limits. | cpm-pmi | The algebra of the parametric linear program lead to the CPM-type network
 <| computer | A computer, a UNIVAC I, did the sums for the plan. | cpm-pmi | we were able to schedule the Fisher Works on a UNIVAC I
 
-@soft-company-bank-counter | Bank counters joined to one computer | 1965 | 1965 | Tokyo | soft | The teller types in your deposit, and a computer in another place changes your account at once.
+@soft-company-bank-counter | Online banking system for bank tellers | 1965 | 1965 | Tokyo | soft | The teller types in your deposit, and a computer in another place changes your account at once.
+a| Bank counters joined to one computer
 =| mitsui-ipsj | processed the transaction and updated the account’s ledger, which was stored on a disk drive, in real time
+x| This is a computer system that joins the counters of a bank's branches to one computer in the middle, which keeps all the accounts. | mitsui-ipsj | input at a branch teller terminal, which sent the transaction to a central computer unit | mitsui-ipsj | updated the account's ledger, which was stored on a disk drive, in real time
+x| At many banks it took a day or more until money that was paid in stood in the account, because each branch kept its own records. | w:Core banking | Before the 1970s it used to take at least a day for a transaction to reflect in the real account | w:Core banking | because each branch had their local servers
+x| Here the clerk typed in the deposit slip, and the account was changed at that moment. | mitsui-ipsj | The transaction was taken from a deposit slip and input at a branch teller terminal | mitsui-ipsj | in real time
 d| mitsui-ipsj | Mitsui Bank started using Japan’s first online banking system in May 1965 for teller operations for ordinary deposits
 d| mitsui-ipsj | Operations at 10 Mitsui Bank branches in Tokyo went online during 1965
 t| thought
@@ -99,6 +116,9 @@ s| A step on the way: a shipping line sent its freight lists by teleprinter, and
 
 @soft-company-rail-cards | A railway's goods on punched cards | 1895 | 1895 | US | soft | A railway puts the facts about each load it carries on a card with holes, and machines add up the cards.
 =| rail-si | As early as 1895, the New York Central began using tabulating equipment to track goods moved by the railroad
+x| This is a way of keeping a railroad's records: facts about its goods are punched as holes in cards, and machines read them. | rail-si | the New York Central began using tabulating equipment to track goods moved by the railroad | w:Punched card | recording data on a medium that could then be read by a machine | w:Punched card | store digital information via the presence or absence of holes in predefined positions
+x| Herman Hollerith had built the machines to count the people of the United States, but a country does that only once in ten years. | rail-si | began manufacturing tabulating machines to compile statistics to the U.S. Bureau of the Census | rail-si | The nation only compiles a census every ten years
+x| So he looked for other customers, and a railroad was one of them. | rail-si | so Hollerith sought business from foreign governments and from commercial customers
 d| rail-si | As early as 1895, the New York Central began using tabulating equipment to track goods moved by the railroad
 t| made
 s| The inventor had made his cards for counting people, so he drew a new card, with columns of numbers from 0 to 9. | rail-si | Hollerith radically redesigned the punch card, putting information in columns with the numbers from 0 to 9
@@ -106,8 +126,12 @@ s| Columns side by side made one field, such as the number of the freight paper.
 s| Twelve years later other railways did their accounts the same way. | rail-si | By 1907, the Central was an established customer and other railroads adopted machine accounting
 <| tabulator | The railway used the counting machine of the census, with its cards of holes, to add up its loads. | rail-si | the New York Central began using tabulating equipment | rail-si | Hollerith radically redesigned the punch card
 
-@soft-company-share-price-desk | Share prices at the push of a key | 1961 | 1960 to 1961 | New York | soft | A broker types the short name of a share on a small desk machine, and a computer far away answers with the last price.
+@soft-company-share-price-desk | Quotron, a share price machine | 1961 | 1960 to 1961 | New York | soft | A broker types the short name of a share on a small desk machine, and a computer far away answers with the last price.
+a| Share prices at the push of a key
 =| quotron-chm | had on their desk a custom terminal with special function keys for rapidly requesting price and market information
+x| The Quotron was a small machine on a stockbroker's desk that gave the latest price of any share on the New York Stock Exchange. | quotron-rival | the last sale transaction of any stock on the NYSE that was keyed into the desk unit | quotron-norman | Quotron became popular with stockbrokers
+x| Until then a long paper tape printed every sale, one after another, and on a busy day it ran late. | quotron-rival | printed on a paper tape all of the sale transactions on the NYSE | quotron-rival | On a five million share day the last sale ticker would be about fifteen minutes late
+x| The desk machine was joined by telephone line to computers that held the prices. | quotron-chm | The Quotron terminals were connected to these central computers over the AT&T telephone network
 d| quotron-norman | In 1961 QUOTRON, a computerized stock-quotation system using a Control Data Corporation computer, was introduced
 d| quotron-chm | The system was based in New York City and built around four Control Data CDC-160A computers
 t| made
@@ -118,8 +142,12 @@ s| On a busy day the strip was a quarter of an hour late. | quotron-rival | On a
 <| core-memory | The prices lay in a memory of small magnetic rings, so the answer came fast. | quotron-chm | using magnetic core memory for fast performance
 <| telephone | The desks asked the central computers over the telephone network. | quotron-chm | were connected to these central computers over the AT&T telephone network
 
-@soft-company-stock-reorder | The computer says when to buy more | 1962 | 1962 | US | soft | A program watches how fast each thing in the store sells, and works out when to order more and how much.
+@soft-company-stock-reorder | Automatic reordering | 1962 | 1962 | US | soft | A program watches how fast each thing in the store sells, and works out when to order more and how much.
+a| The computer says when to buy more
 =| impact-ibm | To assist distribution industries in implementing positive control over when and how much to buy, an IMPACT Computer Program Library has been developed
+x| Automatic reordering is a set of computer programs that tells a store or warehouse when to buy more goods, and how many. | impact-ibm | To assist distribution industries in implementing positive control over when and how much to buy, an IMPACT Computer Program Library has been developed
+x| If a store runs out, it loses sales; if it keeps too much, that costs money too. | impact-ibm | the cost of lost sales or extra work caused by stockouts and the cost of carrying more inventory than is needed
+x| Before, a clerk was told to keep the stock low but the customers happy, and found the right amount by trying, which was often wrong. | impact-ibm | the stock clerk is not clear on how low "low" is | impact-ibm | his technique for trying to be right is trial-and-error, an expensive and often incorrect way
 d| impact-ibm | 1962 by International Business Machines Corporation
 t| made
 s| Until then a buyer followed a simple rule, such as ordering when three weeks of stock were left, and nobody checked whether two or five weeks would be better. | impact-ibm | When available stock gets down to three weeks' average usage, order enough to bring it up to six weeks | impact-ibm | no analysis is made to ascertain whether two weeks and five weeks might be better
@@ -127,8 +155,12 @@ s| The program guesses next month from the past, and lets old months count less 
 s| By 1966 it ran one warehouse of a firm that gave presents for saved-up shopping stamps, and the others were to follow. | stamps-1966 | some 70,000 retail establishments that use the green trading stamps | stamps-1966 | Metuchen warehouse is on IMPACT; by the end of 1967, all of the warehouses should be on it
 <| computer | It is a set of computer programs that works out when to order. | impact-ibm | an IMPACT Computer Program Library has been developed
 
-@soft-company-hotel-rooms | A hotel room booked from another town | 1965 | 1963 to 1965 | Memphis, Tennessee | soft | A clerk in any inn of a chain asks one computer for a room in any other inn.
+@soft-company-hotel-rooms | Holidex, a hotel booking system | 1965 | 1963 to 1965 | Memphis, Tennessee | soft | A clerk in any inn of a chain asks one computer for a room in any other inn.
+a| A hotel room booked from another town
 =| holidex-1966 | the equipment necessary for making an advance reservation for a guest at any other inn in the chain
+x| Holidex was a hotel booking system: one computer that kept the list of free rooms for every inn of the Holiday Inn chain. | holidex-1966 | The Holidex Reservation System controls reservations for 87,200 rooms in some 740 Holiday Inns | holidex-1966 | keeps the availability status of each inn
+x| Before it, a clerk had to call the other inn, type a message, and wait for somebody there to answer. | holidex-1966 | the clerk had to make a dial-up connection, teletype the message, and wait on line for the second inn's reply
+x| That was too slow for the guests, and it cost more and more as the chain grew. | holidex-1966 | replies were too slow to serve guests properly | holidex-1966 | the rapid expansion of inns projected prohibitive costs
 d| holidex-1966 | Until total conversion in July, 1965, the Holiday Inn chain used a TWX system for reservation inquiries
 d| holidex-1966 | are connected to the communications center in Memphis, Tennessee
 t| made
@@ -141,6 +173,9 @@ s| A year later it looked after 87,200 rooms. | holidex-1966 | controls reservat
 
 @soft-company-lviv-factory | A television factory run with a computer | 1969 | 1964 to 1969 | Lviv, Ukraine | soft | A computer keeps the figures of a big television factory and does the sums for running it.
 =| lviv-center | the system employed an electronic computer to perform calculations and record production data
+x| This is one factory's computer system: at a television plant in Lviv, a computer did sums and kept the record of what was made. | lviv-center | the system employed an electronic computer to perform calculations and record production data | lviv-center | at the Lviv Electron plant, one of the largest TV manufacturers in the Soviet Union
+x| Its name, ASUP, means Automated Enterprise Management System: a way to run a business with the help of a machine. | lviv-center | Automated Enterprise Management System
+x| The Soviet state had high hopes of computers then, but they were still too weak, and there was too little data to feed them. | lviv-center | a period of technological optimism in Soviet state policy | lviv-center | These included insufficient computing power, a lack of data for computing
 d| lviv-center | Developed in cooperation with the Kyiv Institute of Cybernetics between 1964 and 1969
 t| made
 s| It was the first of its kind in the Soviet Union. | lviv-center | marking the first implementation of its kind in the Soviet Union
@@ -185,8 +220,13 @@ s| At first the library still used it to make paper cards for its drawers. | ocl
 <| telephone | Each library reached the shared computer and its list of books over a telephone line. | oclc-ohio | using a dedicated phone line, was the first in the world to generate an electronic library record
 ?| The university says that it was the first library in the world to do this. The makers themselves named an earlier report of such a system, for the schools of Shawnee Mission in Kansas. | oclc-ohio | the first in the world to generate an electronic library record | oclc-1972 | The only description of an on-line cataloging system that had appeared in the literature | oclc-1972 | is that of the Shawnee Mission (Kansas) Public Schools
 
-@soft-company-screen-market | A stock market with no building | 1971 | 1968 to 1971 | US | soft | Dealers all over the country put their prices into one computer, and everybody sees them on a screen.
+@soft-company-screen-market | NASDAQ, an electronic stock market | 1971 | 1968 to 1971 | US | soft | Dealers all over the country put their prices into one computer, and everybody sees them on a screen.
+a| A stock market with no building
 =| nasdaq-traders | push a button and pull up on the screen everyone from all over the country, and all of their current bids and offers
+x| NASDAQ is an electronic stock market, a place to buy and sell shares, which are small parts of companies. | w:Nasdaq | commenced operations as the world's first fully electronic stock market
+x| Before it, the shares it deals in stood on lists called pink sheets and were traded by hand. | nasdaq-traders | the market for stocks listed on pink sheets and traded manually
+x| A government study asked for a computer network that would show the prices at once. | nasdaq-sec | It called for the creation of a computerized network that would provide prices in real time | nasdaq-sec | 1963 SEC Special Study
+x| Then a dealer could push a button and see what all the others offered, all over the country. | nasdaq-traders | push a button and pull up on the screen everyone from all over the country, and all of their current bids and offers
 d| nasdaq-sec | Nasdaq went operational on February 8, 1971, offering 1,000 brokerages quotes on 3,000 securities
 d| nasdaq-sec | In 1968, defense contractor Bunker Ramo began building it
 t| thought
@@ -195,8 +235,12 @@ s| Small dealers were afraid of it, because when all can see the prices, less pr
 <| computer | A computer network collected the prices from the dealers and passed them on at once. | nasdaq-sec | It called for the creation of a computerized network that would provide prices in real time
 <| picture-tube | The dealers read the prices on a tube like that of a television. | nasdaq-traders | Nasdaq desktop devices were cathode-ray terminals that provided quotes
 
-@soft-company-fare-seats | Cheap seats early, dear seats late | 1972 | 1972 | UK | soft | An airline sells some seats cheaply to people who book early, and a sum tells it how many to hold back for those who pay more.
+@soft-company-fare-seats | Yield management | 1972 | 1972 | UK | soft | An airline sells some seats cheaply to people who book early, and a sum tells it how many to hold back for those who pay more.
+a| Cheap seats early, dear seats late
 =| fares-review | discount fare bookings should be accepted as long as their revenue value exceeded the expected revenue of future full fare bookings
+x| Yield management is a set of rules for selling the same kind of seat at different prices, so that a flight earns as much as it can. | fares-review | revenue management (also known as yield management) | fares-review | discount fare bookings should be accepted as long as their revenue value exceeded the expected revenue of future full fare bookings
+x| An airline began to sell cheap early tickets, to earn money from seats that would have stayed empty. | fares-review | offered earlybird bookings that charged lower fares | fares-review | offered the airline the potential of gaining revenue from seats that would otherwise fly empty
+x| Then it had to know how many seats to keep for people who book late and pay more, and no simple rule worked for every flight. | fares-review | determining the number of seats that should be protected for late booking, full fare passengers | fares-review | could be applied across all flights because passenger booking behavior varied widely
 d| fares-review | LITTLEWOOD (1972) of BOAC proposed that discount fare bookings should be accepted
 t| thought
 s| The early price was for people who booked at least 21 days ahead. | fares-review | offered earlybird bookings that charged lower fares to passengers who booked at least twenty-one days in advance
@@ -207,6 +251,7 @@ s| Hold back too many seats and the plane flies half empty; hold back too few an
 a| Where is my parcel now?
 =| parcel-pmi | It was the first time FedEx's computers were able to register and timestamp the location of a package itself, rather than just its accompanying paperwork
 x| Package tracking is a way to know where a package is while it travels. | w:Tracking number | are useful for knowing the location of time sensitive deliveries
+x| Without it, when a customer called to ask about a package, workers had to go and hunt for it. | parcel-pmi | allowed customers to call FedEx and request status updates on their packages | parcel-pmi | distribution center workers still had to physically ferret out the package's location
 x| Each package gets its own number, printed on the label as a barcode, a row of stripes that a machine can read. | w:Tracking number | It is a unique ID number or code assigned to a package or parcel | w:Tracking number | is typically printed on the shipping label as a bar code | w:Barcode | varying the width, spacing and size of parallel lines
 x| Workers scan the stripes as the package moves along, and a computer notes the place and the time. | parcel-si | use the SuperTracker to scan barcodes on packages as they move through the Federal Express system | parcel-pmi | computers were able to register and timestamp the location of a package itself
 d| parcel-pmi | During the second phase, completed in 1981, the company incorporated barcode scanning at FedEx facilities
@@ -219,9 +264,14 @@ s| By 1994 people could follow a parcel on a website. | parcel-pmi | By 1994, Fe
 <| barcode | The computer knows the parcel by the stripes printed on it. | parcel-si | to scan barcodes on packages as they move through the Federal Express system
 <| computer | A computer keeps the place and time of each reading. | parcel-pmi | FedEx's computers were able to register and timestamp the location of a package
 
-@soft-company-trade-screen | A screen that does the trader's sums | 1982 | 1982 | US | soft | A screen on the desk shows the prices of government loans and does sums with them at once.
+@soft-company-trade-screen | Bloomberg Terminal | 1982 | 1982 | US | soft | A screen on the desk shows the prices of government loans and does sums with them at once.
+a| A screen that does the trader's sums
 =| terminal-ieee | it provided only U.S. government bond prices
 =| terminal-ieee | could also do instant quantitative analysis based on historical data
+x| The Bloomberg Terminal is a computer screen and keyboard for people who buy and sell government bonds, which are loans to the state. | terminal-ieee | a monochrome CRT monitor, a custom keyboard | terminal-ieee | it provided only U.S. government bond prices and bond-calculation tools
+x| It shows the latest prices and works out sums with them at once. | terminal-ieee | not only provided up-to-date information but could also do instant quantitative analysis
+x| Until then most of the figures came by telephone, on printed price sheets and in special magazines. | terminal-ieee | most financial data still circulated through telephone calls, printed price sheets, and specialist publications
+x| Traders had to put them together from many places and do the sums themselves. | terminal-ieee | traders still had to assemble information from multiple sources and perform their own calculations and analysis
 d| terminal-ieee | The first 22 Market Master terminals were delivered to Merrill in 1982, in the middle of a global recession
 t| made
 s| Before this, traders gathered figures from many places and did the sums themselves. | terminal-ieee | traders still had to assemble information from multiple sources and perform their own calculations
@@ -230,8 +280,13 @@ s| Its keyboard was put together by hand, and people called it the Chiclet. | te
 <| computer | Big computers in the middle held large stores of figures, which the screens showed. | terminal-ieee | with centralized computers that maintained large databases
 <| telephone | The prices came to the screen over a telephone line of its own. | terminal-ieee | had a dedicated phone line to connect to a local hub
 
-@soft-company-tax-by-wire | Tax form sent by computer | 1986 | 1986 to 1997 | US | soft | The yearly tax form goes to the state from one computer to another.
+@soft-company-tax-by-wire | Electronic tax filing | 1986 | 1986 to 1997 | US | soft | The yearly tax form goes to the state from one computer to another.
+a| Tax form sent by computer
 =| irs-albany | Electronic filing, a method for sending tax returns instantly via computer
+x| Electronic tax filing is a way to send in the yearly tax form by computer. | irs-albany | Electronic filing, a method for sending tax returns instantly via computer
+x| People in Brazil found that paper forms took longer to fill in and led to more mistakes. | tax-brazil | Taxpayers quickly embraced this option, which they found to be less time-consuming and error-prone than paper forms
+x| For the American tax office, a form sent by computer costs 20 times less to handle than a paper one. | irs-news | an e-file return costs us 20 times less to process than a paper return
+x| People who are owed money get it back faster. | irs-news | delivered real services to taxpayers, including faster refunds
 d| irs-albany | began as a pilot project in 1986, processing about 25,000 returns
 d| irs-news | started as a pilot project in 1986 and became available nationally in 1990
 t| thought
@@ -240,8 +295,12 @@ s| From 1997 Brazilians could send the form over the internet. | tax-brazil | ev
 <| computer | One computer sends the form and another takes it in. | irs-albany | a method for sending tax returns instantly via computer
 <| income-tax | The form that is sent is the yearly income tax return. | irs-albany | The electronic filing of income tax returns, or the e-file program
 
-@soft-company-paperless-bonds | A bond that is only a number | 1983 | 1980 to 1983 | Denmark | soft | A loan that people can buy and sell is no longer a printed sheet, but a line in one computer for the whole country.
+@soft-company-paperless-bonds | Book-entry securities (paperless bonds) | 1983 | 1980 to 1983 | Denmark | soft | A loan that people can buy and sell is no longer a printed sheet, but a line in one computer for the whole country.
+a| A bond that is only a number
 =| bonds-cw | sondern lediglich eine Codenummer im Wertpapierzentrum geben
+x| A paperless bond is a loan to a state or a firm that is written down only in a computer, not on a printed sheet. | w:Bond (finance) | a bond is a form of loan or IOU | w:Security (finance) | in electronic (dematerialized) or "book entry only" form
+x| Before, each bond was a sheet of paper, and people cut a slip off it for each payment of interest, the fee for the loan. | bonds-cw | nicht mehr die Registrierung eines Papieres oder den abzutrennenden Kupon, sondern lediglich eine Codenummer | w:Bond (finance) | coupons were physical attachments to the paper bond certificates, with each coupon representing an interest payment
+x| Denmark wanted to be rid of the job of keeping 40 million such sheets, so each bond became a number in one central office. | bonds-cw | will man das Problem der Bewahrung von 40 Millionen Blättern Papier | bonds-cw | sondern lediglich eine Codenummer im Wertpapierzentrum geben
 d| bonds-cw | Ende 1983 soll es also nicht mehr die Registrierung eines Papieres
 d| w:Euronext Securities | Denmark introduced paperless registration of listed bonds in 1983, the first country to do so
 t| thought
@@ -250,9 +309,13 @@ s| Owners could now show what was theirs only with a sheet printed by the comput
 s| India began to do the same with shares in 1996, because so many paper ones were lost, stolen or faked. | bonds-india | delay in transfer, bad delivery, theft, fake and forged shares | bonds-india | the first depository in India, which commenced operations in November 1996
 <| computer | The bond exists only as an entry in a computer. | bonds-cw | steht Dänemark jetzt vor der Computerisierung der Anleihezertifikate
 
-@soft-company-computer-market | A computer that matches buyer and seller | 1977 | 1977 | Toronto | soft | People type in what they want to buy or sell, and a computer brings the two together and sets the price.
+@soft-company-computer-market | CATS, a computerized stock exchange | 1977 | 1977 | Toronto | soft | People type in what they want to buy or sell, and a computer brings the two together and sets the price.
+a| A computer that matches buyer and seller
 =| cats-tmx | launched the world's first Computer Assisted Trading System
 =| w:CATS (trading system) | CATS handled the process of order matching and price setting
+x| CATS was a computer system of the Toronto Stock Exchange, the place where people buy and sell shares, which are small parts of companies. | w:CATS (trading system) | was an automated exchange system developed by the Toronto Stock Exchange | w:Stock market | which represent ownership claims on businesses
+x| On a trading floor, traders shout the prices at which they want to buy or sell. | w:Stock market | involves traders shouting bid and offer prices
+x| In this system a computer matched the buyers with the sellers and set the price, and some exchanges that took it over could do away with the shouting. | w:CATS (trading system) | CATS handled the process of order matching and price setting | w:CATS (trading system) | allowed for a full dismantlement of the open-outcry institution
 d| cats-tmx | Toronto Stock Exchange launched the world's first Computer Assisted Trading System
 d| w:CATS (trading system) | It went live on November 18, 1977, with 90 stocks
 t| made
@@ -261,8 +324,12 @@ s| Paris bought it and gave it a French name. | w:CATS (trading system) | The Pa
 <| computer | The work of matching orders and setting prices is done by a computer. | w:CATS (trading system) | was an automated exchange system developed by the Toronto Stock Exchange
 <| share-market | It is the older stock exchange, where shares are bought and sold, with the setting of prices made automatic. | w:CATS (trading system) | full automation of the price-setting process in a stock exchange
 
-@soft-company-one-form-port | One form instead of twenty | 1989 | 1989 | Singapore | soft | A trader who sends goods through the port types one form, and the computers of all the offices that must say yes read it.
+@soft-company-one-form-port | Single-window system | 1989 | 1989 | Singapore | soft | A trader who sends goods through the port types one form, and the computers of all the offices that must say yes read it.
+a| One form instead of twenty
 =| tradenet-un | significant savings accruing from filling out single online form versus over 20 paper forms in the past
+x| A single-window system is a computer service where a trader hands in all the papers for goods that enter or leave a country at one place. | w:Single-window system | through a single entry point to fulfil all regulatory requirements related to import, export, and transit
+x| Before it, traders in Singapore filled in more than 20 paper forms, and messengers carried them from office to office. | tradenet-un | filling out single online form versus over 20 paper forms in the past | tradenet-un | The use of clerks or couriers to transport trade documents to various agencies was eliminated
+x| A permit took two to four days, too slow for firms that wanted their goods just when they needed them. | tradenet-un | the need for quicker turnaround of goods for just-in-time | tradenet-un | (2 – 4 days) were not satisfactory
 d| tradenet-un | The first transaction on TradeNet was a shipping application submitted on 1 Jan 1989
 t| thought
 s| The first answer came back after ten minutes. | tradenet-un | Approval of the shipment was returned 10 minutes later
@@ -278,9 +345,13 @@ s| Before that, government meetings used up 17,000 photocopies a week. | cabinet
 s| Some said that it would be too hard for the ministers, but they soon got used to it. | cabinet-year | the Cabinet members have quickly got used to VIIS despite rumors that the system might prove to be too complicated for the ministers
 <| web | The ministers read their papers through web pages on screens at the table. | cabinet-plan | It will include Web-based software and 20 workstation modules
 
-@soft-company-customs-small | Customs on a small computer | 1984 | 1981 to 1984 | West Africa | soft | A program on small computers counts the goods that cross the border; its next form also worked out the papers and the money.
+@soft-company-customs-small | ASYCUDA, a customs computer program | 1984 | 1981 to 1984 | West Africa | soft | A program on small computers counts the goods that cross the border; its next form also worked out the papers and the money.
+a| Customs on a small computer
 =| asycuda-soft | Implemented in three West African countries to compile foreign trade statistics
 =| asycuda-soft | fully automated processing of customs clearance including declaration, manifest, cash and accounting
+x| ASYCUDA is a computer program for customs, the office that checks the goods that enter and leave a country. | asycuda-un | is a computerized customs management system that covers most foreign trade procedures
+x| Countries in West Africa had asked the United Nations for help in counting their foreign trade. | w:ASYCUDA | designed by the United Nations Conference on Trade and Development (UNCTAD) | asycuda-un | UNCTAD received a request from the Secretariat of the Economic Community of Western African States | asycuda-un | to help compile foreign trade statistics in their Member States
+x| Good figures could only come from the customs offices themselves, so the work there had to be made modern first. | asycuda-un | this would require the involvement of customs clearance offices, and the modernization of customs clearance processes, to achieve quality results
 d| asycuda-soft | The first version (1981–1984)
 d| asycuda-un | In 1981, UNCTAD received a request from the Secretariat of the Economic Community of Western African States
 t| made
@@ -289,8 +360,12 @@ s| Many had doubts, for other countries did this on huge machines with their own
 s| It was meant to work in hard places, with only a few trained people. | asycuda-un | could be used in difficult environments requiring only a small number of trained maintenance staff
 <| home-computer | It was developed on small computers, which had grown good enough to be used for business. | asycuda-un | ASYCUDA was originally developed on microcomputers | asycuda-un | the personal computer had at that time sufficiently matured to be seriously considered as a business tool
 
-@soft-company-voice-mailbox | A letterbox for the voice | 1980 | 1979 to 1980 | US | soft | You speak a message to somebody at work, a computer keeps it, and that person can listen from any telephone.
+@soft-company-voice-mailbox | Voicemail | 1980 | 1979 to 1980 | US | soft | You speak a message to somebody at work, a computer keeps it, and that person can listen from any telephone.
+a| A letterbox for the voice
 =| voicemail-ie | voicemail messages are stored in a distant location, and can be accessed from anywhere
+x| Voicemail is a service that records a spoken message for somebody and keeps it on a distant machine until that person listens. | voicemail-ie | a recording device that stores messages after a missed call | voicemail-ie | voicemail messages are stored in a distant location, and can be accessed from anywhere
+x| In offices, secretaries wrote such messages on slips of paper when the boss could not take a call. | w:Gordon Matthews (inventor) | message slips used by receptionists and secretaries to inform their bosses that someone tried to call him while he was in a meeting
+x| The American inventor Gordon Matthews saw trash bins overflowing with those slips, and planned an electronic system in their place. | w:Gordon Matthews (inventor) | a number of trash bins overflowing with message slips | w:Gordon Matthews (inventor) | he developed a concept for an electronic system to store and receive messages | w:Gordon Matthews (inventor) | was an American inventor and businessman
 d| w:Gordon Matthews (inventor) | By 1980, Jensen had persuaded his superiors to install the first system
 d| voicemail-ie | He applied for his first patent in 1979 and sold his first VMX voicemail system to the 3M company the following year
 t| made
@@ -301,8 +376,12 @@ s| At first they did not answer the telephone; people used them to leave word fo
 <| hard-disk | The spoken messages were kept on hard disks. | w:Gordon Matthews (inventor) | 114 Intel 8086 microprocessors and four refrigerator-sized 200-megabyte hard drives
 ?| Gordon Matthews is often called the father of it, but others built such systems before him. | voicemail-ie | sometimes dubbed the Father of Voice Mail | w:Gordon Matthews (inventor) | The first inventor of record was Stephen Boies of IBM in 1973, six years before Matthews filed his first patent
 
-@soft-company-home-chequebook | The family's money on the home computer | 1984 | 1982 to 1984 | US | soft | A program writes the family's checks, and does the sums that show what is left in the bank.
+@soft-company-home-chequebook | Personal finance software | 1984 | 1982 to 1984 | US | soft | A program writes the family's checks, and does the sums that show what is left in the bank.
+a| The family's money on the home computer
 =| wharton-intuit | writing checks and reconciling balances – was a chore a computer could do with ease
+x| Personal finance software is a computer program that helps a family pay its bills and keep track of its money. | wharton-intuit | leader in the personal finance software market | wharton-intuit | bill payment – writing checks and reconciling balances – was a chore a computer could do with ease
+x| People used to do this on paper: they wrote each check and then worked out what was left, again and again. | w:Quicken | activities that, historically, people may have done on paper | wharton-intuit | one of the most tedious, repetitious jobs around
+x| In this program you fill in a check on the screen, and the computer does most of the dull sums. | intuit-ency | allowed people to enter data on screens that looked much like a check and a checkbook | intuit-ency | The data was automatically processed, thus eliminating much of the tedium of balancing a checkbook
 d| intuit-proulx | So in October of 1984, we launched Quicken through Wells Fargo Bank
 d| wharton-intuit | It was 1982. Scott Cook was keeping his wife company as she sat at their kitchen table
 t| made
@@ -314,8 +393,12 @@ s| Few people knew yet what a computer at home was good for. | wharton-intuit | 
 <| cheque | The screens of the program looked much like a check and a checkbook. | intuit-ency | enter data on screens that looked much like a check and a checkbook
 <| home-computer | The program runs on a computer that a family can have at home. | intuit-origins | Harnessing the emerging power of personal computers
 
-@soft-company-books-no-codes | Bookkeeping in plain words | 1986 | 1986 | Bangalore | soft | A shopkeeper writes down in ordinary names what came in and went out, and the program keeps the books without secret numbers.
+@soft-company-books-no-codes | Tally, a bookkeeping program | 1986 | 1986 | Bangalore | soft | A shopkeeper writes down in ordinary names what came in and went out, and the program keeps the books without secret numbers.
+a| Bookkeeping in plain words
 =| tally-itvoice | came out with what was the first code-less accounting software
+x| Tally is a computer program that keeps the books of a business: the record of money that comes in and goes out. | tally-itvoice | develops the country’s most popular accounting software
+x| A father with a cloth business had looked at the programs on sale, and then told his son to write one. | tally-itvoice | managing accounts of our textile business | tally-itvoice | after evaluating a couple of accounting software available at that time, he told me to create one
+x| The first try gave a payment a code, and the father did not see what codes were for, so the next one had none. | tally-itvoice | a payment for traveling expenses with the entry code ‘T 001’ | tally-itvoice | My father could not understand the need for codes | tally-itvoice | came out with what was the first code-less accounting software
 d| tally-itvoice | The company was born in 1986 as Peutronics
 d| tally-itvoice | moved out of Calcutta and set up their textile business in Bangalore
 t| made
@@ -324,8 +407,12 @@ s| His first try called a travel payment T 001, and his father could not see why
 s| His father asked for whom he was making life easier: the programmer or the user? | tally-itvoice | “Are you writing programs to make the life of the programmer easier or the life of the user easier?”
 <| home-computer | The program was made for a personal computer, one small enough for a single person to own. | tally-itvoice | develop products for the Indian market using just a Personal Computer
 
-@soft-company-changing-rules | Bookkeeping when the law keeps changing | 1992 | 1992 | Russia | soft | A bookkeeping program for new firms is changed again and again, as fast as the tax laws of a new country.
+@soft-company-changing-rules | 1C:Accounting, a bookkeeping program | 1992 | 1992 | Russia | soft | A bookkeeping program for new firms is changed again and again, as fast as the tax laws of a new country.
+a| Bookkeeping when the law keeps changing
 =| rus-timeweb | Такое взаимодействие помогало вовремя вносить необходимые обновления в программу с учетом изменений в законодательстве
+x| 1C:Accounting is a Russian computer program that keeps the books of a firm. | w:1C Company | the company published ''1C:Accounting'' (ru), a bookkeeping software
+x| Russian law changed very often in those years, and the program had to be changed along with it. | rus-timeweb | вносить необходимые обновления в программу с учетом изменений в законодательстве, а в то время оно менялось особенно часто
+x| Its makers worked closely with the tax office, and that helped them to make the changes in time. | rus-timeweb | удалось заинтересовать налоговую службу, и с тех пор они крепко сотрудничают | rus-timeweb | Такое взаимодействие помогало вовремя вносить необходимые обновления в программу
 d| rus-gazeta | В 1992 году Нуралиев пригласил своего брата Сергея для помощи в учете
 d| rus-timeweb | В 1992 году, продемонстрировав свой продукт «1С: Бухгалтерия», ребятам удалось заинтересовать налоговую службу
 t| made
@@ -335,9 +422,13 @@ s| The firm grew out of an institute for statistics. | rus-timeweb | Созда�
 s| Small firms sold it and kept half the price. | rus-timeweb | За распространение дилеры получали половину от стоимости
 <| soft-pc-dos | The program was written for DOS, the system of the small office computer. | rus-gazeta | создал бухгалтерскую программу для DOS
 
-@soft-company-contact-diary | A computer that remembers your customers | 1987 | 1986 to 1987 | Dallas | soft | A program takes over the paper diary in which salespeople kept names and wrote down the next call.
+@soft-company-contact-diary | Contact management software | 1987 | 1986 to 1987 | Dallas | soft | A program takes over the paper diary in which salespeople kept names and wrote down the next call.
+a| A computer that remembers your customers
 =| act-mixergy | When I scheduled that next call or meeting
 =| act-mixergy | if we can take what’s in this Day-Timer and create a software product that did this and this and this
+x| Contact management software, such as ACT!, is a computer program that keeps track of the people a business deals with. | w:Act! LLC | it was renamed to Automated Contact Tracking, later abbreviated to ACT | w:Act! LLC | is a customer relationship management and marketing automation software platform
+x| Before it, one of its makers wrote what he learned about people on their business cards, and kept the cards in a binder. | act-mixergy | write that information on the card and keep the business cards in my three-ring binder so that I could remember it
+x| He also used a paper planner, and he and his partner, both salesmen, asked what they needed themselves: the planner, turned into a program. | act-mixergy | I was a power Day-Timer user | act-mixergy | What do we need for ourselves as career sales guys | act-mixergy | take what’s in this Day-Timer and create a software product | act-mixergy | my partner and I were both career sales guys
 d| act-keystroke | founded 1986 in Dallas, Texas ... Its product, ACT!, was released in 1987
 t| made
 s| Two salesmen had a product that failed, and two weeks before their investor came. | act-mixergy | We’re going to have to shut down the business. Our investor is coming down in two weeks
@@ -345,8 +436,13 @@ s| They sat down to breakfast at eight and said they would stay till noon. | act
 s| By the end they had the idea on a napkin. | act-mixergy | I still have the original napkin–we had conceived what became ACT!
 <| soft-pc-dos | Its first form ran on DOS, the system of the small office computer. | act-keystroke | the Act! program evolved from a DOS application to Windows
 
-@soft-company-turning-table | A table you can turn round | 1991 | 1991 | US | soft | You drag a word with the mouse, and a long list becomes a small table: sales by month, or by country.
+@soft-company-turning-table | Pivot table | 1991 | 1991 | US | soft | You drag a word with the mouse, and a long list becomes a small table: sales by month, or by country.
+a| A table you can turn round
 =| w:Pivot table | users could define and store sets of categories, then change views by dragging category names with the mouse
+x| A pivot table is a small table that a computer makes out of a long one, by adding up the numbers that belong together. | w:Pivot table | aggregations of groups of individual values from a more extensive table | w:Pivot table | might include sums, averages, counts
+x| People wanted to know, say, how much was sold in each month. | pivot-qz | to find unit sales by month or revenue by country
+x| They had to write complicated formulas for that, which was clumsy and led to mistakes. | pivot-qz | The way people did that at the time was cumbersome and error-prone because it involved writing complicated formulas
+x| With this tool they point and click, and the computer does the sums. | pivot-qz | Rather than enter formulas, users would be able to point and click to get those summary statistics
 d| w:Pivot table | Lotus Development released Improv in 1991 on the NeXT platform
 t| made
 s| Pito Salas had seen how people tried to do this with long formulas, and got it wrong. | pivot-qz | cumbersome and error-prone because it involved writing complicated formulas
@@ -355,8 +451,12 @@ s| That computer did not sell, but the idea went into the spreadsheets that peop
 <| spreadsheet | The idea came from spreadsheets, whose tables of numbers the tool turns round to bring out patterns. | w:Pivot table | Salas noted that spreadsheets have patterns of data. A tool that could help the user recognize these patterns
 <| mouse | You turn the table by dragging words with the mouse. | w:Pivot table | change views by dragging category names with the mouse
 
-@soft-company-card-yes | Is this card good? | 1973 | 1973 | US | soft | Banks that share one card let computers answer whether a purchase may go on it.
+@soft-company-card-yes | Credit card authorization | 1973 | 1973 | US | soft | Banks that share one card let computers answer whether a purchase may go on it.
+a| Is this card good?
 =| hock-aba | the first electronic transaction authorization, clearing and settlement process systems
+x| Credit card authorization is the check whether a purchase may go on a card, and here computers do it. | hock-aba | the first electronic transaction authorization, clearing and settlement process systems in 1973 | card-ency | automatically requested authorization
+x| Before that, somebody in the shop had to telephone an office and ask, and that was slow. | pos-fed | Authorization technology was slow, requiring merchants to phone authorization centers
+x| Later a machine in the shop read the stripe on the card and asked by itself, and cheating with cards in shops fell by almost 85 percent. | card-ency | read a magnetic strip on the card and automatically requested authorization, thereby reducing retail store fraud by almost 85 percent
 d| hock-aba | clearing and settlement process systems in 1973
 d| card-visa | he pushed his team to launch VisaNet in 1973
 t| thought
@@ -367,8 +467,12 @@ s| From 1988 one card company used a second program, made to copy expert judgmen
 ~| credit-card | Shops took cards issued by many banks, so the banks wanted a quick answer on whether a purchase may go on a card. | pos-fed | as merchants began to accept credit cards issued by multiple banks, in and out of their local markets, the need for interbank settlement arose
 <| computer | Computers do the asking and the answering, as the banks set up an automatic system. | card-visa | developing a computerized authorization, clearing and settlement system at the same time as National BankAmericard Inc
 
-@soft-company-law-search | Search every judgment by a word | 1973 | 1967 to 1973 | Ohio | soft | A lawyer types a few words, and the computer finds each law and judgment in which they stand.
+@soft-company-law-search | Computerized legal research | 1973 | 1967 to 1973 | Ohio | soft | A lawyer types a few words, and the computer finds each law and judgment in which they stand.
+a| Search every judgment by a word
 =| law-mead | The new service offered electronic, full-text copies of federal statutes, case reviews, and other legal information
+x| Computerized legal research is looking up laws and court decisions with a computer, which can search their full text. | law-mead | to provide a "free-text" search and retrieval system | law-mead | electronic, full-text copies of federal statutes, case reviews, and other legal information
+x| Before it, lawyers used big, expensive law books, and librarians hunted through paper lists for them. | law-mead | the use of traditional research sources--large, expensive law books--became less popular | w:LexisNexis | law firm libraries had paper indices that librarians searched through on behalf of lawyers
+x| The makers wanted a lawyer to be able to do the search alone, at a computer terminal. | w:LexisNexis | the idea of LEXIS was to allow lawyers to do their research themselves using a LEXIS terminal
 d| law-mead | LEXIS, the world's first commercial online legal research service, was launched in April 1973
 d| law-norman | In 1973 Mead Data Central of Miamisburg, Ohio, introduced the Lexis and NAARS services
 t| made
@@ -377,8 +481,12 @@ s| Law schools got it free, so that students would want it later at work. | law-
 <| computer | The laws were stored in a computer that can search their full text. | law-mead | contracted by the Ohio State Bar Association to provide a "free-text" search and retrieval system
 <| telephone | Lawyers in other cities reached the computer over telephone lines. | law-mead | the company established its own phone communications network linking New York and Washington, D.C
 
-@soft-company-high-shelf | A machine that fetches from high shelves | 1962 | 1962 | Gütersloh | soft | A mast on rails runs between very high shelves, and it can take its orders from punched cards.
+@soft-company-high-shelf | Automated storage and retrieval system | 1962 | 1962 | Gütersloh | soft | A mast on rails runs between very high shelves, and it can take its orders from punched cards.
+a| A machine that fetches from high shelves
 =| shelf-kion | it could also be operated automatically using punch cards
+x| An automated storage and retrieval system is a machine that puts goods on the shelves of a warehouse and fetches them again. | w:Automated storage and retrieval system | for automatically placing and retrieving loads from defined storage locations
+x| Before it, heavy goods had to lie near the ground, because trucks could not lift them high, and warehouses took up acres of land. | shelf-dematic | Heavier parts and loads had to be stored at ground level and the height limitations of lift trucks kept rack heights low | shelf-dematic | spread-out warehouses that ate up acres of land
+x| Here a tall mast moves along each aisle, and the load goes up and down on it. | shelf-kion | They placed rotating and mobile masts in each rack aisle, on which heavy objects could be moved up and down
 d| shelf-dematic | The first storage and retrieval machine went into operation in 1962, installed at a Bertelsmann book-club warehouse in Gütersloh, Germany
 t| made
 s| It was built for a club that sends books to its members. | shelf-kion | the first SRS was installed in a Bertelsmann book club warehouse
@@ -386,9 +494,13 @@ s| Most of the time a person still rode in a cabin on the mast and steered it. |
 s| The first masts hung from the ceiling; later ones stood on the ground. | shelf-kion | connected to the ceiling and to rails at the top of the rack, but soon they stood, drove, and turned securely on the ground
 <| crane | It is a crane with a tall mast, made to run in the narrow way between two shelves. | w:Automated storage and retrieval system | A fixed-aisle AS/RS machine (stacker crane) is one of two main designs | shelf-kion | on which heavy objects could be moved up and down using suitable load-handling equipment
 
-@soft-company-parts-list | How many screws for a hundred drills? | 1964 | 1950s to 1964 | US | soft | From the number of things to be built, a computer works out each part that is needed and the day it must be there.
+@soft-company-parts-list | Material requirements planning | 1964 | 1950s to 1964 | US | soft | From the number of things to be built, a computer works out each part that is needed and the day it must be there.
+a| How many screws for a hundred drills?
 =| parts-slm | to calculate component-level requirements weekly rather than once a quarter
 =| w:Material requirements planning | Plan manufacturing activities, delivery schedules and purchasing activities
+x| Material requirements planning is a way for a factory to work out, mostly by computer, which parts it needs and when. | w:Material requirements planning | is a production planning, scheduling, and inventory control system used to manage manufacturing processes | w:Material requirements planning | Most MRP systems are software-based
+x| With too many parts, money sits on the shelf; with too few, customers wait for goods that cannot be finished. | parts-slm | mountains of unused inventory or angry customers waiting for products you can’t deliver
+x| Factories had used rough rules before, and those failed for products with hundreds of parts. | parts-slm | Before MRP existed, manufacturers relied on rough thumb rules | parts-slm | collapsed under the weight of complex products with hundreds of dependent components
 d| parts-slm | The first practical implementation came at Black & Decker in 1964, running on an IBM 1401 computer
 t| thought
 s| Firms had worked out their parts once a quarter; with disks, the computer could do it each week. | parts-slm | made it possible, for the first time, to calculate component-level requirements weekly rather than once a quarter
@@ -416,9 +528,14 @@ s| In 1998 the tale was even in a television advertisement for IBM. | beer-tdwi 
 <| soft-query-language | The question was asked in SQL, the language made for tables. | beer-tdwi | Heath and her team used SQL queries
 ?| Some say that the link between beer and diapers is real, and one who tried it again did not always find it. | beer-register | Those queries revealed that, between 5pm and 7pm, customers tended to co-purchase beer and diapers | beer-tdwi | I had access to all of this data, and I tried it, but I found no correlation
 
-@soft-company-shopper-card | A shop that knows what you buy | 1995 | 1993 to 1995 | UK | soft | You show a card at the till and get a little money back; the shop learns what each family buys.
+@soft-company-shopper-card | Loyalty card | 1995 | 1993 to 1995 | UK | soft | You show a card at the till and get a little money back; the shop learns what each family buys.
+a| A shop that knows what you buy
 =| club-raconteur | launched with its simple premise of one point for every one penny spent
 =| club-cw | you know more about my customers after three months than I know after 30 years
+x| A loyalty card is a card from a shop that gives you points for the money you spend there. | w:Tesco Clubcard | is the loyalty card of British supermarket chain Tesco | w:Tesco Clubcard | holders receive points based on money spent
+x| Shops give such rewards so that customers keep coming back. | w:Loyalty program | designed to encourage customers to continue to shop at or use the services
+x| Tesco, the British supermarket that brought out this card, had given out stamps before, but stamps told it nothing about who was buying. | w:Tesco Clubcard | had run Green Shield Stamps as a promotional tool which rewarded people for visits and spending, but gained no customer information | w:Tesco Clubcard | is the loyalty card of British supermarket chain Tesco
+x| A card with a magnetic stripe let it follow what each customer did, at a low cost. | w:Tesco Clubcard | the ability to track individual customer behaviour cost-effectively using a magnetic stripe card
 d| club-cw | For the 13 February 1995 launch, they printed 16 million Clubcards
 t| thought
 s| It was tried first in three shops, and later in nine. | club-trials | has introduced electronic ‘swipecards’ in three outlets | club-cw | Tesco had created the idea of Clubcard in nine stores
@@ -428,8 +545,12 @@ s| Their computers were so small that they could look at only a tenth of the sho
 <| magnetic-stripe | The stripe on the card tells the till who is shopping. | club-trials | has introduced electronic ‘swipecards’ in three outlets | w:Tesco Clubcard | track individual customer behaviour cost-effectively using a magnetic stripe card
 <| computer | The shopping of so many people was read by a computer, which collected the figures from all the stores overnight. | club-cw | We’d get an overnight stream by polling all of the stores’ [transaction data]
 
-@soft-company-shop-till | A till that remembers each thing sold | 1982 | 1982 | Japan | soft | The till notes each thing that is sold, and the shop uses the figures to decide what to order.
+@soft-company-shop-till | Point-of-sale system | 1982 | 1982 | Japan | soft | The till notes each thing that is sold, and the shop uses the figures to decide what to order.
+a| A till that remembers each thing sold
 =| seven-nippon | A point-of-sales system is introduced that links sales data to highly precise ordering to meet customer demand
+x| A point-of-sale system is a set of shop tills that also keep count of the goods. | w:Point of sale | more advanced "POS cash registers", which are sometimes also called "POS systems" | w:Point of sale | additional functionality, such as inventory management
+x| An older cash register recorded each payment and gave a total at the end of the day. | w:Cash register | a machine that would record each sales transaction, producing a total at the close of the business day
+x| The Japanese shops of Seven-Eleven tied the sales figures to their orders, so that they would order what customers wanted. | seven-nippon | A point-of-sales system is introduced that links sales data to highly precise ordering to meet customer demand
 d| seven-nippon | 1982: Introduction of POS system
 t| made
 s| The firm used it above all to find the things that nobody bought, and to take them off the shelf. | seven-shashi | 並べても売れない商品を見つけて売場から外す道具と位置づけた
@@ -438,8 +559,12 @@ s| In 1985 the shops got a small computer that drew the figures as pictures. | s
 <| cash-register | It is the till that counts each sale, with a memory added for each thing sold. | seven-shashi | レジで販売そのものを記録する以外に、店の品ぞろえを確かめる手段はなくなった
 <| computer | The figures of all the shops were worked out once a week by one big computer. | seven-shashi | データは週に1回回収して本部のホストコンピュータで処理した
 
-@soft-company-paper-picture | The picture goes round, the paper stays | 1985 | 1982 to 1985 | US | soft | A letter is turned into a picture on a disc, and a program steers the work on it through the firm.
+@soft-company-paper-picture | Document imaging for offices | 1985 | 1982 to 1985 | US | soft | A letter is turned into a picture on a disc, and a program steers the work on it through the firm.
+a| The picture goes round, the paper stays
 =| filenet-fu | a structured tool for regulating the way paperwork moved through an enterprise
+x| Document imaging turns paper letters and forms into pictures that a computer can keep and show on a screen. | w:Document imaging | means the conversion of paper files (of any size or description) or microfilm / fiche to digital images | filenet-fu | a copy of the image they saw on their screen
+x| Offices wanted the whole picture, not just the words, because the signature had to be kept too. | filenet-fu | needed to be stored as images rather than text files so that signatures and other unique elements would be preserved
+x| Such pictures were too big for the computers of the time, so firms kept paper or costly microfilm, tiny photographs on film. | filenet-fu | images files were far too large to be stored conveniently on regular computers | filenet-fu | so companies relied either on paper files or on expensive microfilm
 d| filenet-fu | FileNet installed its first system at Security Pacific Bank in 1985
 t| thought
 s| Such pictures were far too big for the computers of the time. | filenet-fu | images files were far too large to be stored conveniently on regular computers
@@ -448,8 +573,13 @@ s| So the makers built a kind of jukebox, in which a robot arm fetched the right
 <| soft-scanned-photo | Paper had first to be turned into a picture that a computer can hold, and a scanner did this. | filenet-fu | To provide for the digital conversion of paper documents, FileNet had a scanner custom-built in Japan
 <| laser | The disc was written by a laser, which burned the data into it. | filenet-fu | optical disks had data burned into them with a laser
 
-@soft-company-two-digit-year | The year that computers took for 1900 | 1999 | 1998 to 2000 | Many countries | soft | Old programs kept only the last two figures of the year, so people had to mend them before 99 turned into 00.
+@soft-company-two-digit-year | Year 2000 problem (Y2K) | 1999 | 1998 to 2000 | Many countries | soft | Old programs kept only the last two figures of the year, so people had to mend them before 99 turned into 00.
+a| The year that computers took for 1900
 =| year-register | employing two-digit fields to store the current year – storing 1987, for example, as 87 rather than the full four-digit 1987
+x| The Year 2000 problem was a fault in many computer programs, which could not tell the year 2000 from 1900. | w:Year 2000 problem | making the year 2000 indistinguishable from 1900 | w:Year 2000 problem | Many programs represented four-digit years with only the final two digits
+x| Programmers had written only two figures of the year, because room to store data cost a lot in the 1960s. | year-thomas | Using two digit years was a sensible decision in the 1960s | year-thomas | when computer storage was very expensive
+x| A program that takes one date from another, for example to find a person's age, would then get a wrong answer. | year-thomas | these operations give the wrong results when the earlier date is in the 20th century | year-thomas | calculate someone's age from their date of birth
+x| So people checked and mended the programs. | w:Year 2000 problem | had checked, fixed, and upgraded their computer systems to address the problem
 d| year-register | The world spent hundreds of billions of dollars to reprogram computers so that they could accept dates beyond 1999
 d| year-register | in the 1998 to 2000 timeframe, we pivoted over to saying we were seeing progress
 t| thought
@@ -461,8 +591,12 @@ s| A man who bought gasoline on the first of January got a receipt with the wron
 ~| tabulator | Punched cards had only 80 columns, so programs saved room with years of two figures, and that fault had to be mended. | year-thomas | Using two digit years was a sensible decision in the 1960s, when data was often on 80-column punched cards
 ?| Some say the danger was never real; others say that the big faults had to be mended beforehand. | year-register | when worldwide meltdown was widely forecast by doomsayers like de Jager, absolutely nothing happened | year-register | But the big stuff, you couldn't have fixed that on failure
 
-@soft-company-land-window | The farmer's land in a computer | 2002 | 1991 to 2002 | Karnataka | soft | A farmer goes to a window in town, sees the record of his field on a screen, and gets a printed copy for a small fee.
+@soft-company-land-window | Bhoomi (computer land records) | 2002 | 1991 to 2002 | Karnataka | soft | A farmer goes to a window in town, sees the record of his field on a screen, and gets a printed copy for a small fee.
+a| The farmer's land in a computer
 =| land-irmt | for a fee of Rs 15, a printed copy of the RTC could be obtained online at computerised land record kiosks
+x| Bhoomi is a computer system in the Indian state of Karnataka that keeps the records of who owns and farms each piece of land. | land-irmt | record of Rights, Tenancy and Crops | land-gim | containing land-administration information on twenty million parcels owned by 6.7 million farmers | land-gim | of Karnataka State, India
+x| A farmer needs a copy of the record to get a loan from a bank or to prove that the land is his. | land-irmt | a document required for many common tasks, such as obtaining bank loans, apart from proving ownership
+x| Before, he had to find the village clerk, who was often hard to reach, and it could depend on a bribe how long he waited. | land-irmt | But village accountants were not easily accessible | land-irmt | importance for the farmer and the bribe paid to the accountant
 d| land-irmt | it was not until March 2002 that the Bhoomi system became fully operational in all districts
 t| thought
 s| Before that, 9,000 village clerks kept the books, and a farmer had to go and find his. | land-irmt | 9,000 village accountants, each serving three or four villages, maintained land records. Farmers had to seek out a village accountant
@@ -471,8 +605,12 @@ s| The farmer need not know how to use a computer. | land-irmt | did not need to
 <| computer | The records of the villages were moved from paper into computers, and the kiosks read them there. | land-irmt | There were computerised land record kiosks in 177 offices throughout the state
 <| relational-database | The record of each field is found by its own number in a table, as in a database of tables. | land-gim | using the survey number of each property as primary key
 
-@soft-company-cab-map | Every taxi on a map | 1995 | 1995 | Canada | soft | Each taxi tells the office where it is, and the office sees them all on a screen.
+@soft-company-cab-map | Taxi tracking by satellite (GPS) | 1995 | 1995 | Canada | soft | Each taxi tells the office where it is, and the office sees them all on a screen.
+a| Every taxi on a map
 =| cab-cbc | The dispatcher simply checks the [computer] screen to find out a cab's location and its status
+x| This is a system that shows a taxi office on a screen where each of its cars is. | cab-cbc | allowed dispatchers to see where its cabs were located at any given time | cab-cbc | checks the [computer] screen to find out a cab's location and its status
+x| The office had to believe what the drivers said, and some lied about where they were to be first in line for the next ride. | cab-cbc | drivers who said they were in one place, but were actually elsewhere | cab-cbc | be at the top of the [dispatcher's] list
+x| Then a customer could wait 15 or 20 minutes for a car that was said to be near. | cab-cbc | still 15 or 20 minutes away, leaving a customer fuming
 d| cab-cbc | The GPS system that Bel-Air Taxi of Coquitlam, B.C., was using in 1995 allowed dispatchers to see where its cabs were located
 t| made
 s| Some drivers used to say they were in town when they were still at the airport, to get the next customer. | cab-cbc | a driver drops the fare off at the airport and then tells the computer he's actually downtown

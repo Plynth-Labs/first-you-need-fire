@@ -75,9 +75,9 @@ s| Peter Samson wrote a program that put the real night sky on the screen, and i
 a| A picture that moves with your head
 =| sutherland-1968 | present the user with a perspective image which changes as he moves
 x| A head-mounted display is a screen that you wear on your head, close to your eyes. | w:Head-mounted display | worn on the head or as part of a helmet, that has a small display optic in front of | sutherland-1968 | The user wears special spectacles which contain miniature cathode ray tubes
+x| It was made so that drawn things would seem solid and stand in the space all around you. | sutherland-1968 | gives its user the illusion that the objects shown are three-dimensional and surround him in space
 x| It measures where your head is and which way it is turned. | sutherland-1968 | The position and orientation of the user's head are measured
 x| Fast electronics then draw the picture anew, up to thirty times a second, so that it changes as a real thing would when you move. | sutherland-1968 | recompute and redisplay up to 3000 lines thirty times per second | sutherland-1968 | changes as the user moves his head exactly as would the view of a real three-dimensional object
-x| Virtual reality headsets are displays of this kind. | w:Head-mounted display | Virtual reality headsets are a type of HMD
 d| sutherland-1968 | was operating from a PDP-1 at Harvard for only a short period in August 1968
 d| sutherland-1968 | The system will again be assembled at the University of Utah in the fall of 1968
 t| made
@@ -239,6 +239,9 @@ s| Atari's machine came a year later and sold far more. | ford-lawson | several 
 @soft-space-invaders | Space Invaders | 1978 | 1978 | Tokyo | soft | Rows of aliens come down the screen, faster and faster, until you lose.
 =| strong-invaders | challenged players to zap an ongoing onslaught of aliens
 =| nishikado | an endless wave of aliens against you as the pace picked up faster and faster
+x| Space Invaders is a video game for arcades, in which the player shoots at rows of creatures from space. | w:Space Invaders | is a 1978 fixed shooter video game developed and published by Taito for arcades | w:Space Invaders | fires at a group of the titular alien invaders overhead
+x| The player slides a cannon along the bottom of the screen, while the aliens go left and right and move down a step at each edge. | w:Space Invaders | horizontally across the bottom of the screen | w:Space Invaders | move left and right as a group, advancing on the shooter by shifting downward each time they reach a screen edge
+x| Its maker wanted to beat Breakout, a game by Atari that was a big hit in Japan. | nishikado | when Breakout was released by Atari and became a big hit in Japan | nishikado | The idea was, how could we one-up Breakout
 d| strong-invaders | Designed by Tomohiro Nishikado and released in Japan in 1978
 d| nishikado | Taito’s offices in Tokyo
 t| made
@@ -263,8 +266,12 @@ s| When Roy Trubshaw left the university, Richard Bartle took it over. | bartle-
 <| soft-cave-adventure | It is a game made after the cave game, but with many players where the cave had one. | bartle-1990 | to make a multi-player adventure game
 <| packet-switching | Players from outside logged in over a test network that joined the university to America in packets. | bartle-1990 | an experimental packet-switching system (EPSS) linking Essex University to ArpaNet in the USA | bartle-1990 | we got our first few external players logging in and trying the game out
 
-@soft-story-machine | One game for many computers | 1979 | 1979 to 1980 | Massachusetts, US | soft | Write the game once for a computer that does not exist, then teach each real computer to pretend to be it.
+@soft-story-machine | Z-machine, a make-believe computer for games | 1979 | 1979 to 1980 | Massachusetts, US | soft | Write the game once for a computer that does not exist, then teach each real computer to pretend to be it.
+a| One game for many computers
 =| blank-1980 | invent a "virtual machine," specifically designed to execute Zork programs
+x| The Z-machine is a computer that exists only as a program, and it was made to run text adventures such as Zork. | w:Z-machine | is a virtual machine that was developed by Joel Berez and Marc Blank in 1979 and used by Infocom for its text adventure games | blank-1980 | specifically designed to execute Zork programs
+x| Home computers of the time were of many kinds, and a program for one did not run on another. | w:Z-machine | With the large number of incompatible home computer systems in use at the time
+x| Zork was also too large for them, and in the code of the Z-machine it took up much less room. | blank-1980 | would still have produced an executable program too large to fit | blank-1980 | in which Zork programs can be expressed very compactly
 d| zmachine-history | Version 1 (by Joel Berez and Marc Blank, in Autumn 1979)
 d| blank-1980 | Copyright 1980 Infocom, Inc.
 d| blank-1980 | Kendall Station, Cambridge, MA
@@ -281,9 +288,9 @@ s| To sell the game for a new computer, they wrote only the small pretending pro
 a| Following the light rays
 =| whitted-1980 | each visible intersection of a ray with a surface produces more rays
 x| Ray tracing is a way for a computer to make a picture by working out how light travels through a scene. | w:Ray tracing (graphics) | is a technique for modeling light transport for use in a wide variety of rendering algorithms for generating digital images
+x| The usual methods could not tell a surface what stood around it, and a true mirror image needs that. | whitted-1980 | traditional visible surface algorithms cannot provide the necessary global data | whitted-1980 | accurately simulate true reflection, shadows, and refraction
 x| For each dot of the picture, it follows a line from the viewer into the scene until the line hits something. | whitted-1980 | creates this tree for each pixel of the display | whitted-1980 | from the viewer to the objects in the scene
-x| From there it sends out new lines, some of them to the lamps, and so it finds the shadows and the mirror images. | whitted-1980 | each visible intersection of a ray with a surface produces more rays | whitted-1980 | in the direction of each light source | whitted-1980 | accurately simulate true reflection, shadows, and refraction
-x| This takes a computer a long time, so films had it before video games did. | w:Ray tracing (graphics) | ray tracing was first deployed in applications where taking a relatively long time to render could be tolerated | w:Ray tracing (graphics) | but was less suited to real-time applications such as video games
+x| From there it sends out new lines, some of them to the lamps. | whitted-1980 | each visible intersection of a ray with a surface produces more rays | whitted-1980 | in the direction of each light source
 d| whitted-1980 | Turner Whitted Bell Laboratories Holmdel, New Jersey
 d| siggraph-whitted | with his 1979 paper "An Improved Illumination Model for Shaded Display"
 t| thought
@@ -294,8 +301,13 @@ s| Arthur Appel had followed single rays with a computer in 1968, and Turner Whi
 <| soft-shiny-light | It keeps the older rule for how a shiny thing shines, and adds the light from everything else. | whitted-1980 | draws heavily on techniques derived previously by Phong
 <| middle-east-bent-light-rule | To bend a ray through glass, the computer uses an old rule for bent light. | whitted-1980 | Snell's law. Then, R and P are functions of N and v | whitted-1980 | direction of transmitted light must obey
 
-@soft-new-dungeon-each-time | A new dungeon each time | 1980 | 1980 | California | soft | The program builds a new maze for every game, so nobody can learn it by heart.
+@soft-new-dungeon-each-time | Rogue, a dungeon game | 1980 | 1980 | California | soft | The program builds a new maze for every game, so nobody can learn it by heart.
+a| A new dungeon each time
 =| wichman-1997 | the program itself should "build the dungeon", giving you a new adventure every time you played
+x| Rogue is a computer game in which you explore a dungeon, fight monsters and pick up treasure. | w:Rogue (video game) | players control a character as they explore several levels of a dungeon | w:Rogue (video game) | must fend off an array of monsters that roam the dungeons. Along the way, players can collect treasures
+x| Most adventure games were the same every time, so the people who had written one always knew how to win it. | wichman-1997 | Most of the existing adventure-type games had "canned" adventures — they were exactly the same every time you played | wichman-1997 | would always know how to beat the game
+x| The makers of Rogue wanted a game that they could enjoy playing themselves. | wichman-1997 | create a game we could enjoy playing ourselves
+x| The game waits for each move, so the player has time to think. | w:Rogue (video game) | Rogue is turn-based | w:Rogue (video game) | allowing players to have time to determine the best move to survive
 d| spill-rogue | released for UNIX-based systems in 1980
 d| wichman-1997 | a couple of students in Santa Cruz, California
 t| made
@@ -308,6 +320,9 @@ s| A letter is a monster and a sign is a wall, because the screens could show on
 
 @soft-tetris | Tetris | 1984 | 1984 to 1986 | Moscow | soft | Shapes made of four squares fall down a glass, and you turn them to fill the rows.
 =| strong-tetris | arrange seven different shapes into complete rows as they fell down a chute
+x| Tetris is a puzzle video game in which you fit falling pieces together as they pile up. | w:Tetris | is a puzzle video game created by Alexey Pajitnov | w:Tetris | falling pieces made up of four connected blocks, known as tetrominoes, must be arranged into a stack
+x| A row that is full disappears, and the game is over when the pile reaches the top. | w:Tetris | Once a horizontal line of the playfield is filled with blocks, the line disappears | w:Tetris | keeping the stack from reaching the top, at which point the game ends
+x| Its maker had to test a new kind of computer, and a small game would show how powerful it was and be a bit of fun. | cnn-tetris | tasked with testing a new type of computer | cnn-tetris | It would help assess how powerful the computer was | cnn-tetris | provide a bit of fun
 d| cnn-tetris | It was June 6, 1984, and Tetris had just started its journey
 d| gerasimov | developed in 1984-86 by Alexey Pajitnov
 d| cnn-tetris | Alexey Pajitnov was a software engineer at the Soviet Academy of Sciences in Moscow
@@ -319,9 +334,14 @@ s| Selling it was another matter. | gerasimov | Making and selling something pri
 <| computer | Its maker was asked to test a new computer, and wrote a little game to do it. | cnn-tetris | tasked with testing a new type of computer, the Electronika 60. To do so, he wrote a simple game
 <| picture-tube | The falling pieces were drawn on a screen of a picture tube, which showed only letters and signs. | gerasimov | That version worked on a monochromatic (green/black) alphanumeric display.
 
-@soft-galaxy-in-memory | A galaxy in a small memory | 1984 | 1984 | Cambridge, England | soft | A few starting numbers grow into two thousand planets, the same ones every time.
+@soft-galaxy-in-memory | Elite, a space trading game | 1984 | 1984 | Cambridge, England | soft | A few starting numbers grow into two thousand planets, the same ones every time.
+a| A galaxy in a small memory
 =| spufford-2003 | they got the machine to invent the map as well
 =| register-elite | eight galaxies and 2,048 planets
+x| Elite is a computer game in which you fly a spaceship from planet to planet, trade goods and fight. | register-elite | legendary space combat and trading sim Elite | register-elite | Players could trade among the planets
+x| Most games then were short rounds for a high score, but this one gave players a whole universe to explore. | scimus-elite | they were designed to be short, competitive and engaging | scimus-elite | wasn't about beating the high score, but instead gave players a universe to explore
+x| A map of so many stars would not fit in the memory. | spufford-2003 | the wodge of data involved was going to make an impossible demand on memory
+x| So the computer works out each star system at the moment it is needed. | spufford-2003 | it would need to build solar systems on the fly
 d| scimus-elite | Screenshot from Elite (1984).
 d| spufford-2003 | In October 1982, Braben and Bell met at Jesus College, Cambridge.
 t| made
@@ -331,9 +351,13 @@ s| When they disliked a galaxy, they tried another number. | spufford-2003 | you
 <| home-computer | The game had to fit in 22 kilobytes of memory on a small home computer. | register-elite | The code used just 22 kilobytes of memory, and players could get the game through the post
 <| soft-pseudo-random | They used numbers that look like chance but come from a fixed sum, so nothing had to be stored. | spufford-2003 | These numbers are "pseudo-random". | spufford-2003 | wouldn't have to be stored if it were an iteration in a Fibonacci sequence
 
-@soft-natural-noise | Rough by rule | 1985 | 1983 to 1985 | New York | soft | A small rule makes gentle, uneven patterns, so that computer pictures can look like marble and other rough things.
+@soft-natural-noise | Perlin noise | 1985 | 1983 to 1985 | New York | soft | A small rule makes gentle, uneven patterns, so that computer pictures can look like marble and other rough things.
+a| Rough by rule
 =| perlin-noise | developing a simple pseudo-random "noise" function that fills all of three dimensional space
 =| perlin-noise | interactively design subtle textures such as the marble vase
+x| Perlin noise is a rule that lets a computer draw uneven patterns, such as the veins in marble or the hills of a landscape. | w:Perlin noise | is a type of gradient noise developed by Ken Perlin | w:Perlin noise | procedurally generating terrain | perlin-noise | design subtle textures such as the marble vase
+x| Computer pictures of the time looked machine-made, and Ken Perlin wanted them to look natural. | w:Perlin noise | as a result of his problems with the "machine-like" look of computer-generated imagery (CGI) at the time | w:Perlin noise | a technique used to produce natural appearing textures on computer generated surfaces
+x| The pattern looks random, but the artist can control it. | perlin-noise | It needed to have variation that looked random, and yet it needed to be controllable
 d| perlin-noise | The first thing I did in 1983 was to create a primitive space-filling signal
 d| perlin-noise | I presented this work first at a course in SIGGRAPH 84, and then as a paper in SIGGRAPH 85.
 d| siggraph-perlin | An image synthesizer Conference SIGGRAPH 1985
@@ -362,9 +386,13 @@ s| Space was so tight that the clouds and the grass are one drawing in two color
 <| soft-cartridge-console | The game came on a cartridge, and Nintendo put into it all it could hold. | iwata-mario | we intended it to be the last game we released on a cartridge | iwata-mario | I wanted to put in as much as possible
 <| memory | At first the whole long world had to fit in a small chip memory of 256 kilobits. | iwata-mario | When you first made Super Mario Bros., you used 256-kilobit memory at first.
 
-@soft-graphic-online-world | An online town | 1986 | 1986 | US | soft | Thousands of people can share a drawn town, and each has a small figure that walks and talks for them.
+@soft-graphic-online-world | Habitat, an early online world | 1986 | 1986 | US | soft | Thousands of people can share a drawn town, and each has a small figure that walks and talks for them.
+a| An online town
 =| habitat-lessons | can support a population of thousands of users in a single shared cyberspace
 =| habitat-lessons | The players are represent by animated figures that we call "Avatars".
+x| Habitat was an early online game: a drawn world on the screen that many people visited at once through their home computers. | w:Habitat (video game) | is a massively multiplayer online role-playing game | habitat-lessons | a population of thousands of users in a single shared cyberspace | habitat-lessons | home computer to support user interaction
+x| Other online worlds of the time had only text, with no pictures. | w:Habitat (video game) | unlike other online communities of the time (i.e. MUDs and massively multiplayer onlines with text-based interfaces)
+x| Each player moved a cartoon figure, called an avatar, and typed words that appeared in a balloon over its head. | habitat-lessons | animated figures that we call "Avatars" | habitat-lessons | The text that a player types is displayed over his or her Avatar's head in a cartoon-style "word balloon"
 d| habitat-lessons | A typical Habitat scene (© 1986 LucasArts Entertainment
 d| habitat-lessons | Lucasfilm's Habitat was created by Lucasfilm Games, a division of LucasArts Entertainment Company
 t| made
@@ -376,8 +404,12 @@ s| A later version, Club Caribe, reached 15,000 people. | habitat-lessons | Club
 <| telephone | Everything had to pass down a telephone line at 300 baud, which is very slow. | habitat-lessons | a satisfactory experience to the player over a 300 baud serial telephone connection
 <| packet-switching | A public data network that sends messages in packets carried each player to the central machine. | habitat-lessons | communicating over a commercial packet-switching data network to a centralized backend system
 
-@soft-city-builder | A city to play with | 1989 | 1989 | US | soft | You draw roads and houses, and the city grows or fails by itself. Nobody wins.
+@soft-city-builder | SimCity (computer game) | 1989 | 1989 | US | soft | You draw roads and houses, and the city grows or fails by itself. Nobody wins.
+a| A city to play with
 =| strong-simcity | With a couple of clicks, players were laying down roads and constructing buildings. The computer did the rest
+x| SimCity is a computer game in which the player plans a city, and the city answers with troubles and needs of its own. | strong-simcity | Players must try and build a city and respond to its ever-changing problems and needs
+x| Will Wright had become curious about how cities grow, and he wanted players to find out what he had found out. | strong-simcity | Fueled by an interest he developed in the ways cities grow and evolve | strong-simcity | let players share in his discoveries about urban development
+x| Many people thought of video games as shooting and jumping; this one was for older players who wanted something to think about. | strong-simcity | many people thought of video games in terms of arcade shooters or console platformers | strong-simcity | appealed to older players who wanted intellectually stimulating fun
 d| stanford-maxis | SimCity (1989). Developed by Maxis for Broderbund.
 t| made
 s| Will Wright was making a bombing game, and found that he liked drawing its map more than playing it. | strong-simcity | he found playing with the map editor he made as much fun as playing the game itself
@@ -437,8 +469,12 @@ s| It reached more than 350 million phones. | mel-snake | available on over 350 
 s| Tetris was his first choice, but its owners wanted a share of every phone sold. | mel-snake | I had thought Tetris would be very good, and I even implemented and tested it. But we couldn’t do it. | mel-snake | The Tetris Company wanted a share of each handset sold
 <| mobile-phone | It ran on a phone that sold in far greater numbers than the earlier phones with games. | mel-snake | the earlier non-Nokia handsets that had them didn’t sell in big numbers like the 6110 did
 
-@soft-online-kingdom | A kingdom of thousands | 1996 | 1996 to 1997 | Korea and the US | soft | Thousands of people live in one drawn world that goes on when you log off.
+@soft-online-kingdom | Massively multiplayer online game | 1996 | 1996 to 1997 | Korea and the US | soft | Thousands of people live in one drawn world that goes on when you log off.
+a| A kingdom of thousands
 =| mittr-ultima | whatever things players built remained for others to interact with even when the player who had built them logged off
+x| A massively multiplayer online game is a video game in which a very large number of people play in the same world over the internet. | w:Massively multiplayer online role-playing game | distinguished from single-player or small multi-player online RPGs by the number of players able to interact together | koster-uo | Most people connected to the Internet via modem | w:Massively multiplayer online game | allows a large number of players to simultaneously interact in the same game server
+x| Each player is one person in that world, often a made-up land of magic. | w:Massively multiplayer online role-playing game | the player assumes the role of a character (often in a fantasy world or science-fiction world)
+x| Shared adventures had been made of words only, and early ones with pictures held dozens or hundreds of players at a time. | mittr-ultima | known as MUDs, offered text-based role-playing adventures | mittr-ultima | a handful of graphical successors | mittr-ultima | allowing dozens or hundreds of players at a time to slay monsters together
 d| mittr-ultima | But in 1997, Ultima transformed the industry
 d| mittr-ultima | When the full game went live in September ’97
 d| engadget-nexus | It has continued to run since 1996
@@ -453,9 +489,14 @@ s| Soon the firm was running something like a government, for more than 100,000 
 <| telephone | Most players came in by modem, over a telephone line. | koster-uo | Most people connected to the Internet via modem
 <| internet | Players reached the world over the internet, and paid a provider for a line before they paid for the game. | koster-uo | Your dial-up internet service provider fees would be in the range of $20-30 a month.
 
-@soft-marker-reality | Things added to the real view | 1999 | 1999 | Japan and Seattle | soft | A camera sees a marked square, works out where it lies, and draws a thing on top of it.
+@soft-marker-reality | Marker-based augmented reality | 1999 | 1999 | Japan and Seattle | soft | A camera sees a marked square, works out where it lies, and draws a thing on top of it.
+a| Things added to the real view
 =| kato-1999 | the overlay of virtual images on the real world
 =| kato-1999 | estimating an accurate position and pose of fiducial markers
+x| Augmented reality is a way to see things drawn by a computer as if they stood in the real world. | w:Augmented reality | overlays real-time 3D-rendered computer graphics into the real world through a display
+x| This kind uses square marks: a camera sees a mark, and the computer works out from it where the drawing must go. | w:ARToolKit | calculate the real camera position and orientation relative to square physical markers | w:ARToolKit | drawn exactly overlaid on the real marker
+x| Its makers wanted better meetings with people far away. | kato-1999 | tries to overcomes some of the limitations of current desktop video | kato-1999 | allows virtual images (Virtual Monitors) of remote collaborators to be overlaid on the users real environment
+x| Video meetings of that time tied you to a desk and did not show where each person was in the room. | kato-1999 | the lack of spatial cues | kato-1999 | to be physically present at a desktop machine to conference
 d| kato-1999 | Faculty of Information Sciences, Hiroshima City University
 d| kato-1999 | Human Interface Technology Laboratory, University of Washington
 d| hitl-history | ARToolKit was developed in 1999 when Hirokazo Kato arrived at the HITLab.
@@ -483,8 +524,12 @@ s| The first such chip, Nvidia's GeForce 3, was still only partly open to progra
 <| picture-chip | The new chip grew out of the chip with fixed tricks, and changed it to run programs. | lindholm-2001 | evolved from a highly tuned fixed-function pipeline requiring considerable knowledge to program
 <| soft-graphics-standard | The standard for asking for 3D shapes was changed so that a small program could be added to it. | lindholm-2001 | a programmable processing element can be incorporated into an existing graphics API
 
-@soft-game-physics | Things that fall as they should | 2000 | 2000 | Dublin, Ireland | soft | A ready-made program tells a game how things fall, bump and roll.
+@soft-game-physics | Physics engine | 2000 | 2000 | Dublin, Ireland | soft | A ready-made program tells a game how things fall, bump and roll.
+a| Things that fall as they should
 =| escapist-havok | Instead of having to code real-world physics from scratch for every game, Havok gives developers a much-needed shortcut
+x| A physics engine is a computer program that works out how things move, fall and hit each other. | w:Physics engine | is computer software that provides an approximate simulation of certain physical systems | w:Physics engine | simulating an object falling onto a slope
+x| Without one, the makers of each game had to write these rules from the beginning. | escapist-havok | Instead of having to code real-world physics from scratch for every game
+x| This one, called Havok, is a ready-made part that they can put into their own game, so that they can work on making it fun. | w:Havok (software) | components that can be integrated into video game engines | escapist-havok | gives developers a much-needed shortcut, allowing them to concentrate on making fun games
 d| escapist-havok | its 1.0 release in 2000
 d| escapist-havok | research undertaken in Trinity College Dublin by Hugh Reynolds and Stephen Collins
 t| made
@@ -493,8 +538,12 @@ s| Two researchers in Dublin guessed that games would come to need this. | escap
 s| In 1994 David Baraff had shown what he called the first known system that did touch and friction properly while you moved things about. | baraff-1994 | the first known system for interactive simulations involving contact and a correct model of Coulomb friction
 <| soft-game-engine | It is one more ready-made part for games, beside the shared engines that already drew the pictures. | escapist-havok | Instead of having to code real-world physics from scratch for every game, Havok gives developers a much-needed shortcut
 
-@soft-engine-for-all | An engine for small teams | 2005 | June 2005 | Copenhagen | soft | A game engine at a price that one person can pay.
+@soft-engine-for-all | Unity, a game engine | 2005 | June 2005 | Copenhagen | soft | A game engine at a price that one person can pay.
+a| An engine for small teams
 =| techcrunch-unity | Unity cost $1,500 for the full professional license and just $200 for the basic hobbyist
+x| Unity is a game engine: a ready-made set of computer programs with which people build video games. | techcrunch-unity | makes a game engine — a software platform for building video games
+x| Before there were game engines, most games were written from the ground up, and little could be used again for the next one. | w:Game engine | Before game engines, games were typically written as singular entities | w:Game engine | very little could be reused between games
+x| Other engines were made for the biggest game companies, and Unity was made for small teams with little money. | techcrunch-unity | While other game engines targeted the big AAA game makers | techcrunch-unity | Unity went after independent developers with a less robust product that was better suited to their needs and budget
 d| techcrunch-unity | In June 2005, the Copenhagen-based trio launched their game engine
 t| made
 s| Its makers, Nicholas Francis, Joachim Ante and David Helgason, had first tried to sell a game, and it failed. | techcrunch-unity | founded in Copenhagen by Nicholas Francis, Joachim Ante, and David Helgason | techcrunch-unity | was “way too hard to play,” says Ante and didn’t gain much traction
@@ -518,8 +567,12 @@ s| Ten years later it had sold more than 176 million copies. | strong-minecraft 
 <| soft-graphics-standard | The game draws its figures with the shared 3D commands, which any maker's machine can understand. | notch-2009 | porting them to OpenGL
 <| soft-picture-on-surface | Its maker had just taught himself to wrap pictures on shapes, and used that for the cubes. | notch-2009 | I made my own fully 3d texture mapper from scratch for the first time in my life
 
-@soft-home-headset | A headset people can afford | 2016 | March 2016 | California | soft | Screens in front of your eyes and sensors on your head put you inside the picture, for 599 dollars.
+@soft-home-headset | Oculus Rift | 2016 | March 2016 | California | soft | Screens in front of your eyes and sensors on your head put you inside the picture, for 599 dollars.
+a| A headset people can afford
 =| techcrunch-rift | it costs $599 (plus shipping)
+x| The Oculus Rift was a virtual reality headset: goggles with screens inside that show a made-up world all around you. | w:Oculus Rift | is a discontinued line of virtual reality headsets | w:Virtual reality headset | is a head-mounted device that uses 3D near-eye displays and positional tracking to provide a virtual reality environment
+x| Such headsets existed, but they were very expensive and made for special jobs, such as training soldiers. | phys-rift | systems to take people to other worlds are expensive and built only for niche uses, such as military training
+x| Palmer Luckey, who loved games, wanted a better one that players could pay for, and he built it from cheap phone parts. | w:Oculus Rift | both more effective than what was then on the market, and inexpensive for gamers | phys-rift | using low-cost smartphone components to make a headset
 d| gsmarena-rift | 25 March, 2016
 d| gsmarena-rift | the Oculus Rift has started shipping, with deliveries beginning March 28
 d| phys-rift | the founders of Irvine, Calif.-based Oculus VR

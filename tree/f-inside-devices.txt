@@ -18,9 +18,9 @@ s| Magnetic cores took over the first job in the 1950s, and disks took the secon
 a| Memory made of sound
 =| chm-delay | converts a digital electronic signal into a series of pulses that travel through the line | chm-delay | Information is recirculated until accessed or changed by the computer. | chm-delay | stored in 32 mercury delay lines holding 576 bits each
 x| Delay-line memory is a kind of memory that some of the earliest computers had, and it kept its numbers as sound. | w:Delay-line memory | that was used on some of the earliest digital computers | w:Delay-line memory | the information was stored acoustically in a medium
+x| The other way was to keep numbers in electronic parts called vacuum tubes, and that cost a hundred times as much. | w:Delay-line memory | it was 100 times more cost effective than the previous electronic competitor of using vacuum tubes
 x| A crystal at one end of a tube makes small waves in mercury, a metal that is liquid. | w:Delay-line memory | a column of mercury with piezo crystal transducers | w:Delay-line memory | which would generate a small wave in the mercury
 x| A crystal at the other end picks them up, and they are made stronger and sent back to the start. | chm-delay | A second transducer receives and amplifies the signal for transmission back to the source
-x| The numbers stay only as long as the power is on. | w:Delay-line memory | creating a loop that maintains the signal as long as power is applied
 d| chm-delay | in 1947 filed for a patent on their application to data storage
 t| made
 s| In May 1949 it became the memory of EDSAC in Cambridge, in 32 tubes. | chm-delay | with 512 35-bit words of memory, stored in 32 mercury delay lines holding 576 bits each
@@ -34,6 +34,7 @@ s| It was made of radar parts: the same tubes had cleared false echoes off warti
 a| Memory on a screen
 =| chm-williams | Storage occurs where a dot drawn on a cathode ray tube (CRT) screen induces a positive charge surrounded by a negatively charged area. | chm-williams | as charge gradually leaks away from the site it must be rewritten on a regular cycle
 x| The Williams tube is an early computer memory made from the kind of glass tube that was used as a television screen. | chm-williams | electrostatic memory effects on the screen of a cathode ray tube (CRT)
+x| Builders of computers were stuck, because they had no memory that could keep up with the fast electric parts. | manchester-tube | the problem holding up the development of computers worldwide, i.e. lack of a storage mechanism that would work at electronic speeds
 x| A beam draws dots on the inside of the screen, each dot is one yes or no, and a metal plate in front of the glass reads them. | chm-williams | a metal plate placed at the face of the tube enables reading of the stored information | chm-williams | Storage occurs where a dot drawn on a cathode ray tube
 x| The dots fade fast, so the machine keeps drawing them again. | chm-williams | charge gradually leaks away from the site it must be rewritten on a regular cycle
 d| chm-williams | demonstrated the storage of a single binary digit (bit) at the British Telecommunications Research Establishment in October 1946
@@ -80,8 +81,8 @@ s| That accident showed how to seal a wafer and open it only where atoms should 
 @crystal-layer | Epitaxy (one crystal grown on another) | 1960 | 1951 to 1960 | Bell Labs, US | chem | Gas lays a thin film on a crystal, and the film carries on the pattern of the crystal under it.
 =| chm-epitaxy | to grow a thin layer of material on a substrate that continues the underlying crystalline structure | chm-epitaxy | used chemical-vapor deposition to add a thin epitaxial layer of silicon
 x| Epitaxy is a way to grow a thin new layer of crystal on top of a crystal that is already there. | w:Epitaxy | means "on top of") is a type of crystal growth or material deposition in which new crystalline layers are formed | chm-epitaxy | to grow a thin layer of material on a substrate
+x| Transistors, the tiny electric switches in electronic things, could switch much faster with such a layer in them, and they could stand a higher voltage. | chm-epitaxy | add a thin epitaxial layer of silicon between the base and collector of a transistor | chm-epitaxy | raised the transistor's breakdown voltage while dramatically increasing its switching speed
 x| In a crystal the atoms stand in a neat order that repeats in every direction, and the new layer keeps to the same order. | w:Crystal | arranged in a highly ordered microscopic structure, forming a crystal lattice that extends in all directions | chm-epitaxy | on a substrate that continues the underlying crystalline structure
-x| The new layer can be purer than the crystal below it. | w:Epitaxy | This technology is often used to grow a more pure film than the substrate
 d| chm-epitaxy | In 1951 Gordon Teal and Howard Christensen at Bell Labs developed a process, now called epitaxial deposition
 d| chm-epitaxy | used chemical-vapor deposition to add a thin epitaxial layer of silicon between the base and collector of a transistor in 1960
 t| made
@@ -96,8 +97,8 @@ s| It also made it easier to keep the parts of a chip apart from each other. | c
 a| Head that flies over the disk
 =| chm-flying-head | the head “flew” above the surface of each disk on a layer of moving air that formed a hydrodynamic bearing
 x| The flying head is the small part of a hard disk that reads and writes the data while it floats on air above the disk. | w:Disk read-and-write head | is the small part of a disk drive that moves above the disk platter | chm-flying-head | above the surface of each disk on a layer of moving air
-x| To write, it turns an electric current into magnetism on the disk, and to read, it turns that magnetism back into a current. | w:Disk read-and-write head | transforms the platter's magnetic field into electric current (reads the disk) or, vice versa, transforms electric current into magnetic field (writes the disk)
-x| It has to stay up, because a head that hits the disk can wreck it. | w:Disk read-and-write head | If the head hits the disk's surface, a catastrophic head crash can result
+x| A head that touches the disk scrapes it, and data are lost, so the two must be kept apart. | w:Hard disk drive | the head scrapes across the platter surface, often grinding away the thin magnetic film and causing data loss
+x| But the closer the head flies, the more data fit on the disk, and this one flew much closer than the older kind. | w:Disk read-and-write head | The flying height has been decreasing with each new generation of technology to enable higher areal density | chm-flying-head | the average head-to-surface distance decreased from 800 down to 250 microinches and storage capacity (areal density) increased
 d| chm-flying-head | Announced in 1961 and first shipped to customers in 1962, the Model 1301 Disk Storage Unit
 t| made
 s| The first disk drive needed a supply of compressed air, and this one did not. | chm-flying-head | By eliminating the external pressurized air supply of the 350
@@ -127,9 +128,9 @@ s| Then companies could put a program on a disk and sell it by post, and softwar
 a| Head that lands on the disk
 =| chm-winchester | pioneered new low-cost, low-load, landing read/write heads with lubricated disks | chm-winchester | incorporated into a removable sealed cartridge
 x| A Winchester disk drive is a hard disk drive, the part of a computer that keeps files when the power is off. | w:Hard disk drive | is an electro-mechanical computer data storage device | w:Hard disk drive | retaining stored data when powered off
+x| IBM wanted one that worked as well as its best drive, at a price that owners of its smaller computers would pay. | chm-winchester | matched the performance of the high-end IBM 3330 system at a price attractive to low-end System/370 computer customers
 x| Inside, a stiff round plate with a magnetic coat spins fast, and a small head on an arm writes and reads the data. | w:Hard disk drive | one or more rigid rapidly rotating platters coated with magnetic material | w:Hard disk drive | paired with magnetic heads, usually arranged on a moving actuator arm, which read and write data
 x| While the plate spins, the head floats just above it on a thin layer of air. | chm-winchester | flew over the disk on an air bearing 18 microinches thick between the magnetic head and spinning disk
-x| When the drive stops, the head comes down on a part of the plate that is kept for landing. | chm-winchester | started and stopped in contact with the disk on a dedicated landing zone
 d| chm-winchester | The IBM3340 hard disk drive (HDD) that began shipping in November 1973
 t| made
 s| Two disks of 30 megabytes each were planned, and "30-30" is a Winchester rifle bullet, which gave the drive its nickname. | chm-winchester | "If it's a 30-30, then it must be a Winchester"
@@ -138,8 +139,12 @@ s| Two years later the box could no longer be taken out, and disk drives have be
 <| inside-devices-flying-head | Its head still flies on air, and it only learned to land on the disk when it stops. | chm-winchester | started and stopped in contact with the disk on a dedicated landing zone but flew over the disk on an air bearing
 <| ferrite-core | Its light head was made of ferrite, the magnetic ceramic that wastes little energy even at high frequency. | chm-winchester | the ferrite read/write head patented by team member Mike Warner
 
-@thin-head | Disk head made like a chip | 1979 | 1979 | US | comp | The magnet and coil of a disk head are printed in thin films, many at once.
+@thin-head | Thin-film disk head | 1979 | 1979 | US | comp | The magnet and coil of a disk head are printed in thin films, many at once.
+a| Disk head made like a chip
 =| chm-thin-head | built up thin layers of magnetic (Ni-Fe), insulating, and copper coil wiring materials on ceramic substrates 
+x| A thin-film disk head is the small part of a hard disk that writes data on the turning disk and reads it back. | w:Disk read-and-write head | is the small part of a disk drive that moves above the disk platter | w:Disk read-and-write head | transforms electric current into magnetic field (writes the disk)
+x| The heads before it were small magnetic cores with wire wound round them, and they could write only fairly large marks. | w:Disk read-and-write head | a tiny C-shaped piece of highly magnetizable material such as permalloy or ferrite wrapped in a fine wire coil | w:Disk read-and-write head | Ferrite heads are large, and write fairly large features
+x| The new head is built up in thin layers, in the way chips are made, so it came out smaller and more exact. | w:Disk read-and-write head | uses photolithographic techniques similar to those used on semiconductor devices | w:Disk read-and-write head | these heads had smaller size and greater precision than the ferrite-based heads then in use
 d| chm-thin-head | First introduced in 1979 for large disk files on the IBM 3370 Direct Access Storage Unit
 t| made
 s| Heads until then were made of magnetic ceramic, and could not be made so small. | chm-thin-head | with smaller size and greater precision than ferrite-based designs
@@ -149,8 +154,12 @@ P| hard-disk | It writes and reads the bits on the turning disk. | chm-thin-head
 <| light-printing | It borrowed the light printing and the etching of the chip makers. | chm-thin-head | thin-film processes employed photolithographic techniques similar to those used on semiconductor devices
 <| winchester-disk | It is the same flying head, made smaller so that it flies lower. | chm-thin-head | reduced by nearly 30% from the Winchester design
 
-@thin-magnet-sensor | Layers that feel a weak magnet | 1988 | 1988 | France and Jülich, Germany | elec | Iron and chromium in layers a few atoms thick change their resistance greatly near a weak magnet.
+@thin-magnet-sensor | Giant magnetoresistance (GMR) sensor | 1988 | 1988 | France and Jülich, Germany | elec | Iron and chromium in layers a few atoms thick change their resistance greatly near a weak magnet.
+a| Layers that feel a weak magnet
 =| nobel-gmr | created some thirty alternating layers of iron and chromium – composed of just a few strata of atoms each
+x| A GMR sensor is a stack of very thin metal layers that notices a magnet, because the magnet changes how well current passes through it. | w:Giant magnetoresistance | observed in multilayers composed of alternating ferromagnetic and non-magnetic conductive layers | w:Giant magnetoresistance | a significant change in the electrical resistance | w:Giant magnetoresistance | The main application of GMR is in magnetic field sensors
+x| A hard disk keeps data as magnetic spots, and when disks got smaller, the spots got weaker and harder to read. | nobel-gmr | Information on a hard disk is stored in the form of differently magnetized areas | nobel-gmr | the magnetic field of each bite becomes weaker and harder to read
+x| The GMR sensor took over when the older sensor was no longer fine enough. | nobel-gmr | GMR took over at a point when an even more sensitive technology had become necessary
 d| chm-mr-head | Giant magnetoresistance, discovered by Albert Fert and Peter Grunberg in 1988
 d| nobel-gmr | The Frenchman Albert Fert and the German Peter Grünberg, simultaneously and independently, discovered what is called Giant Magnetoresistance
 d| nobel-gmr | Université Paris-Sud, Orsay, France, since 1976 | nobel-gmr | Forschungszentrum Jülich, Germany, since 1972
@@ -162,8 +171,12 @@ P| hard-disk | It is the read head of a hard disk. | nobel-gmr | the new technol
 <| crystal-layer | The layers must be grown one on another, a few atoms at a time. | nobel-gmr | The method used by both Grünberg and Fert (known as epitaxy)
 <| air-pump | The thin metal layers were laid down in a near vacuum, made with a pump that takes the air out. | nobel-gmr | they were forced to work at near vacuum
 
-@upright-bits | Bits that stand up | 2005 | 1970s to 2005 | Japan | comp | Each magnetic bit points into the disk instead of lying along it, so more fit side by side.
+@upright-bits | Perpendicular magnetic recording | 2005 | 1970s to 2005 | Japan | comp | Each magnetic bit points into the disk instead of lying along it, so more fit side by side.
+a| Bits that stand up
 =| chm-perpendicular | Perpendicular magnetic recording (PMR) bits align vertically and offer a significant increase in areal density compared to conventional longitudinal magnetic recording
+x| Perpendicular recording is a way to write data on a computer's hard disk, with the tiny magnetic marks standing upright. | w:Perpendicular recording | is a technology for data recording on magnetic media, particularly hard disks | chm-perpendicular | bits align vertically
+x| Before, the marks lay flat, and there was a limit to how small they could get, because a very small magnet can flip by itself. | chm-perpendicular | compared to conventional longitudinal magnetic recording | chm-perpendicular | the areal density of longitudinal recording would be limited by superparamagnetism | w:Superparamagnetism | In sufficiently small nanoparticles, magnetization can randomly flip direction under the influence of temperature
+x| Upright marks can be packed more than three times as tightly, so the same disk holds far more. | w:Perpendicular recording | can deliver more than three times the storage density of traditional longitudinal recording
 d| chm-perpendicular | Toshiba, Seagate and HGST led the commercialization of PMR disk drives between late 2005 and mid-2006.
 d| chm-perpendicular | At Tohoku University, Japan, professor Shun-ichi Iwasaki championed PMR from the middle 1970s.
 t| made
@@ -193,9 +206,10 @@ s| With it, Faggin could make the 4004 microprocessor fit on a die that could be
 @erasable-chip | EPROM (erasable memory chip) | 1971 | 1971 | Intel, US | comp | A programmable read-only memory chip that ultraviolet light can erase, so it can be used again.
 a| Memory that light wipes clean
 =| chm-eprom | could be reused multiple times by erasing the pattern with ultra-violet light
-x| An EPROM is a memory chip that keeps what is written in it when the power is off. | w:EPROM | chip that retains its data when its power supply is switched off
-x| It remembers by tiny electric charges, each closed in so well that it stays for many years. | w:EPROM | the stored charge cannot readily leak away and the data can be retained for decades
-x| On top of the chip is a small window, and strong ultraviolet light, which the eye cannot see, shines in and wipes the memory clean. | w:EPROM | The small quartz window admits UV light for erasure | w:EPROM | can be erased by exposing it to strong ultraviolet (UV) light source
+x| An EPROM is a memory chip that keeps what is written in it when the power is off, and yet can be wiped and used again. | w:EPROM | chip that retains its data when its power supply is switched off | chm-eprom | could be reused multiple times by erasing the pattern with ultra-violet light
+x| An earlier kind was written by burning tiny fuses in it, so it could be used only once. | chm-eprom | “burning” metal fuse links with an external programming unit but could be used once only
+x| With an EPROM, the makers of a machine could change its program. | chm-eprom | found wide application for storing and modifying program codes as firmware in microprocessor-based system designs
+x| Strong ultraviolet light, which the eye cannot see, shines in through a small window and wipes the memory clean. | w:EPROM | The small quartz window admits UV light for erasure | w:EPROM | can be erased by exposing it to strong ultraviolet (UV) light source
 d| chm-eprom | 1971 Intel announced the 1702, a 2048-bit user-erasable, PROM (EPROM) designed by Dov Frohman
 t| made
 s| Before it, a fixed memory needed a mask of its own for each program. | chm-eprom | required a custom mask for each design
@@ -235,8 +249,12 @@ s| Plastic made it cheap, and it was the usual shape of a chip by the early 1970
 <| chip | What sits inside the block is a microchip, and the two rows of pins join that chip to the printed board. | chm-dip | Package is the First to Accommodate System Design Considerations
 <| printed-circuit | Its pins are spaced to suit a printed board. | chm-dip | The Dual In-line Package (DIP) format significantly eases printed circuit board layout
 
-@signal-chip | Chip for sound and signals | 1979 | 1979 to 1980 | US and Japan | comp | A chip built to multiply and add without pause can keep up with a voice on the telephone.
+@signal-chip | Digital signal processor (DSP) | 1979 | 1979 to 1980 | US and Japan | comp | A chip built to multiply and add without pause can keep up with a voice on the telephone.
+a| Chip for sound and signals
 =| shmj-702 | digital signal processing requires (1) multiplication of data and coefficients, (2) accumulation of multiplication results | shmj-702 | to maintain the quality of a voice telephone, it is necessary to sample the signal every 125μs and finish the operation within this time
+x| A digital signal processor is a computer chip made for one kind of work: sums on sound, pictures and other signals. | w:Digital signal processor | is a specialized microprocessor chip, with its architecture optimized for the operational needs of digital signal processing | w:Digital signal processor | They are widely used in audio signal processing, telecommunications, digital image processing
+x| A voice on the telephone has to be measured every 125 millionths of a second, and the sums must be done before the next time. | shmj-702 | it is necessary to sample the signal every 125μs and finish the operation within this time
+x| Ordinary chips may be too slow for that, and before this one the job took several separate parts put together. | w:Digital signal processor | may not be able to keep up with such processing continuously in real time | shmj-702 | Until this time, in order to perform digital signal processing, it was necessary to assemble separate discrete components
 d| chm-dsp | Bell Labs' one-chip DSP-1, a key component of AT&T's ESS digital switch, appeared in May 1979.
 d| chm-dsp | NEC's fixed-point µPD7720, introduced in 1980 for voiceband applications
 t| made
@@ -246,8 +264,12 @@ s| Such chips went on into telephones, disk drives and television sets. | chm-ds
 <| processor | It is a computer on a chip, with arithmetic of a special kind. | chm-dsp | Single-chip DSPs are essentially MPUs with added complex math capabilities.
 <| fast-fourier | The sums it was built for include the quick way to split a sound into waves. | chm-dsp | algorithms such as the Fast Fourier Transform filter and reconstruct the data
 
-@programmable-chip | Chip you wire yourself | 1985 | 1985 | United States | comp | The buyer decides what the chip does, after it has left the factory.
+@programmable-chip | FPGA (field-programmable gate array) | 1985 | 1985 | United States | comp | The buyer decides what the chip does, after it has left the factory.
+a| Chip you wire yourself
 =| shmj-742 | characterized by its ability to program functions on the user side after shipment
+x| An FPGA is a computer chip that can be set up for its job after it is made, and set up again for another job. | w:Field-programmable gate array | a type of configurable integrated circuit that can be repeatedly programmed after manufacturing
+x| It suits people who test new ideas or build only a few machines, for whom it makes no sense to have a chip of their own designed and made. | w:Field-programmable gate array | used in limited (low) quantity production of custom-made products, and in research and development | w:Field-programmable gate array | where creating and manufacturing a custom circuit would not be feasible
+x| Inside is a grid of small blocks, and the user's program decides what they do and how they are joined. | w:Field-programmable gate array | They consist of a grid-connected array of programmable logic blocks | w:Field-programmable gate array | to interconnect with other logic blocks to perform various digital functions
 d| shmj-742 | It was first commercialized by Xilinx in 1985.
 t| made
 s| The first one had only 64 blocks to connect, and it was slow and costly. | shmj-742 | XC2064 which was first commercialized by Xilinx in 1985 consisted of 64 CLBs | shmj-742 | integration level and performance were inferior and the price was high
@@ -259,9 +281,9 @@ s| By 2009 one such chip held 760,000 logic cells. | shmj-742 | which had 760,00
 @photoresist | Photoresist (varnish that light changes) | 1950 | 1950 | United States | chem | A lacquer hardens where light falls on it, and the rest washes off.
 =| patent-kpr | treated with a solvent t remove the coating only in the unexposed area of the plate
 x| Photoresist is a coating that light changes, and it is used to put a fine pattern on a surface. | w:Photoresist | is a light-sensitive material used in several processes | w:Photoresist | to form a patterned coating on a surface
+x| One kind, of 1950, was made for the plates that print newspapers, and later it was used to make the tiny patterns on electronic parts. | shmj-kpr | was developed in 1950 for the photographic printing plate for newspaper printing, and it was applied to the formation of printed boards and semiconductor microfabrication
 x| The surface is coated, and a mask is laid over it that lets light through only in some places. | w:Photoresist | A patterned mask is then applied to the surface to block light, so that only unmasked regions of the material will be exposed to light
-x| With this kind, a liquid then takes off the coating wherever no light came, and the pattern stays. | w:Photoresist | the developer will dissolve away only the regions that were not exposed to light, leaving behind a coating
-x| After that the pattern can be etched into the material below. | w:Photolithography | After development, the pattern is transferred onto the sample through etching
+x| In one kind, light makes the coating stronger, and a liquid then takes it off wherever no light came. | w:Photoresist | In the case of a negative photoresist, the photosensitive material is strengthened | w:Photoresist | the developer will dissolve away only the regions that were not exposed to light, leaving behind a coating
 d| shmj-kpr | KPR was developed in 1950 for the photographic printing plate for newspaper printing
 t| made
 s| It was made for printing plates, not for electronics. | patent-kpr | is to provide the superior light-sensitive materials of particular use in making resists for printing plates
@@ -273,6 +295,9 @@ s| Makers of circuit boards took it over, and in 1955 Bell Labs put light-sensit
 
 @clean-room | Clean room | 1960 | 1960 to 1962 | Sandia Laboratories, US | make | Highly filtered air flushes steadily through the whole room and sweeps the dust away.
 =| sandia-whitfield | His solution was to constantly flush out the room with highly filtered air. | sandia-whitfield | The constant flow of clean air performed a sweeping function.
+x| A clean room is a closed room in which the air has almost no dust, for making things that a speck of dust can spoil. | w:Cleanroom | is an engineered space that maintains a very low concentration of airborne particulates | sandia-whitfield | microscopic dust particles were preventing manufacturers from achieving the quality
+x| Before, people shut such a room tight, wore special clothes and vacuumed often, and still the air was full of specks. | sandia-whitfield | the practice at the time was to tightly seal cleanrooms, wear protective clothing, and vacuum often | sandia-whitfield | more than 1 million particles per cubic foot of air in one of the best conventional cleanrooms in use at the time
+x| Here air comes in through very fine filters, goes out through a grating, is cleaned, and comes back. | sandia-whitfield | Clean air entered the room from a bank of filters | sandia-whitfield | Filters underneath cleaned the air and it was circulated back around to re-enter the room
 d| sandia-whitfield | By the end of 1960, Willis had his initial drawings for a 10-by-6 cleanroom.
 d| sandia-whitfield | gave his initial paper at the Institute of Environmental Sciences meeting in Chicago in 1962
 t| made
@@ -296,9 +321,9 @@ W| 18 | Bell Labs patented the idea around 1950. Hot gas did the job well enough
 a| Cutting with glowing gas
 =| shmj-430 | applying a high frequency electric field between an electrode on which a wafer is mounted and a counter electrode to generate plasma | shmj-430 | drawn in the direction perpendicular to the wafer
 x| Dry etching is a way to cut away tiny parts of a computer chip with a gas and not with a liquid. | w:Reactive-ion etching | uses chemically reactive plasma to remove material deposited on wafers
+x| Before that, acid did the cutting, but it also ate sideways, so the cuts came out too wide for ever smaller chips. | shmj-425 | Until that time, etching of Si based materials such as Si or SiN was performed by wet etching with fluoric-nitric acid | shmj-430 | etching proceeded also in the lateral direction under the resist pattern | shmj-430 | the space after etching spread beyond the resist pattern dimension | shmj-430 | As miniaturization advanced, this phenomenon could not be ignored any longer
 x| The chip lies in a box with the air pumped out, a little gas is let in, and electricity makes the gas glow. | shmj-430 | introducing an etching gas into vacuum environment in which the wafer is placed | w:Plasma etching | It involves a high-speed stream of glow discharge (plasma) of an appropriate gas mixture
 x| Electricity then pulls bits of the gas straight down onto the chip, so they cut down and not sideways. | shmj-430 | the ions are drawn in the direction perpendicular to the wafer
-x| Before that, acid did the cutting. | shmj-425 | Until that time, etching of Si based materials such as Si or SiN was performed by wet etching with fluoric-nitric acid or phosphoric acid solutions
 d| shmj-430 | could not be ignored any longer around 1975 (3μm node), and anisotropic plasma etching (RIE)
 t| made
 s| Acid had done the cutting, but it also crept sideways under the varnish. | shmj-430 | etching proceeded also in the lateral direction under the resist pattern
@@ -312,9 +337,9 @@ s| It was wanted to shape the small silicon gates. | shmj-425 | Precise etching 
 a| Camera that prints chip by chip
 =| shmj-2446 | The reduction-projection lithography (stepper) system had been announced by GCA in 1978 | shmj-2446 | Both were steppers with a reduction ratio of 10:1
 x| A wafer stepper is a machine that prints the patterns of computer chips with light on a wafer, a thin slice of silicon. | w:Photolithography | uses light to transfer a pattern onto a photoresist layer deposited on a sample, typically a silicon wafer | w:Photolithography | It is used in the manufacturing of integrated circuits
-x| Light shines through a mask, a plate with the pattern on it, and the picture falls on the wafer, in the first steppers ten times smaller. | w:Photolithography | Light is shone through the photomask, exposing the photoresist in certain areas | shmj-2446 | stepper) system had been announced by GCA in 1978 | shmj-2446 | Both were steppers with a reduction ratio of 10:1
+x| In the 1960s the mask, a plate with the pattern on it, was laid right on the wafer, and both were easily damaged. | shmj-2418 | In the 1960's, contact exposure method came to be used, in which a glass mask with chip patterns was directly contacted to the photoresist | w:Photolithography | is liable to damage both the mask and the wafer
+x| In a stepper, light shines through the mask from a distance, and the picture falls on the wafer, in the first steppers ten times smaller. | w:Photolithography | directly by projection through a lens | shmj-2446 | stepper) system had been announced by GCA in 1978 | shmj-2446 | Both were steppers with a reduction ratio of 10:1
 x| Then the wafer moves one step and the picture is printed again, until the whole wafer is full. | w:Photolithography | project the mask onto the wafer many times, changing the position of the wafer with every projection, to create the complete pattern
-x| In the 1960s the mask was laid right on the wafer. | shmj-2418 | In the 1960's, contact exposure method came to be used, in which a glass mask with chip patterns was directly contacted to the photoresist
 d| shmj-2446 | had been announced by GCA in 1978 (DSW4800), and Nikon delivered a stepper called (VL-SR2) to the VLSI Technology Research Association in the same year
 t| made
 s| In the 1960s a glass mask was pressed on the varnish, chip pattern against wafer. | shmj-2418 | In the 1960's, contact exposure method came to be used, in which a glass mask with chip patterns was directly contacted to the photoresist
@@ -323,8 +348,12 @@ s| Steppers were first thought of as a bridge to X-ray and electron-beam printin
 <| light-printing | It is the same printing with light, done through a lens. | shmj-2418 | a step and repeat camera made by Jay Last and Robert Noyce was used
 <| photoresist | The lens throws the small picture onto a layer of varnish that light changes, and so the picture stays on the wafer. | shmj-2418 | was reduction projected on the surface of the substrate coated with the photosensitive resin
 
-@stronger-resist | Varnish that multiplies light | 1982 | 1982 | IBM, US | chem | One speck of light starts a chain reaction in the varnish, so it needs far less light.
+@stronger-resist | Chemically amplified photoresist | 1982 | 1982 | IBM, US | chem | One speck of light starts a chain reaction in the varnish, so it needs far less light.
+a| Varnish that multiplies light
 =| shmj-2462 | A chain reaction was caused by the active species generated by the photosensitivity reaction of one photon, and the sensitivity was greatly improved.
+x| A photoresist is a thin coating that light changes, and chip makers use it to copy a fine pattern onto a chip; this one needs far less light. | sci-hist-resist | a polymer film called a photoresist is deposited over a thin film | sci-hist-resist | Thus the pattern of the mask is transferred to the photoresist | shmj-2462 | the sensitivity was greatly improved
+x| To draw smaller parts, the makers needed another kind of light, but their lamps gave very little of it. | sci-hist-resist | the smaller the wavelength, the smaller the possible features | sci-hist-resist | at that wavelength the lamp emitted only 1/30 the amount of light
+x| With the old coatings, each chip would have had to lie under the lamp so long that it cost too much. | sci-hist-resist | Existing photoresists did not have enough sensitivity for working with such a low intensity | sci-hist-resist | unprecedentedly long exposure times, but that was an economic nonstarter
 d| shmj-2462 | IBM had proposed a chemical amplification photoresist using a catalytic reaction in 1982.
 t| made
 s| Chip makers wanted a shorter wavelength, but their lamps gave only a thirtieth of the light there. | sci-hist-resist | at that wavelength the lamp emitted only 1/30 the amount of light as it did in the other UV regions
@@ -353,6 +382,9 @@ s| Without it a chip grew too bumpy after two or three layers of wire. | spectru
 
 @copper-chip-wires | Copper wires in the chip | 1997 | 1997 | IBM, US | elec | The wires inside a chip are laid in grooves and made of copper, which carries current better than aluminum.
 =| ibm-copper | Copper wires conduct electricity with about 40% less resistance than aluminum | shmj-426 | the metal (Cu in this case) is embedded in the groove
+x| These are the tiny metal lines that carry electricity inside a computer chip, made of copper in place of aluminum. | w:Copper interconnects | Copper interconnects are used in integrated circuits | w:Copper interconnects | The transition from aluminium to copper | w:Copper interconnects | use less energy to pass electricity through them
+x| As chips shrank, the aluminum lines held the electricity back more and more, so signals came late and power was lost. | shmj-426 | as the miniaturization progressed, the electrical resistance of interconnects increased and signal delays on the signal lines and power loss on the power lines | shmj-426 | Al-based materials had always been used as interconnect materials
+x| Copper lines could not be cut in the usual way, so makers cut grooves first and fill them with copper. | w:Copper interconnects | copper could not be patterned by the previous techniques | shmj-426 | grooves and holes are made in the portion of the insulation film where the interconnect is to be formed | shmj-426 | is embedded in the groove
 d| ibm-copper | IBM wowed the world in 1997 with a new breed of semiconductor made with copper
 t| made
 s| Copper leaks atoms into silicon and corrupts it, so it was called a killer of chips. | ibm-copper | copper effectively leaks atoms and corrupts silicon’s electrical properties, potentially rendering it useless
@@ -363,8 +395,12 @@ W| 30 | Scientists knew copper was better, but it corrupts silicon and was hard 
 <| electroplating | A current lays the copper into the grooves, the same way a thin skin of silver is put on a cheaper metal. | ibm-copper | scientists settled on a third option, electrolytic plating, an impractical but familiar — and surprisingly successful — approach
 <| chip | It replaces the aluminum wires of the first chips. | shmj-426 | From the beginning of LSI development, Al-based materials had always been used as interconnect materials
 
-@water-lens-printing | Chips printed through water | 2003 | 2002 to 2004 | Taiwan, Japan and the Netherlands | elec | A film of pure water between the lens and the wafer lets the same light draw finer lines.
+@water-lens-printing | Immersion lithography | 2003 | 2002 to 2004 | Taiwan, Japan and the Netherlands | elec | A film of pure water between the lens and the wafer lets the same light draw finer lines.
+a| Chips printed through water
 =| shmj-414 | The liquid immersion exposure technique is to fill the gap between the lens and the wafer with pure water. | shmj-2470 | the NA can be increased to more than 1 if the refractive index is greater than 1
+x| Immersion lithography is a way to make computer chips: light prints the tiny pattern, and it passes through water on its way to the chip. | w:Immersion lithography | light travels down through a system of lenses and then a pool of water before reaching the photoresist on top of the wafer
+x| Chip makers wanted finer lines, but with only air under the lens they had come to a limit. | shmj-414 | further increase in NA reached the limit | shmj-2470 | cannot exceed 1 as far as the medium between the lens and the wafer is air
+x| Water bends light more than air does, and so the parts on the chip can be made smaller. | w:Immersion lithography | By using a liquid with a higher refractive index than air, immersion lithography allows for smaller features to be created on the wafer
 d| shmj-2470 | TSMC proposed an immersion lithography system using ArF light at SPIE in 2002
 d| shmj-2470 | ASML started to deliver a prototype immersion scanner (1150i) in 2003, and commercialized the TWINSCAN XT: 1250i in 2004.
 t| made
@@ -374,8 +410,13 @@ W| 23 | The idea had been about since 1980. Shorter light kept doing the job, un
 <| deep-light-printing | It prints with flashes of laser light, as earlier chip printers did, and the water makes the lines finer. | shmj-414 | a technique to raise the NA while maintaining the ArF light source
 <| stepper | It is the camera that prints a wafer chip by chip, with water held between its lens and the wafer. | shmj-2470 | Nikon proposed the system called the Local Fill method, in which the immersion liquid was held only between the exposure area and the lens
 
-@metal-gate | New skin for the gate | 2007 | 2007 | US and Japan | elec | A thicker film that acts like a thin one stops the current that leaked through the glass skin.
+@metal-gate | High-k metal gate transistor | 2007 | 2007 | US and Japan | elec | A thicker film that acts like a thin one stops the current that leaked through the glass skin.
+a| New skin for the gate
 =| shmj-424 | to make effective electrical thickness thinner by increasing the dielectric constant, while maintaining the physical film thickness
+x| A high-k metal gate is a new build of the transistor, the tiny switch in a computer chip. | spectrum-highk | a key component of the infinitesimal transistors on those chips, called the gate stack | spectrum-highk | swapping the silicon gate for one made of metal
+x| The gate is the part that controls the switch, and a thin film keeps it apart from the path of the current. | w:MOSFET | It has an insulated gate, the voltage of which determines the conductivity of the device | spectrum-highk | electrically isolates the transistor's gate from the channel through which current flows when the transistor is on
+x| That film had been made thinner and thinner, until at five atoms it leaked and wasted power. | spectrum-highk | That insulating layer has been slimmed and shrunk with each new generation | spectrum-highk | at a thickness of five atoms, the insulation was already a problem, wasting power by letting electrons rain through it
+x| The cure was a thicker film of another material. | spectrum-highk | involved thickening the insulator with more atoms, but of a different type, to give it better electrical properties
 d| spectrum-highk | Microprocessors coming out this fall are the result of the first big redesign in CMOS transistors since the late 1960s Mark T. ... 01 Oct 2007
 d| shmj-424 | it was first adopted for 45nm processors by Intel
 t| made
@@ -389,8 +430,9 @@ s| It did not go well with a silicon gate, so metal came back after some forty y
 a| Wires straight through the chip
 =| shmj-1601 | stacks memory chips three-dimensionally using through-silicon-via (TSV) technology
 x| A through-silicon via is an electric connection that runs straight through a chip, from one face to the other. | w:Through-silicon via | is a vertical electrical connection (via) that passes completely through a silicon wafer or die
+x| Chips are stacked on top of each other to save space, but wires along the edges of the stack make it longer and wider again. | w:Through-silicon via | two or more dies stacked vertically so that they occupy less space | w:Through-silicon via | the stacked chips are wired together along their edges; this edge wiring slightly increases the length and width of the package
+x| Straight through the chips no such wires are needed, and the path is shorter. | w:Through-silicon via | TSVs replace edge wiring by creating vertical connections through the body of the dies | w:Through-silicon via | the length of the connections becomes shorter
 x| It is a hole through the silicon with a material in it that carries current. | patent-shockley-wafer | holes which extend through the wafer | patent-shockley-wafer | Conductive material maybe introduced into the holes
-x| Chips can also be joined in other ways, for example with wires, but straight through the chip the path is shorter. | w:Through-silicon via | used as an alternative to wire-bond and flip chips | w:Through-silicon via | the length of the connections becomes shorter
 d| shmj-560 | In August 2009 Elpida Memory announced that higher density DRAM memory modules would be realized by use of multi-stacking technology such as TSV
 d| lau-tsv | filed on October 23, 1958 and granted on July 17, 1962 by William Shockley
 t| made
@@ -412,8 +454,12 @@ s| By 2020 a chip had 112 layers. | kioxia-history | Announced 112-layer 512Gbit
 <| flash-memory | It is flash memory, with its cells piled up in layers instead of laid out flat. | samsung-vnand | For the past 40 years, conventional flash memory has been based on planar structures
 <| dry-etch | The deep hole that joins the layers is made by etching, which eats straight down through them. | samsung-vnand | using special etching technology that connects the layers electronically by punching holes
 
-@pinned-photodiode | Pixel without a ghost | 1980 | 1980 | Japan | glass | Each spot of a camera chip empties itself fully, so nothing of the last picture stays in the next.
+@pinned-photodiode | Pinned photodiode | 1980 | 1980 | Japan | glass | Each spot of a camera chip empties itself fully, so nothing of the last picture stays in the next.
+a| Pixel without a ghost
 =| shmj-1005 | completely transfers the signal charges | shmj-1005 | realizing image lag free operation
+x| A pinned photodiode is the tiny part in each dot of a camera chip that turns light into an electric signal. | w:Active-pixel sensor | each pixel sensor unit cell has a photodetector (typically a pinned photodiode) | w:Photodiode | It produces an electrical current when it absorbs photons
+x| Early camera chips had a fault called lag: a part of the electric charge of one picture was left behind when the next one was taken. | w:Image sensor | Early CCD sensors suffered from shutter lag | w:Photodiode | lag can be eliminated if the signal carriers could be transferred from the photodiode
+x| This one is built so that all of its charge moves out each time. | shmj-1005 | completely transfers the signal charges | shmj-1005 | realizing image lag free operation
 d| shmj-1005 | In 1980, NEC analyzed in detail the relationship between the electric potential of the N layer of a photodiode
 t| made
 s| It also gives much smaller dark current, because a surface layer reduces the effect of centers that make stray charge. | shmj-1005 | much smaller dark current due to reduced influence of GR center on the light receiving surface
@@ -456,8 +502,12 @@ s| When he tested its safety he used a place built for testing explosives. | nob
 <| oil-refinery | The carbon was petroleum coke, which the oil industry leaves over from the refinery. | nobel-battery | tried using petroleum coke, a by-product of the oil industry
 P| lithium-battery | It is the carbon plate that takes in the lithium ions. | nobel-battery | in the anode he used a carbon material, petroleum coke, which can also intercalate lithium ions
 
-@iron-phosphate-plate | Iron phosphate plate | 1996 | Filed in 1996 | United States | elec | A plus side for lithium batteries made from iron and phosphate, which are cheap and clean, in place of cobalt.
+@iron-phosphate-plate | Lithium iron phosphate battery plate | 1996 | Filed in 1996 | United States | elec | A plus side for lithium batteries made from iron and phosphate, which are cheap and clean, in place of cobalt.
+a| Iron phosphate plate
 =| patent-iron-phosphate | FePO4 material of the present invention represents a cathode of good capacity and contains inexpensive, environmentally benign elements | nobel-battery | John Goodenough has replaced the cobalt oxide with iron phosphate
+x| This plate is the plus side of a lithium battery that can be charged again, and it is made of lithium, iron and phosphate. | w:Lithium iron phosphate | is used as a positive electrode material (cathode) | w:Lithium iron phosphate battery | is a type of lithium-ion battery using lithium iron phosphate
+x| Other plates used the metals cobalt or nickel, which are expensive. | patent-iron-phosphate | Layered oxides using Co and/or Ni are expensive
+x| A battery without them costs less, and it is less likely to overheat by itself than one with cobalt. | w:Lithium iron phosphate | do not contain nickel or cobalt, which lowers the cost of the battery | w:Lithium iron phosphate | are less susceptible to thermal runaway reactions like those in lithium cobalt batteries
 d| patent-iron-phosphate | provisional patent application No. 60/016,060, filed Apr. 23, 1996
 t| made
 s| The aim was a battery made from metals that cost little and do not pollute. | patent-iron-phosphate | An inexpensive, non-polluting transition-metal atom would make the battery environmentally benign
@@ -482,9 +532,9 @@ P| radio | It stores charge in a radio sender. | capacitor-history | with princi
 @aluminium-capacitor | Aluminum capacitor | 1896 | Patent asked for in January 1896 | place not recorded | elec | A capacitor with an aluminum plate and a liquid electrolyte. Its insulating skin is a coating of aluminum oxide grown on the metal.
 =| capacitor-history | Charles Pollak was granted a patent for a borax electrolyte aluminum (Al) electrolytic capacitor | capacitor-history | inability to grow the aluminum oxide coating sufficiently thick
 x| An aluminum capacitor is a small part of a radio or another electric device, and it stores a little electricity. | w:Capacitor | is a device that stores electrical energy by accumulating electric charges on two closely spaced surfaces | capacitor-history | the first wet electrolytic capacitors appeared in radios in the late 1920s
-x| It has two sides that must not touch: one is aluminum, and the other is an electrolyte, a stuff that is not a metal but lets current through. | capacitor-history | a borax electrolyte aluminum (Al) electrolytic capacitor | echem-capacitor | one or both of the "plates" is a non-metallic conductive substance, an electrolyte
-x| What keeps them apart is a skin that is grown out of the aluminum itself. | echem-capacitor | The dielectric material of electrolytic capacitors is produced from the anode metal itself | echem-capacitor | In order to keep the charges separate, the medium between the anode and cathode, called the dielectric, must be non-conductive
-x| Capacitors are used, among other things, to make the current from a power supply smooth. | w:Capacitor | In analog filter networks, they smooth the output of power supplies
+x| It holds more than other ordinary capacitors of the same size, which makes it good for smoothing the current from a power supply. | w:Capacitor types | the highest capacitance density of conventional capacitors due to the thin dielectric | w:Capacitor types | The large capacitance per unit volume of electrolytic capacitors make them valuable | w:Capacitor | In analog filter networks, they smooth the output of power supplies
+x| One side is aluminum, and the other is an electrolyte, a stuff that is no metal but lets current through. | capacitor-history | a borax electrolyte aluminum (Al) electrolytic capacitor | echem-capacitor | one or both of the "plates" is a non-metallic conductive substance, an electrolyte
+x| What keeps them apart is a very thin skin that is grown out of the aluminum itself. | echem-capacitor | The dielectric material of electrolytic capacitors is produced from the anode metal itself | echem-capacitor | the extremely small, uniform thickness of the anodically formed metallic oxide
 d| thinkpat-pollak | Early Patents of Charles Pollack related to Electrolytic Capacitor were GB189601069 - Filed 1896-01-15 | w:Karol Pollak | In 1896, Pollak invented the electrolytic capacitor.
 t| made
 s| Karol Pollak thought of it in 1896. His British patents call him Charles. The part reached radios only about 30 years later. | w:Karol Pollak | In 1896, Pollak invented the electrolytic capacitor. | w:Karol Pollak | his patents, which were released under the anglicised version of his name, Charles Pollak | capacitor-history | the first wet electrolytic capacitors appeared in radios in the late 1920s
@@ -497,8 +547,8 @@ P| radio | It stores charge inside the set. | capacitor-history | the first wet 
 @ceramic-capacitor | Ceramic capacitor | 1926 | About 1926 | Germany | elec | A small piece of fired mineral between metal plates that stores charge. Its later forms are the mainstay in microelectronics.
 =| capacitor-history | Capacitors based on titanium dioxide (rutile) were available commercially around 1926 | capacitor-history | At present, barium titanate-based MLCC are the mainstay in microelectronics
 x| A ceramic capacitor is a small electric part that holds a charge of electricity for a while. | w:Ceramic capacitor | is a fixed-value capacitor where the ceramic material acts as the dielectric | w:Capacitor | is a device that stores electrical energy by accumulating electric charges
+x| Radios need such parts, for example to tune in to one station, so when radio came, there was a demand for them. | w:Capacitor | In resonant circuits they tune radios to particular frequencies | w:Capacitor | the invention of wireless (radio) created a demand for standard capacitors
 x| It is a stack of thin layers: metal, then ceramic, which is baked like a china cup, then metal again. | w:Ceramic capacitor | constructed of two or more alternating layers of ceramic and a metal layer
-x| Current cannot cross the ceramic, so charge gathers on the metal on each side. | w:Ceramic capacitor | non-conductive materials such as glass, porcelain, paper and mica have been used as insulators | w:Capacitor | causing a net positive charge to collect on one plate and net negative charge to collect on the other plate
 x| Older ones had mica between the metal, a mineral from the ground, and there is only so much of it. | w:Ceramic capacitor | Mica dielectric capacitors were invented in 1909 | w:Ceramic capacitor | Mica is a natural material and not available in unlimited quantities
 d| capacitor-history | Capacitors based on titanium dioxide (rutile) were available commercially around 1926
 t| made
@@ -520,6 +570,9 @@ s| Ceramic and metal are cast as thin tapes, stacked, and fired together. | capa
 
 @tantalum-capacitor | Dry tantalum capacitor | 1953 | Filed in April 1953 | New Jersey, US | elec | A sponge of tantalum metal, skinned with oxide and filled with a solid instead of a liquid, that stores much charge in a small space.
 =| patent-tantalum | is impregnated with a semiconductive material constituting a solid electrolyte in intimate contact with the anodic film
+x| A tantalum capacitor is a tiny part for electronic circuits that stores electric charge, made from a pellet of the metal tantalum. | w:Capacitor | is a device that stores electrical energy by accumulating electric charges | w:Tantalum capacitor | It consists of a pellet of porous tantalum metal
+x| The pellet is full of tiny holes, which give it a huge surface, and that lets a small part hold a lot. | w:Tantalum capacitor | have a much larger total surface area compared to a smooth surface of the same overall dimensions | w:Tantalum capacitor | This surface area increase boosts the capacitance value
+x| Bell Laboratories wanted a small capacitor to go with its newly invented transistor, because the others were bulky and worked badly in the cold. | nasa-tantalum | invented by Bell Laboratories in the early 1950s as a miniaturized, low-voltage support component for circuits employing their newly invented transistor | nasa-tantalum | they were dramatically bulky by today’s standards | nasa-tantalum | with a wet electrolyte is poor lowtemperature performance
 d| patent-tantalum | DRY ELECTROLYTIC DEVICE Filed April 2, 1953 | patent-tantalum | Berkeley Heights, N.J., assignors to Bell Telephone Laboratories
 t| made
 s| Older capacitors of this kind held a liquid or a paste, like a small wet battery. | patent-tantalum | are made up of a filmed anode, a liquid or paste electrolyte, and a cathode, which may be the enclosing can of the capacitor
@@ -528,8 +581,12 @@ s| Then they filled the holes with a dry material that carries current. | patent
 s| The makers of the transistor wanted a small part for low voltage to go with it. | nasa-tantalum | as a miniaturized, low-voltage support component for circuits employing their newly invented transistor
 <| aluminium-capacitor | It is the wet capacitor with the liquid taken out. | patent-tantalum | constitutes a solid electrolyte counter part of the liquid electrolyte of the conventional electrolytic capacitor
 
-@quartz-oscillator | Quartz beat | 1921 | 1921 | Connecticut, US | time | A slice of quartz that shivers at one exact rate and keeps a radio, a watch or a computer in time.
+@quartz-oscillator | Crystal oscillator | 1921 | 1921 | Connecticut, US | time | A slice of quartz that shivers at one exact rate and keeps a radio, a watch or a computer in time.
+a| Quartz beat
 =| w:Crystal oscillator | is an electronic oscillator circuit that uses a piezoelectric crystal as a frequency-selective element
+x| A crystal oscillator is a small electric circuit that uses a piece of quartz to give a very steady beat. | w:Crystal oscillator | is an electronic oscillator circuit that uses a piezoelectric crystal as a frequency-selective element | w:Crystal oscillator | it maintains that frequency with high stability
+x| Every radio station has to stay on its own frequency, its place on the dial, but the circuits used before crystals slid off it. | w:Crystal oscillator | Prior to crystals, radio stations controlled their frequency with tuned circuits, which could easily drift off frequency | w:Crystal oscillator | Since broadcast stations were assigned frequencies only 10 kHz (Americas) or 9 kHz (elsewhere) apart
+x| Electricity makes the quartz bend, and as it springs back it gives a little electricity in return. | w:Crystal oscillator | causes it to change shape; when the voltage is removed, the crystal generates a small voltage as it elastically returns to its original shape
 d| w:Crystal oscillator | Cady built the first quartz crystal oscillator in 1921
 d| patent-cady | METHOD OF MAINTAINING ELECTRIC CURRENTS OF CONSTANT FREQUENCY FiledMay 28. 1921
 t| made
@@ -545,8 +602,9 @@ W| 41 | The effect was known from 1880 and first studied for sonar in the First 
 a| Receiver that shifts the station
 =| patent-armstrong-superhet | down to some predetermined and lower value of readily amplifiable high frequency current | w:Superheterodyne receiver | the superheterodyne became the standard
 x| A superheterodyne receiver is a radio that changes the waves of every station to one fixed speed of swinging before it makes them stronger. | w:Superheterodyne receiver | is a radio receiver that uses heterodyning to convert incoming radio-frequency (RF) signals to a fixed intermediate frequency (IF) | w:Superheterodyne receiver | The signal is then amplified and filtered at that fixed frequency
-x| To do this, the radio makes a wave of its own, mixes it with the one from the station and keeps the difference between the two. | w:Superheterodyne receiver | The incoming signal was combined with a locally generated oscillation (LO) in a mixer stage | w:Superheterodyne receiver | The difference frequency, termed the intermediate frequency (IF), retained the original signal information
-x| Many earlier radios had several knobs that all had to be set together to find a station. | w:Superheterodyne receiver | Many earlier sets required several tuning controls to be adjusted together
+x| The waves that reach a radio are very weak, and early radios could not make them much stronger. | w:Superheterodyne receiver | Incoming radio signals are very weak, and early sets were limited by the available means of amplification
+x| This radio makes a wave of its own, mixes it with the one from the station and keeps the difference between the two. | w:Superheterodyne receiver | The incoming signal was combined with a locally generated oscillation (LO) in a mixer stage | w:Superheterodyne receiver | The difference frequency, termed the intermediate frequency (IF), retained the original signal information
+x| That slower wave is easy to make stronger. | patent-armstrong-superhet | some predetermined and lower value of readily amplifiable high frequency current
 d| patent-armstrong-superhet | Application filed by Individual filed ... 1919-02-08
 d| w:Superheterodyne receiver | Schottky also filed a related patent in 1918
 d| w:Superheterodyne receiver | French engineer Lucien Lévy filed a patent application for the superheterodyne principle in August 1917
@@ -560,6 +618,9 @@ s| By the Second World War it was seen as the best way to build a radio. | w:Sup
 
 @tuned-circuit | Tuned circuit | 1897 | Patent asked for in May 1897 | England | word | A coil and a store of charge that together answer to one frequency, so a receiver hears one sender and ignores the rest.
 =| patent-lodge | individual messages can be transmitted | patent-lodge | a resonator or absorber of definite frequency or pitch
+x| A tuned circuit is a wire coil joined to a capacitor, a part that holds electric charge, and it picks out one radio frequency. | w:Resonance | a tuned circuit, consisting of a capacitor (C) and an inductor (L) connected together | w:Resonance | tuned circuits in radios and TVs that allow radio frequencies to be selectively received
+x| With it, a message can go to one station and leave the others in peace. | patent-lodge | without disturbing the receiving appliances at other stations which are tuned or timed or syntonized to a different frequency
+x| The charge runs back and forth through the coil, always at the same pace, like a swing. | w:Resonance | Charge flows back and forth between the capacitor plates through the inductor | w:Resonance | occurs in an electric circuit at a particular resonant frequency
 d| w:Oliver Lodge | Improvements in Syntonized Telegraphy without Line Wires | w:Oliver Lodge | filed: 10 May 1897, granted: 10 August 1898
 t| made
 s| Oliver Lodge wanted to send to one person without disturbing the rest. | patent-lodge | without disturbing the receiving appliances at other stations which are tuned or timed or syntonized to a different frequency
@@ -569,6 +630,9 @@ s| He added a coil so that the waves rang on at one pitch, like a bell and not a
 
 @metal-rectifier | Copper disc rectifier | 1925 | Filed in January 1925 | United States | elec | Copper with a baked skin of its own oxide, which lets current through one way. It could charge a battery from alternating current.
 =| patent-grondahl | rectification is believed to be due solely to the combination of cuprous oxide and copper in intimate contact | patent-grondahl | the battery may be charged from'a source of alternating current
+x| A metal rectifier is an electrical part that turns alternating current, which keeps changing its direction, into current that flows only one way. | w:Metal rectifier | is an early type of semiconductor rectifier | w:Rectifier | converts alternating current (AC), which periodically reverses direction, to direct current (DC), which flows in only one direction
+x| A battery is charged with the one-way kind, so chargers needed such a part, and so did radios. | w:Direct current | Direct current has many uses, from the charging of batteries | w:Metal rectifier | in devices such as radios and battery chargers
+x| It is made of metal discs like washers, and in this one they are copper with a layer of oxide. | w:Metal rectifier | consist of washer-like discs of different metals, either copper (with an oxide layer to provide the rectification)
 d| patent-grondahl | copper Prior art date 1925-01-07
 t| made
 s| The recipe was to heat the copper in an atmosphere with oxygen until its surface turned to oxide. | patent-grondahl | oxidizing the ... at a relatively ... temperature in an atmosphere containing oxygen
@@ -579,9 +643,9 @@ s| Some copper sheets worked well on one side and badly on the other. | patent-g
 a| Cable within a tube
 =| patent-coax | the guided transmission and utilization of a very wide band of frequencies | patent-coax | a second tubular conductor 12 concentrically mounted with respect to the tube 10
 x| A coaxial cable is an electric cable with one wire in the middle and a metal tube around it. | w:Coaxial cable | an inner center conductor surrounded by a concentric conducting shield | patent-coax | outer tubular conductor 10 of copper
+x| Television needed a line that could carry a far wider range of signals than telephone calls do, and this cable could. | patent-coax | telephony perhaps a few thousand cycles, television may require transmission of bands hundreds of thousands of cycles in Width | patent-coax | occupy the entire frequency spectrum of the concentric conductor structure
 x| Between the two lies a layer that carries no current. | w:Coaxial cable | with the two separated by a dielectric (insulating material)
 x| It carries fast signals, and little of them is lost on the way. | w:Coaxial cable | used to carry high-frequency electrical signals with low losses
-x| It brings cable television, and it joins radios to their antennas. | w:Coaxial cable | cable television signals, and connecting radio transmitters and receivers to their antennas
 d| patent-coax | Application filed by American Telephone and Telegraph Co Inc filed ... 1929-05-23
 t| made
 s| Telephone wires were fine for voices but not for moving pictures. | patent-coax | telephony perhaps a few thousand cycles, television may require transmission of bands hundreds of thousands of cycles
@@ -590,8 +654,11 @@ s| Lloyd Espenschied and Herman Affel saw that a line wide enough for television
 ~| tv | A television picture takes far more room on a line than a voice does, and this cable carries a very wide band. | patent-coax | The art of television in particular has emphasized the need for transmission
 <| telephone | It is a telephone line of a new shape, and it can carry hundreds of calls at once. | patent-coax | hundreds of telephone channels
 
-@thermistor | Heat-sensing resistor | 1930 | 1930 | place not recorded | elec | A small part whose resistance drops as it warms, so a circuit can feel temperature.
+@thermistor | Thermistor (heat-sensing resistor) | 1930 | 1930 | place not recorded | elec | A small part whose resistance drops as it warms, so a circuit can feel temperature.
 =| chm-faraday | special resistors that exhibit a decrease in electrical resistance (or an increase in conductivity) with an increase in temperature
+x| A thermistor is a small electric part that lets more or less current through, depending on how warm it is. | w:Thermistor | resistor in which the resistance is strongly dependent on temperature
+x| So it can be used as a small electric thermometer. | w:Thermistor | The varying resistance with temperature allows these devices to be used as temperature sensors
+x| The effect had been known since 1833, but the parts were hard to make, and nobody sold them until the 1930s. | w:Thermistor | was discovered in 1833 by Michael Faraday | w:Thermistor | Because early thermistors were difficult to produce | w:Thermistor | commercial production of thermistors did not begin until the 1930s
 d| w:Thermistor | invented by Samuel Ruben in 1930
 t| made
 s| Michael Faraday saw the effect in 1833 in silver sulfide: heated by a lamp, it conducted better. | w:Thermistor | The first NTC thermistor was discovered in 1833 by Michael Faraday, who reported on the semiconducting behavior of silver sulfide | chm-faraday | On applying a lamp ... the conducting power rose rapidly with the heat
@@ -599,8 +666,12 @@ s| Metals do the opposite, and he called it an extraordinary case. | chm-faraday
 W| 97 | Early ones were hard to make, and there was little use for them. | w:Thermistor | Because early thermistors were difficult to produce and applications for the technology were limited, commercial production of thermistors did not begin until the 1930s
 <| ohms-law | It is a resistor whose resistance falls as it warms, and resistance had been a measured number since Ohm's law. | chm-faraday | special resistors that exhibit a decrease in electrical resistance
 
-@phase-lock | Loop that keeps step | 1932 | 1932 | France | elec | A circuit that watches another signal and nudges itself until the two beat together. It is used for clock sync, demodulation and frequency synthesis.
+@phase-lock | Phase-locked loop | 1932 | 1932 | France | elec | A circuit that watches another signal and nudges itself until the two beat together. It is used for clock sync, demodulation and frequency synthesis.
+a| Loop that keeps step
 =| w:Phase-locked loop | These properties are used for clock synchronization, demodulation, frequency synthesis, clock multipliers, and signal recovery from a noisy communication channel
+x| A phase-locked loop is an electronic circuit that keeps its own steady beat in step with the beat of a signal from outside. | w:Phase-locked loop | a control system that generates an output signal whose phase is fixed relative to the phase of an input signal
+x| In 1932 radio builders wanted a receiver with fewer circuits to tune, but the part that made its beat soon drifted off. | w:Phase-locked loop | the phase-lock loop in 1932, when British researchers developed an alternative | w:Phase-locked loop | an alternative receiver circuit that required fewer tuned circuits than the superheterodyne receiver | w:Phase-locked loop | Since the local oscillator would rapidly drift in frequency
+x| So the circuit compares the two beats and corrects its own until they match. | w:Phase-locked loop | compares the phase of the VCO's output signal with the phase of periodic input reference signal | w:Phase-locked loop | to adjust the oscillator's frequency to match the phase
 d| w:Phase-locked loop | The technique was described in 1932, in a paper by Henri de Bellescize, in the French journal L'Onde Électrique
 t| made
 s| In the 1600s Christiaan Huygens saw two pendulum clocks fall into step by themselves. | w:Phase-locked loop | Spontaneous synchronization of weakly coupled pendulum clocks was noted by the Dutch physicist Christiaan Huygens as early as 1673
@@ -608,8 +679,12 @@ s| Work toward it in 1932 came from British researchers who built a rival to the
 s| It spread widely once the whole loop came on one cheap chip in 1969. | w:Phase-locked loop | In 1969, Signetics introduced a line of low-cost monolithic integrated circuits like the NE565
 <| superhet | It began as a new form of the radio receiver of that time, with fewer parts to tune. | w:Phase-locked loop | an alternative to Edwin Armstrong's superheterodyne receiver, the Homodyne or direct-conversion receiver
 
-@insulated-gate-power | Switch for big motors | 1982 | 1980 to 1986 | United States and Japan | power | A power chip that a small voltage turns on and off, for air conditioners, washing machines and fridges.
+@insulated-gate-power | IGBT (insulated-gate bipolar transistor) | 1982 | 1980 to 1986 | United States and Japan | power | A power chip that a small voltage turns on and off, for air conditioners, washing machines and fridges.
+a| Switch for big motors
 =| shmj-325 | IGBT is widely used as a most suitable device for inverter application | shmj-325 | Since the gate drive of MOSFET is easy, not easily damaged, and the switching frequency can be set high
+x| An IGBT is an electronic switch for strong currents, used to control the motors of trains, electric cars and air conditioners. | w:Insulated-gate bipolar transistor | power semiconductor device primarily forming an electronic switch | w:Insulated-gate bipolar transistor | motor control in trains, electric cars, and variable-speed refrigerators and air conditioners
+x| An older switch, the MOSFET, held the current back more and more when it was built for higher voltages. | shmj-325 | since the MOSFET is a unipolar type device, it has a disadvantage that the ON-resistance value rapidly increases with the increase in
+x| Engineers looked for a way to lower that resistance, and in 1980 the basic form of the IGBT was shown. | shmj-325 | For the purpose of reducing the ON-resistance value of the high voltage power MOSFET | shmj-325 | showed the basic IGBT structure in 1980
 d| shmj-325 | Baliga of GE fabricated the first prototype and announced the result in 1982
 d| shmj-325 | showed the basic IGBT structure in 1980
 t| made
@@ -623,7 +698,7 @@ P| washing-machine | It is the power switch in the inverter of a washing machine
 a| Laser in a crystal
 =| patent-hall-laser | provide semiconductor diode devices adapted for the production of stimulated coherent radiation | shmj-338 | Electron injection laser oscillation in the GaAs p-n junction | shmj-338 | the operation was limited to the pulse operation at the liquid temperature (77K)
 x| A laser diode is a laser made from one crystal, and electric current makes it shine. | patent-hall-laser | is generally monocrystalline | w:Laser diode | in which a diode pumped directly with electrical current can create lasing conditions
-x| A laser gives a thin beam that stays narrow over a long way. | w:Laser | It also allows a laser beam to stay narrow over great distances
+x| Lasers before it needed very complicated equipment and wasted much of their power, and its maker wanted a simple one. | patent-hall-laser | been subject to low efficiencies and has required extremely complicated equipment | patent-hall-laser | to provide a source of stimulated coherent radiation which is of simple construction
 x| The crystal has two layers, and the light is made in the very thin joint between them. | patent-hall-laser | N and P-type regions separated by a very thin intermediate or junction region
 x| Such lasers now read the price code in a shop, play discs and send messages through glass threads. | w:Laser diode | fiber-optic communications, barcode readers, laser pointers, CD/DVD/Blu-ray disc reading/recording
 d| shmj-338 | Electron injection laser oscillation in the GaAs p-n junction was confirmed in several groups since about 1962
@@ -639,9 +714,8 @@ s| Two faces of the crystal are polished exactly parallel, so that the light bou
 a| Laser at room temperature
 =| nobel-hetero | Semiconductor lasers based on heterostructures are used in fibre-optical communication ... as reading heads in CD players, as bar-code readers
 x| A laser diode is a crystal so small that it fits on the eye of a needle, and an electric current makes it give off laser light. | w:Laser diode | The laser diode chip removed and placed on the eye of a needle for scale | w:Laser diode | a diode pumped directly with electrical current can create lasing conditions
-x| Laser light is so orderly that it can be brought together in one tiny spot. | w:Laser | it emits light that is coherent | w:Laser | allows a laser to be focused to a tight spot
-x| The first of these crystals needed a very strong current, and worked only in short flashes and in great cold. | shmj-338 | since the oscillation threshold current value was as high as 100kA/cm2 | shmj-338 | the operation was limited to the pulse operation at the liquid temperature (77K)
-x| The new one has a thin layer between two layers of another crystal, which hold the current's electrons in the middle, so far less current is enough. | shmj-338 | form a sandwich structure of p-type AlGaAs and n-type AlGaAs on the both sides of GaAs active layer | shmj-338 | it was important to confine injected electrons in the active region to lower the threshold | shmj-338 | The threshold current dropped to 2.5 kA/cm2, achieving room temperature CW operation
+x| People hoped to send messages with its light, but the first ones needed a very strong current, and worked only in short flashes and in great cold. | shmj-338 | was expected as a light source of optical communication | shmj-338 | since the oscillation threshold current value was as high as 100kA/cm2 | shmj-338 | the operation was limited to the pulse operation at the liquid temperature (77K)
+x| The new one holds the current's electrons in a thin middle layer, so it needs far less current and shines without a break in an ordinary room. | shmj-338 | it was important to confine injected electrons in the active region to lower the threshold | shmj-338 | The threshold current dropped to 2.5 kA/cm2, achieving room temperature CW operation | nobel-hetero | heterostructure lasers became able to work continuously at room temperatures
 d| nobel-hetero | A technological breakthrough occurred around 1970 when heterostructure lasers became able to work continuously at room temperatures
 t| made
 s| Zhores Alferov in Leningrad and Herbert Kroemer in California both proposed the sandwich in 1963, without knowing of each other. | nobel-hetero | proposed in 1963, independently of each other, the principle for the heterostructure laser
@@ -652,8 +726,12 @@ s| At Bell Labs, Morton Panish grew the layers with a method called the sliding 
 <| crystal-layer | The sandwich is one crystal grown on top of another. | shmj-338 | only liquid phase method (LPE: Liquid Phase Epitaxial) was possible for GaAs epitaxial
 P| compact-disc | It is the light that reads the disc. | nobel-hetero | as reading heads in CD players
 
-@surface-laser | Laser that shines upward | 1988 | 1988 | Tokyo, Japan | glass | A laser that shines straight up from the face of a chip, so many can sit side by side on one chip.
+@surface-laser | VCSEL (surface-emitting laser) | 1988 | 1988 | Tokyo, Japan | glass | A laser that shines straight up from the face of a chip, so many can sit side by side on one chip.
+a| Laser that shines upward
 =| shmj-311 | emits laser light from the semiconductor surface
+x| A VCSEL is a tiny laser on a chip whose beam comes out of the top. | w:Vertical-cavity surface-emitting laser | is a type of semiconductor laser diode with laser beam emission perpendicular from the top surface
+x| Other chip lasers shine out of the side, so they cannot be tested until they are finished, and a bad one is wasted work. | shmj-311 | An ordinary laser is an edge emission type laser which emits laser light from an end of the cavity | w:Vertical-cavity surface-emitting laser | Edge-emitters cannot be tested until the end of the production process | w:Vertical-cavity surface-emitting laser | the production time and the processing materials have been wasted
+x| This kind can be tested while it is being made, and tens of thousands are made together on one round plate. | w:Vertical-cavity surface-emitting laser | can be tested at several stages throughout the process | w:Vertical-cavity surface-emitting laser | tens of thousands of VCSELs can be processed simultaneously on a three-inch gallium arsenide wafer
 d| shmj-311 | was invented by Iga of Tokyo Institute of Technology in 1988
 t| made
 s| Older chip lasers shone from a cracked edge, which had to serve as the mirror. | shmj-311 | cleaved chip edges as reflecting mirrors
@@ -680,6 +758,9 @@ s| It was meant for supercomputers, but it needed great cold for that and found 
 
 @gallium-nitride-switch | Gallium nitride transistor | 2003 | 2003 to 2010, as a product | Japan | power | A tougher crystal than silicon that switches fast at high voltage. It serves phone masts and small power supplies.
 =| shmj-332 | GaN crystal has a high potential as a high frequency high output device
+x| A gallium nitride transistor is a tiny electric switch and amplifier made from a crystal called gallium nitride. | w:Transistor | is a semiconductor device used to amplify or switch electrical signals and power | w:High-electron-mobility transistor | gallium nitride HEMTs have attracted attention due to their high-power performance
+x| Power transistors of silicon switch more slowly and waste more energy. | pmc-gan-hemt | can provide faster switching than silicon power transistors, meaning they have a much lower energy loss
+x| That is why a fast phone charger with this crystal can be small enough to carry about. | pmc-gan-hemt | the fast charger made by a GaN power IC is small in size, easy to carry
 d| shmj-332 | 2003 Development of a gallium-nitride HEMT for W-CDMA base stations
 d| shmj-332 | International Rectifier released an enhancement type GaN HEMT DCDC converter in February 2010
 t| made
@@ -689,8 +770,12 @@ s| Stray electrons caught at its surface choked the current until a team at Fuji
 <| blue-led | Lamps came first: the hunt for blue light taught people to grow this crystal. | shmj-332 | Since the success of InGaN/GaN blue LED in 1993, the GaN based crystal technology made great progress
 <| inside-devices-fast-channel | Its electrons run in a very pure layer with little in their way, as in the earlier transistor with a clean lane. | shmj-332 | in AlGaN / GaN HEMT structure, two-dimensional electron gas channel is generated and electron mobility is high
 
-@back-lit-sensor | Sensor lit from behind | 2008 | Announced in June 2008, for small cameras | Japan | glass | A camera chip turned over and ground thin, so light reaches it from the back with no wiring in the way. It gave clear pictures even in the dark.
+@back-lit-sensor | Back-illuminated sensor | 2008 | Announced in June 2008, for small cameras | Japan | glass | A camera chip turned over and ground thin, so light reaches it from the back with no wiring in the way. It gave clear pictures even in the dark.
+a| Sensor lit from behind
 =| shmj-1001 | capable of efficiently taking light from the back side without being disturbed by metal wiring
+x| A back-illuminated sensor is a camera chip that is built to catch more light, so that pictures taken in the dark come out better. | w:Back-illuminated sensor | is a type of digital image sensor | w:Back-illuminated sensor | to increase the amount of light captured and thereby improve low-light performance
+x| On an ordinary chip the wires lie in front of the part that feels the light, and they block some of it. | w:Back-illuminated sensor | The matrix and its wiring, however, block some of the light
+x| The makers turn the chip over and grind it thin, so the wires are behind and the light comes in freely. | w:Back-illuminated sensor | flipping the silicon wafer during manufacturing and then thinning its reverse side | w:Back-illuminated sensor | light can strike the photocathode layer without passing through the wiring layer
 d| sony-back | June 11, 2008 Sony develops back-illuminated CMOS image sensor | sony-back | Tokyo, Japan - Sony Corporation today announced the development of a back-illuminated CMOS image sensor
 t| made
 s| The first ones were nearly twice as sensitive as a normal chip of the same kind. | sony-back | significantly enhanced imaging characteristics, including nearly twofold sensitivity
@@ -698,8 +783,12 @@ s| The chip has to be ground so thin that light can pass from the back. | shmj-1
 <| camera-chip | It is a camera chip turned over, so that its wires no longer block the light. | shmj-1001 | without being disturbed by metal wiring
 P| smartphone | It takes the light in the small camera of a phone. | shmj-1001 | In a CMOS image sensor for mobile phones typified by smartphones, a back-illuminated sensor was developed
 
-@colour-mosaic | Checkerboard of color | 1975 | Filed in March 1975 | United States | glass | A mosaic of red, green and blue filters over a camera chip, one for each dot.
+@colour-mosaic | Bayer color filter | 1975 | Filed in March 1975 | United States | glass | A mosaic of red, green and blue filters over a camera chip, one for each dot.
+a| Checkerboard of color
 =| patent-bayer | green-sensitive elements (serving to detect luminance) occur at every other array position, with red-sensitive elements alternating
+x| A Bayer filter is a pattern of tiny red, green and blue windows that lies over the chip that takes the picture in a digital camera. | w:Bayer filter | for arranging RGB color filters on a square grid of photosensors | w:Bayer filter | used in most single-chip digital image sensors used in digital cameras
+x| Without it the chip gives a picture in black and white only. | nobel-ccd | renders an image in black and white, so various filters have to be used in order to obtain the colors of light
+x| Each dot sees just one of the three colors, and the other two are worked out from the dots around it. | w:Bayer filter | each pixel is filtered to record only one of three colors | w:Bayer filter | make use of the surrounding pixels of the corresponding colors to estimate the values for a particular pixel
 d| patent-bayer | array sensitive luminance Prior art date 1975-03-05
 t| made
 s| A camera chip counts light and cannot tell one color from another. | nobel-ccd | The CCD renders an image in black and white, so various filters have to be used in order to obtain the colors of light
@@ -721,8 +810,12 @@ s| The chip is safer than a magnetic stripe and holds more. | shmj-733 | the sec
 ~| mobile-phone | It exists to name the owner of a mobile phone. | shmj-733 | rapidly adopted as SIM cards in European GSM mobile phones
 P| smartphone | Smartphones have a slot for it, behind the back cover or behind the battery. | w:Smartphone | The location of both SIM and memory card slots vary among devices
 
-@mirror-chip | Chip of moving mirrors | 1987 | 1987 | Texas Instruments, US | glass | A chip with millions of tiny hinged mirrors that steer light through a lens to make the picture. It was used for the first digital showing of a major film.
+@mirror-chip | Digital micromirror device (projector chip) | 1987 | 1987 | Texas Instruments, US | glass | A chip with millions of tiny hinged mirrors that steer light through a lens to make the picture. It was used for the first digital showing of a major film.
+a| Chip of moving mirrors
 =| spectrum-dmd | A DMD uses millions of hinged microscopic mirrors to direct light through a projection lens | spectrum-dmd | the first digital exhibition of a major motion picture
+x| A digital micromirror device is the chip in a projector that makes the picture with millions of tiny moving mirrors. | w:Digital micromirror device | is used in digital projectors and consists of an array of millions of microscopic mirrors which can be individually tilted
+x| A mirror tipped one way sends light to the screen and makes a bright dot; tipped the other way, it leaves the dot dark. | w:Digital micromirror device | light from the projector bulb is reflected into the lens making the pixel appear bright on the screen | w:Digital micromirror device | the light is directed elsewhere (usually onto a heatsink), making the pixel appear dark
+x| Projectors with this chip weighed less than half as much as the ones before. | asme-dmd | less than half the weight of previous projectors
 d| asme-dmd | In 1987, the first Digital Micromirror Device was created at Texas Instruments
 t| made
 s| Larry Hornbeck's small team had started ten years before. | asme-dmd | Its development began in 1977 with the forming of a small team at Texas Instruments headed by noted physicist Larry Hornbeck
@@ -735,8 +828,9 @@ s| He won an Oscar for it. | spectrum-dmd | Hornbeck was ultimately awarded an O
 a| Chip with solder bumps
 =| totta-bumps | glass passivated flip chip transistor with solder bump connections | totta-bumps | the interconnection idea has spread throughout the electronics world
 x| A flip chip is a microchip that is turned upside down and joined to its board by little bumps of solder, a metal that melts easily. | w:Flip chip | it is flipped over so that its top side faces down | w:Flip chip | to external circuitry with solder bumps that have been deposited onto the chip pads
-x| Each bump sits on a matching spot, and then the solder is melted so that it joins the two. | w:Flip chip | its pads align with matching pads on the external circuit, and then the solder is reflowed to complete the interconnect
 x| The other way is to set the chip face up and join it to the board with fine wires. | w:Flip chip | in which the chip is mounted upright and fine wires are welded onto the chip pads
+x| With bumps the way for the current is short, so signals can go faster and heat gets out better. | w:Flip chip | The short wires greatly reduce inductance, allowing higher-speed signals, and also conduct heat better
+x| The whole thing also takes up much less room. | w:Flip chip | The resulting completed flip-chip assembly is much smaller than a traditional carrier-based system
 d| totta-bumps | the summer of 1962, IBM reduced to practice the glass passivated flip chip transistor with solder bump connections
 t| made
 s| The first had three bumps, each with a copper ball inside so that the chip could not sink. | totta-bumps | only 3 bumps per chip with a 5 mil copper ball embedded in each to act as a "standoff"
@@ -744,8 +838,12 @@ s| Later chips had more than seven thousand. | totta-bumps | the number of bumps
 <| surface | The chip lies face down in solder, so its face needs a skin of glass to seal it. | totta-bumps | glass passivated flip chip transistor
 <| soldering | The wires are gone and solder does their work. | totta-bumps | with solder bump connections
 
-@hidden-hole-board | Board built up in layers | 1991 | 1991 | Japan | elec | A circuit board grown layer by layer on both faces, which gives it room for very fine wires.
+@hidden-hole-board | Build-up circuit board (HDI) | 1991 | 1991 | Japan | elec | A circuit board grown layer by layer on both faces, which gives it room for very fine wires.
+a| Board built up in layers
 =| shmj-2467 | the build-up method to form fine pattern wirings on a printed substrate
+x| A build-up circuit board is a plate that carries a chip and its wires, made by adding thin layers on both sides of an ordinary board. | shmj-515 | epoxy insulation layers and copper wiring layers are sequentially laminated on both sides of a normal printed circuit board as a core
+x| Chips with fine wiring had needed a plate of ceramic, which cost a lot, and this board took its place. | shmj-515 | capable of forming a highdefinition interconnect pattern instead of high cost multilayer ceramic substrate
+x| Tiny holes in each layer join the copper lines above it to those below. | shmj-515 | micro via-holes are opened by lithography process | shmj-515 | the upper and lower copper wiring layers are connected
 d| shmj-2467 | In 1991, IBM Japan announced the build-up method
 t| made
 s| Before it, a chip with many bumps needed a dear plate of layered ceramic. | shmj-515 | instead of high cost multilayer ceramic substrate
@@ -757,8 +855,13 @@ s| The maker is the Ajinomoto Group, and its film is at the heart of most of the
 <| epoxy | Its layers are made of epoxy resin. | shmj-2467 | Epoxybased insulating layers and copper interconnections were sequentially laminated
 P| smartphone | It is the board that joins all the chips in so little space. | w:Microvia | With the advent of smartphones and other hand-held electronic devices, microvias have evolved
 
-@surface-mounting | Parts stuck on the surface | 1960 | 1960, and common from about 1985 | United States and Japan | elec | Parts are soldered flat on the face of a board, not through holes, so both sides can be used and machines can place them.
+@surface-mounting | Surface-mount technology | 1960 | 1960, and common from about 1985 | United States and Japan | elec | Parts are soldered flat on the face of a board, not through holes, so both sides can be used and machines can place them.
+a| Parts stuck on the surface
 =| w:Surface-mount technology | could be directly soldered to the surface of the PCB | w:Surface-mount technology | Components can be placed on both sides of the circuit board | w:Surface-mount technology | capable of placing more than 136,000 components per hour
+x| Surface mounting is a way to build electronics: tiny parts are soldered straight onto the face of a circuit board. | w:Surface-mount technology | is a method in which the electrical components are mounted directly onto the surface of a printed circuit board
+x| Before, every part had wire legs, and a hole had to be drilled in the board for each leg. | w:Printed circuit board | Originally, every electronic component had wire leads, and a PCB had holes drilled for each wire of each component
+x| Drilling cost a lot, and the ends of the wires were cut off and thrown away. | w:Printed circuit board | drilling holes is expensive and consumes drill bits and the protruding wires are cut off and discarded
+x| Without legs and holes the parts could be much smaller, and so could the boards. | w:Surface-mount technology | Components became much smaller | w:Surface-mount technology | allowing much higher circuit densities and smaller circuit boards
 d| w:Surface-mount technology | first demonstrated by IBM in 1960 in a small-scale computer
 d| shmj-530 | Around 1985, various types of surface mount packages were developed in Japan and abroad
 t| made
@@ -769,8 +872,13 @@ s| So makers developed anti-moisture protection for shipping the parts. | shmj-5
 <| printed-circuit | The parts lie on the copper of a printed board. | w:Surface-mount technology | could be directly soldered to the surface of the PCB
 <| solder-paste | Parts lie flat on the board and are joined with solder paste printed on, so makers worked out pastes and ways to print them. | shmj-530 | Solder-paste materials, paste printing methods, mounting equipment, and soldering methods were studied
 
-@wrapped-wire | Wire wrapped, not soldered | 1949 | 1949 to 1952 | New York, US | elec | A wire wound tight round a post with an abrupt edge makes a joint held by pressure alone, with no solder.
+@wrapped-wire | Wire wrap | 1949 | 1949 to 1952 | New York, US | elec | A wire wound tight round a post with an abrupt edge makes a joint held by pressure alone, with no solder.
+a| Wire wrapped, not soldered
 =| patent-wrap | solely uponpressures dueto mechanical stresses caused in and by | patent-wrap | the only necessary characteristic of such an abrupt edge is that it have appreciable penetrating power relative to the wire
+x| Wire wrap is a way to join electric parts: the bare end of a wire is wound tightly several times around a metal pin. | w:Wire wrap | with the connections made by wrapping several turns of uninsulated sections of the wire around a component lead or a socket pin
+x| Before, a worker wrapped the wire by hand and then soldered it, which means fixing it with melted metal. | w:Wire wrap | Wires were wrapped by hand around binding posts or spade lugs and then soldered
+x| It was made for the switches of telephone offices. | w:Wire wrap | was invented to wire telephone crossbar switches
+x| When joints were shaken without a stop, the wrapped ones lasted about 40 times as long as the soldered ones. | patent-wrap | when subjected to continuous vibrations the solderless wrapped connections exhibited a life of some 40 times that of comparable soldered connections
 d| patent-wrap | filed by R. F. Mallina on August 9, 1949, for Wrapped Connection
 d| patent-wrap | WRAPPED ELECTRICALCONNECTION Filed June 20, 1952
 t| made
@@ -796,8 +904,8 @@ s| Solder needed so much heat that it weakened the wire. | patent-bond | heating
 a| Lamp of unseen light
 =| patent-infrared | radiates electromagnetic energy in the near infrared spectrum when the junction of the diode is
 x| An infrared light-emitting diode is an electronic part that gives off light when a current flows through it, but no eye can see that light. | w:Light-emitting diode | is an electronic component that uses a semiconductor to emit light when current flows through it | w:Infrared | IR is, per definition, invisible to the human eye
-x| Infrared lies just past the red end of the rainbow. | w:Infrared | begins with the waves that are just longer than those of red light
-x| Remote controls use it to send their signals to many of the machines in a home. | w:Light-emitting diode | infrared (IR) light used in remote-control circuits, such as those used with a wide variety of consumer electronics
+x| Early remote controls for television worked with very high sounds, and a chance noise could set them off. | w:Remote control | Early television remote controls (1956–1977) used ultrasonic tones | w:Remote control | the receiver could be triggered accidentally by naturally occurring noises
+x| Remote controls today mostly send their signals with this light instead. | w:Remote control | Present-day remote controls are commonly consumer infrared devices which send digitally coded pulses of infrared radiation
 d| patent-infrared | SEMICONDUCTOR RADIANT DIODE Filed Aug. 8, 1962 | patent-infrared | Application filed by Texas Instruments Inc
 t| made
 s| Henry Round in Britain had seen a crystal glow in 1907, and Oleg Losev in Russia around 1924. But the patent says the effect was poorly understood. | w:Oleg Losev | this effect had been noticed in 1907 by British Marconi engineer Henry Joseph Round | w:Oleg Losev | as a technician at Nizhny Novgorod around 1924, Losev noticed | patent-infrared | the lack of understanding of the physical phenomena associated with the Lossev effect in semiconductor materials
@@ -808,8 +916,9 @@ s| James Biard and Gary Pittman of Texas Instruments worked it out and asked for
 @silicon-carbide-wafer | Crystals of silicon carbide | 1954 | Priority date March 1954 | Eindhoven, Netherlands | chem | Crystals of silicon carbide grown by sublimation in a heated carbon vessel. They can be used for rectifiers, transistors and voltage-dependent resistors.
 =| patent-lely | A process for producing silicon carbide crystals by sublimation, comprising providing a heat-insulated carbon vessel | patent-lely | can be used in semi-conductive devices, such as rectifiers, transistors and voltage-dependent resistors
 x| These are large crystals of silicon carbide, a hard stuff made of silicon and carbon, grown in a very hot pot. | w:Silicon carbide | Large single crystals of silicon carbide can be grown by the Lely method | w:Silicon carbide | is a hard chemical compound of silicon and carbon | patent-lely | providing a heat-insulated carbon vessel
-x| Above 2,000 degrees Celsius the stuff turns into vapor, and the vapor settles again as crystals where it is a little cooler. | patent-lely | vapour pressure only at temperatures exceeding 2000 C | w:Silicon carbide | redeposited into flake-like single crystals | w:Silicon carbide | at a slightly colder substrate
-x| Parts made from such a crystal can switch an electric current, or let it flow in one direction only. | patent-lely | can be used in semi-conductive devices, such as rectifiers, transistors | w:Rectifier | direct current (DC), which flows in only one direction | w:Transistor | is a semiconductor device used to amplify or switch electrical signals and power
+x| Electric parts can be made from them, such as switches and parts that let a current flow in one direction only. | patent-lely | can be used in semi-conductive devices, such as rectifiers, transistors | w:Rectifier | direct current (DC), which flows in only one direction | w:Transistor | is a semiconductor device used to amplify or switch electrical signals and power
+x| In a plain carbon pot, the crystals did not get big and even enough. | patent-lely | having reasonably large dimensions and. always satisfactory with respect to composition cannot be obtained in this manner | patent-lely | When a graphite vessel is used
+x| So this pot is lined with silicon carbide, which turns into vapor above 2,000 degrees Celsius and settles again as crystals. | patent-lely | completely lining the interior, including the open end, of the vessel with substantially pure silicon carbide | patent-lely | vapour pressure only at temperatures exceeding 2000 C | w:Silicon carbide | redeposited into flake-like single crystals
 d| patent-lely | silicon carbide vessel crystals sublimation gas Prior art date 1954-03-19 | patent-lely | Claims priority, application Netherlands March 19, 1954 | patent-lely | Eindhoven, Netherlands, assignor, by mesne assignments, to North American Philips
 t| made
 s| Jan Lely's process makes silicon carbide crystals by sublimation: the material turns to vapor in a carbon vessel and settles again as crystals. | patent-lely | A process for producing silicon carbide crystals by sublimation
@@ -819,6 +928,7 @@ s| Jan Lely's process makes silicon carbide crystals by sublimation: the materia
 @heat-pipe | Heat pipe | 1963 | 1942, and again in 1963 | Los Alamos, US | power | A sealed tube in which a liquid boils at the hot end and a wick draws it back from the cold end. It was meant to carry heat far better than any metal.
 =| patent-grover | an object of this invention to provide heat transfer devices having thermal conductivities exceeding that of any known metal by a very large factor | patent-grover | Since capillary action is utilized to return the liquid from condenser to evaporator regions, the heat pipe will work under gravity-free conditions
 x| A heat pipe is a closed tube, today often of copper, that carries heat from a hot place to a cooler one. | w:Heat pipe | consists of an envelope (sealed pipe), a wick, and a working fluid | w:Heat pipe | Modern CPU heat pipes are typically made of copper and use water as the working fluid
+x| A plain bar of metal also carries heat, but its maker wanted something that did it far better than any metal. | patent-grover | to provide heat transfer devices having thermal conductivities exceeding that of any known metal by a very large factor
 x| The liquid inside takes in heat as it turns to vapor, and the vapor gives the heat up again at the cold end. | w:Heat pipe | turns into a vapor by absorbing heat from that surface | w:Heat pipe | travels along the heat pipe to the cold interface and condenses back into a liquid, releasing the latent heat
 x| Many laptops and phones have one inside. | w:Heat pipe | They are common in many consumer electronics like desktops, laptops, tablets, and high-end smartphones
 d| patent-gaugler | capillary tube liquid heat points Prior art date 1942-12-21
@@ -831,8 +941,13 @@ s| George Grover made it for the atomic energy authorities, and wanted it to wor
 <| freezing-machine | Machines that make cold already moved heat by letting a liquid boil in one place and settle in another. | patent-gaugler | wherein heatis absorbed at one point by the evaporation of the volatile liquid
 P| smartphone | In the dearer phones it carries the heat away. | w:Heat pipe | laptops, tablets, and high-end smartphones
 
-@thin-film-transistor | Transistor on glass | 1961 | Filed in August 1961 | United States | elec | A switch laid on glass as thin films, not cut from a crystal. Flat screens are made with a whole field of them.
+@thin-film-transistor | Thin-film transistor | 1961 | Filed in August 1961 | United States | elec | A switch laid on glass as thin films, not cut from a crystal. Flat screens are made with a whole field of them.
+a| Transistor on glass
 =| patent-thin-film | provide active solid state devices which can be prepared entirely by deposition of thin films upon an insulating substrate or support | w:LCD | glass sheets containing a thin-film transistor (TFT) array
+x| A thin-film transistor is a tiny electric switch made of very thin layers laid on a plate of something like glass. | w:Transistor | It can also be used as an electrically controlled switch | w:Thin-film transistor | is made by thin-film deposition | w:Thin-film transistor | TFTs are grown on a supporting (but non-conducting) substrate, such as glass
+x| An ordinary transistor is made in a slice of silicon, and most such parts need one single crystal. | w:Thin-film transistor | where the semiconductor material typically is the substrate, such as a silicon wafer | patent-thin-film | most solid state devices require monocrystalline semiconductive material
+x| This kind can do with many small crystals. | patent-thin-film | the semiconductive material in the devices according to the invention can be polycrystalline
+x| Behind a flat screen, such transistors hold each dot of the picture steady while the other dots are changed. | w:Active-matrix liquid-crystal display | store the electrical state of each pixel on the display while all the other pixels are being updated
 d| patent-thin-film | Prior art keywords electrodes layer film electrode gap Prior art date 1961-08-17
 t| made
 s| Most transistors needed a single crystal, and this one could use many small crystals. | patent-thin-film | the semiconductive material in the devices according to the invention can be polycrystalline
@@ -854,8 +969,8 @@ P| smartphone | A folded cousin of it is the built-in antenna of many mobile pho
 @radio-tag | RFID tag (radio tag) | 1970 | Filed in May 1970 | United States | word | A tag with no battery that answers when a reader calls, living on the power in the call.
 =| patent-tag | then transmits an answerback signal from the data read-out from its internal memory
 x| An RFID tag is a tiny radio that is fixed to a thing and tells a machine nearby which thing it is. | w:Radio-frequency identification | a tiny radio transponder called a tag | w:Radio-frequency identification | to automatically identify and track tags attached to objects
+x| With it a factory can follow a car along the assembly line, and a shop can guard against theft. | w:Radio-frequency identification | attached to an automobile during production can be used to track its progress through the assembly line | w:Radio-frequency identification | Tags can also be used in shops to expedite checkout, and to prevent theft
 x| The machine sends out a radio call, and the tag sends back its number; this kind needs no battery, because the call itself gives it power. | w:Radio-frequency identification | the tag transmits digital data, usually an identifying inventory number, back to the reader | w:Radio-frequency identification | Passive tags are powered by energy from the RFID reader's interrogating radio waves
-x| A bar code must be in plain sight to be read, but a radio tag can be hidden inside a thing. | w:Radio-frequency identification | Unlike a barcode, the tag does not need to be within the line of sight of the reader
 d| patent-tag | Prior art date 1970-05-21
 t| made
 s| Railways already marked their wagons with tags that a post beside the track could read. | patent-tag | along the side of a railroad track and individual transponder devices would be disposed on each of the railroad cars
@@ -866,8 +981,13 @@ s| They showed it to the New York Port Authority in 1971, as a way to collect to
 W| 22 | The idea was in print in 1948, but its author warned that much work had to be done before it could be used. | w:Radio-frequency identification | Considerable research and development work has to be done
 <| radio | It talks by radio waves. | w:Radio-frequency identification | The basic Cardullo patent covers the use of radio frequency (RF), sound and light as transmission carriers
 
-@electron-beam-writer | Drawing chips with electrons | 1974 | Filed in April 1974 | United States | glass | A beam of electrons draws the master picture of a chip, line by line. From the late 1970s the plates that print chips came to be drawn this way.
+@electron-beam-writer | Electron-beam lithography | 1974 | Filed in April 1974 | United States | glass | A beam of electrons draws the master picture of a chip, line by line. From the late 1970s the plates that print chips came to be drawn this way.
+a| Drawing chips with electrons
 =| patent-beam | an automated high-speed electron beam apparatus and method for making such devices | shmj-2418 | the application of electron beam drawing method from the latter half of the 1970s
+x| Electron-beam lithography is a way to draw extremely small patterns with a beam of electrons, tiny bits of electric charge. | w:Electron-beam lithography | scanning a focused beam of electrons to draw custom shapes on a surface | w:Electron-beam lithography | to create very small structures in the resist | w:Electron | is a subatomic particle whose electric charge is negative
+x| Chips are printed with light that shines through a plate with the pattern on it, called a mask. | w:Photomask | is an opaque plate with transparent areas that allow light to shine through in a defined pattern | w:Photomask | commonly used in photolithography for the production of integrated circuits
+x| At first the pattern was cut by hand from a large film and shrunk with a camera, and for bigger chips the film grew as large as a wall. | w:Photomask | was cut into the rubylith, initially by hand | w:Photomask | larger and larger rubyliths, eventually even filling the wall of a room, and artworks were to be photographically reduced to produce photomasks
+x| The beam draws the mask straight from the design in the computer. | w:Photomask | replaced by electron beam lithography and laser-driven mask writer | w:Photomask | generate reticles directly from the original computerized design
 d| patent-beam | Prior art date 1974-04-18
 t| made
 s| To cover a large area, the table under the beam moves without stopping while the beam sweeps across. | patent-beam | The stage moves continuously and in synchronism with the beam which is scanned raster fashion
@@ -892,6 +1012,9 @@ P| smartphone | It is the clear layer in the screen that carries current. | w:In
 
 @inside-devices-coil-arm | Disk arm moved by a coil | 1965 | 1965 | IBM, US | elec | A coil in a magnet moves the heads of a disk drive to the right track.
 =| chm-voice-coil | the VCA employs a wire coil that moves linearly in a fixed magnetic field
+x| A voice coil actuator is the motor in a disk drive that moves the heads, the parts that read and write the data. | chm-voice-coil | commercial voice coil actuator (VCA) motor to improve the reliability and reduce the seek time of an HDD's read-write heads | w:Hard disk drive | magnetic heads, usually arranged on a moving actuator arm, which read and write data
+x| Earlier drives moved the heads with liquid under pressure, which could leak, and IBM wanted a motor that was quicker and failed less often. | chm-voice-coil | eliminated fluid leaks associated with prior hydraulic driven actuators | chm-voice-coil | to improve the reliability and reduce the seek time
+x| A coil of wire sits beside a strong magnet, and when current runs through the coil, it moves. | chm-voice-coil | employs a wire coil that moves linearly in a fixed magnetic field derived from a powerful permanent magnet | w:Loudspeaker | When the electrical current from an audio signal passes through its voice coil | w:Loudspeaker | the coil is forced to move rapidly back and forth
 d| chm-voice-coil | 1965: First cartridge HDD and voice coil actuator
 t| made
 s| Earlier arms were pushed by oil pressure, and the oil leaked. | chm-voice-coil | eliminated fluid leaks associated with prior hydraulic driven actuators
@@ -899,8 +1022,13 @@ s| Earlier arms were pushed by oil pressure, and the oil leaked. | chm-voice-coi
 <| loudspeaker | It is the moving coil of a loudspeaker, with an arm in place of the cone. | chm-voice-coil | Based on Alexander Graham Bell's 1876 voice coil and speaker invention
 P| hard-disk | It moves the heads to the right track. | chm-voice-coil | voice coil actuator (VCA) motor to improve the reliability and reduce the seek time of an HDD's read-write heads
 
-@plug-jack | Plug and socket for sound | 1879 | Filed in August 1879 | Illinois, US | word | A plug that joins a line by being pushed in. It was made for telephone operators and still fits an electric guitar.
+@plug-jack | Phone connector (plug and jack) | 1879 | Filed in August 1879 | Illinois, US | word | A plug that joins a line by being pushed in. It was made for telephone operators and still fits an electric guitar.
+a| Plug and socket for sound
 =| w:Phone connector (audio) | Invented in the late 19th century for telephone switchboards, the phone connector remains in use for interfacing wired audio equipment
+x| A phone connector is a round metal plug and the hole it fits, used to join wires that carry sound. | w:Phone connector (audio) | is a family of cylindrically shaped electrical connectors primarily for analog audio signals | w:Phone connector (audio) | A male connector (a plug), is mated into a female connector (a socket)
+x| It was made for telephone exchanges, where any caller's wire had to be joined to any other on request. | w:Phone connector (audio) | Invented in the late 19th century for telephone switchboards | patent-jack | any wire may be connected with that of any other subscriber
+x| A spring in the hole presses on the tip of the plug and holds it firmly. | w:Phone connector (audio) | The plug's grooved tip is held firmly by the socket's spring tip contact
+x| Headphones and electric guitars still use it. | w:Phone connector (audio) | remains in use for interfacing wired audio equipment, such as headphones | w:Phone connector (audio) | electronic musical instruments (e.g. electric guitars
 d| w:Phone connector (audio) | Original "spring-jack switch" in Scribner's patent 293,198 filed on August 23, 1879 | patent-jack | State of Illinois
 t| made
 s| Before it, an operator had to take out the two plugs of two lines before the lines could be joined. | patent-jack | it was necessary to remove the two plugs belonging to these two wires from the metallic strip
@@ -909,8 +1037,12 @@ s| The small one came in the 1950s for the earpieces of transistor radios. | w:P
 <| telephone-exchange | It is a part of the board in a telephone exchange, where lines are joined by hand. | patent-jack | In a telephoneexchange, two subscribers telephone-lines
 P| electric-guitar | It is the socket the guitar lead goes into. | w:Phone connector (audio) | electronic musical instruments (e.g. electric guitars, keyboards, and effects units)
 
-@gettering | Mopping up the last air | 1894 | 1894 | Udine, Italy | chem | A pinch of stuff put in a lamp that turns to vapor, joins the last traces of gas and settles as a solid.
+@gettering | Getter (gas catcher in a bulb) | 1894 | 1894 | Udine, Italy | chem | A pinch of stuff put in a lamp that turns to vapor, joins the last traces of gas and settles as a solid.
+a| Mopping up the last air
 =| patent-malignani | combine withthe gases and vapors generated by the filamentto form a solid
+x| A getter is a bit of material inside a closed glass bulb or tube that catches the last gas in it. | w:Vacuum tube | To prevent gases from compromising the tube's vacuum, modern tubes are constructed with getters | w:Vacuum tube | causes the getter material to vaporize and react with any residual gas
+x| A light bulb needs a good vacuum, which means a space with almost no air, or it does not last. | w:Incandescent light bulb | the lack of a good vacuum and an adequate supply of electricity resulted in a short lifetime for the bulb
+x| A pump alone did not do it, because the thread in the lamp gives off gas when it first glows, after the bulb is closed. | patent-malignani | the lower end of the tube is soldered up and the carbon filament is then brought to intensive incandescence | patent-malignani | which has the effect of generating the gases
 d| patent-malignani | ARTURO MALIGNANI, a subject of the King of Italy ... a patent in Italy, dated January 7, 1894
 t| made
 s| The glowing thread in a lamp gives off gas after the pump has done its work. | patent-malignani | the carbon filament is then brought to intensive incandescence, which has the effect of generating the gases
@@ -920,14 +1052,21 @@ s| Arturo Malignani let a vapor join with that gas and fall as a solid, which le
 
 @silicon-steel | Steel for transformers | 1903 | Filed in June 1903 | Sheffield, England | fire | Iron with a little silicon in it. It carries magnetism well and wastes little in transformers.
 =| patent-hadfield | valuable on account of its high magnetic permeability, its high electrical resistance, and low hysteresis for efficient use in transformers
+x| Silicon steel, or electrical steel, is iron mixed with a little silicon, made for the cores of transformers, motors and generators. | w:Electrical steel | It is an iron alloy with silicon as the main additive element | w:Electrical steel | used in the cores of electromagnetic devices such as relays, electric motors, electric generators, and transformers
+x| A core is the iron part inside such a machine, and some of the power is lost in it. | w:Transformer | Core losses are caused mostly by hysteresis and eddy current effects in the core
+x| The silicon makes it harder for electricity to flow in the iron itself, and the loss falls to about a third of that in ordinary steel. | w:Electrical steel | Silicon increases the electrical resistivity of iron by a factor of about 5 | w:Electrical steel | thus lowering core loss by about three times compared to conventional steel
 d| patent-hadfield | Prior art date 1903-06-12 | patent-hadfield | a resident of Sheffield, county of York, England
 t| made
 s| Robert Hadfield replaced part of the iron with silicon, a material of low magnetic properties, and the magnetic qualities got much better. | patent-hadfield | a certain proportion of pure iron is replaced with a body such as silicon, aluminium, or phosphorus, which are materials of low magnetic properties
 s| He did not find it alone: William Barrett tested his samples and saw what silicon did for a magnet. | graces-barrett | found that some of the alloys of iron and silicon | graces-barrett | possessed valuable magnetic and electrical characteristics, including their low-hysteresis and high-resistance qualities
 <| transformer | Transformers showed how much energy plain iron wastes, and this iron is made for their cores. | patent-hadfield | high electrical resistance, and low hysteresis for efficient use in transformers
 
-@oxide-cathode | Coat that boils off electrons | 1903 | 1903 to 1904 | Erlangen, Germany | elec | A skin of metal oxide that gives off electrons easily, so a vacuum tube can run cooler and on less power than with a bare wire.
+@oxide-cathode | Oxide-coated cathode | 1903 | 1903 to 1904 | Erlangen, Germany | elec | A skin of metal oxide that gives off electrons easily, so a vacuum tube can run cooler and on less power than with a bare wire.
+a| Coat that boils off electrons
 =| nobel-richardson | similar phenomena were exhibited by a large number of metallic oxides | w:Hot cathode | Treated cathodes require less surface area, lower temperatures and less power | w:Hot cathode | in most vacuum tubes the cathode is a nickel tube, coated with metal oxides
+x| A cathode is the hot part of a vacuum tube that gives off electrons, and this kind has a coat of metal oxide. | w:Hot cathode | is a cathode electrode which is heated to make it emit electrons due to thermionic emission | w:Arthur Wehnelt | is coated with an alkaline earth metal oxide, such as calcium oxide or barium oxide
+x| Without such treatment, the wire in early tubes had to be heated until it was white-hot. | w:Hot cathode | The untreated thoriated tungsten filaments used in early vacuum tubes | w:Hot cathode | had to be heated to 2,500 °F (1,370 °C), white-hot
+x| A treated cathode gives the same current with less heat and less power. | w:Hot cathode | Treated cathodes require less surface area, lower temperatures and less power to supply the same cathode current
 d| nobel-richardson | In 1903 I showed that the same conclusions could be drawn for sodium ... In the same year Wehnelt found that similar phenomena were exhibited
 d| w:Arthur Wehnelt | In 1904 he developed what is arguably his most important invention, the Wehnelt or oxide cathode | w:Arthur Wehnelt | associate professor of physics from 1904 at the Friedrich-Alexander University Erlangen-Nuremberg
 t| made
@@ -936,8 +1075,12 @@ s| Arthur Wehnelt found that some oxides did the same. | nobel-richardson | Wehn
 s| The common one is a nickel tube with a coat of such oxides, warmed from inside by a wire. | w:Hot cathode | in most vacuum tubes the cathode is a nickel tube, coated with metal oxides
 <| electron | The coat gives off electrons, the light specks that carry current, more easily than a bare wire does. | nobel-richardson | each unit area of a platinum surface emitted a limited number of electrons
 
-@yagi-antenna | Antenna that points | 1925 | Priority date December 1925 | Sendai, Japan | word | A row of plain rods that sends or catches radio waves in one direction. It became a common aerial for television.
+@yagi-antenna | Yagi-Uda antenna | 1925 | Priority date December 1925 | Sendai, Japan | word | A row of plain rods that sends or catches radio waves in one direction. It became a common aerial for television.
+a| Antenna that points
 =| patent-yagi | generating or projecting variable directional electric waves from an antenna | ndl-yagi | The antenna is widely used for radar and television reception
+x| A Yagi antenna is a row of metal rods that sends radio waves mostly one way, or catches them from there. | ieee-yagi-uda | a driven element with closely coupled parasitics (usually a reflector and one or more directors) | patent-yagi | by which wireless electric waves can be transmitted to various directions
+x| Many antennas send their waves out equally on all sides, but Hidetsugu Yagi, a professor in Japan, wanted to aim the waves of a radio beacon. | w:Antenna (radio) | transmit and receive radio waves in all horizontal directions equally (omnidirectional antennas) | patent-yagi | the directionality of the electric waves radiated from. a wireless system which is commonly called a radio beacon station | ieee-yagi-uda | Professor Hidetsugu Yagi and his assistant | patent-yagi | HIDETSUGU YAGI, OII SENDAI, JAPAN
+x| Only one rod is joined to the radio; the others stand near it and throw the waves back or let them through. | ieee-yagi-uda | a driven element with closely coupled parasitics (usually a reflector and one or more directors) | patent-yagi | the conductor will effect the wave reflecting or collecting action | patent-yagi | the conductor will present electric wave transmitting action
 d| patent-yagi | Prior art date 1925-12-29
 d| patent-yagi | HIDETSUGU YAGI, OII SENDAI, JAPAN
 t| made
@@ -982,8 +1125,13 @@ W| 15 | Slepian's idea was for ordinary vacuum tubes, not for seeing faint light
 <| light-to-current | It works by light acting on electricity, as in selenium: light falls on a plate and frees the first electrons. | w:Photomultiplier tube | predicated upon two prior achievements, the separate discoveries of the photoelectric effect and of secondary emission
 <| electric-light-frees-current | The tube that counts light frees electrons from a plate with light, the effect that Hertz first saw. | w:Photomultiplier tube | Electrons are ejected from the surface as a consequence of the photoelectric effect. | tc-fsu-hertz | Hertz was the first investigator ever to observe the phenomenon that would eventually come to be known as the photoelectric effect.
 
-@klystron | Tube that bunches electrons | 1937 | 30 August 1937 | California, US | elec | A tube that makes electrons bunch into groups, so it can amplify very short radio waves.
+@klystron | Klystron (vacuum tube for radio waves) | 1937 | 30 August 1937 | California, US | elec | A tube that makes electrons bunch into groups, so it can amplify very short radio waves.
+a| Tube that bunches electrons
 =| w:Klystron | is used as an amplifier for high radio frequencies, from UHF up into the microwave range | patent-klystron | a cavity resonator for cooperating with the grouped electron stream
+x| A klystron is a vacuum tube, a tube with almost no air in it, that makes very short radio waves stronger. | w:Klystron | is used as an amplifier for high radio frequencies, from UHF up into the microwave range | w:Vacuum tube | controls electric current flow in a high vacuum
+x| Before it, there were only two sources of such waves, and both were very weak. | w:Klystron | before its invention the only sources were the Barkhausen–Kurz tube and split-anode magnetron, which were limited to very low power
+x| A beam of electrons, tiny bits of electricity, shoots through metal boxes in the tube and gives its energy to the waves. | w:Klystron | an electron beam interacts with radio waves as it passes through resonant cavities, metal boxes along the length of a tube | w:Klystron | The energy of the electron beam amplifies the signal
+x| Television stations have used klystrons to send out their programs. | w:Klystron | high-power klystrons are used as output tubes in UHF television transmitters
 d| patent-klystron | Application October 11, 1937
 d| w:Klystron | Their prototype was completed and demonstrated successfully on August 30, 1937
 t| made
@@ -997,9 +1145,9 @@ s| When they published in 1939, people working on radar in the US and Britain re
 a| Heart of the microwave oven
 =| spectrum-magnetron | Not only did it become standard for radar in civil aviation, it also became the heart of every microwave oven | spectrum-magnetron | The surrounding anode had a series of symmetrical holes, or cavities, arranged in a circle around the central hole
 x| A cavity magnetron is a device, small enough to hold in a hand, that makes strong microwaves. | spectrum-magnetron | This palm-size gadget, called a cavity magnetron, produced high-power microwaves
-x| Microwaves are radio waves that are very short. | w:Microwave | is a form of electromagnetic radiation with wavelengths shorter than other radio waves
+x| It was wanted for radar, which finds aircraft by radio waves: strong, very short waves give a sharper picture, and the set can fit in an airplane. | spectrum-magnetron | gave the Allies a way of producing high-power microwaves for radar | w:Radar | used to detect and track aircraft | w:Radar | a transmitter producing electromagnetic waves in the radio or microwave domain | spectrum-magnetron | improve the resolution of radar images, enable smaller, lighter equipment that could be installed in aircraft
 x| Inside a round metal block, a rod gives off electrons, tiny bits of electricity, and a magnet makes them run in circles past a ring of holes. | spectrum-magnetron | a cathode running through a central hole | patent-magnetron | by a magnetic field | patent-magnetron | follow substantially circular or spiral paths | spectrum-magnetron | had a series of symmetrical holes, or cavities, arranged in a circle around the central hole
-x| Charge swings to and fro around the holes, and that sends out the waves. | spectrum-magnetron | the oscillation of the electric charge around the cavities led to the radiation of electromagnetic waves
+x| Its waves can also heat water well, and that is how a microwave oven works. | w:Microwave oven | made possible the production of electromagnetic waves of a small enough wavelength (microwaves) to efficiently heat up water
 d| spectrum-magnetron | By February 1940, they had a prototype exhibiting a wavelength of 9.8 cm at 400 watts | spectrum-magnetron | physicists at the University of Birmingham, in England
 d| patent-magnetron | Prior art date 1940-08-22
 t| made
@@ -1015,8 +1163,8 @@ P| microwave | It makes the waves that heat the food. | spectrum-magnetron | it 
 a| Magnet stone in a coil
 =| patent-snoek | magnetic cores having a cubic ferrite as a magnetic material, which give rise to small losses at low inductance, even with high frequencies | w:Ferrite (magnet) | Ferrites are usually ferrimagnetic ceramic compounds derived from iron oxides | w:Ferrite (magnet) | Unlike many ferromagnetic materials, most ferrites are not electrically-conductive
 x| A ferrite core is a piece of magnetic ceramic with wire wound around it. | w:Ferrite core | is a type of magnetic core made of ferrite on which the windings of electric transformers | w:Ferrite (magnet) | is one of a family of iron-oxide-containing magnetic ceramic materials
-x| Ferrite is made mostly of iron joined with oxygen, and it is hard and breaks easily, as a plate does. | w:Ferrite (magnet) | being made mostly of iron oxide | w:Ferrite (magnet) | Like most of the other ceramics, ferrites are hard, brittle, and poor conductors of electricity
-x| The current in the wire swings back and forth, and the magnetism of the core turns round with it while very little energy is lost. | w:Ferrite core | magnetization can easily reverse direction while dissipating very little energy
+x| In a core of iron, the changing magnetism stirs up electric currents, and they waste energy as heat. | w:Eddy current | Eddy currents generate resistive losses that transform some forms of energy, such as kinetic energy, into heat | w:Eddy current | reduces efficiency of iron-core transformers and electric motors and other devices that use changing magnetic fields
+x| Ferrite is a poor conductor of electricity, so it keeps such currents from arising. | w:Ferrite (magnet) | ferrites are hard, brittle, and poor conductors of electricity | w:Ferrite core | the material's high resistivity prevents eddy currents in the core, another source of energy loss
 x| Such cores are found in radios. | w:Ferrite core | have found their main application in electronics, such as in AM radios
 d| w:Ferrite (magnet) | Yogoro Kato and Takeshi Takei of the Tokyo Institute of Technology synthesized the first ferrite compounds in 1930
 d| patent-snoek | In the Netherlands May 31,1943
@@ -1052,8 +1200,12 @@ s| In 1951 four people at Bell Labs, William Shockley among them, reported the e
 <| silicon-junction | It works at the join between two kinds of the same crystal. | aps-zener | Observations of Zener Current in Germanium p-n Junctions
 <| electron | The effect is electrons slipping through a barrier that ought to stop them. | w:Zener diode | the reverse conduction occurs due to electron quantum tunnelling in the short distance between p and n regions
 
-@inside-devices-tunnel-diode | Diode that works by tunneling | 1957 | July 1957 | Japan | elec | A diode in which electrons pass a wall they cannot climb.
+@inside-devices-tunnel-diode | Tunnel diode | 1957 | July 1957 | Japan | elec | A diode in which electrons pass a wall they cannot climb.
+a| Diode that works by tunneling
 =| shmj-302 | It was the first discovery of quantum tunneling current in semiconductor crystals
+x| A tunnel diode is a tiny electronic part with two ends, used to make or strengthen very fast electric signals. | shmj-302 | since they were two-terminal elements | w:Tunnel diode | allows them to function as oscillators and amplifiers | w:Tunnel diode | allows them to function at microwave frequencies
+x| It could handle far faster signals than ordinary transistors, so it was used in television tuners and on a satellite. | w:Tunnel diode | far above the range of ordinary diodes and transistors | w:Tunnel diode | Applications of tunnel diodes included local oscillators for UHF television tuners | shmj-302 | amplifier using tunnel diodes was mounted on the INTELSAT-V communication satellite
+x| Inside is a barrier so thin that electrons can slip through it, though they have too little energy to get over it; this is called tunneling. | w:Quantum tunnelling | electrons tunnelling through atomically narrow barriers | w:Quantum tunnelling | should not be passable due to the object not having sufficient energy to pass or surmount the barrier
 d| shmj-302 | In July 1957, Esaki of Sony observed a tunnel current component expected in quantum theory
 t| made
 s| Leo Esaki and Yuriko Kurose at Sony put far more impurity in the crystal than usual, and got less current when they pushed harder. | shmj-302 | the current-voltage characteristic has a negative resistance | w:Tunnel diode | invented in August 1957 by Leo Esaki and Yuriko Kurose when working at Tokyo Tsushin Kogyo, now known as Sony
@@ -1063,8 +1215,12 @@ s| With only two wires it needed a big, heavy helper part, and transistors took 
 <| silicon-junction | The effect sits at the joint between two kinds of the same crystal. | shmj-302 | measure current-voltage characteristics of an alloy junction (abrupt junction) of p-type and n-type Ge
 <| ideas-energy-grains | Quantum theory said that electrons can pass a wall they cannot climb, and in this diode they do it. | shmj-302 | observed a tunnel current component expected in quantum theory
 
-@wave-soldering | Boards skimmed over liquid solder | 1956 | Patent asked for in 1956 | England | elec | A circuit board passes over crests of flowing, melted solder, and all its joints are soldered in one pass.
+@wave-soldering | Wave soldering | 1956 | Patent asked for in 1956 | England | elec | A circuit board passes over crests of flowing, melted solder, and all its joints are soldered in one pass.
+a| Boards skimmed over liquid solder
 =| patent-wave-solder | capable of soldering all of the connections of `a printed circuit substantially simultaneously | patent-wave-solder | plurality of crests which are engaged by the surface
+x| Wave soldering is a way to fix the parts of a circuit board in place, all in one go, with a melted metal called solder. | w:Wave soldering | is a bulk soldering process used in printed circuit board manufacturing | w:Wave soldering | the components become soldered to the board
+x| Many parts have to be joined to a board, and it had been hard to do that both fast and well. | patent-wave-solder | a number of components and connecting them, by means of leads | patent-wave-solder | There is a considerable problem in making these connections rapidly, efficiently, and effectively
+x| A pump pushes up a wave in a pan of melted solder, and the board passes over it and just touches it. | w:Wave soldering | The circuit board is passed over a pan of molten solder in which a pump produces an upwelling of solder | w:Wave soldering | As the circuit board makes contact with this wave
 d| graces-fry | 1956 Allan Barnes, Vic Elliot and Ralph Strauss applied for a patent for the invention.
 d| patent-wave-solder | Prior art date 1957-07-23
 t| made
@@ -1095,8 +1251,13 @@ s| Each cell keeps a little charge on its walls, and that is how it remembers to
 ?| Kálmán Tihanyi, a Hungarian engineer, had described a flat gas screen on paper in 1936. | w:Plasma display | described a proposed flat-panel plasma display system in a 1936 paper
 <| neon-light | Each cell is a small lamp in which gas glows, as in a neon light. | patent-plasma | a suitable gas is placed intermediate and electrically insulated from a pair of conductors external to the gas cell
 
-@surface-wave-filter | Ripples that pick a channel | 1965 | 1965 to 1969 | California, US | word | Radio turned into tiny ripples on a crystal, so that metal combs can let one channel through. Mobile phones use them.
+@surface-wave-filter | SAW filter (surface acoustic wave) | 1965 | 1965 to 1969 | California, US | word | Radio turned into tiny ripples on a crystal, so that metal combs can let one channel through. Mobile phones use them.
+a| Ripples that pick a channel
 =| patent-saw | solid-state tuned circuitry which involves interaction between a transducer device coupled to a piezoelectric material and acoustic waves propagated on that material | w:Surface acoustic wave | SAW filters are now used in mobile telephones
+x| A SAW filter is a small electronic part in a receiver that keeps out the radio stations you do not want. | w:Radio receiver | reject unwanted radio stations near in frequency to the desired station is an important parameter called selectivity determined by the filter | w:Radio receiver | surface acoustic wave (SAW) filters
+x| It is needed because the waves of many senders reach the antenna together, and the receiver has to sort out one of them. | w:Radio receiver | Radio waves from many transmitters pass through the air simultaneously without interfering with each other and are received by the antenna | w:Radio receiver | To separate out the desired radio signal
+x| It turns the signal into ripples that run along a surface, and then turns the ripples back into a signal. | w:Surface acoustic wave | to convert acoustic waves to electrical signals and vice versa | w:Surface acoustic wave | is an acoustic wave traveling along the surface of a material
+x| In mobile phones it wins over other kinds of filter in size and cost. | w:Surface acoustic wave | SAW filters are now used in mobile telephones, and provide technical advantages in performance, cost, and size over other filter technologies
 d| berkeley-waves | R.M. White and F.W. Voltmer EECS Department, University of California, Berkeley Technical Report No. UCB/ERL M132 1965
 d| patent-saw | filed Apr. 12, 1968, and assigned to the assignee of the present
 d| patent-saw | Prior art date 1969-01-08
@@ -1130,8 +1291,12 @@ W| 59 | Mauguin's twist was known from 1911, but few liquid crystals stayed liqu
 <| polarising-film | The twist can be seen only between two sheets that sort light by its direction. | patent-fergason | depending upon the orientation of the two polarizers
 <| clear-conductor | Voltage has to reach the layer through something you can see through. | w:Twisted nematic field effect | transparent electrodes are structured by photolithography to form a matrix or other pattern of electrodes
 
-@switching-supply | Power supply that chops | 1958 | 1958 to the mid-1970s | United States | power | It switches the current on and off tens of thousands of times a second, so a small light transformer can be used.
+@switching-supply | Switched-mode power supply | 1958 | 1958 to the mid-1970s | United States | power | It switches the current on and off tens of thousands of times a second, so a small light transformer can be used.
+a| Power supply that chops
 =| spectrum-power | The high frequencies employed allow the use of much smaller and lighter-weight transformers and smaller capacitors
+x| A switched-mode power supply is a part of a computer or another machine that turns the current from the power line into the steady kind the machine needs. | spectrum-power | The power supply in a desktop computer like the Apple II converts alternating-current line voltage into direct current, providing highly stable voltages | w:Switched-mode power supply | transfers power from a DC or AC source (often mains power, see AC adapter) to DC loads, such as a personal computer
+x| The kind before it needed a heavy transformer, and it lost more than half of its power as heat. | spectrum-power | switching power supplies took over from simple but inefficient linear power supplies | spectrum-power | the large capacitors and the hefty transformer needed | spectrum-power | typically squander more than half of the power they consume
+x| The new kind chops the current tens of thousands of times a second, and then a small, light transformer will do. | spectrum-power | switched on and off tens of thousands of times a second. The high frequencies employed allow the use of much smaller and lighter-weight transformers
 d| spectrum-power | Pioneer Magnetics started building switching power supplies in 1958 | spectrum-power | the revolution took place between the late 1960s and the mid-1970s as switching power supplies took over
 t| made
 s| The older linear kind was simple but inefficient. | spectrum-power | simple but inefficient linear power supplies
@@ -1141,8 +1306,13 @@ s| The Apple II of 1977 used one, but it benefited from this change and did not 
 <| transistor | It switches the current with power transistors that can turn on and off fast at high voltage. | spectrum-power | requiring high-voltage power transistors that can efficiently switch on and off at high speed
 P| home-computer | It is the power supply of the original Apple II. | spectrum-power | X-rays reveal the component parts of a switching power supply used in the original Apple II microcomputer
 
-@one-way-tape | Glue that conducts one way | 1974 | Filed in August 1974 | Japan | elec | A sticky sheet with specks of metal that carries current through it but not along it. It joins chips and cables to circuits with very closely set contacts.
+@one-way-tape | Anisotropic conductive film (one-way glue) | 1974 | Filed in August 1974 | Japan | elec | A sticky sheet with specks of metal that carries current through it but not along it. It joins chips and cables to circuits with very closely set contacts.
+a| Glue that conducts one way
 =| patent-one-way | provide electric conductivity between facing members but does not allow electric conduction in the lateral direction | patent-one-way | when connection terminals are arranged at a very low pitch
+x| This is a sheet of glue that also carries electricity, but only straight through from one side to the other. | patent-one-way | a sheet-like electrically conductive adhesive which can provide electric conductivity between facing members but does not allow electric conduction in the lateral direction
+x| The contacts of computer chips sit so close together that joining them took much time and work. | patent-one-way | especially when connection terminals are arranged at a very low pitch | patent-one-way | this connection operation requires much time and labor
+x| Older glues of this kind carried current in every direction, so it could also leak to the contact next door. | patent-one-way | at such a high mixing ratio that the conductive adhesive is electrically conductive in any direction
+x| In this one the metal specks do not touch each other. | patent-one-way | in such a state that the particles are not in contact with one another at all
 d| patent-one-way | Prior art date 1974-08-14 | patent-one-way | Priority claimed from JP9308074A
 t| made
 s| Older glues were packed with metal, so they joined wires sideways too, and they did not stick well. | patent-one-way | electrically conductive particles are incorporated at such a high mixing ratio that the conductive adhesive is electrically conductive in any direction
@@ -1150,8 +1320,12 @@ s| This one has so little metal that the specks never touch one another until th
 ~| chip | It was made to join chips whose contact terminals sit at a very low pitch. | patent-one-way | when connection terminals are arranged at a very low pitch
 <| epoxy | Its base is a glue such as epoxy. | patent-one-way | such as an epoxy type adhesive
 
-@buzz-motor | Motor that shakes | 1974 | Filed in August 1974 | Motorola, US | elec | A small motor with a weight on its shaft that swings out of line as it spins, so it shakes. It gave a pager a silent alert.
+@buzz-motor | Vibration motor | 1974 | Filed in August 1974 | Motorola, US | elec | A small motor with a weight on its shaft that swings out of line as it spins, so it shakes. It gave a pager a silent alert.
+a| Motor that shakes
 =| patent-pager | the center of gravity of the weight is now substantially further away from the axis of rotation
+x| A vibration motor is the small part that makes a phone or a pager buzz; a pager is a pocket device that tells you somebody is calling. | w:Vibrating alert | The vibrations are produced by an electronic component called a vibration motor | w:Vibrating alert | It is particularly common on mobile phones and pagers | w:Pager | a wireless telecommunications device that receives and displays alphanumeric or voice messages
+x| A ring is no good where it is too loud to hear it, or in a theater, where one wants a quieter sign. | w:Vibrating alert | when a user cannot hear the ringtone (a noisy environment or through hearing loss) or wants a more discreet notification (such as in a theatre
+x| Inside is an electric motor with a weight that sits to one side of its shaft, so it shakes when it turns. | w:Vibrating alert | a small electric motor with an off-center weight fixed to its output shaft
 d| patent-pager | Prior art date 1974-08-05
 t| made
 s| It was made for pagers, so that a call could be felt and not heard. | patent-pager | a silent call pager which creates a large vibratory motion while conserving battery current
@@ -1159,16 +1333,24 @@ s| An off-center weight is hard to start, so Alvin Feder let the weight swing ou
 <| motor | It is an electric motor with a weight on its shaft. | patent-pager | The motor rotates a drive shaft about an axis of rotation and the drive shaft has a weight attached to it
 P| smartphone | It shakes the phone in your pocket. | w:Vibrating alert | Most 21st-century mobile phones include a vibrating alert feature
 
-@inside-devices-chip-saw | Saw for chips | 1975 | Shown in 1975 | Japan | make | A thin diamond blade, about 40 micrometers thick, cuts a finished silicon wafer into chips while pure water flows.
+@inside-devices-chip-saw | Dicing saw (for computer chips) | 1975 | Shown in 1975 | Japan | make | A thin diamond blade, about 40 micrometers thick, cuts a finished silicon wafer into chips while pure water flows.
+a| Saw for chips
 =| shmj-521 | cutting the wafer by a thin diamond circular blade with a thickness of about 40μm, rotating it while flowing pure water
+x| A dicing saw is a machine that cuts a wafer, a thin plate of silicon with many chips on it, into single chips. | w:Wafer dicing | mechanical sawing (normally with a machine called a dicing saw) | w:Wafer dicing | Following the dicing process the individual silicon chips
+x| Before such saws, a diamond scratched a line on the four sides of each chip, and the chips were broken apart along the lines. | shmj-521 | was done at that time by a scribe method, in which scribe lines were made on four sides of the chip | shmj-521 | by pressing a diamond blade, and the chips are broken and separated along these lines
+x| The blade of the saw is a thin round disk with diamond in it, and it turns while water flows. | shmj-521 | cutting the wafer by a thin diamond circular blade with a thickness of about 40μm, rotating it while flowing pure water
 d| shmj-521 | Daiichi-Seito (now Disco) exhibited a dicer at SEMICON WEST in 1975
 t| made
 s| Before it, chips were scratched with a diamond and snapped apart, like glass. | shmj-521 | scribe lines were made on four sides of the chip by pressing a diamond blade, and the chips are broken and separated along these lines
 s| Static charge from the very pure water damaged the chips, and adding CO2 to the water solved it. | shmj-521 | it was solved by adding CO2, thus lowering the resistivity of water
 <| chip | It cuts a finished plate of silicon into the many chips that were made on it at once. | shmj-521 | The separation of IC chips on a wafer
 
-@inside-devices-seeing-bonder | Robot that sees its work | 1973 | 1973 | Japan | elec | A machine looks at a chip through a TV camera, finds the contacts and wires them in a fifth of a second.
+@inside-devices-seeing-bonder | Automatic wire bonder | 1973 | 1973 | Japan | elec | A machine looks at a chip through a TV camera, finds the contacts and wires them in a fifth of a second.
+a| Robot that sees its work
 =| shmj-519 | The image of the transistor chip was photographed with a TV camera, the positions of the electrodes to be wired were found
+x| An automatic wire bonder is a factory robot that joins a chip to its metal frame with thin gold wires. | shmj-519 | the world's first assembly robot for transfer mold Si transistors | shmj-519 | the chip and the lead frame were connected in the averaged of 0.2 seconds with the gold wires | w:Wire bonding | Usually wires up to 75 μm diameter (3 mil) are classified as thin wire
+x| Until then this was handwork, and the engineers at Hitachi wanted a machine to do it. | shmj-519 | It was to replace the manual works of girls by machine work | shmj-519 | engineers at Hitachi Central Research Laboratory and Musashi Works developed
+x| A camera takes a picture of the chip, the machine works out from it where each wire has to go, and then it joins them. | shmj-519 | was photographed with a TV camera, the positions of the electrodes to be wired were found from the binarized data
 d| shmj-519 | In 1973, engineers at Hitachi Central Research Laboratory and Musashi Works developed the world's first assembly robot for transfer mold Si transistors
 t| made
 s| It was built to replace the hand work of young women in the factory. | shmj-519 | It was to replace the manual works of girls by machine work
@@ -1178,6 +1360,9 @@ s| It did each one in about 0.2 seconds. | shmj-519 | connected in the averaged 
 
 @inside-devices-carbide-switch | Silicon carbide switch | 2011 | 2011 to 2014 | Japan and elsewhere | power | A power switch cut from silicon carbide, which holds back about ten times the voltage of silicon and has low losses.
 =| shmj-1000 | withstand voltage of dielectric breakdown is about 10 times larger than that of Si | shmj-1000 | a switching device with 3.3 kV withstand voltage was realized with low losses both in conduction and in switching
+x| A silicon carbide switch is a small electronic part, a kind of transistor, that switches strong electric currents at high voltage. | shmj-1000 | suitable semiconductors for power devices handling high voltage and large current | shmj-1000 | MOSFET can be made using SiC | shmj-1000 | a switching device with 3.3 kV withstand voltage was realized
+x| At such voltages the same switch made of plain silicon cannot be used, because it holds the current back too much. | shmj-1000 | withstand voltage region where Si cannot be used because of too high ON-resistance
+x| The new one loses little electricity, and in railway cars it saved a good deal of energy. | shmj-1000 | with low losses both in conduction and in switching | shmj-1000 | It commercialized an inverter for railway cars | shmj-1000 | demonstrated significant energy saving effect in commercial operation in 2015
 d| w:Silicon carbide | followed in 2011 by the first commercial MOSFETs rated at 1200 V
 d| shmj-1000 | 2014 Development of 3.3 kV/1.5 kA SiC-MOSFET (Mitsubishi)
 t| made
@@ -1201,8 +1386,12 @@ s| Few devices came before USB 1.1 in August 1998, the first version that was wi
 <| home-computer | It is a socket on a personal computer, and it took the place of the many kinds that were there. | w:USB | The goal was to make it fundamentally easier to connect external devices to PCs by replacing the multitude of connectors at the back of PCs
 P| smartphone | It is one of the standard ports that smartphones use. | w:USB | such as keyboards, mice, cameras, printers, scanners, flash drives, smartphones, game consoles
 
-@electronic-ink | Ink that moves | 1996 | October 1996 | MIT, US | word | Tiny capsules with black and white specks that rise or sink when a voltage is put on. The page stays when power is off.
+@electronic-ink | Electronic paper (E Ink) | 1996 | October 1996 | MIT, US | word | Tiny capsules with black and white specks that rise or sink when a voltage is put on. The page stays when power is off.
+a| Ink that moves
 =| patent-ink | Useful electrophoretic displays are bistable: their state persists even after the activating electric field is removed | w:E Ink | a system of microcapsules that could be applied to a surface and could then be charged independently to create black and white images
+x| Electronic paper is a screen that looks like ink on paper, because it reflects the light around it. | w:Electronic paper | is a display device that reflects ambient light, thereby mimicking the appearance of ordinary ink on paper
+x| Joseph Jacobson imagined a book with many pages that could all change at the push of a button, and that needed little power. | w:E Ink | envisioned a multi-page book with content that could be changed at the push of a button and required little power to use
+x| Such a screen can be more comfortable to read than one that shines, and a very good one can be read in bright sun. | w:Electronic paper | may make them more comfortable to read, and provide a wider viewing angle than most light-emitting displays | w:Electronic paper | An ideal e-paper display can be read in direct sunlight without the image appearing to fade
 d| w:E Ink | A first patent was filed by MIT for the microencapsulated electrophoretic display in October 1996
 d| patent-ink | Prior art date 1996-10-25
 t| made
@@ -1231,8 +1420,12 @@ s| Touch screens of the older kinds could report only one point at a time, and a
 <| soft-touch-screen | It is a new form of touch screen, made as a better way to change the buttons on a screen by touch. | cern-touch | was aware of the possibilities offered by existing touch screen technology
 P| smartphone | It feels your finger through the glass. | w:Smartphone | large, capacitive touch screens with support for multi-touch gestures
 
-@fingerprint-reader | Chip that reads a finger | 1981 | Filed in July 1981 | Siemens, US | comp | A chip under the fingertip feels the ridges and turns them into a signal, with no light beam.
+@fingerprint-reader | Fingerprint sensor chip | 1981 | Filed in July 1981 | Siemens, US | comp | A chip under the fingertip feels the ridges and turns them into a signal, with no light beam.
+a| Chip that reads a finger
 =| patent-finger | a fingerprint sensor for transforming the information presented by the papillary structure of a finger into an electrical output signal
+x| A fingerprint sensor is a device that reads the pattern of ridges on a fingertip, to tell who somebody is. | patent-finger | for transforming the information presented by the papillary structure of a finger into an electrical output signal | patent-finger | device for identifying an individual by verification of his or her fingerprint
+x| The readers known until then shone a beam of light through a clear plate under the finger, and this one needs no light. | patent-finger | well known in the art. the finger press is interrogated by a light beam directed through the front surface of a transparent finger bed | patent-finger | into an electric output signal without an intermediate conversion into optical information
+x| The inventor wanted one that was small, did not mind knocks and needed little power, so he put it all on a chip. | patent-finger | has small dimensions, is insensitive to mechanical influences | patent-finger | requires minimum power | patent-finger | can be implemented in solid state technology with integrated circuits
 d| patent-finger | Prior art date 1981-07-30 | patent-finger | Application filed by Siemens Corp filed
 t| made
 s| Earlier readers shone light through a glass plate under the finger. | patent-finger | the finger press is interrogated by a light beam directed through the front surface of a transparent finger bed
@@ -1242,8 +1435,13 @@ s| David Edwards at Siemens put a grid of pressure-feeling cells on a chip inste
 <| fingerprint-case | It reads the ridges of a finger, and people already knew that ridges tell who somebody is. | patent-finger | Fingerprint identification systems which identify the crest-and-valley configuration of a finger pressed on a contact surface are well known in the art
 P| smartphone | Many smartphones have a fingerprint scanner in the home button. | w:Smartphone | smartphones' home buttons started integrating fingerprint scanners
 
-@air-gap-mic | Microphone cut from silicon | 1997 | Filed in February 1997 | United States | word | A microphone less than a millimeter across, made on the same piece of silicon as its amplifier.
+@air-gap-mic | Silicon microphone (MEMS microphone) | 1997 | Filed in February 1997 | United States | word | A microphone less than a millimeter across, made on the same piece of silicon as its amplifier.
+a| Microphone cut from silicon
 =| patent-silicon-mic | as well as the backplate and integrated CMOS circuitry for backplate voltage bias and buffer amplifier can be fabricated on a single silicon wafer
+x| A silicon microphone, also called a MEMS microphone, is a tiny microphone made on a chip, the kind now used in cell phones and laptops. | w:Microphone | The MEMS microphone is also called a microphone chip or silicon microphone | w:MEMS | MEMS microphones in portable devices, e.g., mobile phones, head sets and laptops
+x| Sound shakes a thin film that hangs over a small gap of air, and the shaking becomes an electric signal. | tud-silicon-mic | This consists of a membrane separated by an air gap from a rigid back electrode | tud-silicon-mic | excitation of membrane vibrations by a sound wave generates an electric output signal
+x| A smaller film gives way to sound much less, so tiny microphones were hard to make. | patent-silicon-mic | the compliance tends to decrease very rapidly with decreasing size
+x| This one holds the film at one edge and leaves the other three free. | patent-silicon-mic | anchored to a support structure or frame 11 at a proximal or fixed edge 12a and which is free on the other three edges
 d| patent-silicon-mic | Prior art date 1997-02-25
 t| made
 s| Small size was the trouble: a film that small is too stiff to shake well. | patent-silicon-mic | A second problematic aspect of sub-mm-sized diaphragms is that the compliance tends to decrease
@@ -1267,8 +1465,12 @@ s| It was used in telegraphy. | maglab-bridge | it came to be called the Wheatst
 <| battery | It sets the strength of a steady current, such as a battery gives. | w:Potentiometer | they can also be used to adjust magnitude of current in a circuit
 <| ohms-law | It sets resistance, a number that Ohm's law made clear: more resistance lets less current through. | maglab-bridge | Christie could, with the help of a little math, determine the value of the unknown resistor
 
-@resistor-colours | Colored bands for numbers | 1930 | Late 1920s to 1930 | United States | elec | Rings of color round a tiny part that tell its value, because it is hard to mark small parts.
+@resistor-colours | Resistor color code | 1930 | Late 1920s to 1930 | United States | elec | Rings of color round a tiny part that tell its value, because it is hard to mark small parts.
+a| Colored bands for numbers
 =| hackaday-colours | The problem was that marking small components is difficult, especially back in the 1920s. The solution was color bands
+x| The resistor color code is a set of colored rings that stand for numbers, painted on small electrical parts. | w:Electronic color code | is used to indicate the values or ratings of electronic components, usually for resistors | w:Electronic color code | Color bands were used because they were easily and cheaply printed on tiny components
+x| A resistor is a part that holds back electric current, and the rings tell how strongly. | w:Resistor | resistors are used to reduce current flow | w:Electronic color code | to indicate the values or ratings of electronic components, usually for resistors
+x| Before the code, every maker had marks of its own, and small parts were hard to mark at all. | w:Electronic color code | Before industry standards were established, each manufacturer used its own unique system for color coding or marking their components | hackaday-colours | marking small components is difficult, especially back in the 1920s
 d| hackaday-colours | Radios using this scheme started to appear in 1930
 t| thought
 s| Before this each maker marked parts in its own way. | hackaday-colours | Before the 1920s, components were marked any old way the manufacturer felt like marking them

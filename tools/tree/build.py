@@ -670,7 +670,8 @@ def search_words(n):
     t = " ".join([american.ALSO.get(n["id"], ""), n["also"], *(s["t"] for s in n["tell"]), *(s["t"] for s in n["story"]), *(s["t"] for s in n["doubt"]), *(l["w"] for l in n["needs"] + n["wants"])])
     seen = set(re.findall(r"[\w'.+-]+", f"{n['name']} {n['where']} {n['what']}".lower()))
     out = dict.fromkeys(w.strip(".'-") for w in re.findall(r"[\w'.+-]+", t))
-    return " ".join(w for w in out if len(w) > 2 and w.lower() not in COMMON and w.lower() not in seen)
+    words = " ".join(w for w in out if len(w) > 2 and w.lower() not in COMMON and w.lower() not in seen)
+    return f"{n['also']} {words}" if n["also"] else words       # the older name stands first and whole, so that Find knows it as it was
 
 
 def famous_words(n):

@@ -42,9 +42,9 @@ W| 28 | The method was in print in 1922. Its author reckoned that 64,000 people 
 a| Sampling by a clever walk
 =| aps-rosenbluth | Instead of generating completely random configurations, their algorithm forced the computer to sample configurations weighted by their probability.
 x| The Metropolis algorithm is a method by which a computer finds an answer from a great many random tries. | w:Monte Carlo method | based on repeated random sampling for obtaining numerical results | metropolis-1953 | the method we employ is actually a modified Monte Carlo scheme
-x| It was made for a crowd of molecules: the computer shifts one of them a little and works out the energy. | metropolis-1953 | substances consisting of interacting individual molecules | metropolis-1953 | Then we move each of the particles in succession | metropolis-1953 | if the move would bring the system to a state of lower energy
+x| Its makers wanted to know how solids melt, but with hundreds of particles the usual ways of working out the numbers were hopeless. | aps-rosenbluth | proposed using the MANIAC to study how solids melt | metropolis-1953 | It is evidently impractical to carry out a several hundred-dimensional integral by the usual numerical methods | metropolis-1953 | our cells contain several hundred particles
+x| So the computer shifts one particle a little and works out the energy. | metropolis-1953 | Then we move each of the particles in succession | metropolis-1953 | if the move would bring the system to a state of lower energy
 x| If the energy goes down, the shift stands; if it goes up, a random number decides. | metropolis-1953 | to a state of lower energy, we allow the move and put the particle in its new position | metropolis-1953 | we allow the move with probability | metropolis-1953 | we take a random number
-x| Purely random arrangements were of little use, because most of them hardly counted. | metropolis-1953 | is not practical for close-packed configurations, since with high probability we choose a | metropolis-1953 | hence a configuration of very low weight
 d| metropolis-1953 | VOLUME 21, NUMBER 6 JUNE, 1953 Equation of State Calculations by Fast Computing Machines
 d| metropolis-1953 | have been obtained on the Los Alamos MANIAC
 t| thought
@@ -55,8 +55,13 @@ s| She wrote all of the program. | aps-rosenbluth | Arianna did all the programm
 <| dice-method | It is the older method of answering by chance, changed to waste fewer throws. | metropolis-1953 | The method consists of a modified Monte Carlo integration over configuration space.
 <| computer | A computer moves the molecules about at random, again and again, and works out the average. | aps-rosenbluth | They considered simulating the motion of each disk individually, but it was too computationally expensive.
 
-@soft-computer-experiment | An experiment inside a computer | 1953 | Begun in 1953 | Los Alamos, US | soft | A row of linked particles is set shaking inside a computer, to see what happens.
+@soft-computer-experiment | Fermi-Pasta-Ulam-Tsingou experiment | 1953 | Begun in 1953 | Los Alamos, US | soft | A row of linked particles is set shaking inside a computer, to see what happens.
+a| An experiment inside a computer
 =| fermi-1955 | heuristic work was performed numerically on a fast electronic computing machine | dauxois-tsingou | simulate the relaxation of energy in a model crystal on the Maniac
+x| The Fermi-Pasta-Ulam-Tsingou experiment is a computer simulation: a program acts out how a shaking string moves. | w:Fermi–Pasta–Ulam–Tsingou problem | conducted computer simulations of a vibrating string
+x| The string is made of a row of points, and each point is linked to the next. | fermi-1955 | this continuum is replaced by a finite number of points | dauxois-tsingou | a chain of particles, linked by a linear interaction
+x| The scientists had a new computer and were looking for a physics problem that was worth its time. | w:Fermi–Pasta–Ulam–Tsingou problem | to find a physics problem worthy of numerical simulation on the then-new MANIAC computer
+x| Nobody seemed able to solve this one with a formula on paper. | fermi-1955 | do not seem to admit of analytic solutions in closed form
 d| fermi-1953 | calculations of the so-called Fermi-Pasta-Ulam-Tsingou experiment are started
 d| w:Fermi–Pasta–Ulam–Tsingou problem | In the summer of 1953 Enrico Fermi, John Pasta, Stanislaw Ulam, and Mary Tsingou conducted computer simulations of a vibrating string
 d| fermi-1955 | LOS ALAMOS SCIENTIFIC LABORATORY
@@ -85,8 +90,12 @@ W| 13 | A mathematician showed the idea with triangles in 1941. A real wing need
 ?| Boeing and Imperial College London got there side by side. In China, Feng Kang found the method on his own in the early 1960s. | liu-elements | In parallel but with different emphases | liu-elements | Independently and separately, in the early 1960s, Kang Feng of the Chinese
 <| computer | A new computer, a hundred times faster, made it possible to solve real structures with fine meshes of triangles. | clough-wilson | The maximum number of equations that could be solved by this computer was approximately 40. | clough-wilson | approximately 100 times faster than the IBM 701 | clough-wilson | This made it possible to solve practical structures using fine meshes.
 
-@soft-moving-atoms | Watching atoms move in a computer | 1957 | August 1957 | Livermore, California | soft | A computer follows every particle in a tiny box as they fly and bump into each other.
+@soft-moving-atoms | Molecular dynamics | 1957 | August 1957 | Livermore, California | soft | A computer follows every particle in a tiny box as they fly and bump into each other.
+a| Watching atoms move in a computer
 =| alder-1959 | this many-body problem is carried out by an electronic computer
+x| Molecular dynamics is a way to work out with a computer how a crowd of atoms or molecules moves. | w:Molecular dynamics | trajectories of atoms and molecules are determined by numerically solving Newton's equations of motion for a system of interacting particles
+x| The laws for two molecules that meet were well known, but for a whole crowd nobody could get an exact answer from theory. | alder-1959 | when two such molecules interact are described by well-known laws | alder-1959 | cannot, in general, be dealt with theoretically in an exact way
+x| A fast computer could do the sums for several hundred particles at the same time. | alder-1957 | the simultaneous classical equations of motion of several hundred particles by means of fast electronic computors
 d| alder-1957 | Submitted: 12 August 1957
 d| pnas-alder | Teller recruited Alder to the just-founded Lawrence Radiation Laboratory (later, the Lawrence Livermore National Laboratory)
 t| thought
@@ -96,8 +105,12 @@ s| In one, each ball is hemmed in by its neighbors, and in the other the balls a
 <| computer | Even three particles are too hard for exact mathematics, so the laws of motion were run on a computer. | alder-1959 | Even a three-particle system presents great
 ~| soft-random-walk-sampling | The older chance method moved the particles by made-up steps, so it gave average places but not real motion, and this follows them truly. | alder-1959 | the moves of the particles are artificial rather than dynamical so that only the average positions of the particles are meaningful
 
-@soft-best-guess-filter | Best guess from bad signals | 1960 | 1960 | Baltimore, US | soft | Each new shaky measurement corrects the last best guess, so a machine always knows about where it is.
+@soft-best-guess-filter | Kalman filter | 1960 | 1960 | Baltimore, US | soft | Each new shaky measurement corrects the last best guess, so a machine always knows about where it is.
+a| Best guess from bad signals
 =| nasa-filter | presenting a sequential solution to the time-varying linear filtering problem | w:Kalman filter | produce estimates of unknown variables that tend to be more accurate than those based on a single measurement
+x| A Kalman filter is a way for a computer to work out where something really is from many measurements that are all a little wrong. | w:Kalman filter | uses a series of measurements observed over time, including statistical noise and other inaccuracies, to produce estimates of unknown variables
+x| One measurement alone can mislead, and many put together come closer to the truth. | w:Kalman filter | tend to be more accurate than those based on a single measurement
+x| NASA wanted it to work out the path of the Apollo spacecraft, and planes and ships use it to find their way too. | w:Kalman filter | the nonlinear problem of trajectory estimation for the Apollo program | w:Kalman filter | guidance, navigation, and control of vehicles, particularly aircraft, spacecraft and ships
 d| nasa-filter | In 1960, Dr. Kalman published his now-famous paper
 d| mactutor-kalman | Research Mathematician at the Research Institute for Advanced Studies in Baltimore, Maryland | nasa-filter | at the Research Institute for Advanced Study (RIAS)
 t| thought
@@ -126,8 +139,12 @@ s| At first he blamed the machine. | motter-chaos | I immediately suspected a we
 ?| The idea was not all new. Henri Poincaré saw it in the paths of three bodies in space in the late 1880s, and Yoshisuke Ueda in Japan met it on another kind of computer in the same year as Lorenz. | motter-chaos | it may happen that small differences in the initial conditions produce very great ones in the final phenomena | motter-chaos | lack of appreciation of his 1961 analog computer observations
 <| computer | It was found when a small computer worked out the same weather model twice and the two answers drifted apart. | motter-chaos | Lorenz, who had just purchased his first computer, a Royal McBee LGP-30
 
-@soft-land-map-system | Maps you can ask questions | 1963 | August 1963 | Ottawa, Canada | soft | Maps go into a computer, so that it can lay one over another and answer questions about the land.
+@soft-land-map-system | Geographic information system | 1963 | August 1963 | Ottawa, Canada | soft | Maps go into a computer, so that it can lay one over another and answer questions about the land.
+a| Maps you can ask questions
 =| tomlinson-maps | these could be digitally overlaid and that I could measure the resulting areas | tomlinson-maps | the fundamental idea of using computers to ask questions of maps and to render useful information from them
+x| A geographic information system is a computer system that keeps maps and answers questions about them. | w:Geographic information system | consists of integrated computer hardware and software that store, manage, analyze, edit, output, and visualize geographic data | tomlinson-maps | using computers to ask questions of maps
+x| Before it, people studied maps by hand, and that cost almost as much as making them, so the work was often turned down. | tomlinson-maps | manual analysis was almost as costly as the surveys themselves | tomlinson-maps | not infrequently the proposals for map analysis were rejected by both clients and Spartan’s management because they were too costly
+x| The computer holds each map as numbers, lays one over another, and measures the areas where they meet. | tomlinson-maps | these could be digitally overlaid and that I could measure the resulting areas from the digital record
 d| tomlinson-maps | delivered to the Agricultural Rehabilitation and Development Administration (ARDA) in August 1963
 d| tomlinson-maps | Spartan Air Services of Ottawa, Canada
 t| made
@@ -145,8 +162,12 @@ s| The hospital let a computer maker have it for nothing, and it spread. | green
 <| time-sharing | The hospital's first system already shared one machine among many typing terminals. | greenes-barnett | a PDP1 computer, with one of the first time-sharing systems
 <| hard-disk | Records had to be stored and found fast, so the language works on the disk directly. | w:MUMPS | allowing direct, high-speed read-write access to permanent disk storage
 
-@soft-climate-model | A model of the climate | 1967 | 1967 | Washington, DC, US | soft | A computer works out how much warmer the Earth gets when the air holds twice as much carbon dioxide.
+@soft-climate-model | Climate model | 1967 | 1967 | Washington, DC, US | soft | A computer works out how much warmer the Earth gets when the air holds twice as much carbon dioxide.
+a| A model of the climate
 =| aip-radiation | the new model predicted that if the amount of CO2 doubled, temperature would rise a plausible
+x| A climate model is a set of sums, built on the laws of physics, with which a computer imitates the Earth's air, oceans, land and ice. | w:General circulation model | Climate models are systems of differential equations based on the basic laws of physics | w:Climate model | that can simulate the interactions of important drivers of climate. These drivers are the atmosphere, oceans, land surface and ice | nobel-climate | valuable computing hours to test the model
+x| The climate has too many parts for a person to work it out by thinking alone. | aip-climate-models | The climate system is too complex for the human brain to grasp with simple insight
+x| Scientists use a model to see what may come: they change one thing, such as a gas in the air, and look at what happens to the warmth. | w:Climate model | to make projections of future climate | nobel-climate | to test the model by varying the levels of gases in the atmosphere | nobel-climate | had negligible effects on surface temperature, while carbon dioxide had a clear impact
 d| aip-radiation | Manabe and Wetherald (1967)
 d| aip-climate-models | In 1968, the group moved from the Washington, DC area to Princeton
 t| made
@@ -157,8 +178,12 @@ s| Richard Wetherald worked it out with him. | aip-radiation | the Manabe-Wether
 <| soft-computed-weather | It is the same kind of work as the computer forecast, pushed on to model the air of the whole planet. | aip-climate-models | meteorologists wanted to push on to model the entire general circulation of the global atmosphere
 <| ideas-warming-gas | The question is what more of the gas that holds warmth in the air will do to the heat of the Earth. | aip-radiation | the new model predicted that if the amount of CO2 doubled, temperature would rise a plausible
 
-@soft-statistics-package | Statistics without programming | 1968 | 1968 | Stanford and Chicago, US | soft | People who study society can test their survey answers with a list of ready commands.
+@soft-statistics-package | SPSS, a statistics program | 1968 | 1968 | Stanford and Chicago, US | soft | People who study society can test their survey answers with a list of ready commands.
+a| Statistics without programming
 =| w:SPSS | A processing run read a command file of SPSS commands | spss-history | keep its software easy to use for those who were not computer savvy
+x| SPSS is a computer program for statistics, used above all by people who study society. | w:SPSS | is a widely used software program for performing statistical analysis, especially within the social sciences
+x| The student who began it could not get on with the program he had, because it was made for people who study living things. | spss-history | frustrated trying to use a computer to analyze data | spss-history | The application Nie was trying to use was created for biologists, not social scientists | spss-history | Ph.D. candidate at Stanford University, decided to develop his own solution
+x| You gave it a file of commands and a file of data, at first on punched cards. | w:SPSS | A processing run read a command file of SPSS commands and either a raw input file | w:SPSS | originally using punched cards for data and program input
 d| spss-history | by 1968 the Statistical Package for the Social Sciences (SPSS) was born
 d| spss-history | Nie and Hull left Stanford to pursue careers at the University of Chicago
 t| made
@@ -167,8 +192,12 @@ s| It took off when its manual reached college bookshops. | spss-history | Once 
 <| computer | It ran on the big shared computers that universities had. | spss-history | enabled colleges and universities to use it on a variety of mainframe computer systems
 <| soft-fortran | It was written in Fortran, and so it could be moved to the computers of many makers. | w:SPSS | Early versions of SPSS Statistics were written in Fortran | spss-history | the portable nature of its software enabled colleges and universities to use it on a variety of mainframe computer systems
 
-@soft-moon-lander-program | The program that landed on the Moon | 1969 | 20 July 1969 | Massachusetts, US, and the Moon | soft | A small computer helps fly the lander, and when it has too much to do it restarts and picks up its jobs again.
+@soft-moon-lander-program | Apollo 11 lunar landing software | 1969 | 20 July 1969 | Massachusetts, US, and the Moon | soft | A small computer helps fly the lander, and when it has too much to do it restarts and picks up its jobs again.
+a| The program that landed on the Moon
 =| eyles-moon | Our contract to design and program the Apollo Primary Guidance Navigation and Control System | nasa-apollo-software | The solution was to provide for restarts in case of software failures.
+x| This is the computer program that helped to steer the Apollo 11 lander down to the Moon. | eyles-moon | the operating system of the Apollo flight computers and the lunar landing guidance software | w:Apollo Guidance Computer | provided computation and electronic interfaces for guidance, navigation, and control of the spacecraft
+x| The worst thing would be a computer that failed while the engine was burning, so it had to keep going at all times. | nasa-apollo-software | A worstcase example would be a failure of the computer during an engine burn | nasa-apollo-software | The system had to have a method of staying "up" at all times
+x| So the program marked safe points as it worked, and after a restart it went on from the last one. | eyles-moon | registering waypoints at suitable points during the operation of the software | eyles-moon | if processing happened to jump back to the last waypoint, no error would be introduced
 d| w:Apollo 11 | Landing date July 20, 1969
 d| eyles-moon | fallen to the MIT Instrumentation Laboratory in Cambridge, Massachusetts
 t| made
@@ -184,9 +213,9 @@ s| Hal Laning had cut its work into jobs of any size, with no earlier example to
 a| Life from three rules
 =| gardner-life | Every counter with two or three neighboring counters survives for the next generation.
 x| The Game of Life is a game without players: you set it up, and then it runs by itself. | w:Conway's Game of Life | It is a zero-player game, meaning that its evolution is determined by its initial state, requiring no further input
-x| On a board of squares, each square is live or dead, and what happens to it depends on the eight squares around it. | w:Conway's Game of Life | each cell being in one of two states: live or dead | w:Conway's Game of Life | Every cell interacts with its eight neighbours
-x| At each step, a live square with two or three live neighbors stays alive, and one with fewer or more dies. | w:Conway's Game of Life | Any live cell with two or three live neighbours lives on to the next generation | w:Conway's Game of Life | Any live cell with fewer than two live neighbours dies | w:Conway's Game of Life | Any live cell with more than three live neighbours dies
-x| A dead square with exactly three live neighbors comes to life. | w:Conway's Game of Life | Any dead cell with exactly three live neighbours becomes a live cell
+x| John Conway made it because he was looking for very simple rules that could still work out any sum. | plus-life | he was trying to find a so-called universal system, that is, a system capable of carrying out arbitrary computations | plus-life | Conway's aim was to find a "spectacularly simple" universal system
+x| Each square on a board is live or dead, and what happens to it depends on the eight around it. | w:Conway's Game of Life | each cell being in one of two states: live or dead | w:Conway's Game of Life | Every cell interacts with its eight neighbours
+x| A live square with two or three live neighbors stays alive, and a dead one with exactly three comes to life. | w:Conway's Game of Life | Any live cell with two or three live neighbours lives on to the next generation | w:Conway's Game of Life | Any dead cell with exactly three live neighbours becomes a live cell
 d| gardner-life | Scientific American 223 (October 1970): 120-123
 d| gardner-life | Gonville and Caius College of the University of Cambridge
 t| thought
@@ -214,8 +243,12 @@ s| Nearly every journal came to ask for the shape to be handed in before it woul
 <| crystal-x-ray | At the time, X-rays through a crystal were the only way to see such a shape. | pdb-forty | in 1971 the only available structure-determination method was X-ray crystallography
 <| computer | Each shape was kept as a file for a computer, and the form of the file was cut to fit punched cards. | bnl-seven | Its original file format was designed around the limitations of computer punch cards
 
-@soft-circuit-test | A circuit tried before it is built | 1973 | April 1973 | Berkeley, California | soft | A program works out how a chip's circuit will behave before anyone makes the chip.
+@soft-circuit-test | SPICE (circuit simulator) | 1973 | April 1973 | Berkeley, California | soft | A program works out how a chip's circuit will behave before anyone makes the chip.
+a| A circuit tried before it is built
 =| nagel-1973 | A new circuit simulation program, SPICE, is described. | nagel-1973 | design, build, and test circuits in a fraction of the time and expense
+x| SPICE is a computer program that works out how an electronic circuit will behave before it is built. | nagel-life | a circuit simulation program that predicts the electrical characteristics of an integrated circuit
+x| A large circuit can be wired up on a board and tried, but the circuit inside a chip cannot. | w:SPICE | Board-level circuit designs can often be breadboarded for testing | w:SPICE | it is not practical to breadboard integrated circuits before manufacture
+x| Making a chip costs a lot, so its design has to be nearly right the first time. | w:SPICE | the high costs of photolithographic masks and other manufacturing prerequisites make it essential to design the circuit to be as close to perfect as possible
 d| nagel-1973 | Memorandum No. UCB/ERL M382 12 April 1973
 d| nagel-life | SPICE was announced to the world thirty-one years ago in Waterloo, Canada
 t| made
@@ -225,8 +258,13 @@ s| Nearly every chip since has been designed with it or a program that came from
 <| chip | A chip cannot be wired up on a test board first, as older circuits were, so the circuit is tried in a program. | w:SPICE | it is not practical to breadboard integrated circuits before manufacture
 <| computer | Even simple chips were too tangled to work out by hand, so a computer does the sums. | nagel-1973 | made hand analysis of even the earliest analog Integrated circuits
 
-@soft-map-proof | A proof too long to read | 1976 | June 1976 | Illinois, US | soft | A computer helps to prove that four colors are enough for any map.
+@soft-map-proof | Four color theorem | 1976 | June 1976 | Illinois, US | soft | A computer helps to prove that four colors are enough for any map.
+a| A proof too long to read
 =| mactutor-colours | The Four Colour Theorem was the first major theorem to be proved using a computer
+x| The four color theorem is a fact of mathematics: four colors are enough for any map, so that no two neighbors have the same color. | w:Four color theorem | no more than four colors are required to color the regions of any map so that no two adjacent regions have the same color
+x| In 1852 Francis Guthrie noticed it when he colored a map of the counties of England. | w:Four color theorem | first proposed on October 23, 1852, when Francis Guthrie, while trying to color the map of counties of England, noticed that only four
+x| For more than a hundred years nobody could prove that it is always true, though many tried. | w:Four color theorem | the four color theorem resisted until 1976 | w:Four color theorem | after many false proofs and mistaken counterexamples | w:Four color theorem | first proposed on October 23, 1852
+x| Then a computer checked the many cases that were left. | w:Four color theorem | which had to be checked one by one by computer
 d| mactutor-colours | The year 1976 saw a complete solution to the Four Colour Conjecture
 d| w:Four color theorem | Kenneth Appel and Wolfgang Haken at the University of Illinois announced, on June 21, 1976, that they had proved the theorem
 t| thought
@@ -251,8 +289,12 @@ s| The language is called S. | becker-s | The S language has been in use for mor
 ~| soft-fortran | Every small question about data cost a whole Fortran program, and people wanted to ask by a short line instead. | becker-s | It was the realization that routine data analysis should not require writing Fortran programs that really got S going.
 <| unix | It was built with the tools for making languages that came from the work on Unix at the same laboratory. | becker-s | many of the tools from that work were available on GCOS
 
-@soft-resampling | Statistics by drawing again | 1979 | January 1979 | Stanford, California | soft | To see how far to trust a result, a computer draws from the same data again and again and watches the answer change.
+@soft-resampling | Bootstrapping (statistics) | 1979 | January 1979 | Stanford, California | soft | To see how far to trust a result, a computer draws from the same data again and again and watches the answer change.
+a| Statistics by drawing again
 =| efron-1983 | independent random sampling from F. In other words, | efron-1983 | random draws with replacement from
+x| Bootstrapping is a way in statistics to find out how far a result can be trusted, from nothing but the measurements you have. | w:Bootstrapping (statistics) | assigns measures of accuracy | w:Bootstrapping (statistics) | by resampling (often with replacement) one's data or a model which is estimated from the data
+x| Nobody can measure the height of everyone on Earth, so you measure a few people and must ask how much their average can be off. | w:Bootstrapping (statistics) | We cannot measure all the people in the global population, so instead, we sample only a tiny part of it | w:Bootstrapping (statistics) | we need some sense of the variability of the mean that we have computed
+x| Other ways may need complicated formulas; here a computer just draws from the few measurements again, often 1,000 times or more. | w:Bootstrapping (statistics) | requires complicated formulas for the calculation of standard errors | w:Bootstrapping (statistics) | repeated a large number of times (typically 1,000 or 10,000 times)
 d| efron-1979 | The Annals of Statistics, Vol. 7, No. 1. (Jan., 1979), pp. 1-26.
 d| efron-1979 | ANOTHER LOOK AT THE JACKKNIFE Stanford University
 t| thought
@@ -266,8 +308,8 @@ s| It swaps clever mathematics for plain computer power. | efron-1983 | raw comp
 a| Matrix sums everyone shares
 =| dongarra-linpack | The LINPACK package is a collection of Fortran subroutines for solving various systems of linear equations.
 x| LINPACK is a software library, a set of small ready-made programs that other programs can borrow. | w:LINPACK | is a software library for performing numerical linear algebra on digital computers | w:Library (computing) | is a collection of resources that can be used during software development to implement a computer program
-x| Its programs solve linear equations: several unknown numbers must be found that make several sums come out right at the same time. | netlib-linpack | is a collection of Fortran subroutines that analyze and solve linear equations | w:System of linear equations | is an assignment of values to the variables such that all the equations are simultaneously satisfied
-x| A person who uses a library must know how to ask it for a sum, but not how it does the work inside. | w:Library (computing) | a programmer only needs to know how to use that library's application programming interface (API) without understanding its internal mechanics
+x| Engineers often have to solve many equations together, and with a library they can use a program that is already there. | w:LINPACK benchmarks | system of linear equations Ax = b, which is a common task in engineering | w:Library (computing) | Using existing code in new software
+x| In such equations, several unknown numbers must be found that make several sums come out right at the same time. | netlib-linpack | is a collection of Fortran subroutines that analyze and solve linear equations | w:System of linear equations | is an assignment of values to the variables such that all the equations are simultaneously satisfied
 d| dongarra-linpack | The first "LINPACK Benchmark" report appeared as an appendix in the LINPACK Users' Guide in 1979.
 t| made
 s| The guide also told people how long one test took on different machines, and that became a famous speed test for computers by accident. | dongarra-linpack | The original LINPACK Benchmark is, in some sense, an accident. | dongarra-linpack | commonly used to assess performance of computer systems
@@ -319,8 +361,13 @@ s| Cleve Moler gave it away, and it turned out to help engineers in fields he ha
 <| time-sharing | It was put on time-sharing computers that talk with the user, so a typed line gets a quick answer. | matlab-history | I meant not going through the remote batch processing | matlab-origins | We installed it on the interactive time-sharing systems that were hosted by mainframe computers at universities and national laboratories
 s| In 1984 two others wrote it anew for desk computers, and it went on sale. | chm-moler | In 1984, with Moler's permission Jack Little and Stev Bangert re-wrote and enhanced MATLAB
 
-@soft-crash-test | Cars crashed in a computer | 1986 | 1986 | West Germany | soft | A whole car crashes head-on inside a computer, to see how its body bends.
+@soft-crash-test | Crash simulation | 1986 | 1986 | West Germany | soft | A whole car crashes head-on inside a computer, to see how its body bends.
+a| Cars crashed in a computer
 =| w:Crash simulation | These simulation codes recreated a frontal impact of a full passenger car structure (Haug 1986) | w:Crash simulation | mostly by plastic deformation (plasticity) of the car body material
+x| A crash simulation is a car crash worked out by a computer, to see how safe the car and the people in it would be. | w:Crash simulation | is a virtual recreation of a destructive crash test of a car | w:Crash simulation | in order to examine the level of safety of the car and its occupants
+x| Earlier attempts on a computer still needed parts to be crushed in a laboratory first. | w:Crash simulation | which require as input the results of physical destructive laboratory tests
+x| With this kind, engineers got an answer within a day, saw how the car crumpled, and could improve it step by step. | w:Crash simulation | did not exceed one day, engineers were able to better understand the crash behavior and make efficient and progressive improvements
+x| The last tests are still done with real cars. | chm-crash | final, definitive tests, the basis for safety ratings, require smashing real cars
 d| chm-crash | The first car crash simulation from a major car manufacturer was Volkswagen's test of its Polo car in 1986.
 t| made
 s| One crash ran overnight, so an engineer could change the car and try again next day. | w:Crash simulation | they ran to completion on a computer overnight
@@ -340,8 +387,12 @@ s| The makers hoped that surgeons could plan hard operations on the screen. | ge
 <| scanner | The X-ray scanner gives the slices. | siggraph-cubes | Results from computed tomography (CT), magnetic resonance (MR)
 <| computer | The shape is built of small triangles, and a graphics computer drew 10,000 of them each second. | lorensen-cubes | the Graphicon displays at a rate of 10,000 triangles per second
 
-@soft-shuttle-lands-itself | A shuttle that landed itself | 1988 | 15 November 1988 | Baikonur, Kazakhstan | soft | A space shuttle with nobody on board comes back from orbit and lands on a runway by itself.
+@soft-shuttle-lands-itself | Buran, a Soviet space shuttle | 1988 | 15 November 1988 | Baikonur, Kazakhstan | soft | A space shuttle with nobody on board comes back from orbit and lands on a runway by itself.
+a| A shuttle that landed itself
 =| tass-buran | Everybody worried about the landing, which was to be wholly computer-controlled for the first time.
+x| Buran is a space shuttle, a spacecraft with wings that a rocket carries up and that lands on a runway. | w:Buran programme | could similarly operate as a re-entry spaceplane | w:Buran (spacecraft) | used the expendable Energia rocket | spectrum-buran | orbits of the Earth on autopilot and landed safely on a
+x| The Soviet Union began it because it feared that the American shuttle was meant for military use. | w:Buran programme | initiated by the Soviet Union over fears the United States intended to use the Space Shuttle programme for military purposes
+x| Unlike the American one, it could fly with nobody on board, and it could land all by itself. | w:Buran programme | had a capability of flying uncrewed missions, as well as performing fully automated landings | tass-buran | Automatic landing was absent from the range of the US | w:Buran programme | Unlike the Space Shuttle whose first orbital spaceflight was accomplished in April 1981
 d| w:Buran (spacecraft) | occurred at 03:00:02 UTC on 15 November 1988 from Baikonur Cosmodrome
 t| made
 s| On its way to the runway the Buran suddenly turned off its expected path, and some in the control room thought its controls had failed. | tass-buran | made a sudden sharp turn away from the expected flight path | tass-buran | suspicious the control system had broken down
@@ -394,8 +445,12 @@ s| A forecast is only worth having if it is ready in about an hour, so a center 
 <| soft-computed-weather | It is the computed forecast of 1950, run many times from slightly different starts to show how far each can be trusted. | ecmwf-ensemble | From the early days of numerical weather prediction (NWP), it was clear that there are some cases when forecast errors remain small
 <| computer | The many forecasts are run on big computers, and more runs take more machine, so every center must choose. | ecmwf-ensemble | that we have a finite amount of computing resources, compromises have to be made
 
-@soft-free-statistics | Free statistics for all | 1993 | August 1993 | Auckland, New Zealand | soft | Two teachers write their own version of a statistics language and give it away.
+@soft-free-statistics | R (programming language) | 1993 | August 1993 | Auckland, New Zealand | soft | Two teachers write their own version of a statistics language and give it away.
+a| Free statistics for all
 =| ihaka-r | we agreed to make the source code available by ftp under the terms of the Free Software Foundation's GNU general license
+x| R is a programming language for statistics, the work of finding out what a pile of numbers says, and for drawing charts of them. | w:R (programming language) | is a programming language for statistical computing and data visualization
+x| Two professors in New Zealand wanted something to teach their beginners with. | w:R (programming language) | as a programming language to teach introductory statistics at the University of Auckland
+x| The language they took as a model, S, had an owner; theirs may be used and passed on by anybody for free. | chambers-r | The necessary definition of S, independent of its proprietary implementation | chambers-r | To create a free, open-source language based on S
 d| ihaka-r | make a small announcement on the s-news mailing list in August of 1993
 d| ihaka-r | at Auckland we were paying for e-mail
 t| made
@@ -425,8 +480,12 @@ s| Agreeing on what to count took nine months of talks. | braa-hisp | after abou
 <| home-computer | It was built with ordinary office software that ran on the usual computers in South Africa. | braa-hisp | on MS Access, a platform selected because it was at that time a de facto standard in South Africa
 <| soft-visual-builder | The first try was put together with Visual Basic, where you draw the window of the program. | hisp-thirty | prototype based on Visual
 
-@soft-galaxy-volunteers | Galaxies sorted by volunteers | 2007 | 11 July 2007 | Oxford, England | soft | People at home look at pictures of galaxies on a website and say what shape each one is.
+@soft-galaxy-volunteers | Galaxy Zoo, a galaxy-sorting website | 2007 | 11 July 2007 | Oxford, England | soft | People at home look at pictures of galaxies on a website and say what shape each one is.
+a| Galaxies sorted by volunteers
 =| lintott-zoo | inviting the general public to visually inspect and classify these galaxies via the internet
+x| Galaxy Zoo is a science project on the web in which anybody can help to sort galaxies, the huge groups of stars, by their shape. | w:Galaxy Zoo | is a crowdsourced astronomy project which invites people to assist in the morphological classification of large numbers of galaxies
+x| Astronomers used to do this themselves by looking, but one survey of the sky had pictures of over a million galaxies. | fortson-zoo | astronomers could just visually classify the galaxies they saw via their telescopes | fortson-zoo | is over a million galaxies and simply cannot be visually inspected by any one astronomer
+x| It was also very hard to teach a computer to see spiral arms and other shapes. | fortson-zoo | programming a computer to recognise the complexities of galaxy shapes (spiral arms, bars, disk plus bulges) is very challenging
 d| fortson-zoo | Galaxy Zoo was launched on July 11, 2007
 d| fortson-zoo | Chris Lintott (a researcher at Oxford also involved in MOSES)
 t| thought
@@ -435,8 +494,12 @@ s| So many people came in the first three hours that the computers could not kee
 ?| It was not the first site of this kind. Clickworkers had people count craters on Mars from 2001, and Stardust@Home had them look for dust from space. | fortson-zoo | asked the public to count the number of craters on maps of the Martian surface | fortson-zoo | one of the inspirations for Galaxy Zoo was the Stardust@Home project
 <| web | The job was too big for a small team, so they put it on the internet, on a web site. | fortson-zoo | put it on the internet inviting volunteers to participate
 
-@soft-black-hole-picture | A picture of a black hole | 2019 | 10 April 2019 | Eight telescopes around the world | soft | Programs turn radio signals from eight telescopes into the first picture of a black hole's shadow.
+@soft-black-hole-picture | Event Horizon Telescope image | 2019 | 10 April 2019 | Eight telescopes around the world | soft | Programs turn radio signals from eight telescopes into the first picture of a black hole's shadow.
+a| A picture of a black hole
 =| eso-hole | unveiling the first direct visual evidence of a supermassive black hole and its shadow
+x| This is a picture, the first of a black hole: a thing in space whose pull is so strong that not even light gets away. | w:Event Horizon Telescope | The first image of a black hole, at the center of galaxy Messier 87 | w:Black hole | so compact that its gravity prevents anything, including light, from escaping
+x| Einstein's theory said that it should show as a dark spot in glowing gas, but nobody had ever seen that. | eso-hole | we expect a black hole to create a dark region similar to a shadow | eso-hole | something predicted by Einstein's general relativity that we've never seen before
+x| Seen from Earth it is so small that one would need a telescope almost as wide as the Earth, so telescopes far apart worked together as one. | mit-chirp | we would need a telescope with a 10,000-kilometer diameter, which is not practical, because the diameter of the Earth is not even 13,000 kilometers | eso-hole | links telescopes around the globe to form an unprecedented Earth-sized virtual telescope
 d| eso-hole | at the heart of the galaxy Messier 87 10 April 2019
 d| eso-hole | a planet-scale array of eight ground-based radio telescopes
 t| made

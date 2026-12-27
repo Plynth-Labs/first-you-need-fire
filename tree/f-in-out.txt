@@ -3,8 +3,9 @@
 @in-out-computer-tape | Computer files on tape | 1951 | 1951 | US | comp | A computer writes its numbers as magnetic spots on a long metal tape.
 =| chm-storage | It was the first tape storage device for a commercial computer | chm-tape-unit | plated phosphor-bronze tape with a linear density of 128 bits per inch
 x| Magnetic tape is a long ribbon on which a computer keeps numbers and files. | w:Magnetic-tape data storage | is a system for storing digital information on magnetic tape | chm-storage | up to 1,500' long
-x| The tape is wound on a reel, and a machine called a tape drive writes on it and reads it. | w:Magnetic-tape data storage | The device that performs the writing or reading of data is called a tape drive | w:Magnetic-tape data storage | was wound on 10.5-inch (27 cm) reels
+x| It took the place of punched cards, which are paper cards with holes, and one reel held more than a million digits. | chm-tape-unit | served as an input-output device to replace punched cards | chm-storage | each reel could hold 1,440,000 decimal digits
 x| It was cheap, and a reel could be carried away from the computer. | chm-storage | the relative low cost, portability and unlimited offline capacity of magnetic tape made it very popular
+x| The tape is wound on a reel, and a machine called a tape drive writes on it and reads it. | w:Magnetic-tape data storage | The device that performs the writing or reading of data is called a tape drive | w:Magnetic-tape data storage | was wound on 10.5-inch (27 cm) reels
 d| chm-storage | 1951 UNIVAC UNISERVO tape drive | chm-tape-unit | 1951: Tape unit developed for data storage
 t| made
 s| Before that, a computer's numbers sat in stacks of cards with holes. | chm-tape-unit | served as an input-output device to replace punched cards on the new Univac 1 computer
@@ -28,16 +29,24 @@ s| When a film wanted to show a computer, it often showed such reels, spinning i
 <| tape-recorder | Punched cards were too slow for the new computers, and the magnetic tape of the sound recorder had already shown what it could do. | ibm-tape | punched card storage could not keep up | ibm-tape | had already shown its usefulness in the audio recording industry
 <| vacuum-cleaner | The way to hold the tape came from a household vacuum cleaner, which holds things by suction. | ibm-tape | An innovation inspired by an ordinary vacuum cleaner wound up being the key
 
-@in-out-disk-pack | Disks you can lift out | 1962 | October 1962 | San Jose, California | comp | A stack of six hard disks can be lifted out of the machine and carried to another one.
+@in-out-disk-pack | Removable disk pack (IBM 1311) | 1962 | October 1962 | San Jose, California | comp | A stack of six hard disks can be lifted out of the machine and carried to another one.
+a| Disks you can lift out
 =| chm-disk-pack | The 1316 Disk Pack consisted of six 14-inch-diameter disks in a removable assembly. | chm-disk-pack | portability between separate computer systems
+x| A disk pack is a stack of computer disks that can be taken out of its machine. | chm-disk-pack | The 1316 Disk Pack consisted of six 14-inch-diameter disks in a removable assembly
+x| Tapes could be carried to another computer and stored away, and a disk let the computer go straight to what it wanted; the pack did both. | chm-disk-pack | direct access of disks, with the advantages of unlimited offline capacity, portability between separate computer systems, and secure offline storage characteristic of tape units
+x| The IBM 1311 was the first of IBM's disk machines with a pack that came out. | chm-storage | the IBM 1311 was the first disk drive IBM made with a removable disk pack
 d| chm-storage | Announced on October 11, 1962, the IBM 1311 was the first disk drive IBM made with a removable disk pack. | chm-disk-pack | In 1959, Lou Stevens, Development Lab Director at IBM San Jose
 t| made
 s| A tape could be put on a shelf and a disk was fast, and this was both at once. | chm-disk-pack | combined the direct access of disks, with the advantages of unlimited offline capacity
 s| The pack weighed about ten pounds and held two million letters. | chm-storage | Each pack weighed about ten pounds, held six disks, and had a capacity of 2 million characters.
 <| hard-disk | It is the hard disk, made smaller and loose from its machine. | chm-disk-pack | to design a disk drive offering half the size, performance, and cost of the RAMAC unit
 
-@in-out-tape-you-carry | Tape that fits in your hand | 1963 | 1963 | US | comp | A small reel of tough tape lets one person carry programs and files from one small computer to another.
+@in-out-tape-you-carry | DECtape, a small reel of computer tape | 1963 | 1963 | US | comp | A small reel of tough tape lets one person carry programs and files from one small computer to another.
+a| Tape that fits in your hand
 =| chm-storage | DECtape was often used as a form of personal data storage, as the small reels could be easily hand-carried.
+x| DECtape is magnetic tape for keeping computer programs and data, wound on a small four-inch reel. | w:DECtape | is a magnetic tape data storage medium used with many Digital Equipment Corporation computers | w:DECtape | LINC tape and DECtape used ¾-inch tape on 4-inch reels | w:DECtape | keep their own personal work files on DECtapes, as well as software
+x| It was a big step up from paper tape, which had to be loaded by hand, while the early disk drives cost a lot and often failed. | w:DECtape | was considered a major improvement over hand-loaded paper tapes | w:DECtape | Early hard disk and drum drives were very expensive, limited in capacity, and notoriously unreliable
+x| The tape is divided into blocks, and the computer can read or write any one block by itself. | w:DECtape | formatted into blocks of data that can each be read or written individually
 d| chm-tape | Introduced in 1963, reliable and inexpensive DECtape was used in many generations of DEC minicomputers.
 t| made
 s| Everything was written twice, and people said that the tape still worked with a hole punched in it. | chm-tape | DECtape used double recording to reduce the error rate. It was said that tape perforated with a hole punch would still work.
@@ -45,8 +54,12 @@ s| The plan came from a small laboratory computer at MIT, and nobody owned it, b
 <| machines-build-your-own | The small reel was first made as a part of the small laboratory computer that scientists built for themselves. | w:DECtape | DECtape has its origin in the LINCtape tape system | w:DECtape | as an integral part of the LINC computer
 <| in-out-computer-tape | It is computer tape again, on a reel small enough for one person. | w:DECtape | LINCtape's origin can be found in the magnetic tape system for the historic Lincoln Laboratory TX-2 computer
 
-@in-out-photo-store | A trillion dots on film | 1967 | 1967 | Livermore, California | comp | A computer writes its data as tiny marks on photographic film, develops the film itself, and fetches it back by air.
+@in-out-photo-store | IBM 1360 photo-digital storage | 1967 | 1967 | Livermore, California | comp | A computer writes its data as tiny marks on photographic film, develops the film itself, and fetches it back by air.
+a| A trillion dots on film
 =| chm-bulk | The PDSS exposed, developed, and stored strips of photographic film holding up to one terabit of data in trays moved by a pneumatic robot
+x| The IBM 1360 was a storage machine for large computer centers that kept their data as marks on pieces of photographic film. | w:IBM 1360 | was an online archival storage system for large data centers | w:IBM 1360 | stored data on index card sized pieces of stiff photographic film
+x| It was built to hold far more than a computer had at hand, and it took the place of a store of printed papers. | chm-bulk | to offer online access to more capacity | chm-bulk | To replace printed document storage, IBM delivered the Model 1360
+x| The pieces of film were as big as index cards, and air pushed them from the store to the reader and back. | w:IBM 1360 | index card sized pieces of stiff photographic film | w:IBM 1360 | used pneumatics to move the film cards between the more complex developer system, the reader/copier, and a much larger store
 d| chm-storage | The IBM 1360 Photo-Digital Storage System is installed at Lawrence Livermore National Laboratory. | chm-bulk | to Lawrence Livermore National Labs, CA in 1967
 t| made
 s| It was the first store made to hold a trillion bits. | chm-storage | could read and write up to a trillion bits of information—the first such system in the world | w:IBM 1360 | It was the first storage device designed from the start to hold a terabit of data
@@ -85,6 +98,10 @@ s| It now had a stiff case, but it was still called floppy. | chm-floppies | Alt
 
 @in-out-cassette-programs | Programs on music cassettes | 1975 | November 1975 | Kansas City, Missouri | comp | A home computer turns its program into two tones and stores them on an ordinary music cassette.
 =| w:Kansas City standard | using two tones to represent 1s and 0s | chm-tape | Audio cassettes were used to store data or programs.
+x| The Kansas City standard is a set of rules for keeping computer programs and data on ordinary sound cassettes. | w:Kansas City standard | is a data storage protocol for standard cassette tapes or other audio recording media | chm-tape | Audio cassettes were used to store data or programs
+x| Early small computers mostly kept their programs on paper tape with punched holes, and that was expensive. | w:Kansas City standard | Early microcomputers generally use punched tape for program storage, an expensive option | w:Kansas City standard | to replace the paper tapes
+x| A computer knows only ones and zeros, and on the cassette each of the two became a tone of its own. | w:Kansas City standard | using two tones to represent 1s and 0s
+x| The makers were asked to agree on one way, because their recordings did not fit each other's machines. | w:Kansas City standard | several manufacturers started using similar approaches, all incompatible | w:Kansas City standard | wanted all the manufacturers to collaborate on a single cassette standard
 d| w:Kansas City standard | He organized a two-day meeting on 7–8 November 1975 in Kansas City, Missouri.
 t| made
 s| Every maker had its own way, so none could read the tapes of another. | w:Kansas City standard | several manufacturers started using similar approaches, all incompatible
@@ -93,16 +110,24 @@ s| It was cheap, and it was slow: a common program took five minutes to load. | 
 s| They agreed on one way, but one of them said that soon everybody went back to his own. | w:Kansas City standard | before the month ended, everyone went back to his own tape standard
 <| word-signal-cassette | The programs are kept on the ordinary sound cassette. | w:Kansas City standard | on inexpensive consumer quality cassettes | chm-tape | Audio cassettes were used to store data or programs.
 
-@in-out-cd-rom | Encyclopedia on a music disc | 1985 | 1984 to 1985 | Netherlands, Japan and the US | comp | A music disc holds words and programs for a computer in place of songs.
+@in-out-cd-rom | CD-ROM | 1985 | 1984 to 1985 | Netherlands, Japan and the US | comp | A music disc holds words and programs for a computer in place of songs.
+a| Encyclopedia on a music disc
 =| chm-storage | Able to hold 550 megabytes of pre-recorded data, CD-ROMs grow out of music Compact Disks (CDs). | chm-cd | CD-ROM emerges for software & video game distribution
+x| A CD-ROM is a compact disc with data for a computer, which can read the disc but not change or erase it. | w:CD-ROM | compact disc that contains data computers can read, but not write or erase
+x| An ordinary floppy disk held about one megabyte, and engineers saw that a compact disc might hold 800. | chm-cd | Recognizing a potential 800 MB storage capacity compared to 1 MB on a standard floppy disk
+x| A whole encyclopedia filled only about an eighth of one disc. | chm-storage | The 9 million words in the encyclopedia only took up 12 percent of the available space
 d| chm-storage | The first general-interest CD-ROM product released after Philips and Sony announced the CD-ROM format in 1984 was Grolier´s Electronic Encyclopedia, which came out in 1985.
 t| made
 s| The first thing sold to everyone on such a disc was an encyclopedia of nine million words. | chm-storage | The 9 million words in the encyclopedia only took up 12 percent of the available space.
 s| The makers had to make the disc safer against mistakes before a computer could use it. | chm-cd | to improve the data integrity of the CD for computer ROM applications
 <| compact-disc | It is the music disc itself, with the numbers for words and programs on it in place of songs. | chm-storage | CD-ROMs grow out of music Compact Disks (CDs)
 
-@in-out-burned-disc | Disc you write once | 1988 | 1988 | Japan | comp | A laser warms spots in a layer of dye on an empty disc, and the spots stay for good.
+@in-out-burned-disc | CD-R (recordable compact disc) | 1988 | 1988 | Japan | comp | A laser warms spots in a layer of dye on an empty disc, and the spots stay for good.
+a| Disc you write once
 =| chm-cdr | employ the heat of a laser beam to change optical properties of selected areas on a layer of organic dye | chm-cdr | CD-R is a write once, read multiple times technology.
+x| A CD-R is an empty compact disc on which you can store your own music or computer files, but only once. | w:CD-R | is a compact disc that can only be written once and read arbitrarily many times | chm-cdr | about 80 minutes of audio or 650 MB of data
+x| What is on an ordinary CD-ROM is put there in the factory, for good. | chm-cdr | On a CD-ROM content is permanently encoded onto the disc during the manufacturing process
+x| In the burner, the heat of a laser changes small spots in a layer of dye, and a player reads them by the light they throw back. | chm-cdr | employ the heat of a laser beam to change optical properties of selected areas on a layer of organic dye | chm-cdr | The recorded data is read by converting radiation reflected from the dye
 d| w:CD-R | Taiyo Yuden produced the first CD-R media in 1988
 t| made
 s| Before, the numbers were pressed into a disc in a factory and could not be changed. | chm-cdr | On a CD-ROM content is permanently encoded onto the disc during the manufacturing process.
@@ -114,6 +139,7 @@ s| In 1995 a machine to write them came out for less than a thousand dollars. | 
 a| Disk written by heat and a magnet
 =| chm-storage | M-O discs used lasers that heated up the bits on the disc, after which a magnet would change the bit's polarity
 x| A magneto-optical disk is a computer disk that is written with a laser and a magnet, and it can be wiped and written again. | chm-storage | used lasers that heated up the bits on the disc, after which a magnet would change the bit's polarity | chm-mo | Data can be erased and rewritten an unlimited number of times
+x| In the 1980s it could hold more than magnetic disks could, and it kept its files very safely. | chm-mo | Magneto-Optical capacity outstripped magnetic disks in the 1980s | chm-mo | it was extremely reliable and offered high capacity
 x| To read it, the drive shines light on the disk, and the light that comes back shows which way each spot is magnetized. | chm-mo | senses the direction of magnetization from the rotation of a polarized beam of reflected light
 x| The disk sits in a cartridge, a case that a person can take out of the drive. | chm-mo | in removable cartridges to market in the 1980s
 d| chm-mo | Steve Jobs' fabled 1988 presentation of a 256 MB, 5.25-inch MO drive in the NeXT workstation introduced the technology to a world-wide audience.
@@ -138,15 +164,24 @@ s| It took fifteen more years until a laptop with one was sold in large numbers.
 ?| Was it 1991 or 1992? Two pages of the same museum differ. | chm-ssd | In 1991 the company built a prototype SSD module for IBM | chm-storage | 1992 SSD module
 <| flash-memory | Its chips are flash memory, which keeps its data with the power off, as a spinning disk does. | chm-ssd | coupled a Flash storage array with an intelligent controller
 
-@in-out-camera-card | Film you can use again | 1994 | 1994 | US | comp | A card as small as a matchbox keeps the pictures of a digital camera, and can be wiped and filled again.
+@in-out-camera-card | CompactFlash memory card | 1994 | 1994 | US | comp | A card as small as a matchbox keeps the pictures of a digital camera, and can be wiped and filled again.
+a| Film you can use again
 =| chm-storage | It was highly popular in digital still and video cameras | w:CompactFlash | 43×36×3.3 mm
+x| A CompactFlash card is a small memory card that stores data, such as the pictures of a digital camera. | w:CompactFlash | is a flash memory mass storage device used mainly in portable electronic devices | chm-portable | the first Compact Flash cards for digital cameras
+x| For years pictures had been kept on film. | tedium-cf | For years, when it came to pictures, that format was, of course, film
+x| The memory in the card can be wiped by electricity and filled again. | w:Flash memory | can be electrically erased and reprogrammed
+x| The card was tough and held a lot, and it was small enough for a pocket. | chm-storage | its ruggedness and high capacity made it a preferred choice | tedium-cf | small enough for a pocket
 d| w:CompactFlash | The format was specified and the devices were first manufactured by SanDisk in 1994. | chm-portable | SanDisk manufactured the first Compact Flash cards for digital cameras in 1994.
 t| made
 s| In 1973 one of the founders wrote his thesis on how thin layers can hold an electric charge in place. | tedium-cf | his 1973 dissertation at Princeton University, which considered the relationships between aluminum oxide and silicon dioxide in holding a charge in place
 <| flash-memory | The pictures sit in flash memory, which needs no power to remember. | chm-storage | Although most CompactFlash units used flash memory
 
-@in-out-coin-disk | Hard disk as big as a coin | 1999 | 1999 | San Jose, California | comp | A whole hard disk, with a turning plate and an arm, is only an inch wide.
+@in-out-coin-disk | Microdrive (tiny hard disk) | 1999 | 1999 | San Jose, California | comp | A whole hard disk, with a turning plate and an arm, is only an inch wide.
+a| Hard disk as big as a coin
 =| chm-storage | they were the smallest hard drives in the world. Like all hard drives, Microdrives were mechanical and contained small, spinning disk platters
+x| The Microdrive was a tiny hard disk, one inch across, that stored data on a small spinning plate. | w:Microdrive | The Microdrive was a miniature, one-inch hard disk drive | chm-storage | Microdrives were mechanical and contained small, spinning disk platters
+x| Its inventor wanted a small disk that still held a lot, for devices that people carry with them. | w:Microdrive | He wanted to create a small form factor hard disk drive with high capacity storage that would be used for mobile devices
+x| Memory cards could do the same job, but for the same amount of data they cost four times as much. | w:Microdrive | would be a competitor to CompactFlash | w:Microdrive | The Microdrive cost $0.50 per MB while CompactFlash was $2 per MB
 d| chm-mini-disks | Conceived by Tim Reiley at the IBM Almaden Research Center, the 1999 1" Microdrive with storage of 170 MB and 340 MB
 t| made
 s| Seven years before, another firm had made a tiny disk that failed. | chm-mini-disks | In 1992, Hewlett Packard introduced the 20 MB 1.3" Kittyhawk drive | w:Microdrive | The Kittyhawk was a colossal failure, and was withdrawn 2 years later in 1994.
@@ -161,8 +196,12 @@ s| At the same time another team in America worked on a mouse with two wheels. |
 s| Later the ball became the usual way to build a mouse, for decades. | chm-mouse | became the standard for decades
 <| picture-tube | It was made to move a mark on the screen of a computer, and that screen was a glass picture tube. | basteln-ball | described CRT terminals in general, and briefly mentioned and depicted the new pointing device for Telefunken's latest terminal, the SIG 100-86
 
-@in-out-light-mouse | Mouse that sees the desk | 1980 | December 1980 | US | comp | The mouse shines a small light down and watches the ground slide by, so nothing has to roll.
+@in-out-light-mouse | Optical mouse | 1980 | December 1980 | US | comp | The mouse shines a small light down and watches the ground slide by, so nothing has to roll.
+a| Mouse that sees the desk
 =| kirsch-patent | detector means which slides over a surface having passive, position related marks of two colors
+x| An optical mouse is a computer mouse that feels its way with light: a lamp shines on the table and a sensor sees the mouse move. | w:Optical mouse | is a computer mouse which uses a light source | w:Optical mouse | and a light detector, such as an array of photodiodes, to detect movement relative to a surface
+x| Older mice had wheels or rollers that rubbed on the table, and they had to be cleaned often. | kirsch-patent | are mechanical systems involving wheels or rollers which maintain frictional contact with a surface | kirsch-patent | require frequent cleaning
+x| They were also hard to make in large numbers, because many small parts had to fit exactly. | kirsch-patent | use a relatively large number of close tolerance parts and are difficult to make in mass production
 d| w:Optical mouse | first demonstrated by two independent inventors in December 1980
 t| made
 s| Two people showed one in the same month, and each had his own way to do it. | w:Optical mouse | first demonstrated by two independent inventors in December 1980, had different basic designs
@@ -205,8 +244,9 @@ s| The same year it came to the place where most laptops have it now, in front o
 a| Typing straight into a computer
 =| chm-computers | an electrically-controlled typewriter -- connected to an MIT computer could function as a keyboard input device
 x| A computer keyboard is a board of keys, most of them for a letter, a number or a sign, with which a person types into a computer. | w:Computer keyboard | input device modeled after the typewriter keyboard which uses an arrangement of buttons or keys | w:Computer keyboard | most keys produce characters (letters, numbers or symbols)
+x| When this one was tried, people still fed a program into a computer as holes punched in cards or paper tape. | chm-computers | computer users of the time fed their programs into a computer using punched cards or paper tape
+x| One typing mistake mostly meant that a whole card had to be punched again. | w:Computer programming in the punched card era | A typing error generally necessitated re-punching an entire card
 x| This one was a typewriter run by electricity and joined to a computer at MIT, a university. | chm-computers | an electrically-controlled typewriter | chm-computers | connected to an MIT computer could function as a keyboard input device
-x| In a computer of today, the keyboard only tells which key was pressed, and a program works out what that means. | w:Computer keyboard | the interpretation of key presses is generally left to the software | w:Computer keyboard | tells it only which physical key (or keys) was pressed or released
 d| chm-computers | 1956 Direct keyboard input to computers ... At MIT, researchers begin experimenting with direct keyboard input to computers
 t| made
 s| Until then a program went in as a stack of cards or a strip of paper tape. | chm-computers | computer users of the time fed their programs into a computer using punched cards or paper tape
@@ -214,16 +254,24 @@ s| Doug Ross wrote a memo in February to ask for it, and five months later a tes
 <| typewriter | The first computer keyboard was an electric typewriter with a cable. | chm-computers | Ross contended that a Flexowriter -- an electrically-controlled typewriter
 <| stored-program | The keys were joined to a computer that keeps its program in memory and can act on each typed line. | chm-computers | connected to an MIT computer
 
-@in-out-clicking-key | Keyboard that clicks | 1977 | Filed in August 1977 | US | comp | Under each key a small spring suddenly bends, so your finger feels and hears that the letter is in.
+@in-out-clicking-key | Buckling-spring keyboard | 1977 | Filed in August 1977 | US | comp | Under each key a small spring suddenly bends, so your finger feels and hears that the letter is in.
+a| Keyboard that clicks
 =| w:Buckling spring | buckles (i.e. kinks or collapses) at a certain point in its downward traverse, providing auditory and tactile feedback to the keyboard operator
+x| A buckling-spring keyboard is a computer keyboard with a coil spring below the key that suddenly bends when the key is pushed down. | w:Buckling spring | popularized by IBM through its keyboards | w:Buckling spring | The coil spring tensed between the keycap and a pivoting hammer buckles (i.e. kinks or collapses) at a certain point in its downward traverse
+x| The bend tips a small hammer against an electric contact, and so the computer learns which key was pressed. | w:Buckling spring | the hammer is pivoted forward by the spring and strikes an electrical contact which registers the key press
+x| The typist can hear and feel it, and some people say that they type faster and with fewer mistakes. | w:Buckling spring | providing auditory and tactile feedback to the keyboard operator | w:Model M keyboard | some users report they can type faster and more accurately on the Model M than on other keyboards
 d| spring-patent | 1977-08-30 Application filed by International Business Machines Corp
 t| made
 s| The spring stands straight for a while, and then it folds all at once. | spring-patent | A catastrophically buckling compression column spring is used
 s| Some people still look for these old keyboards, because they say that they type faster on them. | w:Model M keyboard | some users report they can type faster and more accurately on the Model M than on other keyboards
 <| in-out-typed-straight-in | It is the computer keyboard with a better feel under each key. | w:Buckling spring | popularized by IBM through its keyboards for the PC | w:Buckling spring | providing auditory and tactile feedback to the keyboard operator
 
-@in-out-butterfly-keys | Keyboard that opens like a butterfly | 1995 | 1995 | US | comp | When you lift the lid of a small laptop, its keyboard slides apart and becomes wider than the machine.
+@in-out-butterfly-keys | ThinkPad butterfly keyboard | 1995 | 1995 | US | comp | When you lift the lid of a small laptop, its keyboard slides apart and becomes wider than the machine.
+a| Keyboard that opens like a butterfly
 =| butterfly-fast | 84 keys have assembled themselves into a keyboard that’s 11.5” wide—even though the laptop’s case is only 9.7” wide
+x| The butterfly keyboard is the folding keyboard of a small laptop, the ThinkPad 701, and it spreads out when the lid is opened. | w:IBM ThinkPad 701 | colloquially known as the Butterfly due to its sliding keyboard | w:IBM ThinkPad 701 | pieces that slide as the laptop's lid is opened or closed
+x| It let people type in comfort on a laptop that was easy to carry, because the open keyboard was wider than the case. | butterfly-fast | comfy, no-compromises typing on a laptop | w:IBM ThinkPad 701 | form a keyboard 29.2 cm (11.5 in) wide which overhangs the sides of the laptop body
+x| A part in the hinge pushes the pieces, so they always move together with the lid. | w:IBM ThinkPad 701 | driven by a cam on the lid's hinge, so the motions of the keyboard parts are always synchronized with the movement of the lid
 d| butterfly-fast | IBM’s ThinkPad 701, the most buzzworthy PC of 1995
 t| made
 s| Its inventor cut the keyboard into three pieces that lock into each other. | chm-computers | The keyboard was comprised of three roughly triangular interlocking pieces
@@ -234,8 +282,8 @@ s| Soon screens grew wider, and the trick was needed less. | chm-computers | The
 a| Machine that reads typed pages
 =| hoi-gismo | a machine to convert printed messages into machine language for processing by computer
 x| Optical character recognition is a way for a machine to read letters on paper and turn them into text for a computer. | w:Optical character recognition | conversion of images of typed, handwritten or printed text into machine-encoded text
+x| Firms first used it so that office work could run by itself: at one magazine it turned sales figures into punched cards. | gismo-vice | the big use of OCR was seen as automating business tasks | gismo-vice | the technology was used to manage subscriber sales data and convert that data into a punch card format | gismo-vice | the first optical character recognition machine was installed in a business
 x| An early machine shone a beam of light on the paper and worked with the light that came back. | shepard-patent | to cast a beam of light over an area of the paper | shepard-patent | the light reflected from the paper
-x| Early ones had to be shown each letter first, and could read only one style of type at a time. | w:Optical character recognition | Early versions needed to be trained with images of each character, and worked on one font at a time
 x| Once the text is in the computer, it can be changed, searched and stored. | w:Optical character recognition | so that they can be electronically edited, searched, stored more compactly
 d| hoi-gismo | In 1951 American inventor David Hammond Shepard
 t| made
@@ -246,8 +294,13 @@ s| The first firm that had one in its office printed a magazine, but used it for
 <| light-multiplier | A tube that makes weak light strong saw the black and white of each letter. | shepard-patent | will preferably be a multiplier type photocell
 <| typewriter | It reads the capital letters that a typewriter prints. | shepard-patent | intended for use with, the scanning of an ordinary alphabet of capital letters such as is produced by a communications typewriter
 
-@in-out-any-type-reader | Machine that reads books aloud | 1976 | January 1976 | US | comp | You lay a book on a glass plate, and the machine reads almost any kind of print and says the words.
+@in-out-any-type-reader | Kurzweil Reading Machine | 1976 | January 1976 | US | comp | You lay a book on a glass plate, and the machine reads almost any kind of print and says the words.
+a| Machine that reads books aloud
 =| kurzweil-kcp | was able to read ordinary books, magazines, and other printed documents out loud so that a blind person could read anything he wanted
+x| The Kurzweil Reading Machine was a computer with a scanner and a voice that read printed pages aloud to blind people. | kurzweil-kcp | to create the first print-to-speech reading machine for the blind | w:Ray Kurzweil | allow blind people to understand text by having a computer read it to them aloud
+x| A blind man had told the inventor that not being able to read ordinary print was his only real trouble. | kurzweil-kcp | the only real handicap that he experienced was his inability to read ordinary printed material
+x| Computers could already tell letters apart, but only in one or two styles of print. | kurzweil-kcp | were capable of handling only one or two specialized type styles
+x| The machine took a picture of the page, worked out the letters, and turned the words into speech. | kurzweil-kcp | omni-font OCR, CCD (Charge Coupled Device) flat-bed scanners, and text-to-speech synthesis
 d| kurzweil-kcp | We announced the KRM in January of 1976
 t| made
 s| The inventor had a program that could read all kinds of letters, but he did not know what it was for. | kurzweil-kcp | it was a solution in search of a problem
@@ -256,8 +309,12 @@ s| The only machine broke just before a live television show, until somebody ban
 <| light-chip | A chip that sees light looked at the page through the glass. | kurzweil-kcp | CCD (Charge Coupled Device) flat-bed scanners
 <| in-out-reading-machine | Machines could already read one kind of letter, and this one learned the others. | kurzweil-kcp | we could apply our "omni-font" (any font) OCR technology
 
-@in-out-shoebox | Box that understood sixteen words | 1961 | 1961 | California, US | comp | You say a sum into a microphone, and the box hears the numbers and lets an adding machine work it out.
+@in-out-shoebox | IBM Shoebox, a computer that hears numbers | 1961 | 1961 | California, US | comp | You say a sum into a microphone, and the box hears the numbers and lets an adding machine work it out.
+a| Box that understood sixteen words
 =| ibm-voice | capable of understanding the numbers zero through nine and six command words
+x| The IBM Shoebox was an early computer that a person worked by voice: it knew 16 spoken words. | w:IBM Shoebox | was a 1961 IBM computer that was able to perform mathematical functions and provide speech recognition | w:IBM Shoebox | capable of recognizing 16 spoken words
+x| IBM had a laboratory for trying out new uses of its technology, and this trial machine was built there to recognize the human voice. | ibm-voice | had wide latitude to explore new applications for IBM's latest technological advances | ibm-voice | an experimental machine created to recognize the human voice | w:IBM Shoebox | developed by William C. Dersch in the Advanced Systems Development Division Laboratory at IBM
+x| Filters sorted the start, middle and end of each spoken number into high, middle or low sounds, and so the box knew which number it was. | w:IBM Shoebox | each digit name | w:IBM Shoebox | its front, middle, and ending sound | w:IBM Shoebox | connected to the three audio filters for high, middle, and low pass | w:IBM Shoebox | The filters latched the logic based decoder and switched one of the ten lamps
 d| ibm-voice | In 1961, William C. Dersch | ibm-voice | San Jose, California
 t| made
 s| It was as small as a shoebox, and that became its name. | ibm-voice | The world’s first speech-recognition system was the size of a shoebox
@@ -265,16 +322,24 @@ s| Its maker did not try to copy the ear, because he said that this is like buil
 <| microphone | A microphone turned the spoken words into electric current, which the box could then work with. | ibm-voice | the operator would speak into a microphone, which converted sounds into electrical impulses
 <| transistor | Thirty-one transistors did all the listening. | ibm-voice | It required only 31 transistors
 
-@in-out-test-reader | Machine that marks school tests | 1937 | 1937 | US | comp | Pupils fill in small boxes with a pencil, and a machine counts the right answers.
+@in-out-test-reader | IBM 805 test scoring machine | 1937 | 1937 | US | comp | Pupils fill in small boxes with a pencil, and a machine counts the right answers.
+a| Machine that marks school tests
 =| ibm-johnson | an electromechanical device to automate the grading of pencil-marked multiple-choice tests
+x| The IBM 805 was an electric machine that found the pencil marks on the answer sheets of a test and worked out the score. | ibm-805 | detect pencil marks on answer sheets | ibm-805 | The machine then compared the answers with a key, which had been installed in the machine, to tabulate a score
+x| Marking tests was dull work, and a teacher wanted to make it go faster. | ibm-805 | a high school physics teacher, was working on a tool to help expedite the tedious scoring process
+x| With the machine a test of 150 questions was scored five or even ten times as fast. | ibm-805 | accelerated the typical scoring process for a 150-question test by a factor of five or even 10
 d| ibm-johnson | The IBM 805 Test Scoring Machine first hit the market in 1937
 t| made
 s| A school teacher in Michigan built the first one himself. | ibm-johnson | as a high school science teacher in Michigan
 s| His two helpers were pupils who had stolen a radio from the school and had to make up for it. | ibm-johnson | His assistants were two court-assigned students who had stolen a radio from the school.
 <| pencil | The soft black lead lets current through, and so the machine feels the marks. | ibm-805 | it used tiny circuits that responded to the electrical conductivity of the lead to detect pencil marks on answer sheets
 
-@in-out-drawing-tablet | Writing on a plate for a computer | 1964 | 1964 | California, US | comp | You draw with a pen on a flat plate, and the lines appear on the screen of the computer.
+@in-out-drawing-tablet | Graphics tablet | 1964 | 1964 | California, US | comp | You draw with a pen on a flat plate, and the lines appear on the screen of the computer.
+a| Writing on a plate for a computer
 =| w:RAND Tablet | A free-hand stylus would pick up a signal unique to its position when moving over the surface. | w:RAND Tablet | The display would register the input and display it on the computer screen.
+x| A graphics tablet is a flat plate on which a person draws or writes with a special pen, and the picture appears on the computer's screen. | w:Graphics tablet | a computer input device that enables a user to hand draw or paint images, animations and graphics, with a special pen-like stylus | w:Graphics tablet | The image is shown on the computer monitor
+x| It is a more natural way to work with a computer than typing on keys. | w:Graphics tablet | offers a method for interacting with the computer in a more natural way than typing on the keyboard
+x| In the RAND Tablet of 1964, the pen picked up a different signal at each spot of the plate. | w:RAND Tablet | was available to research facilities in 1964 | w:RAND Tablet | A free-hand stylus would pick up a signal unique to its position when moving over the surface
 d| w:RAND Tablet | was available to research facilities in 1964 after years of development | rand-tablet | developed at the RAND Corporation
 t| made
 s| Under the surface lies a net of fine wires, and the pen hears which wires it is over. | chm-input | A grid of wires under the surface transmitted coordinates to the stylus above.
@@ -282,8 +347,12 @@ s| It was one of the first machines to catch handwriting. | chm-input | This was
 s| It cost 18,000 dollars, and most people went on typing. | w:RAND Tablet | The original RAND Tablet cost $18,000 ... made consumers more familiar with a keyboard device
 <| printed-circuit | The net of a hundred copper lines in each inch is a printed circuit. | w:RAND Tablet | printed-circuit technology had advanced to allow a grid of copper strips | w:RAND Tablet | The surface has 100 lines per inch
 
-@in-out-laser-printer | Printer that writes with laser light | 1971 | 1971 | Palo Alto, California | comp | A thin beam of light draws the whole page on a drum, dark powder sticks to the drawing, and the paper takes it over.
+@in-out-laser-printer | Laser printer | 1971 | 1971 | Palo Alto, California | comp | A thin beam of light draws the whole page on a drum, dark powder sticks to the drawing, and the paper takes it over.
+a| Printer that writes with laser light
 =| nae-starkweather | deflecting a laser beam with a spinning multifaceted polygonal mirror | nae-starkweather | focusing the beam spot on the photosensitive drum of a Xerox copier
+x| A laser printer is a machine that prints what a computer sends it, using a beam of light and a dark powder. | chm-laser-print | A computer could "write" it with a laser instead | w:Laser printing | The drum then selectively collects electrically charged powdered ink (toner), and transfers the image to paper
+x| A copy machine could only copy a sheet of paper that was already there, and Starkweather wanted it to print pages straight from a computer. | w:Laser printing | the image is formed by reflecting light off an existing document | nae-starkweather | for data coming from scanners or generated by computers
+x| The light draws the page on a drum, powder sticks to the drawing, and heat fixes the powder on the paper. | w:Laser printing | repeatedly passing a laser beam back and forth over a negatively charged cylinder called a "drum" | w:Laser printing | which is then heated to permanently fuse the text, imagery, or both to the paper
 d| chm-laser-print | So in 1971, Starkweather transferred to Xerox PARC, away from corporate oversight. Within a year, he had built the world’s first laser printer
 t| made
 s| His bosses did not want it, so he moved to another laboratory of the firm, far away from them. | nae-starkweather | Management did not encourage him. | chm-laser-print | So in 1971, Starkweather transferred to Xerox PARC, away from corporate oversight.
@@ -293,8 +362,13 @@ s| Later one drew its pages from another building through telescopes, and in hea
 <| laser | Light from a glowing tube was too weak, and a laser was bright enough. | nae-starkweather | To increase the exposure intensity and thus the printing speed he proposed using a laser light source rather than a CRT
 <| middle-east-gas-laser | The first laser printer drew on its drum with the light of a helium-neon laser. | tc-optica-starkweather | the author was using a new light source: the helium–neon (He–Ne) laser, invented in 1961 | tc-optica-starkweather | The author built a laser facsimile prototype with a modified 914 (720 series) copier to scan an original and print the results.
 
-@in-out-bubble-ink | Ink that jumps from a bubble | 1977 | Filed in 1977 | Japan | comp | A tiny heater boils a drop of ink, and the bubble shoots the ink onto the paper.
+@in-out-bubble-ink | Thermal inkjet printer | 1977 | Filed in 1977 | Japan | comp | A tiny heater boils a drop of ink, and the bubble shoots the ink onto the paper.
+a| Ink that jumps from a bubble
 =| canon-print | emitting ink droplets with heating from a heater | w:Inkjet printing | rapid vaporization of the ink in the chamber and forming a bubble
+x| A thermal inkjet printer is a computer printer that uses heat to shoot tiny drops of ink onto the paper. | w:Inkjet printing | propelling very fine droplets of ink | canon-print | unique inkjet technology for emitting ink droplets with heating from a heater
+x| The ink waits in a row of tiny rooms, each with its own heater. | w:Inkjet printing | the print cartridges consist of a series of tiny chambers, each containing a heater
+x| A short burst of electricity turns some of the ink into a bubble, and the bubble pushes a drop out. | w:Inkjet printing | a pulse of current is passed through the heating element causing a rapid vaporization of the ink in the chamber and forming a bubble | w:Inkjet printing | which causes a large pressure increase, propelling a droplet of ink onto the paper
+x| Inkjet printers are quieter than printers that hammer the letters onto the page. | w:Inkjet printing | They are quieter in operation than impact dot matrix or daisywheel printers
 d| canon-print | In 1977, Canon filed a basic patent for the world's first thermal inkjet (Bubble Jet) technology
 t| made
 s| It began when a hot soldering iron touched the needle of a syringe with ink, and the ink squirted out. | canon-print | a heated soldering iron accidentally touched the needle of a syringe filled with ink, and ink droplets spurted vigorously
@@ -302,16 +376,24 @@ s| In America another team found the same thing on its own at about the same tim
 s| It took eight years until the printer was in the shops. | canon-print | the BJ-80, was launched in 1985
 <| light-printing | The tiny ink rooms with their heaters are made with light, the way chips are. | w:Inkjet printing | each containing a heater, all of which are constructed by photolithography
 
-@in-out-chain-printer | The printer that could play songs | 1959 | October 1959 | US | comp | Metal letters race past on a chain, and small hammers hit the paper at the right moment, ten lines in a second.
+@in-out-chain-printer | IBM 1403 chain printer | 1959 | October 1959 | US | comp | Metal letters race past on a chain, and small hammers hit the paper at the right moment, ten lines in a second.
+a| The printer that could play songs
 =| spectrum-1403 | all connected together on a horizontal chain loop that revolved at 5.2 meters per second | w:IBM 1403 | The original model can print 600 lines of text per minute
+x| The IBM 1403 is a line printer: a computer printer that prints a whole line at a time. | w:IBM 1403 | The IBM 1403 line printer was introduced as part of the IBM 1401 computer | w:Line printer | Line printers print a complete line at a time
+x| Some other printers print one letter, move on and print the next, and that is much slower. | w:Line printer | used a print head that printed a character then moved on until an entire line was printed | w:Line printer | Line printers were much faster, as each impact printed an entire line
+x| A chain of metal letters runs sideways along the paper, and a hammer strikes when the right letter goes by. | w:IBM 1403 | spins horizontally in front of the ribbon and paper | w:IBM 1403 | Hammers strike the paper from behind at exactly the right moment to print a character as it goes by
 d| w:IBM 1403 | was introduced as part of the IBM 1401 computer in 1959 | spectrum-1403 | Introduced in October 1959
 t| made
 s| The letters are always moving, but the small shake goes sideways, where the eye hardly sees it. | chm-1403 | Jitter was horizontal, to which the eye is not sensitive.
 s| It was very loud, and programmers found lines of text that made the hammers play a tune. | spectrum-1403 | the 1403 was stupendously noisy, a trait which some creative programmers leveraged to get the printer to make music (of a sort)
 <| electromagnet | Each small hammer is thrown at the paper by its own electromagnet, switched on at the right moment. | spectrum-1403 | each was individually actuated with an electromagnet
 
-@in-out-needle-printer | Printer that writes with needles | 1968 | 1968 | Japan | comp | Seven rows of thin wires punch dots through a ribbon, and the dots together make a letter.
+@in-out-needle-printer | Dot-matrix printer | 1968 | 1968 | Japan | comp | Seven rows of thin wires punch dots through a ribbon, and the dots together make a letter.
+a| Printer that writes with needles
 =| ipsj-wiredot | each character consists of 7 dots (vertical) x 5 dots (horizontal) | w:Dot matrix printing | prints by impact, striking an ink-soaked cloth ribbon against the paper
+x| A dot-matrix printer is a computer printer that builds its letters out of small dots. | w:Dot matrix printing | is a computer printing process | w:Dot matrix printing | letters are drawn out of a dot matrix
+x| It has a set of thin pins or wires, and they strike an inked ribbon against the paper. | w:Dot matrix printing | prints using a fixed number of pins or wires | w:Dot matrix printing | striking an ink-soaked cloth ribbon against the paper
+x| A typewriter can print only the signs that are built into it, but a printer that works with dots can print any pattern. | w:Dot matrix printing | Unlike typewriters or line printers that use a similar print mechanism, a dot matrix printer can print arbitrary patterns and not just specific characters
 d| ipsj-wiredot | Manufactured in 1968 Manufactured by Oki Electric Industry Co., Ltd.
 t| made
 s| There was no way yet to keep the shapes of the letters by electricity, so they were holes in a steel plate that the wires felt for. | ipsj-wiredot | there was no such method to store the pattern of characters by electrical means | ipsj-wiredot | It consists of a steel sheet, so-called character generator (CG) with holes
@@ -319,16 +401,24 @@ s| From dots you can make any sign or picture, and not only the letters somebody
 ?| It was not the first machine to print letters made of dots. One had been built in Germany between 1954 and 1956. | w:Dot matrix printing | a dot matrix teletypewriter built between 1954 and 1956 in Germany
 <| typewriter | It strikes an inked ribbon against the paper, as a typewriter does. | w:Dot matrix printing | striking an ink-soaked cloth ribbon against the paper, much like the print mechanism on a typewriter
 
-@in-out-drum-plotter | Machine that draws with a pen | 1959 | 1959 | California, US | comp | A computer rolls the paper to and fro under a real pen, and so it draws maps and plans line by line.
+@in-out-drum-plotter | Drum plotter | 1959 | 1959 | California, US | comp | A computer rolls the paper to and fro under a real pen, and so it draws maps and plans line by line.
+a| Machine that draws with a pen
 =| w:Plotter | worked by placing the paper over a roller that moved the paper back and forth for X motion, while the pen moved back and forth
+x| A drum plotter is a machine that draws a computer's maps and plans on paper with a pen. | w:Plotter | Plotters draw lines on paper using a pen | calcomp-history | translates mathematical data from a computer into maps, architectural renderings, and engineering mock-ups
+x| The paper lies over a roller that turns it back and forth, while the pen slides along a track. | w:Plotter | the paper over a roller that moved the paper back and forth for X motion, while the pen moved back and forth on a track
+x| The usual printers of the time were slower at drawing lines, and the lines were not as good. | w:Plotter | they were able to produce line drawings much faster and of a higher quality than contemporary conventional printers
 d| calcomp-history | In 1959 the company developed the world's first drum plotter
 t| made
 s| Two engineers began in an old tire shop, and the plotter was only their work for the weekend. | calcomp-history | Working out of a converted Firestone tire store in Los Angeles ... Work on Morton and Seid's plotter was relegated to weekends.
 s| Nobody in the firm thought that you could live from it, and it became their best product. | calcomp-history | few expected the instrument to grow into CalComp's strongest product line
 <| electromagnet | An electromagnet lifts the pen and sets it down again. | uva-plotter | A solenoid permits the pen to be lifted or lowered.
 
-@in-out-braille-line | Line of braille that changes | 1976 | 1976 | Paris | comp | Small pins rise and sink under your fingers, so one short line can show a whole book.
+@in-out-braille-line | Refreshable braille display | 1976 | 1976 | Paris | comp | Small pins rise and sink under your fingers, so one short line can show a whole book.
+a| Line of braille that changes
 =| aph-braille | displayed it on a bar that raised and lowered pins to create and erase a line of braille at a time
+x| A refreshable braille display is a machine with a row of small pins that come up and go down to form braille, the writing blind people read by touch. | w:Refreshable braille display | is an electro-mechanical device for displaying braille characters, usually by means of round-tipped pins raised through holes in a flat surface
+x| Braille on paper takes up a great deal of room, and the first such machine on sale, in 1976, kept its text on small tapes instead. | aph-braille | in its ordinary form, paper braille is bulky | aph-braille | Their Digicassette stored data on cassette tapes | aph-braille | the first commercially available paperless braille machine in 1976
+x| When you have read the line, the pins drop and the next line comes up in the same place. | aph-braille | raised and lowered pins to create and erase a line of braille at a time
 d| aph-braille | introduced the first commercially available paperless braille machine in 1976 in Paris, France
 t| made
 s| The text did not stand on thick paper, but on a small cassette. | aph-braille | Their Digicassette stored data on cassette tapes
@@ -337,8 +427,12 @@ s| The pins are pushed by a stuff that changes its shape when a little current r
 <| squeezed-crystal | The pins are pushed by the effect found in squeezed crystals, turned round: current in, movement out. | aph-braille | pioneered the piezo-electric display technology that dominates the market even today
 <| word-signal-cassette | The books were kept on cassettes. | aph-braille | stored data on cassette tapes
 
-@in-out-talking-toy | Toy that says a word and lets you spell it | 1978 | 1978 | Texas, US | comp | A toy speaks a word out loud with a chip, and the child types the letters.
+@in-out-talking-toy | Speak & Spell, a talking spelling toy | 1978 | 1978 | Texas, US | comp | A toy speaks a word out loud with a chip, and the child types the letters.
+a| Toy that says a word and lets you spell it
 =| spectrum-spell | spell a word by synthesizing the sound of the word. The user would then try to spell the word using the small keyboard
+x| The Speak & Spell is a hand-held electronic toy with a voice and a small keyboard, made to teach spelling. | w:Speak & Spell (toy) | is a series of electronic hand-held child computers by Texas Instruments | spectrum-spell | The basic idea for an educational spelling toy was Breedlove's | spectrum-spell | try to spell the word using the small keyboard
+x| Its makers already had a toy that set children sums on a small screen, but a spelling toy has to say its question aloud. | spectrum-spell | had participated in the development of Little Professor | spectrum-spell | calculator that presented equations lacking their solutions | spectrum-spell | A spelling toy would differ in that the words would have to be spoken aloud
+x| Machines that could speak cost far too much for a toy, so the team planned one new chip to do the talking. | spectrum-spell | it was costly and would have made any product in which it was used far too expensive for the consumer market | spectrum-spell | a single-chip speech synthesizer, which did not then exist
 d| spectrum-voice-chip | Released in 1978, the TMC0281 produced speech
 d| w:Speak & Spell (toy) | Originally all of the recording and processing was completed in Dallas.
 t| made
@@ -348,8 +442,12 @@ s| Children loved it at once. | spectrum-spell | it was instantly popular with t
 <| soft-speech-by-prediction | The voice is made with sums that guess the next bit of a sound from the last ones. | spectrum-voice-chip | produced speech using a technique called linear predictive coding
 <| chip | The voice is made on one cheap chip, the first single-chip speech maker. | spectrum-voice-chip | the first single-chip speech synthesizer
 
-@in-out-one-road | One road for all parts | 1970 | 1969 to 1970 | Massachusetts, US | comp | All parts of a small computer hang on one shared set of wires, so you add a new part by plugging it in.
+@in-out-one-road | Unibus, one set of wires for a computer | 1970 | 1969 to 1970 | Massachusetts, US | comp | All parts of a small computer hang on one shared set of wires, so you add a new part by plugging it in.
+a| One road for all parts
 =| bell-1970 | interface all system elements -- processor, memory and peripherals -- to a single, bi-directional, asynchronous bus
+x| The Unibus was the bus of computers such as the PDP-11; a bus is a set of wires that all the parts share to send each other data. | w:Unibus | used with PDP-11 and early VAX systems | w:Bus (computing) | a bus is a shared physical pathway, typically composed of wires or traces on a circuit board, that allows multiple devices to communicate
+x| Such wires had been separate: one set for the memory and another for the other devices. | w:Unibus | used both as a system bus allowing the central processing unit to communicate with main memory, as well as a peripheral bus | w:Unibus | Unifying these formerly separate buses
+x| With a single one it was easy to invent new devices for the machine, even kinds that its makers had never thought of. | w:PDP-11 | made it unusually easy to invent new bus devices, including devices to control hardware that had not been contemplated when the processor was originally designed
 d| bell-retro | The PDP-11/20 introduced in 1970 | w:Unibus | manufactured by the Digital Equipment Corporation (DEC) of Maynard, Massachusetts
 t| made
 s| A teacher and his student worked it out at a university. | w:Unibus | was developed around 1969 by Gordon Bell and student Harold McFarland while at Carnegie Mellon University
@@ -371,16 +469,24 @@ s| Rivals did not want to say the name of the first firm, so they gave it a new 
 s| Two of them settled the name on a plane, when a bump tipped beer over one man and he said yes. | w:S-100 bus | when the plane hit a bump, Melen spilt some of the beer on Marsh. Marsh agreed to use the name
 <| processor | The wires carry the signals of one early processor chip, the Intel 8080, because that was the first chip to run on them. | w:S-100 bus | The bus signal definitions closely follow those of an 8080 microprocessor system | w:S-100 bus | the Intel 8080 microprocessor was the first microprocessor hosted on the S-100 bus
 
-@in-out-plug-and-play | Plug it in and it works | 1995 | 1995 | US | comp | The computer asks each new part what it is and what it needs, and sets it up by itself.
+@in-out-plug-and-play | Plug and play | 1995 | 1995 | US | comp | The computer asks each new part what it is and what it needs, and sets it up by itself.
+a| Plug it in and it works
 =| raymond-plug | the operating system could automatically resolve resource conflicts among hardware devices
+x| Plug and play is a way of building computers and their parts, so that a computer finds a new part without any setting up by hand. | w:Plug and play | facilitates the recognition of a hardware component in a system without the need for physical device configuration or user intervention
+x| Before it, the owner set small switches on each part, and had to see to it that no two parts used the same lines. | raymond-plug | Prior to Plug and Play, hardware devices were configured by setting jumpers or DIP switches | raymond-plug | users were expected to configure their devices so that no two of them used the same I/O ports, IRQ channels
+x| Computers had become cheap enough for everybody, so people who were not experts had to be able to add a part. | w:Plug and play | As microprocessors made mass-market computers affordable, software configuration of I/O devices was advantageous to allow installation by non-specialist users
 d| w:Plug and play | In 1995, Microsoft released Windows 95, which tried to automate device detection and configuration as much as possible | raymond-plug | One of the many significant accomplishments of Windows 95 was the widespread adoption of Plug and Play
 t| made
 s| Before that you moved tiny switches on every card, and two cards could want the same line. | raymond-plug | Prior to Plug and Play, hardware devices were configured by setting jumpers or DIP switches
 s| It did not always work, and people called it plug and pray. | tedium-plug | Plug and Pray Why an early design decision around the IBM PC created the need
 <| in-out-hobby-slots | The new parts still go into slots, but now the computer asks each one what it needs. | tedium-plug | assigning IRQs when adding new expansion cards to your system can be a nightmare
 
-@in-out-fire-cable | The cable you may pull out at any time | 1995 | 1987 to 1995 | California, US | comp | One thin cable carries film from a camera into a computer, and you can pull it out while everything is running.
+@in-out-fire-cable | FireWire (IEEE 1394) | 1995 | 1987 to 1995 | California, US | comp | One thin cable carries film from a camera into a computer, and you can pull it out while everything is running.
+a| The cable you may pull out at any time
 =| ars-firewire | As many as 63 devices could be networked together on the same bus, and all were hot-swappable. | ars-firewire | the first DV cameras were getting ready for market—with FireWire connectivity
+x| FireWire is a kind of cable link that carries data quickly between a computer and other machines, such as video cameras. | w:IEEE 1394 | FireWire is a serial bus architecture for high-speed data transfer | ars-firewire | the first DV cameras were getting ready for market—with FireWire connectivity
+x| Before it, special equipment was needed to bring professional sound and film into a computer for editing. | ars-firewire | professional audio and video, which previously required special hardware to transfer onto a computer for editing
+x| It could also take the place of the tangle of different cables at the back of a computer. | ars-firewire | FireWire could replace SCSI and the unwieldy mess of ports and cables at the back of a desktop computer
 d| ars-firewire | It actually started in 1987 | ars-firewire | Ratified as IEEE 1394 in 1995 | ars-firewire | eventually the Cupertino company effectively did kill FireWire
 t| thought
 s| The first name was that of a cartoon on the coffee cup of its maker. | ars-firewire | FireWire’s original working title, ChefCat, had come from the name of the cartoon on Teener’s favorite coffee cup.
@@ -388,23 +494,35 @@ s| Sixty-three machines could hang together, and none had to be set up by hand. 
 s| Then its owner asked for a dollar for every plug, and the other firms were furious. | ars-firewire | Apple would now charge a fee of $1 per port ... The consumer electronics industry was outraged.
 <| chips-microcontroller | A small computer chip of its own looks after the traffic, so the big one is left in peace. | ars-firewire | FireWire had its own micro-controller, so it was unaffected by fluctuations in CPU load
 
-@in-out-magnet-plug | Plug that lets go | 2006 | January 2006 | San Francisco | comp | A magnet holds the power plug on a laptop, so if you trip over the cable, only the cable falls.
+@in-out-magnet-plug | MagSafe power connector | 2006 | January 2006 | San Francisco | comp | A magnet holds the power plug on a laptop, so if you trip over the cable, only the cable falls.
+a| Plug that lets go
 =| apple-2006 | safely disconnects from the notebook when there is strain on the power cord, helping to prevent the notebook from falling off its work surface
+x| MagSafe is a power plug for Apple laptops that is held in its place by a magnet. | w:MagSafe | magnetically attached power connectors developed by Apple Inc. for its MacBook Air and MacBook Pro laptops
+x| A pull on the cord of a laptop can drag it off the table, and this plug was made to help prevent that. | apple-2006 | helping to prevent the notebook from falling off its work surface when the power cord is inadvertently yanked
+x| When somebody trips over the cable, the plug comes out, and neither the plug nor the socket is harmed. | w:MagSafe | (for example, by someone tripping over the cable), it will be pulled out of the port without damaging the connector or the port
 d| apple-2006 | MACWORLD EXPO, SAN FRANCISCO—January 10, 2006
 t| made
 s| The idea came out of the kitchen, where a pot of hot fat must not be spilled. | w:MagSafe | magnetic power connectors that are part of many deep fryers ... in order to avoid spilling their dangerously hot contents
 <| rare-earth-magnet | It uses a small, very strong rare earth magnet, a kind that began with the samarium cobalt magnet. | magnet-patent | because rare earth magnets have a high flux density compared to their size
 
-@in-out-both-ways-plug | Plug that fits both ways | 2014 | 2014 | US | comp | A small flat plug goes in with either side up.
+@in-out-both-ways-plug | USB-C connector | 2014 | 2014 | US | comp | A small flat plug goes in with either side up.
+a| Plug that fits both ways
 =| npr-usb | the USB-C, released five years ago, is reversible
+x| USB-C is a small plug and socket for joining computers and other devices, and the plug goes in with either side up. | w:USB-C | is a 24-pin reversible connector | w:USB-C | supported by all connected devices – host, intermediate devices (hubs), and peripheral devices
+x| The older USB plug fitted only one way, so people pushed, failed, turned it and tried again. | npr-usb | Because the plug isn't reversible, connecting a USB device to a computer can often be a frustrating experience | npr-usb | Humiliated and discouraged, you flip it and try again
+x| The new plug takes the place of all the USB plugs before it, and it can carry more data and more power. | w:USB-C | supersedes all previous USB connectors | w:USB-C | can provide much higher data rates and electrical power than anything using the superseded connectors
 d| w:USB-C | was published by the USB Implementers Forum (USB-IF) on 11 August 2014
 t| made
 s| With the old plug you often need three tries, though it has only two sides. | npr-usb | making a 50-50 guess wrong twice
 s| The inventor of the old one knew it, but a plug for both sides needs twice the wires, and it had to be cheap. | npr-usb | would have required double the wires and circuits, which would have then doubled the cost
 <| usb | It is the one standard plug for computers, USB, in a new shape that goes in with either side up. | npr-usb | the newest model of the USB, the USB-C
 
-@in-out-octopus | Card you hold to the gate | 1997 | September 1997 | Hong Kong | comp | You hold a plastic card near the gate of the train, and the fare is paid.
+@in-out-octopus | Octopus card (Hong Kong) | 1997 | September 1997 | Hong Kong | comp | You hold a plastic card near the gate of the train, and the fare is paid.
+a| Card you hold to the gate
 =| w:Octopus card | users need only hold the card in close proximity to the reader
+x| The Octopus card is a plastic card with money stored on it, and in Hong Kong it pays for trains, buses and small things in shops. | w:Octopus card | is a reusable contactless stored value smart card for making electronic payments | w:Octopus card | a widely used system for transport and other retail transactions in Hong Kong
+x| Without it, a bus rider has to have the exact coins ready, which is a nuisance. | w:Octopus card | Boarding a bus in Hong Kong without using the Octopus card requires giving exact change, making it cumbersome
+x| It needs no battery: when the card comes near the reader, the reader sends it power, and the two talk by radio. | w:FeliCa | it does not need a battery to operate | w:FeliCa | uses power supplied from the special FeliCa card reader when the card comes in range | w:Octopus card | FeliCa radio frequency identification
 d| sony-octopus | In September 1997, the Octopus fare collection system took the first step in making everyday life easier in Hong Kong.
 t| made
 s| Coins had become rare, because many people kept the ones with the Queen's head. | w:Octopus card | a coin shortage in Hong Kong in 1997 ... older Hong Kong coins embossed with Queen Elizabeth II's head would rise in value
@@ -412,8 +530,12 @@ s| Later people paid in shops with their train card too. | sony-octopus | extend
 <| soft-smart-card | It is a card with a chip that keeps an account, but it works without being pushed into a slot. | w:Octopus card | reusable contactless stored value smart card
 <| radio-tag | The chip has no battery and answers by radio. | w:Octopus card | radio frequency identification (RFID) chip | w:FeliCa | it does not need a battery to operate
 
-@in-out-factory-ladder | The computer that runs the factory | 1969 | 1968 to 1969 | Massachusetts, US | comp | A tough little computer switches the machines of a factory on and off in the right order.
+@in-out-factory-ladder | Programmable logic controller (PLC) | 1969 | 1968 to 1969 | Massachusetts, US | comp | A tough little computer switches the machines of a factory on and off in the right order.
+a| The computer that runs the factory
 =| isa-plc | the first practical programmable logic controller
+x| A programmable logic controller, or PLC, is a sturdy computer that runs the machines of a factory, such as an assembly line. | w:Programmable logic controller | is an industrial computer that has been ruggedized and adapted for the control of manufacturing processes, such as assembly lines, machines
+x| Before it, that was done by great banks of relays, which are switches worked by electricity, all joined by wires. | isa-plc | Before the PLC, huge banks of relays were used | w:Relay | A relay is an electrically operated switch | se-plc-blog | an approach which relied on hard wired relay logic
+x| A change in the work meant hours of new wiring, and with the PLC you load a new program instead. | isa-plc | required significant hours of rewiring to change the logic | w:Programmable logic controller | a PLC can be reconfigured by loading new or modified code
 d| isa-plc | the company demonstrated the Modicon 084 to General Motor’s Hydramatic Division in November 1969 | se-modicon | In 1968, he built the first Programmable Logic Controller
 d| w:Programmable logic controller | The winning proposal came from Bedford Associates from Bedford, Massachusetts.
 t| made
@@ -423,8 +545,12 @@ s| The number 084 in its name only says that it was the firm's 84th job. | isa-p
 <| relay | It copies relay panels: its program is written as relay contacts and coils, though no relays are inside. | se-modicon | that simulated the behavior of the relay contacts and coils
 <| stored-program | It is a computer that keeps its program in memory, so a new job means a new program, not new wiring. | isa-plc | using a computer to solve logic that was previously done with relays
 
-@in-out-turtle | The turtle that children steer | 1970 | 1969 to 1970 | MIT, US | comp | Children type short orders, and a round robot on wheels drives over paper and draws with a pen.
+@in-out-turtle | Logo turtle robot | 1970 | 1969 to 1970 | MIT, US | comp | Children type short orders, and a round robot on wheels drives over paper and draws with a pen.
+a| The turtle that children steer
 =| zoo-turtle | a student could command the turtle to move forward or back a specified distance | logo-things | the turtle could leave a trace of its path
+x| The Logo turtle is a robot on wheels that children steer with typed commands in Logo, a computer language made for children. | logo-things | was a large cannister on wheels | logo-hopl | the first programming language explicitly designed for children | zoo-turtle | Using Logo turtle commands, a student could command the turtle to move forward or back a specified distance
+x| It was made to help children see what they were telling the computer to do. | zoo-turtle | created to help children visualize what they were programming
+x| A pen under its belly can be let down, and then it draws the path that the robot takes. | logo-things | a pen in the middle of its underside and it could be put up or down | logo-things | the turtle could leave a trace of its path
 d| zoo-turtle | built by Tom Callahan at MIT in 1969-70 | logo-things | By the 1970-71 school year we had a floor turtle and a display turtle.
 t| made
 s| It pulled its cable behind it across the floor. | zoo-turtle | As the turtle moved, it dragged the connecting wire along with it.
@@ -432,8 +558,12 @@ s| A later one had radio and no cable, and pupils had to steer it in the next ro
 ?| Who built it? One page names Tom Callahan, and a paper by its makers names Russell Noftsker and John Roe for the yellow one. | zoo-turtle | This is the first turtle built and was built by Tom Callahan at MIT | logo-hopl | a large yellow canister put together by Russell Noftsker and John Roe
 <| in-out-typed-straight-in | A child had to be able to type an order straight into the computer. | zoo-turtle | Using Logo turtle commands, a student could command the turtle | zoo-turtle | each command was printed on the teletype
 
-@in-out-stamp-computer | Computer as small as a stamp | 1992 | 1992 | Rocklin, California | comp | A tiny board with four parts lets anybody make a lamp blink or a robot drive with a few easy lines.
+@in-out-stamp-computer | BASIC Stamp microcontroller | 1992 | 1992 | Rocklin, California | comp | A tiny board with four parts lets anybody make a lamp blink or a robot drive with a few easy lines.
+a| Computer as small as a stamp
 =| hackaday-stamp | a four-component board that was introduced in the early 1990s
+x| The BASIC Stamp is a microcontroller, a very small computer of the kind that runs toys and microwave ovens. | w:BASIC Stamp | is a microcontroller with a small, specialized BASIC interpreter | w:Microcontroller | is a small computer on a single integrated circuit | hackaday-stamp | microcontrollers, found in everything from toys to microwave ovens
+x| It was the first board with such a chip that was easy to use, and people who build electronics as a hobby took to it. | hackaday-stamp | first user-friendly microcontroller development board. This title goes to the humble Basic Stamp | w:BASIC Stamp | has been popular with electronics hobbyists since the early 1990s
+x| You send your program over from a personal computer, and the Stamp keeps it even when its power is off. | w:BASIC Stamp | A serial connection to a personal computer allows the programmer to download software to the BASIC Stamp | w:BASIC Stamp | it remains programmed until it is erased or reprogrammed, even when the power of the stamp is removed
 d| w:Parallax, Inc. (company) | In 1992, the BASIC Stamp 1 microcontroller module was released. | w:Parallax, Inc. (company) | in Rocklin, California
 t| made
 s| Small computer chips were already at work in toys and microwave ovens, but beginners could not use them. | hackaday-stamp | found in everything from toys to microwave ovens ... the first user-friendly microcontroller development board
@@ -449,16 +579,26 @@ s| An early plan had a flat battery inside, but it was taken out for safety. | w
 <| motion-chip | A chip that feels movement tells the board when you shake it or tilt it. | w:BBC Micro Bit | accelerometer and magnetometer sensors
 <| chips-microcontroller | A whole small computer sits on its main chip. | w:BBC Micro Bit | Nordic nRF51822 – 16 MHz 32-bit ARM Cortex-M0 microcontroller, 256 KB flash memory
 
-@in-out-ball-camera | Camera that looks at you | 1994 | 1994 | California, US | comp | A small ball on top of the screen sends your picture to other people while you sit there.
+@in-out-ball-camera | QuickCam webcam | 1994 | 1994 | California, US | comp | A small ball on top of the screen sends your picture to other people while you sit there.
+a| Camera that looks at you
 =| time-quickcam | It sent 16 shades of gray at 15 frames per second with a resolution of 320x240 pixels over the Web
+x| The QuickCam was an early webcam: a video camera that sends its picture into a computer. | w:QuickCam | was the first widely marketed webcam-like device | w:Webcam | a video camera which is designed to record or stream to a computer
+x| Most other cameras needed a special Macintosh computer or an extra box, but this one plugged straight into a socket of the computer. | tidbits-quickcam | Most add-on cameras require an AV-equipped Macintosh or a separate digitizer unit, but QuickCam provides digital input directly through the serial port
+x| Its makers wanted every Macintosh to have video, so they made it cheap. | tidbits-quickcam | is a low-cost video camera intended to bring desktop video to every Macintosh
+x| Many people made little films with it. | hackernoon-quickcam | Many used the camera to make little movies
 d| time-quickcam | In 1994 the Web was still mostly unheard of in Main Street America | hackernoon-quickcam | Connectix released the QuickCam in 1994.
 t| made
 s| It cost a hundred dollars, and its pictures were small and had no color. | time-quickcam | one of Connectix's $100 QuickCams atop their computer monitor
 s| The oldest film from it that people still know of came from a farm for ants. | time-quickcam | The oldest known QuickCam stream is StevesAntFarm.com, which debuted in January 1995.
 <| light-chip | The camera sees with a light-catching chip of this kind, not with film. | tidbits-quickcam | QuickCam incorporates a CCD, or charged couple device, similar to the video input mechanism used in video camcorders.
 
-@in-out-dot-paper-pen | Pen that knows where it is | 2001 | 2001 | Lund, Sweden | comp | You write with ink on paper full of pale dots, and a tiny camera in the pen sees from the dots where it is.
+@in-out-dot-paper-pen | Digital pen (Anoto) | 2001 | 2001 | Lund, Sweden | comp | You write with ink on paper full of pale dots, and a tiny camera in the pen sees from the dots where it is.
+a| Pen that knows where it is
 =| cw-anoto | registers X and Y coordinates on another Anoto creation – paper printed with a dot pattern
+x| The Anoto pen is a digital pen: it writes with ink, and a camera in it records everything that is written. | w:Anoto | is an ink pen combined with a digital camera that digitally records everything that is written
+x| Its makers wanted people to send email and faxes straight from paper, with no computer at hand. | wired-anoto | allow you to send email and faxes directly on paper, with no personal computer or wireless tablet in sight
+x| The paper is printed with tiny dots, and the pattern in each small square belongs to one place on the sheet. | wired-anoto | The pattern of dots in any particular square corresponds to an exact location on the sheet
+x| One picture of the dots is enough for the pen to work out where it is. | cw-anoto | each snapshot has enough information to calculate the exact position of the pen
 d| wired-anoto | Apr 1, 2001 | wired-anoto | They're building something enormous at a research park outside of Lund, Sweden.
 t| made
 s| The dots never repeat, so the pen also knows which sheet it is on. | w:Anoto | The non-repeating nature of the pattern means that the pen is able to determine which page is being written on
@@ -466,8 +606,12 @@ s| The dots never repeat, so the pen also knows which sheet it is on. | w:Anoto 
 s| The camera looks a hundred times in a second. | cw-anoto | The camera takes digital snapshots of the pattern every 1/100 sec.
 <| camera-chip | The tiny camera in the pen is a camera on a chip. | wired-anoto | Behind the lens is the same sort of CMOS image-sensing chip used in cash machines and digital cameras.
 
-@in-out-data-glove | Glove that a computer feels | 1987 | 1982 to 1987 | California, US | comp | You put on a glove, bend your fingers, and a drawn hand on the screen bends its fingers too.
+@in-out-data-glove | DataGlove (computer glove) | 1987 | 1982 to 1987 | California, US | comp | You put on a glove, bend your fingers, and a drawn hand on the screen bends its fingers too.
+a| Glove that a computer feels
 =| glove-patent | a glove assembly with attached sensors that are responsive to the degree of flex of the fingers of the operator's hand
+x| The DataGlove is a glove with sensors that tells a computer how the fingers bend. | hoi-glove | an optical flex sensor mounted in a glove to measure finger bending | w:Wired glove | is an input device for human–computer interaction worn like a glove
+x| With tools such as a mouse, the hand does not move the way things move on the screen, and that makes them hard to learn. | glove-patent | such devices as keyboards, digitizers, joysticks, mice, trackballs, and light pens | glove-patent | the hand movements required to operate the devices do not correspond to the visual feedback presented by the display screen
+x| With the glove a person could move things that exist only in the computer, just by moving a hand. | glove-patent | manipulating virtual objects defined by the computer based on the gestures and positions of the hand
 d| hoi-glove | In 1982 Thomas G. Zimmerman of Redwood City, California filed a patent | floss-glove | By 1986, 1987, we were on the cover of Scientific American.
 t| made
 s| Its inventor liked to conduct music in the air, and wanted the air to play it. | floss-glove | I came up with the idea for a glove where you'd touch fingers to play chords
@@ -475,8 +619,12 @@ s| The first one was an old gardening glove with parts glued onto it. | floss-gl
 s| It cost about ten thousand dollars, and two years later a simple one for games came into the toy shops. | floss-glove | The glove went for about $10,000. | floss-glove | the Power Glove debuted in late 1989
 <| optical-fibre | A thread that carries light runs along the fingers, and it loses light where the finger bends. | floss-glove | had come up with a way to make flex sensors out of fiber optics | w:Wired glove | scratched the fiber near the finger joint to make it locally sensitive to bending
 
-@in-out-swing-controller | Game controller you swing | 2006 | 2006 | Japan | comp | You swing a white stick like a bat or a tennis racket, and the player on the screen does the same.
+@in-out-swing-controller | Wii Remote (game controller) | 2006 | 2006 | Japan | comp | You swing a white stick like a bat or a tennis racket, and the player on the screen does the same.
+a| Game controller you swing
 =| chm-games | combined advanced gesture recognition into gaming, using accelerometer and optical sensor technologies
+x| The Wii Remote is the controller of a video game console, and the player swings or points it instead of only pressing buttons. | w:Wii Remote | is the primary game controller for Nintendo's Wii home video game console | w:Wii Remote | such as swinging a sword or aiming a gun, instead of simply pressing buttons
+x| Controllers had been made for two hands, and its makers began to ask whether that had to be so. | iwata-2 | question everything about conventional controllers, including the idea that a controller had to be held with both hands
+x| Inside it, one sensor feels how it moves, and another works out where it is pointing. | w:Wii Remote | has the ability to sense acceleration along three axes | w:Wii Remote | optical sensor that allows it to determine where it is pointing
 d| chm-games | 2006 Nintendo Wii comes to market
 t| made
 s| At the start every idea was allowed, even a controller that you wear on your head. | iwata-2 | such as not using hands at all, or even putting the controller on your head
@@ -484,8 +632,12 @@ s| One try looked like the fan of a judge at sumo wrestling. | iwata-2 | We call
 s| One of them brought the remote control of his car's map screen to a meeting to show what he meant. | iwata-2 | I even brought in the remote for my car navigation system!
 <| motion-chip | A chip with a tiny weight on springs feels every swing. | w:Wii Remote | acceleration along three axes through the use of MEMS-based three-dimensional accelerometers
 
-@in-out-scanner-cat | The plastic cat that nobody needed | 2000 | 2000 | Dallas, Texas | comp | You draw a small plastic cat over the stripes in a magazine, and your computer opens a web page.
+@in-out-scanner-cat | CueCat barcode scanner | 2000 | 2000 | Dallas, Texas | comp | You draw a small plastic cat over the stripes in a magazine, and your computer opens a web page.
+a| The plastic cat that nobody needed
 =| joel-cat | The little cat can be used to scan barcodes which appear in magazines | w:CueCat | allow a user to open a link to an Internet URL by scanning a barcode
+x| The CueCat was a barcode reader shaped like a cat; you held it in your hand, and it opened web pages for you. | w:CueCat | is a cat-shaped handheld barcode reader designed to allow a user to open a link to an Internet URL by scanning a barcode
+x| It was to save people the typing of web addresses from a magazine or a catalog. | w:CueCat | could be directed to a web page containing related information without having to type in a URL | w:CueCat | appearing in an article or catalog
+x| A critic answered that such an address is only seven letters or so, and that people would not use the cat. | joel-cat | talking 7 characters to type, here | joel-cat | People don’t have cats and they won’t use them
 d| w:CueCat | given away free to Internet users starting in 2000
 d| w:J. Hutton Pulitzer | ran the Dallas company Digital Convergence
 t| made
@@ -494,8 +646,12 @@ s| It ended after little more than a year. | w:CueCat | By year-end 2001, barcod
 <| barcode | It reads stripes that are printed in a magazine. | joel-cat | can be used to scan barcodes which appear in magazines
 <| web | The stripes stand for the address of a web page. | joel-cat | your web browser goes to the Altoids web page
 
-@in-out-sound-in-a-wire | Screen that remembers in a wire | 1965 | 1964 to 1965 | US | comp | You read the computer's answer on a screen, and the picture waits as sound in a coiled wire.
+@in-out-sound-in-a-wire | IBM 2260 display terminal | 1965 | 1964 to 1965 | US | comp | You read the computer's answer on a screen, and the picture waits as sound in a coiled wire.
+a| Screen that remembers in a wire
 =| righto-2260 | Bits were stored as sound pulses sent into a nickel wire, about 50 feet long.
+x| The IBM 2260 was a computer terminal, a screen with a keyboard, and one of the first of its kind. | w:IBM 2260 | video display terminal (Display Station) plus keyboard | righto-2260 | was one of the first video display terminals
+x| With it, people could type facts into a computer instead of punching them into cards, and could look things up in its records. | righto-2260 | remote data entry (in place of punching cards), inquiry (e.g. looking up records in a database)
+x| The dots of the picture were kept as pulses of sound that ran through a wire about 50 feet long, over and over again. | righto-2260 | Bits were stored as sound pulses sent into a nickel wire, about 50 feet long | righto-2260 | sonic delay lines used for pixel storage | w:Delay-line memory | recirculate the signals from the output back into the input, creating a loop
 d| righto-2260 | The IBM 2260 was introduced in 1965 and was one of the first video display terminals. | w:IBM 2260 | International Business Machines Corporation (IBM)
 t| made
 s| The big box with the wires could stand 2,000 feet away from the screens. | righto-2260 | send video signals to the terminals, which could be up to 2000 feet away
@@ -504,8 +660,12 @@ s| Heavy footsteps could spoil the picture. | righto-2260 | heavy footsteps coul
 <| mercury-memory | It is a memory made of sound, with a wire in place of the mercury. | w:Delay-line memory | The resulting torsional wave would then move down the wire just as the sound wave did down the mercury column.
 <| picture-tube | The letters appear on a picture tube. | righto-2260 | The CRT terminal market essentially started with the IBM 2260 Display Station in 1965
 
-@in-out-scuzzy | The plug called scuzzy | 1981 | 1979 to 1986 | California, US | comp | One kind of cable and one set of orders join disks, tapes and scanners to a small computer.
+@in-out-scuzzy | SCSI (Small Computer System Interface) | 1981 | 1979 to 1986 | California, US | comp | One kind of cable and one set of orders join disks, tapes and scanners to a small computer.
+a| The plug called scuzzy
 =| w:SCSI | a set of standards for physically connecting and transferring data between computers and peripheral devices | w:SCSI | most commonly used for hard disk drives and tape drives, but it can connect a wide range of other devices, including scanners
+x| SCSI is a set of rules for joining a computer to other machines, such as hard disks, tape drives and scanners. | w:SCSI | is a set of standards for physically connecting and transferring data between computers and peripheral devices | w:SCSI | most commonly used for hard disk drives and tape drives, but it can connect a wide range of other devices, including scanners
+x| The rules settle both the electric signals in the cable and the commands that are sent through it. | w:SCSI | The SCSI standards define commands, protocols, electrical, optical and logical interfaces
+x| One shared way to join disks to computers means that more of them are sold and that new ones spread faster. | chm-scsi | Standardized hardware and software for connecting disk drives to other computer components expand the market and accelerate the adoption of new technology
 d| w:SCSI | developed beginning 1979 and publicly disclosed in 1981
 d| chm-scsi | was adopted as the Small Computer System Interface (SCSI) in 1982
 d| w:SCSI | The first SCSI standard, X3.131-1986, generally referred to as SCSI-1, was published

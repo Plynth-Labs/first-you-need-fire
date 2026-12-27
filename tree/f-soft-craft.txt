@@ -10,8 +10,12 @@ s| Not everybody did it: one maker of programs said that he, like most strong pr
 ?| A 1946 army report by Haskell Curry and Willa Wyatt printed a flow chart first, but Curry gave the credit for the idea to von Neumann and Goldstine. | ensmenger-flow | The first printed use of a flowchart in the context of electronic computing can be found in a 1946 report | ensmenger-flow | Curry credited the original idea to John von Neumann and Herman Goldstine
 <| computer | What it draws is a program for a computer, and the first printed one planned a calculation for one. | ensmenger-flow | describing a method for performing inverse interpolation on the ENIAC
 
-@soft-program-check | Turing checks a program | 1949 | June 1949 | Cambridge, England | soft | Alan Turing shows how to prove on paper that a program does what it should.
+@soft-program-check | Turing's program verification | 1949 | June 1949 | Cambridge, England | soft | Alan Turing shows how to prove on paper that a program does what it should.
+a| Turing checks a program
 =| wiedijk-turing | Alan Turing had the main concepts that still are the basis for the best approach to program verification known today
+x| Program verification is a proof, as in mathematics, that a computer program does what it was meant to do. | jones-turing | proving that a program satisfies its specification
+x| People want one because it is very hard to get a program quite right. | jones-turing | Anyone who has written one knows how frustratingly difficult it can be to perfect a computer program
+x| Alan Turing's idea was to split the big check into many small claims, since a person who must check everything in one go has a much harder job. | leroy-lecture | one must check the whole at one sitting | leroy-lecture | easier being split up into the checking of the various | jones-turing | Alan Turing presented a paper entitled Checking a Large Routine
 d| turing-archive | This was a paper given by AMT on 24 June 1949 at the inaugural conference of the EDSAC computer at the Mathematical Laboratory, Cambridge
 t| thought
 s| He compared it to adding up long columns: check each small step and the whole must be right. | leroy-lecture | the checker's work is much easier being split up into the checking of the various
@@ -44,6 +48,7 @@ s| In 1951 its makers wrote a book that Communications of the ACM calls the firs
 a| Users who share programs
 =| chm-share | The name was chosen to promote the idea of sharing information and programs between installations.
 x| SHARE is a club of people who use big IBM computers, and its members run it themselves. | w:SHARE (computing) | is a volunteer-run user group for IBM mainframe computers
+x| Its full name says what it is for: a society to help avoid doing the same work twice. | si-share | SHARE (Society to Help Avoid Redundant Effort)
 x| A member who had changed or added to a program passed it on to the others. | w:SHARE (computing) | commonly made small local additions or modifications and exchanged them with other users
 x| The club had a library of such programs, and it gave its members a place to swap ideas and to talk with IBM. | w:SHARE (computing) | A major resource of SHARE from the beginning was the SHARE library | si-share | provide a forum for the exchange of ideas pertaining to computer science | si-share | for dialogue with IBM hardware and software users
 d| si-share | was established by a group of IBM 704 users in the Los Angeles area in 1955
@@ -57,6 +62,10 @@ s| Programs went round by post. | norman-share | print-outs of programs, decks o
 
 @soft-debugger | The debugger | 1960 | July 1960 | Massachusetts, US | soft | A helper program stops yours in the middle, so you can look inside and find the mistake.
 =| pdp1-talks | it allowed break point tracing of programs at execution
+x| A debugger is a program that helps you find the mistakes in another program. | chm-ddt | allowed users to find errors in the program while the program was in use | w:Debugger | often used to debug
+x| It can stop the other program at a chosen place, or run it one step at a time, and show what is in the memory. | w:Debugger | running a program step by step | w:Debugger | pausing the program to examine the current state
+x| In Cambridge people had sat at the computer and gone through the steps by hand, which wasted the time of a rare machine. | kelly-wwg | obey the program manually one instruction at a time | kelly-wwg | was time consuming and prohibitively wasteful for such a scarce resource
+x| An earlier debugger knew the places in memory only by number, which was awkward for a big program. | pdp1-talks | you could only talk to it in terms of octal addresses | pdp1-talks | it wasn't too convenient to simply work with octal addresses
 d| tx0-memos | A Symbolic Utility Program for TX-0 (July 25, 1960)
 d| chm-ddt | written by MIT professor Jack Dennis
 t| made
@@ -72,7 +81,8 @@ a| Three shapes are enough
 =| knuth-goto | using only the three basic operations of composition, conditional, and iteration
 x| The structured program theorem is a proof, not a machine: it shows that three simple patterns are enough to build any computer program. | w:Structured program theorem | can compute any computable function using only the following three control structures to combine subprograms
 x| The patterns are: do one step and then the next, choose one of two steps, or repeat a step as long as something is true. | w:Structured program theorem | Executing one subprogram, and then another subprogram | w:Structured program theorem | Executing one of two subprograms according to the value of a boolean expression | w:Structured program theorem | Repeatedly executing a subprogram as long as a boolean expression is true
-x| A computer language may also have "go to", an order to jump to another place, and the proof says that one can always do without it. | w:Goto | A goto statement is included in a language, primarily, to provide access to the machine code jump instruction | knuth-goto | in principle, go to statements can always be removed
+x| So one can always do without "go to", an order to jump to another place in the program. | w:Goto | A goto statement is included in a language, primarily, to provide access to the machine code jump instruction | knuth-goto | in principle, go to statements can always be removed
+x| Many such jumps can make it hard to check whether a program is right. | w:Goto | because they complicated the task of analyzing and verifying the correctness of programs
 d| knuth-goto | first proved by G. Jacopini in 1966, in a paper written jointly with
 d| bohm-jacopini | International Computation Centre and Istituto Nazionale per le Applicazioni del Calcolo, Roma, Italy
 t| thought
@@ -86,9 +96,9 @@ s| So a jump from one place in a program to another is never strictly needed. | 
 a| Proofs a machine can check
 =| jutting-landau | Texts in these languages can be checked mechanically (i.e. by a computer).
 x| Automath is a language for mathematics, so strict that a computer can test what is written in it. | w:Automath | is a formal language | w:Automath | an included automated proof checker can verify their correctness
-x| What is written in it are proofs, chains of steps that show that something must be true. | w:Mathematical proof | showing that the stated assumptions logically guarantee the conclusion
-x| The computer goes through a proof one line at a time and tests whether it is good mathematics, not only whether it is spelled right. | jutting-landau | A text is verified line by line | jutting-landau | of the expressions occurring in a line, but also its mathematical validity
-x| Usually it is people who check a proof. | jutting-landau | replacing the usual human verification
+x| A proof, a chain of steps that shows that something must be true, can be so long and tiring that people want a machine to check it. | w:Mathematical proof | showing that the stated assumptions logically guarantee the conclusion | jutting-landau | A need for this may be felt where a proof is extremely long, complicated and tedious
+x| The computer goes through a proof one line at a time and tests whether it is good mathematics. | jutting-landau | A text is verified line by line | jutting-landau | of the expressions occurring in a line, but also its mathematical validity
+x| The language was meant to make mathematics more reliable. | geuvers-proof | it should be helpful in improving the reliability of mathematical results
 d| geuvers-proof | The Automath project was initiated by De Bruijn in 1967
 d| jutting-landau | at the Technological University of Eindhoven
 t| made
@@ -99,8 +109,13 @@ s| Some later proof programs grew from its ideas. | geuvers-automath | Its goals
 <| computer | The textbook of proofs was run and checked on a large Burroughs computer. | jutting-landau | was executed on the Burroughs B6700 computer
 <| soft-lambda-calculus | A proof is stored as an expression in the old language in which every calculation is a function. | geuvers-proof | where M is a direct encoding (as a λ-term) of the deduction
 
-@soft-no-goto | A case against the jump | 1968 | March 1968 | Eindhoven, Netherlands | soft | A short letter says programs that jump about are too hard to follow.
+@soft-no-goto | Go To Statement Considered Harmful | 1968 | March 1968 | Eindhoven, Netherlands | soft | A short letter says programs that jump about are too hard to follow.
+a| A case against the jump
 =| ewd215 | the go to statement should be abolished from all "higher level" programming languages
+x| "Go To Statement Considered Harmful" is a letter in a computer magazine against one command in programming, "go to". | w:Considered harmful | Edsger Dijkstra's letter "Go To Statement Considered Harmful", published in the March 1968 Communications of the ACM
+x| The command makes a program jump to another line. | w:Goto | is a control flow statement that transfers control to another line of source code
+x| It was common in the early days, and a program full of jumps gets as tangled as a plate of spaghetti. | w:Goto | The use of goto was common in the early days of computing | w:Structured programming | the resulting code often has significant quality issues, commonly described as spaghetti code | w:Spaghetti code | resembling cooked spaghetti, twisted and tangled
+x| Dijkstra wanted a program's text to show plainly what the machine does step by step. | ewd215 | to make the correspondence between the program (spread out in text space) and the process (spread out in time) as trivial as possible
 d| ewd215 | in the version published in Comm. ACM 11 (March 1968), 147-148
 d| ewd215 | Technological University Eindhoven, The Netherlands
 t| thought
@@ -113,6 +128,9 @@ s| Doubts about the jump in programs were already voiced at a meeting in early 1
 
 @soft-software-crisis | The software crisis | 1968 | October 1968 | Garmisch, Germany | soft | Experts from eleven countries admit that big programs come late and do not do what was promised.
 =| nato-1968 | from eleven different countries | nato-1968 | the difficulties of meeting schedules and specifications on large software projects
+x| The software crisis is not a machine but a trouble: in the early days of computers it was hard to write good programs in the time allowed. | w:Software crisis | a term used in the early days of computing science for the difficulty of writing useful and efficient computer programs in the required time
+x| Computers had become much more powerful in a short time, people gave them harder problems, and the old ways of writing programs were not good enough. | w:Software crisis | due to the rapid increases in computer power and the complexity of the problems that could be tackled | w:Software crisis | many software problems arose because existing methods were inadequate
+x| Projects cost too much or took too long, and the programs often did not do what was asked. | w:Software crisis | Projects running over-budget and/or over-time | w:Software crisis | low quality software, which often did not meet requirements
 d| nato-1968 | Garmisch, Germany, 7th to 11th October 1968
 t| thought
 s| They called the meeting software engineering to provoke, because it asked for the discipline that older kinds of engineering have. | nato-1968 | The phrase 'software engineering' was deliberately chosen as being provocative | nato-1968 | that are traditional in the established branches of engineering
@@ -137,8 +155,12 @@ W| 20 | Turing had the main ideas in 1949, but his paper had little effect. | jo
 <| geometry | It borrows the method of geometry: a few plain rules, and everything else proved from them. | hoare-1969 | which were first applied in the study of geometry
 ~| soft-algol | Algol was written down exactly, but what its programs mean was left loose, and rules for proofs put that right. | hoare-2009 | implemented an early compiler for ALGOL 60 ... that was left informal in the language definition
 
-@soft-sold-alone | Programs sold on their own | 1969 | 1969 | US | soft | IBM stops giving many of its programs away with its computers, and programs become goods with a price.
+@soft-sold-alone | IBM unbundling (software sold alone) | 1969 | 1969 | US | soft | IBM stops giving many of its programs away with its computers, and programs become goods with a price.
+a| Programs sold on their own
 =| chm-software-product | In 1969, IBM unbundled many programs (separating software from hardware). | chm-software-product | software changed from a giveaway to a competitive commercial product
+x| The unbundling is a business decision, not a machine: in 1969 IBM began to treat many programs as goods apart from its computers. | chm-software-product | In 1969, IBM unbundled many programs (separating software from hardware)
+x| Before, many makers gave programs away with their computers, so there was little money in selling a program. | chm-software-product | programs with their computers—that software was free | chm-software-product | there was a limited commercial market for it
+x| Other firms protested, and the government took IBM to court. | chm-software-product | Rivals objected, sparking a Justice Department antitrust suit in the late 1960s
 d| adapso-ibm | IBM had recently, in 1969, unbundled its software and hardware.
 t| thought
 s| Until then a program was a gift that helped to sell the machine. | chm-software-product | Free software was a means to both ends
@@ -147,8 +169,13 @@ s| One rival that complained and went to court believes it helped to push IBM. |
 ~| soft-user-group | Users shared their programs in IBM's huge free library, so programs had no price of their own until IBM changed that. | chm-software-product | With a huge community of users willing to share programs, IBM amassed a vast, free software library.
 <| soft-one-system-many-machines | Many firms ran the same IBM machines, so one program written for them could be sold to all. | goetz-1996 | It was really when we got into the 1401 and the 360 that we really had some type of organized and planned effort
 
-@soft-hidden-parts | Parts that hide their insides | 1972 | December 1972 | Pittsburgh, US | soft | Each part of a program keeps one decision to itself, so it can be changed without breaking the rest.
+@soft-hidden-parts | Information hiding in programs | 1972 | December 1972 | Pittsburgh, US | soft | Each part of a program keeps one decision to itself, so it can be changed without breaking the rest.
+a| Parts that hide their insides
 =| parnas-1972 | characterized by its knowledge of a design decision which it hides from all others
+x| Information hiding is a rule for cutting a big program into parts, which are called modules. | parnas-1972 | the criteria used in dividing the system into modules
+x| Each module keeps one choice to itself, for example how the data is stored, and the other modules do not know it. | parnas-1972 | its knowledge of a design decision which it hides from all others | parnas-1972 | The decision to have all lines stored in core
+x| Programmers used to make each big step of the work a module. | parnas-1972 | make each major step in the processing a module | parnas-1972 | This is the most common approach to decomposition or modularization
+x| But choices are likely to change later, and it should be possible to change one module without touching the rest. | parnas-1972 | design decisions which are questionable and likely to change under many circumstances | parnas-1972 | possible to make drastic changes to one module without a need to change others
 d| parnas-1972 | December 1972 Volume 15 Number 12 | parnas-1972 | University, Pittsburgh, PA 15213
 t| thought
 s| Programmers were taught to draw a flow chart and make each step a part, and David Parnas called that almost always wrong. | parnas-1972 | one makes a flowchart. This is the most common approach to decomposition or modularization | parnas-1972 | it is almost always incorrect to begin the
@@ -170,8 +197,12 @@ s| It saved room by keeping text that many versions share only once. | rochkind-
 s| It also wrote down who made each change, when and why. | rochkind-1975 | The system automatically records who made each change, what it was
 <| hard-disk | The old versions are kept as files on a disk, which by then was cheap enough to hold them. | cornell-cvs | by 1975, disk storage was available and this is where your source code was kept | cornell-cvs | But disk was expensive, so you still didn't keep many versions of your code.
 
-@soft-programmer-desk | A desk made for programmers | 1975 | October 1975 | Munich, Germany | soft | A screen and keyboard built for one job: writing programs, with help at every step.
+@soft-programmer-desk | Maestro I, a programmer's workstation | 1975 | October 1975 | Munich, Germany | soft | A screen and keyboard built for one job: writing programs, with help at every step.
+a| A desk made for programmers
 =| cw-pet-price | liefert das System am Bildschirm (80 Zeichen Breite) alle Formalismen-Vorgaben
+x| Maestro I is a computer system with screens and keyboards, made for people who write computer programs. | w:Maestro I | was an early integrated development environment for software | w:Maestro I | with the objective of creating a hardware and software programming tool
+x| Early programmers punched holes in cards or paper tape and then fed these to the computer. | w:Maestro I | Early programming processes relied on entering code and test data in paper tape or punched cards | w:Maestro I | the programmer would feed the tape and/or the cards in the computer
+x| A later system had screens but took in a whole page at a time, so a reply came late; Maestro passed on each key press at once. | w:Maestro I | entering code a page at a time, decreasing the immediacy of feedback; Maestro aimed to solve this by feeding each keystroke directly to the CPU
 d| cw-pet-fair | vom 17. Oktober 75 | cw-pet-price | auf der Systems 75 erstmals der Öffentlichkeit vorstellen wird | cw-pet-price | das Münchner Software- und Systemhaus Softlab
 t| made
 s| One key press put in the frame of a loop or a choice. | cw-pet-price | Taste W für "While", Taste I für "IF-Then-Else"
@@ -182,8 +213,13 @@ s| In 1978 an American firm made plans to sell it under the name Maestro. | cw-p
 <| hard-disk | Its six desks shared a small machine with two disks, which held the programs that people were writing. | cw-pet-price | 2 Platten mit je 2,5 Mio Bytes und 6 Terminals
 ~| time-sharing | Working live on a shared big computer cost about 50 dollars an hour, which was too much for most. | cw-pet-price | etwa 50 Dollar pro Stunde kostete und damit meist erheblich zu teuer war
 
-@soft-late-projects | Why more people make it later | 1975 | 1975 | North Carolina, US | soft | Adding people to a late program delays it, because the new ones must be taught and everyone must talk to everyone.
+@soft-late-projects | Brooks's law (more people, later finish) | 1975 | 1975 | North Carolina, US | soft | Adding people to a late program delays it, because the new ones must be taught and everyone must talk to everyone.
+a| Why more people make it later
 =| brooks-1975 | Adding manpower to a late software project makes it later. | brooks-1975 | The added burden of communication is made up of two parts, training and intercommunication.
+x| Brooks's law is a rule about work on big programs: if it is late, more people will make it later. | brooks-1975 | Adding manpower to a late software project makes it later
+x| Bosses usually did just that when the work fell behind. | brooks-1975 | when schedule slippage is recognized, the natural (and traditional) response is to add manpower
+x| But the new people must first be taught, and those who know the work have to stop and teach them. | w:Brooks's law | new workers on the project must first become educated about the work that has preceded them | w:Brooks's law | this education requires diverting resources already working on the project
+x| Frederick Brooks had done it himself in a project at IBM, and it had made the delay worse. | w:The Mythical Man-Month | He had added more programmers to a project falling behind schedule | w:The Mythical Man-Month | delayed the project even further | w:The Mythical Man-Month | Brooks's observations are based on his experiences at IBM
 d| brooks-1975 | 1975 by Addison-Wesley Publishing Company | brooks-1975 | University of North Carolina, Chapel Hill
 t| thought
 s| Frederick Brooks had led the making of a huge IBM system and wanted to know what went wrong. | brooks-1975 | Managing OS/360 development was a very educational experience, albeit a very frustrating one.
@@ -193,8 +229,12 @@ s| The talking grows faster than the team. | brooks-1975 | Three workers require
 <| soft-one-system-many-machines | The book sets down what its writer learned while the one operating system for a family of machines was made. | brooks-1975 | I began to analyze the OS/360 experience to see what management and technical lessons were to be learned
 <| time-sharing | The book's plan for a small team relies on a shared computer on which many people can write and test programs at once. | brooks-1975 | File-editing, text-editing, and interactive debugging services are now readily available
 
-@soft-code-review | Reading code together | 1976 | In use at IBM in the early 1970s, described 1976 | New York State, US | soft | A small team goes through a design or a program step by step to find mistakes early.
+@soft-code-review | Code review | 1976 | In use at IBM in the early 1970s, described 1976 | New York State, US | soft | A small team goes through a design or a program step by step to find mistakes early.
+a| Reading code together
 =| fagan-1976 | through the use of formal inspections of design | fagan-1976 | Every piece of logic is covered at least once | fagan-1976 | rework of these errors very near their origin, early in the process
+x| Code review is a check in which other people read a computer program to find its mistakes. | w:Code review | one or more people examine the source code of a computer program | w:Code review | At least one reviewer must not be the code's author
+x| Before this, Michael Fagan saw his company ship one product after another, while good people lost much time on misunderstandings. | fagan-2002 | We shipped products – time after time without much improvement to the development process between releases | fagan-2002 | a lot of very good people worked very hard and wasted a lot of time dealing with miscommunications and crossed purposes
+x| In his kind of review, one person explains the program piece by piece, so that no part is skipped. | fagan-1976 | He is expected to paraphrase the design as expressed by the designer | fagan-1976 | Every piece of logic is covered at least once
 d| fagan-1976 | 1976 DESIGN AND CODE | fagan-1976 | IBM Corporation, Kingston, New York
 d| heusser-2012 | when working for IBM in the early 1970s
 t| thought
@@ -254,8 +294,12 @@ s| In Massachusetts, Richard Stallman, Guy Steele and others made Emacs, where u
 <| hard-disk | The text lay in files on a big shared disk, not on tape. | mit-emacs | When tape gave way as a storage medium to files on a huge shared disk
 ~| unix | The plain line editor that came with Unix was tiresome, and this editor shows the text where it stands. | joy-vi | frustrated with the editor we were using which was named ed
 
-@soft-model-checking | Trying every possible state | 1981 | 1981 | Massachusetts, US, and Grenoble, France | soft | A program tries every situation a design can get into and shows how it goes wrong.
+@soft-model-checking | Model checking | 1981 | 1981 | Massachusetts, US, and Grenoble, France | soft | A program tries every situation a design can get into and shows how it goes wrong.
+a| Trying every possible state
 =| clarke-nasa | will produce a counterexample execution trace that shows why the specification does not hold | clarke-nasa | An intelligent, exhaustive search is used to determine if the specification is true or not.
+x| Model checking is a way to let a computer search through everything a design can do, to see whether it always keeps its rules. | clarke-nasa | An intelligent, exhaustive search is used to determine if the specification is true or not | clarke-turing | uses an intelligent exhaustive search of the state space
+x| Before, people proved by hand that a program was right, and for large programs the proofs were too hard. | clarke-turing | This classic and elegant approach entailed manual proof construction | clarke-turing | manual verification did not scale up to large or industrial strength programs. The proofs were just too hard to construct
+x| When a rule is broken, the computer shows the steps that led there, which helps to find well-hidden mistakes. | clarke-nasa | will produce a counterexample execution trace that shows why the specification does not hold | clarke-nasa | extremely useful for finding obscure errors in complex systems
 d| clarke-turing | In 1981, Edmund M. Clarke and E. Allen Emerson, working in the USA, and Joseph Sifakis working independently in France
 d| clarke-nasa | Joseph Sifakis and his student J.P. Queille at the University of Grenoble independently developed a similar technique
 d| clarke-dallas | at Harvard University from 1978-1982
@@ -308,8 +352,13 @@ s| Microsoft joined it to Basic, a language Cooper loathed, and the result horri
 ~| soft-window-computer | Programs with windows and buttons were slow work to write, and the kit made them quicker to build. | chm-vb | a custom shell construction kit that would let developers write graphical interface applications quickly
 <| mouse | The form is drawn with a mouse instead of being described in code. | retool-vb | the best way to design a form is to draw the form, not write code to reproduce it. With a mouse
 
-@soft-refactoring | Tidying code safely | 1990 | 1990 to 1992 | Illinois, US | soft | Small, safe steps that make a program easier to change without changing what it does.
+@soft-refactoring | Refactoring | 1990 | 1990 to 1992 | Illinois, US | soft | Small, safe steps that make a program easier to change without changing what it does.
+a| Tidying code safely
 =| opdyke-1992 | automating the refactorings in a way that preserves the behavior of a program
+x| Refactoring is changing how a computer program is built inside while it still does the same work as before. | w:Code refactoring | restructuring existing source code—changing the factoring—without changing its external behavior
+x| People do it because a program that is easy to read is easier to mend. | w:Code refactoring | It is easier to fix bugs because the source code is easy to read
+x| One change often calls for others elsewhere in the program, and finding them all by hand is slow and easy to get wrong. | opdyke-1992 | corresponding changes may also be needed elsewhere in a program | opdyke-1992 | Tracking down the dependencies by hand and consistently updating the program can be time consuming, difficult and error prone
+x| So William Opdyke worked out changes that a computer could make by itself without spoiling the program. | opdyke-1992 | automating the refactorings in a way that preserves the behavior of a program | opdyke-1992 | William F. Opdyke, Ph.D.
 d| opdyke-1992 | University of Illinois at Urbana-Champaign, 1992
 d| opdyke-1992 | In Proceedings of Symposium on ObjectOriented Programming Emphasizing Practical Applications (SOOPPA), September 1990.
 t| thought
@@ -322,6 +371,10 @@ s| William Griswold in Washington State had written a thesis in 1991 on changing
 
 @soft-design-patterns | Design patterns | 1994 | 1994 | Begun in Zurich | soft | A shared list of good answers to problems that come up again and again in programs.
 =| hillside-patterns | the definition of a pattern as a proven solution to a problem in a context
+x| A design pattern is a written recipe for a problem that many programmers meet, with an answer that has worked before. | hillside-patterns | a pattern as a proven solution to a problem in a context | w:Software design pattern | to solve common problems when designing software
+x| Programmers often used their own good ideas again, but they seldom shared them with others. | beck-patterns | have a strong tendency to reuse designs that have worked well for them in the past | beck-patterns | there is usually little sharing of design knowledge among developers
+x| A list of patterns lets beginners and experts see when an old answer fits. | beck-patterns | can help both the experienced and the novice designer recognize situations in which design reuse could or should occur
+x| It is not code to copy, but a plan that you fit to your own program. | w:Software design pattern | is not a rigid structure to be copied directly into source code
 d| hillside-patterns | In 1994, Erich Gamma and his colleagues known as the Gang of Four (GoF) published | c2-patterns | sitting on a rooftop in Zurich
 t| thought
 s| The idea came from a building architect, Christopher Alexander. | beck-patterns | a building architect and urban planner who coined the term
@@ -443,6 +496,7 @@ s| While Git was being made, Torvalds took changes by email, and said he could h
 a| A home for everyone's code
 =| preston-werner | acted as hub for coders to share their Git repositories
 x| GitHub is a website where people store the code of their programs and share it. | w:GitHub | allows developers to create, store, manage, and share their code
+x| Programmers often write a program together, and one of the founders wanted a website where they could all share their work. | w:Git | by programmers who are developing software collaboratively | preston-werner | some sort of website that acted as hub for coders to share their Git repositories
 x| It works with a tool called Git, which keeps the history of a program, version by version. | w:GitHub | It uses Git to provide distributed version control | w:Git | with history and version-tracking abilities
 x| Other people can make their own version of a program there, called a fork, and GitHub shows how people work on these versions. | w:GitHub | display how developers work on their versions ("forks") of a repository
 d| wanstrath-launch | April 10, 2008 | preston-werner | Zeke's Sports Bar and Grill on 3rd Street in San Francisco
@@ -454,8 +508,12 @@ s| It opened with three young people, PJ Hyett being the third, and no outside m
 <| soft-ruby | A small Ruby tool could already read Git's store, and the idea for the site came up over that tool. | preston-werner | access Git repositories in an object oriented manner via Ruby code
 <| web | It is a website, a page on the web that anybody can open, and the hub was meant to be one from the start. | preston-werner | some sort of website that acted as hub
 
-@soft-proved-compiler | A compiler proved right | 2008 | March 2008 | Near Paris | soft | A translator from C to machine code that comes with a proof that it never changes the meaning.
+@soft-proved-compiler | CompCert, a compiler proved correct | 2008 | March 2008 | Near Paris | soft | A translator from C to machine code that comes with a proof that it never changes the meaning.
+a| A compiler proved right
 =| leroy-compcert | a compiler that is accompanied by a machine-checked proof of a semantic preservation property
+x| CompCert is a compiler, a program that translates what a programmer writes into the code that a computer runs. | w:CompCert | is a formally verified optimizing compiler for a large subset of the C99 standard of the C programming language | w:Compiler | software that translates computer code written in one programming language (the source language) into another language
+x| Other compilers are tested a lot, but mistakes still slip through, and then a good program can come out wrong. | leroy-compcert | Despite intensive testing, bugs in compilers do occur | leroy-compcert | silently generate an incorrect executable for a correct source program
+x| That matters most where a fault puts people in danger, so CompCert comes with a mathematical proof, and a computer has checked it. | leroy-compcert | The picture changes dramatically for safety-critical, high-assurance software | leroy-compcert | a compiler that is accompanied by a machine-checked proof
 d| compcert-site | [03/2008] First public release (version 1.2) of the Compcert C compiler. | leroy-compcert | B.P. 105, 78153 Le Chesnay, France
 t| made
 s| Without it, a translator can quietly turn a right program into a wrong one. | leroy-compcert | silently generate an incorrect executable for a correct source program
@@ -465,8 +523,12 @@ s| Xavier Leroy led it, and it took about three years of one person's work. | le
 <| soft-proof-language | The proof is made with Coq, a proof checker whose ideas go back to the earlier Automath checker. | leroy-compcert | using the Coq proof assistant | geuvers-automath | Its goals and syntactic ideas inspired Th. Coquand and G. Huet
 <| compiler | It is a compiler that turns a human form into machine code, with a proof added that it makes no mistake. | leroy-compcert | Despite intensive testing, bugs in compilers do occur
 
-@soft-proved-kernel | An operating system core proved right | 2009 | July 2009 | Sydney | soft | The heart of an operating system is proved, line by line, to do exactly what was promised.
+@soft-proved-kernel | seL4, a kernel proved correct | 2009 | July 2009 | Sydney | soft | The heart of an operating system is proved, line by line, to do exactly what was promised.
+a| An operating system core proved right
 =| klein-sel4 | the first formal proof of functional correctness of a complete, general-purpose operating-system kernel
+x| seL4 is a kernel, the small program at the heart of an operating system that controls everything else in the computer. | klein-sel4 | seL4, a third-generation microkernel of L4 provenance, comprises 8,700 lines of C code | w:Kernel (operating system) | a computer program at the core of a computer's operating system that always has complete control over everything in the system
+x| One mistake in a kernel can upset the whole computer, and people took it for granted that every big program has mistakes. | klein-sel4 | any fault in the kernel's implementation has the potential to undermine the correct operation of the rest of the system | klein-sel4 | General wisdom has it that bugs in any sizeable code base are inevitable
+x| Its makers gave a mathematical proof that the program always does what its written plan says, and so never crashes. | klein-sel4 | the implementation always strictly follows our high-level abstract specification of kernel behaviour | klein-sel4 | the kernel will never crash, and it will never perform an unsafe operation
 d| sel4-history | On July 29, 2009, the last | sel4-history | continues seL4 research at UNSW Sydney
 t| made
 s| Gernot Heiser, Kevin Elphinstone and Gerwin Klein began the project in 2004. | sel4-history | Gernot Heiser and Kevin Elphinstone partnered with Gerwin Klein in a project

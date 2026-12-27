@@ -14,8 +14,12 @@ s| American computers were named after storms, so Heinz Zemanek said that his wo
 s| He led the Boy Scouts of Austria, and people he knew there helped him to find money. | google-mailuefterl | thanks to connections Zemanek had made through his role leading Austria’s Boy Scouts
 <| transistor | It had no vacuum tubes at all and ran purely on transistors. | reuters-zemanek | to run purely on transistors instead of vacuum tubes
 
-@machines-ugly-duckling | The Ugly Duckling of São Paulo | 1972 | 1971 to July 1972 | São Paulo, Brazil | comp | A class of students builds the first computer of Brazil as its final project.
+@machines-ugly-duckling | Patinho Feio, a Brazilian computer | 1972 | 1971 to July 1972 | São Paulo, Brazil | comp | A class of students builds the first computer of Brazil as its final project.
+a| The Ugly Duckling of São Paulo
 =| fapesp-patinho | The first Brazilian computer was called Patinho Feio, or Ugly Duckling in English, and was created in 1972 as a final project of Computer Architecture
+x| The Patinho Feio, "Ugly Duckling", was a computer that students at a university in São Paulo built as part of a course. | fapesp-patinho | was called Patinho Feio, or Ugly Duckling in English | fapesp-patinho | created in 1972 as a final project of Computer Architecture, a subject from the graduate course
+x| The university wanted to teach how computers work, but Brazil had no professors for it, so teachers from abroad helped to train some. | fapesp-patinho | there were no professors qualified for the Digital Systems course | fapesp-patinho | It was necessary to train them | fapesp-patinho | which relied on foreign professors
+x| It was a metal box one meter high that weighed 100 kilos. | fapesp-patinho | A metallic box weighing 100 kilos with 1 meter (m) in height
 d| fapesp-patinho | The inauguration of the Ugly Duckling took place on July 24, 1972 | fapesp-patinho | the Polytechnic School at the University of São Paulo
 t| made
 s| Another university had promised a computer called the White Swan. | fapesp-patinho | to build what would be the first Brazilian computer, the White Swan
@@ -26,8 +30,12 @@ s| At the opening a bishop blessed the machine. | fapesp-patinho | Bishop Dom Er
 <| chip | It was made of 450 chips. | fapesp-patinho | the Ugly Duckling had 450 integrated circuits
 <| printed-circuit | The chips sat on 45 printed boards. | fapesp-patinho | spread across 45 printed circuit boards
 
-@machines-lens-maker | A lens maker's own computer | 1956 | 1949 to 1956 | Odawara, Japan | comp | A man who designs camera lenses builds the first electronic computer of Japan, almost alone.
+@machines-lens-maker | FUJIC, a Japanese computer | 1956 | 1949 to 1956 | Odawara, Japan | comp | A man who designs camera lenses builds the first electronic computer of Japan, almost alone.
+a| A lens maker's own computer
 =| ipsj-fujic | It was developed by Okazaki Bunji for use in lens design. | ipsj-okazaki | he did investigation, and design and manufacturing work almost by himself
+x| The FUJIC was the first electronic computer that worked in Japan, built at a company that made photographic film. | w:FUJIC | was the first electronic digital computer in operation in Japan | ipsj-fujic | This was a vacuum tube computer developed at Fuji Photo Film
+x| To plan a lens for a camera took a huge amount of figuring, and its builder wanted to get that done faster. | ipsj-okazaki | designing optical lens, which required a vast amount of numerical calculations | ipsj-okazaki | Okazaki wanted to do this job faster with the use of a computer
+x| He hoped for a machine a thousand times as fast as a person, and it turned out twice as fast as that. | w:FUJIC | to achieve a speed 1,000 times that of human calculation for the same purpose | w:FUJIC | the actual performance achieved was double that number
 d| ipsj-fujic | The machine was first completed in March 1956, and became Japan's first electronic computer. | w:FUJIC | Used extensively for two years at the Fuji factory in Odawara
 t| made
 s| To design a lens, he had to work out the paths of thousands of rays of light. | ipsj-okazaki | Design work of lens requires determining paths of thousands of optical rays.
@@ -36,8 +44,12 @@ s| It took him seven years, and he even made the card reader himself. | ipsj-oka
 <| mercury-memory | It kept its numbers as ripples of sound in mercury. | ipsj-fujic | ultrasonic mercury delay lines were used for the 255 word memory
 <| amplifier-valve | Its thinking part was made of about 1,700 vacuum tubes. | ipsj-okazaki | About 1,700 vacuum tubes were used, mostly for the logic unit.
 
-@machines-three-votes | Computer that takes a vote | 1957 | 1950 to 1957 | Czechoslovakia | comp | Three parts do every sum at the same time, and a vote decides which answer is right.
+@machines-three-votes | SAPO, a Czech computer | 1957 | 1950 to 1957 | Czechoslovakia | comp | Three parts do every sum at the same time, and a vote decides which answer is right.
+a| Computer that takes a vote
 =| w:SAPO (computer) | it had three parallel arithmetic logic units, which decided on the correct result by voting | ieee-svoboda | SAPO contained three arithmetic units that operated simultaneously on a computation and compared the results to ensure correctness.
+x| SAPO was the first computer built in Czechoslovakia, and it could give the right answer even when one of its parts made a mistake. | w:SAPO (computer) | was the first Czechoslovak computer | w:SAPO (computer) | The computer was the first fault-tolerant computer | w:Triple modular redundancy | If any one of the three systems fails, the other two systems can correct and mask the fault
+x| It had three calculating parts that did the same sum at once, and the answer that most of them gave was taken. | ieee-svoboda | contained three arithmetic units that operated simultaneously on a computation and compared the results to ensure correctness | w:Triple modular redundancy | that result is processed by a majority-voting system to produce a single output
+x| It worked with 7,000 relays, which are switches moved by electricity. | w:SAPO (computer) | an electromechanical design with 7,000 relays | w:Relay | A relay is an electrically operated switch
 d| w:SAPO (computer) | It operated in the years 1957–1960 | ieee-svoboda | Central Institute of Mathematics (later the Research Institute of Mathematical Machines), Czechoslovakian Academy of Sciences, 1950-1965
 t| made
 s| If all three answers were different, the machine did the sum again. | w:SAPO (computer) | if all three results were different, the operation was repeated
@@ -51,8 +63,8 @@ s| Its maker, Antonín Svoboda, later left his country and taught in California.
 a| A computer plan for everybody
 =| chm-time | the basic design of the IAS machine was copied in at least 17 places and given similar-sounding names | w:IAS machine | Plans for the IAS machine were widely distributed to any schools, businesses, or companies interested in computing machines | w:IAS machine | BESK (Stockholm) BESM (Moscow)
 x| The IAS machine was an early computer in Princeton, and its plans went to anybody who wanted to build one like it. | w:IAS machine | was the first electronic computer built at the Institute for Advanced Study (IAS) in Princeton | w:IAS machine | were widely distributed to any schools, businesses, or companies interested in computing machines
-x| It weighed about 450 kilograms, and 1,700 glass tubes did the work. | w:IAS machine | 1,000 pounds (450 kg) | w:IAS machine | It used 1,700 vacuum tubes
-x| It kept its orders and its numbers in one memory, as a computer in Manchester had done four years earlier. | w:IAS machine | mix programs and data in a single memory, that had been implemented four years earlier by the 1948 Manchester Baby
+x| The earliest computers were built for one fixed set of orders, and to give them new ones, people had to change the wires or rebuild the machine. | w:Von Neumann architecture | The earliest computing machines had fixed programs | w:Von Neumann architecture | Changing the program of a fixed-program machine requires rewiring, restructuring, or redesigning the machine
+x| This one kept its orders in the same memory as its numbers, as a computer in Manchester had done four years earlier. | w:IAS machine | mix programs and data in a single memory, that had been implemented four years earlier by the 1948 Manchester Baby
 d| w:IAS machine | June 10, 1952 | w:IAS machine | the first electronic computer built at the Institute for Advanced Study (IAS) in Princeton, New Jersey
 t| made
 s| The copies had names like Maniac, Illiac and Silliac. | chm-time | the ILLIAC at the University of Illinois; the Johnniac at The Rand Corporation; and the SILLIAC in Australia
@@ -61,8 +73,13 @@ s| A special memory tube had been planned, but it was not ready in time, so they
 <| tube-memory | Its memory was forty tubes that hold dots of charge. | w:IAS machine | 40 used as Williams tubes for memory plus one more to monitor the state of a memory tube
 <| binary | It counts with two signs only, 0 and 1, and that keeps its sums very simple. | w:IAS machine | The IAS machine was a binary computer with a 40-bit word
 
-@machines-bicycle-computer | Computer with bicycle parts | 1955 | 1953 to 1955 | Rehovot, Israel | comp | Israel builds its first computer, and some of its copper comes from a small bicycle shop.
+@machines-bicycle-computer | WEIZAC, an Israeli computer | 1955 | 1953 to 1955 | Rehovot, Israel | comp | Israel builds its first computer, and some of its copper comes from a small bicycle shop.
+a| Computer with bicycle parts
 =| google-weizac | working on the WEIZAC, Israel's first computer | google-weizac | the thin copper strips that came from a small local bicycle-part shop
+x| The WEIZAC was the first computer in Israel, built at a research institute in the 1950s. | w:WEIZAC | was the first computer in Israel | w:WEIZAC | It was built at the Weizmann Institute during 1954
+x| Chaim Pekeris, who was asked to start its department of mathematics, had worked where another computer was being planned, and he wanted a similar one. | w:WEIZAC | who worked at the IAS at the time von Neumann's IAS machine was being designed | w:WEIZAC | Pekeris wanted to have a similar computer available there | w:WEIZAC | asked Pekeris to establish the Department of Applied Mathematics at the Weizmann Institute
+x| He wanted it to work out the tides of the oceans, and to help all the scientists of the country. | w:WEIZAC | as means to solve Laplace's tidal equations for the Earth's oceans, and also for the benefit of the entire scientific community of Israel
+x| It found a place in the South Atlantic where the tide does not change. | w:WEIZAC | there was an amphidromic point in the South Atlantic at which the tide does not change
 d| google-weizac | Construction of the WEIZAC (“Weizmann Automatic Calculator”) got underway in late 1953 | google-weizac | The WEIZAC performed its first calculation in October 1955
 d| w:Weizmann Institute of Science | is a postgraduate university and research institute in Rehovot, Israel
 t| made
@@ -71,8 +88,13 @@ s| Albert Einstein sat on the committee and doubted that the country would find 
 s| Soon the scientists were queuing for it. | google-weizac | was soon much in demand by Israeli scientists
 <| machines-shared-plan | Its engineer came from Princeton with the drawings of the machine there. | google-weizac | Estrin arrived in Israel armed with design drawings based on the computer at the Institute of Advanced Study in Princeton
 
-@machines-horse-owner | The horse owner's computer | 1956 | 1954 to 1956 | Sydney, Australia | comp | A university in Sydney builds a very fast computer from American drawings, with money from a jeweler who loves horse races.
+@machines-horse-owner | SILLIAC, a university computer | 1956 | 1954 to 1956 | Sydney, Australia | comp | A university in Sydney builds a very fast computer from American drawings, with money from a jeweler who loves horse races.
+a| The horse owner's computer
 =| sydney-silliac | A horse-racing benefactor with an interest in science made one of Australia's first, and then most powerful, computers possible. | sydney-silliac | Illinois University was happy to share their ILLIAC blueprints
+x| The SILLIAC was an early computer of the University of Sydney, so big that it needed three rooms. | w:SILLIAC | an early computer built by the University of Sydney, Australia | sydney-silliac | took up most of a room in the Physics Building, plus a room for a power plant, plus a room for cooling
+x| The physicists there needed it as a tool, because their research asked for a great deal of calculating. | w:SILLIAC | the school needed an electronic computer as a tool for theoretical physics | sydney-silliac | his research ambitions for the place would need serious computing power
+x| At that time there were only about a dozen computers in the whole world. | sydney-silliac | At that time, there were just a dozen computers in existence worldwide
+x| It saved the researchers many thousands of hours of dull work with numbers. | sydney-silliac | saved University researchers many thousands of hours of laborious calculation
 d| sydney-silliac | The first scientific calculation using SILLIAC was carried out by PhD student Bob May in June 1956 | w:SILLIAC | In July 1954, Standard Telephones and Cables was contracted
 t| made
 s| One calculation that they wanted would have taken people with desk calculators 2,000 years of work. | sydney-silliac | just one of the necessary calculations would take people using desk calculators 2000 man years
@@ -80,8 +102,12 @@ s| Later it worked out the pay for the post office. | sydney-silliac | SILLIAC r
 ?| People like to say that it was paid for by a win in the Melbourne Cup. The horse did win, but two years before the gift. | sydney-silliac | No Melbourne Cup win, no SILLIAC. | sydney-silliac | But this was two years before he contributed to SILLIAC.
 <| machines-shared-plan | It is a copy of the machine in Illinois, which was itself a copy of the one in Princeton. | chm-time | the basic design of the IAS machine was copied in at least 17 places | sydney-silliac | the Sydney version of ILLIAC, or SILLIAC
 
-@machines-tifrac | India builds its own computer | 1960 | 1954 to 1960 | Bombay, India | comp | Six physicists who have never used a computer build the first one designed in India.
+@machines-tifrac | TIFRAC, an Indian computer | 1960 | 1954 to 1960 | Bombay, India | comp | Six physicists who have never used a computer build the first one designed in India.
+a| India builds its own computer
 =| tifr-tifrac | the first digital electronic computer to be designed and built in India | tifr-tifrac | But none of them had experience using or operating computers - let alone building one!
+x| TIFRAC was the first electronic computer designed and built in India, a steel rack 18 feet long, full of vacuum tubes. | tifr-tifrac | was the first digital electronic computer to be designed and built in India | w:TIFRAC | which had vacuum tubes was housed in a massive steel rack measuring 18 feet
+x| It was made for the long calculations of scientists, at a research institute in Bombay, now Mumbai. | dh-tifrac | a first-generation main-frame computer developed for scientific computations | dh-tifrac | at the Tata Institute of Fundamental Research (TIFR), Mumbai
+x| The founder of the institute held that research should also give people confidence to design and make new machines. | tifr-tifrac | led him to found the Tata Institute of Fundamental Research | tifr-tifrac | to build confidence in the design, fabrication and use of new equipment and technology
 d| tifr-tifrac | The machine was formally commissioned in February 1960 | dh-tifrac | at the Tata Institute of Fundamental Research (TIFR), Mumbai
 t| made
 s| They made a small one first, to learn. | dh-tifrac | we first developed a workable pilot model which became ready in September, 1956
@@ -91,8 +117,12 @@ s| After that it worked in two shifts each day. | tifr-tifrac | it was operated 
 <| core-memory | Its memory was made of tiny magnetic rings. | dh-tifrac | a ferrite core memory of just 1024 words
 <| amplifier-valve | They wired tens of thousands of parts together, vacuum tubes among them. | dh-tifrac | several tens of thousands of individual components - resistors, capacitors, wires and vacuum tubes
 
-@machines-sugar-trains | Cuba's computer for sugar trains | 1970 | June 1969 to April 1970 | Havana, Cuba | comp | A small group builds a computer in ten months, and it goes to work guiding the trains of a sugar mill.
+@machines-sugar-trains | CID-201, a Cuban computer | 1970 | June 1969 to April 1970 | Havana, Cuba | comp | A small group builds a computer in ten months, and it goes to work guiding the trains of a sugar mill.
+a| Cuba's computer for sugar trains
 =| ecured-cid | La primera CID-201 fue instalada en el Central Camilo Cienfuegos para controlar el tráfico ferroviario durante la zafra azucarera.
+x| The CID-201 was the first digital computer made in Cuba, built by a team at the University of Havana. | ecured-cid | fue la primera computadora digital creada en Cuba | ecured-cid | surge en la Universidad de La Habana un colectivo
+x| The leaders of the country had set the team a goal: to design and build a Cuban computer. | ecured-cid | con el objetivo, trazado por la dirección cubana, de diseñar y construir una computadora digital cubana
+x| The first one went to a sugar mill, where it controlled the trains during the harvest. | ecured-cid | fue instalada en el Central Camilo Cienfuegos para controlar el tráfico ferroviario durante la zafra azucarera
 d| ecured-cid | En junio de 1969, surge en la Universidad de La Habana un colectivo | ecured-cid | el 18 de abril de 1970 quedó lista la primera computadora cubana
 t| made
 s| It was the first digital computer made in Cuba. | ecured-cid | CID-201 fue la primera computadora digital creada en Cuba
@@ -120,8 +150,13 @@ s| He went to live in a village and kept pigs, and told the reporters that he pr
 <| core-memory | Its memory was made of magnetic rings. | w:K-202 | 16-bit words of core memory
 ?| Why it ended is still argued. Some blame a rival firm that the state backed. Others say that the machine was never ready for a factory, and that its maker was hard to work with. | w:Jacek Karpiński | The reasons of this outcome remain unclear and are still a matter of historical debate. | w:K-202 | friction resulting from competition with Elwro, a government-backed competitor | chip-k202 | K-202 było wciąż niedopracowanym prototypem | chip-k202 | był bardzo trudny charakter samego Karpińskiego
 
-@machines-phone-key-computer | Computer with telephone keys | 1985 | 1982 to 1985 | Piešťany, Slovakia | comp | An engineer makes a small computer from parts that were meant for the bin, and schools want it.
+@machines-phone-key-computer | PMD 85, a school computer | 1985 | 1982 to 1985 | Piešťany, Slovakia | comp | An engineer makes a small computer from parts that were meant for the bin, and schools want it.
+a| Computer with telephone keys
 =| touchit-pmd | počítač bol v tej dobe vyrobený z odpadových súčiastok (klávesnicu napr. tvorili tlačidlá z telefónu) | w:PMD 85 | They were deployed en masse in schools throughout Slovakia
+x| The PMD 85 was a small personal computer made in Czechoslovakia from 1985 on. | w:PMD 85 | is an 8-bit personal computer produced since 1985 by the companies Tesla Piešťany and Tesla Bratislava in the former Czechoslovakia
+x| The country did not have enough foreign money to buy computers from the West, so it built its own. | w:PMD 85 | The production was local, due to a lack of foreign currency for purchasing systems from the West
+x| Great numbers of them went to schools all over Slovakia. | w:PMD 85 | They were deployed en masse in schools throughout Slovakia
+x| Parts were hard to get, and at first the keys were buttons from telephones. | touchit-pmd | Nedostatok súčiastok bol jedným z hlavných problémov | touchit-pmd | klávesnicu napr. tvorili tlačidlá z telefónu
 d| touchit-pmd | Predtým, ako Kišš v roku 1982 navrhol počítač PMD 85 | w:PMD 85 | an 8-bit personal computer produced since 1985 by the companies Tesla Piešťany and Tesla Bratislava
 d| touchit-pmd | V roku 85 sa takisto začal vo veľkom vyrábať.
 t| made
@@ -130,8 +165,12 @@ s| As a reward he asked for a passport, not for money, and he got one that was g
 s| Every director wanted one on his desk, whether he had a use for it or not. | touchit-pmd | každý správny riaditeľ musel mať jeden kus u seba v kancelárii
 <| processor | It works with a copy of an American computer chip. | w:PMD 85 | clone of Intel 8080
 
-@machines-magazine-computer | Soviet computer from a magazine | 1983 | 1978 to 1983 | Moscow | comp | A radio magazine prints the plans of a computer, so that readers can build it at home.
+@machines-magazine-computer | Micro-80, a Soviet kit computer | 1983 | 1978 to 1983 | Moscow | comp | A radio magazine prints the plans of a computer, so that readers can build it at home.
+a| Soviet computer from a magazine
 =| w:Micro-80 | Schematics and information were published in the local DIY electronic magazine Radio in 1983. | cch-rk86 | The Radio-86RK was the second DIY computer featured in Radio magazine
+x| The Micro-80 was the first home computer in the Soviet Union that people could build by themselves. | w:Micro-80 | was the first do-it-yourself home computer in the Soviet Union
+x| It was no ready product: the drawings stood in Radio, a magazine for people who build electronic things. | w:Micro-80 | Schematics and information were published in the local DIY electronic magazine Radio in 1983
+x| It was so complicated that readers asked for a simpler one, but it made hobby builders curious, and other home-built computers followed. | w:Micro-80 | It was complex | w:Micro-80 | with requests to simplify the design of the Micro-80 | w:Micro-80 | set a precedent in getting the attention of hobbyists for DIY computers, and later other DIY computers were published
 d| w:Micro-80 | The creation of the Micro-80 prototype began in 1978, when a package from the Kiev NPO Kristall arrived | w:Micro-80 | electronic magazine Radio in 1983
 t| made
 s| It began with a parcel of chips that came to the institute by mistake. | w:Micro-80 | arrived at the Moscow Institute of Electronic Machine Building (MIEM) by mistake
@@ -141,8 +180,12 @@ s| One of those chips was hard to find outside the big cities, and so many reade
 <| processor | It was built round a Soviet copy of an American computer chip. | w:Micro-80 | a clone of the Intel 8080
 <| tv | The picture went to the television at home. | w:Micro-80 | Popov developed a text video adapter that works on a conventional household TV
 
-@machines-pravetz | Computer from the leader's home town | 1982 | 1979 to 1982 | Bulgaria | comp | Bulgaria copies an American home computer and builds it for a large part of the Eastern countries.
+@machines-pravetz | Pravetz, a Bulgarian personal computer | 1982 | 1979 to 1982 | Bulgaria | comp | Bulgaria copies an American home computer and builds it for a large part of the Eastern countries.
+a| Computer from the leader's home town
 =| seas-pravetz | IMCO 1, a computer modeled after Apple II | seas-pravetz | Bulgaria was producing some 40% of the computers used in the Socialist bloc countries
+x| The Pravetz computers were the first personal computers made in Bulgaria, and schools used many of them. | w:Pravetz (computer) | Pravets were the first personal computers made in Bulgaria | w:Pravetz (computer) | They were widely used in scientific organizations and schools until the 1990s
+x| Before that, a computer there was as big as a room. | w:Pravetz (computer) | Before that, various types of large computer systems were used, the size of rooms
+x| American computers could hardly be bought in the East, so the engineers studied how the Apple II worked and built one like it. | seas-pravetz | mostly due to reversed engineering, given that such American goods were beyond unattainable on the mass market behind the Iron Curtain | seas-pravetz | a computer modeled after Apple II
 d| seas-pravetz | In 1982, IMCO 2 was officially introduced | seas-pravetz | In 1979, Maragonzov and his colleagues introduced IMCO 1
 t| made
 s| It was named after the home town of the country's leader. | seas-pravetz | Named Pravetz, after the hometown of communist leader Todor Zhivkov
@@ -165,16 +208,24 @@ s| The first one is gone, and the one you can see in Munich was built again in t
 <| relay | It is made of 2,300 relays, which are telephone switches that click. | chm-time | uses 2,300 relays, performs floating point binary arithmetic
 <| binary | It works with yes and no only, on the number system of 0 and 1. | dpma-zuse | freely programmable computer based on the binary number system and binary circuit technology
 
-@machines-rented | The rented computer | 1950 | 1949 to 1955 | Zurich, Switzerland | comp | A university has no computer, so it rents one from an engineer in Germany.
+@machines-rented | Zuse Z4, a relay computer | 1950 | 1949 to 1955 | Zurich, Switzerland | comp | A university has no computer, so it rents one from an engineer in Germany.
+a| The rented computer
 =| swiss-ermeth | The Z4 was used here on a rental basis from 1950 until 1954.
+x| The Zuse Z4 was an early computer that worked with relays, which are switches moved by electricity. | w:Z4 (computer) | Electromagnetic relay of the Z4 | w:Z4 (computer) | a combination of mechanical memory and electromechanical logic | w:Relay | A relay is an electrically operated switch
+x| In the war years the Swiss still did their sums with punched cards, a calculating drum or simply by hand. | swiss-ermeth | During the Second World War, Switzerland was still performing analogue calculations with a punched card computer, a calculating drum or quite simply manually
+x| Whoever wanted a computer had to build it, so the university in Zurich rented this one while it worked on its own. | swiss-ermeth | Anyone who wanted a computer in the 1950s had to develop one | swiss-ermeth | The Z4 was used here on a rental basis from 1950 until 1954 | swiss-ermeth | built the ETH’s electronic calculating machine called the ERMETH – the first computer built in Switzerland
 d| w:Z4 (computer) | It was delivered to ETH Zurich in 1950. | swiss-ermeth | brought to the ETH
 t| made
 s| It worked out how a great dam in the Alps should be built. | swiss-ermeth | Structural design calculations for the construction of the Grande Dixence dam in Valais were also made on the Z4.
 s| Its maker joked that the rattling machine at least gave Zurich an interesting nightlife. | w:Z4 (computer) | At least Zürich has an interesting nightlife with the rattling of the Z4
 <| machines-living-room | It was built on much the same plan as the computer from the living room, by the same engineer. | w:Z4 (computer) | The Z4 was very similar to the Z3 in its design
 
-@machines-long-shaft | The calculator with one long shaft | 1944 | 1937 to 1944 | Endicott, New York, and Harvard University | comp | A student has very hard sums for his studies, and seven years later a machine with a shaft fifty feet long does them by itself.
+@machines-long-shaft | Harvard Mark I, an electromechanical computer | 1944 | 1937 to 1944 | Endicott, New York, and Harvard University | comp | A student has very hard sums for his studies, and seven years later a machine with a shaft fifty feet long does them by itself.
+a| The calculator with one long shaft
 =| harvard-mark | Mark I was designed in 1937 by Harvard graduate student Howard H. Aiken to solve advanced mathematical physics problems encountered in his research. | chm-time | the Harvard Mark 1 is a room-sized, relay-based calculator
+x| The Harvard Mark I was a calculating machine as big as a room, made of electric switches and turning shafts. | chm-time | the Harvard Mark 1 is a room-sized, relay-based calculator | w:Harvard Mark I | was built from switches, relays, rotating shafts, and clutches
+x| Long sums had until then needed large teams of people. | harvard-mark | solving mathematical problems that until then required large teams of human
+x| It read its orders from holes in a paper tape and went through them one by one; one multiplication took six seconds. | w:Harvard Mark I | read its instructions from a 24-channel punched paper tape | w:Harvard Mark I | A multiplication took 6 seconds
 d| w:Harvard Mark I | August 7, 1944 | harvard-mark | IBM engineers in Endicott, NY developed the machine’s working systems
 t| made
 s| One long shaft turned all its parts in step, like the shaft in an old mill. | chm-time | fifty-foot long camshaft
@@ -184,8 +235,12 @@ s| Until then, a computer was a person. | harvard-mark | Until 1945, “computer
 <| tabulator | IBM built it with its own parts, of the kind it made for calculating and punched card machines. | harvard-mark | Using company components, IBM engineers in Endicott, NY developed the machine’s working systems | harvard-mark | a company that specialized in calculating machines and punch card systems
 <| relay | Switches moved by magnets steer it. | w:Harvard Mark I | The ASCC was built from switches, relays, rotating shafts, and clutches.
 
-@machines-far-away | Sums over the telephone line | 1940 | 1936 to 1940 | New York and Hanover, New Hampshire | comp | Visitors at a meeting call out a sum, a typist types it, and a machine in New York, far away, sends back the answer.
+@machines-far-away | Complex Number Calculator, a relay computer | 1940 | 1936 to 1940 | New York and Hanover, New Hampshire | comp | Visitors at a meeting call out a sum, a typist types it, and a machine in New York, far away, sends back the answer.
+a| Sums over the telephone line
 =| chm-stibitz | A typist entered problems suggested by attendees | chm-stibitz | was demonstrated remotely at a conference using a Teletype – the first computer accessed over a phone line
+x| The Complex Number Calculator was an early computer built of relays, which are switches worked by electricity. | chm-stibitz | led to a relay-based computer | w:Relay | A relay is an electrically operated switch
+x| It did sums with complex numbers, a kind of number made of two parts. | w:George Stibitz | the machine executed calculations on complex numbers | w:Complex number | is called the real part of | w:Complex number | is called the imaginary part
+x| It was the first computer that somebody used from far away: a typewriter in New Hampshire sent it sums over a telephone line. | chm-stibitz | the first computer accessed over a phone line | chm-stibitz | at Dartmouth, New Hampshire in September 1940, and remotely operated the Complex Number Calculator in New York
 d| chm-time | In 1940, Stibitz demonstrated the CNC at an American Mathematical Society conference held at Dartmouth College. | chm-stibitz | This Complex Number Calculator, operational in 1940
 t| made
 s| It began at home, when George Stibitz made a tiny adding machine on his kitchen table. | chm-stibitz | George Stibitz made the original version of this in 1936 on his kitchen table
@@ -194,8 +249,13 @@ s| He used old telephone switches and strips cut from a tin can. | chm-stibitz |
 <| word-signal-teleprinter | The question and the answer went by typewriters on a wire. | chm-time | using a Teletype terminal connected to New York over special telephone lines
 <| binary | It adds with two signs only, which is the way of 0 and 1. | chm-stibitz | He developed a circuit to add binary numbers
 
-@machines-tiny-brain | Simon, who can count to three | 1950 | 1949 to 1951 | New York | comp | A magazine shows its readers how to build a real computer at home, but it knows only the numbers 0, 1, 2 and 3.
+@machines-tiny-brain | Simon, a small relay computer | 1950 | 1949 to 1951 | New York | comp | A magazine shows its readers how to build a real computer at home, but it knows only the numbers 0, 1, 2 and 3.
+a| Simon, who can count to three
 =| chm-time | The hobbyist magazine Radio Electronics publishes Edmund Berkeley's design for the Simon 1 relay computer from 1950 to 1951. | w:Simon (computer) | it could only represent the numbers 0, 1, 2 and 3
+x| Simon was a very small computer that was made to show people how a computer works. | w:Simon (computer) | Intended for the educational purpose of demonstrating the concept of a digital computer
+x| It was no use for real sums, because it had almost no memory and knew only four numbers. | w:Simon (computer) | it could not be used for any significant practical computation since it handled only two-bit numbers (values 0 through 3) and had only 32 bits
+x| Its inventor compared it to a set of simple chemistry experiments, which make a person think and understand. | w:Simon (computer) | Simon has the same use in instruction as a set of simple chemical experiments has: to stimulate thinking and understanding
+x| The numbers went in on punched paper or with five keys. | w:Simon (computer) | The user entered data via punched paper, or by five keys on the front panel
 d| w:Simon (computer) | in a series of thirteen construction articles in Radio-Electronics magazine, from October 1950 | w:Simon (computer) | published in November 1949
 t| made
 s| It was as small as a box from the grocer. | chm-time | it could be built to fill up less space than a grocery-store box
@@ -234,8 +294,12 @@ s| When its makers gave up computers, it moved to Melbourne and worked there for
 <| mercury-memory | It keeps its numbers as sound in mercury. | w:CSIRAC | It used mercury acoustic delay lines as its primary data storage
 <| amplifier-valve | About 2,000 vacuum tubes do the work. | w:CSIRAC | Most of CSIRAC's approximately 2000 valves were type 6SN7 triodes
 
-@machines-first-sold | The first computer you could buy | 1951 | 1948 to 1951 | Manchester, England | comp | A firm takes the university's own test machine, builds it properly, and sells it.
+@machines-first-sold | Ferranti Mark 1, a commercial computer | 1951 | 1948 to 1951 | Manchester, England | comp | A firm takes the university's own test machine, builds it properly, and sells it.
+a| The first computer you could buy
 =| chm-time | The title of “first commercially available general-purpose computer” probably goes to Britain’s Ferranti Mark I
+x| The Ferranti Mark 1 was an early British computer, and it is probably the first computer for all kinds of work that was offered for sale. | chm-time | The title of "first commercially available general-purpose computer" probably goes to Britain's Ferranti Mark I | w:Ferranti Mark 1 | produced by British electrical engineering firm Ferranti Ltd
+x| Before it, the university in Manchester had built its own machines as experiments, and this was a better version of them. | chm-time | The Mark 1 was a refinement of the experimental Manchester "Baby" and Manchester Mark 1 computers
+x| The work began because the British government ordered it. | chm-time | A British government contract spurred its initial development
 d| w:Ferranti Mark 1 | The first machine was delivered to the Victoria University of Manchester in February 1951 | chm-time | for its sale of its first Mark I computer to Manchester University
 t| made
 s| It was delivered a few weeks before the first big American office computer, the UNIVAC, was sold. | w:Ferranti Mark 1 | ahead of the UNIVAC I which was delivered to the United States Census Bureau on 14 June 1951, having been sold on 31 March 1951
@@ -244,8 +308,13 @@ s| The first model of it was the one that the university had made for itself. | 
 <| stored-program | Its program sits in the memory with the numbers. | w:Ferranti Mark 1 | It was the world's first commercially available electronic general-purpose stored-program digital computer. | chm-time | a refinement of the experimental Manchester “Baby”
 <| tube-memory | Its memory is dots of charge on the face of picture tubes. | w:Ferranti Mark 1 | a single line of dots of electric charges settled on the surface of a Williams tube display
 
-@machines-election-night | The computer that guessed the election | 1951 | 1946 to 1952 | Philadelphia | comp | The first American computer for offices counts the people of the country, and then guesses the next president on television.
+@machines-election-night | UNIVAC I, a business computer | 1951 | 1946 to 1952 | Philadelphia | comp | The first American computer for offices counts the people of the country, and then guesses the next president on television.
+a| The computer that guessed the election
 =| w:UNIVAC I | the first general-purpose electronic digital computer for business applications produced in the United States | chm-time | The Univac 1 is the first commercial computer to attract widespread public attention.
+x| The UNIVAC I was the first American computer planned from the start for business and offices. | w:UNIVAC I | was the first American computer designed at the outset for business and administrative use
+x| Such work needs simple sums done very fast, and not the difficult calculations of science. | w:UNIVAC I | fast execution of relatively simple arithmetic and data transport operations, as opposed to the complex numerical calculations required of scientific computers
+x| The Census Bureau got one so that it could work through its data faster and with fewer mistakes. | w:UNIVAC I | delivered to the United States Census Bureau in March 1951 so data could be processed more quickly and accurately
+x| It had 5,200 vacuum tubes and weighed 29,000 pounds. | chm-time | the Univac 1 used 5,200 vacuum tubes and weighed 29,000 pounds
 d| w:UNIVAC I | The first UNIVAC was accepted by the United States Census Bureau on March 31, 1951 | w:UNIVAC I | conception of the UNIVAC I began in April 1946
 t| made
 s| On election night in 1952 a television station let it guess who would win. | w:UNIVAC I | was used by CBS to predict the result of the 1952 presidential election
@@ -262,8 +331,12 @@ s| Its name means small electronic calculating machine, but it filled the bigges
 <| amplifier-valve | It is made of about 6,000 vacuum tubes. | w:MESM | It had about 6,000 vacuum tubes and consumed 25 kW of power.
 <| binary | It counts with two signs only, 0 and 1, and that keeps its sums very simple. | w:MESM | binary fixed points
 
-@machines-tortoise | The tortoise computer | 1951 | 1949 to 1951 | Harwell, England | comp | A very slow computer that does not get tired, and can be left alone for days.
+@machines-tortoise | Harwell computer, a slow computer | 1951 | 1949 to 1951 | Harwell, England | comp | A very slow computer that does not get tired, and can be left alone for days.
+a| The tortoise computer
 =| tnmoc-witch | its speed of performance was that of a tortoise rather than a hare | w:Harwell computer | could be left unattended for long periods
+x| The Harwell computer is an early British computer that was built to be reliable, not fast. | w:Harwell computer | is an early British computer of the 1950s based on valves and relays | w:Harwell computer | It was the machine's untiring durability, rather than its speed, that was its main feature
+x| At a research center, people did long sums on hand calculators, and there was a great need for a machine to take over. | tnmoc-witch | there was a pressing need to automate the calculations then being performed on hand calculators by human | w:Harwell computer | Atomic Energy Research Establishment in Harwell
+x| A person could figure about as fast, but could not go on for so many hours. | w:Harwell computer | could make calculations at a similar speed, but not continuously for the same lengths of time
 d| w:Harwell computer | Construction started in 1949, and the machine became operational in April 1951. | tnmoc-witch | first ran in 1951
 t| made
 s| One Christmas it was left alone for ten days, and it was still ticking when people came back. | w:Harwell computer | for at least ten days and was still ticking away when we came back
@@ -272,8 +345,12 @@ s| It still runs in a museum, where you can see its numbers as small lights that
 <| relay | Relays decide what comes next. | w:Harwell computer | A total of 480 relays were used for sequence control
 <| amplifier-valve | The vacuum tubes in it do all the sums of the machine. | w:Harwell computer | 199 valves (electronic vacuum tube) for calculations
 
-@machines-no-valves | Computer without vacuum tubes | 1953 | 1953 to 1956 | Manchester, England | comp | Two people at a university build a computer from the new transistors instead of vacuum tubes.
+@machines-no-valves | Manchester transistor computer | 1953 | 1953 to 1956 | Manchester, England | comp | Two people at a university build a computer from the new transistors instead of vacuum tubes.
+a| Computer without vacuum tubes
 =| chm-silicon-1953 | demonstrated a prototype transistorized computer on November 16, 1953 | w:Transistor computer | it is widely believed to be the first transistor computer to come into operation anywhere in the world
+x| The Manchester transistor computer was a computer built from transistors, and it is thought to be the first of its kind anywhere. | w:Transistor computer | is a computer which uses discrete transistors instead of vacuum tubes | w:Transistor computer | it is widely believed to be the first transistor computer to come into operation anywhere in the world
+x| The computers before it used vacuum tubes, which got very hot, took up much room and often failed. | w:Transistor computer | The first generation of electronic computers used vacuum tubes, which generated large amounts of heat, were bulky and unreliable
+x| Transistors are smaller and need less electric power. | chm-silicon-1953 | demonstrates the small size and low-power advantages of semiconductors compared to vacuum tubes
 d| chm-silicon-1953 | Richard Grimsdale and Douglas Webb, demonstrated a prototype transistorized computer on November 16, 1953. | chm-silicon-1953 | Working under Tom Kilburn at Manchester University
 t| made
 s| The new parts often failed, and the bigger model ran for about an hour and a half between mistakes. | w:Transistor computer | the average error-free run in 1955 was only 1.5 hours
@@ -281,8 +358,12 @@ s| A few vacuum tubes were left in its clock, so it was not quite free of them. 
 s| A firm then built six more, and used them itself. | chm-silicon-1953 | manufactured six units as the Metrovick 950, which they used commercially within the company from 1956
 <| transistor | It thinks with 92 transistors in place of vacuum tubes. | chm-silicon-1953 | The 48-bit machine used 92 point-contact transistors and 550 diodes
 
-@machines-knitters | The computer the knitters mended | 1953 | 1948 to 1956 | Stockholm | comp | For a few weeks it is the fastest computer in the world, but its memory is too small, so people who can knit thread a new one.
+@machines-knitters | BESK, a Swedish computer | 1953 | 1948 to 1956 | Stockholm | comp | For a few weeks it is the fastest computer in the world, but its memory is too small, so people who can knit thread a new one.
+a| The computer the knitters mended
 =| w:BESK | for a short time it was the fastest computer in the world | brennek-besk | The Swedish Wikipedia specifies “for a few weeks” | brennek-besk | was given just a few weeks to design and build a ferrite core memory replacement (installed 1956)
+x| BESK was the first electronic computer in Sweden, a big machine that worked with vacuum tubes. | w:BESK | was Sweden's first electronic computer, using vacuum tubes instead of relays
+x| Sweden had planned to buy computers from America, but the United States did not let them out, so the Swedes built their own. | brennek-besk | The original plan was to purchase American computers | brennek-besk | US export controls block purchase of American computers | brennek-besk | Built by Matematikmaskinnamnden (the Swedish Board for Computing Machinery
+x| Its memory soon proved too small, and there were only a few weeks to make a new one out of tiny magnetic rings on wires. | w:BESK | The memory was from the beginning found to be insufficient | w:BESK | was given just a few weeks to build and install a ferrite core memory | w:Magnetic-core memory | At least two wires pass through each core
 d| w:BESK | The computer was completed in 1953 and was in use until 1966. | w:BESK | BESK was inaugurated on 1 April 1954
 t| made
 s| To be ready in time, they hired housewives who could knit. | brennek-besk | they hired “housewives with knitting experience”
@@ -292,8 +373,13 @@ s| It worked out the weather, and the lines of new roads. | w:BESK | handled wea
 <| tube-memory | Its first memory was picture tubes that hold dots of charge. | w:BESK | Originally BESK had a British Williams tube 512 word x 40 bit memory based on 40 cathode tubes
 <| core-memory | The memory that the knitters threaded was made of tiny magnetic rings. | brennek-besk | to thread the tiny cores
 
-@machines-by-the-thousand | The first computer made in large numbers | 1954 | 1953 to 1954 | Endicott, New York | comp | A smaller computer is so useful to firms and universities that nearly 2,000 are built.
+@machines-by-the-thousand | IBM 650, a drum-memory computer | 1954 | 1953 to 1954 | Endicott, New York | comp | A smaller computer is so useful to firms and universities that nearly 2,000 are built.
+a| The first computer made in large numbers
 =| ibm-650 | the world’s first mass-produced computer | chm-time | IBM establishes the 650 as its first mass-produced computer
+x| The IBM 650 was a computer of the 1950s for firms and scientists, slower but cheaper than IBM's big ones. | w:IBM 650 | is an early digital computer produced by IBM in the mid-1950s | w:IBM 650 | offered to business, scientific and engineering users as a slower and less expensive alternative to the IBM 701 and IBM 702
+x| It was also meant for offices that did their sums on punched-card machines and were ready for something better. | w:IBM 650 | It was also marketed to users of punched card machines who were upgrading from calculating punches
+x| It brought computers to hundreds of firms, even smaller ones, because they could pay for it. | ibm-650 | credited with introducing computers to hundreds of corporations, including smaller and mid-size enterprises that could afford the new device
+x| They used it to work out pay, costs and sales. | ibm-650 | from payroll and cost control to research and sales analysis
 d| w:IBM 650 | The first one was installed in late 1954 | ibm-650 | Announced in 1953 | w:IBM 650 | IBM 650 Assembly at Endicott plant
 t| made
 s| Its makers had thought that they would sell only about 50. | ibm-650 | had expected sales of only 50 or so computers
@@ -301,8 +387,12 @@ s| The firm gave about 100 away to universities, if they promised to teach with 
 s| So a whole generation of students learned to program on it. | chm-time | where a generation of students first learned programming
 <| drum-memory | Its memory is a magnetic drum that turns very fast. | chm-time | Spinning at 12,500 rpm, the 650´s magnetic data-storage drum allowed much faster access to stored information
 
-@machines-small-firms | The computer for smaller firms | 1959 | 1959 | Endicott, New York | comp | A computer that a middle-sized firm can rent, so that machines and not clerks print the pay slips.
+@machines-small-firms | IBM 1401, a business computer | 1959 | 1959 | Endicott, New York | comp | A computer that a middle-sized firm can rent, so that machines and not clerks print the pay slips.
+a| The computer for smaller firms
 =| ibm-1401 | the IBM 1401 opened the information age to thousands of small and medium-size businesses | chm-time | By the mid-1960s, nearly half of all computers in the world were IBM 1401s. | ibm-1401 | With the 1401, payroll processing could be completely automated, down to the printing of checks | ibm-1401 | could be leased for as little as USD 2,500 per month
+x| The IBM 1401 was a computer for offices, and it did jobs such as working out wages and keeping track of goods. | w:IBM 1401 | the target market for the 1401 was the business community | ibm-1401 | payroll processing could be completely automated | ibm-1401 | Retailers used the 1401 for merchandise control
+x| Firms rented it for a quarter of the price of others like it, so thousands of smaller firms could now have a computer. | ibm-1401 | could be leased for as little as USD 2,500 per month | ibm-1401 | at a time when comparably equipped computers leased for USD 10,000 per month | ibm-1401 | opened the information age to thousands of small and medium-size businesses
+x| One part read cards with holes in them, one part did the sums, and a fast printer wrote 600 lines a minute. | ibm-1401 | could read up to 800 punched cards per minute | ibm-1401 | a central processing unit that controlled all computational functions | ibm-1401 | the high-speed 1403 printer that could print 600 lines of text per minute
 d| ibm-1401 | Introduced in 1959, the IBM 1401 quickly made inroads into the business community.
 t| made
 s| A magazine firm used it to move the cards of 40 million readers onto a few hundred tapes. | ibm-1401 | transferred 40 million punched card subscriber records to just several hundred magnetic tapes
@@ -343,8 +433,12 @@ s| It was called System/360 after the 360 degrees of a circle, because it was me
 <| transistor | Its circuits are built from many tiny transistors packed on cards, so the computers could be smaller and more powerful. | w:IBM System/360 | which packed more transistors onto a circuit card, allowing more powerful but smaller computers
 <| core-memory | It holds its programs in a memory of small magnetic rings threaded on wires. | w:IBM System/360 | as little as 4096 bytes of core memory
 
-@machines-ten-times-faster | Ten times faster than any other | 1964 | 1960 to 1964 | Chippewa Falls, Wisconsin | comp | Seymour Cray and a laboratory of 34 people build a computer that leaves the biggest computer firm behind.
+@machines-ten-times-faster | CDC 6600, a supercomputer | 1964 | 1960 to 1964 | Chippewa Falls, Wisconsin | comp | Seymour Cray and a laboratory of 34 people build a computer that leaves the biggest computer firm behind.
+a| Ten times faster than any other
 =| chm-6600 | Almost 10 times faster than any computer ever devised, it stunned the computing community.
+x| The CDC 6600 is often called the first successful supercomputer: it was three times as fast as the best computer before it. | w:CDC 6600 | Generally considered to be the first successful supercomputer, it outperformed the industry's prior recordholder, the IBM 7030 Stretch, by a factor of three
+x| Buyers used it for jobs with very many sums, such as forecasting the weather. | chm-6600 | Customers wrote their own applications | chm-6600 | weather forecasting, and much more
+x| Its main part was kept as small as possible, because a signal needs time to run through a long wire. | w:CDC 6600 | which demanded it be built as small as possible to reduce the length of wiring and the associated signalling delays
 d| chm-6600 | The CDC 6600 toppled speed records in 1964. | chm-6600 | wasn’t surpassed until the CDC 7600 in 1969
 t| made
 s| The head of the big firm asked angrily how he could lose to so few people, "including the janitor". | chm-6600 | a company with "34 people, including the janitor."
@@ -366,9 +460,13 @@ s| It began when a laboratory in Canada wanted a box to watch one machine, and t
 <| transistor | Transistors had become cheap, and so a small, fast computer could be sold at a price that a laboratory could pay. | chm-linc | As the cost of transistors and memory dropped, however, fast, small computers became affordable
 <| core-memory | Its memory is magnetic rings on wires. | w:PDP-8 | The memory is magnetic-core memory
 
-@machines-desk-top | A computer on the desk | 1965 | 1962 to 1965 | Milan, Italy | comp | A machine as big as a typewriter follows a program, so an office clerk can use it without an expert.
+@machines-desk-top | Programma 101, a desktop computer | 1965 | 1962 to 1965 | Milan, Italy | comp | A machine as big as a typewriter follows a program, so an office clerk can use it without an expert.
+a| A computer on the desk
 =| spectrum-olivetti | A good secretary can learn to operate it in a matter of days!
 =| spectrum-olivetti | Roughly the size of an electric typewriter, it could be used in program mode like a computer, with stored instructions
+x| The Programma 101 was an Italian calculator for the desk that could be programmed: it stored the steps of a sum and then did them by itself. | spectrum-olivetti | this programmable desktop calculator | spectrum-olivetti | it could be used in program mode like a computer, with stored instructions
+x| In those days a computer needed a large cooled room and experts who were there day and night. | worldcrunch-olivetti | In those days, installing an electronic calculator required a large air-conditioned room to dissipate the heat, and a round-the-clock presence of technical experts
+x| Its chief engineer dreamed of a machine for everyone, not only for a few specialists. | worldcrunch-olivetti | a machine that could be used by everyone, not just a handful of specialists
 d| spectrum-olivetti | Introduced at a Business Equipment Manufacturers Association show in New York in October 1965 | worldcrunch-olivetti | quietly continued their work in the Milan lab
 t| made
 s| At the first show people looked for the big computer that must be behind the wall. | worldcrunch-olivetti | some even asking if there wasn’t a large calculator hidden in the wall behind
@@ -383,8 +481,8 @@ a| The computer that flew to the Moon
 =| chm-time | from the size of seven refrigerators side-by-side to a compact unit weighing only 70 lbs
 x| The Apollo Guidance Computer was a computer inside the spaceships that took people to the Moon. | w:Apollo Guidance Computer | installed on board each Apollo command module (CM) and Apollo Lunar Module (LM) | chm-time | it steered Apollo 11 to the lunar surface
 x| It worked out the way and helped to steer the ship. | w:Apollo Guidance Computer | for guidance, navigation, and control of the spacecraft
-x| The astronauts used it through a keyboard and a display that showed numbers. | w:Apollo Guidance Computer | Astronauts communicated with the AGC using a numeric display and keyboard
-x| It weighed 70 pounds and took up less room than a box one foot long, one foot wide and one foot high. | chm-time | a compact unit weighing only 70 lbs. and taking up a volume of less than 1 cubic foot
+x| On the way down to the Moon, the astronauts depended on it to slow the ship until it almost stood still. | w:Apollo Lunar Module | depending on the computer to slow the craft's forward and vertical velocity to near zero
+x| An early plan was as big as seven refrigerators, and years of work made it small and light enough to fly in space. | chm-time | years of work to reduce the size of the Apollo spacecraft computer from the size of seven refrigerators side-by-side | righto-rope | was lightweight enough and small enough (70 pounds and under a cubic foot) to fly in space
 d| w:Apollo Guidance Computer | developed in the early 1960s for the Apollo program by the MIT Instrumentation Laboratory and first flew in 1966
 t| made
 s| Women with needles wove the program out of wire. | righto-rope | a technique of physically weaving software into high-density storage | righto-rope | A woman manually threaded the sense line through an aperture into the indicated core | righto-rope | passing needle-like, hollow rod containing a length of fine wire through cores
@@ -398,7 +496,8 @@ a| The desk machine drawn on a tablecloth
 =| netw-datapoint | CTC’s TTL-based desktop personal computer, called the Datapoint 2200, was unveiled in 1970 | spectrum-datapoint | the company later built the first personal desktop computer, the Datapoint 2200
 x| The Datapoint 2200 was a computer for the top of a desk, about as big as a typewriter. | netw-datapoint | desktop personal computer, called the Datapoint 2200 | w:Datapoint 2200 | a box with protruding keyboard—approximated that of an IBM Selectric typewriter
 x| It had a keyboard, a green screen with room for 12 lines of text, and two drives for tape cassettes. | w:Datapoint 2200 | had a built-in full-travel keyboard, a built-in 12-line, 80-column green screen monitor, and two 47 character-per-inch cassette tape drives
-x| At first it was sold as a screen and keys for working with a big computer, and later as a computer that works alone. | w:Datapoint 2200 | initially presented by CTC as a versatile and cost-efficient terminal for connecting to a wide variety of mainframes | w:Datapoint 2200 | after which the 2200 was marketed as a stand-alone computer
+x| Most desk screens for big computers had their way of working wired in, but this one loaded it from tape, so it could work with many kinds. | w:Datapoint 2200 | for connecting to a wide variety of mainframes by loading various terminal emulations from tape rather than being hardwired as most contemporary terminals
+x| Then a food firm needed a small computer away from its main office, and the machine was sold as a computer that works alone. | w:Datapoint 2200 | the 2200 could meet Pillsbury Foods's need for a small computer in the field, after which the 2200 was marketed as a stand-alone computer
 d| netw-datapoint | in a private club in San Antonio in 1968 | netw-datapoint | The first end-user sale (for 40 units) was to General Mills on May 25, 1970.
 t| made
 s| Gus Roche drew it on the good tablecloths of a club. | netw-datapoint | drawn by Roche on perfectly good tablecloths
@@ -408,8 +507,12 @@ s| He asked a chip firm to put the thinking part on one chip, and its head said 
 <| word-signal-cassette | Programs and letters are kept on tape cassettes. | w:Datapoint 2200 | two 47 character-per-inch cassette tape drives
 <| picture-tube | You read the text on a small green picture tube. | w:Datapoint 2200 | a built-in 12-line, 80-column green screen monitor
 
-@machines-eight-lamps | A home computer with eight lamps | 1971 | 1970 to 1971 | California | comp | One man builds a small computer in his garage and sells it to schools and to people at home.
+@machines-eight-lamps | Kenbak-1, an early personal computer | 1971 | 1970 to 1971 | California | comp | One man builds a small computer in his garage and sells it to schools and to people at home.
+a| A home computer with eight lamps
 =| chm-time | One of the earliest personal computers, the Kenbak-1 is advertised for $750 in Scientific American magazine.
+x| The Kenbak-1 was a small computer for one person, and several museums call it the first personal computer ever sold. | w:Kenbak-1 | is considered by several institutions, including the Computer History Museum | w:Kenbak-1 | to be the world's first commercially released personal computer | w:Kenbak-1 | the Mimms Museum of Technology and Art and the American Computer Museum
+x| It was made for teaching: with it a person could learn how to write a computer program. | whyy-kenbak | a teaching machine through which you could learn basic computer programming
+x| The program went in with buttons and switches, and the answer came out as lights. | w:Kenbak-1 | was programmed in pure machine code using an array of buttons and switches | w:Kenbak-1 | input and output restricted to lights and switches
 d| w:Kenbak-1 | released in early 1971 | whyy-kenbak | by September of 1971, one year after the start, I had sold two computers | whyy-kenbak | Living in California at the time ... launched the Kenbak Corporation in his garage
 t| made
 s| You typed in a date, and a lamp told you which day of the week it was. | whyy-kenbak | Light One for Monday, through [Light] 7 for Sunday
@@ -417,8 +520,12 @@ s| The first two went to a girls' school in Hawaii. | kenbak-site | The first tw
 s| Only about 40 were sold, and the firm closed. | chm-time | In 1973, after selling only 40 machines, Kenbak Corporation closed its doors.
 <| chips-logic-bricks | It is built from small, simple chips, because the computer on one chip did not exist yet. | w:Kenbak-1 | based purely on 7400-series TTL chips | kenbak-site | it was designed with small scale integration (SSI) logic chips
 
-@machines-shirt-pocket | The calculator for a shirt pocket | 1972 | 1971 to 1972 | California | comp | A small box works out sines and roots, and soon engineers put away the sliding ruler they had used for sums.
+@machines-shirt-pocket | HP-35, a pocket calculator | 1972 | 1971 to 1972 | California | comp | A small box works out sines and roots, and soon engineers put away the sliding ruler they had used for sums.
+a| The calculator for a shirt pocket
 =| hp-35 | the first scientific  handheld calculator | chm-hp-day | the first scientific handheld calculator and the final step in ending reliance on slide rules
+x| The HP-35 was the first pocket calculator for science: it could work out sines, logarithms and powers. | w:HP-35 | the world's first scientific pocket calculator: a calculator with trigonometric and exponential functions | hp-35 | a pocket-size calculator capable of performing trigonometric, logarithmic and exponential functions
+x| Other pocket calculators could only add, subtract, multiply and divide. | w:HP-35 | as existing pocket calculators could only perform addition, subtraction, multiplication, and division
+x| For harder sums away from the desk, engineers had only the slide rule, a ruler with a sliding part, and the new calculator was faster and more exact. | w:HP-35 | slide rules were the only practical portable devices for performing trigonometric and exponential functions | hp-35 | with the speed and accuracy that surpassed that of a slide rule
 d| chm-time | co-founder Bill Hewlett issues a challenge to his engineers in 1971 | hp-35 | after its introduction in   1972
 t| made
 s| The head of the firm wanted it to fit his shirt pocket. | chm-time | into a package small enough for his shirt pocket
@@ -427,8 +534,12 @@ s| The other head threw it across his office to test it, and it still worked. | 
 <| chip | Chips do all the sums. | hp-35 | MOS (metal-oxide-semiconductor)  ICs (integrated circuits)
 <| red-led | The numbers glow in small red lights made of crystal. | hp-35 | which were new and high risk at the time, included LEDs
 
-@machines-cellar | The small computer from a cellar | 1973 | 1972 to 1973 | Châtenay-Malabry, France | comp | A farm institute needs a cheap computer for its fields, and gets one of the first with a computer chip inside.
+@machines-cellar | Micral N, an early microcomputer | 1973 | 1972 to 1973 | Châtenay-Malabry, France | comp | A farm institute needs a cheap computer for its fields, and gets one of the first with a computer chip inside.
+a| The small computer from a cellar
 =| hoi-micral | the earliest commercial, non-kit personal computer or microcomputer based on a microprocessor | chm-time | the Micral is one of the earliest commercial, non-kit personal computers
+x| The Micral N was a small French computer, one of the first that a buyer got ready-made with a microprocessor, a computer's brain on one chip. | w:Micral | The Micral N was one of the first commercially available microprocessor- | hoi-micral | the earliest commercial, non-kit personal computer or microcomputer based on a microprocessor
+x| The small computers of the time, called minicomputers, were much bigger, and this one could do their work for less money. | w:Micral | which was much smaller than existing minicomputers | w:Micral | making it a cost-effective replacement for minicomputers
+x| The first buyer wanted it to steer measurements of water in farm fields. | w:Micral | Alain Perrier of INRA was looking for a computer for process control in his crop evapotranspiration measurements
 d| hoi-micral | In February 1973 the French company Réalisation d'Études Électroniques (R2E) | w:Micral | starting in June 1972
 t| made
 s| Four people built it in a cellar and worked 18 hours a day. | hoi-micral | had to work in a cellar in Châtenay-Malabry for 18 hours a day
@@ -451,8 +562,13 @@ s| One man there, Alan Kay, dreamed of a computer that you could hold in your ha
 <| chip | It is made of many small chips. | w:Xerox Alto | custom central processing unit (CPU) built from multiple SSI and MSI integrated circuits
 <| picture-tube | The page is drawn on a picture tube. | w:Xerox Alto | (black and white) cathode-ray tube (CRT) display
 
-@machines-never-stops | The computer that never stops | 1976 | 1974 to 1976 | California | comp | Two or more computers do the work together, and when one breaks, another goes on from the same place.
+@machines-never-stops | Tandem NonStop, a fault-tolerant computer | 1976 | 1974 to 1976 | California | comp | Two or more computers do the work together, and when one breaks, another goes on from the same place.
+a| The computer that never stops
 =| chm-time | Tailored for online transaction processing, the Tandem-16 is one of the first commercial fault-tolerant computers.
+x| The Tandem NonStop is a computer with a spare for almost every part, so that it goes on working when one part fails. | w:NonStop (server computers) | they are equipped with almost all redundant components | w:NonStop (server computers) | When a mainline component fails, the system automatically falls back to the backup
+x| Other big computers of that time broke down every few days. | w:Tandem Computers | conventional systems of the era, including large mainframes, had mean-time-between-failures (MTBF) on the order of a few days
+x| Banks and stock exchanges want a machine that hardly ever stands still. | w:NonStop (server computers) | These systems can be used by banks, stock exchanges, payment applications | w:NonStop (server computers) | other enterprises requiring extremely high uptime
+x| This one was planned to run for years without a stop. | w:Tandem Computers | the NonStop system was designed to failure intervals 100 times longer, with uptimes measured in years
 d| w:Tandem Computers | the first system shipped to Citibank in May 1976 | w:Tandem Computers | Tandem Computers was founded in 1974 by James Treybig
 t| made
 s| You can mend it while it runs. | chm-time | built to run during repair or expansion
@@ -460,8 +576,12 @@ s| Banks were quick to buy it, and later ones worked behind early cash machines.
 s| A twin program follows each program and is always ready to take over. | stanford-tandem | process pairs consisting of a primary process and a backup process
 <| chips-logic-bricks | Each of its computers is built from small, simple chips. | w:Tandem Computers | each CPU consisted of two boards of TTL logic and SRAMs
 
-@machines-round-sofa | The fast computer with a sofa around it | 1976 | 1972 to 1976 | Chippewa Falls, Wisconsin | comp | The fastest computer in the world stands in a curve, so that no wire has to be long.
+@machines-round-sofa | Cray-1, a supercomputer | 1976 | 1972 to 1976 | Chippewa Falls, Wisconsin | comp | The fastest computer in the world stands in a curve, so that no wire has to be long.
+a| The fast computer with a sofa around it
 =| chm-cray | Featuring a central column surrounded by a padded, circular seat, the Cray-1 looked like no other computer.
+x| The Cray-1 was a supercomputer, a very fast computer for the hardest sums, such as weather forecasts. | w:Cray-1 | was a supercomputer designed, manufactured and marketed by Cray Research | w:Supercomputer | are used for a wide range of computationally intensive tasks in various fields including quantum mechanics, weather forecasting
+x| It was good at doing one and the same step on a long row of numbers. | w:Cray-1 | arranging memory and registers to quickly perform a single operation on a large set of data | w:Cray-1 | was the first supercomputer to successfully implement the vector processor design
+x| An older machine, the STAR, fetched the numbers from memory again for every step; it is much faster to fetch them once and keep them close by. | w:Cray-1 | the STAR would read and process the same memory five times to apply five vector operations | w:Cray-1 | it would be much faster to read the data into the CPU's registers once
 d| w:Cray-1 | Announced in 1975, the first Cray-1 system was installed at Los Alamos National Laboratory in 1976. | chm-cray | It reigned as the world’s fastest from 1976 to 1982.
 t| made
 s| No wire inside is longer than about a meter, because even electricity needs time to travel. | chm-cray | with no segment longer than 3’ to minimize signal delays
@@ -470,8 +590,12 @@ s| Every one was wired by hand, and that took almost a year. | chm-cray | Each C
 <| chip | It is made of chips, packed close together. | w:Cray-1 | The new machine was the first Cray design to use integrated circuits (ICs).
 <| safe-coolant | The liquid from fridges runs through it and carries the heat away. | chm-cray | Freon™ flowing through embedded stainless steel tubes carried it away
 
-@machines-under-hundred | A computer for less than 100 pounds | 1980 | 1979 to 1980 | Cambridge, England | comp | A small white box that you plug into the television brings a real computer into ordinary homes.
+@machines-under-hundred | ZX80, a home computer | 1980 | 1979 to 1980 | Cambridge, England | comp | A small white box that you plug into the television brings a real computer into ordinary homes.
+a| A computer for less than 100 pounds
 =| reg-westwood | the first home computer sold anywhere in the world for less than £100
+x| The ZX80 was a small British home computer, and one of the first there that cost less than a hundred pounds. | w:ZX80 | is a home computer launched on 29 January 1980 | w:ZX80 | It was one of the first computers available in the United Kingdom for less than a hundred pounds
+x| It was made of cheap, common parts, and the television at home was its screen. | reg-westwood | It was a real breakthrough in the use of cheap components | w:ZX80 | is designed around readily available TTL ICs | w:ZX80 | Display was over an RF connection to a household television
+x| Its keys are a flat sheet that you press, and programs could be kept on a cassette tape. | w:ZX80 | membrane keyboard on the front | w:ZX80 | simple offline program storage was possible using a cassette recorder
 d| w:ZX80 | United Kingdom: 29 January 1980
 t| made
 s| You could buy it as a kit and solder it yourself for even less. | chm-time | available in the UK as a kit for £79 or pre-assembled for £99
@@ -480,9 +604,13 @@ s| It got so hot that it could fail, and the black stripes that look like air ho
 <| processor | It is built round one computer chip. | w:ZX80 | designed by Jim Westwood around a Z80 central processing unit
 <| tv | The television at home is its screen. | w:ZX80 | Display was over an RF connection to a household television
 
-@machines-sewing-machine | The computer with a handle | 1981 | 1980 to 1981 | California | comp | A whole computer with a tiny screen sits in a case with a handle, and weighs as much as a sewing machine.
+@machines-sewing-machine | Osborne 1, a portable computer | 1981 | 1980 to 1981 | California | comp | A whole computer with a tiny screen sits in a case with a handle, and weighs as much as a sewing machine.
+a| The computer with a handle
 =| w:Osborne 1 | with a rugged ABS plastic case and a handle | w:Osborne 1 | about the size and weight of a sewing machine
 =| chm-time | Weighing 24 pounds and costing $1,795, the Osborne 1 is the first mass-produced portable computer.
+x| The Osborne 1 was the first portable computer that sold well: a heavy case with a handle, a small screen and a keyboard. | w:Osborne 1 | is the first commercially successful portable computer | w:Osborne 1 | with a rugged ABS plastic case and a handle | cch-osborne | a 5-inch display screen, two 5.25-inch floppy disk drives and a detachable, full-sized keyboard
+x| A desktop computer is made to stay where it is, and this one could be shut and taken along, even under an airplane seat. | w:Portable computer | as opposed to those designed to remain stationary at a single location such as desktops | w:Osborne 1 | it can be hand-carried when the keyboard is closed | w:Osborne 1 | the only computer that would fit underneath an airline seat
+x| It had no battery, so it had to be plugged into the wall. | w:Osborne 1 | It is powered from a wall socket, as it has no on-board battery
 d| w:Osborne 1 | April 3, 1981 | cch-osborne | introduced in 1981 at the West Coast Computer Faire
 t| made
 s| The man who designed it carried two of them to a fair, and said that it nearly pulled his arms out. | w:Osborne 1 | nearly pulled my arms out of their sockets
@@ -505,8 +633,13 @@ s| Until then the firm had made almost every part itself. | ibm-pc | the company
 s| Many offices bought one, and so it became the computer that others followed. | chm-time | the first PC to gain widespread adoption by industry
 <| processor | It is built round a processor chip from Intel, which does the thinking of the computer. | ibm-pc | They chose Intel’s 8088 chip
 
-@machines-blindfold | A copy made without looking | 1983 | 1982 to 1983 | Houston, Texas | comp | Three friends make a computer that runs all the programs of the famous one, without ever reading its code.
+@machines-blindfold | Compaq Portable, a PC clone | 1983 | 1982 to 1983 | Houston, Texas | comp | Three friends make a computer that runs all the programs of the famous one, without ever reading its code.
+a| A copy made without looking
 =| chm-time | legally reverse-engineered IBM’s BIOS software | scifri-compaq | instead of copying IBM’s code, they laboriously reverse-engineered it
+x| The Compaq Portable was a computer in a carrying case, and it ran the programs that were written for IBM's computer. | w:Compaq Portable | folds up into a luggable case the size of a portable sewing machine | scifri-compaq | ran any software an IBM user might need
+x| At that time a program for one company's computers did not run on those of another. | scifri-compaq | software made for one company’s computers wouldn’t even run on others
+x| One program inside IBM's machine was protected by copyright, so nobody else could just copy it. | w:Compaq Portable | The only difficulty was the BIOS, because it contained IBM's copyrighted code
+x| Compaq wrote a new one from scratch that did all the same things. | w:Compaq Portable | performs all documented functions of the IBM PC BIOS, but was completely written from scratch
 d| w:Compaq Portable | announced in November 1982 and first shipped in March 1983
 t| made
 s| They drew it on a paper mat in a pie restaurant. | scifri-compaq | sketched on the back of a placemat
@@ -514,8 +647,12 @@ s| Before that, they had thought about opening a Mexican restaurant. | scifri-co
 s| The people who wrote the new code were not allowed to see the old one, and it was like playing baseball with a blindfold. | scifri-compaq | like playing baseball blindfolded, because they couldn’t even look at the manual from IBM that had the code
 <| machines-open-plan | It copies IBM's small computer, whose parts anyone could buy and whose plans were printed for all to read. | w:Compaq Portable | because IBM had used mostly off-the-shelf parts for the PC and published full technical documentation for it
 
-@machines-engineer-desk | A strong computer for one engineer | 1982 | 1980 to 1982 | Stanford, California | comp | A student makes a strong computer for one person, and a firm grows from it.
+@machines-engineer-desk | Sun-1, a workstation | 1982 | 1980 to 1982 | Stanford, California | comp | A student makes a strong computer for one person, and a firm grows from it.
+a| A strong computer for one engineer
 =| w:Sun-1 | designed by Andy Bechtolsheim while he was a graduate student at Stanford University | chm-time | Sun Microsystems grows out of this prototype.
+x| The Sun-1 is a workstation: a strong computer for one engineer or scientist, joined to others by a network. | w:Sun-1 | was the first generation of UNIX computer workstations | w:Workstation | is a special computer designed for technical or scientific applications | w:Workstation | Intended primarily to be used by a single user, they are commonly connected to a local area network
+x| Computers had cost so much that many people had to share one, each getting a small slice of its time. | w:Time-sharing | The earliest computers were extremely expensive devices | w:Time-sharing | allowing many users to interact concurrently with a single computer | w:Time-sharing | by giving each task or user a small slice of processing time
+x| A firm lent Stanford University some fine machines, and a student designed his own version of them. | chm-time | graduate student Andy Bechtolsheim re-designed it into a prototype | chm-time | When Xerox PARC loaned the Stanford Engineering Department an entire Alto Ethernet network
 d| w:Sun-1 | launched in May 1982
 t| made
 s| The name Sun comes from the network of his university. | chm-time | came from the acronym for Stanford University Network (SUN)
@@ -524,8 +661,12 @@ s| Another firm had sold such a machine a little earlier, and all of them have a
 <| processor | It is built round one strong chip. | w:Sun-1 | It combined a 10 MHz Motorola 68000 microprocessor
 <| local-network | It is made to sit on the network of a building. | chm-time | having an Ethernet interface | chm-time | attached to Stanford’s computer network
 
-@machines-tv-course | The computer that came with a TV course | 1981 | 1981 to 1982 | Cambridge, England | comp | A television station wants everybody to understand computers, so it orders one that people can use while they watch.
+@machines-tv-course | BBC Micro, a school computer | 1981 | 1981 to 1982 | Cambridge, England | comp | A television station wants everybody to understand computers, so it orders one that people can use while they watch.
+a| The computer that came with a TV course
 =| chm-time | so viewers at home could follow along on their own home computers as they watched the program
+x| The BBC Micro is a home and school computer of the 1980s, a keyboard in a case that one plugs into a television. | w:BBC Micro | is a family of microcomputers developed and manufactured by Acorn Computers in the early 1980s | cch-bbc | housed in a case which includes an internal power supply and a 64-key keyboard | bbc-micro-30 | allowing its output to be viewed via a monitor, television set
+x| The BBC, the British broadcaster, wanted as many people as possible to try a computer with their own hands. | cch-bbc | to encourage as wide a range of people as possible to gain hands-on experience with a microcomputer
+x| It was planning television lessons, and it needed one machine that could do everything shown in them. | w:BBC Micro | wanted to base its project on a microcomputer capable of performing various tasks which they could then demonstrate in the TV series
 d| cch-bbc | launched in December 1981 as part of the BBC's Computer Literacy Project
 t| made
 s| When the first lesson was on television, only a few hundred were ready. | bbc-micro-30 | only a few hundred computers out of a planned batch of 3,000 were ready in time
@@ -548,9 +689,9 @@ s| The part of the firm that built big computers had thought that small chips we
 a| A home computer, with programs from the radio
 =| spectrum-galaksija | the Galaksija was designed around Yugoslavian import restrictions | gv-galaksija | detailed instructions for anyone to put together a personal computer with standard parts | gv-galaksija | Zoran Modli, who hosted the show Ventilator 202 on Radio Belgrade
 x| The Galaksija was a home computer that people in Yugoslavia built themselves. | w:Galaksija (computer) | was a build-it-yourself computer designed by Voja Antonić | gv-galaksija | The DIY home computer
+x| An ordinary person there could hardly bring in a computer from another country, and even the cheapest cost nearly a month's pay. | gv-galaksija | importing computers and such machinery into Yugoslavia was close to impossible for the average citizen | w:Galaksija (computer) | even the cheapest computers available in the West were nearing average monthly salaries
 x| You got the plan from a magazine, bought the parts or a kit, and put it together. | gv-galaksija | with detailed instructions for anyone to put together a personal computer with standard parts | w:Galaksija (computer) | publish the computer's diagram in a special issue of the magazine
 x| It showed its picture on a television. | spectrum-galaksija | relying largely on the CPU to generate analog television signals
-x| Few people there had a computer; most knew only a calculator that could be given small programs. | w:Galaksija (computer) | only a relative minority of people owned one | w:Galaksija (computer) | most Yugoslavs were only familiar with a programmable calculator
 d| w:Galaksija (computer) | It was released late December 1983. | gv-galaksija | created by inventor and author Voja Antonić in 1983
 d| w:Galaksija (computer) | published late December 1983 in Belgrade, Yugoslavia
 t| made
@@ -578,8 +719,12 @@ s| British computer firms were afraid of it, but it never got big there. | reg-m
 <| processor | They all have the same chip as brain. | reg-msx | ageing 8-bit Z80A processor
 <| soft-basic | They all speak the same form of the language for beginners. | reg-msx | nearest thing back then to a standard dialect of Basic
 
-@machines-reporters | The reporter's little computer | 1983 | 1983 | Japan and Texas | comp | As big as a large book and run by four small batteries, it lets reporters write anywhere and send the story by telephone.
+@machines-reporters | TRS-80 Model 100, a portable computer | 1983 | 1983 | Japan and Texas | comp | As big as a large book and run by four small batteries, it lets reporters write anywhere and send the story by telephone.
+a| The reporter's little computer
 =| post-reporters | made it easy to send stories back to the newsroom via an acoustic coupler | w:TRS-80 Model 100 | roughly the size and shape of a notepad or large book
+x| The TRS-80 Model 100 is an early portable computer, the size of a large book, with a keyboard and a flat screen. | w:TRS-80 Model 100 | is a notebook-sized portable computer introduced in April 1983 | w:TRS-80 Model 100 | features a keyboard and liquid-crystal display, in a battery-powered package roughly the size and shape of a notepad or large book
+x| Most computers stayed in one place, but reporters work away from the office and must get their stories back to it. | post-reporters | computers were still mostly fixed in place | post-reporters | they worked remotely even before the advent of computers | post-reporters | made it easy to send stories back to the newsroom
+x| This one was light, ran on ordinary batteries, and could send text over a telephone line. | post-reporters | because of its weight (just four pounds) and its use of AA batteries | w:TRS-80 Model 100 | via either the modem connected to a telephone line
 d| w:TRS-80 Model 100 | April 26, 1983 | w:TRS-80 Model 100 | It was made by Kyocera, and originally sold in Japan
 t| made
 s| Four ordinary batteries last up to 20 hours. | w:TRS-80 Model 100 | Four alkaline AA batteries (allowing up to 20 hours of use)
@@ -589,8 +734,12 @@ s| Bill Gates says it was the last machine for which he wrote a big part of the 
 <| thrifty-chip | Its chip is of the kind that hardly uses power. | w:TRS-80 Model 100 | 8-bit Oki 80C85, CMOS
 <| processor | A computer chip is its brain. | w:TRS-80 Model 100 | Processor: 8-bit Oki 80C85
 
-@machines-small-east | The small computer you could hardly buy | 1984 | 1984 to 1988 | Mühlhausen, East Germany | comp | East Germany plans a computer for the home, but most of them go to schools and firms.
+@machines-small-east | KC 85, an East German home computer | 1984 | 1984 to 1988 | Mühlhausen, East Germany | comp | East Germany plans a computer for the home, but most of them go to schools and firms.
+a| The small computer you could hardly buy
 =| w:KC 85 | The availability of the KC 85 series for private customers was very limited. | w:KC 85 | mostly used at educational institutions, organizations, and enterprises | weiss-kc85 | The KC85 was a series of 8-bit computers built in Eastern Germany during the 1980’s.
+x| The KC 85 was a family of small computers made in East Germany in the 1980s. | w:KC 85 | were models of microcomputers (KC 85/2, KC 85/3 and KC 85/4) built in East Germany | weiss-kc85 | built in Eastern Germany during the 1980's
+x| It was planned for people at home, but very few private buyers could get one, and most stood in schools, offices and factories. | w:KC 85 | originally designed as a home computer | w:KC 85 | for private customers was very limited. The computers were mostly used at educational institutions, organizations, and enterprises
+x| The keyboard is a separate part, and extra boxes of electronics can be plugged in. | w:KC 85 | used a separate keyboard | weiss-kc85 | modules for hobbyists to interface with their hardware
 d| w:KC 85 | originally designed as a home computer and introduced in 1984
 t| made
 s| It was first called home computer, and was then renamed small computer, so that people would not expect it in the shops. | w:KC 85 | was renamed to KC 85/2 in 1985 to de-emphasize its use as consumer good
@@ -598,8 +747,13 @@ s| Its main program is called Caos. | weiss-kc85 | the built-in operating system
 <| processor | Its brain is a copy of a chip from the West. | weiss-kc85 | based on the U880 CPU  (an ‘unlicensed’ Z80 clone)
 <| tv | You plug it into the television, which shows its picture. | w:KC 85 | the entire KC series used TV sets for display purposes
 
-@machines-every-school | A computer in every school | 1985 | 1984 to 1985 | France | comp | A whole country gives computers to all its schools in one year, and sends the teachers to courses.
+@machines-every-school | Informatique pour tous, a school computer plan | 1985 | 1984 to 1985 | France | comp | A whole country gives computers to all its schools in one year, and sends the teachers to courses.
+a| A computer in every school
 =| sif-plan | Par l’équipement de tous les établissements publics d’enseignement | sif-plan | en moins d’un an c’est six fois plus d’ordinateurs
+x| Informatique pour tous, "computing for all", was not a machine but a plan of the French government to give every public school computers. | sif-plan | le gouvernement de Gauche a préparé en 1984 et présenté le 25 janvier 1985 le plan « Informatique pour tous » | sif-plan | Par l’équipement de tous les établissements publics d’enseignement
+x| All pupils and students were to learn how to use one. | sif-plan | ce plan avait pour objectif d’initier tous les élèves et les étudiants à l’informatique
+x| The president wanted these children to be the best taught in the history of France. | sif-plan | L’objectif du Président de la République | sif-plan | est de faire de cette génération la mieux formée de notre histoire
+x| The computers were also meant to be open to every citizen. | sif-plan | ces équipements devaient être accessibles à tous les citoyens
 d| sif-plan | présenté le 25 janvier 1985
 t| thought
 s| The plan was to teach 110,000 teachers in one year. | sif-plan | former 110 000 enseignants en un an
@@ -607,8 +761,12 @@ s| It added 120,000 machines to the 40,000 that were there. | sif-plan | grâce 
 s| Many schools got one better computer that served a row of small home computers. | sif-plan | Le nanoréseau associait une série d’ordinateurs familiaux (nanomachines) à un ordinateur professionnel
 <| home-computer | Some of the computers that the schools got were home computers, made for families. | sif-plan | une série d’ordinateurs familiaux
 
-@machines-forbidden-copy | The copy that was stopped by oranges | 1985 | 1985 to 1988 | Brazil | comp | Brazil lets no foreign computers in, so a firm copies a famous one, and a quarrel between two countries begins.
+@machines-forbidden-copy | Unitron Mac 512, a Macintosh clone | 1985 | 1985 to 1988 | Brazil | comp | Brazil lets no foreign computers in, so a firm copies a famous one, and a quarrel between two countries begins.
+a| The copy that was stopped by oranges
 =| lowend-unitron | Brazil didn’t allow the import of microcomputers until 1993, anything users wanted had to be made in and for the local market
+x| The Unitron Mac 512 was a Brazilian computer that copied Apple's Macintosh. | lowend-unitron | Unitron created the Mac 512, essentially a clone of the 512 KB
+x| People in Brazil could not simply buy the real one, because small computers from abroad were not allowed in; they had to be made in the country. | lowend-unitron | Brazil didn't allow the import of microcomputers until 1993, anything users wanted had to be made in and for the local market
+x| The firm first wanted to build it with Apple's permission, but Apple asked for more than half of the business, and Brazilian law forbade that. | lowend-unitron | Initially the plan was to make a Brazilian Mac under license from Apple; however, Apple would not accept less than a 51% share | lowend-unitron | was specifically prohibited by Brazilian law
 d| lowend-unitron | The clone was made around 1985 by Unitron
 t| made
 s| The firm had copied the special chips with help from universities. | lowend-unitron | they succeeded in reverse-engineering the ‘custom’ Mac chips
@@ -617,8 +775,12 @@ s| So more than 500 finished computers were never sold. | lowend-unitron | over 
 <| soft-window-computer | It is a copy of the American computer with windows and a mouse. | lowend-unitron | Unitron created the Mac 512, essentially a clone of the 512 KB “Fat Mac”
 <| processor | It is built round the same processor chip as the famous computer that it copies. | lowend-unitron | 8 MHz 68000
 
-@machines-sixteen-pcs | A supercomputer from ordinary PCs | 1994 | 1993 to 1994 | Greenbelt, Maryland | comp | Sixteen cheap office computers, tied together by an office network, do work that was done by very dear machines.
+@machines-sixteen-pcs | Beowulf cluster | 1994 | 1993 to 1994 | Greenbelt, Maryland | comp | Sixteen cheap office computers, tied together by an office network, do work that was done by very dear machines.
+a| A supercomputer from ordinary PCs
 =| nasa-beowulf | supercomputer-class processing on a cluster of standard desktop computers | beowulf-history | designed as a cost-effective alternative to large supercomputers
+x| A Beowulf cluster is a group of ordinary computers, joined by a network, that share one big job. | w:Beowulf cluster | is a computer cluster of normally identical, commodity-grade computers networked into a small local area network | w:Beowulf cluster | allow processing to be shared among them
+x| Big computers with many processors existed, but each maker sold its own costly kind, and none of them fitted another. | nasa-beowulf | each vendor was developing its own proprietary software to run on costly proprietary hardware, and none was compatible with another
+x| The space agency NASA could not get the speed it needed for the money it had, so its engineers joined ordinary shop computers that ran the Linux system. | nasa-beowulf | There was no clear path to achieve performance goals within the required cost range | nasa-beowulf | using Linux to marshal an army of off-the-shelf personal computers to carry out massive operations
 d| w:Beowulf cluster | built in 1994 by Thomas Sterling and Donald Becker at NASA | nasa-beowulf | the small team at NASA’s Goddard Space Flight Center in the early 1990s
 t| made
 s| Experts did not want to hear about it. | nasa-beowulf | Not only did nobody care, but there were even a number of people hostile to this project
@@ -626,8 +788,12 @@ s| Somebody asked for a name on the telephone, and an old book lay in the office
 <| machines-open-plan | The parts are the cheap ones of ordinary office computers. | w:Beowulf cluster | It is a system built using commodity hardware components, like any PC
 <| local-network | The office network ties the computers together. | beowulf-history | consisting of 16 DX4 processors connected by channel bonded Ethernet
 
-@machines-whole-earth | A computer as big as a hall, for the whole Earth | 2002 | 1997 to 2002 | Yokohama, Japan | comp | It works out the climate of the whole planet, and is almost five times faster than the next one.
+@machines-whole-earth | Earth Simulator, a supercomputer | 2002 | 1997 to 2002 | Yokohama, Japan | comp | It works out the climate of the whole planet, and is almost five times faster than the next one.
+a| A computer as big as a hall, for the whole Earth
 =| top500-earth | running global climate models | ipsj-earth | To simulate earth scale phenomena for research projects such as global warming and crustal movements | top500-earth | almost five times higher than the performance of the IBM ASCI White system
+x| The Earth Simulator was a supercomputer, a very fast computer, that worked out how the climate of the whole Earth behaves. | w:Earth Simulator | was a highly parallel vector supercomputer system for running global climate models
+x| Scientists wanted to find out what global warming does, and how the crust of the Earth moves. | ipsj-earth | To simulate earth scale phenomena for research projects such as global warming and crustal movements
+x| It followed the air and the oceans together, in steps as small as 10 kilometers. | w:Earth Simulator | holistic simulations of global climate in both the atmosphere and the oceans down to a resolution of 10 km
 d| top500-earth | the site officially opened on March 11, 2002
 t| made
 s| Its house stands on rubber feet, because the ground shakes there. | chm-time | built using a seismic isolation system that used rubber supports
@@ -635,8 +801,13 @@ s| It has a hall of its own, 65 meters long and 50 meters wide. | w:Earth Simula
 s| For more than two years no other computer was faster. | ipsj-earth | ranked at No.1 for five consecutive terms in the TOP500 list
 <| processor | It is made of 5,120 processors that work side by side. | w:Earth Simulator | for a total of 5120 processors
 
-@machines-green-laptop | A laptop for every child | 2007 | 2005 to 2007 | Massachusetts, US | comp | A tough little computer, meant to cost 100 dollars, is made for children in poor countries.
+@machines-green-laptop | OLPC XO, a laptop for children | 2007 | 2005 to 2007 | Massachusetts, US | comp | A tough little computer, meant to cost 100 dollars, is made for children in poor countries.
+a| A laptop for every child
 =| spectrum-laptop | The initiative, known as the One Laptop Per Child (OLPC) project, is the brainchild of Nicholas Negroponte
+x| The OLPC XO is a cheap, tough laptop made by a non-profit group for schoolchildren in poorer countries. | w:OLPC XO | is a low cost laptop computer intended to be distributed to children in developing countries around the world | w:OLPC XO | developed by One Laptop per Child (OLPC), a non-profit
+x| Its makers wanted these children to reach knowledge, try things out and make things of their own. | w:OLPC XO | to provide them with access to knowledge, and opportunities to "explore, experiment and express themselves"
+x| In many of those places electric power often fails or is missing, so the laptop had to run on very little of it. | spectrum-laptop | Electric power in the developing world is usually spotty, where it is available at all | w:OLPC XO | The rugged, low-power computers
+x| A thick shell and a rubber seal keep out water and dust. | spectrum-laptop | the laptop seals with a rubber gasket, to keep out water and dust | spectrum-laptop | 2-millimeter-thick plastic shell
 d| w:OLPC XO | full-scale production started November 6, 2007
 t| made
 s| You can read its screen in bright sunshine. | spectrum-laptop | a screen that is readable in darkness or full sunlight
@@ -645,8 +816,12 @@ s| The goal was 100 dollars, but it was sold for 199. | w:OLPC XO | with a state
 <| laptop | It is a laptop, built stronger. | spectrum-laptop | The models going out now have a 2-millimeter-thick plastic shell, compared with the 1.3 mm used for most commercial machines.
 <| flash-memory | It has no hard disk, and keeps its programs and files on a chip that holds them with the power off. | spectrum-laptop | Lacking a hard drive, the system will store its 130 megabytes of applications and operating system plus any documents on 512 MB of flash RAM.
 
-@machines-purse-laptop | The laptop that others laughed at | 2007 | 2006 to 2007 | Taipei, Taiwan | comp | A small, cheap laptop leaves out much, and millions of people want one.
+@machines-purse-laptop | Asus Eee PC, a netbook | 2007 | 2006 to 2007 | Taipei, Taiwan | comp | A small, cheap laptop leaves out much, and millions of people want one.
+a| The laptop that others laughed at
 =| fortune-netbook | rivals mocked Jonney Shih, chairman of Asustek, and his purse-size laptop computers
+x| The Eee PC is a netbook: a small, light and cheap laptop, made mostly for going on the internet. | w:Asus Eee PC | is a netbook computer line from Asus | w:Netbook | is a small-sized and inexpensive laptop | w:Netbook | designed mostly as a means of accessing the Internet
+x| The head of the firm wanted a machine that did simple jobs well enough, was very easy to use, and cost little. | fortune-netbook | offered good enough performance to surf the web and do simple computing tasks in a very easy-to-use, affordable package
+x| It was an answer to the cheap laptop that another group had made for children in poor countries. | w:Asus Eee PC | is a response to the XO-1 notebook from the One Laptop per Child initiative | w:OLPC XO | is a low cost laptop computer intended to be distributed to children in developing countries
 d| fortune-netbook | When it hit stores in the fall of 2007 | w:Asus Eee PC | released on 16 October 2007 in Taiwan
 t| made
 s| One of its chiefs locked the team in a hotel with hot springs for two days, until they knew how the screen should work. | fortune-netbook | locked the team in a Taipei hot-springs hotel for two days
@@ -654,8 +829,12 @@ s| They threw out the usual system and the big keyboard. | fortune-netbook | wha
 <| laptop | It is a laptop made small. | fortune-netbook | his purse-size laptop computers
 <| in-out-disk-without-disk | Chips keep the files, so no disk has to turn. | w:Asus Eee PC | use a solid-state drive for storage (instead of a hard drive)
 
-@machines-glass-page | A computer that is only a screen | 2010 | 2010 | California | comp | A flat computer without keys lies in your hand like a magazine, and you use it with your fingers.
+@machines-glass-page | iPad, a tablet computer | 2010 | 2010 | California | comp | A flat computer without keys lies in your hand like a magazine, and you use it with your fingers.
+a| A computer that is only a screen
 =| apple-ipad | display lets users physically interact with applications and content | chm-time | combines many of the popular capabilities of the iPhone
+x| The iPad is a tablet: a thin, flat computer that is nearly all screen, and you work it by touching the glass. | w:IPad (1st generation) | is a tablet computer designed and marketed by Apple | w:Tablet computer | in a single, thin and flat package | w:Tablet computer | The touchscreen display is operated by gestures executed by finger
+x| It was made for reading, films, games, mail and the web, on something lighter than any laptop. | apple-ipad | browsing the web, reading and sending email, enjoying photos, watching videos, listening to music, playing games, reading e-books | apple-ipad | thinner and lighter than any laptop or netbook
+x| It does much of what a telephone like the iPhone does, on a far bigger screen. | chm-time | combines many of the popular capabilities of the iPhone | chm-time | but with a nine-inch screen and without the phone
 d| w:IPad (1st generation) | On April 3, 2010, the Wi-Fi variant of the device was released in the United States | apple-ipad | January 27, 2010
 t| made
 s| It was about as thin as a finger and weighed less than a bag of sugar. | apple-ipad | iPad is just 0.5 inches thick and weighs just 1.5 pounds
@@ -664,8 +843,12 @@ s| Forty years earlier Alan Kay had made such a thing of cardboard, to show his 
 <| glass-touch-layer | The glass feels several fingers at once. | apple-ipad | responsive high-resolution Multi-Touch™ display
 <| lithium-battery | It runs on a light battery with lithium in it, which can be filled again and again. | w:IPad (1st generation) | Built-in rechargeable Li-Ion battery
 
-@machines-bank-card | A computer as small as a bank card | 2012 | 2006 to 2012 | Cambridge, England | comp | A bare little board for 35 dollars, made to get children to write programs.
+@machines-bank-card | Raspberry Pi, a single-board computer | 2012 | 2006 to 2012 | Cambridge, England | comp | A bare little board for 35 dollars, made to get children to write programs.
+a| A computer as small as a bank card
 =| spectrum-upton | he created a capable yet ultracheap computer to get them hooked on programming | spectrum-upton | a miniature computer, barely bigger than a credit card, which cost just US $35
+x| The Raspberry Pi is a very small, cheap computer, and all of it sits on one bare board. | w:Raspberry Pi | is a series of small single-board computers | spectrum-upton | It was essentially a circuit board fitted with a smartphone processor chip
+x| Children of an earlier time had computers that they could program, but by then most young people only used phones, game consoles and web browsers. | spectrum-upton | Instead of diving in deep with programmable computers like the BBC Micro, most of today's youth only scratch the surface of computing | spectrum-upton | with their phones, game consoles, and Web browsers
+x| Its makers wanted more young people who could study computer science, so it had to be cheap, strong and fun. | spectrum-upton | end the drought of qualified candidates applying to study computer science at Cambridge | spectrum-upton | trying to be cheap, it's trying to be robust, and it's trying to be fun
 d| spectrum-upton | Raspberry Pi launched on 29 February 2012 | w:Raspberry Pi | The Raspberry Pi Foundation was established in 2008
 t| made
 s| Eben Upton saw that fewer and fewer students knew how to program. | spectrum-upton | few incoming students had any programming skills at all

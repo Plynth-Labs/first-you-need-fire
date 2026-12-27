@@ -4,7 +4,7 @@
 a| The forger and the police
 =| gan-2014 | analogous to a team of counterfeiters, trying to produce fake currency and use it without detection | gan-2014 | analogous to the police, trying to detect the counterfeit currency | gan-2014 | Competition in this game drives both teams to improve their methods
 x| A generative adversarial network is a pair of computer programs that learn to make pictures that look real. | bfs-tr-gan | producing artificial outputs, such as photos or handwriting, that are as realistic as possible | bfs-tr-gan | What if you pitted two neural networks against each other
-x| Both are neural networks, programs that learn from examples and are loosely modeled on the nerve cells of the brain. | bfs-tr-gan | algorithms loosely modeled on the web of neurons in the human brain | bfs-tr-gan | Both networks are trained on the same data set
+x| Programs that made pictures before often drew blurred faces, or left out an ear. | bfs-tr-gan | images of a computer-generated face tended to be blurry or have errors like missing ears
 x| The first makes a picture, the second says whether it is real or fake, and the first uses the answer to do better. | bfs-tr-gan | tries to determine which are real and which are fake | bfs-tr-gan | On the basis of those results, the generator adjusts its parameters for creating new images
 x| They go on until the second can no longer tell. | bfs-tr-gan | until the discriminator can no longer tell what's genuine and what's bogus
 d| abs-gan-2014 | Submitted on 10 Jun 2014
@@ -22,9 +22,9 @@ s| Later such a net drew cats with stray letters in the picture. It had learned 
 @soft-new-ai-word-pieces | Subword tokenization (words cut into pieces) | 2015 | August 2015 | Edinburgh, Scotland | soft | A translating net gets words as smaller pieces, so that it can deal with a word that it never saw before.
 =| bpe-2015 | encoding rare and unknown words as sequences of subword units | bpe-2015 | able to productively generate new words that were not seen at training time
 x| Subword tokenization is a way to cut words into smaller pieces for a computer program that translates. | bpe-2015 | encoding rare and unknown words as sequences of subword units | bpe-2015 | Neural machine translation (NMT) models typically operate with a fixed vocabulary
+x| Such programs knew only 30,000 to 50,000 words, and those that worked with whole words could not translate a word they had never seen. | bpe-2015 | The vocabulary of neural models is typically limited to 30 000–50 000 words | bpe-2015 | word-level models are unable to translate or generate unseen words
 x| To find good pieces, the computer starts with single letters and looks for the two signs that stand side by side most often. | bpe-2015 | represent each word as a sequence of characters | bpe-2015 | iteratively count all symbol pairs and replace each occurrence of the most frequent pair
 x| It joins those two into one piece, counts again, and goes on in this way. | bpe-2015 | iteratively count all symbol pairs and replace each occurrence of the most frequent pair
-x| Earlier programs looked up a word they did not know in a dictionary. | bpe-2015 | Previous work addresses the translation of out-of-vocabulary words by backing off to a dictionary
 d| bpe-2015 | School of Informatics, University of Edinburgh
 d| abs-bpe-2015 | Submitted on 31 Aug 2015
 t| thought
@@ -33,8 +33,12 @@ s| German shows the trouble: one long word can mean a plant that cleans waste wa
 s| The way to choose the pieces was borrowed from a method of 1994 for making files smaller. | bpe-2015 | We adapt byte pair encoding (BPE) (Gage, 1994), a compression algorithm, to the task of word segmentation
 <| neural-net | The words are cut up for a neural net, which can hold only a fixed list of pieces. | bpe-2015 | a very suitable word segmentation strategy for neural network models | bpe-2015 | The vocabulary of neural models is typically limited
 
-@soft-new-ai-small-pupil | A big net teaches a small one | 2015 | March 2015 | Mountain View, California | soft | A small net learns from the answers of a large one, and also from how sure the large one was of each wrong answer.
+@soft-new-ai-small-pupil | Knowledge distillation (for AI models) | 2015 | March 2015 | Mountain View, California | soft | A small net learns from the answers of a large one, and also from how sure the large one was of each wrong answer.
+a| A big net teaches a small one
 =| distil-2015 | use the class probabilities produced by the cumbersome model as "soft targets" for training the small model
+x| Knowledge distillation is a way to pass on what a large AI program has learned to a small one. | distil-2015 | which we call “distillation” to transfer the knowledge from the cumbersome model to a small model
+x| Large programs, or many of them together, give good answers, but they need too much computing to serve a great many people. | distil-2015 | is to train many different models on the same data and then to average their predictions | distil-2015 | may be too computationally expensive to allow deployment to a large number of users
+x| The small one is taught with the large one's own answers, which say how likely each choice is. | distil-2015 | use the class probabilities produced by the cumbersome model as “soft targets” for training the small model
 d| abs-distil-2015 | Submitted on 9 Mar 2015
 d| distil-2015 | Google Inc. ... Mountain View
 t| thought
@@ -44,8 +48,12 @@ s| The mistakes teach most: how likely each wrong answer seemed shows how the bi
 s| They say that others had shown before them that such squeezing is possible. | distil-2015 | Caruana and his collaborators [1] have shown that it is possible to compress the knowledge in an ensemble into a single model
 <| backpropagation | The small net is corrected step by step by sending mistakes back through it, and each answer of the large net says which way to change it. | distil-2015 | Each case in the transfer set contributes a cross-entropy gradient
 
-@soft-new-ai-raw-voice | A voice made point by point | 2016 | September 2016 | London | soft | A net makes speech one tiny step of sound at a time, thousands of steps for every second.
+@soft-new-ai-raw-voice | WaveNet, a program that makes speech | 2016 | September 2016 | London | soft | A net makes speech one tiny step of sound at a time, thousands of steps for every second.
+a| A voice made point by point
 =| wavenet-2016 | a deep neural network for generating raw audio waveforms | wavenet-2017 | one sample at a time, with 16,000 samples per second
+x| WaveNet is a computer program that makes the sound of a human voice, and it learned from recordings of people talking. | w:WaveNet | is able to generate relatively realistic-sounding human-like voices | w:WaveNet | trained with recordings of real speech
+x| Most talking programs stuck together tiny pieces of one person's recorded speech, and that sounded unnatural. | w:WaveNet | Most such systems use a variation of a technique that involves concatenated sound fragments | w:WaveNet | recorded from a single speaker that are then concatenated to produce complete words and sounds. The result sounds unnatural
+x| To give such a voice a new feeling, people had to record everything again. | wavenet-2017 | a whole new database needs to be recorded each time a set of changes, such as new emotions or intonations, are needed
 d| wavenet-2016 | Google DeepMind, London, UK
 d| abs-wavenet-2016 | Submitted on 12 Sep 2016
 t| made
@@ -55,8 +63,12 @@ s| At first it needed far too much computing for a product. A year later it was 
 <| deep-learning | It is a deep net that has learned from recorded voices, as the net that learned to name what is in photographs. | wavenet-2016 | This paper introduces WaveNet, a deep neural network
 <| soft-sound-as-numbers | It writes sound as a row of numbers, one for each moment. | wavenet-2016 | raw audio is typically stored as a sequence of 16-bit integer values (one per timestep)
 
-@soft-new-ai-net-kit | A box of parts for nets | 2016 | September 2016 | Facebook AI Research, US | soft | You write a neural net like any other Python program, and the kit works out by itself how each number must change.
+@soft-new-ai-net-kit | PyTorch, a toolkit for neural networks | 2016 | September 2016 | Facebook AI Research, US | soft | You write a neural net like any other Python program, and the kit works out by itself how each number must change.
+a| A box of parts for nets
 =| pytorch-2019 | PyTorch is a regular Python program under the full control of its user | pytorch-2019 | a Python library that performs immediate execution of dynamic tensor computations with automatic differentiation
+x| PyTorch is a free library, a set of ready-made program parts, for building computer programs that learn from examples. | w:PyTorch | is an open-source deep learning library
+x| Many earlier kits made you lay out the whole calculation first, which made mistakes hard to find. | pytorch-2019 | Many popular frameworks such as | pytorch-2019 | construct a static dataflow graph that represents the computation | pytorch-2019 | it comes at the cost of ease of use, ease of debugging, and flexibility
+x| In PyTorch each step is carried out at once, as in a normal program in the language Python. | pytorch-2019 | a Python library that performs immediate execution of dynamic tensor computations | pytorch-2019 | every aspect of PyTorch is a regular Python program under the full control of its user
 d| w:PyTorch | September 2016 (2016-09)
 d| pytorch-2019 | Facebook AI Research
 t| made
@@ -68,8 +80,12 @@ s| To work out by hand how much each number matters is a daunting job, and a way
 <| backpropagation | What the kit does by itself is to pass the mistakes back through the net and work out each change. | pytorch-2019 | PyTorch must be able to automatically compute gradients of models
 <| chips-sums-on-graphics | The nets are trained on a chip made for pictures, which gives the great computing that ordinary chips do not. | pytorch-2019 | general-purpose massively parallel hardware such as GPUs provided the computing power required by deep learning methods | pytorch-2019 | to queue CUDA kernel invocations
 
-@soft-new-ai-many-experts | A net that calls the right expert | 2017 | January 2017 | Google Brain, US, and Cracow, Poland | soft | A very large net is split into thousands of small ones, and for each question a gate wakes only a few.
+@soft-new-ai-many-experts | Mixture of experts (AI model) | 2017 | January 2017 | Google Brain, US, and Cracow, Poland | soft | A very large net is split into thousands of small ones, and for each question a gate wakes only a few.
+a| A net that calls the right expert
 =| moe-2017 | consisting of up to thousands of feed-forward sub-networks | moe-2017 | A trainable gating network determines a sparse combination of these experts to use for each example.
+x| A mixture of experts is a computer program that learns, built of many small parts called experts, with one more part that chooses among them. | w:Mixture of experts | is a machine learning technique where multiple expert networks (learners) are used | moe-2017 | A trainable gating network determines a sparse combination of these experts to use for each example
+x| How much such a program can learn depends on its size, and a bigger one normally needs more computing for every answer. | moe-2017 | The capacity of a neural network to absorb information is limited by its number of parameters | moe-2017 | increasing model capacity without a proportional increase in computation
+x| Here only the chosen experts work, so the whole can be very large without costing much more. | moe-2017 | where parts of the network are active on a per-example basis | moe-2017 | greater than 1000x improvements in model capacity with only minor losses in computational efficiency
 d| abs-moe-2017 | Submitted on 23 Jan 2017
 d| moe-2017 | Jagiellonian University, Cracow
 t| made
@@ -77,8 +93,12 @@ s| A bigger net knows more but costs more on every word, unless most of it can r
 s| The idea had been on paper for some time. The trouble was that chips are better at sums than at choosing a way. | moe-2017 | has been proposed in theory as a way of dramatically increasing model capacity | moe-2017 | are much faster at arithmetic than at branching
 <| backpropagation | The gate and the experts are taught together by mistakes passed back through the net. | moe-2017 | All parts of the network are trained jointly by back-propagation.
 
-@soft-new-ai-half-numbers | Shorter numbers for bigger nets | 2017 | October 2017 | Baidu Research and NVIDIA | soft | A net is trained with numbers half as long, so that it needs only a little more than half the memory and still answers as well.
+@soft-new-ai-half-numbers | Mixed-precision training | 2017 | October 2017 | Baidu Research and NVIDIA | soft | A net is trained with numbers half as long, so that it needs only a little more than half the memory and still answers as well.
+a| Shorter numbers for bigger nets
 =| mixed-2017 | using half-precision floating point numbers, without losing model accuracy | mixed-2017 | This nearly halves memory requirements
+x| Mixed-precision training is a way of teaching a neural net, a computer program that learns from examples, with shorter numbers. | mixed-2017 | training deep neural networks using half-precision floating point numbers
+x| A bigger net usually gives better answers, but it needs more memory and more computing to teach. | mixed-2017 | Increasing the size of a neural network typically improves accuracy but also increases the memory and compute requirements for training the model
+x| Numbers with half as many digits take less room, and a full-length copy is kept so that small changes are not lost. | mixed-2017 | This nearly halves memory requirements | mixed-2017 | preventing the loss of critical information | mixed-2017 | we recommend maintaining a single-precision copy of weights that accumulates the gradients after each optimizer step
 d| abs-mixed-2017 | Submitted on 10 Oct 2017
 d| mixed-2017 | Erich Elsen† Baidu Research
 t| thought
@@ -107,8 +127,13 @@ s| The person had to see less than one part in a hundred of what the program did
 <| soft-learning-by-reward | The program still learns from rewards, only the reward is itself learned from the choices of people. | christiano-2017 | fits a reward function to the human's preferences while simultaneously training a policy to optimize the current predicted reward function
 <| deep-learning | A deep net guesses which film the person would like. | christiano-2017 | each parametrized by deep neural networks
 
-@soft-new-ai-only-the-rules | Chess learned from nothing but the rules | 2017 | December 2017 | London | soft | One program learns chess, Japanese chess and Go by playing against itself, and is told only the rules.
+@soft-new-ai-only-the-rules | AlphaZero, a self-taught chess program | 2017 | December 2017 | London | soft | One program learns chess, Japanese chess and Go by playing against itself, and is told only the rules.
+a| Chess learned from nothing but the rules
 =| alphazero-2017 | Starting from random play, and given no domain knowledge except the game rules
+x| AlphaZero is a computer program that plays chess, Japanese chess and Go, and it learned only by playing against itself. | w:AlphaZero | to master the games of chess, shogi and go | w:AlphaZero | AlphaZero was trained solely via self-play
+x| The strongest chess programs relied on tricks for that one game, which experts had worked out by hand over decades. | alphazero-2017 | domain-specific adaptations, and handcrafted evaluation functions that have been refined by human experts over several decades
+x| The makers wanted to show that one general method can master several hard games. | alphazero-2017 | demonstrating that a general-purpose reinforcement learning algorithm can achieve, tabula rasa, superhuman performance across many challenging domains
+x| At first it moved at random, because it knew nothing but the rules. | alphazero-2017 | Starting from random play, and given no domain knowledge except the game rules
 d| abs-alphazero-2017 | Submitted on 5 Dec 2017
 d| alphazero-2017 | DeepMind, 6 Pancras Square, London N1C 4AG
 t| made
@@ -136,8 +161,8 @@ s| After that, a little extra training turns the same net to many jobs. | bert-2
 @soft-new-ai-withheld | Staged release of GPT-2, a writing program | 2019 | February to November 2019 | OpenAI, US | soft | A program that writes whole paragraphs is shown to the world, but the makers give out only a small one at first, for fear of false news.
 a| The program kept back
 =| release-2019 | generates coherent paragraphs of text, first announced by OpenAI in February 2019 | release-2019 | withholding larger models due to concerns about the potential for misuse, such as generating fake news content
-x| A staged release is a way of giving out a new computer program step by step, and here the program was GPT-2. | release-2019 | releasing the smallest model in February, but withholding larger models | release-2019 | GPT-2 is a large-scale unsupervised language model
-x| GPT-2 writes by guessing what comes next in a text, again and again. | w:GPT-2 | its general ability to accurately predict the next item in a sequence | release-2019 | generates coherent paragraphs of text
+x| A staged release is a way of giving out a new computer program step by step, and here the program was GPT-2, which writes text. | release-2019 | releasing the smallest model in February, but withholding larger models | release-2019 | GPT-2 is a large-scale unsupervised language model that generates coherent paragraphs of text
+x| Its makers feared that people would use it to write false news, or e-mail in the name of somebody else. | release-2019 | due to concerns about the potential for misuse, such as generating fake news content, impersonating others in email
 x| There were four sizes of it, and the largest was about twelve times as big as the smallest. | release-2019 | four variants of the model, ranging in size from small (124 million parameters) to large (~1.5 billion parameters)
 x| The months between the steps gave time to study what good and what harm it might do. | release-2019 | allowed time between model releases to conduct risk and benefit analyses as model sizes increased
 d| w:GPT-2 | full release of the 1.5-billion-parameter model on November 5, 2019
@@ -148,8 +173,12 @@ s| It had read eight million pages of the web. | w:GPT-2 | GPT-2 was pre-trained
 <| transformer-model | It is a transformer, a net that looks at all the words of a text at once, and it writes new text. | w:GPT-2 | Type Large language model Generative pre-trained transformer
 <| web | It learned from pages that people had pointed to on the web. | w:GPT-2 | was generated by scraping only pages linked to by Reddit posts
 
-@soft-new-ai-model-shelf | A shelf of trained nets | 2019 | October 2019 | Brooklyn, New York | soft | A place on the net where anybody can fetch a trained net, or leave their own for others.
+@soft-new-ai-model-shelf | Hugging Face Hub, a library of AI models | 2019 | October 2019 | Brooklyn, New York | soft | A place on the net where anybody can fetch a trained net, or leave their own for others.
+a| A shelf of trained nets
 =| hf-2019 | a curated collection of pretrained models made by and available for the community | hf-2019 | easy downloading, caching, and fine-tuning of the models
+x| The Hugging Face Hub is an online library of trained AI models, which are computer programs that have learned from many examples. | hf-2019 | the library supports the distribution and usage of a wide-variety of pretrained models in a centralized model hub
+x| A model can first be trained on general text and then easily be fitted to one special job. | hf-2019 | allows models to be trained on generic corpora and subsequently be easily adapted to specific tasks
+x| Many people had begun to work that way, so they needed a place to pass trained models on. | hf-2019 | The pervasive adoption of pretraining methods has led to the need to distribute, fine-tune, deploy, and compress the core pretrained models
 d| abs-hf-2019 | Submitted on 9 Oct 2019
 d| hf-2019 | Hugging Face, Brooklyn, USA
 t| made
@@ -161,9 +190,9 @@ s| More than 400 people from outside helped to write it. | hf-2019 | over 400 ex
 a| A straight line for bigger nets
 =| scaling-2020 | The loss scales as a power-law with model size, dataset size, and the amount of compute used for training
 x| Scaling laws are a discovery, not a machine: rules that tell how much better a language model gets when it is made bigger. | scaling-2020 | We study empirical scaling laws for language model performance | scaling-2020 | The loss scales as a power-law with model size, dataset size, and the amount of compute used for training
+x| Computing costs money, and the rules let the makers work out how best to share out what they have. | scaling-2020 | These relationships allow us to determine the optimal allocation of a fixed compute budget | chinchilla-2022 | The compute and energy cost for training large language models is substantial
 x| A language model is a computer program that learns from a great deal of text to write text. | w:Large language model | trained on a vast amount of text for natural language processing tasks, especially language generation
 x| Three things count most: the size of the program, the amount of text, and the amount of computing. | scaling-2020 | Model performance depends most strongly on scale, which consists of three factors | scaling-2020 | the size of the dataset D, and the amount of compute C used for training
-x| How the program is put together inside matters far less. | scaling-2020 | performance depends very weakly on other architectural hyperparameters such as depth vs. width
 d| abs-scaling-2020 | Submitted on 23 Jan 2020
 d| scaling-2020 | Johns Hopkins University, OpenAI
 t| thought
@@ -192,8 +221,12 @@ s| A mistake in a program left some of the test questions in what it had read, b
 <| soft-new-ai-bigger-is-better | A study had shown how mistakes shrink as nets grow, and the makers used it to choose the size and the amount of text. | gpt3-2020 | Based on the analysis in Scaling Laws For Neural Language Models [KMH+ 20] we train much larger models on many fewer tokens than is typical
 <| web | Pages from the web gave it enough text to read. | gpt3-2020 | This size of dataset is sufficient to train our largest models | gpt3-2020 | the Common Crawl dataset
 
-@soft-new-ai-look-it-up | Look it up before you answer | 2020 | May 2020 | Facebook AI Research and London | soft | Before a model writes its answer, it searches a store of texts and reads what it finds.
+@soft-new-ai-look-it-up | Retrieval-augmented generation (RAG) | 2020 | May 2020 | Facebook AI Research and London | soft | Before a model writes its answer, it searches a store of texts and reads what it finds.
+a| Look it up before you answer
 =| rag-2020 | combine pre-trained parametric and non-parametric memory for language generation | rag-2020 | conditions on these latent documents together with the input to generate the output
+x| Retrieval-augmented generation is a way to build a language program that looks things up in a store of texts before it writes. | rag-2020 | models which combine pre-trained parametric and non-parametric memory for language generation | rag-2020 | the non-parametric memory is a dense vector index of Wikipedia, accessed with a pre-trained neural retriever
+x| A plain language model has only what it took in while it was trained, and it can make up false things. | rag-2020 | Large pre-trained language models have been shown to store factual knowledge in their parameters | rag-2020 | They cannot easily expand or revise their memory | rag-2020 | may produce "hallucinations"
+x| With a store of texts beside it, people can correct what it knows and check where an answer came from. | rag-2020 | knowledge can be directly revised and expanded, and accessed knowledge can be inspected and interpreted
 d| abs-rag-2020 | Submitted on 22 May 2020
 d| rag-2020 | Facebook AI Research; ‡ University College London
 t| thought
@@ -225,9 +258,8 @@ s| Those who marked the answers in Igbo had no keyboard for all its letters. | m
 a| A picture read like a sentence
 =| vit-2020 | we split an image into patches | vit-2020 | Image patches are treated the same way as tokens (words) in an NLP application.
 x| The Vision Transformer is a computer program that sorts pictures by what they show. | vit-2020 | can perform very well on image classification tasks
-x| It is a transformer, a kind of learning program that was the usual one for text but was little used for pictures. | vit-2020 | has become the de-facto standard for natural language processing tasks, its applications to computer vision remain limited
+x| It is a transformer, a kind of learning program that had grown larger than any before it on text, and its makers wanted to try the same on pictures. | vit-2020 | it has become possible to train models of unprecedented size | vit-2020 | Inspired by the Transformer scaling successes in NLP, we experiment with applying a standard Transformer directly to images
 x| The picture is cut into pieces of one size, and each piece is turned into numbers, with a mark that tells where it was. | vit-2020 | We split an image into fixed-size patches, linearly embed each of them, add position embeddings | vit-2020 | Position embeddings are added to the patch embeddings to retain positional information
-x| It does well when it has a great many pictures to learn from, 14 million or more. | vit-2020 | the picture changes if the models are trained on larger datasets (14M-300M images)
 d| abs-vit-2020 | Submitted on 22 Oct 2020
 d| vit-2020 | Google Research, Brain Team
 t| made
@@ -251,8 +283,12 @@ s| It did as well as a famous older net on that net's own test, and had seen non
 <| web | The pairs of picture and words were lying ready on the web, collected from the internet. | clip-2021 | collected from the internet
 <| transformer-model | A transformer reads the words, and the net learns which words belong to which picture. | clip-2021 | The text encoder is a Transformer
 
-@soft-new-ai-finishes-your-line | A helper that finishes your program | 2021 | June to July 2021 | San Francisco | soft | You write what a piece of program should do, and a model that has read very many programs writes it.
+@soft-new-ai-finishes-your-line | GitHub Copilot, a helper for programmers | 2021 | June to July 2021 | San Francisco | soft | You write what a piece of program should do, and a model that has read very many programs writes it.
+a| A helper that finishes your program
 =| codex-2021 | synthesizing programs from docstrings | github-copilot | suggesting whole lines or entire functions
+x| GitHub Copilot is a helper for people who write computer programs, and it suggests the next lines for them. | w:GitHub Copilot | is a code completion and programming AI-assistant | github-copilot | suggesting whole lines or entire functions
+x| Programmers who are stuck search the internet for an answer that fits, and that is slow, dull work. | github-copilot | without having to tediously tailor a search for answers on the internet
+x| Copilot looks at the program that the person is writing, and it fits its suggestions to the way that person writes. | github-copilot | draws context from the code you're working on | github-copilot | As you type, it adapts to the way you write code
 d| github-copilot | June 29, 2021
 d| codex-2021 | OpenAI, San Francisco, California, USA
 t| made
@@ -261,8 +297,12 @@ s| At the first try it solved 28.8 of 100 set problems, where the older model so
 <| soft-new-ai-show-an-example | It is a model of the same family as the one shown a few examples, taught further on programs. | codex-2021 | a GPT language model finetuned on publicly available code
 <| soft-code-hosting | It learned from the programs that people keep in the open on GitHub, the website for sharing code. | codex-2021 | publicly available code from GitHub
 
-@soft-new-ai-small-add-on | A small part that changes a big model | 2021 | June 2021 | Microsoft, US | soft | A big model stays frozen, and only a small table beside it learns the new job.
+@soft-new-ai-small-add-on | LoRA (small add-on for a big AI model) | 2021 | June 2021 | Microsoft, US | soft | A big model stays frozen, and only a small table beside it learns the new job.
+a| A small part that changes a big model
 =| lora-2021 | freezes the pretrained model weights and injects trainable rank decomposition matrices into each layer
+x| LoRA is a way to teach a large AI program a new job by adding a small part and leaving the rest as it is. | lora-2021 | optimizing rank decomposition matrices of the dense layers’ change during adaptation instead, while keeping the pre-trained weights frozen
+x| Before, people taught the whole program again, so every new job made one more copy as big as the first, and that cost too much. | lora-2021 | full fine-tuning, which retrains all model parameters, becomes less feasible | lora-2021 | deploying independent instances of fine-tuned models, each with 175B parameters, is prohibitively expensive
+x| With LoRA, one large program is shared, and a change of job is only a change of the small part. | lora-2021 | We can freeze the shared model and efficiently switch tasks by replacing the matrices A and B
 d| abs-lora-2021 | Submitted on 17 Jun 2021
 d| lora-2021 | Lu Wang Weizhu Chen Microsoft Corporation
 t| made
@@ -271,8 +311,12 @@ s| The small part can be ten thousand times smaller than the model. | lora-2021 
 s| So one model can change its job by changing the small table. | lora-2021 | efficiently switch tasks by replacing the matrices A and B
 <| transformer-model | The small tables are put into each layer of a transformer, while the big model stays frozen. | lora-2021 | into each layer of the Transformer architecture
 
-@soft-new-ai-paint-small | Paint small, then make it large | 2021 | December 2021 | Munich and Heidelberg, Germany | soft | A net cleans the noise out of a small, squeezed form of a picture and only then opens it up, so it needs far less computing.
+@soft-new-ai-paint-small | Latent diffusion, a way to make AI pictures | 2021 | December 2021 | Munich and Heidelberg, Germany | soft | A net cleans the noise out of a small, squeezed form of a picture and only then opens it up, so it needs far less computing.
+a| Paint small, then make it large
 =| latent-2021 | we apply them in the latent space of powerful pretrained autoencoders | latent-2021 | significantly reducing computational requirements compared to pixel-based DMs
+x| Latent diffusion is a way for a trained computer program to make new pictures, for example from a description in words. | latent-2021 | highly competitive performance on various tasks, including text-to-image synthesis, unconditional image generation | latent-2021 | general conditioning inputs such as text
+x| Earlier programs of this kind worked on every dot of the picture, and training a strong one could take a chip hundreds of days. | latent-2021 | since these models typically operate directly in pixel space, optimization of powerful DMs often consumes hundreds of GPU days
+x| The makers wanted to manage with less computing power, so their program works on a smaller, squeezed form of the picture. | latent-2021 | To enable DM training on limited computational resources while retaining their quality and flexibility, we apply them in the latent space of powerful pretrained autoencoders | latent-2021 | can still greatly reduce the dimensionality of the data via suitable autoencoding models
 d| abs-latent-2021 | Submitted on 20 Dec 2021
 d| latent-2021 | Ludwig Maximilian University of Munich & IWR, Heidelberg University, Germany
 t| made
@@ -288,8 +332,8 @@ s| Words can steer the painting, so you can ask for a picture by describing it. 
 a| The teacher's free list of pictures
 =| laion-2022 | a dataset consisting of 5.85 billion | gulf-laion | he works with a small team of volunteers building the world's biggest free AI training data set
 x| LAION is a group in Germany that gives away very long lists of pictures on the web, each with a line of words about it. | w:LAION | is a German non-profit organization | w:LAION | releasing a number of large datasets of images and captions scraped from the web
+x| Before, no list as long as its largest was open to all researchers, so a few big firms did most of this work. | laion-2022 | Until now, no datasets of this size have been made openly available for the broader research community | laion-2022 | research in this area has pooled into a small number of industrial research labs
 x| Such lists are used to teach computer programs that draw a picture from a sentence. | w:LAION | have been used to train a number of high-profile text-to-image models
-x| The words were already there: people who make web pages often add a short text that says what a picture shows. | w:LAION | The developers searched the crawled html for <img> tags and treated their alt attributes as captions
 d| w:LAION | was released in August 2021 and consisted of 400 million image-caption pairs
 d| gulf-laion | the northern Germany city of Hamburg
 t| made
@@ -317,8 +361,12 @@ s| With a very large model, eight such examples were enough to beat the best res
 s| It only helps when the model is large. | cot-2022 | such reasoning abilities emerge naturally in sufficiently large language models
 <| soft-new-ai-show-an-example | The steps are taught by showing a few examples in the prompt, not by training the model. | cot-2022 | a few chain of thought demonstrations are provided as exemplars in prompting
 
-@soft-new-ai-follow-orders | Taught to do as it is told | 2022 | March 2022 | OpenAI, US | soft | People mark the answers of a text model, and it learns to do what was asked and not just to go on writing.
+@soft-new-ai-follow-orders | InstructGPT, an AI that follows instructions | 2022 | March 2022 | OpenAI, US | soft | People mark the answers of a text model, and it learns to do what was asked and not just to go on writing.
+a| Taught to do as it is told
 =| instructgpt-2022 | aligning language models with user intent on a wide range of tasks by fine-tuning with human feedback
+x| InstructGPT is a language model, a computer program that writes text, and it was trained to do what a person asks. | instructgpt-2022 | Training language models to follow instructions with human feedback
+x| Models before it had learned to guess the next bit of a web page, so they often made up facts or did not do as they were told. | instructgpt-2022 | predicting the next token on a webpage from the internet | instructgpt-2022 | making up facts, generating biased or toxic text, or simply not following user instructions
+x| So people wrote examples of good answers and ranked the answers of the model, and it learned from both. | instructgpt-2022 | a dataset of labeler demonstrations of the desired model behavior | instructgpt-2022 | We then collect a dataset of rankings of model outputs, which we use to further fine-tune this supervised model
 d| abs-instructgpt-2022 | Submitted on 4 Mar 2022
 d| instructgpt-2022 | This was a joint project of the OpenAI Alignment team.
 t| made
@@ -328,8 +376,12 @@ s| It still made simple mistakes. | instructgpt-2022 | InstructGPT still makes s
 <| soft-new-ai-taught-by-choice | It is the same way of learning from people's choices between two answers, used on text. | instructgpt-2022 | we use reinforcement learning from human feedback (RLHF; Christiano et al., 2017
 <| soft-new-ai-show-an-example | The model that was taught is the very large one that learns from a few examples shown to it. | instructgpt-2022 | to fine-tune GPT-3 to follow a broad class of written
 
-@soft-new-ai-many-tongues-model | A model built by hundreds of people | 2022 | 2022 | France, with people from 38 countries | soft | Researchers from many countries build one very large language model together, in 46 languages, and give it away.
+@soft-new-ai-many-tongues-model | BLOOM, a language model made by volunteers | 2022 | 2022 | France, with people from 38 countries | soft | Researchers from many countries build one very large language model together, in 46 languages, and give it away.
+a| A model built by hundreds of people
 =| bloom-2022 | a 176B-parameter open-access language model designed and built thanks to a collaboration of hundreds of researchers | bloom-2022 | trained on 46 natural languages and 13 programming languages
+x| BLOOM is a large language model, a computer program that learned from a great store of text and can write text itself. | w:BLOOM (language model) | is an open-access large language model (LLM) | w:BLOOM (language model) | designed to generate text in 46 natural languages | bloom-2022 | a dataset comprising hundreds of sources
+x| Training one costs so much that only organizations with plenty of money could do it, and many kept theirs from the public. | bloom-2022 | the costs of training large language models (LLMs) are only affordable for well-resourced organizations | bloom-2022 | are frequently kept from the public
+x| Volunteers wanted a model whose making was open for all to see. | w:BLOOM (language model) | It was created by a volunteer-driven research effort to provide a transparently-created alternative to proprietary AI models
 d| abs-bloom-2022 | Submitted on 9 Nov 2022
 d| bloom-2022 | IDRIS, the national computing center for the French National Center for Scientific Research
 t| made
@@ -343,9 +395,8 @@ s| People from 38 countries took part. | bloom-2022 | 38 countries were represen
 a| Think, act, look, think again
 =| react-2022 | generate both verbal reasoning traces and actions pertaining to a task in an interleaved manner
 x| ReAct is a way of working for a language model, a computer program that has learned from a great deal of text to write text. | react-2022 | prompts LLMs to generate both verbal reasoning traces and actions pertaining to a task in an interleaved manner | w:Large language model | trained on a vast amount of text for natural language processing tasks, especially language generation
-x| People first show the program one or two examples in which thoughts and acts take turns. | react-2022 | while being prompted with only one or two in-context examples
-x| An act can be a question to Wikipedia, and what comes back goes into the next thought. | react-2022 | by interacting with a simple Wikipedia API | react-2022 | to incorporate additional information into reasoning
-x| Until then, thinking and acting had mostly been studied apart. | react-2022 | have primarily been studied as separate topics
+x| A model that only thinks to itself can make up facts and carry a mistake from one step to the next. | react-2022 | is not grounded in the external world | react-2022 | This can lead to issues like fact hallucination and error propagation over the reasoning process
+x| With ReAct, thoughts and acts take turns: an act can be a question to Wikipedia, and what comes back goes into the next thought. | react-2022 | by interacting with a simple Wikipedia API | react-2022 | to incorporate additional information into reasoning
 d| abs-react-2022 | Submitted on 6 Oct 2022
 d| react-2022 | Department of Computer Science, Princeton University
 t| thought
@@ -355,8 +406,12 @@ s| In the tests it could look things up in Wikipedia. | react-2022 | by interact
 <| soft-new-ai-think-aloud | It is thinking aloud, as in the model that writes its steps, with acts put between the thoughts. | react-2022 | reasoning (e.g. chain-of-thought prompting) and acting (e.g. action plan generation) have primarily been studied as separate topics
 <| soft-new-ai-show-an-example | The model learns what to do from one or two examples shown in plain text, with no new training. | react-2022 | while being prompted with only one or two in-context examples
 
-@soft-new-ai-learned-weather | Weather without the sums of the air | 2022 | November 2022 | Shenzhen, China | soft | A net that has seen 43 years of weather says what comes next, and does not work out how the air moves.
+@soft-new-ai-learned-weather | Pangu-Weather, an AI weather forecaster | 2022 | November 2022 | Shenzhen, China | soft | A net that has seen 43 years of weather says what comes next, and does not work out how the air moves.
+a| Weather without the sums of the air
 =| pangu-2022 | downloading 43 years of hourly global weather data | pangu-2022 | A 3D High-Resolution System for Fast and Accurate Global Weather Forecast
+x| Pangu-Weather is a computer program that forecasts the weather of the whole Earth from what it learned about past weather. | pangu-2022 | a deep learning based system for fast and accurate global weather forecast | pangu-2022 | downloading 43 years of hourly global weather data
+x| The usual programs work with the laws of physics, and one ten-day forecast can take hours on a supercomputer. | pangu-2022 | formulates the physical rules of atmospheric states into partial differentiable equations | pangu-2022 | a single simulation procedure for 10-day forecast can take hours of computation using hundreds of nodes in a supercomputer
+x| That makes the daily forecast late and leaves room for fewer of them, so the makers looked for a faster way. | pangu-2022 | This largely reduces the timeliness in daily weather forecast and the number of ensemble members | pangu-2022 | To address the above issues, a promising direction lies in data-driven weather forecast with AI
 d| abs-pangu-2022 | Submitted on 3 Nov 2022
 d| pangu-2022 | Huawei Cloud Computing, Shenzhen, Guangdong 518129, China
 t| made
@@ -365,8 +420,12 @@ s| This one needs about a second and a half on one chip for a forecast of one da
 <| soft-new-ai-picture-as-words | It is a form of the net that reads pictures like a sentence, and it cuts the air of the Earth into blocks. | pangu-2022 | It is a variant of vision transformer
 <| soft-computed-weather | It learned from 43 years of past weather, filled in for every place and hour by forecast programs of the older kind. | pangu-2022 | hourly global weather data from the 5th generation of ECMWF reanalysis | ncar-reanalysis | model(s) which ingest all available observations every 6-12 hours over the period being analyzed
 
-@soft-new-ai-quick-guesser | A quick guesser runs ahead | 2022 | November 2022 | Mountain View, California | soft | A small model guesses the next few words, and a big one checks them all at once, so the same answer comes faster.
+@soft-new-ai-quick-guesser | Speculative decoding (faster AI text) | 2022 | November 2022 | Mountain View, California | soft | A small model guesses the next few words, and a big one checks them all at once, so the same answer comes faster.
+a| A quick guesser runs ahead
 =| speculative-2022 | we sample generations from more efficient approximation models as speculative prefixes for the slower target models | speculative-2022 | computing several tokens in parallel
+x| Speculative decoding is a way to make an AI program that writes text work faster without changing what it writes. | speculative-2022 | an algorithm to sample from autoregressive models faster without any changes to the outputs
+x| A large program is slow, because it must run once for every word or piece of a word, one after the other. | speculative-2022 | these steps are done serially - decoding K tokens takes K serial runs of the model
+x| So a small, quick program writes a few pieces ahead, and the large one keeps the good ones and corrects the rest. | speculative-2022 | we sample generations from more efficient approximation models as speculative prefixes for the slower target models | speculative-2022 | the red and blue tokens are the rejected suggestions and their corrections
 d| abs-speculative-2022 | Submitted on 30 Nov 2022
 d| speculative-2022 | Google Research, Mountain
 t| thought
@@ -375,8 +434,12 @@ s| The idea comes from chips, which start on work that may turn out not to be ne
 s| It went two to three times as fast, and not one word changed. | speculative-2022 | show a 2X-3X acceleration compared to the standard T5X implementation, with identical outputs
 <| transformer-model | A model of this kind can check many words at once, so a quick guesser can run ahead of it. | speculative-2022 | decoding K tokens takes K serial runs of the model | speculative-2022 | by computing several tokens in parallel
 
-@soft-new-ai-net-that-listens | Speech written down in many languages | 2022 | September 2022 | San Francisco | soft | A net learns to write down speech from 680,000 hours of sound with its text, all found on the internet.
+@soft-new-ai-net-that-listens | Whisper, a speech recognition program | 2022 | September 2022 | San Francisco | soft | A net learns to write down speech from 680,000 hours of sound with its text, all found on the internet.
+a| Speech written down in many languages
 =| whisper-2022 | trained simply to predict large amounts of transcripts of audio on the internet | whisper-2022 | 680,000 hours of labeled audio data
+x| Whisper is a speech recognition program: it takes a recording of someone talking and writes down the words. | w:Whisper (speech recognition system) | is a machine learning model for speech recognition and transcription
+x| Some earlier programs first had to be tuned for the job, and only a skilled person could do that. | whisper-2022 | necessitating a finetuning stage in order to actually perform a task | whisper-2022 | fine-tuning can still be a complex process requiring a skilled practitioner
+x| The makers wanted one that works at once in many places, also with an accent or with noise in the background. | whisper-2022 | work reliably "out of the box" in a broad range of environments | openai-whisper | improved robustness to accents, background noise and technical language
 d| openai-whisper | September 21, 2022
 d| whisper-2022 | OpenAI, San Francisco, CA 94110, USA
 t| made
@@ -386,8 +449,13 @@ s| The program was given away, and others soon built on it. | whisper-2022 | we 
 <| transformer-model | It is a transformer, a net that looks at a whole text at once, here made to take in sound and write the words. | whisper-2022 | We chose an encoder-decoder Transformer
 <| web | The sound and the text that goes with it came from the internet, found on web pages. | whisper-2022 | We construct the dataset from audio that is paired with transcripts on the Internet.
 
-@soft-new-ai-written-rules | A model with a list of rules | 2022 | December 2022 | Anthropic, US | soft | A model reads a short list of rules, finds fault with its own answers, and learns from the better ones.
+@soft-new-ai-written-rules | Constitutional AI | 2022 | December 2022 | Anthropic, US | soft | A model reads a short list of rules, finds fault with its own answers, and learns from the better ones.
+a| A model with a list of rules
 =| constitution-2022 | The only human oversight is provided through a list of rules or principles | constitution-2022 | training a harmless AI assistant through selfimprovement
+x| Constitutional AI is a way to train an AI assistant to do no harm, with a short written list of rules. | constitution-2022 | methods for training a harmless AI assistant through selfimprovement | constitution-2022 | through the specification of a short list of principles or instructions, i.e. a constitution
+x| Earlier assistants learned this from marks that people had given to answers. | constitution-2022 | over those trained with previously collected ... human feedback labels for harmfulness
+x| The makers wanted AI programs to help watch over other AI programs. | constitution-2022 | study simple possibilities for using AI systems to help supervise other AIs
+x| The assistant writes an answer, finds fault with it, writes it again, and is then trained on the new answers. | constitution-2022 | generate self-critiques and revisions, and then finetune the original model on revised responses
 d| abs-constitution-2022 | Submitted on 15 Dec 2022
 d| constitution-2022 | much of Anthropic's technical staff contributed
 t| made
@@ -396,8 +464,12 @@ s| The makers had a model that dodged hard questions. They wanted one that says 
 <| soft-new-ai-taught-by-choice | It keeps the way of learning from choices between answers, and lets a model do part of the choosing. | constitution-2022 | improves upon, and partially replaces reinforcement learning from human feedback [Christiano et al., 2017]
 <| soft-new-ai-think-aloud | The model writes out its reasons step by step when it judges, as in thinking aloud. | constitution-2022 | can leverage chain-of-thought style reasoning
 
-@soft-new-ai-secret-mark | A hidden mark in a text | 2023 | January 2023 | Maryland, US | soft | A model leans a little toward secretly chosen words, so that a program can later tell that a machine wrote the text.
+@soft-new-ai-secret-mark | Text watermarking | 2023 | January 2023 | Maryland, US | soft | A model leans a little toward secretly chosen words, so that a program can later tell that a machine wrote the text.
+a| A hidden mark in a text
 =| watermark-2023 | embedding signals into generated text that are invisible to humans but algorithmically detectable from a short span of tokens
+x| Text watermarking is a way to hide a sign in text that a computer writes, so that a program can recognize it later. | watermark-2023 | embedding signals into generated text that are invisible to humans but algorithmically detectable
+x| Computers had begun to write almost like people, and there was a fear of fake news and of cheating on school essays. | watermark-2023 | answer questions, often with human-like capabilities | watermark-2023 | creation of fake news and web content, and use of AI systems for cheating on academic writing
+x| Before each word, the computer picks some words at random and leans toward them, and later their number gives the text away. | watermark-2023 | selecting a randomized set of "green" tokens before a word is generated, and then softly promoting use of green tokens | watermark-2023 | if written by a human, is expected to contain 9 "green" tokens, yet it contains 28
 d| abs-watermark-2023 | Submitted on 24 Jan 2023
 d| watermark-2023 | University of Maryland
 t| thought
@@ -424,8 +496,8 @@ s| Soon others had changed it to follow orders. | batch-leak | Stanford research
 @soft-new-ai-model-on-a-laptop | Llama.cpp, a language model on a laptop | 2023 | March 2023 | Georgi Gerganov, Bulgaria | soft | One man writes a small program that lets a large language model run on a laptop.
 =| llamacpp | enable LLM (and MLLM) inference with minimal setup | willison-llama | run on my MacBook Pro using llama.cpp
 x| Llama.cpp is a program that runs a large language model on an ordinary computer, with no special chips. | w:Llama.cpp | is an open-source software library that performs inference on various large language models | w:Llama.cpp | This improved performance on computers without GPU or other dedicated hardware, which was a project goal
+x| The other way to use one is over the internet, from a data center far away, but some companies want to keep their data private. | w:Large language model | runs a language model on remote AI data centers and makes the output available to users over the Internet | w:Large language model | for companies that seek to run LLMs on their own servers for data privacy reasons
 x| A large language model is a program that has learned from a vast amount of text, and it can write, sum up and translate. | w:Large language model | trained on a vast amount of text | w:Large language model | can typically generate, summarize, translate, and analyze text in many contexts
-x| The other way to use one is over the internet, while it runs in a data center far away. | w:Large language model | runs a language model on remote AI data centers and makes the output available to users over the Internet
 d| willison-llama | posted on 11th March 2023
 d| ggerganov-home | ggerganov (Georgi Gerganov) ... Sofia, Bulgaria
 t| made
@@ -437,8 +509,12 @@ s| The new program was put together in an evening, said the man who interviewed 
 <| soft-new-ai-model-got-out | It is a small program that runs that very language model, so it could only be made once the model was out and copied. | willison-llama | port of Facebook's LLaMA model in C/C++ | batch-leak | On February 24, Meta had offered LLaMA to researchers | batch-leak | A week later, 4chan leaked it.
 <| soft-c | The sums were written again in C and C++, so that nothing else has to be put on the computer first. | w:Llama.cpp | an implementation of the Llama inference code in pure C/C++ with no dependencies
 
-@soft-new-ai-blind-vote | Two answers, no names | 2023 | April 2023 | Berkeley, California | soft | You ask one question, get two answers from two hidden models, and vote. Only then do you learn who they were.
+@soft-new-ai-blind-vote | Chatbot Arena, a contest of chat programs | 2023 | April 2023 | Berkeley, California | soft | You ask one question, get two answers from two hidden models, and vote. Only then do you learn who they were.
+a| Two answers, no names
 =| arena-2024 | a user can ask a question and get answers from two anonymous LLMs | arena-2024 | with the models' identities revealed only after voting
+x| Chatbot Arena is a website that ranks chat programs, which answer people in words, by the votes of its visitors. | arena-2024 | Chatbot Arena is a free website open to all users | arena-2024 | to estimate the ranking over models | arena-2024 | the user casts a vote for the model that delivers the preferred response
+x| The usual test for such programs was a fixed list of questions with known answers. | arena-2024 | the most prevalent current method for evaluating LLMs remains a static, ground-truth-based evaluation
+x| A fixed list can be spoiled as time goes by, and it does not show which answers people like better. | arena-2024 | the test sets in these benchmarks are static, meaning they can become contaminated over time | arena-2024 | fail to adequately address the needs of state-of-the-art LLMs, particularly in evaluating user preferences
 d| arena-2024 | We have been running our system since Apr 2023
 d| arena-2024 | Equal contribution 1 UC Berkeley
 t| thought
@@ -449,8 +525,12 @@ s| The votes make a ranking, with sums first written down in 1952. | arena-2024 
 <| soft-chat-model | It puts two chat models side by side and lets people judge their answers to the same question. | arena-2024 | get answers from two anonymous LLMs
 <| web | Strangers all over the world vote on a free web page that is open to all. | arena-2024 | a free website open to all users
 
-@soft-new-ai-all-indian-tongues | One translator for 22 Indian languages | 2023 | May 2023 | Chennai, India | soft | One model translates all the 22 languages that stand in the constitution of India.
+@soft-new-ai-all-indian-tongues | IndicTrans2, a translation program for India | 2023 | May 2023 | Chennai, India | soft | One model translates all the 22 languages that stand in the constitution of India.
+a| One translator for 22 Indian languages
 =| indictrans2 | the first translation model to support all 22 languages | indictrans2 | listed in the Constitution of India
+x| IndicTrans2 is a machine translation program, made for the 22 languages that the constitution of India lists. | indictrans2 | the first translation model to support all 22 languages | indictrans2 | 22 of these languages listed in the Constitution of India
+x| No program before it could translate all of them. | indictrans2 | Before this work, there was | indictrans2 | no existing translation models that support all 22 scheduled languages of India
+x| People need translations to know what the government offers them, to follow a case in court, and to learn. | indictrans2 | for effective dissemination of information about government policies and welfare schemes, it is necessary to translate | indictrans2 | so that the petitioners, accused, and witnesses can understand | indictrans2 | translation can ensure that high-quality content becomes accessible to more learners in their regional languages
 d| abs-indictrans2 | Submitted on 25 May 2023
 d| indictrans2 | Indian Institute of Technology Madras
 t| made
@@ -476,8 +556,13 @@ s| Others had shown that a model can teach itself when to pick up a calculator o
 s| The makers warned that what comes back from a program can mislead the model, and that a person should say yes before mail is sent or a thing is bought. | functions-2023 | untrusted data from a tool's output can instruct the model to perform unintended actions | functions-2023 | including user confirmation steps before performing actions with real-world impact
 <| soft-chat-model | It is a chat model that was trained further to see when a program is needed. | functions-2023 | new function calling capability in the Chat Completions API | functions-2023 | have been fine-tuned to both detect when a function needs to be called
 
-@soft-new-ai-paged-chat | Many chats in one memory | 2023 | September 2023 | Berkeley, California | soft | An old trick from operating systems lets one machine hold many more conversations with a model at once.
+@soft-new-ai-paged-chat | PagedAttention, memory for chat programs | 2023 | September 2023 | Berkeley, California | soft | An old trick from operating systems lets one machine hold many more conversations with a model at once.
+a| Many chats in one memory
 =| vllm-2023 | inspired by the classical virtual memory and paging techniques in operating systems | vllm-2023 | improves the throughput of popular LLMs by 2-4×
+x| PagedAttention is a way to store the notes that an AI chat program keeps while it writes, cut into small blocks. | vllm-2023 | PagedAttention divides the request's KV cache into blocks
+x| Before, the computer set aside one long stretch of memory for the longest answer that could come. | vllm-2023 | they pre-allocate a contiguous chunk of memory with the request's maximum length
+x| A real answer can be much shorter, and other chats could not use the part that stayed empty. | vllm-2023 | the request's actual length can be much shorter than its maximum length | vllm-2023 | other shorter requests cannot utilize any part of the chunk that is currently unused
+x| Now blocks are given out as they are needed, and the same machine gets through more chats. | vllm-2023 | using relatively small blocks and allocating them on demand | vllm-2023 | vLLM improves the throughput of popular LLMs by 2-4
 d| abs-vllm-2023 | Submitted on 12 Sep 2023
 d| vllm-2023 | Ion Stoica1 1 UC Berkeley
 t| made
@@ -486,8 +571,12 @@ s| Now memory is given out in small blocks, when it is needed. | vllm-2023 | usi
 <| soft-virtual-memory | It takes over the old idea of memory in pages, with blocks as pages, tokens as bytes and requests as processes. | vllm-2023 | one can think of blocks as pages, tokens as bytes, and requests as processes
 <| transformer-model | What fills the memory are the notes that a transformer keeps of the words so far. | vllm-2023 | represent the context from earlier tokens to generate new output tokens in sequence
 
-@soft-new-ai-real-bug-exam | An exam of real bugs | 2023 | October 2023 | Princeton, New Jersey | soft | Models get 2,294 real complaints about real programs, and must mend the program so that its tests pass.
+@soft-new-ai-real-bug-exam | SWE-bench, a test for AI that writes code | 2023 | October 2023 | Princeton, New Jersey | soft | Models get 2,294 real complaints about real programs, and must mend the program so that its tests pass.
+a| An exam of real bugs
 =| swebench-2023 | 2,294 software engineering problems drawn from real GitHub issues | swebench-2023 | models generate a patch that is evaluated against real tests
+x| SWE-bench is a test for AI programs that write computer code: they must mend faults that real people reported in real programs. | swebench-2023 | software engineering problems drawn from real GitHub issues | swebench-2023 | a language model is tasked with editing the codebase to address the issue
+x| Older tests mostly asked for a few lines of code that stand on their own. | swebench-2023 | mostly involve self-contained problems that can be solved in a few lines of code
+x| A real fault can hide anywhere in a big program with many files, so the makers wanted a test closer to real work. | swebench-2023 | Fixing a bug might involve navigating a large repository, understanding the interplay between functions in different files | swebench-2023 | a benchmark that evaluates LMs in a realistic software engineering setting
 d| abs-swebench-2023 | Submitted on 10 Oct 2023
 d| swebench-2023 | Princeton Language and Intelligence
 t| made
@@ -500,9 +589,9 @@ s| Later 93 programmers went through the questions and took out unfair ones. | o
 @soft-new-ai-bug-mender | SWE-agent, an AI that repairs programs | 2024 | May 2024 | Princeton, New Jersey | soft | A model looks for a fault in a big program, changes the lines, runs the tests, and tries again.
 a| A program that mends programs
 =| sweagent-2024 | enhances an agent's ability to create and edit code files, navigate entire repositories, and execute tests and other programs
-x| SWE-agent is a computer program that repairs faults in other computer programs. | sweagent-2024 | a system that provides LMs an ACI for solving real-world software engineering tasks | sweagent-2024 | that focus on evaluating self-contained functional bug fixes
-x| Inside it works a language model, a program that has learned from a great deal of text to write text. | sweagent-2024 | an agent composed of an LM and ACI | w:Large language model | trained on a vast amount of text for natural language processing tasks, especially language generation
-x| Its makers gave the model a few simple commands: look at a file, search in it, change it. | sweagent-2024 | offers a small set of simple actions for viewing, searching through and editing files
+x| SWE-agent is a computer program that repairs faults in other computer programs, with a language model inside, a program that writes text. | sweagent-2024 | a system that provides LMs an ACI for solving real-world software engineering tasks | sweagent-2024 | an agent composed of an LM and ACI | w:Large language model | for natural language processing tasks, especially language generation
+x| Such models had trouble with the ordinary command window of a computer, which gave no word when a change went wrong. | sweagent-2024 | LM agents can struggle to reliably take actions in this environment | sweagent-2024 | does not provide any feedback if the user makes an invalid edit
+x| So its makers gave the model a few simple commands: look at a file, search in it, change it. | sweagent-2024 | offers a small set of simple actions for viewing, searching through and editing files
 x| After every command it gets a short message about what the command did. | sweagent-2024 | an agent receives specific, concise feedback about a command's effects at every turn
 d| abs-sweagent-2024 | Submitted on 6 May 2024
 d| sweagent-2024 | Princeton Language and Intelligence, Princeton University
@@ -514,8 +603,12 @@ s| In February 2025 a firm let people try a helper of this kind that is given it
 <| soft-new-ai-act-and-look | It works in turns of a thought, an act and a look at what came back, as in the model that thinks, acts and looks again. | sweagent-2024 | then incorporates the feedback from the command's execution in the environment (ReAct
 <| soft-command-shell | It types commands and reads the answers in a shell, as a person does at a terminal. | sweagent-2024 | Built atop the Linux shell, SWE-agent also allows access to common Linux commands and utilities
 
-@soft-new-ai-uses-the-screen | A model that moves the mouse | 2024 | October 2024 | Anthropic, US | soft | A model looks at pictures of the screen, moves the pointer, clicks and types, so it can use programs made for people.
+@soft-new-ai-uses-the-screen | Computer use by an AI | 2024 | October 2024 | Anthropic, US | soft | A model looks at pictures of the screen, moves the pointer, clicks and types, so it can use programs made for people.
+a| A model that moves the mouse
 =| computer-use-2024 | by looking at a screen, moving a cursor, clicking buttons, and typing text
+x| Computer use is a skill of an AI program: it works a computer the way a person does, by screen, pointer and keys. | computer-use-2024 | use computers the way people do | computer-use-2024 | looking at a screen, moving a cursor, clicking buttons, and typing text
+x| The other way is to make a special tool for each task, but this way the AI can use programs that were made for people. | computer-use-2024 | Instead of making specific tools to help Claude complete individual tasks | computer-use-2024 | allowing it to use a wide range of standard tools and software programs designed for people
+x| The AI gets a picture of the screen and counts the tiny dots on it, to know how far to move the pointer. | computer-use-how | looks at screenshots of what's visible to the user, then counts how many pixels vertically or horizontally it needs to move a cursor
 d| computer-use-2024 | Published Oct 22, 2024
 d| computer-use-2024 | Introducing computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku
 t| made
@@ -525,8 +618,12 @@ s| On a test of ordinary computer jobs it managed about 15 in 100. | computer-us
 <| soft-new-ai-model-asks-program | It grew from the work on models that call programs, and on models that look at pictures. | computer-use-how | Our previous work on tool use and multimodality provided the groundwork for these new computer use skills.
 <| mouse | It moves a pointer and clicks as a hand does with a mouse, so programs made for the mouse can be used. | computer-use-2024 | moving a cursor, clicking buttons
 
-@soft-new-ai-one-plug | One plug between models and programs | 2024 | November 2024 | Anthropic, US | soft | One agreed way in which any model can be joined to any program, so that nobody has to build each pair by hand.
+@soft-new-ai-one-plug | Model Context Protocol (MCP) | 2024 | November 2024 | Anthropic, US | soft | One agreed way in which any model can be joined to any program, so that nobody has to build each pair by hand.
+a| One plug between models and programs
 =| mcp-2024 | a universal, open standard for connecting AI systems with data sources, replacing fragmented integrations with a single protocol
+x| The Model Context Protocol is a set of rules by which AI programs can be joined to other programs and to stored data. | mcp-2024 | a new standard for connecting AI assistants to the systems where data lives
+x| Even a very good AI program was cut off from people's data, and each new source needed a link built just for it. | mcp-2024 | even the most sophisticated models are constrained by their isolation from data | mcp-2024 | Every new data source requires its own custom implementation
+x| Now a source of data gets one small server program that keeps the rules, and AI programs that keep them too can connect to it. | mcp-2024 | developers can either expose their data through MCP servers or build AI applications (MCP clients) that connect to these servers
 d| mcp-2024 | Published Nov 25, 2024
 d| mcp-2024 | MCP was created at Anthropic by David Soria Parra and Justin Spahr-Summers.
 t| thought
@@ -537,8 +634,12 @@ s| A year later there were more than 10,000 programs with such a plug, and the p
 <| soft-new-ai-model-asks-program | A model must first be able to call a program, and the plug says how to find and reach one. | latent-mcp | adding tools directly to the model or function calling
 <| soft-now-one-helper-many-editors | The idea was taken from the agreed way in which one helper serves many editors. | latent-mcp | take heavy inspiration from LSP
 
-@soft-new-ai-taught-itself-to-check | A model that learned to check itself | 2025 | January 2025 | Hangzhou, China | soft | A model gets a reward only when the final answer is right, and finds out by itself that it pays to think longer and look again.
+@soft-new-ai-taught-itself-to-check | DeepSeek-R1, a reasoning AI | 2025 | January 2025 | Hangzhou, China | soft | A model gets a reward only when the final answer is right, and finds out by itself that it pays to think longer and look again.
+a| A model that learned to check itself
 =| r1-2025 | the reasoning abilities of LLMs can be incentivized through pure reinforcement learning (RL), obviating the need for human-labeled reasoning trajectories
+x| DeepSeek-R1 is a language model, a computer program that answers in text, and it is strong at mathematics and programming. | r1-2025 | DeepSeek-R1: Incentivizing Reasoning Capability in LLMs | r1-2025 | superior performance on verifiable tasks such as mathematics, coding competitions, and STEM fields
+x| Other models had learned to reason from large numbers of examples prepared by people, and that need held them back. | r1-2025 | this success is heavily contingent upon extensive human-annotated demonstrations | r1-2025 | Their dependence on human-annotated reasoning traces hinders scalability
+x| The makers also thought that a model that copies people will not find better ways of its own. | r1-2025 | by constraining models to replicate human thought processes, their performance is inherently capped | r1-2025 | prevents the exploration of superior, non-human-like reasoning pathways
 d| abs-r1-2025 | Submitted on 22 Jan 2025
 d| w:DeepSeek | is based in Hangzhou, Zhejiang, China
 t| made
@@ -548,8 +649,12 @@ s| It was not pleasant to read: it mixed languages, so more training was put on 
 <| soft-learning-by-reward | It learned only from right and wrong, by getting a reward for a correct final answer. | r1-2025 | The reward signal is solely based on the correctness of final predictions | r1-2025 | relies exclusively on reinforcement learning without supervised fine-tuning
 <| soft-new-ai-think-aloud | What it learned to do better is thinking aloud before the answer. | r1-2025 | chain-of-thought prompting (Wei et al., 2022b), have achieved considerable success on foundational reasoning tasks
 
-@soft-new-ai-skill-folder | A folder that teaches a job | 2025 | October 2025 | Anthropic, US | soft | You write down how a job is done, in plain words, in a folder, and a model opens the folder when it gets that job.
+@soft-new-ai-skill-folder | Agent Skills, instructions for AI helpers | 2025 | October 2025 | Anthropic, US | soft | You write down how a job is done, in plain words, in a folder, and a model opens the folder when it gets that job.
+a| A folder that teaches a job
 =| skills-2025 | organized folders of instructions, scripts, and resources that agents can discover and load dynamically to perform better at specific tasks
+x| An agent skill is a folder of written instructions, small programs and other files that shows an AI helper how to do one kind of job. | skills-2025 | organized folders of instructions, scripts, and resources that agents can discover and load dynamically to perform better at specific tasks
+x| AI helpers were taking on bigger work, and for that they needed the special knowledge of each trade. | skills-2025 | as these agents become more powerful, we need more composable, scalable, and portable ways to equip them with domain-specific expertise
+x| The other way was to build a separate helper for every job. | skills-2025 | Instead of building fragmented, custom-designed agents for each use case
 d| skills-2025 | Published Oct 16, 2025
 t| thought
 s| Its makers compare it with the notes you give to somebody on the first day at work. | skills-2025 | like putting together an onboarding guide for a new hire

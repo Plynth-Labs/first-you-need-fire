@@ -417,7 +417,7 @@ function tree(o){
      A name that should be there may stand further off, on a thin line, or over a dot; never over another name, and its line crosses none. The names come in the order of their weight, so the one that is left out is the lesser */
   let taken,named,lines,dots;const on=(L,x,y,w,h)=>L.some(t=>x<t[0]+t[2]&&x+w>t[0]&&y<t[1]+t[3]&&y+h>t[1]),within=(x,y,w,h)=>x>=left-2&&x+w<=W-2&&y>=0&&y+h<=H-foot,free=(...b)=>within(...b)&&!on(taken,...b);
   const hold=(L,r=6)=>L.forEach(n=>{if(!n.off){taken.push([X(n)-r,Y(n)-r,2*r,2*r]);dots.push([X(n),Y(n)])}});
-  const name=(n,x,y,big,must,col=C.ink)=>{let s=big?(small?15:17):small?12.5:14.5;const yr=!small&&(big||must)?brief(n):'',t=el.way&&el.way.includes(n)?upper(says(n).replace(/^(an?|the) /,'')):n.name;g.font=`${big?700:600} ${s}px Besley,Georgia,serif`;let w=g.measureText(t).width;if(small&&w>W-left-8){s*=(W-left-8)/w;w=W-left-8}g.font=`400 ${s*.8}px "Public Sans",Arial,sans-serif`;const w2=yr?g.measureText(yr).width+6:0,ww=w+w2+4,h=s*1.25,r=big?11:8;
+  const name=(n,x,y,big,must,col=C.ink)=>{let s=big?(small?15:17):small?12.5:14.5;const yr=!small&&(big||must)?brief(n):'';let t=el.way&&el.way.includes(n)?upper(says(n).replace(/^(an?|the) /,'')):n.name;g.font=`${big?700:600} ${s}px Besley,Georgia,serif`;let w=g.measureText(t).width;/* a long name that would get letters too small to read leaves out what explains it: "Hajj Terminal, an airport hall under tents" */if(small&&s*(W-left-8)<11*w){t=t.replace(/(.{3})(?:, | \().*$/,'$1');w=g.measureText(t).width}if(small&&w>W-left-8){s*=(W-left-8)/w;w=W-left-8}g.font=`400 ${s*.8}px "Public Sans",Arial,sans-serif`;const w2=yr?g.measureText(yr).width+6:0,ww=w+w2+4,h=s*1.25,r=big?11:8;
     const at=[[x+r,y-h/2],[x-r-ww,y-h/2],[x-ww/2,y-h-r+2],[x-ww/2,y+r-2],[x+r-2,y-h-2],[x-r-ww+2,y-h-2],[x+r-2,y+3],[x-r-ww+2,y+3]];const mid_=Math.max(left,Math.min(W-ww-2,x-ww/2)),foot_=q=>[Math.max(q[0]+6,Math.min(q[0]+w-6,x)),q[1]<y?q[1]+h:q[1]+2],open_=q=>{const [u,v]=foot_(q);for(let i=0;i<=12;i++)if(on(named,x+(u-x)*i/12,y+(v-y)*i/12,.1,.1))return false;return true};
     const spots=j=>[-1,1].flatMap(d=>{const yy=d<0?y-h-r-j*h*.8:y+r+j*h*.8;return[x+r,x-ww/2,x-r-ww,mid_,x+r+30,x+r+70].map(a=>[a,yy])}),thin=()=>{const [u,v]=foot_(p);if(full)for(let i=0;i<=12;i++)mark(x+(u-x)*i/12,y+(v-y)*i/12);g.strokeStyle=small?C.soft:col;g.lineWidth=small?.7:1;g.beginPath();g.moveTo(x,y);g.lineTo(u,v);g.stroke()};
     /* on a small screen the place that covers the fewest lines, near the dot when it can, and no thin line passes another dot. Never on the touched dot: it is the first in taken */
@@ -857,11 +857,13 @@ const off=(a,b)=>{if(Math.abs(a.length-b.length)>2)return 9;let p=[...Array(b.le
 const word=(t,q)=>{let i=t.indexOf(q),b=0;while(i>=0){if(!i||!/[a-z0-9]/.test(t[i-1])){if(!/[a-z0-9]/.test(t[i+q.length]||' '))return 2;b=1}i=t.indexOf(q,i+1)}return b};
 const flat=s=>fold(s).replace(/(\w)-(?=\w)/g,'$1');
 const ready=()=>{const W=got.words,X=got.names;if(W&&!W.f)W.f=W.map(x=>[fold(x[0]),fold(x[1]),fold(x[2])]);if(X&&!X.f)X.f=X.map(x=>[fold(x),flat(x)])};
+/* the small words, which the words to search leave out: they never decide */
+const SMALL=new Set('a an and as at by for from in is it its of on one or that the to was were which with'.split(' '));
 function look1(q){
-  const W=got.words,X=got.names,ts=q.split(/\s+/).filter(Boolean),yr=/^\d{3,4}$/.test(q)?+q:null,O=[],tell=(l,g,t)=>{const i=l.split(' ').findIndex(x=>x.startsWith(t));return i<0?'':g.split(' ')[i]};
+  const W=got.words,X=got.names,all=q.split(/\s+/).filter(Boolean),ts=(L=>L.length?L:all)(all.filter(t=>!SMALL.has(t))),yr=/^\d{3,4}$/.test(q)?+q:null,O=[],tell=(l,g,t)=>{const i=l.split(' ').findIndex(x=>x.startsWith(t));return i<0?'':g.split(' ')[i]};
   ready();
   A.forEach(n=>{let s=0,why='';const p=word(n.k,q);
-    if(n.k===q)s=100;else if(yr&&n.y===yr)s=90;else if(p)s=(n.k.startsWith(q)?72:66)+p*4;
+    if(n.k===q)s=100;else if(yr&&n.y===yr)s=90;else if(p)s=(n.k.startsWith(q)?72:66)+p*4;else if(all.length>1&&W&&word(W.f[n.i][2],q))s=64;      /* a name that the thing had before */
     else{let m=0;for(const t of ts){let v=0,h;if(h=word(n.k,t))v=34+h*5;else{if(W){const f=W.f[n.i];if(h=word(f[1],t))v=16+h*6;else if(h=word(f[0],t))v=14+h*6;else if(h=word(f[2],t)){v=6+h*6;why=tell(f[2],W[n.i][2],t)}}
       if(!v&&X){const f=X.f[n.i];if(h=Math.max(word(f[0],t),word(f[1],t))){v=h*5;why=tell(f[0],X[n.i],t)||tell(f[1],X[n.i],t)}}}
       if(!v){m=-1;break}m+=v}

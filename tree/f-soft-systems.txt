@@ -77,8 +77,8 @@ s| Virtual memory also ended a chore: planning the moves of data between main an
 a| A flag that keeps programs apart
 =| ewd123 | represent the only way in which the concurrent processes may access the semaphores ... used to solve the mutual exclusion problem
 x| A semaphore is a number that computer programs check before they use something that they share. | w:Semaphore (programming) | used to control access to a common resource by multiple threads or processes | ewd123 | The semaphores are essentially non-negative integers
-x| Think of a library with ten study rooms, where a clerk at the desk knows how many are free. | w:Semaphore (programming) | a physical library has ten identical study rooms, to be used by one student at a time | w:Semaphore (programming) | the clerk at the front desk knows only the number of free rooms available
-x| The clerk takes one off the number when a student gets a room, and adds one when the room is given back. | w:Semaphore (programming) | When a student requests a room, the clerk decreases this number | w:Semaphore (programming) | When a student releases a room, the clerk increases this number
+x| Without such a check, the result can come out wrong, because it hangs on which program happens to be quicker. | w:Race condition | is dependent on the sequence or timing of uncontrollable events, leading to unexpected or inconsistent results | w:Semaphore (programming) | semaphores are useful for preventing race conditions
+x| Think of a library with ten study rooms, where a clerk takes one off the number of free rooms when a student gets a room. | w:Semaphore (programming) | a physical library has ten identical study rooms, to be used by one student at a time | w:Semaphore (programming) | When a student requests a room, the clerk decreases this number
 x| When no room is free, the next student has to wait. | w:Semaphore (programming) | If no rooms are free, students wait at the desk until someone relinquishes a room
 d| w:Semaphore (programming) | invented by Dutch computer scientist Edsger Dijkstra in 1962 or 1963
 t| thought
@@ -128,8 +128,8 @@ s| For the command language he took a plan from Christopher Strachey, a British 
 a| One system for a family of machines
 =| w:OS/360 and successors | batch processing operating system developed by IBM for their then-new System/360 mainframe computer, announced in 1964
 x| OS/360 is an operating system, the program that manages a computer and serves all the other programs on it. | w:OS/360 and successors | is a discontinued batch processing operating system developed by IBM | w:Operating system | manages computer hardware and software resources and provides common services for computer programs
-x| It was written for the IBM System/360, a family of computers that ran from small ones to very large ones. | w:OS/360 and successors | for their then-new System/360 mainframe computer | w:IBM System/360 | a complete range of sizes from small, entry-level machines to large mainframes
-x| It took in jobs in batches and worked through them with hardly any help from people. | w:OS/360 and successors | enable the system to operate with virtually no manual intervention
+x| Before, whoever bought a new computer had to throw the old programs away and start again. | ibm360 | Before the System/360, anyone buying a new computer system had to scrap their existing programs and start from scratch
+x| OS/360 was written for the IBM System/360, a family of computers from small to very large that could share programs. | w:OS/360 and successors | for their then-new System/360 mainframe computer | w:IBM System/360 | a complete range of sizes from small, entry-level machines to large mainframes | ibm360 | with one unified software-compatible architecture
 d| w:OS/360 and successors | Initial release March 31, 1966
 t| made
 s| Before, a customer who bought a new computer often had to throw the old programs away and start again. | ibm360 | anyone buying a new computer system had to scrap their existing programs and start from scratch
@@ -161,6 +161,9 @@ s| Creasy said he made the choice to build it on a bus from Arlington to Cambrid
 
 @soft-besm-system | Operating systems for the BESM-6 | 1967 | 1967 | Moscow | soft | The Soviet system Dispatcher-68, which let the big BESM-6 computer hold several programs at once and share out its memory.
 =| korolev | multi-program mode of problem solution, paged memory organisation with dynamic distribution of main memory
+x| An operating system is the program that runs a computer for all its other programs, and this one ran the BESM-6, a Soviet computer. | w:Operating system | is system software that manages computer hardware and software resources and provides common services for computer programs | korolev | the first operating system for BESM-6, later named | w:BESM-6 | was a Soviet electronic computer
+x| It let several programs share the machine and handed out pieces of memory to them while they ran. | korolev | multi-program mode of problem solution, paged memory organisation with dynamic distribution of main memory during computations
+x| It also let the computer go on with its sums while slower devices read or printed. | korolev | combining of computations with parallel functioning of peripheral memory devices and input-output devices
 d| korolev | In 1967 his own group produced the first operating system for BESM-6, later named "Dispatcher- 68"
 d| besm6 | Moscow Plant of Calculating and Analyzing Machines
 t| made
@@ -171,8 +174,12 @@ s| Later a physics institute in Dubna and Moscow State University made another s
 <| soft-interrupt | Printers and other slow devices were served when they raised an interrupt. | besm6 | when the appropriate device generated interrupts
 <| transistor | The machine was built from fast transistor switches. | besm6 | System electronics: transistor current switches and diode-resistor combinatorial logic.
 
-@soft-working-set | How much memory a program needs | 1967 | 1967 | Massachusetts, US | soft | A rule for sharing memory: keep the pages a program has used lately, and do not start a program if its pages will not fit.
+@soft-working-set | Working set (memory rule) | 1967 | 1967 | Massachusetts, US | soft | A rule for sharing memory: keep the pages a program has used lately, and do not start a program if its pages will not fit.
+a| How much memory a program needs
 =| denning | defined to be the collection of its most recently used pages, provides knowledge vital to the dynamic management of paged memories | denning | Before running a process we insure that there are enough pages of memory free to contain its working set
+x| The working set is the part of a program that it has used lately, and a rule for sharing a computer's memory rests on it. | denning | defined to be the collection of its most recently used pages, provides knowledge vital to the dynamic management of paged memories
+x| When too many programs run at once, the computer spends more time on moving their pieces in and out of memory than on their work. | w:Thrashing (computer science) | the time spent resolving them overwhelms the time spent on computing what the program was written to do
+x| Under the rule, a program whose pieces do not fit has to step out for a while, and then all are done sooner. | w:Working set | there is no room in RAM, the process is swapped out of memory | w:Working set | finish much sooner than they would if the computer attempted to run them all at once
 d| denning | Gatlinburg, Tenn., October 1-4, 1967; revised November, 1967.
 d| denning | Project MAC, an M.I.T. research project
 t| thought
@@ -182,8 +189,13 @@ s| Peter Denning's cure was to look at what each program had used in the recent 
 <| soft-virtual-memory | The rule manages pages that move in and out of memory, and such pages exist only in a memory that works this way. | denning | provides knowledge vital to the dynamic management of paged memories
 ~| soft-multiprogramming | Several programs in one memory can crowd each other out, a fault that this rule puts right. | denning | when too many working sets occupy main memory
 
-@soft-layered-system | A system built in layers | 1968 | 1968 | Eindhoven, Netherlands | soft | An operating system built as a stack of layers, where each layer is tested before the next one goes on top.
+@soft-layered-system | THE, an operating system in layers | 1968 | 1968 | Eindhoven, Netherlands | soft | An operating system built as a stack of layers, where each layer is tested before the next one goes on top.
+a| A system built in layers
 =| the | each time adding (a portion of) the next level only after the previous level has been thoroughly tested
+x| THE was an operating system, the program that runs a computer for its other programs, and it was made for a Dutch university. | w:THE multiprogramming system | was a computer operating system designed by a team led by Edsger W. Dijkstra | w:Operating system | provides common services for computer programs | the | a continuous flow of user programs as a service to the University
+x| The name is just the first letters of the university's name in Dutch. | w:THE multiprogramming system | is simply the abbreviation of "Technische Hogeschool Eindhoven"
+x| It was built in layers, and each layer needs only those below it. | w:THE multiprogramming system | its use of a layered structure, in which "higher" layers depend on "lower" layers only
+x| One aim was that people with a short program should get their answer sooner. | the | a reduction of turn around time for programs of short duration
 d| the | ACM 11 (1968), 5: 341-346.
 d| ewd123 | Department of Mathematics Technological University P.O. Box 513 EINDHOVEN
 t| made
@@ -198,9 +210,10 @@ s| The bottom layer shares out the processor, so the layers above never have to 
 @soft-small-kernel | RC 4000 kernel (Monitor) | 1969 | 1969 | Denmark | soft | A very small core that only starts jobs, stops them and carries messages, so that different operating systems can be built on top.
 a| The nucleus of a system
 =| nucleus | simulation of processes; communication among processes; creation, control, and removal of processes
-x| An operating system is the program that runs a computer and all the other programs on it, and its innermost part is called the kernel. | w:Operating system | is system software that manages computer hardware and software resources | w:Kernel (operating system) | is a computer program at the core of a computer's operating system
-x| The kernel of the RC 4000 computer has a few basic jobs: it starts programs, stops them and passes messages between them. | nucleus | communication among processes; creation, control, and removal of processes
-x| Everything else is an ordinary program on top, which can be changed without touching the core. | nucleus | that can be extended with a hierarchy of operating systems to suit diverse requirements
+x| The RC 4000 kernel is the innermost part of an operating system, the program that runs a computer and all the other programs on it. | w:RC 4000 multiprogramming system | build an underlying kernel, which he referred to as the nucleus | w:Kernel (operating system) | is a computer program at the core of a computer's operating system | w:Operating system | is system software that manages computer hardware and software resources
+x| Users often found it hopeless to change an operating system when they needed it to work in another way. | nucleus | When the need arises, the user often finds it hopeless to modify an operating system that has made rigid assumptions in its basic design
+x| This kernel has only a few basic jobs: it starts programs, stops them and passes messages between them. | nucleus | The system nucleus only supplies the essential primitives for initiation and control of processes | nucleus | communication among processes; creation, control, and removal of processes
+x| Everything else is an ordinary program on top, which can be changed without touching the core. | nucleus | New operating systems can be implemented as other programs without modification of the system nucleus
 d| evolution | RC 4000 Software: Multiprogramming System. Per Brinch Hansen (1969)
 d| nucleus | The multiprogramming system developed by Regnecentralen for the RC 4000 computer
 t| made
@@ -230,8 +243,13 @@ W| 8 | The memo is from 1964, but when he explained the idea, colleagues found t
 <| unix | Pipes were made for Unix, once it ran on its second machine. | ritchie | Pipes appeared in Unix in 1972, well after the PDP-11 version of the system was in operation
 <| soft-command-shell | The shell reads the line you type and starts the programs, and a mark between their names tells it to join them. | ritchie | the pipe, as used in a pipeline of commands
 
-@soft-deadline-scheduling | Sums that keep deadlines | 1973 | 1973 | Massachusetts and California | soft | A proof of how full a computer can be and still finish every urgent job on time.
+@soft-deadline-scheduling | Rate-monotonic scheduling | 1973 | 1973 | Massachusetts and California | soft | A proof of how full a computer can be and still finish every urgent job on time.
+a| Sums that keep deadlines
 =| liu | an optimum fixed priority scheduler possesses an upper bound
+x| Rate-monotonic scheduling is a rule that tells a computer which of its jobs goes first. | w:Rate-monotonic scheduling | is a priority assignment algorithm used in real-time operating systems
+x| A computer that steers or watches a machine has many jobs, and each must be done before a fixed time is up. | liu | A process control computer performs one or more control and monitoring functions | liu | Each of the tasks must be completed before some fixed time has elapsed following the request for it
+x| The rule is that a job that comes back more often goes before the others. | w:Rate-monotonic scheduling | a shorter cycle duration results in a higher job priority
+x| If any fixed order of the jobs can meet all the deadlines, this one can. | w:Rate-monotonic scheduling | if any static-priority scheduling algorithm can meet all the deadlines, then the rate-monotonic algorithm can too
 d| liu | Journal of the Association for Computing Machinery, Vol. 20, No. 1, January 1973
 d| liu | Project MAC, Massachusetts Institute of Technology ... Jet Propulsion Laboratory, California Institute of Technology
 t| thought
@@ -257,8 +275,12 @@ s| He later put everything that depends on one machine into a small part that ot
 <| time-sharing | Its maker wrote and tested it on a computer shared by many people, where a program played the part of the small chip. | cpm | along with the Interp simulator, allowed me to develop and checkout the various file operations
 <| floppy-disk | It was made to put the new fast floppy disks in place of slow paper tape. | cpm | replace slow paper tape storage with the new fast 8′′ floppy disks
 
-@soft-moved-unix | A system moved to another machine | 1977 | 1977 | Wollongong, Australia, and New Jersey | soft | Unix carried over to a different make of computer, by changing a small part of it and not writing it all again.
+@soft-moved-unix | Porting Unix to another computer | 1977 | 1977 | Wollongong, Australia, and New Jersey | soft | Unix carried over to a different make of computer, by changing a small part of it and not writing it all again.
+a| A system moved to another machine
 =| portable | moved the UNIX system kernel, together with much of its software, from its original host machine (DEC PDP-11) to a very different machine
+x| Porting is changing a program so that it runs on another kind of computer, and here the program was Unix, an operating system. | w:Porting | porting is the process of adapting software to run in a different context | portable | We have recently moved the UNIX system kernel, together with much of its software
+x| A program tied to one machine has to be written again for every new one, and that costs more and more. | portable | If the program must be rewritten for each machine and maintained for each, software costs must increase
+x| Programs had been hard to move because other computers had other operating systems, so the team chose to move the operating system itself. | portable | the operating system interface caused far more trouble for portability than the actual hardware or language differences themselves | portable | the operating systems of the target machines were as great an obstacle to portability as their hardware architecture | portable | to evade that part of the problem altogether by moving the operating system itself
 d| interdata | In April 28, 1977, Unix Version 6 was booting.
 d| twoports | Reinfelds and his research team ported UNIX to Interdata 7/32 at the University of Wollongong in Australia
 t| made
@@ -304,8 +326,8 @@ s| The FreeBSD system later built a stronger version on top of it, called a jail
 a| The system of the IBM PC
 =| msdos | PC DOS version 1.0, which supported only floppy disks, was shipped when IBM first released their PC in August 1981. | msdos | was released to other computer manufacturers as MS-DOS 2.0
 x| PC DOS is an operating system, the program that runs a computer and lets the other programs work on it. | w:IBM PC DOS | is a discontinued disk operating system for the IBM Personal Computer | w:Operating system | manages computer hardware and software resources and provides common services for computer programs
+x| IBM was bringing out a new small computer, and it ordered a system for it from the firm Microsoft instead of writing one. | msdos | for the new PC they supported only operating systems that they did not themselves write | msdos | the newly-written PC DOS, commissioned by IBM from the five-year-old Seattle-based software company Microsoft
 x| It has no pictures to click: you type a command, and it looks for the program of that name on the disk and starts it. | w:MS-DOS | A command is processed by matching input text with either a built-in command or an executable file located on the current drive
-x| Its twin MS-DOS was the main system for computers of this kind in the 1980s, until systems with pictures and windows took over. | w:MS-DOS | was the main operating system for IBM PC compatibles during the 1980s | msdos | other advanced operating systems with graphical user interfaces had taken over
 d| msdos | Version 1.0 of PC-DOS was released with the first IBM PC in August 1981.
 d| msdos | written by Tim Paterson at Seattle Computer Products (SCP)
 t| made
@@ -330,8 +352,12 @@ s| They called it QUNIX, until the owners of the name Unix wrote to them. | qnxd
 <| processor | It ran on the 8088, a chip that holds the thinking part of a small computer. | qnxdocs | ran on 8088 processors
 <| unix | It was shaped loosely after Unix, so it took over ideas from that older system. | qnxstory | QUNIX was a vaguely UNIX-like, microkernel, real-time operating system.
 
-@soft-tron | A free design for systems inside things | 1984 | 1984 | Tokyo | soft | An open plan for the small operating systems that sit inside things such as phones and fax machines, which any maker can build to.
+@soft-tron | TRON, an open operating system design | 1984 | 1984 | Tokyo | soft | An open plan for the small operating systems that sit inside things such as phones and fax machines, which any maker can build to.
+a| A free design for systems inside things
 =| w:ITRON project | targeted for consumer electronic devices, such as mobile phones and fax machines | w:ITRON project | Various vendors sell their own implementations of the RTOS. | tron | making open specification and open source code available
+x| TRON is a design for an operating system, the program that runs a computer, made for small computers inside things such as phones, home machines and cars. | w:TRON project | is an open architecture real-time operating system kernel design | w:Operating system | is system software that manages computer hardware and software resources | w:TRON project | present in billions of electronic devices such as mobile phones, appliances and even cars
+x| The people behind it wanted one standard for such small systems. | w:ITRON project | This project aims to standardize the RTOS and related specifications for embedded systems, particularly small-scale embedded systems
+x| The design is open, so different companies make and sell their own programs that follow it. | w:ITRON project | is a Japanese open standard for a real-time operating system | w:ITRON project | Various vendors sell their own implementations of the RTOS
 d| tron | TRON1 Project is a computer architecture development project by collaboration of industry and academia, and started in 1984.
 d| w:TRON project | The project was started by Ken Sakamura of the University of Tokyo in 1984.
 t| thought
@@ -357,8 +383,12 @@ s| Mach later became the bottom layer of the system on Apple's Mac. | minix30 | 
 <| soft-berkeley-unix | It began as a new version of the core of Berkeley's Unix, rebuilt so that its parts send each other messages. | w:Mach (kernel) | the decision to make a version of the existing 4.2BSD kernel re-implemented on the Accent message-passing concepts
 ~| soft-virtual-memory | Every maker did memory in a different way, and that made a system hard to move, which Mach set out to fix. | machvm | operating system portability continues to suffer from a proliferation of memory structures
 
-@soft-minix | A system for learning | 1987 | 1987 | Amsterdam | soft | A small copy of Unix, sold with a textbook and all of its code, so that students could read and change a real system at home.
+@soft-minix | MINIX, a small Unix for students | 1987 | 1987 | Amsterdam | soft | A small copy of Unix, sold with a textbook and all of its code, so that students could read and change a real system at home.
+a| A system for learning
 =| minix30 | in order to provide a UNIX-compatible operating system my students could study in a course or on their own | minix30 | distribute the system, including all source code, as an adjunct to the book
+x| MINIX is a small operating system, the program that runs a computer, made for students to learn from. | w:Minix | designed as a clone of the Unix operating system | w:Minix | for use in classrooms by computer science students at universities
+x| The owners of Unix had forbidden anyone to teach it to students, so many courses had only theory or toy programs. | minix30 | a license that explicitly forbade anyone from writing a book about it or teaching it to students | minix30 | Operating systems courses went back to theory-only mode or had to use toy simulators
+x| MINIX works like Unix, and it ran on a PC cheap enough for a student to own. | minix30 | in order to provide a UNIX-compatible operating system my students could study in a course or on their own | minix30 | was cheap enough (starting at $1,565) a student could own one
 d| w:Minix | Initial release 1987
 d| minix30 | teaching at the Vrije Universiteit (VU) in Amsterdam
 t| made
@@ -369,8 +399,12 @@ W| 8 | From 1979 the owners of Unix no longer let anyone teach from its code. So
 <| unix | It does what Unix did, but all of its code was written new. | minix30 | a V7 clone that ran on an IBM PC
 <| processor | A student could at last own a computer that ran it, built on the Intel 8088 chip. | minix30 | which was cheap enough (starting at $1,565) a student could own one | minix30 | 8088, the CPU in the IBM PC
 
-@soft-shared-libraries | One copy of common code | 1988 | Paper 1987, on sale May 1988 | Mountain View, California | soft | Programs that need the same common code share one copy of it, instead of each carrying its own.
+@soft-shared-libraries | Shared library | 1988 | Paper 1987, on sale May 1988 | Mountain View, California | soft | Programs that need the same common code share one copy of it, instead of each carrying its own.
+a| One copy of common code
 =| sunlib | extend the benefits of sharing to processes executing different programs, by sharing the libraries common to them
+x| A shared library is a store of ready-made program parts that many programs use together while they run. | w:Shared library | loaded in memory such that multiple executables (programs and other libraries) can use it at runtime
+x| Before, the file of each program held its own copies of the parts it needed. | sunlib | Executable (a.out) files contained complete programs, including copies of necessary library routines
+x| Computers came with more and more programs, so the same parts wasted more and more room on the disk. | sunlib | As the number of programs in a system increases | sunlib | so does the waste in file storage resources containing yet more copies of common library routines
 d| gingell | SunOS 4 in May 1988
 d| sharris | I went back and checked the paper "Shared Libraries in SunOS" in the Summer 1987 USENIX proceedings
 d| sunlib | Sun Microsystems, Inc. 2550 Garcia Ave. Mountain View, CA 94043
@@ -383,8 +417,13 @@ s| One user wrote that the gain was very real with many windows open. | sundefau
 <| unix | It was added to Unix, which gave programs almost no way to share memory, so that had to change. | sunvm | The UNIX operating system has traditionally provided little support for memory sharing between processes | sunvm | Our own desire to provide a shared libraries capability has provided additional incentive
 <| soft-virtual-memory | The way of memory that looks bigger was rebuilt, so that one file could appear inside the memory of many programs. | sunvm | the fundamental notion is that of mapping process addresses to files | sunlib | The mechanism that provides our memory sharing is a new Virtual Memory (VM) system
 
-@soft-posix | One standard for many Unixes | 1988 | 1988 | United States | soft | A written standard for what a Unix-like system must offer, so that a program written for one also works on another.
+@soft-posix | POSIX, a standard for Unix systems | 1988 | 1988 | United States | soft | A written standard for what a Unix-like system must offer, so that a program written for one also works on another.
+a| One standard for many Unixes
 =| posixfaq | promote application portability at the source code level
+x| POSIX is a written standard for operating systems, the programs that run a computer and serve all its other programs. | w:POSIX | is a family of standards specified by the IEEE Computer Society for maintaining compatibility between operating systems | w:Operating system | manages computer hardware and software resources and provides common services for computer programs
+x| One such system was Unix, and in the middle of the 1980s there were three common versions of it. | w:Unix wars | In the mid-1980s, the three common versions of Unix were
+x| The standard was wanted so that the text of a program could be moved from one system to another. | posixfaq | to promote application portability at the source code level
+x| Today it is also kept by many systems that did not grow out of Unix. | w:POSIX | many systems conform to the standard | w:POSIX | many systems that were historically unrelated to Unix
 d| posixfaq | The first edition of IEEE Std 1003.1 was published in 1988.
 t| thought
 s| The name came from Richard Stallman, who did not want people to call the standard "Unix". | posixname | So I put the initials of "Portable Operating System" together with the same suffix "ix", and came up with "POSIX".
@@ -394,8 +433,12 @@ s| Some printed drafts still carried an uglier name, IEEEIX. | posixpost | there
 <| unix | The committee wrote down how a system like Unix behaves. | posixname | the task of standardizing interface specs for a Unix-like system
 <| soft-c | The first version was built around C, the language in which Unix programs are written. | w:POSIX | POSIX.1 Core Services (IEEE Std 1003.1-1988) incorporates standard ANSI C
 
-@soft-log-file-system | A disk that survives a crash | 1990 | 1990 | Berkeley, California | soft | A way to keep files by writing every change at the end of one long log, which is fast and easy to check after a crash.
+@soft-log-file-system | Log-structured file system | 1990 | 1990 | Berkeley, California | soft | A way to keep files by writing every change at the end of one long log, which is fast and easy to check after a crash.
+a| A disk that survives a crash
 =| lfs | writes all modifications to disk sequentially in a log-like structure, thereby speeding up both file writing and crash recovery
+x| A log-structured file system is a way for a computer to store files on a disk: whatever is new goes one after the other into a long list, the log. | lfs | writes all new information to disk in a sequential structure called the log
+x| Older systems put each change in its own place, and the disk spent most of its writing time moving from place to place. | w:Log-structured file system | make in-place changes to their data structures | lfs | Unix systems can only utilize 5-10% of a disk’s raw bandwidth for writing new data; the rest of the time is spent seeking
+x| Writing in one row does away with almost all of that moving. | lfs | increases write performance dramatically by eliminating almost all seeks
 d| lfs | We began the implementation of Sprite LFS in late 1989 and by mid-1990 it was operational
 d| lfs | Berkeley, CA 94720
 t| made
@@ -407,8 +450,12 @@ s| Logs beside the files were already in use; here the log is all there is. | lf
 ~| processor | Processors grew much faster while disks improved slowly, so the disk held the computer back. | lfs | Over the last decade CPU speeds have increased dramatically while disk access times have only improved slowly.
 <| hard-disk | It is a way of using a hard disk, whose arm loses time each time it moves, and a log hardly moves it. | lfs | This approach increases write performance dramatically by eliminating almost all seeks.
 
-@soft-flash-files | Files on flash chips | 1993 | 1993 | Kfar Saba, Israel | soft | Software that makes a flash chip look like an ordinary disk, although the chip cannot write over old data.
+@soft-flash-files | Flash translation layer | 1993 | 1993 | Kfar Saba, Israel | soft | Software that makes a flash chip look like an ordinary disk, although the chip cannot write over old data.
+a| Files on flash chips
 =| ban | so that the flash memory appears to the computer operating system as a data storage device
+x| A flash translation layer is a program that stands between a computer and a flash chip, a memory chip that keeps its data without power. | ban | to control and manage access to a flash memory so that the flash memory appears to the computer operating system as a data storage device | flashsurvey | flash memories are nonvolatile
+x| A flash chip cannot simply write new data over old: a piece must be wiped first, and that took about a second. | kawaguchi | its content cannot be overwritten: it must be erased before new data can be stored | kawaguchi | this erase operation usually takes about one second
+x| So the program writes the new data in an empty place and notes in a map where it went. | ban | allows data to be continuously written to unwritten physical address locations | ban | in order to track the location of data in the memory
 d| ban | Filing date 1993-03-08
 d| w:M-Systems | Dov Moran and Aryeh Mergi, based in Kfar Saba, Israel
 t| made
@@ -457,8 +504,12 @@ s| The aim was a hundred systems on one machine. | xen | Our design is targeted 
 ~| soft-pc-virtual-machine | The older way of rewriting code was costly on some work, and this one set out to do the same with less loss. | xen | VMware's ESX Server dynamically rewrites portions of the hosted machine code | xen | this approach has a high cost for update-intensive operations
 <| free-software | The guest systems had to be changed, and that was done with Linux, whose code is open. | xen | Xen hosts commodity operating systems, albeit with some source modifications. | xen | multiple concurrent instances of our XenoLinux guest operating system
 
-@soft-self-checking-files | Files that find their own damage | 2005 | 2005 | Sun Microsystems, US | soft | ZFS, a way to store files that checks every block it reads and mends a bad one from a good copy.
+@soft-self-checking-files | ZFS, a self-checking file system | 2005 | 2005 | Sun Microsystems, US | soft | ZFS, a way to store files that checks every block it reads and mends a bad one from a good copy.
+a| Files that find their own damage
 =| zfsguide | When a bad data block is detected, ZFS fetches the correct data from another redundant copy and repairs the bad data | w:ZFS | Each block of data is checksummed
+x| ZFS is a file system, the part of a computer's programs that keeps files in order on the disks. | w:ZFS | is a file system with volume management capabilities | w:File system | governs file organization and access
+x| It works out a check number for every block of data, and when a block turns out bad, it fetches a good copy. | w:ZFS | Each block of data is checksummed | zfsguide | When a bad data block is detected, ZFS fetches the correct data from another redundant copy
+x| Many other file systems, if they keep a check at all, keep it beside the data, so whatever spoils the data is likely to spoil the check too. | w:ZFS | many file systems where checksums (if held) are stored with the data | w:ZFS | if the data is lost or corrupt, the checksum is also likely to be lost or incorrect
 d| w:ZFS | Source code for ZFS was integrated into the main trunk of Solaris development on October 31, 2005
 d| w:ZFS | It began as part of the Sun Microsystems Solaris operating system in 2001.
 t| made
@@ -469,8 +520,12 @@ s| It helps much less when the computer's own memory goes wrong. | zfsstudy | ZF
 <| soft-cheap-disk-array | It keeps spare copies across disks as groups of disks do, but adds a check that tells which copy is wrong. | zfslast | Can't detect or correct silent data corruption
 <| soft-hash-tree | Each block's check number is checked in turn, all the way up a tree to one number at the top. | w:ZFS | all the way up the file system's data hierarchy to the root node, which is also checksummed, thus creating a Merkle tree
 
-@soft-arduino | A small computer for beginners | 2005 | 2005 | Ivrea, Italy | soft | A cheap little computer board with simple software, so that artists and students can make things that sense, move and light up.
+@soft-arduino | Arduino (small computer board) | 2005 | 2005 | Ivrea, Italy | soft | A cheap little computer board with simple software, so that artists and students can make things that sense, move and light up.
+a| A small computer for beginners
 =| spectrum | connect an Arduino to all kinds of sensors, lights, motors, and other devices and use easy-to-learn software to program
+x| Arduino is a small, cheap circuit board with a little computer on it, made so that a beginner can use it. | spectrum | is a low-cost microcontroller board that lets even a novice do really amazing things
+x| Massimo Banzi taught design students, and the board they had, one that engineers used, was too weak for some projects and too expensive. | spectrum | created by California company Parallax that engineers had been using for about a decade | spectrum | It didn't have enough computing power for some of the projects his students had in mind, and it was also a bit too expensive
+x| You connect lights, motors and sensors, which feel what happens around them, and write a short program that tells them what to do. | spectrum | connect an Arduino to all kinds of sensors, lights, motors, and other devices and use easy-to-learn software to program how your creation will behave
 d| spectrum | The first prototype board, made in 2005, was a simple design, and it wasn't called Arduino.
 d| wiring | at the Interaction Design Institute Ivrea (IDII) in Italy
 t| made
@@ -499,8 +554,12 @@ s| Within months the company dropped its old name, DotCloud, and its old plan, a
 <| soft-chroot | It grew out of an older trick that locks a program in one folder, so that it sees only the files inside. | borg | the first containers just provided isolation of the root file system (via chroot)
 <| free-software | It uses parts of Linux, which many people had added over the years. | w:Docker (software) | Docker uses the resource isolation features of the Linux kernel
 
-@soft-container-fleet | One boss for thousands of containers | 2014 | 2014 | Google, US | soft | Kubernetes, a program that decides which computer runs which container, and keeps them all running.
+@soft-container-fleet | Kubernetes, a manager for programs | 2014 | 2014 | Google, US | soft | Kubernetes, a program that decides which computer runs which container, and keeps them all running.
+a| One boss for thousands of containers
 =| w:Kubernetes | selects the node that an unscheduled pod (the basic unit of workloads to be scheduled) runs on | w:Kubernetes | If the Deployment controller finds that only two instances are running ... it schedules the creation of an additional instance
+x| Kubernetes is a program that looks after other programs: it starts them on a large group of computers and keeps them running. | w:Kubernetes | container orchestration system for automating software deployment, scaling, and management | w:Kubernetes | assembles one or more computers, either virtual machines or bare metal, into a cluster
+x| Each program comes packed in a "container", and if one stops, Kubernetes starts another. | w:Kubernetes | which can run workloads in containers | w:Kubernetes | it schedules the creation of an additional instance of that pod
+x| Its makers had seen that customers paid for many computers and used very little of them. | k8sorigin | customers were paying for a lot of CPUs, but their utilization rates were extremely low
 d| k8sten | on June 6th, 2014, the first commit of Kubernetes was pushed to GitHub | k8sten | the subsequent announcement of the project in a June 10th keynote
 t| made
 s| Google had run its own services this way for years, with a private system called Borg. | k8sorigin | We built a cluster management system called Borg, which runs hundreds of thousands of jobs

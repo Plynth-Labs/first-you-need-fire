@@ -16,8 +16,12 @@ s| Vojtěch Jarník wrote to him in 1929 with another way: start with one place 
 ~| power-station | A company that sold electric power asked how to build its network of wires at the least cost. | schrijver-history | asking for the most economical construction of an electric power network
 <| long-power-line | The map of a power network was the first puzzle of this kind, with towns as points and wires as lines. | boruvka-origins | convinced authorities to build public high voltage trasmission lines
 
-@soft-linear-planning | Best plan under limits | 1939 | 1939 | Leningrad, now St Petersburg | soft | Leonid Kantorovich finds a way to get the most out of machines and materials that are limited.
+@soft-linear-planning | Linear programming | 1939 | 1939 | Leningrad, now St Petersburg | soft | Leonid Kantorovich finds a way to get the most out of machines and materials that are limited.
+a| Best plan under limits
 =| kantorovich-life | distributing some initial raw materials in order to maximize equipment productivity under certain restrictions
+x| Linear programming is a method in mathematics for finding the best plan, such as the one with the most profit or the lowest cost. | w:Linear programming | is a method to achieve the best outcome (such as maximum profit or lowest cost) in a mathematical model
+x| A plywood maker wanted to get the most work out of its machines with the raw materials it had. | kantorovich-life | consultant for the Laboratory of the Plywood Trust | kantorovich-life | distributing some initial raw materials in order to maximize equipment productivity under certain restrictions
+x| The known way was to compare many possible plans with one another, but even a simple problem had far too many of them. | kantorovich-life | to compare the function values in the polytope vertices lost its force since the vertices number was enormous even in very simple problems
 d| kantorovich-life | In 1939, the Leningrad University Press printed my booklet called The Mathematical Method of Production Planning and Organization
 t| thought
 s| It began when a plywood trust asked a mathematics professor for advice. | kantorovich-life | I acted as a consultant for the Laboratory of the Plywood Trust in a very special extreme problem
@@ -28,6 +32,10 @@ s| The West did not hear of it for many years, and found it again by itself. | k
 
 @soft-merge-sort | Sorting by merging | 1945 | 1945 | United States | soft | John von Neumann writes a program that joins two sorted lists into one sorted list.
 =| knuth-first-program | merging two strings of records that have been sorted separately into a single sorted sequence
+x| Merge sort is a way for a computer to put a long list in order. | w:Merge sort | is an efficient, general-purpose, comparison-based sorting algorithm | w:Sorting algorithm | is an algorithm that puts elements of a list into an order
+x| It cuts the list into tiny lists, and joins them two by two into longer lists that are in order, until one is left. | w:Merge sort | Divide the unsorted list into n sub-lists, each containing one element | w:Merge sort | Repeatedly merge sublists to produce new sorted sublists until there is only one sublist remaining
+x| John von Neumann chose sorting to find out whether the computer he was planning could steer itself through a hard job. | knuth-first-program | whether or not the proposed instruction set provided a satisfactory means of logical control for complex processes
+x| IBM already had machines for sorting, so he could compare the speed. | knuth-first-program | the existence of IBM's special purpose machines for sorting gave him a standard against which he could measure
 d| knuth-first-program | In 1945, work on computers was classified, due to its connections with military prob- lems.
 d| w:Merge sort | invented by John von Neumann in 1945
 t| thought
@@ -56,9 +64,9 @@ s| Six years later a computer did it in twelve minutes. | dantzig-memorial | In 
 a| Chance made by a sum
 =| random-history | suggested the general idea of an algorithmic RNG with long and known period
 x| The Lehmer random number generator is a short rule with which a computer makes a long row of numbers that look like chance. | w:Pseudorandom number generator | generating a sequence of numbers whose properties approximate the properties of sequences of random numbers | w:Lehmer random number generator | named after D. H. Lehmer
+x| Computers use such numbers to imitate real events and to run games, and reading them from punched cards was too slow for physicists. | w:Pseudorandom number generator | are central in applications such as simulations (e.g. for the Monte Carlo method), electronic games | random-history | For physicists who used electronic computers for large-scale Monte Carlo simulations | random-history | reading the random numbers from punched cards or other external storage devices was too slow
 x| The rule multiplies a number, divides the answer, and keeps what is left over as the next number. | random-history | The multiplicative LCG has transition function xi = axi−1 mod m | w:Modulo | is the remainder of the Euclidean division of a by m
 x| The numbers are not really chance, because the first number settles all the others. | w:Pseudorandom number generator | is not truly random, because it is completely determined by an initial value
-x| People who did sums by hand could take chance numbers from printed tables, but a fast machine needs them faster. | von-neumann-random | In manual computing methods today random numbers are probably being satisfactorily obtained from tables | von-neumann-random | When random numbers are to be used in fast machines, numbers will usually be needed faster
 d| random-history | at Harvard University in September 1949, Lehmer (1951) suggested the general idea
 t| thought
 s| Multiply, divide, keep the remainder, and use it to start the next round. | random-history | The multiplicative LCG has transition function xi = axi-1 mod m
@@ -117,8 +125,12 @@ s| Even with several entries in one drawer, a look inside is far quicker than a 
 ?| He was not alone. A group at IBM had the same idea at about the same time, and Andrei Ershov in the Soviet Union found one form of it by himself in 1957. | knuth-hashing | At about the same time the idea of hashing occurred independently to another group of IBMers | knuth-hashing | Ershov of Russia independently discovered linear open addressing in 1957
 <| computer | A computer does the quick sum and opens the right place in its memory at once. | luhn-hashing | a computer could simply search through the list one number at a time until it found the relevant entry
 
-@soft-round-trip | The salesman's round trip | 1954 | 1954 | California | soft | Three people prove which round trip through 49 American cities is the shortest.
+@soft-round-trip | Traveling salesman problem | 1954 | 1954 | California | soft | Three people prove which round trip through 49 American cities is the shortest.
+a| The salesman's round trip
 =| road-tsp | a certain tour of 49 cities, one in each of the 48 states and Washington, D. C. has the shortest road distance
+x| The traveling salesman problem is a math puzzle: what is the shortest trip that visits every city on a list once and ends where it began? | w:Travelling salesman problem | what is the shortest possible route that visits each city exactly once and returns to the origin city
+x| One could try every order of the cities, but with only 20 cities there are already too many orders to try. | w:Travelling salesman problem | The most direct solution would be to try all permutations | w:Travelling salesman problem | this solution becomes impractical even for only 20 cities
+x| The answer matters outside math too: one man worked on the puzzle when he had to plan routes for school buses. | road-tsp | I tried to solve the problem in connection with the work by Bob Singleton and me on school bus routing
 d| tsp-records | Dantzig, Fulkerson, and Johnson's solution of a 49-city problem in 1954
 d| schrijver-history | a seminal paper by the RAND researchers Dantzig, Fulkerson, and Johnson
 t| thought
@@ -128,8 +140,12 @@ s| Fifty-two years later the record stood at 85,900 stops. | tsp-records | up th
 W| 122 | A handbook for salesmen had put the question in 1832. The proof for 49 cities came only with the mathematics of best plans. | schrijver-history | the problem was formulated in a 1832 manual for the successful traveling salesman | road-tsp | By an ingenious application of linear programming
 <| soft-simplex | They solved it with linear programming, the method of working out the best plan under many limits. | road-tsp | By an ingenious application of linear programming
 
-@soft-max-flow | How much a network can carry | 1955 | 1955 | Santa Monica, California | soft | Lester Ford and Ray Fulkerson work out the most that a network can carry from one place to another.
+@soft-max-flow | Max-flow min-cut theorem | 1955 | 1955 | Santa Monica, California | soft | Lester Ford and Ray Fulkerson work out the most that a network can carry from one place to another.
+a| How much a network can carry
 =| schrijver-rail | find a maximal flow from one given city to the other
+x| The max-flow min-cut theorem is a rule in mathematics that tells how much a network, such as water pipes or railroads, can carry. | w:Max-flow min-cut theorem | states that in a flow network, the maximum amount of flow passing from the source to the sink is equal to
+x| Think of pipes from a lake to a city: the narrowest set of pipes that you would have to cut to stop all the water sets the limit. | w:Max-flow min-cut theorem | limited by the smallest total capacity of any set of pipes that, if cut, would completely isolate the reservoir from the city
+x| The question came from railroads: each line can carry only so much, and somebody wanted to know the most that could go from one city to another. | schrijver-rail | each link of the network has a number assigned to it representing its capacity | schrijver-rail | find a maximal flow from one given city to the other
 d| schrijver-rail | was published in a RAND Report dated only later that year (December 29, 1955)
 d| schrijver-rail | The RAND Corporation, Santa Monica, California, [29 December] 1955
 t| thought
@@ -157,8 +173,12 @@ s| He used 64 Dutch cities, because six ones and zeros are enough to name each o
 ?| He was not alone: a group of seven described the same method in print in 1957, after he had found it but before he printed it. | schrijver-history | This was described by Leyzorek, Gray, Johnson, Ladew, Meaker, Petry, and Seitz [1957] and Dijkstra [1959].
 <| computer | It was worked out for a new, reliable computer, on which a harder program could be tried. | dijkstra-interview | for the more reliable ARMAC I could try something more ambitious
 
-@soft-turning-digits | Angles from shifts and adds | 1956 | Reported 1956, printed 1959 | US | soft | Jack Volder finds how to work out sines and angles with nothing but adding and shifting digits.
+@soft-turning-digits | CORDIC, a way to compute angles | 1956 | Reported 1956, printed 1959 | US | soft | Jack Volder finds how to work out sines and angles with nothing but adding and shifting digits.
+a| Angles from shifts and adds
 =| cordic-calculators | using only adders and shifters and that does not require a multiplier
+x| CORDIC is a list of steps by which a simple computer works out sines, numbers that link the angle in a triangle to its sides. | w:CORDIC | is a simple and efficient algorithm to calculate trigonometric functions | w:Trigonometric functions | relate an angle of a right-angled triangle to ratios of two side lengths
+x| It was thought up for the computer that helped an airplane find its way, because the device used until then was slower and less exact. | w:CORDIC | to replace the analog resolver in the B-58 bomber's navigation computer with a more accurate and faster real-time digital solution
+x| A computer that has no part for multiplying can use it: adding, taking away, shifting digits and a small table are enough. | w:CORDIC | commonly used when no hardware multiplier is available | w:CORDIC | the only operations they require are addition, subtraction, bitshift and lookup tables
 d| cordic-calculators | Volder wrote a first internal report about CORDIC in 1956 and finally published a final paper in the 1959 Proceedings
 d| w:CORDIC | CORDIC was conceived in 1956 by Jack E. Volder
 t| thought
@@ -167,8 +187,12 @@ s| Pocket calculators have used it since the HP-35 to find logarithms and sines.
 s| Henry Briggs had written down something close to it in 1624, for people who worked out tables of logarithms by hand. | cordic-calculators | way back in 1624!) has described a method in his "Arithmetica Logarithmica" that is close to Volder's approach | hp-journal-1972 | method first described in 1624 by Henry Briggs in 'Arithmetica Logarithmica'
 <| computer | It was made for a computer that had to fly, where adding and shifting were the natural steps. | cordic-calculators | working for the firm CONVAIR to realize an airborne computer
 
-@soft-block-code | Mending whole bursts of errors | 1960 | 1960 | Massachusetts, US | soft | Irving Reed and Gustave Solomon add a few extra numbers to a message so that a damaged stretch can be rebuilt.
+@soft-block-code | Reed-Solomon code (error correction) | 1960 | 1960 | Massachusetts, US | soft | Irving Reed and Gustave Solomon add a few extra numbers to a message so that a damaged stretch can be rebuilt.
+a| Mending whole bursts of errors
 =| reed-solomon | makes Reed-Solomon codes particularly good at dealing with "bursts" of errors
+x| A Reed-Solomon code is a way to add a few extra numbers to a message, so that a computer can repair it when parts arrive wrong. | reed-solomon | an approach that adds only a few extra bits to a given message | reed-solomon | form the core of current error-correcting techniques for everything from computer hard disk drives to CD players
+x| The simplest way to be safe is to send everything several times, but that makes the message much too long. | reed-solomon | the simplest error-correcting code is simply to repeat everything several times | reed-solomon | would defeat the purpose of high-speed, high-density information processing
+x| This code works on groups of digits, not on single ones, so it can mend many errors that stand side by side. | reed-solomon | based on groups of bits--such as bytes--rather than individual 0s and 1s | reed-solomon | particularly good at dealing with "bursts" of errors
 d| reed-solomon | a five-page paper that appeared in 1960 in the Journal of the Society for Industrial and Applied Mathematics
 d| reed-solomon | then staff members at MIT's Lincoln Laboratory
 t| thought
@@ -178,8 +202,13 @@ s| It is also why a scratched compact disc still plays. | reed-solomon | They ma
 <| error-code | It is a code like the one that mends a single wrong digit, changed so that a whole burst of errors can be mended. | reed-solomon | Richard Hamming introduced an elegant approach to single-error correction and double-error detection
 <| information-theory | The theory of messages had shown that sure messages over a bad line are possible, and this code puts that into practice. | reed-solomon | The basic theory of reliable digital communication had been set forth by Claude Shannon in the late 1940s.
 
-@soft-fast-multiply | Multiplying faster than at school | 1960 | Found 1960 | Moscow | soft | A young mathematician finds a way to multiply long numbers with far fewer steps than the one taught in school.
+@soft-fast-multiply | Karatsuba multiplication | 1960 | Found 1960 | Moscow | soft | A young mathematician finds a way to multiply long numbers with far fewer steps than the one taught in school.
+a| Multiplying faster than at school
 =| multiply-quanta | substitute a small number of additions and subtractions for a large number of multiplications
+x| Karatsuba multiplication is a quick way to multiply very long numbers. | w:Karatsuba algorithm | is a fast multiplication algorithm for integers
+x| In the way taught at school, every digit of one number is multiplied by every digit of the other. | multiply-quanta | multiply every digit in the bottom number by every digit in the top number | multiply-quanta | The grade school or
+x| Two numbers of 100 digits need 10,000 small multiplications that way, and with millions of digits it bogs down. | multiply-quanta | 100-digit numbers require 10,000 multiplications | multiply-quanta | it bogs down when we're multiplying numbers with millions or billions of digits
+x| Karatsuba cuts the numbers into parts and does a few easy additions in place of many multiplications. | multiply-quanta | substitute a small number of additions and subtractions for a large number of multiplications | multiply-quanta | breaking up the digits of a number
 d| multiply-seville | In the autumn of 1960 a seminar on problems in cybernetics was held at the Faculty of Mechanics and Mathematics of Moscow University
 t| thought
 s| The great mathematician Andrey Kolmogorov told his seminar that no faster way existed. | multiply-quanta | Kolmogorov asserted that there was no general procedure for doing multiplication that required fewer than n2 steps.
@@ -203,8 +232,13 @@ s| His first idea was too slow, and this was his second. | hoare-interview | tho
 s| He could not make it work as a program until he met a language in which a step can call itself. | quicksort-stanford | he was not able to successfully code quicksort using Mercury Autocode
 <| soft-algol | The Algol language let a procedure call itself, and quicksort works by calling itself on the two smaller lists. | quicksort-stanford | Algol 60 allowed for recursion (the ability of a procedure to call itself).
 
-@soft-balanced-tree | A search tree that stays level | 1962 | 1962 | Moscow | soft | Two mathematicians make a branching index that levels itself after each new entry, so every search stays short.
+@soft-balanced-tree | AVL tree (self-leveling search tree) | 1962 | 1962 | Moscow | soft | Two mathematicians make a branching index that levels itself after each new entry, so every search stays short.
+a| A search tree that stays level
 =| w:AVL tree | if at any time they differ by more than one, rebalancing is done to restore this property
+x| An AVL tree is a way to keep things in order in a computer's memory, so that any one of them can be found quickly. | w:AVL tree | is a self-balancing binary search tree | w:Binary search tree | allow binary search for fast lookup, addition, and removal of data items
+x| Each item is a fork: smaller ones hang on the left and larger ones on the right, so a search goes one way at every fork. | w:Search tree | greater than any keys in subtrees on the left, and less than any keys in subtrees on the right
+x| A plain search tree can grow taller without limit as items are added, and that makes the slowest searches long. | w:Binary search tree | To address the boundless increase of the tree height with arbitrary insertions and deletions | w:Binary search tree | introduced to bound the worst lookup complexity
+x| This one repairs itself as soon as one side is more than one step taller. | w:AVL tree | if at any time they differ by more than one, rebalancing is done
 d| avl-nist | An algorithm for the organization of information, Doklady Akademii Nauk SSSR, 146:263-266, 1962 (Russian)
 d| ithistory-adelson | Institute for Theoretical and Experimental Physics in Moscow
 t| thought
@@ -213,8 +247,12 @@ s| Its name, AVL, comes from its makers, Georgy Adelson-Velsky and Evgenii Landi
 s| Adelson-Velsky went on to help write Kaissa, which won the first computer chess championship in 1974. | adelson-velsky | primary author of Kaissa, winner of the first computer chess championship 1974 in Stockholm
 <| computer | The tree stands in the memory of a computer, which moves its branches after each new entry. | adelson-velsky | a deep study of the problems of information organization in computer memory
 
-@soft-sparse-check-code | A code decades too early | 1960 | Thesis 1960, printed 1962 | Massachusetts, US | soft | Robert Gallager invents a code that lets a receiver mend a noisy message by many small checks and better and better guesses.
+@soft-sparse-check-code | LDPC code, a code that mends errors | 1960 | Thesis 1960, printed 1962 | Massachusetts, US | soft | Robert Gallager invents a code that lets a receiver mend a noisy message by many small checks and better and better guesses.
+a| A code decades too early
 =| gallager-mit | Iterative techniques involve making a first guess of what a received bit might be and giving it a weight according to how reliable it was
+x| An LDPC code is an error-correcting code: extra bits are sent along with a message, so that the receiver can find and mend mistakes. | gallager-mit | extra bits that contain information about message bits | w:Error correction code | allows the receiver not only to detect errors that may occur anywhere in the message, but often to correct a limited number of errors
+x| Such codes are wanted because electrical noise on phone lines and radio spoils messages. | gallager-mit | such as phone lines or radio bands — were particularly susceptible to the electrical or electromagnetic disruptions known as
+x| Robert Gallager, who invented these codes, wanted simpler work for the receiver, but it was still too much for the machines of the 1960s. | gallager-mit | simplifying the decoding process was his motive in creating the codes | gallager-mit | was simply too complicated for 1960s-era technology | gallager-mit | they were introduced in the MIT doctoral thesis of Robert Gallager
 d| mackay-neal | In 1962, Gallager reported work on binary codes defined in terms of low density parity check matrices
 d| gallager-mit | since 1960, when they were introduced in the MIT doctoral thesis of Robert Gallager
 t| thought
@@ -226,8 +264,13 @@ W| 30 | The idea was in print by 1962, but it lay almost forgotten for more than
 ~| information-theory | Shannon proved that codes close to the limit must exist but did not show how to find one, so people looked for one. | gallager-mit | Shannon proved that codes approaching that limit must exist. But he didn't show how to find them.
 <| error-code | It is a new kind of code that finds and mends wrong bits, as the first one did. | road-to-capacity | we trace the evolution of channel coding from Hamming codes to capacity-approaching codes
 
-@soft-edit-distance | How far apart two words are | 1965 | 1965 | Soviet Union | soft | Vladimir Levenshtein counts the fewest letters to add, drop or change to turn one word into another.
+@soft-edit-distance | Levenshtein distance | 1965 | 1965 | Soviet Union | soft | Vladimir Levenshtein counts the fewest letters to add, drop or change to turn one word into another.
+a| How far apart two words are
 =| nist-edit-distance | The smallest number of insertions, deletions, and substitutions required to change one string or tree into another.
+x| The Levenshtein distance is a number that says how different two words are. | w:Levenshtein distance | is a string metric for measuring the difference between two sequences
+x| You count the fewest letters that must be put in, taken out or changed to make one word into the other. | w:Levenshtein distance | it is the minimum number of single-symbol edits | nist-edit-distance | The smallest number of insertions, deletions, and substitutions required to change one string or tree into another
+x| From "kitten" to "sitting" the distance is 3. | w:Levenshtein distance | The Levenshtein distance between kitten and sitting is 3
+x| It is named after Vladimir Levenshtein, a Soviet mathematician who was studying codes that can mend a message in which signs were lost or added. | levenshtein-1965 | Binary codes capable of correcting deletions, insertions, and reversals | w:Levenshtein distance | The distance is named after Soviet mathematician Vladimir Levenshtein
 d| levenshtein-1965 | Doklady Akademii Nauk SSSR, 1965, Volume 163, Number 4
 d| w:Levenshtein distance | Vladimir Levenshtein, who introduced it in 1965 in the context of error-correcting codes
 t| thought
@@ -270,8 +313,13 @@ s| It now finds roads for drivers, and it is used in computer games. | nilsson-q
 <| soft-shortest-path | It still finds the shortest path as the older method does, but tries first what seems to lead towards the goal. | nilsson-quest | they were guaranteed to find shortest paths when used to solve Shakey's navigation problems. However, they could be computationally inefficient
 <| computer | The method ran on the large computers that controlled the robot. | chm-shakey | Shakey used the two-way radio link to communicate with the large computers that controlled it.
 
-@soft-maybe-filter | Certainly not, or maybe | 1970 | 1970 | Massachusetts, US | soft | Burton Bloom makes a tiny list that can say "certainly not here" or "perhaps here".
+@soft-maybe-filter | Bloom filter | 1970 | 1970 | Massachusetts, US | soft | Burton Bloom makes a tiny list that can say "certainly not here" or "perhaps here".
+a| Certainly not, or maybe
 =| bloom-1970 | allowing a small number of test messages to be falsely identified as members of the given set will permit a much smaller
+x| A Bloom filter is a very small table in a computer that tells whether a thing may be in a big collection. | w:Bloom filter | is a space-efficient probabilistic data structure | w:Bloom filter | used to test whether an element is a member of a set
+x| It gives one of two answers: "possibly in it" or "certainly not in it". | w:Bloom filter | a query returns either "possibly in set" or "definitely not in set"
+x| An exact table was too big for the computer's quick memory and had to lie on a slow disk. | bloom-1970 | in core, where it can be processed quickly, or having to put it on a slow access bulk storage device such as a disk | bloom-1970 | a need for hash areas too large to be core resident
+x| Bloom let the table make a few mistakes, and then it could be small enough. | bloom-1970 | By allowing a few words to be falsely identified | bloom-1970 | might be made small enough to fit in core
 d| bloom-1970 | Volume 13 / Number 7 / July, 1970
 d| bloom-1970 | Computer Usage Company, Newton Upper Falls, Mass.
 t| thought
@@ -282,8 +330,13 @@ s| The small list says when a trip to the slow disk is worth making. | bloom-197
 ~| core-memory | The fast memory was far too small for a whole dictionary, so a tiny list that stands for it is useful. | bloom-1970 | Suppose this dictionary is too big to fit in available core
 ~| hard-disk | A look in the disk is slow, so a tiny list that says "certainly not here" saves many looks. | bloom-1970 | a slow access bulk storage device such as a disk
 
-@soft-disk-tree | An index made for disks | 1970 | 1970 | US | soft | Rudolf Bayer and Edward McCreight make an index in wide, shallow layers, so that a huge file needs only a few looks at the disk.
+@soft-disk-tree | B-tree (an index for disks) | 1970 | 1970 | US | soft | Rudolf Bayer and Edward McCreight make an index in wide, shallow layers, so that a huge file needs only a few looks at the disk.
+a| An index made for disks
 =| btree-1970 | the index must be kept on some pseudo random access backup store like a disc or a drum
+x| A B-tree is a way to arrange an index, the list that tells a computer where each record is, on a disk. | btree-1970 | The pages of the index are organized in a special data-structure, so-called B-trees | btree-1970 | the index must be kept on some pseudo random access backup store like a disc or a drum
+x| A big index did not fit in the computer's fast memory, and each look at the disk meant a long wait. | btree-1970 | only rather small parts of it can be kept in main store at one time | btree-1970 | which have a rather long access or wait time
+x| So the index is cut into pages of one size, and each page holds many entries. | btree-1970 | in pages of fixed size capable of holding up to
+x| It stays in order while records are added and taken away. | btree-1970 | The natural order of the keys is maintained | btree-1970 | as the file grows and contracts
 d| btree-1970 | BOEING SCIENTIFIC RESEARCH LABORATORIES July 1970
 t| thought
 s| The index is cut into pages, and each page holds many entries. | btree-1970 | The index is organized in pages of fixed size capable of holding up to 2k keys
@@ -295,9 +348,9 @@ s| It never needs a big tidy-up, because it grows and shrinks with the file. | b
 a| Easy to check, hard to find
 =| clay-p-np | If you give me a solution, I can easily check that it is correct. But I cannot so easily find a solution.
 x| P versus NP is an open question, not a machine: if an answer is quick to check, is it always quick to find? | w:P versus NP problem | is a major unsolved problem in theoretical computer science | w:P versus NP problem | a proposed positive answer can be quickly verified can also be quickly solved
+x| People care because a proof that says yes could lead to fast methods for important problems. | w:P versus NP problem | could have stunning practical consequences if the proof leads to efficient methods for solving some of the important problems in NP
 x| Say you must pick 100 out of 400 students, and you have a list of pairs who must not both be picked. | clay-p-np | only one hundred of the students will receive places | clay-p-np | choosing one hundred students from the four hundred applicants | clay-p-np | list of pairs of incompatible students, and requested that no pair from this list appear in your final choice
-x| If somebody shows you a finished choice, it is easy to check, but it seems very hard to make one yourself. | clay-p-np | it is easy to check if a given choice of one hundred students proposed by a coworker is satisfactory | clay-p-np | the task of generating such a list from scratch seems to be so hard as to be completely impractical
-x| No computer could ever try out all the possible choices, for there are more of them than there are atoms in the known universe. | clay-p-np | no future civilization could ever hope to build a supercomputer capable of solving the problem by brute force | clay-p-np | is greater than the number of atoms in the known universe
+x| A finished choice is easy to check, but it seems very hard to make one yourself. | clay-p-np | it is easy to check if a given choice of one hundred students proposed by a coworker is satisfactory | clay-p-np | the task of generating such a list from scratch seems to be so hard as to be completely impractical
 d| clay-p-np | Stephen Cook and Leonid Levin formulated the P (i.e., easy to find) versus NP (i.e., easy to check) problem independently in 1971
 d| trakhtenbrot | Levin reported his results in 1971 in Moscow
 d| cook-turing-award | leaving there in 1970 to take the position of Associate Professor in Computer Science at the University of Toronto
@@ -323,10 +376,9 @@ s| It spread only in the 1980s, partly because it needs so much computing power.
 @soft-random-prime-test | Miller-Rabin test for prime numbers | 1976 | 1976 | US and Israel | soft | Michael Rabin tests a huge number with random picks and says "prime" with a tiny, known chance of being wrong.
 a| Almost sure it is prime
 =| rabin-1977 | with a certain controllable miniscule probability of error
-x| The Miller-Rabin test is a quick way for a computer to find out whether a number is prime, with a small chance of a mistake. | w:Prime number | which is fast but has a small chance of error
+x| The Miller-Rabin test is a quick way for a computer to find out whether a number is prime, with a small chance of a mistake. | w:Prime number | include the Miller–Rabin primality test, which is fast but has a small chance of error
+x| New ways to sign a message with numbers needed very large primes, and with the usual tests even the strongest computers failed on numbers of any great size. | rabin-1977 | recently evolved digitalized signature systems are based on the easy availability of large primes | rabin-1977 | arbitrary large integers defy even the most powerful computers, when tested by the conventional methods
 x| A prime is a number such as 5, which you cannot get by multiplying two smaller whole numbers. | w:Prime number | that is not a product of two smaller natural numbers | w:Prime number | 5 is prime because the only ways of writing it as a product
-x| The simplest test tries to divide by one number after another, and that is slow. | w:Primality test | check whether it is divisible by any prime number from 2 to n | w:Prime number | A simple but slow method of checking the primality
-x| This one only asks whether the number behaves in a way in which every prime is known to behave. | w:Miller–Rabin primality test | checks whether a specific property, which is known to hold for prime values, holds for the number under testing
 d| rabin-1977 | Academic Press, New York, 1976
 d| rabin-1977 | Hebrew University, Jerusalem, Israel, and Massachusetts Institute of Technology
 d| miller-1976 | Received October 20, 1975; revised January 30, 1976
@@ -339,8 +391,13 @@ s| Soon the test was needed: new ways to sign a message by number run on large p
 <| computer | The random picks and the long sums are done by a computer. | rabin-1977 | arbitrary large integers defy even the most powerful computers, when tested by the conventional methods
 <| chance | The test picks numbers at random, and the sums of chance say how likely a wrong answer is. | rabin-1977 | uses randomization within the computation | rabin-1977 | the probability of error is at most
 
-@soft-text-search | Finding a word fast | 1977 | 1977 | California, US | soft | Two papers show how a computer can find a word in a long text without looking at every letter again and again.
+@soft-text-search | Text search (string-searching algorithm) | 1977 | 1977 | California, US | soft | Two papers show how a computer can find a word in a long text without looking at every letter again and again.
+a| Finding a word fast
 =| boyer-moore | in most cases, not all of the first i characters of string are inspected
+x| A string-searching algorithm is a list of steps by which a computer finds a word in a longer text. | w:Knuth–Morris–Pratt algorithm | is a string-searching algorithm that searches for occurrences of a "word" W within a main "text string" S
+x| Programs for writing need it, because they often have to search a text for a word. | knuth-morris-pratt | Text-editing programs are often required to search through a string of characters
+x| The plain way is to try the word at every place in the text, one after the other. | knuth-morris-pratt | The obvious way to search for a matching pattern is to try searching at every starting position of the text
+x| Of the two new ways, one never goes back in the text, and the other often jumps far ahead. | knuth-morris-pratt | without "backing up" the input text | boyer-moore | often allows the algorithm to proceed in large jumps through the text being searched
 d| knuth-morris-pratt | SIAM J. COMPUT. Vol. 6, No. 2, June 1977
 d| boyer-moore | Xerox Palo Alto Research Center
 t| thought
@@ -367,8 +424,11 @@ s| A second version, of 1978, went into GIF pictures. | ziv-spectrum | the two r
 ~| soft-prefix-code | The usual older method had to read the file twice, and this one reads it only once. | ziv-spectrum | The state of the art in lossless data compression at the time was Huffman coding. ... It requires two passes through a data file
 <| information-theory | The theory of messages had set the limit that this way of shrinking files aims at. | ziv-spectrum | a target defined by something known as the Shannon entropy
 
-@soft-slow-cooling | Solving by slow cooling | 1983 | 1983 | New York, US | soft | Three people at IBM treat a hard puzzle like hot metal: shake it a lot at first, then less and less, until it settles well.
+@soft-slow-cooling | Simulated annealing (solving by slow cooling) | 1983 | 1983 | New York, US | soft | Three people at IBM treat a hard puzzle like hot metal: shake it a lot at first, then less and less, until it settles well.
 =| annealing-1983 | A detailed analogy with annealing in solids provides a framework
+x| Simulated annealing is a method by which a computer looks for a very good answer to a puzzle that has a huge number of answers. | w:Simulated annealing | is a probabilistic technique for approximating the global optimum of a given function | w:Simulated annealing | in a large search space for an optimization problem
+x| One such puzzle is the shortest round trip through many cities: an exact answer could be found for a few hundred cities at most. | annealing-1983 | one must plan the salesman's route, which will pass through each city once | annealing-1983 | exact solutions can be attempted only on problems involving a few hundred cities or less
+x| The name comes from the way people grow a crystal: they melt a material and cool it slowly, and the computer copies that with numbers. | annealing-1983 | are done by careful annealing, first melting the substance, then lowering the temperature slowly | annealing-1983 | consists of first "melting" the system being optimized at a high effective temperature
 d| annealing-1983 | 13 May 1983, Volume 220, Number 4598
 d| annealing-1983 | IBM Thomas J. Watson Research Center, Yorktown Heights, New York
 t| thought
@@ -379,8 +439,13 @@ s| Vlado Černý in Bratislava had the same idea alone, and read of theirs in th
 <| soft-random-walk-sampling | The random steps come from a method for atoms at a set heat, made in 1953. | annealing-1983 | Metropolis et al. (8), in the earliest days of scientific computing, introduced a simple algorithm
 ~| chip | Makers of computers had to decide which circuits go on which chip and how the wires run, and this method does that. | annealing-1983 | a number of problems arising in optimal design of computers. Applications to partitioning, component placement, and wiring
 
-@soft-inside-route | Through the middle | 1984 | 1984 | US | soft | Narendra Karmarkar solves huge planning problems by cutting through the inside of the space of answers instead of walking its edges.
+@soft-inside-route | Karmarkar's algorithm | 1984 | 1984 | US | soft | Narendra Karmarkar solves huge planning problems by cutting through the inside of the space of answers instead of walking its edges.
+a| Through the middle
 =| shanno-interior | proceeds in the interior of the solution space polytope instead of on the surface (as does the simplex method)
+x| Karmarkar's algorithm is a way for a computer to find the best plan when there are limits, such as the lowest cost. | shanno-interior | which allocates resources optimally subject to constraints | w:Linear programming | such as maximum profit or lowest cost | w:Linear programming | Narendra Karmarkar introduced a new interior-point method
+x| Think of all possible plans as a solid shape with flat sides and corners. | shanno-interior | the interior of the solution space polytope
+x| The older method goes from corner to corner, which can take very long for some problems. | shanno-interior | as the simplex method proceeds from one vertex of the feasible region defined by the constraints to a neighboring vertex | shanno-interior | it can be quite inefficient for some problems
+x| This one goes through the inside, and a faster method also means that bigger problems can be solved. | shanno-interior | proceeds in the interior of the solution space polytope instead of on the surface | schrijver-karmarkar | would allow one to solve larger LP-problems than before
 d| schrijver-karmarkar | In April 1984, at the 16th Annual ACM Symposium on Theory of Computing
 t| thought
 s| It was front page news. | schrijver-karmarkar | on the front page of the New York Times
@@ -390,8 +455,13 @@ s| Leonid Khachiyan's Soviet method of 1979 was fast on paper but slow in use. |
 ~| soft-simplex | The simplex method was the usual way to solve such problems, and this new way ran about 50 times faster. | schrijver-karmarkar | about 50 times faster than Dantzig's classical
 <| memory | Working through the inside takes much computer memory, and cheap chips of memory made large problems possible to try. | shanno-interior | The computers at the time this research was done had such limited memories that this work had not yet been undertaken.
 
-@soft-turbo-code | Two guesses that help each other | 1993 | 1993 | Brest, France | soft | Two decoders each guess the damaged message, swap their doubts and guess again, until they agree.
+@soft-turbo-code | Turbo code (error correction) | 1993 | 1993 | Brest, France | soft | Two decoders each guess the damaged message, swap their doubts and guess again, until they agree.
+a| Two guesses that help each other
 =| turbo-spectrum | The two decoders, then, can exchange reliability information in an iterative way to improve their own decoding.
+x| A turbo code is a way to send computer data so that the receiver can repair what noise has spoiled on the way. | turbo-spectrum | their error-correction coding scheme, which has since been dubbed turbo codes | turbo-spectrum | extra bits-called parity bits-that would help identify and correct errors at the receiving end
+x| The best codes before it usually needed more than twice as strong a signal as the theory said was enough. | turbo-spectrum | before turbo codes, even the best codes usually required more than twice the transmitting power that Shannon's law said was necessary
+x| The sender adds two sets of check numbers, made from the same data in a different order. | turbo-spectrum | the two strings of parity bits refer to the very same data; it's just that the bits are arranged in a different order
+x| At the other end two decoders each use one set, and they help each other. | turbo-spectrum | two encoders at one end and two decoders at the other | turbo-spectrum | the reliability information of one decoder is useful to the other and vice versa
 d| turbo-spectrum | 1993 IEEE International Conference on Communications in Geneva
 d| turbo-spectrum | Bretagne in Brest, France
 t| thought
@@ -402,8 +472,12 @@ s| Punya Thitimajshima signed the first paper with them. | road-to-capacity | Be
 <| feedback-amplifier | It takes over the idea of feeding a sample of the result back in, as amplifiers do, to correct mistakes. | turbo-spectrum | In amplifiers, a sample of the output signal is routinely fed back to the input
 <| soft-likely-path | It grew from a plan to put the older way of finding the likeliest message on a chip, in a form that says how sure it is. | road-to-capacity | it would be interesting to implement the SOVA decoder in silicon
 
-@soft-block-sort-compression | Shuffle first, then shrink | 1994 | 1994 | Palo Alto, California | soft | Michael Burrows and David Wheeler reorder a block of text so that like letters sit together, and then it shrinks well.
+@soft-block-sort-compression | Burrows-Wheeler transform (text shuffling) | 1994 | 1994 | Palo Alto, California | soft | Michael Burrows and David Wheeler reorder a block of text so that like letters sit together, and then it shrinks well.
+a| Shuffle first, then shrink
 =| burrows-wheeler | The transformation does not itself compress the data, but reorders it to make it easy to compress
+x| The Burrows-Wheeler transform is a way to put the letters of a text into a new order, so that a computer can shrink the text more easily. | burrows-wheeler | does not itself compress the data, but reorders it to make it easy to compress
+x| The order can be turned back, so nothing of the text is lost. | burrows-wheeler | applying a reversible transformation to a block of input text | burrows-wheeler | A Block-sorting Lossless Data Compression Algorithm
+x| It worked about as fast as the quick ways to shrink a text, and shrank it almost as well as the best ones. | burrows-wheeler | achieves speed comparable to algorithms based on the techniques of Lempel and Ziv, but obtains compression close to the best statistical modelling techniques
 d| burrows-wheeler | M. Burrows and D.J. Wheeler May 10, 1994
 d| burrows-wheeler | Palo Alto, California
 t| thought
@@ -414,8 +488,8 @@ s| Wheeler had found the trick in 1983, but it stayed unpublished for eleven yea
 @soft-quantum-factoring | Shor's algorithm, for splitting numbers | 1994 | 1994 | New Jersey, US | soft | Peter Shor shows that a quantum computer, if one were built, could quickly split a large number into its primes.
 a| A method with no machine
 =| shor-quanta | could break large numbers into their prime factors far faster than any ordinary classical machine
-x| Shor's algorithm is a list of steps by which a quantum computer can find the primes that multiply together to a given number. | w:Shor's algorithm | is a quantum algorithm for finding the prime factors of an integer
-x| For 15 they are 3 and 5, but for a very large number the search is thought to be hopeless on ordinary computers. | w:Integer factorization | 15 is a composite number because 15 = 3 · 5 | shor-quanta | factoring large numbers is so computationally difficult as to be effectively impossible
+x| Shor's algorithm is a list of steps by which a quantum computer can find the primes that multiply together to a given number, such as 3 and 5 for 15. | w:Shor's algorithm | is a quantum algorithm for finding the prime factors of an integer | w:Integer factorization | 15 is a composite number because 15 = 3 · 5
+x| Secret messages on the internet were thought safe because nobody could do this with very large numbers, so a quick way could break them open. | shor-quanta | public-key cryptography relied on the assumption that factoring large numbers is so computationally difficult as to be effectively impossible | w:Shor's algorithm | could be used to break public-key cryptography schemes
 x| A quantum computer is a machine that computes by the odd rules of quantum physics, the science of atoms and smaller things. | shor-quanta | computer that exploited the quirks of quantum physics | w:Quantum mechanics | the behaviors it models typically occur at and below the scale of atoms
 d| shor-quanta | In 1994, Peter Shor discovered a quantum algorithm that can factor large numbers quickly.
 d| shor-paper | AT&T Research, Room 2D-149, 600 Mountain Ave., Murray Hill, NJ
@@ -427,8 +501,13 @@ s| In 2001 seven atoms in a molecule served as one, and it found that 15 is 3 ti
 ~| public-key | Codes in wide use were safe only because splitting a big number is hard, so a quick way to split one mattered. | shor-paper | They have only become useful because they have been found to be crucial for public-key cryptography
 <| wave-sums | The numbers sought are given away by a pattern that repeats, and the Fourier way finds out how often a thing repeats. | shor-quanta | there exists a periodic function whose periods are related to the number’s prime factors | shor-paper | Fourier transform, which is also the basis for all the fast algorithms on quantum computers discovered to date
 
-@soft-long-random | A very long run of chance | 1997 | 1997 | Japan | soft | Makoto Matsumoto and Takuji Nishimura write a small program whose stream of chance numbers takes unthinkably long to repeat.
+@soft-long-random | Mersenne Twister, a maker of random numbers | 1997 | 1997 | Japan | soft | Makoto Matsumoto and Takuji Nishimura write a small program whose stream of chance numbers takes unthinkably long to repeat.
+a| A very long run of chance
 =| mersenne-paper | provides a super astronomical period
+x| The Mersenne Twister is a rule by which a computer makes numbers that look like throws of dice. | w:Mersenne Twister | is a general-purpose pseudorandom number generator
+x| People need such numbers to imitate real events on a computer and for games. | w:Pseudorandom number generator | PRNGs are central in applications such as simulations (e.g. for the Monte Carlo method), electronic games
+x| The older rules had faults, and only a few were good enough for serious work. | w:Mersenne Twister | created specifically to address most of the flaws found in earlier PRNGs | mersenne-paper | only a few can be used for serious simulations
+x| Its numbers go on for an enormously long time before they repeat. | mersenne-paper | the algorithm provides a super astronomical period
 d| mersenne-home | A random number generator (since 1997/10)
 d| w:Mersenne Twister | developed in 1997 by Makoto Matsumoto
 t| thought
@@ -438,8 +517,13 @@ s| It keeps only 624 numbers in memory while it works. | mersenne-paper | while 
 <| soft-pseudo-random | It is still a sum that makes numbers look like chance, but its run takes far longer to repeat. | mersenne-paper | most short-period linear congruential generators and some of the inversive generators are rejected
 ~| dice-method | Sums that are worked out by chance use up long runs of random numbers, and this makes them for such sums. | mersenne-home | Mersenne Twister is basically for Monte-Carlo simulations
 
-@soft-sure-prime-test | Quite sure it is prime | 2002 | 2002 | Kanpur, India | soft | Three people in India find a quick test that tells for certain whether any number is prime.
+@soft-sure-prime-test | AKS test for prime numbers | 2002 | 2002 | Kanpur, India | soft | Three people in India find a quick test that tells for certain whether any number is prime.
+a| Quite sure it is prime
 =| primes-in-p | We present an unconditional deterministic polynomial-time algorithm that determines whether an input number is prime or composite
+x| The AKS test is a method to find out whether a number is prime, which means that it is not a product of two smaller numbers. | primes-in-p | algorithm that determines whether an input number is prime or composite | w:Prime number | is a natural number greater than 1 that is not a product of two smaller natural numbers
+x| The old way is to try to divide by one number after another, and that takes too many steps. | primes-in-p | if any m divides n then it is composite, otherwise it is prime | primes-in-p | The test, however, is inefficient
+x| Quick tests that use chance can take a number for a prime when it is not one. | w:Primality test | it is possible for a composite number to be reported as prime
+x| The AKS test uses no chance, and for a very long number it needs far fewer steps than the old way. | primes-in-p | We present an unconditional deterministic polynomial-time algorithm | primes-in-p | An efficient test should need only a polynomial
 d| primes-preprint | Indian Institute of Technology Kanpur Kanpur-208016, INDIA August 6, 2002
 t| thought
 s| Codes that keep messages secret need large primes. | primes-in-p | a number of cryptographic protocols need large prime numbers

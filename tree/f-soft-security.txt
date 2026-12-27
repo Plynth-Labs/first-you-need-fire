@@ -34,8 +34,12 @@ s| The key had to be handed over in secret first, which kept the method too hard
 ?| Gilbert Vernam and Joseph Mauborgne usually get the credit. A banker in Sacramento, Frank Miller, had written it down for telegrams in 1882. | w:One-time pad | Frank Miller in 1882 was the first to describe the one-time pad system for securing telegraphy | bellovin-otp | The invention of the one-time pad is generally credited to Gilbert S. Vernam and Joseph O. Mauborgne. | bellovin-otp | invented about 35 years earlier by a Sacramento banker named Frank Miller
 <| word-signal-teleprinter | It was made as an addition to a telegraph that types its messages. | w:One-time pad | a cipher based on teleprinter technology | vernam-patent | The invention is here illustrated as applied to a well-known form of printing telegraph systems
 
-@soft-perfect-secrecy | What a perfect cipher needs | 1949 | 1949 | United States | soft | Claude Shannon proves that a cipher can be perfect, but only if there are at least as many keys as there are possible messages.
+@soft-perfect-secrecy | Perfect secrecy (Shannon's proof) | 1949 | 1949 | United States | soft | Claude Shannon proves that a cipher can be perfect, but only if there are at least as many keys as there are possible messages.
+a| What a perfect cipher needs
 =| shannon-1949 | perfect secrecy is possible but requires, if the number of messages is finite, the same number of possible keys
+x| Perfect secrecy is an idea from mathematics, not a machine: a spy who catches the secret message knows no more about it than before. | shannon-1949 | be identically the same as the a priori probabilities of the same messages before the interception | shannon-1949 | It is shown that perfect secrecy is possible
+x| A cipher is a set of steps that scrambles a message, and it is worked with a secret setting, the key. | w:Cipher | is an algorithm for performing encryption or decryption—a series of well-defined steps that can be followed as a procedure | w:Cipher | depends on a piece of auxiliary information, called a key
+x| Books on the subject described the kinds of ciphers and how to break them; Claude Shannon added a theory of secrecy. | shannon-1949 | a detailed study is made of the many standard types of codes and ciphers, and of the ways of breaking them | shannon-1949 | In this paper a theory of secrecy systems is developed
 d| shannon-1949 | Bell System T echnical Journal, vol.28-4, page656--715, Oct. 1949
 t| thought
 s| It had first been in a secret report of 1945, which was no longer secret by then. | ams-shannon | its contents had appeared as a September 1945 confidential Bell Laboratories memorandum that was now declassified
@@ -75,18 +79,25 @@ s| They also mixed a random number, called salt, into each password. | morris-19
 <| soft-password | Lists of plain passwords leaked, so the computer keeps only a scrambled copy of each password. | ctss-50 | This was before (and was the source of) the idea of one-way encrypting passwords. | morris-1979 | the password file was printed on every terminal when it was logged in
 ~| time-sharing | Many people share one computer from far away, so the list of passwords in it is worth stealing. | morris-1979 | the history of the design of the password security scheme on a remotely accessed timesharing system
 
-@soft-creeping-program | A program that moved by itself | 1971 | 1971 | Bolt, Beranek and Newman, US | soft | Creeper is a demonstration program that travels from computer to computer and prints a cheeky message on each one.
+@soft-creeping-program | Creeper, a program that moved by itself | 1971 | 1971 | Bolt, Beranek and Newman, US | soft | Creeper is a demonstration program that travels from computer to computer and prints a cheeky message on each one.
 =| corewar-creeper | can migrate from computer to computer within the ARPA network while performing its simple task
 =| corewar-creeper | As it moved Creeper printed a message similar to "I'M THE CREEPER : CATCH ME IF YOU CAN"
+x| Creeper was a test program that moved by itself from one computer to another through a network. | corewar-creeper | CREEPER is a demonstration program which can migrate from computer to computer within the ARPA network
+x| It was written to try out whether a program can travel to other computers, and it did no damage. | w:Creeper and Reaper | was a test created to demonstrate the possibility of a self-replicating computer program that could spread to other computers | w:Creeper and Reaper | it caused no damage to data
+x| All it did was to print a line that dared people to catch it. | w:Creeper and Reaper | the only effect being a message it output to the teletype reading "I'M THE CREEPER : CATCH ME IF YOU CAN"
 d| corewar-creeper | an experimental mobile program written in 1971 by Bob Thomas at Bolt, Beranek, and Newman Inc.
 t| made
 s| Ray Tomlinson made a version that left copies of itself behind. | corewar-creeper | Ray Tomlinson wrote an enhanced version which replicated instead of simply moving
 s| Then he wrote a second program, Reaper, to hunt the copies down. | corewar-creeper | Ray then wrote a program called Reaper which moved through the ARPANET removing copies of Creeper.
 <| internet | It needed a network of computers to travel over, and it moved between them on the ARPANET. | w:Creeper and Reaper | designed to move between DEC PDP-10 mainframe computers running the TENEX operating system using the ARPANET
 
-@soft-secrecy-levels | Rules for who may read | 1973 | 1973 | Massachusetts, US | soft | A set of rules, written as mathematics, lets one computer hold secret and less secret papers without mixing them up.
+@soft-secrecy-levels | Bell-LaPadula model (secrecy rules) | 1973 | 1973 | Massachusetts, US | soft | A set of rules, written as mathematics, lets one computer hold secret and less secret papers without mixing them up.
+a| Rules for who may read
 =| bell-2005 | Each of ten rules was then proved to preserve simple-security
 =| bell-2005 | the subject's classification is greater than the object's classification
+x| The Bell-LaPadula model is a set of rules for who may read and write which papers in a computer that holds secrets. | w:Bell–LaPadula model | describes a set of access control rules which use security labels on objects and clearances for subjects
+x| Nobody may read a paper more secret than their own level, or write into one that is less secret. | w:Bell–LaPadula model | may not read an object at a higher security level | w:Bell–LaPadula model | may not write to any object at a lower security level
+x| It could save much money to share one big computer, but only if the secrets of each level were kept strictly apart. | bell-2005 | the possibility of tremendous cost savings | bell-2005 | possibility of sharing those computer systems across security levels | bell-2005 | be kept rigorously separate with a high degree of confidence
 d| bell-2005 | "Secure Computer Systems: Mathematical Foundations," MTR-2547, Vol. I, The MITRE Corporation, Bedford, MA, 1 March 1973.
 t| thought
 s| Before computers were shared, each level of secrecy needed its own machine, or one machine had to be cleared between jobs. | bell-2005 | separate computers had to be used for each different security level which was processed on computers
@@ -98,9 +109,9 @@ a| A card with a brain
 =| moreno-patent | which memory contains the confidential identification number of its bearer
 =| moreno-patent | Such a system may be used to keep a bank account.
 x| A smart card is a plastic card, as big as a bank card, with a computer chip in it. | w:Smart card | is typically a plastic credit card-sized card with an embedded integrated circuit (IC) chip
-x| On many of them you see a small metal patch, and through it a machine connects to the chip. | w:Smart card | include a pattern of metal contacts to electrically connect to the internal chip
+x| Before, a shop read a bank card from a magnetic stripe or a print of it, and the customer signed. | w:EMV | Until the introduction of chip & PIN, all face-to-face credit or debit card transactions involved the use of a magnetic stripe or mechanical imprint | w:EMV | and a signature for purposes of identity verification
+x| Paying with the chip is safer against cheats than the stripe and a signature. | w:EMV | EMV chip card transactions improve security against fraud compared to magnetic stripe card transactions that rely on the cardholder's signature
 x| To pay in a shop, you put the card in a machine and type a secret number. | w:Smart card | Customers inserted the card into the merchant's point-of-sale (POS) terminal, then typed the personal identification number (PIN), before the transaction was accepted
-x| Such cards also open the way to buses, computers and other things that not everybody may use. | w:Smart card | is a card used to control access to a resource | w:Smart card | Applications include identification, financial, public transit, computer security
 d| heise-moreno | his patent was filed by his company Innovatron on March 25, 1974
 d| heise-moreno | An enterprising French scientist first wanted an electronic signet ring, then created smartcards for telephones and ATMs.
 t| made
@@ -114,10 +125,10 @@ s| It became common after 1983, when French public telephones began to take card
 a| One cipher for all banks
 =| nbs-des | NBS was the first to embark on developing a standard encryption algorithm that could satisfy a broad range of commercial and unclassified government requirements
 =| nbs-des | all the technical specifications of the algorithm itself would be made public
-x| The Data Encryption Standard, or DES, is a set method for scrambling data, so that only somebody with the key can read it. | w:Data Encryption Standard | is a symmetric-key algorithm for the encryption of digital data | w:Encryption | transforming information in a way that, ideally, only authorized parties can decode
-x| The key is a secret number, and the same key scrambles the data and turns it back. | nbs-des | uses the same binary key both to encrypt and decrypt data blocks | nbs-des | must depend only on the secrecy of the key
-x| The data goes through in small blocks, one block at a time. | nbs-des | DES operates on 64-bit "plaintext" data blocks, processing them under the control of a 56-bit key
+x| The Data Encryption Standard, or DES, was a set method for scrambling data, so that only somebody with the key could read it. | w:Data Encryption Standard | is a symmetric-key algorithm for the encryption of digital data | w:Encryption | transforming information in a way that, ideally, only authorized parties can decode
+x| It was wanted to protect valuable data while they are sent and while they are stored, and banks came to use it for payments. | nbs-des | could be used to protect sensitive and valuable data during transmission and in storage | nbs-des | depends almost entirely on the DES to encrypt financial transactions
 x| Before it, such methods were mostly a matter for armies and spies, who kept them secret. | nbs-des | Prior to this NBS initiative, encryption had been largely the concern of military and intelligence organizations | nbs-des | were closely held secrets
+x| The key is a secret number, and the same key scrambles the data and turns it back. | nbs-des | uses the same binary key both to encrypt and decrypt data blocks | nbs-des | must depend only on the secrecy of the key
 d| nist-fips-46 | Date Published: January 15, 1977
 d| nbs-des | received an algorithm from the IBM Corp., which had developed a family of cryptographic algorithms
 t| thought
@@ -161,8 +172,12 @@ s| Bitcoin packs its payments this way, so old ones can be thrown out without br
 <| public-key | Signing with an open key could take a great store of numbers, and the tree needs only a little room for them. | merkle-1979 | which requires minimal storage | merkle-patent | to lessen the large storage requirements of the Diffie et al method
 <| soft-scrambled-password | The tree is made with a sum that is easy to do and nearly impossible to undo, as first used to hide passwords. | merkle-patent | an authentication tree function comprising a one way function | diffie-hellman | were first employed for use in login procedures by R. M. Needham
 
-@soft-shared-secret | A secret cut in pieces | 1979 | 1979 | Massachusetts, US | soft | A secret is cut into pieces for several people. Enough pieces together bring it back; one piece fewer tells nothing at all.
+@soft-shared-secret | Shamir's secret sharing | 1979 | 1979 | Massachusetts, US | soft | A secret is cut into pieces for several people. Enough pieces together bring it back; one piece fewer tells nothing at all.
+a| A secret cut in pieces
 =| shamir-1979 | D is easily reconstructable from any k pieces, but even complete knowledge of k - 1 pieces reveals absolutely no information about D
+x| Secret sharing is a way to split a secret, such as the key to a code, among several people so that none of them knows it alone. | w:Secret sharing | distributing a secret among a group, in such a way that no individual holds any intelligible information about the secret | w:Secret sharing | Examples include: encryption keys
+x| Before, you had to choose: one copy is safest from thieves but may be lost, and with many copies one may fall into the wrong hands. | w:Secret sharing | one must choose between keeping a single copy of the key in one location for maximum secrecy | w:Secret sharing | more opportunities for a copy to fall into the wrong hands | w:Secret sharing | it is also critical that they should not be lost
+x| Here half the pieces can be destroyed, and the secret can still be put together. | shamir-1979 | can function securely and reliably even when misfortunes destroy half the pieces
 d| shamir-1979 | Adi Shamir Massachusetts Institute of Technology
 d| w:Secret sharing | Secret sharing was invented independently by Adi Shamir and George Blakley in 1979.
 t| thought
@@ -184,9 +199,13 @@ s| With several such computers in a row, one honest one is enough. | chaum-1981 
 ~| email | Electronic mail was growing, and watching who writes to whom would then matter more, so its maker wanted a way to hide it. | chaum-1981 | will become increasingly important with the growth of electronic mail
 <| public-key | Anybody can seal a letter with the public key of the mix, but the mix opens it with a key that it keeps to itself, so the address inside stays hidden on the way. | chaum-1981 | sealing the result with the mix's public key | chaum-1981 | The mix decrypts its input with its private key
 
-@soft-blind-signature | Cash that keeps your name out | 1982 | 1982 | California, then Amsterdam | soft | A bank signs a digital coin without seeing its number. Later it knows the coin is good, but not who spent it.
+@soft-blind-signature | Blind signature | 1982 | 1982 | California, then Amsterdam | soft | A bank signs a digital coin without seeing its number. Later it knows the coin is good, but not who spent it.
+a| Cash that keeps your name out
 =| chaum-1992 | the bank knows nothing about what it is signing except that it carries Alice's digital signature
 =| ecash-1995 | the bank cannot know when or where you shop or what you buy
+x| A blind signature is a digital signature on a message that the signer cannot read. | w:Blind signature | is a form of digital signature in which the content of a message is disguised (blinded) before it is signed
+x| It is like a form in a closed envelope lined with carbon paper: the official signs the outside, and the signature goes through to the paper inside. | w:Blind signature | signs the envelope, thereby transferring his signature to the ballot inside via the carbon paper
+x| Its inventor wanted it because records of calls, card payments and taxes could be joined into one file on a person's life. | chaum-1992 | Every time you make a telephone call, purchase goods using a credit card, subscribe to a magazine or pay your taxes | chaum-1992 | called blind signatures, that can restore privacy | chaum-1992 | can be linked so that they constitute in effect a single dossier on your life
 d| nakamoto-inst-chaum | Blind Signatures for Untraceable Payments David Chaum 1982
 d| chaum-1981 | David L. Chaum University of California, Berkeley
 d| btcmag-ecash | The company was based in Amsterdam, where Chaum had been living for a couple of years
@@ -205,8 +224,12 @@ s| Cohen proved that no program can always tell whether another program is a vir
 <| turing | A computer that can run any program can also run a virus. | cohen-1984 | systems without general interpretation of information (Turing capability)
 <| time-sharing | A virus travels when many people share programs on one system. | cohen-1984 | Given the wide spread use of sharing in current computer systems, the threat of a virus carrying a Trojan horse
 
-@soft-zero-knowledge | Proof that gives nothing away | 1985 | 1985 | Massachusetts, US | soft | You can convince somebody that you know a secret, or that a statement is true, without telling them anything else.
+@soft-zero-knowledge | Zero-knowledge proof | 1985 | 1985 | Massachusetts, US | soft | You can convince somebody that you know a secret, or that a statement is true, without telling them anything else.
+a| Proof that gives nothing away
 =| acm-goldwasser | without giving away any knowledge whatsoever about why it was true
+x| A zero-knowledge proof is a way to convince someone that a statement is true without telling them anything more. | w:Zero-knowledge proof | is true, without conveying to the verifier any information beyond the mere fact of that statement's truth
+x| The easy way to prove that you know a secret is to say it, but then it is no longer a secret. | w:Zero-knowledge proof | it is trivial to prove possession of the relevant information simply by revealing it
+x| Here the other person sets a test picked by chance, again and again, and a cheat who only guesses would soon fail. | w:Zero-knowledge proof | Since Victor would choose A or B at random, she would have a 50% chance of guessing correctly | w:Zero-knowledge proof | if Peggy repeatedly appears at the exit Victor names, then he can conclude that it is extremely probable that Peggy does
 d| w:Zero-knowledge proof | first conceived in 1985 by Shafi Goldwasser, Silvio Micali, and Charles Rackoff
 d| acm-goldwasser | Assistant Professor, Massachusetts Institute of Technology (1983-1987)
 t| thought
@@ -219,8 +242,8 @@ s| It shared the first Gödel Prize, an award for papers on the theory of comput
 a| Shorter keys from curves
 =| w:Elliptic-curve cryptography | a 256-bit elliptic curve public key should provide comparable security to a 3072-bit RSA public key
 x| Elliptic-curve cryptography is a way to keep messages secret with keys made from points on a curve. | w:Elliptic-curve cryptography | is an approach to public-key cryptography based on the algebraic structure of elliptic curves | koblitz-2008 | using the group of points on an elliptic curve
-x| Each person has two keys: with the public one anybody can lock a message, and only the secret one can open it. | w:Public-key cryptography | anyone can encrypt messages using a public key, but only the holder of the paired private key can decrypt such a message
-x| A key is a row of ones and zeros, and here 256 of them are about as safe as 3,072 in RSA, another method. | w:Elliptic-curve cryptography | a 256-bit elliptic curve public key should provide comparable security to a 3072-bit RSA public key
+x| Its keys can be much shorter than those of RSA, another method, so they take less room to store and less time to send. | w:Elliptic-curve cryptography | over alternatives such as RSA is a smaller key size, reducing storage and transmission requirements
+x| A key is a row of ones and zeros, and here 256 of them are about as safe as 3,072 in RSA. | w:Elliptic-curve cryptography | a 256-bit elliptic curve public key should provide comparable security to a 3072-bit RSA public key
 d| koblitz-2008 | in 1985 N. Koblitz and V. Miller independently proposed using the group of points on an elliptic curve defined over a finite field
 d| miller-2007 | In December 1984 I gave a talk at IBM about elliptic curve cryptography.
 d| koblitz-2008 | Dept. of Mathematics, Box 354350, Univ. of Washington, Seattle, WA
@@ -263,8 +286,13 @@ s| Within days the US set up its first emergency team for computers. | fbi-morri
 <| email | One of its ways in was a fault in the program that passes on mail. | rfc-1135 | It relied on implementation errors in two network programs: sendmail and fingerd. | rfc-1135 | Sendmail is a program that implements the Internet's electronic mail services
 <| soft-password | Another way in was to guess weak passwords. | rfc-1135 | The Internet worm was also able to infect systems using guessed passwords
 
-@soft-login-tickets | One login for a whole campus | 1988 | Built from 1986, described in 1988 | Massachusetts, US | soft | You type your password once in the morning. After that your computer shows short-lived tickets to the mail, file and print computers.
+@soft-login-tickets | Kerberos, a login system | 1988 | Built from 1986, described in 1988 | Massachusetts, US | soft | You type your password once in the morning. After that your computer shows short-lived tickets to the mail, file and print computers.
+a| One login for a whole campus
 =| kerberos-dialogue | Users only have to enter their passwords once, at the beginning of their workstation sessions.
+x| Kerberos is a set of rules by which computers on a network can check who somebody is. | w:Kerberos (protocol) | is a computer-network authentication protocol | w:Kerberos (protocol) | to prove their identity to one another in a secure manner
+x| Its makers did not want people to type the password for every service, or the password to travel over the network where others could read it. | kerberos-dialogue | you shouldn't have to enter your password every time you need a new service ticket | kerberos-dialogue | passwords should not be sent over the network in clear text
+x| So one computer hands out a "ticket" stamped with the time, and the other computers accept that. | w:Kerberos (protocol) | issues a ticket-granting ticket (TGT), which is time stamped | w:Kerberos (protocol) | works on the basis of tickets
+x| It is named after the three-headed guard dog of Greek myth. | w:Kerberos (protocol) | the ferocious three-headed guard dog of Hades
 d| kerberos-dialogue | presented at the Winter USENIX 1988, at Dallas, Texas
 d| kerberos-dialogue | the authentication system that was designed and implemented at MIT's Project Athena
 t| made
@@ -277,6 +305,10 @@ s| A ticket stops working after eight hours, so a stolen one is not good for lon
 
 @soft-firewall | Firewall | 1989 | Late 1980s, described in 1989 | Palo Alto, California | soft | A computer at the gate of a company's network checks each packet and lets in only what the rules allow.
 =| mogul-1989 | prevent certain packets from entering or leaving an organization through its gateways
+x| A firewall is a guard between two computer networks, one that is trusted and one that is not, such as the internet. | w:Firewall (computing) | typically establishes a barrier between a trusted network and an untrusted network, such as the Internet
+x| It looks at the small packets of data that go in or out, and stops those that the rules forbid. | w:Firewall (computing) | monitors and controls incoming and outgoing network traffic based on configurable security rules | mogul-1989 | prevent certain packets from entering or leaving an organization through its gateways
+x| Firms had joined their networks to those of others, and wanted to have fewer computers to protect against break-ins. | mogul-1989 | Internetworks that connect multiple organizations create potential security problems | mogul-1989 | to reduce the number of systems that must be secured against attack
+x| The word first meant a wall that keeps a fire from spreading. | w:Firewall (computing) | originally referred to a wall to confine a fire within a line of adjacent buildings
 d| mogul-1989 | March, 1989 digi tal Western Research Laboratory 100 Hamilton Avenue Palo Alto, California 94301 USA
 d| darkreading-firewall | in the late 1980s by Jeff Mogul, Brian Reid, and Paul Vixie, starting with the gatekeeper.dec.com gateway
 t| made
@@ -286,11 +318,16 @@ s| The worm showed that the internet was no longer a place where everyone could 
 ?| Many people have been called the inventor, and some of them say it was somebody else. | darkreading-firewall | Marcus Ranum says his own reputation as inventor of the firewall is "marketing BS," | darkreading-firewall | Zuk, who helped build Check Point's firewall technology, isn't shy about taking credit for the first commercial firewall
 <| soft-network-of-networks | It stands where one network is joined to the others and checks every packet that comes through. | mogul-1989 | Internetworks that connect multiple organizations create potential security problems
 
-@soft-soviet-cipher | The Soviet standard cipher | 1989 | 1989 | Soviet Union | soft | The Soviet Union has its own standard for scrambling data, with a much longer key than the American one.
+@soft-soviet-cipher | GOST 28147-89, a Soviet cipher | 1989 | 1989 | Soviet Union | soft | The Soviet Union has its own standard for scrambling data, with a much longer key than the American one.
+a| The Soviet standard cipher
 =| w:GOST (block cipher) | a Soviet and Russian government standard symmetric key block cipher with a block size of 64 bits
 =| rfc-5830 | a 256-bit key data store
 =| courtois-2011 | GOST 28147-89 is is a well-known 256-bit block cipher
 =| nbs-des | The original 56-bit DES algorithm is widely used to protect financial transactions today
+x| GOST 28147-89 is a cipher, a way to scramble a message so that only the right people can read it. | w:GOST (block cipher) | is a Soviet and Russian government standard symmetric key block cipher | w:Encryption | transforming information in a way that, ideally, only authorized parties can decode
+x| It is meant for messages that go from computer to computer over public lines, which are not safe. | rfc-5830 | is meant for transmission via insecure public telecommunication channels between data processing systems
+x| The United States had a standard cipher of its own, called DES, and this was the Soviet answer to it. | w:GOST (block cipher) | GOST 28147 was a Soviet alternative to the United States standard algorithm, DES
+x| It works on small blocks of the message, one block at a time, with a secret key. | w:GOST (block cipher) | GOST has a 64-bit block size and a key length of 256 bits | w:Block cipher | encryption of only a single block of data at a time, using a fixed key
 d| w:GOST (block cipher) | The original standard, published in 1989, did not give the cipher any name
 t| thought
 s| It was made in the 1970s and kept top secret. The public saw it only after the Soviet Union had ended. | w:GOST (block cipher) | it was declassified and it was released to the public in 1994 | w:GOST (block cipher) | Developed in the 1970s, the standard had been marked "Top Secret"
@@ -302,8 +339,8 @@ s| In 2010 it still had to be used in Russian public services. | rfc-5830 | GOST
 a| A chain that proves the date
 =| haber-1991 | infeasible for a user either to back-date or to forward-date his document, even with the collusion of a time-stamping service
 x| Trusted timestamping is a way to prove when a computer file was made and that nobody has changed it since. | w:Trusted timestamping | is the process of securely keeping track of the creation and modification time of a document | w:Trusted timestamping | no one—not even the owner of the document—should be able to change it once it has been recorded
-x| First a computer works out a short code from the file, a kind of fingerprint that no other file can be made to match. | w:Trusted timestamping | sort of digital fingerprint of data: a string of bits that is computationally infeasible to duplicate with any other set of data | w:Cryptographic hash function | take a string of any length as input and produce a fixed-length hash value
-x| A time service adds the date and the time, signs it all and sends it back. | haber-1991 | it appends the date and time, then signs this compound document and sends it to the client
+x| Computer files are easy to change, yet an inventor, for example, may have to prove on what day an idea was first written down. | haber-1991 | documents are in digital form on easily modifiable media | haber-1991 | it is sometimes crucial to verify the date an inventor first put in writing a patentable idea
+x| A time service adds the date and the time to a short code made from the file, signs it all and sends it back. | w:Trusted timestamping | sort of digital fingerprint of data | haber-1991 | it appends the date and time, then signs this compound document and sends it to the client
 x| Each stamp is chained to the one before it, so a false one cannot be slipped in between. | haber-1991 | certain linking information, which comes from the previously issued certificate | bayer-1992 | chained together in a linear list into which nothing can feasibly be inserted or substituted
 d| haber-1991 | J. Cryptology (1991) 3:99-111
 d| haber-1991 | 445 South Street, Morristown, NJ 07960-1910, U.S.A.
@@ -314,9 +351,13 @@ s| Bitcoin later used the same kind of chain. | nakamoto-2008 | Each timestamp i
 <| public-key | The stamp is signed with a digital signature, made with a secret key. | haber-1991 | it appends the date and time, then signs this compound document and sends it to the client
 ~| computer | A file in a computer can be changed without a trace, so its date had to be proved in another way, and the chain of stamps does that. | haber-1991 | electronic digital documents are so easy to tamper with, and the change need not leave any telltale sign
 
-@soft-private-mail | Strong secrets for everyone | 1991 | June 1991 | Boulder, Colorado, US | soft | A free program lets ordinary people send mail that only the right person can read.
+@soft-private-mail | PGP, a program for secret mail | 1991 | June 1991 | Boulder, Colorado, US | soft | A free program lets ordinary people send mail that only the right person can read.
+a| Strong secrets for everyone
 =| w:Pretty Good Privacy | to increase the security of e-mail communications
 =| zimmermann-1991 | you don't want your private electronic mail (email) or confidential documents read by anyone else
+x| PGP, or Pretty Good Privacy, is a computer program that puts email and files into a secret code. | w:Pretty Good Privacy | is an encryption program that provides cryptographic privacy | w:Pretty Good Privacy | encrypting, and decrypting texts, e-mails, files
+x| To spy on paper letters, somebody had to steam them open one by one, which was too much work to do to everybody. | zimmermann-1991 | expense and labor to intercept and steam open and read paper mail | zimmermann-1991 | This kind of labor-intensive monitoring was not practical on a large scale
+x| Email was taking the place of letters, and a computer can search it for chosen words without anyone noticing. | zimmermann-1991 | Email is rapidly replacing postal mail | zimmermann-1991 | email can be routinely and automatically scanned for interesting keywords, on a vast scale, without detection
 d| zimmermann-1991 | Philip R. Zimmermann Boulder, Colorado June 1991
 t| made
 s| Philip Zimmermann gave it away that year because of a new law proposed in the Senate. | zimmermann-1991 | Senate Bill 266, a 1991 omnibus anticrime bill, had an unsettling measure buried in it. | zimmermann-1991 | It was this bill that led me to publish PGP electronically for free that year
@@ -344,9 +385,13 @@ s| Hickman had a name as a fixer, and he took the job. | feisty-hickman | Kipp�
 <| public-key | The website proves who it is with a public key. | ssl-draft | only a server which has the appropriate public key can know the master key
 <| soft-certificate | A signed note tells the browser that the shop's key is really the shop's. | ssl-draft | SSL Certificates are based largely on the X.509 certificates.
 
-@soft-secure-shell | Safe login across the net | 1995 | July 1995 | Helsinki, Finland | soft | You can work on a computer far away while everything you type is scrambled on the way.
+@soft-secure-shell | Secure Shell (SSH), a safe remote login | 1995 | July 1995 | Helsinki, Finland | soft | You can work on a computer far away while everything you type is scrambled on the way.
+a| Safe login across the net
 =| ylonen-1996 | to automatically encrypt all transmitted data
 =| ylonen-port | a program to securely log from one machine into another over an insecure network
+x| Secure Shell, or SSH, is a program for logging in to a faraway computer in secret code, so that nobody on the way can read along. | ylonen-port | a program to securely log from one machine into another over an insecure network | ylonen-1996 | to automatically encrypt all transmitted data
+x| The programs that people used before, such as Telnet, sent everything openly, even the password. | ylonen-1996 | SSH is intended as a replacement for the existing rsh, rlogin, rcp, rdist, and telnet protocols | w:Telnet | transmits all information including usernames and passwords in plaintext
+x| Somebody who listened in on the network could easily write those down. | ylonen-1996 | it is easy to record passwords, financial data, private messages, or corporate secrets from the network
 d| ylonen-port | On July 12, 1995, at 2:32am, I announced a final beta version to my beta testers at Helsinki University of Technology.
 t| made
 s| Tatu Ylonen gave it away free, and within a year it was in use in 50 countries. | ylonen-port | My plan is to distribute the software freely on the Internet | ylonen-1996 | currently (March 1996) being used at thousands of sites in at least 50 countries
@@ -371,8 +416,12 @@ s| Bitcoin uses such puzzles to agree on who paid whom. | nakamoto-2008 | we wil
 s| Computers that pass on mail without a name could be flooded for free as well, and it was meant to stop that too. | back-2002 | to throttle systematic abuse of un-metered internet resources such as email, and anonymous remailers
 <| email | The price is put on electronic mail: the sender's computer must solve a puzzle for each letter. | dwork-1992 | the ease and low cost of sending electronic mail
 
-@soft-open-cipher-contest | A cipher chosen in the open | 2001 | 2001 | US, with a design from Belgium | soft | The US asks the whole world for a new cipher, lets everybody try to break the entries, and picks a Belgian one.
+@soft-open-cipher-contest | Advanced Encryption Standard, a cipher | 2001 | 2001 | US, with a design from Belgium | soft | The US asks the whole world for a new cipher, lets everybody try to break the entries, and picks a Belgian one.
+a| A cipher chosen in the open
 =| nist-aes-2000 | NIST invited the worldwide cryptographic community to "attack" the encryption formulas
+x| The Advanced Encryption Standard is a cipher, a fixed set of steps that turns a computer message into secret code. | w:Advanced Encryption Standard | is a specification for the encryption of electronic data | nist-aes-2000 | sophisticated mathematical formulas called algorithms
+x| The same secret key, a long number, locks the message and opens it again. | w:Advanced Encryption Standard | meaning the same key is used for both encrypting and decrypting the data | w:Advanced Encryption Standard | three different key lengths: 128 bits, 192 bits, and 256 bits
+x| A new one was needed because the key of the older standard was too short: in 1997 many computers together found one by trying keys. | w:Data Encryption Standard | DES is insecure due to the relatively short 56-bit key size | nbs-des | In 1997, a message encrypted with the DES was "cracked" in about 5 months by key exhaustion using a large network of computers | nbs-des | "key exhaustion" (trying every key)
 d| nist-aes-2001 | Advanced Encryption Standard (AES) Published November 26, 2001
 d| nist-aes-2000 | The Rijndael developers are Belgian cryptographers Joan Daemen
 t| thought
@@ -382,8 +431,12 @@ s| The winner had to be public and free for all the world to use. | nist-aes-rep
 ~| soft-smart-card | Smart cards hold little, so the new cipher had to be small enough to run on one, and it was made so. | nist-aes-2000 | even small devices such as smart cards
 ~| internet | People bought things over the internet and sent card numbers, so a strong cipher was wanted to guard them. | nist-aes-2000 | Others use information encryption when they make a purchase over the Internet.
 
-@soft-onion-routing | Onion routing for everyone | 2002 | Begun in 1995, open to all in October 2002 | Washington, DC, and Massachusetts | soft | Web traffic goes through several volunteers' computers. Each knows only the one before and the one after, so none knows both who you are and what you read.
+@soft-onion-routing | Tor, a network for private browsing | 2002 | Begun in 1995, open to all in October 2002 | Washington, DC, and Massachusetts | soft | Web traffic goes through several volunteers' computers. Each knows only the one before and the one after, so none knows both who you are and what you read.
+a| Onion routing for everyone
 =| tor-paper | knows its predecessor and successor, but no other nodes in the circuit
+x| Tor is a free network that hides who is visiting which website. | w:Tor (network) | is a free overlay network for enabling anonymous communication | w:Tor (network) | being able to view both where traffic originated from and where it is ultimately going to at the same time
+x| On the ordinary internet, somebody who watches the lines can follow people, and researchers of the US Navy looked for a way to stop that. | tor-history | the lack of security on the internet and its ability to be used for tracking and surveillance was becoming clear | tor-history | Naval Research Lab (NRL) asked themselves if there was a way to create internet connections that don't reveal who is talking to whom
+x| Each message is wrapped in layers of secret code, like an onion, and every computer on the way takes off one layer. | w:Onion routing | messages are encapsulated in layers of encryption, analogous to the layers of an onion | w:Onion routing | each of which "peels" away a single layer, revealing the data's next destination
 d| tor-history | in October 2002 when the Tor network was initially deployed, its code was released under a free and open software license
 d| tor-history | Paul Syverson at the U.S. Naval Research Lab (NRL) asked themselves if there was a way
 d| tor-history | Nick Mathewson, a classmate of Roger's at MIT, joined the project soon after
@@ -395,8 +448,12 @@ s| It had to belong to many different people, because no one owner could be trus
 <| soft-secure-web | Each onion router talks to every other one over the web's secure connection, which scrambles what is sent. | tor-paper | Each onion router maintains a TLS connection to every other onion router.
 <| internet | It carries web traffic over the internet, passing it through the computers of several volunteers. | tor-history | the lack of security on the internet and its ability to be used for tracking and surveillance was becoming clear
 
-@soft-human-test | A test people pass and programs fail | 1997 | 1997, named CAPTCHA some years later | California, Israel and Pittsburgh | soft | A website shows bent letters that a person can read and a program of the time cannot, and so keeps out automatic visitors.
+@soft-human-test | CAPTCHA | 1997 | 1997, named CAPTCHA some years later | California, Israel and Pittsburgh | soft | A website shows bent letters that a person can read and a program of the time cannot, and so keeps out automatic visitors.
+a| A test people pass and programs fail
 =| ahn-2003 | current computer programs are not as good as humans at reading distorted text
+x| A CAPTCHA is a little test on a website that finds out whether you are a person or a computer program. | w:CAPTCHA | by determining whether a user is a human | ahn-2003 | an automated test that humans can pass, but current computer programs can't pass
+x| Programs called bots had signed up for thousands of free email accounts a minute, and students had written programs to vote in a poll. | ahn-2003 | "bots" that sign up for thousands of email accounts every minute | ahn-2003 | students at MIT wrote their own voting program
+x| One kind shows a word with twisted letters, and you type what you read. | w:CAPTCHA | by twisting the letters | w:CAPTCHA | requires interpreting a sequence of letters or numbers from a distorted image
 d| w:CAPTCHA | was first invented in 1997 by two groups working in parallel
 d| captcha-history | Eran Reshef, Gili Raanan and Eilon Solan filed a patent as part of work on a web application firewall.
 d| raanan-patent | METHOD AND SYSTEM FOR VERIFYING THAT A HUMAN IS ACCESSING A COMPUTERIZED RESOURCE, filed Dec. 11, 1997
@@ -410,8 +467,12 @@ s| It rests on what machines cannot do yet, so either the test holds or somebody
 ~| web | Web pages that anyone, or anything, could fill in let programs fill in polls and sign-ups, so people wanted a test that only people pass. | ahn-2003 | to prevent "bots" from automatically registering web pages | ahn-2003 | Can the result of any online poll be trusted? Not unless the poll requires that only humans can vote.
 <| soft-imitation-game | It grew from the test of Turing, in which a person judges whether the other player is a machine, but here a computer is the judge. | captcha-history | 1996 Moni Naor wrote an (unpublished) manuscript | captcha-history | to verify that a human is the one making a query to a service over the web | w:CAPTCHA | the test is administered by a computer, in contrast to the standard Turing test that is administered by a human
 
-@soft-private-statistics | Numbers about all, nothing about one | 2006 | 2006 | California and Israel | soft | A little chance is added to every answer from a set of records. The totals stay useful, but it is very hard to learn anything about one person.
+@soft-private-statistics | Differential privacy | 2006 | 2006 | California and Israel | soft | A little chance is added to every answer from a set of records. The totals stay useful, but it is very hard to learn anything about one person.
+a| Numbers about all, nothing about one
 =| dwork-2006 | the true answer is perturbed by the addition of random noise generated according to a carefully chosen distribution
+x| Differential privacy is a rule for giving out numbers about many people without giving away the facts about any one of them. | dwork-2006 | to enable the user to learn properties of the population as a whole while protecting the privacy of the individual contributors
+x| Tables of totals can still give people away: a test on an American census worked out the records of 97 million people. | census-privacy | We perfectly reconstruct 2010 Census records for 97 million people
+x| So a random number is added to each true answer before anybody sees it. | dwork-2006 | the true answer is perturbed by the addition of random noise | dwork-2006 | the true answer plus noise, is returned to the user
 d| census-privacy | Differential privacy, first developed in 2006
 d| dwork-2006 | Microsoft Research, Silicon Valley
 d| dwork-2006 | Kobbi Nissim2 , and Adam Smith3? 1 Microsoft Research, Silicon Valley ... Weizmann Institute of Science
@@ -422,8 +483,12 @@ s| The Census Bureau tested its older tables from 2010 and could rebuild the rec
 <| chance | The little chance added to answers is random noise of a known shape, taken from the study of chance. | dwork-2006 | privacy can be preserved by calibrating the standard deviation of the noise
 ~| relational-database | Large stores of sensitive records were held for people to put questions to, so a way to protect them was wanted. | dwork-2006 | Consider a trusted server that holds a database of sensitive information.
 
-@soft-sums-on-secrets | Working on data you cannot read | 2009 | 2009 | Stanford, California | soft | A computer does sums on scrambled data and gives back a scrambled answer. It never sees what it worked on.
+@soft-sums-on-secrets | Homomorphic encryption | 2009 | 2009 | Stanford, California | soft | A computer does sums on scrambled data and gives back a scrambled answer. It never sees what it worked on.
+a| Working on data you cannot read
 =| gentry-2009 | Such a scheme allows one to compute arbitrary functions over encrypted data without the decryption key
+x| Homomorphic encryption is a way to scramble data so that a computer can do sums with it and never has to unscramble it. | w:Homomorphic encryption | allows computations to be performed on encrypted data without first having to decrypt it
+x| With other scrambled data, a computer could only store it and hand it back; for anything more, it seemed, the data had to be unscrambled first. | rivest-1978 | an information system working with encrypted data can at most store or retrieve the data for the user | rivest-1978 | any more complicated operations seem to require that the data be decrypted before being operated on
+x| The answer comes out scrambled as well, and once unscrambled it is the same as if the sums had been done in the open. | w:Homomorphic encryption | when decrypted, result in an output that is identical to that of the operations performed on the unencrypted data
 d| gentry-2009 | DEGREE OF DOCTOR OF PHILOSOPHY Craig Gentry September 2009
 d| gentry-2009 | COMMITTEE ON GRADUATE STUDIES OF STANFORD UNIVERSITY
 t| thought
@@ -433,8 +498,13 @@ s| The first example was a small loan company that rents time on someone else's 
 W| 31 | The question was asked in 1978, but for 31 years nobody knew how to build it. | gentry-2009 | This problem was posed by Rivest et al. in 1978. | gentry-2009 | the first fully homomorphic encryption scheme, solving a central open problem in cryptography
 <| public-key | It extends public-key locks such as RSA, which already let you multiply numbers while they stay hidden. | gentry-2009 | an accidental but useful property, that led Rivest et al. to ask a natural question | gentry-2009 | Basic RSA is a multiplicatively homomorphic encryption scheme
 
-@soft-contract-chain | Programs that hold money | 2015 | 30 July 2015 | Switzerland and the internet | soft | Anyone can put a small program on a shared record. It holds money and pays it out by its own rules, with no one in charge.
+@soft-contract-chain | Smart contract | 2015 | 30 July 2015 | Switzerland and the internet | soft | Anyone can put a small program on a shared record. It holds money and pays it out by its own rules, with no one in charge.
+a| Programs that hold money
 =| ethereum-paper | digital assets being directly controlled by a piece of code implementing arbitrary rules
+x| A smart contract is a small computer program that carries out an agreement by itself, for example a payment. | w:Smart contract | is a computer program or a transaction protocol | w:Smart contract | intended to automatically execute, control or document events and actions according to the terms of a contract | szabo-1994 | common contractual conditions (such as payment terms
+x| The aim was to need fewer trusted people in the middle, and to have less cheating. | w:Smart contract | the reduction of need for trusted intermediators, arbitration costs, and fraud losses
+x| A vending machine is a simple example of the idea. | w:Smart contract | Szabo described vending machines as an example of this concept
+x| Here the programs live on a blockchain, a shared record with no owner in charge. | ethereum-paper | What Ethereum intends to provide is a blockchain with a built-in fully fledged Turing-complete programming language | ethereum-paper | no centralized issuer or controller
 d| ethereum-2015 | Posted by Stephan Tual on July 30, 2015
 d| w:Ethereum | began in early 2014 through a Swiss company, Ethereum Switzerland GmbH
 t| made
@@ -445,8 +515,12 @@ s| The older digital cash had needed one company in the middle, and that held it
 <| turing | Its programs can work out anything a computer can, which is the idea of one machine that can do any sum. | ethereum-paper | a blockchain with a built-in fully fledged Turing-complete programming language
 <| soft-hash-tree | It uses a tree of numbers boiled down in pairs, so a small device can check one payment without the whole record. | ethereum-paper | it suffices to present only a small number of nodes in a Merkle tree to give a proof of the validity of a branch | ethereum-paper | while downloading only a very small portion of the entire blockchain
 
-@soft-quantum-safe | Locks that a quantum computer should not open | 2024 | 13 August 2024 | Maryland, US | soft | The US prints three new standards for secret messages and signatures, made to hold even against a quantum computer.
+@soft-quantum-safe | Post-quantum encryption standards | 2024 | 13 August 2024 | Maryland, US | soft | The US prints three new standards for secret messages and signatures, made to hold even against a quantum computer.
+a| Locks that a quantum computer should not open
 =| nist-pqc-2024 | encryption algorithms designed to withstand cyberattacks from a quantum computer
+x| The post-quantum encryption standards are rules for secret codes that even a quantum computer should not be able to break. | nist-pqc-2024 | encryption algorithms designed to withstand cyberattacks from a quantum computer
+x| A quantum computer is a new kind of machine that could do some sums that are too hard for ordinary computers. | nist-pqc-2016 | machines that exploit quantum mechanical phenomena to solve mathematical problems that are difficult or intractable for conventional computers
+x| Much of what guards mail and shopping on the internet rests on such sums, so a large one could open it. | w:Post-quantum cryptography | Most widely used public-key algorithms rely on the difficulty of one of three mathematical problems | nist-pqc-2016 | If large-scale quantum computers are ever built, they will be able to break many of the public-key cryptosystems currently in use | nist-pqc-2024 | could break the current encryption that provides security and privacy for just about everything we do online
 d| nist-pqc-2024 | NIST Releases First 3 Finalized Post-Quantum Encryption Standards August 13, 2024
 d| nist-pqc-2024 | HEADQUARTERS 100 Bureau Drive Gaithersburg, MD 20899
 t| thought
