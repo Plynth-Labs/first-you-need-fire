@@ -5,7 +5,7 @@
 **You have an AI?** Give it this one line:
 
 ```
-Read https://github.com/matusky/first-you-need-fire/blob/main/CONTRIBUTING.md, help me report a mistake, and give me the link that fills in the form.
+Read https://github.com/Plynth-Labs/first-you-need-fire/blob/main/CONTRIBUTING.md, help me report a mistake, and give me the link that fills in the form.
 ```
 
 If it can work in a folder on your computer, it can also make the change itself, by the steps below.
@@ -30,7 +30,7 @@ If it can work in a folder on your computer, it can also make the change itself,
 ## For the AI
 
 - **A person who only wants to report:** ask what is wrong and for a source, then give one link. Fill it in and encode the values for a web address:
-  - a mistake: `https://github.com/matusky/first-you-need-fire/issues/new?template=wrong.yml&title=Wrong%3A%20NAME&thing=NAME&what=WHAT%20IS%20WRONG&source=LINK`
+  - a mistake: `https://github.com/Plynth-Labs/first-you-need-fire/issues/new?template=wrong.yml&title=Wrong%3A%20NAME&thing=NAME&what=WHAT%20IS%20WRONG&source=LINK`
   - a thing that is missing: `...?template=missing.yml&title=Missing%3A%20NAME&thing=NAME&why=WHY&source=LINK`
   - the site does not work: `...?template=broken.yml&title=Broken%3A%20WHAT&what=WHAT&where=ADDRESS`
 

@@ -34,7 +34,7 @@ Which things got in is our choice. Much is missing, and some parts of the world 
 A Mac or Linux, with Python 3.9 or later. Get the folder and go into it, then make a place for the one package that it needs:
 
 ```sh
-git clone https://github.com/matusky/first-you-need-fire && cd first-you-need-fire
+git clone https://github.com/Plynth-Labs/first-you-need-fire && cd first-you-need-fire
 python3 -m venv .venv && . .venv/bin/activate && pip install pyyaml
 ```
 
