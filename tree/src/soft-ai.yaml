@@ -1,0 +1,70 @@
+# Sources of soft-ai. Wikipedia is cited in the data as `w:Title` and is not listed here.
+# name: who speaks. title: what the page is. kind: paper, museum, primary, reference or encyclopedia (tree/README.txt).
+mcculloch-1943: {name: "McCulloch and Pitts, 1943", title: "A logical calculus of the ideas immanent in nervous activity (1990 reprint)", url: "https://www.cs.cmu.edu/~./epxing/Class/10715/reading/McCulloch.and.Pitts.pdf", kind: paper}
+nautilus-pitts: {name: "Nautilus", title: "The man who tried to redeem the world with logic", url: "https://nautil.us/the-man-who-tried-to-redeem-the-world-with-logic-235253/", kind: reference}
+turing-1950: {name: "Alan Turing, 1950", title: "Computing machinery and intelligence", url: "https://courses.cs.umbc.edu/471/papers/turing.pdf", kind: paper}
+hutchins-2004: {name: "John Hutchins, 2004", title: "The Georgetown-IBM experiment demonstrated in January 1954", url: "http://www.hutchinsweb.me.uk/AMTA-2004.pdf", kind: paper}
+weaver-1949: {name: "Warren Weaver, 1949", title: "Translation, a memorandum", url: "https://aclanthology.org/1952.earlymt-1.1.pdf", kind: primary}
+rand-p868: {name: "RAND", title: "The Logic Theory Machine, 1956", url: "https://www.rand.org/pubs/papers/P868.html", kind: primary}
+norman-lt: {name: "Jeremy Norman, History of Information", title: "Newell, Simon and Shaw develop the first artificial intelligence program", url: "https://historyofinformation.com/detail.php?id=742", kind: reference}
+popsci-lt: {name: "Popular Science", title: "A brief history of Logic Theorist, the first AI", url: "https://www.popsci.com/technology/the-first-ai-logic-theorist/", kind: reference}
+shrager-lt: {name: "Jeff Shrager, 2026", title: "Reanimating the Logic Theorist from its IPL-V source", url: "https://arxiv.org/pdf/2603.13514", kind: paper}
+dartmouth-1955: {name: "McCarthy, Minsky, Rochester and Shannon, 1955", title: "A proposal for the Dartmouth summer research project on artificial intelligence", url: "http://jmc.stanford.edu/articles/dartmouth/dartmouth.pdf", kind: primary}
+sep-ai: {name: "Stanford Encyclopedia of Philosophy", title: "Artificial intelligence", url: "https://plato.stanford.edu/entries/artificial-intelligence/", kind: reference}
+samuel-1959: {name: "Arthur Samuel, 1959", title: "Some studies in machine learning using the game of checkers", url: "https://www.cs.virginia.edu/~evans/greatworks/samuel1959.pdf", kind: paper}
+sutton-samuel: {name: "Sutton and Barto, Reinforcement Learning", title: "Samuel's checkers player", url: "http://incompleteideas.net/book/ebook/node109.html", kind: paper}
+robinson-1965: {name: "J. A. Robinson, 1965", title: "A machine-oriented logic based on the resolution principle", url: "https://web.stanford.edu/class/linguist289/robinson65.pdf", kind: paper}
+sep-reasoning: {name: "Stanford Encyclopedia of Philosophy", title: "Automated reasoning", url: "https://plato.stanford.edu/entries/reasoning-automated/", kind: reference}
+zadeh-1980: {name: "Lotfi Zadeh, 1980", title: "This week's citation classic: Fuzzy sets", url: "https://garfield.library.upenn.edu/classics1980/A1980KP91500001.pdf", kind: primary}
+sep-fuzzy: {name: "Stanford Encyclopedia of Philosophy", title: "Fuzzy logic", url: "https://plato.stanford.edu/entries/logic-fuzzy/", kind: reference}
+ivakhnenko-1971: {name: "A. G. Ivakhnenko, 1971", title: "Polynomial theory of complex systems", url: "http://www.gmdh.net/articles/history/polynomial.pdf", kind: paper}
+schmidhuber-2014: {name: "Jürgen Schmidhuber, 2014", title: "Deep learning in neural networks: an overview", url: "https://arxiv.org/pdf/1404.7828", kind: paper}
+nlm-dendral: {name: "US National Library of Medicine", title: "Joshua Lederberg: computers, artificial intelligence and expert systems", url: "https://profiles.nlm.nih.gov/spotlight/bb/feature/ai", kind: museum}
+weizenbaum-1966: {name: "Joseph Weizenbaum, 1966", title: "ELIZA, a computer program for the study of natural language communication", url: "https://web.stanford.edu/class/cs124/p36-weizenabaum.pdf", kind: paper}
+chm-shakey: {name: "Computer History Museum", title: "Shakey", url: "https://www.computerhistory.org/revolution/artificial-intelligence-robotics/13/289", kind: museum}
+sri-shakey: {name: "SRI", title: "Shakey the robot", url: "https://www.sri.com/hoi/shakey-the-robot/", kind: reference}
+sri-75: {name: "SRI", title: "75 years of innovation: Shakey the robot", url: "https://www.sri.com/press/story/75-years-of-innovation-shakey-the-robot/", kind: reference}
+nilsson-shakey: {name: "Nils Nilsson, editor, 1984", title: "Shakey the robot, technical note 323", url: "https://ai.stanford.edu/~nilsson/OnlinePubs-Nils/shakey-the-robot.pdf", kind: primary}
+winograd-1971: {name: "Terry Winograd, 1971", title: "Procedures as a representation for data in a computer program for understanding natural language", url: "https://dspace.mit.edu/handle/1721.1/7095", kind: paper}
+prolog-birth: {name: "Alain Colmerauer and Philippe Roussel, 1992", title: "The birth of Prolog", url: "http://alain.colmerauer.free.fr/alcol/ArchivesPublications/PrologHistory/19november92.pdf", kind: primary}
+kowalski-1988: {name: "Robert Kowalski, 1988", title: "The early years of logic programming", url: "https://www.doc.ic.ac.uk/~rak/papers/the%20early%20years.pdf", kind: primary}
+mycin-ch1: {name: "Buchanan and Shortliffe, 1984", title: "Rule-based expert systems, chapter 1", url: "https://people.dbmi.columbia.edu/shortliffe/Buchanan-Shortliffe-1984/Chapter-01.pdf", kind: primary}
+mycin-ch32: {name: "Buchanan and Shortliffe, 1984", title: "Rule-based expert systems, chapter 32: human engineering", url: "https://people.dbmi.columbia.edu/shortliffe/Buchanan-Shortliffe-1984/Chapter-32.pdf", kind: primary}
+chm-kaissa: {name: "Computer History Museum", title: "Misha Donskoy at the World Computer Chess Championship in Stockholm", url: "https://www.computerhistory.org/chess/stl-430b9bbd8d8f4/", kind: museum}
+cpw-kaissa: {name: "Chess Programming Wiki", title: "Kaissa", url: "https://www.chessprogramming.org/Kaissa", kind: reference}
+cpw-wccc: {name: "Chess Programming Wiki", title: "WCCC 1974", url: "https://www.chessprogramming.org/WCCC_1974", kind: reference}
+jelinek-2009: {name: "Frederick Jelinek, 2009", title: "The dawn of statistical ASR and MT", url: "https://aclanthology.org/J09-4004.pdf", kind: primary}
+ibm-speech: {name: "IBM", title: "Speech recognition", url: "https://www.ibm.com/history/voice-recognition", kind: reference}
+fukushima-1980: {name: "Kunihiko Fukushima, 1980", title: "Neocognitron: a self-organizing neural network model", url: "https://www.rctn.org/bruno/public/papers/Fukushima1980.pdf", kind: paper}
+nobel-hubel: {name: "The Nobel Prize", title: "The Nobel Prize in Physiology or Medicine 1981, press release", url: "https://www.nobelprize.org/prizes/medicine/1981/press-release/", kind: reference}
+pearl-1986: {name: "Judea Pearl, 1986", title: "Fusion, propagation, and structuring in belief networks", url: "https://ftp.cs.ucla.edu/pub/stat_ser/r42-reprint.pdf", kind: paper}
+pearl-2001: {name: "Judea Pearl and Stuart Russell, 2001", title: "Bayesian networks", url: "https://wiki.eecs.yorku.ca/course_archive/2010-11/W/4403/_media/pearl.pdf", kind: paper}
+brooks-1990: {name: "Rodney Brooks, 1990", title: "Elephants don't play chess", url: "https://people.csail.mit.edu/brooks/papers/elephants.pdf", kind: paper}
+watkins-1992: {name: "Watkins and Dayan, 1992", title: "Q-learning", url: "https://www.gatsby.ucl.ac.uk/~dayan/papers/cjch.pdf", kind: paper}
+watkins-thesis: {name: "Chris Watkins", title: "PhD thesis: Learning from delayed rewards", url: "https://www.cs.rhul.ac.uk/~chrisw/thesis.html", kind: primary}
+sutton-history: {name: "Sutton and Barto, Reinforcement Learning", title: "History of reinforcement learning", url: "http://incompleteideas.net/book/ebook/node12.html", kind: paper}
+lecun-1989: {name: "Le Cun and others, 1989", title: "Handwritten digit recognition with a back-propagation network", url: "https://proceedings.neurips.cc/paper_files/paper/1989/file/53c3bce66e43be4f209556518c2fcb54-Paper.pdf", kind: paper}
+karpathy-2022: {name: "Andrej Karpathy, 2022", title: "Deep neural nets: 33 years ago and 33 years from now", url: "https://karpathy.github.io/2022/03/14/lecun1989/", kind: reference}
+brown-1990: {name: "Brown and others, 1990", title: "A statistical approach to machine translation", url: "https://aclanthology.org/J90-2002.pdf", kind: paper}
+grouplens-1994: {name: "Resnick and others, 1994", title: "GroupLens: an open architecture for collaborative filtering of netnews", url: "https://presnick.people.si.umich.edu/papers/cscw94/GroupLens.htm", kind: paper}
+cortes-1995: {name: "Cortes and Vapnik, 1995", title: "Support-vector networks", url: "https://homepages.math.uic.edu/~lreyzin/papers/cortes95.pdf", kind: paper}
+ibm-deep-blue: {name: "IBM", title: "Deep Blue", url: "https://www.ibm.com/history/deep-blue", kind: reference}
+lstm-1997: {name: "Hochreiter and Schmidhuber, 1997", title: "Long short-term memory", url: "https://deeplearning.cs.cmu.edu/F23/document/readings/LSTM.pdf", kind: paper}
+viola-2001: {name: "Viola and Jones, 2001", title: "Rapid object detection using a boosted cascade of simple features", url: "https://www.cs.cmu.edu/~efros/courses/LBMV07/Papers/viola-cvpr-01.pdf", kind: paper}
+imagenet-2009: {name: "Deng and others, 2009", title: "ImageNet: a large-scale hierarchical image database", url: "https://wordnet.cs.princeton.edu/papers/imagenet_cvpr09.pdf", kind: paper}
+quartz-imagenet: {name: "Quartz", title: "The data that transformed AI research, and possibly the world", url: "https://qz.com/1034972/the-data-that-changed-the-direction-of-ai-research-and-possibly-the-world", kind: reference}
+alexnet-paper: {name: "Krizhevsky, Sutskever and Hinton, 2012", title: "ImageNet classification with deep convolutional neural networks", url: "https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf", kind: paper}
+mikolov-2013: {name: "Mikolov and others, 2013", title: "Efficient estimation of word representations in vector space", url: "https://arxiv.org/pdf/1301.3781", kind: paper}
+bengio-2003: {name: "Bengio and others, 2003", title: "A neural probabilistic language model", url: "https://www.jmlr.org/papers/volume3/bengio03a/bengio03a.pdf", kind: paper}
+bahdanau-2014: {name: "Bahdanau, Cho and Bengio, 2014", title: "Neural machine translation by jointly learning to align and translate", url: "https://arxiv.org/pdf/1409.0473", kind: paper}
+vaswani-2017: {name: "Vaswani and others, 2017", title: "Attention is all you need", url: "https://arxiv.org/pdf/1706.03762", kind: paper}
+he-2015: {name: "He and others, 2015", title: "Deep residual learning for image recognition", url: "https://arxiv.org/pdf/1512.03385", kind: paper}
+silver-2016: {name: "Silver and others, 2016", title: "Mastering the game of Go with deep neural networks and tree search", url: "https://storage.googleapis.com/deepmind-media/alphago/AlphaGoNaturePaper.pdf", kind: paper}
+deepmind-alphago: {name: "Google DeepMind", title: "AlphaGo", url: "https://deepmind.google/research/alphago/", kind: reference}
+ho-2020: {name: "Ho, Jain and Abbeel, 2020", title: "Denoising diffusion probabilistic models", url: "https://arxiv.org/pdf/2006.11239", kind: paper}
+sohl-2015: {name: "Sohl-Dickstein and others, 2015", title: "Deep unsupervised learning using nonequilibrium thermodynamics", url: "https://arxiv.org/pdf/1503.03585", kind: paper}
+openai-chatgpt: {name: "OpenAI, 2022", title: "Introducing ChatGPT", url: "https://openai.com/index/chatgpt/", kind: primary}
+instructgpt-2022: {name: "Ouyang and others, 2022", title: "Training language models to follow instructions with human feedback", url: "https://arxiv.org/pdf/2203.02155", kind: paper}
+gpt3-2020: {name: "Brown and others, 2020", title: "Language models are few-shot learners", url: "https://arxiv.org/pdf/2005.14165", kind: paper}
+campbell-2002: {name: "Campbell, Hoane and Hsu, 2002", title: "Deep Blue", url: "https://www.cs.oswego.edu/~mgrzenda/CSC466/Paper%20Sources/Deep%20Blue.pdf", kind: paper}
+he-slides-2015: {name: "Kaiming He, 2015", title: "Deep residual learning, slides for the ImageNet contest", url: "https://people.csail.mit.edu/kaiming/ilsvrc15/ilsvrc2015_deep_residual_learning_kaiminghe.pdf", kind: primary}

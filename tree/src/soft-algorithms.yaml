@@ -1,0 +1,66 @@
+# Sources of soft-algorithms. Wikipedia is cited in the data as `w:Title` and is not listed here.
+# name: who speaks. title: what the page is. kind: paper, museum, primary, reference or encyclopedia (tree/README.txt).
+boruvka-origins: {name: "Jaroslav Nešetřil and Helena Nešetřilová, 2012", title: "The origins of minimal spanning tree algorithms: Borůvka and Jarník", url: "https://ems.press/content/book-chapter-files/27358?nt=1", kind: paper}
+schrijver-history: {name: "Alexander Schrijver, CWI Amsterdam", title: "On the history of combinatorial optimization (till 1960)", url: "https://homepages.cwi.nl/~lex/files/histco.pdf", kind: paper}
+schrijver-rail: {name: "Alexander Schrijver, CWI Amsterdam", title: "On the history of the transportation and maximum flow problems", url: "https://homepages.cwi.nl/~lex/files/histtrpclean.pdf", kind: paper}
+kantorovich-life: {name: "Leonid Kantorovich, for the Nobel Foundation", title: "Leonid Vitaliyevich Kantorovich: biographical", url: "https://www.nobelprize.org/prizes/economic-sciences/1975/kantorovich/biographical/", kind: primary}
+knuth-first-program: {name: "Donald Knuth, 1970", title: "Von Neumann's first computer program", url: "https://fermatslibrary.com/s/von-neumanns-first-computer-program", kind: paper}
+dantzig-memorial: {name: "Cottle, Johnson and Wets, American Mathematical Society", title: "George B. Dantzig (1914-2005)", url: "https://www.ams.org/notices/200703/fea-cottle.pdf", kind: paper}
+random-history: {name: "Pierre L'Ecuyer, 2017", title: "History of uniform random number generation", url: "https://www.informs-sim.org/wsc17papers/includes/files/016.pdf", kind: paper}
+von-neumann-random: {name: "John von Neumann, 1951", title: "Various techniques used in connection with random digits", url: "https://mcnp.lanl.gov/pdf_files/InBook_Computing_1961_Neumann_JohnVonNeumannCollectedWorks_VariousTechniquesUsedinConnectionwithRandomDigits.pdf", kind: primary}
+huffman-profile: {name: "Scientific American, 1991", title: "Profile: David A. Huffman", url: "https://www.huffmancoding.com/my-uncle/scientific-american", kind: reference}
+bellman-birth: {name: "Stuart Dreyfus, 2002, with Bellman's own words", title: "Richard Bellman on the birth of dynamic programming", url: "https://web.cs.miami.edu/home/odelia/teaching/csc317_fall19/syllabus/dy_birth.pdf", kind: paper}
+luhn-hashing: {name: "IEEE Spectrum", title: "Hans Peter Luhn and the birth of the hashing algorithm", url: "https://spectrum.ieee.org/hans-peter-luhn-and-the-birth-of-the-hashing-algorithm", kind: reference}
+road-tsp: {name: "University of Waterloo", title: "Road TSP history", url: "https://www.math.uwaterloo.ca/tsp/uk/history.html", kind: reference}
+tsp-records: {name: "University of Waterloo", title: "Milestones in the solution of TSP instances", url: "https://www.math.uwaterloo.ca/tsp/history/milestone.html", kind: reference}
+dijkstra-interview: {name: "Edsger Dijkstra, interviewed for the Charles Babbage Institute", title: "An interview with Edsger W. Dijkstra", url: "https://cacm.acm.org/research/an-interview-with-edsger-w-dijkstra/", kind: primary}
+dijkstra-1959: {name: "Edsger Dijkstra, 1959", title: "A note on two problems in connexion with graphs", url: "https://ir.cwi.nl/pub/9256/9256D.pdf", kind: primary}
+cordic-calculators: {name: "Jacques Laporte", title: "Hand-held scientific calculators: the secret of the algorithms", url: "https://archived.hpcalc.org/laporte/TheSecretOfTheAlgorithms.htm", kind: reference}
+hp-journal-1972: {name: "Hewlett-Packard Journal, June 1972", title: "The powerful pocketful, and Algorithms and accuracy in the HP-35", url: "https://museufaraday.tecnico.ulisboa.pt/~museufaraday.daemon/HistTecnology/HP35_%20HP_journal_1972-06.pdf", kind: primary}
+reed-solomon: {name: "Barry Cipra, Society for Industrial and Applied Mathematics, 1993", title: "The ubiquitous Reed-Solomon codes", url: "https://www.eccpage.com/reed_solomon_codes.html", kind: reference}
+multiply-quanta: {name: "Quanta Magazine", title: "Mathematicians discover the perfect way to multiply", url: "https://www.quantamagazine.org/mathematicians-discover-the-perfect-way-to-multiply-20190411/", kind: reference}
+multiply-seville: {name: "University of Seville, Institute of Mathematics", title: "Multiplication is easier than you might think", url: "https://institucional.us.es/blogimus/?p=12491", kind: reference}
+multiply-sciam: {name: "Scientific American", title: "Mathematicians still don't know the fastest way to multiply numbers", url: "https://scientificamerican.com/article/mathematicians-still-dont-know-the-fastest-way-to-multiply-numbers", kind: reference}
+hoare-interview: {name: "Tony Hoare, for the Computer History Museum", title: "Oral history of Sir Antony Hoare", url: "https://archive.computerhistory.org/resources/text/Oral_History/Hoare_Sir_Antony/102658017.05.01.pdf", kind: primary}
+quicksort-stanford: {name: "Stanford University student project", title: "Tony Hoare: quicksort", url: "https://cs.stanford.edu/people/eroberts/courses/soco/projects/tony-hoare/quicksort.html", kind: reference}
+avl-nist: {name: "US National Institute of Standards and Technology", title: "Dictionary of algorithms and data structures: AVL tree", url: "https://xlinux.nist.gov/dads//HTML/avltree.html", kind: reference}
+adelson-velsky: {name: "Chess Programming Wiki, quoting Mikhail Donskoy", title: "Georgy Adelson-Velsky", url: "https://www.chessprogramming.org/Georgy_Adelson-Velsky", kind: reference}
+gallager-mit: {name: "MIT News", title: "Explained: Gallager codes", url: "https://news.mit.edu/2010/gallager-codes-0121", kind: reference}
+mackay-neal: {name: "David MacKay and Radford Neal, 1996", title: "Near Shannon limit performance of low density parity check codes", url: "https://www.csie.ntu.edu.tw/~mku/research/LDPC/asset/papers/General/LDPC_MacKay.pdf", kind: paper}
+road-to-capacity: {name: "Daniel Costello and David Forney", title: "Channel coding: the road to channel capacity", url: "https://arxiv.org/pdf/cs/0611112", kind: paper}
+levenshtein-1965: {name: "Vladimir Levenshtein, Russian Academy of Sciences journal, 1965", title: "Binary codes capable of correcting deletions, insertions, and reversals: record of the paper", url: "https://mathnet.ru/eng/dan31411", kind: primary}
+viterbi-history: {name: "David Forney", title: "The Viterbi algorithm: a personal history", url: "https://arxiv.org/pdf/cs/0504020", kind: paper}
+nilsson-quest: {name: "Nils Nilsson, one of the makers", title: "The quest for artificial intelligence", url: "https://ai.stanford.edu/~nilsson/QAI/qai.pdf", kind: primary}
+chm-shakey: {name: "Computer History Museum", title: "Shakey", url: "https://www.computerhistory.org/revolution/artificial-intelligence-robotics/13/289", kind: museum}
+bloom-1970: {name: "Burton Bloom, 1970", title: "Space/time trade-offs in hash coding with allowable errors", url: "https://www.cs.princeton.edu/courses/archive/spr05/cos598E/bib/p422-bloom.pdf", kind: primary}
+btree-1970: {name: "Rudolf Bayer and Edward McCreight, 1970", title: "Organization and maintenance of large ordered indices", url: "https://infolab.usc.edu/csci585/Spring2010/den_ar/indexing.pdf", kind: primary}
+nist-edit-distance: {name: "US National Institute of Standards and Technology", title: "Dictionary of algorithms and data structures: Levenshtein distance", url: "https://xlinux.nist.gov/dads/HTML/Levenshtein.html", kind: reference}
+ithistory-adelson: {name: "IT History Society", title: "Georgy Adelson-Velsky", url: "https://ithistory.org/node/30541", kind: reference}
+clay-p-np: {name: "Clay Mathematics Institute", title: "P vs NP", url: "https://www.claymath.org/millennium/p-vs-np/", kind: reference}
+trakhtenbrot: {name: "Boris Trakhtenbrot, Annals of the History of Computing, 1984", title: "A survey of Russian approaches to perebor (brute-force search) algorithms", url: "https://uvatoc.github.io/docs/levin.pdf", kind: paper}
+reeves-genetic: {name: "Colin Reeves", title: "Genetic algorithms", url: "https://sci2s.ugr.es/sites/default/files/files/Teaching/GraduatesCourses/Metaheuristicas/Bibliography/GeneticAlgorithms.pdf", kind: paper}
+rabin-1977: {name: "Michael Rabin, 1977", title: "Probabilistic algorithm for testing primality", url: "https://math.nyu.edu/~goodman/teaching/Algebra_2_2021/MillerRabinTest.pdf", kind: primary}
+miller-1976: {name: "Gary Miller, 1976", title: "Riemann's hypothesis and tests for primality", url: "https://www.cs.cmu.edu/~glmiller/Publications/Papers/Mi76.pdf", kind: primary}
+knuth-morris-pratt: {name: "Donald Knuth, James Morris and Vaughan Pratt, 1977", title: "Fast pattern matching in strings", url: "https://cs.brown.edu/courses/csci1810/fall-2023/resources/ch2_readings/kmp_strings.pdf", kind: primary}
+boyer-moore: {name: "Robert Boyer and J Strother Moore, 1977", title: "A fast string searching algorithm", url: "https://www.cs.utexas.edu/%7Emoore/publications/fstrpos.pdf", kind: primary}
+ziv-spectrum: {name: "IEEE Spectrum", title: "From WinZips to cat GIFs, Jacob Ziv's algorithms have powered decades of compression", url: "https://spectrum.ieee.org/from-winzips-to-cat-gifs-jacob-zivs-algorithms-have-powered-decades-of-compression", kind: reference}
+annealing-1983: {name: "Scott Kirkpatrick, Daniel Gelatt and Mario Vecchi, Science, 1983", title: "Optimization by simulated annealing", url: "https://www.dcs.gla.ac.uk/~pat/ads2/java/TxSxP/papers/sa.pdf", kind: primary}
+schrijver-karmarkar: {name: "Alexander Schrijver, 1985", title: "The new linear programming method of Karmarkar", url: "https://ir.cwi.nl/pub/10182/10182D.pdf", kind: paper}
+shanno-interior: {name: "David Shanno, Documenta Mathematica, 2012", title: "Who invented the interior-point method?", url: "https://ems.press/content/book-chapter-files/27352?nt=1", kind: paper}
+turbo-spectrum: {name: "IEEE Spectrum", title: "Closing in on the perfect code", url: "https://spectrum.ieee.org/closing-in-on-the-perfect-code", kind: reference}
+burrows-wheeler: {name: "Michael Burrows and David Wheeler, 1994", title: "A block-sorting lossless data compression algorithm", url: "https://www.cl.cam.ac.uk/teaching/0304/DSAlgs/SRC-124.pdf", kind: primary}
+shor-paper: {name: "Peter Shor", title: "Polynomial-time algorithms for prime factorization and discrete logarithms on a quantum computer", url: "https://arxiv.org/pdf/quant-ph/9508027", kind: primary}
+shor-quanta: {name: "Quanta Magazine", title: "Thirty years later, a speed boost for quantum factoring", url: "https://www.quantamagazine.org/thirty-years-later-a-speed-boost-for-quantum-factoring-20231017/", kind: reference}
+factor-fifteen: {name: "Lieven Vandersypen and others, 2001", title: "Experimental realization of Shor's quantum factoring algorithm using nuclear magnetic resonance", url: "https://arxiv.org/abs/quant-ph/0112176", kind: primary}
+mersenne-paper: {name: "Makoto Matsumoto and Takuji Nishimura", title: "Mersenne Twister: a 623-dimensionally equidistributed uniform pseudorandom number generator", url: "http://www.math.sci.hiroshima-u.ac.jp/m-mat/MT/ARTICLES/mt.pdf", kind: primary}
+mersenne-home: {name: "Hiroshima University", title: "Mersenne Twister home page", url: "http://www.math.sci.hiroshima-u.ac.jp/m-mat/MT/emt.html", kind: primary}
+primes-in-p: {name: "Manindra Agrawal, Neeraj Kayal and Nitin Saxena", title: "PRIMES is in P", url: "https://www.cse.iitk.ac.in/users/manindra/algebra/primality_v6.pdf", kind: primary}
+deflate-1951: {name: "Peter Deutsch, Internet standard RFC 1951, 1996", title: "DEFLATE compressed data format specification", url: "https://www.rfc-editor.org/rfc/rfc1951.txt", kind: primary}
+gzip-1952: {name: "Peter Deutsch, Internet standard RFC 1952, 1996", title: "GZIP file format specification", url: "https://www.rfc-editor.org/rfc/rfc1952.txt", kind: primary}
+primes-preprint: {name: "Manindra Agrawal, Neeraj Kayal and Nitin Saxena, 2002", title: "PRIMES is in P: the first version of the paper", url: "https://cr.yp.to/bib/2002/agrawal.pdf", kind: primary}
+cook-problem: {name: "Stephen Cook, for the Clay Mathematics Institute", title: "The P versus NP problem", url: "https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf", kind: primary}
+cook-turing-award: {name: "Association for Computing Machinery", title: "Stephen Cook, winner of the Turing Award", url: "https://amturing.acm.org/award_winners/cook_n991950.cfm", kind: reference}
+knuth-hashing: {name: "Donald Knuth, The Art of Computer Programming", title: "The history of hashing", url: "https://gwern.net/doc/cs/algorithm/information/compression/1998-knuth-taocp-v3-sortingandsearching-hashinghistory.pdf", kind: paper}
+rank-balanced: {name: "Bernhard Haeupler, Siddhartha Sen and Robert Tarjan", title: "Rank-balanced trees", url: "https://sidsen.azurewebsites.net/papers/rb-trees-talg.pdf", kind: paper}
+matiyasevich-1971: {name: "Yuri Matiyasevich, 1971", title: "On real-time recognition of the relation of occurrence", url: "https://www.mathnet.ru/eng/znsl2401", kind: primary}
+cerny-1985: {name: "Vlado Černý, 1985", title: "Thermodynamical approach to the traveling salesman problem", url: "https://mk.bcgsc.ca/papers/cerny-travelingsalesman.pdf", kind: primary}

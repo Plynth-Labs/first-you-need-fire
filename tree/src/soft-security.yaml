@@ -1,0 +1,78 @@
+# Sources of soft-security. Wikipedia is cited in the data as `w:Title` and is not listed here.
+# name: who speaks. title: what the page is. kind: paper, museum, primary, reference or encyclopedia (tree/README.txt).
+petitcolas-kerckhoffs: {name: "Fabien Petitcolas", title: "Kerckhoffs' principles from La cryptographie militaire, 1883", url: "https://www.petitcolas.net/kerckhoffs/index.html", kind: reference}
+nbs-des: {name: "National Institute of Standards and Technology", title: "Data Encryption Standard, in A Century of Excellence", url: "https://nvlpubs.nist.gov/nistpubs/sp958-lide/250-253.pdf", kind: reference}
+vernam-patent: {name: "Gilbert Vernam, 1919", title: "Secret signaling system, US patent 1,310,719", url: "https://patents.google.com/patent/US1310719A/en", kind: primary}
+bellovin-otp: {name: "Steven Bellovin, Columbia University", title: "Frank Miller: inventor of the one-time pad", url: "https://academiccommons.columbia.edu/doi/10.7916/D8SB4DM5", kind: paper}
+shannon-1949: {name: "Claude Shannon, 1949", title: "Communication theory of secrecy systems", url: "https://pages.cs.wisc.edu/~rist/642-spring-2014/shannon-secrecy.pdf", kind: paper}
+ctss-50: {name: "MIT", title: "The Compatible Time-Sharing System: fiftieth anniversary commemorative overview", url: "https://people.csail.mit.edu/saltzer/Multics/CTSS-Documents/CTSS_50th_anniversary_web_03.pdf", kind: primary}
+wired-password: {name: "Wired", title: "The world's first computer password? It was useless too", url: "https://www.wired.com/2012/01/computer-password/", kind: reference}
+morris-1979: {name: "Robert Morris and Ken Thompson, 1979", title: "Password security: a case history", url: "https://www.profsandhu.com/cs6393_s20/p594-morris.pdf", kind: paper}
+corewar-creeper: {name: "Core War", title: "Creeper and Reaper", url: "https://corewar.co.uk/creeper.htm", kind: reference}
+bell-2005: {name: "David Elliott Bell, 2005", title: "Looking back at the Bell-La Padula model", url: "https://www.acsac.org/2005/papers/Bell.pdf", kind: paper}
+fips-46: {name: "National Institute of Standards and Technology", title: "Data Encryption Standard, FIPS 46-3", url: "https://csrc.nist.gov/files/pubs/fips/46-3/final/docs/fips46-3.pdf", kind: primary}
+ibm-atm: {name: "IBM", title: "The ATM", url: "https://www.ibm.com/history/atm", kind: reference}
+ibm-privacy: {name: "IBM", title: "Data security and privacy", url: "https://www.ibm.com/history/data-security-privacy", kind: reference}
+moreno-patent: {name: "Roland Moreno, filed 1974", title: "Data-transfer system, US patent 4,007,355", url: "https://patents.google.com/patent/US4007355A/en", kind: primary}
+heise-moreno: {name: "heise online", title: "43 patents and a signet ring: the development of the smart card", url: "https://heise.de/-9871149", kind: reference}
+kohnfelder-1978: {name: "MIT Libraries", title: "Loren Kohnfelder, Towards a practical public-key cryptosystem, thesis, 1978", url: "https://dspace.mit.edu/handle/1721.1/15993", kind: museum}
+merkle-1979: {name: "Ralph Merkle, 1979", title: "Secrecy, authentication, and public key systems", url: "https://www.ralphmerkle.com/papers/Thesis1979.pdf", kind: paper}
+merkle-patent: {name: "Ralph Merkle, filed 1979", title: "Method of providing digital signatures, US patent 4,309,569", url: "https://patents.google.com/patent/US4309569A/en", kind: primary}
+nakamoto-2008: {name: "Satoshi Nakamoto", title: "Bitcoin: a peer-to-peer electronic cash system", url: "https://bitcoin.org/bitcoin.pdf", kind: primary}
+shamir-1979: {name: "Adi Shamir, 1979", title: "How to share a secret", url: "https://web.mit.edu/6.857/OldStuff/Fall03/ref/Shamir-HowToShareASecret.pdf", kind: paper}
+chaum-1981: {name: "David Chaum, 1981", title: "Untraceable electronic mail, return addresses, and digital pseudonyms", url: "https://www.freehaven.net/anonbib/cache/chaum-mix.pdf", kind: paper}
+chaum-1992: {name: "David Chaum, 1992", title: "Achieving electronic privacy, Scientific American", url: "https://www.cise.ufl.edu/~nemo/anonymity/papers/Chaum_Achieving_Electronic_Privacy.htm", kind: primary}
+nakamoto-inst-chaum: {name: "Satoshi Nakamoto Institute", title: "Blind signatures for untraceable payments, 1982", url: "https://nakamotoinstitute.org/library/blind-signatures", kind: reference}
+btcmag-ecash: {name: "Bitcoin Magazine", title: "How David Chaum's eCash spawned a cypherpunk dream", url: "https://bitcoinmagazine.com/culture/genesis-files-how-david-chaums-ecash-spawned-cypherpunk-dream", kind: reference}
+ecash-1995: {name: "DigiCash and Mark Twain Bank, 1995", title: "Mark Twain Bank launches ecash, press release", url: "https://seclists.org/interesting-people/1995/Oct/62", kind: primary}
+cohen-1984: {name: "Fred Cohen, 1984", title: "Computer viruses: theory and experiments", url: "https://web.eecs.umich.edu/~aprakash/eecs588/handouts/cohen-viruses.html", kind: paper}
+acm-goldwasser: {name: "ACM Turing Award", title: "Shafi Goldwasser", url: "https://amturing.acm.org/award_winners/goldwasser_8627889.cfm", kind: reference}
+koblitz-2008: {name: "Ann Hibner Koblitz, Neal Koblitz and Alfred Menezes, 2008", title: "Elliptic curve cryptography: the serpentine course of a paradigm shift", url: "https://cacr.uwaterloo.ca/techreports/2008/cacr2008-19.pdf", kind: paper}
+time-1988: {name: "Time, 1988", title: "Technology: you must be punished", url: "https://time.com/archive/6713325/technology-you-must-be-punished", kind: reference}
+trt-brain: {name: "TRT World", title: "The making of the first computer virus, the Pakistani Brain", url: "https://www.trtworld.com/article/12731383", kind: reference}
+kaspersky-1987: {name: "Kaspersky", title: "History of malicious programs: 1987", url: "https://encyclopedia.kaspersky.com/knowledge/year-1987/", kind: reference}
+kaspersky-1988: {name: "Kaspersky", title: "History of malicious programs: 1988", url: "https://encyclopedia.kaspersky.com/knowledge/year-1988/", kind: reference}
+fbi-morris: {name: "FBI", title: "The Morris worm: 30 years since first major attack on the internet", url: "https://www.fbi.gov/news/stories/morris-worm-30-years-since-first-major-attack-on-internet-110218", kind: reference}
+rfc-1135: {name: "Joyce Reynolds, 1989", title: "The helminthiasis of the internet, RFC 1135", url: "https://www.rfc-editor.org/rfc/rfc1135.txt", kind: primary}
+kerberos-dialogue: {name: "Bill Bryant, MIT, 1988", title: "Designing an authentication system: a dialogue in four scenes", url: "https://web.mit.edu/kerberos/dialogue.html", kind: primary}
+rfc-1510: {name: "John Kohl and Clifford Neuman, 1993", title: "The Kerberos network authentication service, RFC 1510", url: "https://www.rfc-editor.org/rfc/rfc1510.txt", kind: primary}
+mogul-1989: {name: "Jeffrey Mogul, Digital, 1989", title: "Simple and flexible datagram access controls for Unix-based gateways", url: "https://bitsavers.org/pdf/dec/tech_reports/WRL-89-4.pdf", kind: paper}
+avolio-1999: {name: "Frederick Avolio, The Internet Protocol Journal, 1999", title: "Firewalls and internet security, the second hundred (internet) years", url: "https://ipj.dreamhosters.com/wp-content/uploads/issues/1999/ipj02-2.pdf", kind: primary}
+darkreading-firewall: {name: "Dark Reading", title: "Who invented the firewall?", url: "https://www.darkreading.com/cybersecurity-analytics/who-invented-the-firewall-", kind: reference}
+rfc-5830: {name: "Vasily Dolmatov, 2010", title: "GOST 28147-89, RFC 5830", url: "https://www.rfc-editor.org/rfc/rfc5830.txt", kind: primary}
+haber-1991: {name: "Stuart Haber and Scott Stornetta, 1991", title: "How to time-stamp a digital document", url: "https://www.gwern.net/doc/bitcoin/1991-haber.pdf", kind: paper}
+bayer-1992: {name: "Dave Bayer, Stuart Haber and Scott Stornetta, 1992", title: "Improving the efficiency and reliability of digital time-stamping", url: "https://www.math.columbia.edu/~bayer/papers/Timestamp_BHS93.pdf", kind: paper}
+zimmermann-1991: {name: "Philip Zimmermann, 1991", title: "Why I wrote PGP", url: "https://www.philzimmermann.com/EN/essays/WhyIWrotePGP.html", kind: primary}
+ssl-draft: {name: "Kipp Hickman, Netscape, 1995", title: "The SSL protocol, internet draft", url: "https://www.ietf.org/archive/id/draft-hickman-netscape-ssl-00.txt", kind: primary}
+feisty-hickman: {name: "Feisty Duck", title: "The legend of Kipp Hickman", url: "https://www.feistyduck.com/newsletter/issue_131_the_legend_of_kipp_hickman", kind: reference}
+ylonen-port: {name: "Tatu Ylonen", title: "The story of getting SSH port 22", url: "https://www.ssh.com/academy/ssh/port", kind: primary}
+ylonen-1996: {name: "Tatu Ylonen, 1996", title: "SSH: secure login connections over the internet", url: "https://www.usenix.org/legacy/publications/library/proceedings/sec96/full_papers/ylonen/", kind: paper}
+back-1997: {name: "Adam Back, 1997", title: "Hash cash postage implementation, mailing-list post", url: "http://www.hashcash.org/papers/announce.txt", kind: primary}
+back-2002: {name: "Adam Back, 2002", title: "Hashcash: a denial of service counter-measure", url: "http://www.hashcash.org/papers/hashcash.pdf", kind: paper}
+dwork-1992: {name: "Cynthia Dwork and Moni Naor, 1992", title: "Pricing via processing or combatting junk mail", url: "https://web.cs.dal.ca/~abrodsky/7301/readings/DwNa93.pdf", kind: paper}
+nist-aes-report: {name: "James Nechvatal and colleagues, 2001", title: "Report on the development of the Advanced Encryption Standard", url: "https://nvlpubs.nist.gov/nistpubs/jres/106/3/j63nec.pdf", kind: paper}
+nist-aes-2000: {name: "National Institute of Standards and Technology, 2000", title: "Commerce Department announces winner of global information security competition", url: "https://www.nist.gov/news-events/news/2000/10/commerce-department-announces-winner-global-information-security", kind: reference}
+nist-aes-2001: {name: "National Institute of Standards and Technology, 2001", title: "Advanced Encryption Standard, FIPS 197", url: "https://www.nist.gov/publications/advanced-encryption-standard-aes", kind: primary}
+tor-paper: {name: "Roger Dingledine, Nick Mathewson and Paul Syverson", title: "Tor: the second-generation onion router", url: "https://svn-archive.torproject.org/svn/projects/design-paper/tor-design.html", kind: paper}
+tor-history: {name: "The Tor Project", title: "History", url: "https://www.torproject.org/about/history/", kind: primary}
+ahn-2003: {name: "Luis von Ahn, Manuel Blum, Nicholas Hopper and John Langford, 2003", title: "CAPTCHA: using hard AI problems for security", url: "https://www.cs.cmu.edu/~biglou/captcha_crypt.pdf", kind: paper}
+dwork-2006: {name: "Cynthia Dwork, Frank McSherry, Kobbi Nissim and Adam Smith, 2006", title: "Calibrating noise to sensitivity in private data analysis", url: "https://people.csail.mit.edu/asmith/PS/sensitivity-tcc-final.pdf", kind: paper}
+census-privacy: {name: "US Census Bureau", title: "Understanding differential privacy", url: "https://www.census.gov/programs-surveys/decennial-census/decade/2020/planning-management/process/disclosure-avoidance/differential-privacy.html", kind: reference}
+gentry-2009: {name: "Craig Gentry, 2009", title: "A fully homomorphic encryption scheme, thesis", url: "https://crypto.stanford.edu/craig/craig-thesis.pdf", kind: paper}
+rivest-1978: {name: "Ronald Rivest, Len Adleman and Michael Dertouzos, 1978", title: "On data banks and privacy homomorphisms", url: "https://people.csail.mit.edu/rivest/pubs/RAD78.pdf", kind: paper}
+ethereum-2015: {name: "Stephan Tual, Ethereum, 2015", title: "Ethereum launches", url: "https://blog.ethereum.org/2015/07/30/ethereum-launches", kind: primary}
+ethereum-paper: {name: "Vitalik Buterin", title: "Ethereum whitepaper", url: "https://ethereum.org/en/whitepaper/", kind: primary}
+szabo-1994: {name: "Nick Szabo, 1994", title: "Smart contracts", url: "https://nakamotoinstitute.org/library/smart-contracts/", kind: primary}
+nist-pqc-2024: {name: "National Institute of Standards and Technology, 2024", title: "NIST releases first 3 finalized post-quantum encryption standards", url: "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards", kind: reference}
+nist-pqc-2016: {name: "National Institute of Standards and Technology, 2016", title: "Report on post-quantum cryptography, NISTIR 8105", url: "https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8105.pdf", kind: primary}
+miller-2007: {name: "Victor Miller, 2007", title: "Elliptic curve cryptography: invention and impact, slides", url: "https://www.iacr.org/conferences/eurocrypt2007/slides/s14t1.pdf", kind: primary}
+courtois-2011: {name: "Nicolas Courtois, 2011", title: "Security evaluation of GOST 28147-89 in view of international standardisation", url: "https://eprint.iacr.org/2011/211", kind: paper}
+diffie-hellman: {name: "Whitfield Diffie and Martin Hellman, 1976", title: "New directions in cryptography", url: "https://ee.stanford.edu/~hellman/publications/24.pdf", kind: paper}
+ams-shannon: {name: "Notices of the American Mathematical Society", title: "Claude Elwood Shannon (1916-2001)", url: "https://community.ams.org/journals/notices/200201/fea-shannon.pdf", kind: paper}
+needham-pioneer: {name: "IEEE Computer Society", title: "Computer pioneers: Roger M. Needham", url: "https://history.computer.org/pioneers/needham.html", kind: reference}
+nist-fips-46: {name: "National Institute of Standards and Technology", title: "FIPS 46, Data Encryption Standard, publication record", url: "https://csrc.nist.gov/pubs/fips/46/final", kind: reference}
+sigact-1993: {name: "ACM SIGACT", title: "1993 Gödel Prize", url: "https://sigact.org/prizes/g%C3%B6del/1993.html", kind: reference}
+captcha-history: {name: "Rami McCarthy", title: "A history of human interaction proofs", url: "https://ramimac.me/history-of-captcha", kind: reference}
+eff-des: {name: "Electronic Frontier Foundation, 1998", title: "EFF DES Cracker machine brings honesty to crypto debate", url: "https://www.eff.org/press/releases/eff-des-cracker-machine-brings-honesty-crypto-debate", kind: primary}
+raanan-patent: {name: "Eran Reshef, Gili Raanan and Eilon Solan", title: "Method and system for discriminating a human action from a computerized action, US application 2005/0114705", url: "https://patents.google.com/patent/US20050114705A1/en", kind: primary}
+gmr-1989: {name: "Shafi Goldwasser, Silvio Micali and Charles Rackoff, 1989", title: "The knowledge complexity of interactive proof systems", url: "https://crypto.cs.mcgill.ca/~crepeau/COMP647/2007/TOPIC02/GMR89.pdf", kind: paper}

@@ -1,0 +1,73 @@
+# The figures of a chart: a C| line in tree/f-*.txt names chain/node/metric. Every figure names its source.
+chain:
+  id: early-cars
+sources:
+- id: wiki-model-t
+  citation: Wikipedia. 'Ford Model T' (production and price table, citing Ford records).
+  url: https://en.wikipedia.org/wiki/Ford_Model_T
+  kind: encyclopedia
+nodes:
+- id: ford-model-t
+  name: Ford Model T
+  metrics:
+  - id: price-nominal
+    name: Model T Runabout list price
+    unit: USD (nominal)
+    series:
+    - year: 1909
+      value: 825
+      sources: [wiki-model-t]
+    - year: 1910
+      value: 900
+      sources: [wiki-model-t]
+    - year: 1911
+      value: 680
+      sources: [wiki-model-t]
+    - year: 1912
+      value: 590
+      sources: [wiki-model-t]
+    - year: 1913
+      value: 525
+      sources: [wiki-model-t]
+    - year: 1914
+      value: 440
+      sources: [wiki-model-t]
+    - year: 1915
+      value: 390
+      sources: [wiki-model-t]
+    - year: 1916
+      value: 345
+      sources: [wiki-model-t]
+    - year: 1917
+      value: 500
+      sources: [wiki-model-t]
+    - year: 1918
+      value: 500
+      sources: [wiki-model-t]
+    - year: 1919
+      value: 500
+      sources: [wiki-model-t]
+    - year: 1920
+      value: 395
+      sources: [wiki-model-t]
+    - year: 1921
+      value: 325
+      sources: [wiki-model-t]
+    - year: 1922
+      value: 319
+      sources: [wiki-model-t]
+    - year: 1923
+      value: 364
+      sources: [wiki-model-t]
+    - year: 1924
+      value: 265
+      sources: [wiki-model-t]
+    - year: 1925
+      value: 260
+      sources: [wiki-model-t]
+    - year: 1926
+      value: 360
+      sources: [wiki-model-t]
+    - year: 1927
+      value: 360
+      sources: [wiki-model-t]

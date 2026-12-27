@@ -1,0 +1,401 @@
+# Games and 3D. How to write it: README.txt.
+
+@soft-nim-machine | A machine that plays Nim | 1940 | 1940 | New York | soft | A cabinet full of switches plays a counting game against visitors, and usually wins.
+=| jstor-nimatron | non-programmable digital computer ... human players–still usually defeated
+d| hoi-nimatron | For the Westinghouse Pavilion at the New York World's Fair in 1940
+d| patent-nim | Application filed by Westinghouse Electric Corp
+s| Edward Condon, a physicist, saw his staff play Nim at lunch. With Gereld Tawney and Willard Derr he designed an opponent for them. | jstor-nimatron | noticed that many of his employees liked to play a math game known as “Nim” at lunch | patent-nim | Edward U. Condon, Edgewood, and Gereld L. Tawney and Willard A. Derr
+s| The perfect way to play had been in print since 1901. | irisa-bouton | Nim, a game with a complete mathematical theory. Annals of Mathematics 3(1-4):35-39. Princeton University Press, 1901
+s| The machine answered so fast that people were annoyed, so noisy delays were added. | jstor-nimatron | noisy delays were added to the monster
+s| Condon later said that he had thought of it as just a game, and had missed what it could mean for computing. | jstor-nimatron | failed to consider its potential for digital computing
+s| In 1951 an electronic computer called Nimrod played the same game, to show what such a machine could do. | bnl-tennis | the electronic version of the game was specifically designed to demonstrate the processing power of the new computing device | nimrod-guide | the complete original booklet that was available to 1951 Exhibition visitors
+?| JSTOR Daily puts the first showing at the Fair in 1939. The patent was filed in April 1940, and the machine was shown after that. | jstor-nimatron | The world’s first video game made its debut at the Westinghouse pavilion at the New York World’s Fair in 1939 | hoi-nimatron | applied for a patent on this early special purpose electromechanical computer in April 1940, after which the machine was displayed at the World's Fair
+<| relay | The thinking was done by 116 relays, which are switches moved by a current. | jstor-nimatron | involved 116 electrical relays threaded with two miles of copper wire
+<| binary | The winning rule splits numbers into ones, twos and fours, just as writing them with only 0 and 1 does. | patent-nim | the only powers of 2 to be considered are the zero power, the first power, and the second power
+
+@soft-noughts-crosses | Tic-tac-toe on a screen | 1952 | 1952 | Cambridge, England | soft | A person plays tic-tac-toe against a computer and sees the board on a screen.
+=| hoi-oxo | wrote Noughts and Crosses, the first graphical computer game, on the cathode ray tube (CRT) screen of the EDSAC
+d| hoi-oxo | In 1952 A. S. Douglas wrote Noughts and Crosses
+d| hoi-oxo | EDSAC at Cambridge University
+s| Sandy Douglas wrote it for his doctoral work on how people and computers deal with each other. | pongstory-1952 | Douglas programmed this game is his PhD dissertation about Human-Computer interraction.
+s| The whole picture was 35 dots by 16. | pongstory-1952 | the display was a matrix of 35 x 16 dots
+s| The player chose a square with a mechanical telephone dial. | pongstory-1952 | the player specified where he wanted to place his nought or cross using a mechanical telephone dialer
+s| EDSAC had worked since May 1949 under Maurice Wilkes. | cam-edsac | EDSAC’s creation was led by legendary computer science pioneer Maurice Wilkes. | cam-edsac | get it into operation in May 1949
+?| It is often called the first graphical computer game. Brookhaven, where a tennis game was made in 1958, says that no one device can fairly be called the first video game. | hoi-oxo | the first graphical computer game | bnl-tennis | it would not be fair or correct to award the title of “the first video game” to any one of these specific inventions
+<| stored-program | The Cambridge machine kept its list of instructions in its own memory, so it could be given a game to play. | cam-edsac | which could hold both instructions and data in the same memory
+<| picture-tube | The machine had screens to show what was in its memory, and the game used one of them for its board. | pongstory-1952 | EDSAC also used 3 monitor tubes (CRTs) | pongstory-1952 | the use of the tank display CRT as 35 x 16 pixel screen to display his game
+
+@soft-screen-tennis | Tennis on an oscilloscope | 1958 | October 1958 | New York State | soft | Two people hit a dot of light over a net on a small round screen.
+=| bnl-tennis | Two people played the electronic tennis game with separate controllers that connected to an analog computer and used an oscilloscope for a screen.
+d| bnl-tennis | Tennis for Two was first introduced on October 18, 1958, at one of the Lab’s annual visitors’ days.
+d| bnl-tennis | Brookhaven Lab’s Instrumentation
+s| William Higinbotham thought that science shows were dull, and wanted a thing that visitors could play. | bnl-tennis | it might liven up the place to have a game that people could play
+s| The idea came from the computer's own instruction book, which showed how to draw a bouncing ball. | bnl-tennis | the bouncing ball reminded Higinbotham of a tennis game and the idea of Tennis for Two was born
+s| Hundreds of people stood in line for it. | bnl-tennis | Hundreds of visitors lined up for a chance to play the electronic tennis game.
+s| Bob Dvorak, a technician, put it together in about three weeks. | bnl-tennis | Brookhaven Lab technician Bob Dvorak put it together in about three weeks
+<| transistor | New transistors switched fast enough to show ball, net and court at once. | bnl-tennis | used the transistors to build a fast-switching circuit that would take the three outputs from the computer and display them alternately
+<| picture-tube | An oscilloscope draws with a beam in a tube, like a black and white television. | bnl-tennis | used a cathode-ray tube similar to a black and white television tube
+
+@soft-spacewar | Spacewar | 1962 | 1961 to 1962 | Massachusetts, US | soft | Two players steer spaceships round a star and shoot at each other.
+=| chm-spacewar | Spacewar! has two players—each in command of a spaceship—who are each trying to destroy the other
+=| graetz-1981 | The star blazed forth from the center of the screen
+d| graetz-1981 | The game was essentially complete by the end of April, 1962.
+d| strong-spacewar | When the Massachusetts Institute of Technology acquired a new DEC PDP-1 minicomputer
+s| A few friends wanted a show for the new computer that would use all it had, and they decided that such a show had to be a game. | graetz-1981 | It should involve the onlooker in a pleasurable and active way -- in short, it should be a game.
+s| Joysticks were hard to find, so two members of a model railway club built control boxes from spare parts. | graetz-1981 | joysticks (our original idea) were not readily available in 1962
+s| Every second it needed more than 100,000 sums. | chm-spacewar | required over 100,000 calculations per second to compute ship motion, gravity, user control inputs
+s| Early games were wild shootouts, so the makers added a star in the center whose pull no ship could ignore. | graetz-1981 | Games tended to become nothing more than wild shootouts | graetz-1981 | if you did not move you would be drawn into the sun and destroyed
+s| Peter Samson wrote a program that put the real night sky on the screen, and it was taken into the game. | graetz-1981 | Samson encoded the entire night sky (down to just above fifth magnitude) | graetz-1981 | duly admired and inhaled into Spacewar
+<| computer | The game is a program, and it was written for the PDP-1, an electronic computer that took less tending than older ones. | graetz-1981 | it had to be carefully tended | graetz-1981 | All this changed in the fall of 1961, when the first production-model PDP-1 was installed
+<| picture-tube | The ships and the star are drawn on a picture tube, and the group planned the game for that screen. | graetz-1981 | it being the Type 30 Precision CRT display which was scheduled to be installed a couple of months after the computer itself
+<| soft-subroutine-library | A ready-made piece of program worked out the sines and cosines, so the maker of the game did not have to write it. | graetz-1981 | here's a sine-cosine routine; now what's your excuse?
+
+@soft-head-display | A picture that moves with your head | 1968 | 1968 | Massachusetts and Utah, US | soft | Glasses with two tiny screens show a drawing in space, and it stays in place when you walk round it.
+=| sutherland-1968 | present the user with a perspective image which changes as he moves
+d| sutherland-1968 | was operating from a PDP-1 at Harvard for only a short period in August 1968
+d| sutherland-1968 | The system will again be assembled at the University of Utah in the fall of 1968
+s| Three years before, Ivan Sutherland had written that a computer screen is a looking glass into a world made of mathematics. | sutherland-1965 | It is a looking glass into a mathematical wonderland.
+s| No ordinary computer could work out the view fast enough, so his group built special machines for it. | sutherland-1968 | No available general-purpose computer would be fast enough to become intimately involved in the perspective computations
+s| The first pictures were made of thin lines only. | sutherland-1968 | the ability to present the user with any two-dimensional line drawing
+<| picture-tube | Each eye had its own picture tube, small enough to wear on the head. | sutherland-1968 | Special spectacles containing two miniature cathode ray tubes are attached to the user's head.
+<| transistor | Transistors made the signals strong enough to steer the beams in its two tiny screens. | sutherland-1968 | the transistorized deflection amplifiers are of a relatively straightforward design
+<| soft-sketchpad | An earlier drawing program by the same maker had shown that a screen can hold objects that obey rules. | sutherland-1965 | for example the "constraints" in Sketchpad
+
+@soft-draw-back-to-front | Sorting the scene once | 1969 | 1969 | US | soft | Cut a scene with flat planes before the show starts, and the computer knows at once what hides what.
+=| twobit-bsp | a plane dividing a scene in two can be used to resolve “any priority conflict” between objects on opposite sides of the plane
+d| twobit-bsp | They released their findings in a 1969 report called “Study for Applying Computer-Generated Images to Visual Simulation.”
+d| twobit-bsp | researchers trying to establish for the US Air Force whether computer graphics were sufficiently advanced to use in flight simulators
+s| Nature hides the far thing behind the near thing with no effort. | twobit-bsp | it is a problem that nature solves with trivial ease
+s| For a computer that same job was the hard part, and the report calls it formidable. | twobit-bsp | In the computer, the task is formidable.
+s| In 1980 three researchers turned the idea into a tree of cuts that is built one time and then works from every point of view. | twobit-bsp | which Fuchs, Kedem, and Naylor stress several times, is that it only has to be constructed once
+W| 24 | The idea was meant for training pilots. It reached home players with Doom in 1993, when a programmer with a slow game read the papers on it. | twobit-bsp | In 1993, id Software released the first-person shooter Doom | twobit-bsp | Carmack realized that BSP trees would solve Doom’s speed problems too | twobit-bsp | this paper was one of the papers that Carmack read when he was trying to implement BSP trees in Doom
+<| computer | It lets a computer know at once what hides what, and was tried for a machine that trains pilots. | twobit-bsp | whether computer graphics were sufficiently advanced to use in flight simulators
+
+@soft-smooth-shading | Smooth shading | 1971 | 1971 | Utah, US | soft | A shape built from flat pieces looks round, because the light is blended from corner to corner.
+=| utah-gouraud | visual discontinuities between adjacent polygons disappear, thus restoring the apparent smoothness of the surface
+d| utah-gouraud | Gouraud, H. (1971). Computer display of curved surfaces.
+d| utah-gouraud | University of Utah Computer Science Technical Report
+s| Henri Gouraud worked out the light only at the corners and let the computer fill in the steps between. | phong-1975 | a shade intensity is computed and retained
+s| He kept the flat pieces because they made it easy to work out which parts are hidden. | pwl-gouraud | approximated by small polygons in order to solve easily the hidden-parts problem
+s| Edwin Catmull called it simple and successful, though not perfect. | catmull-1974 | It is a simple and successful method but has a few shortcomings
+<| soft-car-curves | It was made to shade the curved patches that car makers used. | phong-1975 | While working on a technique to represent curved objects made of "Coons surfaces" ... or "Bezier patches," Gouraud [11] developed an algorithm to shade curved surfaces
+
+@soft-home-console | Games on the television | 1972 | Begun 1966, sold 1972 | New Hampshire, US | soft | A box joined to an ordinary television lets a family move dots on the screen and play.
+=| chm-baer | used a standard TV as its display
+d| chm-baer | Baer developed a home gaming system in 1966 built in a brown box
+d| chm-baer | in 1972 released the TV-based Odyssey game system
+d| w:Ralph H. Baer | working as an engineer at Sanders Associates (now BAE Systems) in Nashua, New Hampshire
+s| It had no computer and no software in it. | chm-baer | without requiring a computer, microprocessor, or software
+s| Players stuck plastic sheets on the screen, held there by static, to add to its limited graphics. | chm-baer | Plastic overlays that stuck to a TV screen by static electricity augmented Odyssey’s limited graphics.
+s| At first it sold badly, partly because people believed that it worked only with one brand of television. | chm-baer | a misconception that it worked only on Magnavox TVs
+s| Ralph Baer did not build it alone: with Bill Harrison and Bill Rusch he made seven prototype consoles over three years. | w:Magnavox Odyssey | Over the next three years he, along with Bill Harrison and Bill Rusch, created seven successive prototype consoles | w:Magnavox Odyssey | Baer, meanwhile, brainstormed with engineer Bill Rusch on ideas for games
+s| In 1967 Baer got $2,500 and the loan of two engineers from his firm to build a game for TV. | smithsonian-odyssey | Baer convinced Sanders to give him $2,500 and lend him two engineers in 1967 to develop a game for TV
+?| The museum says Baer built the Brown Box in 1966. Wikipedia says the work began in 1966 and the Brown Box was the seventh prototype, of January 1969. | chm-baer | Baer developed a home gaming system in 1966 built in a brown box | w:Magnavox Odyssey | resulting in January 1969 in the seventh prototype, known as the "Brown Box"
+W| 15 | Ralph Baer had the idea in 1951, when he was building televisions. His employer did not want it, and he took it up again in 1966. | chm-baer | first occurred to engineer Ralph Baer while designing a projection TV for the Loral company in 1951 | w:Magnavox Odyssey | Loral did not pursue the idea, but it returned to Baer in August 1966
+<| tv | It uses the television in the house, and by then nearly every American home had one. | smithsonian-odyssey | non-broadcast use for the TVs that were now in almost every American home
+<| transistor | It was built from single transistors, not chips. | w:Magnavox Odyssey | implemented in diode–transistor logic using discrete transistors and diodes
+
+@soft-pong | Pong | 1972 | 1972 | California | soft | Two knobs, one ball, and a slot for a quarter.
+=| chm-pong50 | a screen, two knobs
+=| chm-pong | Its milk carton coin-catcher was jammed with quarters.
+d| chm-pong | This was the actual unit placed in Andy Capp’s bar in Sunnyvale in 1972.
+s| Two weeks after it was put in a bar, its maker was told that it was broken, but it was only full of coins. | chm-pong | summoned Al Alcorn to Andy Capp’s bar in Sunnyvale two weeks after Alcorn had installed the Pong arcade game
+s| A student center at Stanford had a version of Spacewar on a real small computer, and it too cost a quarter to play. | alcorn-oral | He’d basically taken the PDP-1 program and run it on a minicomputer
+s| Atari's founder said that the Stanford game was probably losing a dollar every time a quarter went in. | alcorn-oral | He’s probably losing a dollar every time you put a quarter in doing that.
+s| Atari never patented Pong, and rivals soon brought out games like it. | chm-pong | Atari created Pong but Atari never patented it. | chm-pong | Rival companies swiftly introduced Pong-like games
+s| In 1975 Sears ordered 200,000 home Pong games, to be ready for Christmas. | chm-pong50 | a first order for 200,000 units, a big challenge for Bushnell’s new company to fulfill in time for the 1975 Christmas season
+?| The museum says the Odyssey probably gave Atari's founder the idea. Alcorn says Bushnell was not impressed by it, and wanted, allegedly, a very simple first game to train Alcorn. | chm-pong50 | the Magnavox Odyssey, which probably inspired Bushnell to do PONG in the first place | alcorn-oral | Nolan was not impressed with the game at all. | alcorn-oral | He wanted to, allegedly, get me up to speed on the circuitry, on the technique
+?| Magnavox sued Atari and said that Bushnell took the idea from its booth at a fair in 1972. Atari settled before the trial. | chm-pong | claiming Atari founder Nolan Bushnell had stolen the video ping-pong idea from Magnavox's booth at a 1972 electronics fair | chm-pong | Atari settled before it went to trial
+<| soft-home-console | Another firm's game on the television probably gave the maker the idea. | chm-pong50 | the Magnavox Odyssey, which probably inspired Bushnell to do PONG in the first place
+<| chip | There was no processor in it yet, only ordinary chips off the shelf. | chm-pong50 | there were no microprocessors at the time | alcorn-oral | This was going to be digital TTL [transistor-transistor logic], off-the-shelf circuitry
+<| tv | The screen was a cheap television from a shop. | alcorn-oral | I went and got a little Hitachi black-and-white television from Walgreens for like 75 bucks, turned it into a monitor.
+
+@soft-depth-buffer | Nearest thing wins | 1974 | 1974 | Utah, US | soft | For every dot on the screen the computer remembers how far away it is, and a nearer thing paints over a farther one.
+=| catmull-1974 | the z value from the image-space of the visible object is stored at every raster-element as well as the intensity
+d| spectrum-oscar | Ph.D. in computer science, 1974; both from the University of Utah
+s| Shapes can be painted in almost any order, and a picture can be as crowded as you like. | catmull-1974 | surfaces may be written into the buffer in any order | catmull-1974 | Pictures can be of any complexity.
+s| The cost was memory, and Edwin Catmull said so in his thesis. | catmull-1974 | At the current cost of memory this means an expensive implementation.
+s| Later every home computer and video game used it. | spectrum-oscar | used today for defining what images are visible and what are obscured in all home computers and video games
+?| Catmull usually gets the credit. Wolfgang Straßer described the same idea on his own in a thesis of 1974, some months earlier. | w:Z-buffering | most often attributed to Edwin Catmull | w:Z-buffering | in his 1974 Ph.D. thesis months before Catmull's invention | strasser-obit | already contained a description of the z-buffer algorithm back in 1974
+<| memory | It needs a store that can be written in any order, with a place for each dot, and a chip of memory does that. | catmull-1974 | made with random-access memory so that values can be written into it in any order
+<| hard-disk | The computer's own memory was too small, so most of the depths of the picture were kept on a disk. | catmull-1974 | implemented the z-buffer algorithm by paging the z-buffer onto disk
+
+@soft-picture-on-surface | Pictures wrapped on shapes | 1974 | 1973 to 1974 | Utah, US | soft | A flat picture is stretched over a computer shape, like paper round a gift.
+=| catmull-1974 | It gives a method for putting texture, drawings, or photographs onto surfaces.
+d| spectrum-oscar | Catmull, still at Utah, first did this in 1973
+d| catmull-1974 | by Edwin Catmull December 1974
+s| The first picture was Mickey Mouse, on one curved patch. | spectrum-oscar | putting a photo of Mickey Mouse on a single curved patch, and texture mapping was born
+s| A plain shape could now look as if it were made of marble. | spectrum-oscar | a picture of a block of marble can be wrapped onto a surface
+<| soft-scanned-photo | The picture is first scanned into numbers, so that every element of it can be named and used. | catmull-1974 | If a photograph is scanned in at a resolution of x times y then every element can be referenced
+<| photograph | A photograph gave a smooth computer shape the look of a real surface. | catmull-1974 | photographs can be "mapped" onto patches thus providing a means for putting texture on computer-generated pictures
+<| soft-car-curves | The shapes were curved patches, and any point on a patch could be matched to a point in the picture. | catmull-1974 | One can make a correspondence between any point on a patch and an intensity on a picture
+
+@soft-shiny-light | Shiny highlights | 1975 | 1975 | Utah, US | soft | A rule for the bright spot that makes a computer's ball look polished.
+=| phong-1975 | the quality of the resulting picture, and the accuracy of the displayed highlights, is much improved
+d| phong-1975 | Communications of the ACM June 1975
+d| phong-1975 | Bui Tuong Phong University of Utah
+s| Bui Tuong Phong did not try to copy nature exactly. | phong-1975 | we do not expect to be able to display the object exactly as it would appear in reality
+s| He wanted a picture that is close enough to look real. | phong-1975 | an image that approximates the real object closely enough to provide a certain degree of realism
+s| His rule needed three fast circuits where the older one needed one. | phong-1975 | The model proposed here requires three of these interpolators
+<| soft-smooth-shading | It takes the smooth shading that was there and changes the sum, so that the bright spot comes out right. | catmull-1974 | it is difficult to do highlights
+
+@soft-cave-adventure | A cave in words | 1976 | 1975 to 1976 | US | soft | The computer describes a cave, you type what you do, and it tells you what happens.
+=| strong-adventure | conjure up a world of spelunking, puzzle solving, and treasure gathering with only words
+d| jerz-2007 | Crowther wrote the game during the 1975-76 academic year and probably abandoned it in early 1976
+d| strong-adventure | Will Crowther created the game as a programmer at Bolt, Beranek, and Newman (BBN)
+s| Will Crowther and his wife had put their survey of the real cave into a computer, and he made the game for his children after a divorce. | jerz-2007 | The Crowthers used the raw data to form a computer model. | jerz-2007 | did present his game as a post-divorce activity for his children
+s| He left a copy on his computer at work, went on holiday, and came back to find it everywhere. | jerz-2007 | returning to find the game being played all over the internet
+s| Don Woods, a student at Stanford, found it and added much more. | jerz-2007 | Stanford University graduate student Don Woods did find Crowther's abandoned program
+<| computer | Its maker already kept the real cave in a computer as a model, and the game grew from it. | jerz-2007 | The Crowthers used the raw data to form a computer model.
+<| role-playing-game | It mixes a real cave with ideas from the game of dice and stories that its maker played with friends. | w:Colossal Cave Adventure | with elements of the Dungeons & Dragons campaigns that he played with friends to design a game around exploring a cave | strong-adventure | by playing the recently released tabletop game Dungeons & Dragons
+
+@soft-cartridge-console | A new game in a cartridge | 1976 | 1976 | California | soft | You buy one machine, then plug in a new game whenever you want one.
+=| strong-lawson | removable game cartridges transformed the industry, providing consumers with an ever-growing variety of individual games to purchase
+d| ford-lawson | The Channel F was released in 1976
+d| ford-lawson | one of the first Black engineers to work in Silicon Valley
+s| Before this, most home games were fixed inside their machine for good. | ford-lawson | soldered permanently onto the main circuit board
+s| The Magnavox Odyssey had cards to plug in, but they only changed the wiring. | ford-lawson | used jumper cards that rewired the machine's function
+s| Jerry Lawson's team at Fairchild took a delicate prototype from two outside inventors and made it fit for a living room. | ford-lawson | two Alpex Computer Corporation employees named Wallace Kirschner and Lawrence Haskel approached Fairchild Semiconductor to sell an idea | ford-lawson | the system was too delicate for everyday consumers
+s| Atari's machine came a year later and sold far more. | ford-lawson | several million units of the Atari 2600
+<| processor | With a processor in the box, a game is only a program on a chip in a cartridge. | alcorn-oral | He had a ROM in a cartridge and a microprocessor.
+<| soft-pong | It is a home machine like the ones that played Pong, only with a game that can be changed. | strong-lawson | a market previously dominated by dedicated home Pong consoles
+
+@soft-space-invaders | Space Invaders | 1978 | 1978 | Tokyo | soft | Rows of aliens come down the screen, faster and faster, until you lose.
+=| strong-invaders | challenged players to zap an ongoing onslaught of aliens
+=| nishikado | an endless wave of aliens against you as the pace picked up faster and faster
+d| strong-invaders | Designed by Tomohiro Nishikado and released in Japan in 1978
+d| nishikado | Taito’s offices in Tokyo
+s| Older arcade games were fixed circuits, but this one was a small computer with a program. | nishikado | for Space Invaders we created a computer where you did programming to run the game
+s| Tomohiro Nishikado had to make his own tools first, and the whole job took him about a year and a half. | nishikado | It took about one and a half years, including the period where I had to create the tools for development.
+s| The rising speed was an accident: with fewer aliens left to draw, the chip ran faster. | w:Space Invaders | the processor was able to render each frame of the alien's animation graphics faster when there were fewer aliens on the screen
+<| processor | Chips of this kind were rare in Japan, so its maker built a computer round one himself. | nishikado | Microprocessors, then rarely used in Japan, had many elements of a computer on a single chip. | nishikado | He had to take the processor, memory and other components and assemble them on a board as a microcomputer
+<| soft-assembly | It was written for the bare chip in assembly language, with a short name for each step. | nishikado | Learning assembly language when I was at university was pretty helpful.
+
+@soft-shared-dungeon | A world for many players | 1978 | Autumn 1978 | Essex, England | soft | Many people walk through the same made-up place at once, and can talk to each other there.
+=| bartle-1990 | a series of inter-connected locations where you could move and chat
+d| bartle-1990 | Date-wise, it was Autumn 1978.
+d| bartle-1990 | MUD was created and written by Roy Trubshaw and Richard Bartle at Essex University in the UK
+s| At first there was nothing to win, only rooms and talk. | bartle-1990 | there was no objective for the players, and only primitive communication
+s| Players could add rooms of their own, but many did not fit, and that part was taken out to save memory. | bartle-1990 | people added new rooms that were completely out of keeping with the rest of the environment | bartle-1990 | The game definition stuff took up too much memory, so Roy decided to ditch it.
+s| When Roy Trubshaw left the university, Richard Bartle took it over. | bartle-1990 | When he left Essex, I took over full control.
+<| soft-cave-adventure | It is a game made after the cave game, but with many players where the cave had one. | bartle-1990 | to make a multi-player adventure game
+<| packet-switching | Players from outside logged in over a test network that joined the university to America in packets. | bartle-1990 | an experimental packet-switching system (EPSS) linking Essex University to ArpaNet in the USA | bartle-1990 | we got our first few external players logging in and trying the game out
+
+@soft-story-machine | One game for many computers | 1979 | 1979 to 1980 | Massachusetts, US | soft | Write the game once for a computer that does not exist, then teach each real computer to pretend to be it.
+=| blank-1980 | invent a "virtual machine," specifically designed to execute Zork programs
+d| zmachine-history | Version 1 (by Joel Berez and Marc Blank, in Autumn 1979)
+d| blank-1980 | Copyright 1980 Infocom, Inc.
+d| blank-1980 | Kendall Station, Cambridge, MA
+s| Zork had grown on a big computer, and no home computer could hold it. | blank-1980 | an executable program too large to fit
+s| The made-up machine used very short codes, so the part that reads a player's English shrank to 3,000 bytes. | blank-1980 | occupies only 3K 8-bit bytes
+s| To sell the game for a new computer, they wrote only the small pretending program again. | blank-1980 | all one needs to do is to implement ZIP on the new machine
+<| soft-cave-adventure | It was inspired by the cave game, in which you type what you do and read what happens. | blank-1980 | It was inspired by the ADVENTURE game of Crowther and Woods.
+<| soft-pascal | The idea came from a Pascal system whose programs already ran on a made-up machine. | infocom-paper | He looked at UCSD Pascal | infocom-paper | which were then interpreted by a virtual machine
+<| soft-virtual-memory | The game uses a memory that looks bigger than it is, keeping most of the story on the disk. | infocom-paper | employ one of the earliest virtual memory managers for the personal computer | blank-1980 | program pages are kept on disk until needed
+<| home-computer | The game had to run on a small computer with 32 kilobytes of memory and one disk drive. | infocom-paper | run on a computer that had 32 kilobytes of memory and a floppy drive
+
+@soft-light-rays | Following the light rays | 1979 | 1979 | New Jersey, US | soft | The computer follows each line of sight as it bounces off mirrors and bends through glass.
+=| whitted-1980 | each visible intersection of a ray with a surface produces more rays
+d| whitted-1980 | Turner Whitted Bell Laboratories Holmdel, New Jersey
+d| siggraph-whitted | with his 1979 paper "An Improved Illumination Model for Shaded Display"
+s| It works backwards, from the eye to the lamp, because most light never reaches the eye. | whitted-1980 | rays are traced in the opposite direction - from the viewer to the objects in the scene
+s| In a crowded scene nearly all the time went on one question: what does this ray hit? | whitted-1980 | increases to over 95%
+s| Arthur Appel had followed single rays with a computer in 1968, and Turner Whitted let them bounce. | w:Ray tracing (graphics) | using a computer for ray tracing to generate shaded pictures is attributed to Arthur Appel in 1968 | whitted-1980 | the visibility calculations do not end when the nearest intersection of a ray with objects in the scene is found
+?| The date of his short film is not settled. It is given as 1979 and as 1980. | w:Ray tracing (graphics) | film called The Compleat Angler in 1979 | siggraph-angler | Creation Year: 1980
+<| soft-shiny-light | It keeps the older rule for how a shiny thing shines, and adds the light from everything else. | whitted-1980 | draws heavily on techniques derived previously by Phong
+<| middle-east-bent-light-rule | To bend a ray through glass, the computer uses an old rule for bent light. | whitted-1980 | Snell's law. Then, R and P are functions of N and v | whitted-1980 | direction of transmitted light must obey
+
+@soft-new-dungeon-each-time | A new dungeon each time | 1980 | 1980 | California | soft | The program builds a new maze for every game, so nobody can learn it by heart.
+=| wichman-1997 | the program itself should "build the dungeon", giving you a new adventure every time you played
+d| spill-rogue | released for UNIX-based systems in 1980
+d| wichman-1997 | a couple of students in Santa Cruz, California
+s| Michael Toy and Glenn Wichman were students, tired of games that were the same every time. Ken Arnold later finished it with Toy. | wichman-1997 | Michael Toy & myself, Glenn Wichman | wichman-1997 | they were exactly the same every time you played | wichman-1997 | so I just let Michael & Ken take
+s| They wanted a game that could surprise even them. | wichman-1997 | making it possible for even the creators to be surprised by the game
+s| A letter is a monster and a sign is a wall, because the screens could show only text. | wichman-1997 | you could use letters, numbers, and symbols to simulate pictures
+?| Rogue made the idea famous, but Don Worth's Beneath Apple Manor for the Apple II built its dungeon by chance two years earlier. | wichman-1997 | the program itself should "build the dungeon" | crpg-apple-manor | although it predates Rogue by two years | crpg-apple-manor | in a randomly-generated dungeon full of monsters and treasure
+<| soft-cave-adventure | It is a game made after the cave game, with drawn mazes in place of words. | wichman-1997 | We both enjoyed playing "Adventure" | wichman-1997 | whether we could use this package to do a "graphical" adventure game
+<| soft-berkeley-unix | The maze was drawn with a screen library from Berkeley, and Berkeley's Unix later carried the game to universities everywhere. | wichman-1997 | what kind of fun we could have with the new curses library | wichman-1997 | Version 4.2 of BSD UNIX included Rogue
+
+@soft-tetris | Tetris | 1984 | 1984 to 1986 | Moscow | soft | Shapes made of four squares fall down a glass, and you turn them to fill the rows.
+=| strong-tetris | arrange seven different shapes into complete rows as they fell down a chute
+d| cnn-tetris | It was June 6, 1984, and Tetris had just started its journey
+d| gerasimov | developed in 1984-86 by Alexey Pajitnov
+d| cnn-tetris | Alexey Pajitnov was a software engineer at the Soviet Academy of Sciences in Moscow
+s| Alexey Pajitnov took it from a box puzzle that he enjoyed. | strong-tetris | trying to solve pentominoes, a mathematical puzzle
+s| His computer could draw nothing but text, so the first blocks were made of brackets. | gerasimov | The tetramino squares were drawn as a pair of square brackets
+s| Vadim Gerasimov, a school pupil of sixteen, then moved it to the PC, and Dmitry Pavlovsky worked with them. | gerasimov | I was a 16-year-old high school student. | gerasimov | then I ported it to the PC using our development system | gerasimov | Dmitry Pavlovsky, and me
+s| Selling it was another matter. | gerasimov | Making and selling something privately was highly irregular.
+<| computer | Its maker was asked to test a new computer, and wrote a little game to do it. | cnn-tetris | tasked with testing a new type of computer, the Electronika 60. To do so, he wrote a simple game
+<| picture-tube | The falling pieces were drawn on a screen of a picture tube, which showed only letters and signs. | gerasimov | That version worked on a monochromatic (green/black) alphanumeric display.
+
+@soft-galaxy-in-memory | A galaxy in a small memory | 1984 | 1984 | Cambridge, England | soft | A few starting numbers grow into two thousand planets, the same ones every time.
+=| spufford-2003 | they got the machine to invent the map as well
+=| register-elite | eight galaxies and 2,048 planets
+d| scimus-elite | Screenshot from Elite (1984).
+d| spufford-2003 | In October 1982, Braben and Bell met at Jesus College, Cambridge.
+s| David Braben and Ian Bell, two students, wanted a whole galaxy to trade in, but the computer could not hold the map. | spufford-2003 | the wodge of data involved was going to make an impossible demand on memory
+s| So they stored no map, only a seed. | spufford-2003 | Braben and Bell called the starting number for a galaxy "a seed"
+s| When they disliked a galaxy, they tried another number. | spufford-2003 | you just had to try galaxy after galaxy, seed after seed, until something suitable grew
+<| home-computer | The game had to fit in 22 kilobytes of memory on a small home computer. | register-elite | The code used just 22 kilobytes of memory, and players could get the game through the post
+<| soft-pseudo-random | They used numbers that look like chance but come from a fixed sum, so nothing had to be stored. | spufford-2003 | These numbers are "pseudo-random". | spufford-2003 | wouldn't have to be stored if it were an iteration in a Fibonacci sequence
+
+@soft-natural-noise | Rough by rule | 1985 | 1983 to 1985 | New York | soft | A small rule makes gentle, uneven patterns, so that computer pictures can look like marble and other rough things.
+=| perlin-noise | developing a simple pseudo-random "noise" function that fills all of three dimensional space
+=| perlin-noise | interactively design subtle textures such as the marble vase
+d| perlin-noise | The first thing I did in 1983 was to create a primitive space-filling signal
+d| perlin-noise | I presented this work first at a course in SIGGRAPH 84, and then as a paper in SIGGRAPH 85.
+d| siggraph-perlin | An image synthesizer Conference SIGGRAPH 1985
+d| perlin-noise | when I was working on TRON at MAGI in Elmsford, NY, in 1981
+s| Ken Perlin had worked on the film Tron, and he was tired of pictures that looked like machines. | perlin-noise | I was frustrated by the fact that everything looked machine-like
+s| By about 1988 commercial programs used his rule as a matter of course. | perlin-noise | By around 1988 noise-based shaders where de rigeur in commercial software.
+s| He did not patent it. | perlin-noise | I didn't patent.
+~| soft-picture-on-surface | The usual way was to wrap a picture round the shape, but the computers at hand had too little memory for detailed pictures. | perlin-noise | had very little RAM, so we couldn't fit detailed texture images into memory
+<| soft-pseudo-random | It uses numbers that look like chance but come from a fixed sum, so that the artist can control them. | perlin-noise | It needed to have variation that looked random, and yet it needed to be controllable
+~| cinema | A film full of shaded computer pictures showed him what was missing from computer pictures of rough things. | perlin-noise | TRON was the first movie with a large amount of solid shaded computer graphics.
+
+@soft-side-scroller | Running through a long world | 1985 | 1985 | Kyoto, Japan | soft | In Super Mario Bros. the picture slides along as you run, so the world is longer than the screen.
+=| strong-mario | the side-scrolling platformer Super Mario Bros. first appeared in 1985
+d| strong-mario | first appeared in 1985 on the Nintendo Family Computer (Famicom)
+d| gi-mario | a small team based in Kyoto, Japan
+s| It was not the first game to slide sideways: Sega's Bomber did so in 1977. | w:Side-scrolling video game | Sega's Bomber was a side-scrolling shooter video game released for arcades in April 1977.
+s| Shigeru Miyamoto's earlier Mario game stood still on a black background. | iwata-mario | the screen didn't scroll, the background was black, and it was sort of plain
+s| To make the picture move, he gave up having two players at once. | iwata-mario | I wanted the screen to scroll, so at that point, I gave up on a two-player game.
+s| Space was so tight that the clouds and the grass are one drawing in two colors. | iwata-sky | We'd use the same image for both clouds and grass, just changing the color.
+<| soft-cartridge-console | The game came on a cartridge, and Nintendo put into it all it could hold. | iwata-mario | we intended it to be the last game we released on a cartridge | iwata-mario | I wanted to put in as much as possible
+<| memory | At first the whole long world had to fit in a small chip memory of 256 kilobits. | iwata-mario | When you first made Super Mario Bros., you used 256-kilobit memory at first.
+
+@soft-graphic-online-world | An online town | 1986 | 1986 | US | soft | Thousands of people can share a drawn town, and each has a small figure that walks and talks for them.
+=| habitat-lessons | can support a population of thousands of users in a single shared cyberspace
+=| habitat-lessons | The players are represent by animated figures that we call "Avatars".
+d| habitat-lessons | A typical Habitat scene (© 1986 LucasArts Entertainment
+d| habitat-lessons | Lucasfilm's Habitat was created by Lucasfilm Games, a division of LucasArts Entertainment Company
+s| Its makers, Chip Morningstar and Randall Farmer among them, spent weeks on a treasure hunt that was meant to last for days, and one player solved it in about eight hours. | habitat-lessons | Chip Morningstar and F. Randall Farmer | habitat-lessons | hours to design, weeks to build | habitat-lessons | the puzzle was solved in about 8 hours by a person
+s| After that they let the players lead. | habitat-lessons | we let the players themselves drive
+s| A few players found a fault in the town's shops and took it for part of the game. | habitat-lessons | a small group of players exploiting a bug in our world database which they interpreted as a feature
+s| A later version, Club Caribe, reached 15,000 people. | habitat-lessons | Club Caribe now sustains a population of some 15,000 participants.
+<| home-computer | It ran on a cheap home computer, a Commodore 64, and not on a laboratory machine. | habitat-lessons | uses a Commodore 64 for the frontend
+<| telephone | Everything had to pass down a telephone line at 300 baud, which is very slow. | habitat-lessons | a satisfactory experience to the player over a 300 baud serial telephone connection
+<| packet-switching | A public data network that sends messages in packets carried each player to the central machine. | habitat-lessons | communicating over a commercial packet-switching data network to a centralized backend system
+
+@soft-city-builder | A city to play with | 1989 | 1989 | US | soft | You draw roads and houses, and the city grows or fails by itself. Nobody wins.
+=| strong-simcity | With a couple of clicks, players were laying down roads and constructing buildings. The computer did the rest
+d| stanford-maxis | SimCity (1989). Developed by Maxis for Broderbund.
+s| Will Wright was making a bombing game, and found that he liked drawing its map more than playing it. | strong-simcity | he found playing with the map editor he made as much fun as playing the game itself
+s| He then read a scholar's book on how cities grow and turned it into rules. | strong-simcity | Forrester’s 1969 text Urban Dynamics
+s| He often called it a toy, and let the player decide what a good city is. | strong-simcity | he often used the term "toy" | strong-simcity | we left it up to the player to decide what the desirable outcome was
+<| soft-life-game | Under the streets is a grid of squares that change by the number of their neighbors, as in the Game of Life. | strong-simcity | cellular automata-based programs like John Conway’s Game of Life
+<| home-computer | The game is a program that runs on a home computer, which works out how the city grows or fails. | strong-simcity | older players who wanted intellectually stimulating fun on their newly bought personal computers
+
+@soft-graphics-standard | One way to ask for 3D | 1992 | 1992 | California | soft | A program asks for a shape in one set of words, and any maker's machine can draw it.
+=| opengl-design | eliminating the need to write a distinct graphics driver for each platform on which the application is to run
+d| opengl-20 | It was in 1992 that the first OpenGL specification was released by Kurt Akeley and Mark Segal.
+d| opengl-title | Silicon Graphics Computer Systems 2011 N. Shoreline Blvd., Mountain View, CA
+s| At a rival firm, one manager had to turn a whole team away from its own system. | opengl-20 | redirecting my implementation team from G (in which they now strongly believed) to OpenGL
+s| It was made so that new tricks could be added later without breaking old programs. | opengl-design | these operations can be provided without disrupting the original interface
+?| It was not the first shared way. An older American standard, PHIGS, could already draw solid things, but it could not wrap pictures on them. | opengl-design | PHIGS is an ANSI (American National Standards Institute) standard | opengl-design | is lack of support for advanced rendering features such as texture mapping
+<| soft-depth-buffer | The test for the nearest thing is one of the steps that the standard lays down. | opengl-spec | Depth buffer Test
+<| soft-picture-on-surface | Wrapped pictures, called texture mapping, are one of the features that the standard supports. | opengl-design | supports advanced rendering features such as texture mapping and antialiasing
+<| soft-page-language | It follows PostScript, a language for pages, which had shown that a shared language for drawing can work. | opengl-design | the PostScript page description language[5] has become widely accepted
+
+@soft-game-engine | Game engine | 1993 | 1992 to 1993 | Texas, US | soft | The working parts of one game are sold to other people, who build a different game on them.
+=| guinness-engine | began to licence its game engine – the development tools id Software had used to make the game – for commercial use by other developers
+d| guinness-engine | When 03 December 1993
+d| gamedev-doom | moved to its current headquarters in Mesquite, Texas
+s| Before this, each firm built its own and guarded it. | guinness-engine | developers had created their own game engines, which they guarded jealously
+s| John Carmack wrote one that was used by another firm, then began again from nothing for Doom. | gamedev-doom | would later be licensed to a company called Raven | gamedev-doom | to work on Doom, Carmack had to start from scratch
+s| In Doom, objects had weight and momentum, and bullets were real things that flew, not just sums. | gamedev-doom | allowing all objects to have physical characteristics, such as weight, momentum | gamedev-doom | bullets were actually physical projectiles in the Doom engine as opposed to Wolfenstein
+s| When a level was finished, its editor built the tree that cut the rooms up in advance. | twobit-bsp | When a level in Doom was complete, a BSP tree was generated from the level geometry.
+s| Before the game came out, id's own notice promised 35 frames a second on a 486/33. | usenet-doom | On a 486/33, we're talking 35 frames per second, fully texture-mapped at normal detail
+?| Kits for making simple flat games were made in the 1980s, so the idea of reuse is older. | w:Game engine | several 2D game creation systems were produced in the 1980s for independent video game development | guinness-engine | First company to licence its games engine
+<| soft-draw-back-to-front | The first game was too slow until its rooms were cut up in advance, so the computer knew what hides what. | twobit-bsp | Carmack realized that BSP trees would solve Doom’s speed problems too
+<| soft-picture-on-surface | Walls, floors and ceilings all carry pictures wrapped on them. | usenet-doom | the process of putting fully-drawn art and scanned textures on the walls, floors, and ceilings
+<| soft-c | It was written in C on one kind of computer and rebuilt for another. | gamedev-doom | Writing in ANSI C eases the strain of porting to other operating systems
+
+@soft-phone-snake | Snake on a phone | 1997 | December 1997 | Finland | soft | A line that grows as it eats gives people something to do with a phone in a spare minute.
+=| mel-snake | a slowly lengthening creature tries to gobble up treats without running into itself
+d| mel-snake | the Nokia 6110, which would debut in December 1997
+d| mel-snake | a software engineer in Finland
+s| Taneli Armanto had a very small screen, a few keys and little memory. | mel-snake | very little screen, just a few keys to control the game, not too much programming memory space available
+s| The idea was old, and had been in arcades since 1976. | mel-snake | It first arrived in 1976 as an arcade game called Blockade
+s| It reached more than 350 million phones. | mel-snake | available on over 350 million mobile phones worldwide
+s| Tetris was his first choice, but its owners wanted a share of every phone sold. | mel-snake | I had thought Tetris would be very good, and I even implemented and tested it. But we couldn’t do it. | mel-snake | The Tetris Company wanted a share of each handset sold
+<| mobile-phone | It ran on a phone that sold in far greater numbers than the earlier phones with games. | mel-snake | the earlier non-Nokia handsets that had them didn’t sell in big numbers like the 6110 did
+
+@soft-online-kingdom | A kingdom of thousands | 1996 | 1996 to 1997 | Korea and the US | soft | Thousands of people live in one drawn world that goes on when you log off.
+=| mittr-ultima | whatever things players built remained for others to interact with even when the player who had built them logged off
+d| mittr-ultima | But in 1997, Ultima transformed the industry
+d| mittr-ultima | When the full game went live in September ’97
+d| engadget-nexus | It has continued to run since 1996
+d| engadget-nexus | its influence was primarily located in Korea
+d| mittr-ultima | In 1996 the "massively multiplayer" genre was born, and titles such as Baram and Meridian 59 attracted tens of thousands of paying subscribers
+s| Ultima Online tried to run a whole nature, with rabbits, wolves and dragons, but the players killed everything. | mittr-ultima | It was ecological collapse.
+s| Its makers charged test players five dollars for a disc, because the program was too big to download. | gamedev-uo | asking players to download the client -- nearly a CD's worth of data -- was just not possible | gamedev-uo | charge interested parties $5 to play the beta
+s| Soon the firm was running something like a government, for more than 100,000 people. | mittr-ultima | that government presided over a population of more than 100,000 subscribers
+?| Ultima Online of 1997 is the famous one. Baram, begun by Jake Song in Korea, and the American Meridian 59 opened a year before it. | mittr-ultima | in 1997, Ultima transformed the industry | mittr-ultima | titles such as Baram and Meridian 59 | engadget-nexus | not only beat Ultima Online out of the door by a year
+<| soft-shared-dungeon | It is a drawn form of the shared worlds of text, and its programmers had learned on those. | mittr-ultima | most of its key programmers had cut their teeth on text-based MUDs | engadget-nexus | his work on a multi-user dungeon caught the eye of Nexon
+<| telephone | Most players came in by modem, over a telephone line. | koster-uo | Most people connected to the Internet via modem
+<| internet | Players reached the world over the internet, and paid a provider for a line before they paid for the game. | koster-uo | Your dial-up internet service provider fees would be in the range of $20-30 a month.
+
+@soft-marker-reality | Things added to the real view | 1999 | 1999 | Japan and Seattle | soft | A camera sees a marked square, works out where it lies, and draws a thing on top of it.
+=| kato-1999 | the overlay of virtual images on the real world
+=| kato-1999 | estimating an accurate position and pose of fiducial markers
+d| kato-1999 | Faculty of Information Sciences, Hiroshima City University
+d| kato-1999 | Human Interface Technology Laboratory, University of Washington
+d| hitl-history | ARToolKit was developed in 1999 when Hirokazo Kato arrived at the HITLab.
+s| Hirokazu Kato and Mark Billinghurst built it for meetings: far-off people appeared on marked cards that you could place around you. | kato-1999 | Hirokazu Kato1 and Mark Billinghurst2 | kato-1999 | Virtual Monitors which can be freely positioned about a user in space | kato-1999 | There is one small marked card for each remote collaborator
+s| It drew seven to ten pictures a second. | kato-1999 | 7-10 frames per sec
+?| Their tool spread the idea, but it was not new: they name an earlier way with printed marks by Jun Rekimoto, shown in Japan in 1998. | hitl-history | ARToolKit was developed in 1999 | kato-1999 | J. Rekimoto, "Matrix: A Realtime Object Identification
+<| soft-head-display | The user wore see-through glasses with screens, which kept the real room in view. | kato-1999 | a user wearing see-through head mounted displays
+<| computer | One computer had to read the camera and draw the picture at the same time. | kato-1999 | The O2 is used for both image processing of video
+
+@soft-programmable-shading | Light rules anyone can write | 2001 | 2001 | US | soft | The picture chip stops having fixed tricks and runs small programs that game makers write.
+=| lindholm-2001 | a very efficient user-programmable vertex engine
+=| spectrum-nv20 | for the first time Nvidia made some of the onboard features configurable by game developers
+d| spectrum-nv20 | NV20, released in 2001 under the GeForce 3 brand
+d| lindholm-2001 | Los Angeles, CA, USA © 2001 ACM
+s| Old chips had a switch for each effect, and the number of switches was getting out of hand. | lindholm-2001 | a programmable device to support the combinatorial explosion of mode combinations
+s| The first such chip, Nvidia's GeForce 3, was still only partly open to programs. | spectrum-nv20 | NV20 wasn't fully programmable
+<| soft-film-renderer | The idea of a small program for light and color, a shader, came from Pixar's film software. | w:Shader | first introduced to the public by Pixar with version 3.0 of their RenderMan Interface Specification, originally published in May 1988
+<| picture-chip | The new chip grew out of the chip with fixed tricks, and changed it to run programs. | lindholm-2001 | evolved from a highly tuned fixed-function pipeline requiring considerable knowledge to program
+<| soft-graphics-standard | The standard for asking for 3D shapes was changed so that a small program could be added to it. | lindholm-2001 | a programmable processing element can be incorporated into an existing graphics API
+
+@soft-game-physics | Things that fall as they should | 2000 | 2000 | Dublin, Ireland | soft | A ready-made program tells a game how things fall, bump and roll.
+=| escapist-havok | Instead of having to code real-world physics from scratch for every game, Havok gives developers a much-needed shortcut
+d| escapist-havok | its 1.0 release in 2000
+d| escapist-havok | research undertaken in Trinity College Dublin by Hugh Reynolds and Stephen Collins
+s| In older games a hand could pass through the thing it picked up. | escapist-havok | your fingers did not partially pass through the object when you picked it up
+s| Two researchers in Dublin guessed that games would come to need this. | escapist-havok | had the vision to see that videogames would eventually develop a need for real-time physics
+s| In 1994 David Baraff had shown what he called the first known system that did touch and friction properly while you moved things about. | baraff-1994 | the first known system for interactive simulations involving contact and a correct model of Coulomb friction
+<| soft-game-engine | It is one more ready-made part for games, beside the shared engines that already drew the pictures. | escapist-havok | Instead of having to code real-world physics from scratch for every game, Havok gives developers a much-needed shortcut
+
+@soft-engine-for-all | An engine for small teams | 2005 | June 2005 | Copenhagen | soft | A game engine at a price that one person can pay.
+=| techcrunch-unity | Unity cost $1,500 for the full professional license and just $200 for the basic hobbyist
+d| techcrunch-unity | In June 2005, the Copenhagen-based trio launched their game engine
+s| Its makers, Nicholas Francis, Joachim Ante and David Helgason, had first tried to sell a game, and it failed. | techcrunch-unity | founded in Copenhagen by Nicholas Francis, Joachim Ante, and David Helgason | techcrunch-unity | was “way too hard to play,” says Ante and didn’t gain much traction
+s| They saw that their tools were better than their game. | techcrunch-unity | they were better at building development tools and prototypes than commercially-viable games
+s| By 2019 nearly half of the world's games were built with it. | techcrunch-unity | Nearly half of the world’s games are built with Unity
+<| soft-game-engine | It is a game engine like the others, but sold at a price that a small team can pay. | techcrunch-unity | Rather than join other game engine creators in chasing the business of the biggest studios
+
+@soft-block-world | A world of blocks | 2009 | 2009 | Stockholm | soft | A whole land is made of cubes, and you can dig up any one and put it somewhere else.
+=| strong-minecraft | enabling players to mine and use sets of pixilated blocks to build fabulous structures
+d| strong-minecraft | Originally released by Mojang in 2009
+d| pcgamer-minecraft | like the rest of the Stockholm-based studio
+s| Markus Persson was working on another game when he saw one about digging blocks, called Infiniminer. | notch-2009 | My god, I realized that that was the game I wanted to do.
+s| He made a quick test and showed it, and people loved it. | notch-2009 | The response was very positive
+s| Ten years later it had sold more than 176 million copies. | strong-minecraft | As of 2019, Minecraft sold more than 176 million copies.
+<| soft-graphics-standard | The game draws its figures with the shared 3D commands, which any maker's machine can understand. | notch-2009 | porting them to OpenGL
+<| soft-picture-on-surface | Its maker had just taught himself to wrap pictures on shapes, and used that for the cubes. | notch-2009 | I made my own fully 3d texture mapper from scratch for the first time in my life
+
+@soft-home-headset | A headset people can afford | 2016 | March 2016 | California | soft | Screens in front of your eyes and sensors on your head put you inside the picture, for 599 dollars.
+=| techcrunch-rift | it costs $599 (plus shipping)
+d| gsmarena-rift | 25 March, 2016
+d| gsmarena-rift | the Oculus Rift has started shipping, with deliveries beginning March 28
+d| phys-rift | the founders of Irvine, Calif.-based Oculus VR
+s| Palmer Luckey taped the first one together in his garage in 2012. | phys-rift | He had duct-taped together a system in his garage earlier this year
+s| He said that his team had not invented most of it. | phys-rift | A lot of things we're doing weren't invented by us
+s| They had the luck to live in the right decade. | phys-rift | we happen to have the luck to be in the right decade to make it happen
+W| 48 | A head screen worked in 1968, and firms tried to sell them in the 1990s. They had to wait until phones made good small screens and sensors cheap. | sutherland-1968 | was operating from a PDP-1 at Harvard for only a short period in August 1968 | spectrum-rift | chunky displays, expensive hardware, lackluster games, and sluggish processing doomed these attempts | phys-rift | The parts make VR affordable because the proliferation of powerful handhelds in recent years drove up component quality while driving down cost
+<| soft-head-display | It is the old headset with a screen before each eye, made at a price that people can pay. | phys-rift | systems to take people to other worlds are expensive and built only for niche uses, such as military training
+<| smartphone | The screens and the sensors came from smartphones. | phys-rift | using motion sensors and high-resolution displays from smartphones
+<| motion-chip | It has to know at once how the head has turned, and a chip that feels movement tells it. | spectrum-rift | precision motion trackers were all available
+<| picture-chip | Cheap lenses bend the picture, and the chip for pictures bends it back. | spectrum-rift | this could be compensated for with modern graphics hardware

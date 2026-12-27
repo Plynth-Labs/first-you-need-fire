@@ -1,0 +1,67 @@
+# The figures of a chart: a C| line in tree/f-*.txt names chain/node/metric. Every figure names its source.
+chain:
+  id: fuel-cell-cars
+sources:
+- id: doe-mypp-fc-2006
+  citation: US DOE. Hydrogen, Fuel Cells and Infrastructure Technologies Program, Multi-Year RD&D Plan, section 3.4 Fuel Cells, Table 3.4.2 (as online 24 Sep 2006).
+  url: https://web.archive.org/web/20060924132237/http://www1.eere.energy.gov/hydrogenandfuelcells/mypp/pdfs/fuel_cells.pdf
+  kind: primary
+- id: doe-record-5005
+  citation: 'US DOE Hydrogen Program Record 5005: Fuel Cell System Cost, 2002 vs 2005 (approved 22 May 2006).'
+  url: https://www.hydrogen.energy.gov/pdfs/5005_fuel_cell_cost.pdf
+  kind: primary
+- id: doe-record-8002
+  citation: 'US DOE Hydrogen Program Record 8002: Fuel Cell System Cost, 2007 (2006 values in Table 1).'
+  url: https://www.hydrogen.energy.gov/pdfs/8002_fuel_cell_system_cost.pdf
+  kind: primary
+- id: doe-record-8019
+  citation: 'US DOE Hydrogen Program Record 8019: Fuel Cell System Cost, 2008.'
+  url: https://www.hydrogen.energy.gov/pdfs/8019_fuel_cell_system_cost.pdf
+  kind: primary
+- id: doe-record-10004
+  citation: 'US DOE Hydrogen Program Record 10004: Fuel Cell System Cost, 2010 (chart of 2002-2010 values).'
+  url: https://www.hydrogen.energy.gov/docs/hydrogenprogramlibraries/pdfs/10004_fuel_cell_cost.pdf
+  kind: primary
+- id: doe-record-9012
+  citation: 'US DOE Hydrogen Program Record 9012: Fuel Cell System Cost, 2009.'
+  url: https://www.hydrogen.energy.gov/pdfs/9012_fuel_cell_system_cost.pdf
+  kind: primary
+- id: doe-record-17007
+  citation: 'US DOE Hydrogen and Fuel Cells Program Record 17007: Fuel Cell System Cost, 2017.'
+  url: https://www.hydrogen.energy.gov/pdfs/17007_fuel_cell_system_cost_2017.pdf
+  kind: primary
+nodes:
+- id: automotive-fuel-cell
+  name: Car fuel cell
+  metrics:
+  - id: system-cost
+    name: Projected cost of a car fuel cell at high volume
+    unit: USD 2002 per kW
+    series:
+    - year: 2002
+      value: 248
+      sources: [doe-record-5005]
+    - year: 2003
+      value: 200
+      sources: [doe-mypp-fc-2006]
+    - year: 2005
+      value: 98
+      sources: [doe-record-5005]
+    - year: 2006
+      value: 96
+      sources: [doe-record-8002]
+    - year: 2007
+      value: 82
+      sources: [doe-record-8002]
+    - year: 2008
+      value: 60
+      sources: [doe-record-8019]
+    - year: 2009
+      value: 51
+      sources: [doe-record-9012]
+    - year: 2010
+      value: 42
+      sources: [doe-record-10004]
+    - year: 2017
+      value: 33
+      sources: [doe-record-17007]

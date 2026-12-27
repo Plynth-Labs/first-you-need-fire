@@ -1,0 +1,86 @@
+How the tree is written
+=======================
+One file per field: tree/f-<field>.txt. Its web sources: tree/src/<field>.yaml. 
+Files hold records, a blank line between them. Any order: the page sorts by year. A line that starts with # is a note.
+
+A RECORD
+@id | Name | year (negative = BC) | when, as shown | where | lane | what it is, in one sentence
+=| source | quote                                   proves the "what it is" sentence
+d| source | quote                                   proves the date and the place; repeat the line for more
+s| One sentence of the story. | source | quote      one line per sentence, 1 to 5 lines; they are shown as one paragraph
+?| What is disputed or unknown. | source | quote | source | quote       cite both sides on one line
+W| years waited | why it came so late | source | quote                  only for a true long wait
+<| earlier id | what it did to make this possible | source | quote      what made it possible: one line per link
+~| earlier id | why it made people want this | source | quote           why people wanted it: one line per link
+P| whole-id | what it does in there, in one sentence | source | quote          "What is inside this?": stands on the record of the PART, one line per whole
+$| unit, in words | year=value year=value year=value ... | source | quote | source | quote          figures over the years, for a small chart
+C| chain/node/metric | title | prefix | suffix | log or lin | bar value | bar label | note     a chart from data/*.yaml, with its own sources
+
+More proof on any line: add another "| source | quote" pair. A line never contains '|' except between its parts.
+Lanes (the coloured band on the page; not the same as the field): fire make food move power war time glass word comp elec chem trade play soft
+(trade = money, law and shops; play = games, toys and sport; soft = every record of the thirteen soft- fields, and only those; the page also puts the programs named in PROGRAMS in build.py there)
+
+PARTS (P|)
+The part may be older or younger than the whole, so a P line is no need: it has no order of time, and it does not join a record to the tree. When the whole
+could not have come without the part, the whole's record needs a '<|' line too.
+  P| car | It lets the two driven wheels turn at different speeds in a bend. | some-source | words from the page
+The whole-id must be a record. The quote must show that this part sits in that whole.
+
+FIGURES ($|)
+  $| dollars of 2020 for one watt | 1976=106 1990=9.50 2010=2.05 2019=0.38 | some-source | words from the page        (made-up figures, to show the form)
+- year=value with no space, no comma, no sign and no unit inside: 1200, not 1,200. A year BC is negative. Years go up, each year once, none after today.
+- One unit for the whole line. Two units are two lines. The unit says what is bought and in what money, and whether it is adjusted for inflation:
+  "dollars of 2020 for one watt", or "pence for one pound of yarn, prices of the day, not adjusted".
+- At least 4 points when the source gives them, else 2 or 3. Every value is read from a cited page, as the page writes it. Never work one out, round it, convert it,
+  read it off a picture of a curve, or put in a year between two others. If the page says "1.2 million", the unit says "millions of" and the value is 1.2.
+- When the figures come from more than one source, the unit says "from two sources". Say it also in a '?|' line when the two measured different things.
+- Each source has its quote, and at least one quote holds one of the figures.
+The check proves that each value is on one of the cited pages, and tells you when a year is not. It cannot see whether that value belongs to that year: you must.
+
+WHAT COUNTS IN money-law
+A social thing (a law, a kind of contract, a money, an office, a standard) is a record only when a later tool, trade or invention depended on it, or when it had
+to wait for a tool itself. One of its links, or a cited story sentence, must show that. A law that only forbade or allowed something is not enough.
+
+WHAT COUNTS IN cheap
+A record is a turning point in cost, not the invention. Its year is the year in which the fall is plain in the figures. It has one or more $ lines (the check asks for it),
+a story that says what caused the drop, a '<|' to the invention that caused it, and it is worth having only if something came of it: the record of that later thing gets
+'<| cheap-... | why it had to wait for the price | source | quote'.
+
+WHAT COUNTS IN lost-failed
+Say why it stopped, in an 's|' line with its own source. When nobody knows, say so in a '?|' line.
+
+SOURCES
+`w:Article title` is English Wikipedia. Everything else is a name from the src file of the SAME field:
+  name: {name: "who speaks", title: "what the page is", url: "https://...", kind: paper}
+Source names belong to one field. Two fields may use the same page, each with its own line.
+kind is one of
+  paper         research paper, review, thesis or scholarly book
+  museum        museum, archive, library or heritage body
+  primary       first-hand text, patent, standard, the inventor's or maker's own record of the time
+  reference     university page, learned society, government agency, company history, specialist site, serious press
+  encyclopedia  Wikipedia, Britannica, World History Encyclopedia and the like
+
+QUOTES
+Copied from the opened page, letter for letter, 3 to 25 words. Kinds of dash and quote mark, footnote numbers like [12]
+and line breaks do not matter; capitals and spelling do. Whole words only. " ... " joins two parts of one page, in page order;
+use it only when both parts speak of the same thing. The check proves the words are there. Only the writer can make sure they prove the claim.
+
+LINKS
+Put the thing it needed most first: the page walks back to the first stone tools by the first link of every record.
+(From a program it takes the first link that is later than 1935, when there is one.)
+Two kinds, and no third (the test, with examples, stands in tree/LINKS.md):
+  <|  the thing could not be made or work without the earlier one, or is a new form of it. Every record needs at least one, except the first stone tools. No circles.
+  ~|  the earlier thing made people want this one: a need, a fault to cure, a job, a buyer. It does not hold a record up. A circle is allowed.
+The reason is one plain sentence. After `<|` it may not name a wish; after `~|` it may not say needed or possible. The check refuses both.
+tree/unsorted.txt lists, by number only, the links on subjects that nobody sorted (medicine, disease, living things, poisons, weapons). A new link never goes in there.
+Both take the id of any record, in any field, that is not later than this one.
+
+CHECKS
+python3 tools/tree/build.py check <record> <record>          the rules for the whole tree, and the quotes of these records against their sources: for a small change
+python3 tools/tree/build.py check --strict --no-quotes       the rules for the whole tree; opens no source
+python3 tools/tree/build.py check --field <id> --strict      one file with all its quotes: opens hundreds of pages, slowly, so that no site is troubled
+python3 tools/tree/build.py check --strict                   the whole tree with all its quotes: over 9,000 pages, most of a day the first time
+python3 tools/tree/build.py titles                           after a new w: source: keeps its title and address in tree/titles.json; the page is built from that file
+python3 tools/tree/build.py cite [--field <id>]              what has no source yet, and the share of each kind of source
+python3 tools/tree/test_build.py                             the tests of the checker itself
+Without --strict, lines with no source still pass.

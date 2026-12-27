@@ -1,0 +1,231 @@
+start: soft-chat-model
+waits: [balloon, wheelbarrow, anaesthesia, laptop, steam-turbine, transistor, drone, air-tyre, stirrup, blown-glass, spectacles, fuel-cell]
+threads:
+- id: bicycle
+  name: Why the bicycle came after the train
+  tease: Two wheels and a chain. A steam engine pulled a train in 1804, and the bicycle that works came in 1885.
+  pic: draisine
+  intro: >-
+    A bicycle looks far simpler than a steam engine. But a locomotive has an engine to move it, even when it is heavy.
+    A bicycle has only a person. Every part has to be light and turn almost for nothing, and those parts are the hard ones.
+  steps:
+  - {id: wheel, t: "Start with the wheel. For five thousand years, people put two of them side by side."}
+  - {id: locomotive, t: "In 1804 a steam engine pulls ten tons of iron on rails. It is a good engine, though its weight breaks the iron plates it runs on."}
+  - {id: draisine, t: "Thirteen years later Karl Drais puts two wheels in a line and finds that you do not fall over. You push with your feet."}
+  - {id: bessemer, t: "In 1856 steel starts to get cheap. In time cheap steel helps to give hollow tubes and other fine parts."}
+  - {id: pedal-bicycle, t: "It takes until the 1860s to lift the feet off the ground. The ride shakes your teeth."}
+  - {id: ball-bearing, t: "In 1869 a Paris bicycle mechanic patents steel balls that let a wheel turn on almost nothing."}
+  - {id: safety-bicycle, t: "In 1885 all of it is there at once, and the bicycle looks the way it still looks."}
+  - {id: car, t: "A year later Carl Benz puts an engine on three light wheels with wire spokes. Many call that the first practical car."}
+  - {id: air-tyre, t: "In 1888 a vet puts air in the tires of his son's tricycle, and bicycles follow in 1889. The same idea had been tried on carriages in the 1840s, but it cost too much."}
+  end: The bicycle looks simple. It had to wait, because nearly every part had to get better or cheaper first.
+- id: glass
+  name: How clear glass found the germs
+  tease: From a bead in the desert to a pair of spectacles, and from there to clean hands.
+  pic: spectacles
+  intro: >-
+    Nobody set out to find germs. People wanted pretty cups, then windows, then to go on reading at fifty.
+    Each wish made the glass a little clearer.
+  steps:
+  - {id: glass, t: "Glass begins as a colored stone for kings."}
+  - {id: blown-glass, t: "Then it can be blown, and it is suddenly cheap."}
+  - {id: clear-glass, t: "Hotter furnaces let daylight through it."}
+  - {id: spectacles, t: "Twelve hundred years later somebody in Italy puts two pieces on a nose."}
+  - {id: telescope, t: "Spectacle makers hold two lenses in a line."}
+  - {id: microscope, t: "They turn it round, and a drop of water is full of life."}
+  - {id: stirred-glass, t: "The picture stays blurred, until someone learns to stir the melt."}
+  - {id: achromatic, t: "Now anyone can buy a microscope that is sharp."}
+  - {id: germ-theory, t: "And in 1876 a country doctor proves that one of those small things kills."}
+  end: Nobody can plan a road like this one. Every step had to be worth it by itself.
+- id: nothing
+  name: Better and better nothing
+  tease: The light bulb, the X-ray and the computer were all waiting for an empty glass.
+  pic: air-pump
+  intro: >-
+    Whether empty space could exist was argued for centuries. Then people learned to make a little of it, then more,
+    and each time they got closer to nothing, something new came out of it.
+  steps:
+  - {id: barometer, t: "In 1644 a tube of mercury has an empty space at the top. People argue about what is in it."}
+  - {id: air-pump, t: "Ten years later a pump empties a copper ball so well that two teams of horses cannot pull it apart."}
+  - {id: newcomen, t: "In 1712 a steam engine makes an empty space in a cylinder, again and again, and the weight of the air does the work."}
+  - {id: better-vacuum, t: "Then drops of mercury take out nearly all the air that is left."}
+  - {id: light-bulb, t: "A thread can now glow for hours without burning."}
+  - {id: x-ray, t: "Send a current through a very empty tube, and it gives off rays that show your bones."}
+  - {id: amplifier-valve, t: "Add a bent wire to a light bulb with a plate in it, and a small current can steer a large one."}
+  - {id: computer, t: "Take eighteen thousand of those, and you have a computer."}
+  - {id: transistor, t: "In 1947 a speck of crystal does what the vacuum tube does, with no emptiness at all."}
+  end: It took three hundred years to learn to take the air out. Then a crystal did without it.
+- id: cannon
+  name: The cannon that made the steam engine work
+  tease: James Watt had the idea, and then waited eleven years for a round hole.
+  pic: watt
+  intro: >-
+    A gun and a steam engine are the same thing: a tube, a plug, and something hot that pushes.
+    The people who learned to make one taught the people who needed the other.
+  steps:
+  - {id: gunpowder, t: "It starts with a search for a potion to live for ever."}
+  - {id: fire-lance, t: "Powder in a bamboo tube spits fire."}
+  - {id: cannon, t: "The tube turns to metal, cast by the people who made bells."}
+  - {id: boring-cannon, t: "To shoot straight, the hole has to be drilled and not cast."}
+  - {id: newcomen, t: "Meanwhile a steam engine works, badly, on top of a coal mine. Its cylinder leaks."}
+  - {id: boring-mill, t: "In 1775 a cannon maker builds a machine that bores a hole truly round."}
+  - {id: watt, t: "And the engine that Watt drew in 1765 can be made at last."}
+  - {id: locomotive, t: "Thirty years on, the engine is strong and small enough to move itself."}
+  end: The idea was the easy part. The hole was hard.
+- id: colour
+  name: The purple that turned into medicine
+  tease: A boy looks for a malaria drug in coal waste, finds a color, and the color finds the drugs.
+  pic: petri-dye
+  intro: >-
+    Gas lamps left a black tar that nobody wanted. It became the most useful rubbish in history.
+  steps:
+  - {id: quinine-bark, t: "Europe needs a bark that grows only in the Andes."}
+  - {id: gas-light, t: "Gas lamps light the towns, and the tar piles up."}
+  - {id: coal-tar, t: "A chemist takes the tar apart."}
+  - {id: petri-dye, t: "At eighteen, William Perkin tries to turn it into quinine. He gets purple."}
+  - {id: germ-theory, t: "The new dyes stick to germs, so germs can be seen."}
+  - {id: sulfa, t: "If a dye can stick to a germ, perhaps it can poison it. In 1932 a red one does."}
+  - {id: penicillin, t: "After that, everyone believes that such drugs can exist, and a mold from 1928 is taken seriously."}
+  end: He never did make quinine.
+- id: pain
+  name: Three hundred years of sleeping chickens
+  tease: Ether was ready in 1540. The first painless operation in public was in 1846.
+  pic: anaesthesia
+  intro: >-
+    Some things wait for steel, or for glass. This one waited for somebody to think of it.
+  steps:
+  - {id: distilling, t: "Distilling begins with perfume."}
+  - {id: spirits, t: "Then it gives strong drink."}
+  - {id: ether, t: "In 1540, drink and acid make ether. It puts chickens to sleep, and they wake up well."}
+  - {id: laughing-gas, t: "In 1800, Humphry Davy says in print that a gas could take away the pain of surgery. People use it at parties."}
+  - {id: anaesthesia, t: "Forty-six years later, ether is shown to work in public."}
+  - {id: antiseptic, t: "Now that patients lie still, surgeons can go deeper, and it turns out they must also be clean."}
+  end: Every part was on the shelf. What was missing was the thought that pain could be a problem to solve.
+- id: rocket
+  name: From fire arrows to the Moon
+  tease: China, then India, then the British, then a farm in Massachusetts.
+  pic: moon
+  intro: >-
+    A rocket is a very old thing. What changed was what you put in it, and what you made it of.
+  steps:
+  - {id: gunpowder, t: "Chinese alchemists find a powder that carries its own air."}
+  - {id: rocket, t: "Tied to an arrow, it flies by itself."}
+  - {id: mysore-rockets, t: "In the south of India it gets an iron case, and flies much further."}
+  - {id: liquid-rocket, t: "In 1926 Robert Goddard throws away the powder and burns gasoline with liquid oxygen."}
+  - {id: v2, t: "A terrible weapon is the first thing to leave the air."}
+  - {id: satellite, t: "Fifteen years later, a rocket of the same family puts a ball in orbit."}
+  - {id: moon, t: "And in 1969 two people get out and walk."}
+  end: Seven hundred years, and the powder was never strong enough. The iron and the cold made the difference.
+- id: page
+  name: Old rags, new readers
+  tease: Why printing took off in Mainz and not in China, where movable type was four hundred years older.
+  pic: printing
+  intro: >-
+    China had paper, printing and movable letters long before Europe had any of them.
+    What Europe had was a very short alphabet, first made, many scholars think, by workers in the mines of Sinai.
+  steps:
+  - {id: alphabet, t: "Somebody borrows a few Egyptian signs, and uses each one for a sound."}
+  - {id: paper, t: "China makes paper out of old rags and fishing nets."}
+  - {id: woodblock, t: "Then it prints on it, one carved plank for every page."}
+  - {id: movable-type, t: "Around 1040 the letters come apart. But Chinese needs thousands of them."}
+  - {id: paper-mill, t: "Paper takes a thousand years to reach Italy, where water wheels beat the rags."}
+  - {id: printing, t: "In Mainz, a small set of letters meets cheap paper and a screw press from the wine farms."}
+  end: The same idea can be early in one place and exactly on time in another.
+- id: electric
+  name: The car that came back
+  tease: Electric cars were on the road around 1890. By 1935 they had all but gone. Then a laptop battery brought one back.
+  pic: electric-car-old
+  intro: >-
+    The motor was fine, the quiet was lovely, and there was no hand crank to start.
+    One part was wrong.
+  steps:
+  - {id: battery, t: "Volta stacks two metals and gets a steady current."}
+  - {id: lead-battery, t: "In 1859 a battery made of lead can be filled again. It is very heavy."}
+  - {id: electric-car-old, t: "The first good one, around 1890, goes 14 miles an hour at most. It is quiet and easy to drive. By 1900 about a third of the cars on the road are electric."}
+  - {id: car, t: "In 1912 an electric car costs almost three times as much as a gasoline one, and an electric starter ends the hand crank."}
+  - {id: lithium-battery, t: "Then people want small video cameras, and those need a light battery."}
+  - {id: laptop, t: "Laptops use it too, in huge numbers, and the price of a cell falls."}
+  - {id: electric-car, t: "In 2008 a sports car is built with a pack of small lithium cells, of a kind already used in laptops."}
+  end: It was not the motor that had to get better. It was the battery, and video cameras and laptops wanted a lighter one first.
+- id: play
+  name: From a lunch game to the Go champion
+  tease: A cabinet of switches beats visitors at Nim. Seventy-six years later a program beats one of the best Go players alive.
+  pic: soft-chess-champion-beaten
+  intro: >-
+    A game has clear rules and a clear winner, so it is a good place to find out what a machine can do.
+    Some of these machines win by counting a huge number of moves. At the end the machine wins by learning.
+  steps:
+  - {id: relay, t: "A relay is a switch that a current can move. Enough of them can follow a rule."}
+  - {id: soft-nim-machine, t: "In 1940 a cabinet with 116 relays plays Nim against visitors in New York. Its maker thinks it is just a game."}
+  - {id: soft-noughts-crosses, t: "In 1952 a computer in Cambridge, one that keeps its own list of instructions, can be told to play. The board shows on a screen, and you choose a square with a telephone dial."}
+  - {id: soft-learning-draughts, t: "Arthur Samuel writes a program that plays against itself, and, he says, it soon plays better than he does."}
+  - {id: soft-chess-champion-beaten, t: "In 1997 a machine beats the chess champion. It looks at 200 million positions a second."}
+  - {id: picture-chip, t: "Meanwhile, a chip made to draw games takes the picture sums off the main chip. It does many small sums side by side."}
+  - {id: deep-learning, t: "In 2012 two graphics cards teach a net to say what is in a photograph."}
+  - {id: soft-go-champion-beaten, t: "In 2016 a program beats Lee Sedol, one of the best Go players, four games to one. Go has too many moves to try them all. So it looks at the board like a picture, learns from human games and from games against itself, and runs on picture chips."}
+  end: Counting was enough for chess. Go needed the chip that was made for play.
+- id: weather
+  name: Tomorrow's weather, by hand
+  tease: Six weeks of pencil work in a war gave a wild answer. The method was right.
+  pic: soft-weather-by-hand
+  intro: >-
+    The air follows the laws of motion, so in principle you can work out tomorrow.
+    The trouble is the number of sums, and that they must be done before tomorrow comes.
+  steps:
+  - {id: telegraph, t: "First, weather offices have to get reports by wire from many places."}
+  - {id: soft-weather-by-hand, t: "Lewis Fry Richardson cuts the air into boxes and works one forecast out by hand, between journeys with the wounded. It comes out badly wrong."}
+  - {id: computer, t: "Then comes ENIAC, a machine that does sums fast, with no moving parts."}
+  - {id: soft-computed-weather, t: "In 1950 ENIAC follows Richardson's plan. A forecast for the next 24 hours takes about 24 hours."}
+  - {id: soft-chaos, t: "Edward Lorenz finds that a tiny change at the start can change everything later."}
+  - {id: soft-many-forecasts, t: "So since 1992 a weather center runs the same forecast many times, a little differently each time, and looks at how far they spread."}
+  end: Today's forecasts are still made in much the way Richardson planned with a pencil.
+- id: squeeze
+  name: How a song got small enough to steal
+  tease: Short signs for common letters, a picture split into waves, and a voice turned into numbers.
+  pic: telegraph
+  intro: >-
+    Pictures and sound are far too big to send as they are. The way to make them small
+    was put together step by step, from Morse code in 1844 to JPEG in 1992.
+  steps:
+  - {id: word-signal-morse, t: "Morse code gives the common letters the short signals."}
+  - {id: soft-sound-as-numbers, t: "Alec Reeves turns a voice into numbers. He cannot build it with the parts of his day."}
+  - {id: soft-prefix-code, t: "A student finds the best way to give common letters short codes, just as he is throwing his notes away."}
+  - {id: soft-cosine-transform, t: "Nasir Ahmed splits a picture into waves, to see which of them can be left out. He is refused the money, because it looks too simple."}
+  - {id: soft-photo-squeeze, t: "Put the waves and the short codes together, and a photograph shrinks ten times or more."}
+  - {id: mp3, t: "The same is done for music, by leaving out what the ear will not miss."}
+  - {id: soft-music-sharing, t: "In 1999 a song is small enough to send, and a dorm-room program called Napster lets people swap songs."}
+  - {id: soft-video-site, t: "And in 2005 anyone can put up a film."}
+  end: It took Morse code, a term paper, a refused grant and a dorm room to get a song across the wires.
+- id: lock
+  name: Your card number on the internet
+  tease: How two strangers can keep a secret while everybody listens.
+  pic: web
+  intro: >-
+    For most of history you had to meet somebody, or send a courier, before you could write to them in secret.
+    You cannot meet every shop in the world.
+  steps:
+  - {id: telegraph, t: "The telegraph sends letters down a wire. By 1882 a banker has written down how to send them in secret."}
+  - {id: soft-one-time-key, t: "In 1917 each letter is mixed with one from a tape. A tape that is random and used once makes the message safe, but both sides must first have the same tape."}
+  - {id: public-key, t: "In 1976 Whitfield Diffie and Martin Hellman describe a lock that anyone may close and only you can open, and three others soon find one that works. The open key can be shown to anyone."}
+  - {id: soft-certificate, t: "But whose key is it? In 1978 a student, Loren Kohnfelder, proposes a signed note that says so."}
+  - {id: web, t: "Then the web arrives, where every page can point to any other."}
+  - {id: soft-secure-web, t: "In 1995 one engineer, Kipp Hickman, builds both into the Netscape browser in about three months."}
+  - {id: soft-online-shop, t: "And in 1995 Amazon opens a bookshop where nobody meets anybody."}
+  end: The idea of the lock came first to a man in the British secret service, who could not tell anyone.
+- id: brain
+  name: The brain cell that learned to chat
+  tease: A runaway boy, a machine that knew left from right, and nearly eighty years of work.
+  pic: neural-net
+  intro: >-
+    The idea that a machine might be built like a brain is as old as the computer.
+    For a long time it worked badly.
+  steps:
+  - {id: soft-brain-cell-logic, t: "In 1943 Walter Pitts and Warren McCulloch show that a net of yes-or-no cells can do logic, on paper."}
+  - {id: neural-net, t: "In 1958 Frank Rosenblatt's net teaches itself left from right. The newspapers are told that it will walk and talk."}
+  - {id: backpropagation, t: "A net with several layers needs a way to share out the blame for a mistake. In 1986 Rumelhart and others show that sending the mistake back does it, and that the hidden layers find useful patterns by themselves."}
+  - {id: soft-picture-library, t: "Strangers on the web check the labels of 3.2 million pictures. Now there is something to learn from."}
+  - {id: deep-learning, t: "In 2012, with those pictures and two cards made for games, the old idea suddenly works: a net names what is in a photograph."}
+  - {id: soft-attention, t: "In 2014, for translation, a net learns to look back at the words that matter just then."}
+  - {id: transformer-model, t: "In 2017 another team keeps only the looking back."}
+  - {id: soft-chat-model, t: "In 2022 anyone can talk to a model built this way. It can sound right and be wrong, and its makers say so."}
+  end: The newspapers of 1958 said the machine would talk. They were early by more than sixty years.

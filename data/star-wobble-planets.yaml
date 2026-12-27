@@ -1,0 +1,53 @@
+# The figures of a chart: a C| line in tree/f-*.txt names chain/node/metric. Every figure names its source.
+chain:
+  id: star-wobble-planets
+sources:
+- id: rv-review-2024
+  citation: Trifonov, T. (2024). Radial velocity technique. arXiv:2410.11424 (review chapter; history in section 1).
+  url: https://arxiv.org/abs/2410.11424
+  kind: paper
+- id: compact-spectrograph-2013
+  citation: Bacigalupo, C.H. (2012). A Compact Spectrograph to Search for Extrasolar Planets. Honours thesis, Macquarie University. arXiv:1308.2971 (history of precision).
+  url: https://arxiv.org/abs/1308.2971
+  kind: paper
+- id: rops-2012
+  citation: 'Barnes, J.R. et al. (2012). ROPS: A New Search for Habitable Earths in the Southern Sky MNRAS. arXiv:1204.6283.'
+  url: https://arxiv.org/abs/1204.6283
+  kind: paper
+- id: exoplanet-methods-2012
+  citation: Wright, J.T. & Gaudi, B.S. (2012). Exoplanet Detection Methods. arXiv:1210.2471 (eq. 46; sections 4.3.1, 4.3.5).
+  url: https://arxiv.org/abs/1210.2471
+  kind: paper
+- id: espresso-2020
+  citation: 'Pepe, F. et al. (2020). ESPRESSO at VLT: on-sky performance and first results. arXiv:2010.00316.'
+  url: https://arxiv.org/abs/2010.00316
+  kind: paper
+nodes:
+- id: star-speed-measurement
+  name: Measuring a star's speed
+  metrics:
+  - id: precision
+    name: Smallest speed change that can be measured
+    unit: m/s
+    series:
+    - year: 1926
+      value: 1000
+      sources: [rv-review-2024]
+    - year: 1953
+      value: 1000
+      sources: [compact-spectrograph-2013]
+    - year: 1973
+      value: 50
+      sources: [rops-2012]
+    - year: 1979
+      value: 15
+      sources: [exoplanet-methods-2012]
+    - year: 1995
+      value: 13
+      sources: [exoplanet-methods-2012]
+    - year: 1996
+      value: 3
+      sources: [exoplanet-methods-2012]
+    - year: 2020
+      value: 0.5
+      sources: [espresso-2020]

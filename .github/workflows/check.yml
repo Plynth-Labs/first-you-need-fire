@@ -1,0 +1,32 @@
+# The rules of the tree, on GitHub's own standard machine. No secrets, and nothing is published.
+# The quotes are not looked for here, because many sites refuse such machines: whoever changes a record runs `build.py check <record>` at home.
+name: check
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 -m venv .venv && .venv/bin/pip install --quiet pyyaml==6.0.3
+      - name: The checker itself
+        run: .venv/bin/python tools/tree/test_build.py
+      - name: Every record keeps the rules
+        run: .venv/bin/python tools/tree/build.py check --strict --no-quotes
+      - name: The guided trips
+        run: .venv/bin/python tools/tree/build.py trips
+      - name: The puzzle
+        run: .venv/bin/python tools/first/days.py build --no-quotes && .venv/bin/python tools/first/sets.py --no-quotes && git diff --exit-code --stat -- site/first
+      - name: The site builds, and no link in it leads nowhere
+        run: .venv/bin/python tools/pages/build.py --fresh

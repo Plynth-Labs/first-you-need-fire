@@ -1,0 +1,408 @@
+# People, phones and shops. How to write it: README.txt.
+
+@soft-screen-chat | Chat rooms on a school computer | 1973 | Autumn 1973 | Illinois, US | soft | Several people at different screens type to each other at once, and everyone sees each letter as it is typed.
+=| woolley-plato | it transmitted characters instantly as they were typed
+d| woolley-plato | In the fall of 1973, Doug Brown designed a program that let several users chat as a group.
+s| It was called Talkomatic, and it ran on PLATO, a computer built for lessons. | woolley-plato | He wrote a simple prototype to demonstrate the concept and called it Talkomatic.
+s| Each person had a strip of the screen, so everyone could type at the same time. | woolley-plato | The screen was divided into several horizontal windows, with one participant in each.
+s| It was not an official part of the system, and people used it mostly for fun. | woolley-plato | It was not officially part of the PLATO system software, and in fact it was used mostly for what administrators would consider frivolous purposes
+?| It is one of the first chat systems, not surely the first. Simple two-person chats ran on PLATO before it, and a US government office had a group chat, called Party Line, in 1971. | emisari | The EMISARI chat functionality was called the Party Line | emisari | Back in 1971 we considered the 'chat' function as the minor accomplishment | w:Talkomatic | Talkomatic is recognized as one of the first multi-user chat systems | woolley-plato | A few such programs existed on PLATO before 1973, but they did not get much use
+<| time-sharing | Many people typing at once needed a computer that turns quickly from one person to the next, as time sharing does. | woolley-plato | they did not get much use, probably because the user community was quite small
+<| soft-teaching-machine | It ran on the lesson computer, whose screens let a program write anywhere on them. | woolley-plato | Since PLATO was designed for education, its architecture was biased toward carefully crafted full-screen displays.
+
+@soft-shop-terminal | A public board in a record shop | 1973 | 1973 | Berkeley, California | soft | Anyone could walk into a shop and leave or read messages on a computer.
+=| chm-memory | Community Memory was the first public computer-based bulletin board
+d| chm-memory | originally set up in 1973 at Leopold's Records in Berkeley, California
+s| It stood beside the cork board where musicians pinned their cards. | chm-memory | installed next to a traditional bulletin board, which musicians and others in the community had been using
+s| People asked for flats, music lessons and good bagels. | chm-door | apartment listings, music lessons, even where to find a decent bagel
+s| Its makers expected people to dislike a computer, and were surprised. | chm-memory | who initially expected this subculture to be hostile
+<| time-sharing | The group had been given a computer that many people could use at once. | chm-memory | most computers were still only accessible to well-funded government | chm-memory | a donated timesharing SDS-940 mainframe computer
+<| telephone | The shop reached the computer in San Francisco by telephone line. | chm-door | The terminal connected by modem to a time-sharing computer in San Francisco
+
+@soft-bulletin-board | Bulletin board by phone | 1978 | February 1978 | Chicago | soft | A home computer answers the telephone, and callers read and leave messages on it.
+=| register-cbbs | it would be a virtual cork board, where users could pin requests and information for others to see
+d| register-cbbs | CBBS officially went online on February 16, 1978
+d| register-cbbs | the first Bulletin Board System (BBS), during a Chicago blizzard in 1978
+s| Ward Christensen was snowed in, so he rang his friend Randy Suess with an idea. | chinet-cbbs | January 16, 1978 was a very snowy day. Couldn't get dug out, so called Randy.
+s| One wrote the program and the other built the machine. | chinet-cbbs | you do the software I'll do the hardware
+s| It took two weeks, but they said a month, because nobody would believe it. | chinet-cbbs | No one believed it could be written in 2 weeks of spare time so we called it "one month"
+s| Only one person could call at a time on one telephone line. | register-cbbs | with only one phone line, meaning only one user at a time could dial in
+s| Randy built a circuit that switched the machine on when the phone rang, to spare the floppy drive. | chinet-cbbs | would turn on the system power when a ring signal came in from the modem card
+?| It is called the first public dial-up bulletin board, but a like system, Community Memory, came a few years before. The makers fixed 16 February as the birthday, and testing began earlier in the month. | register-cbbs | Similar systems such as Community Memory predated Christensen and Suess's creation by a few years | chinet-cbbs | Very early in Feb, started testing | chinet-cbbs | to this day declare Feb 16 as the birthday
+<| home-computer | It ran on a small computer that one person owned, and not in a computer center. | chinet-cbbs | a 2nd S-100 box I'd bought to take around when asked to give talks on microcomputers
+<| processor | The computer that answered the telephone was run by a single chip. | chinet-cbbs | On the motherboard was some 8080 cpu
+<| telephone | A box turned the computer's signals into sound for the telephone line. | chinet-cbbs | Hayes had "invented" the hobbyist modem
+<| soft-micro-system | When the telephone rang, the computer started this ready-made system and then the board. | chinet-cbbs | booted CPM and CBBS from the floppy
+
+@soft-tv-shopping | Shopping from the sofa | 1979 | September 1979 | England | soft | A television, joined to a shop's computer by telephone, takes an order for goods.
+=| aldrich | connected a domestic television by telephone line to a real-time transaction processing computer and invented what he called teleshopping
+d| aldrich | September 1979 was the first public demonstration of online shopping
+d| aldrich | delivered to my office on the Crawley Industrial Estate, Sussex UK
+s| Michael Aldrich had the idea on a dog walk, while thinking about the dull weekly shop. | aldrich | we could use some assistance with the boring weekly supermarket shopping expedition
+s| At first the idea looked mad even to him. | aldrich | There was no market, no demand and no infrastructure. Perhaps it was all nuts.
+s| In 1984 Jane Snowball, aged 72, ordered her groceries from Tesco with it. | brighton-shop | typed on her television a grocery list to send to a local Tesco supermarket
+s| She had broken her hip and could not walk to the shop. | brighton-shop | Snowball had broken her hip and couldn't walk to the store.
+<| tv | The shop's offers came up on an ordinary television. | aldrich | Using an inexpensive domestic TV with a remarkably simple human interface, it could be used by anyone without training.
+<| telephone | The order went to the shop over the ordinary home telephone line. | aldrich | its ability to dial into any computer via a normal domestic telephone line
+<| soft-home-text-screen | The television was a test model made for a Post Office news service, and the order went through it. | aldrich | a prototype of a new TV designed for a new service to be offered by the Post Office
+
+@soft-newsgroups | Newsgroups | 1980 | Announced in January 1980 | North Carolina, US | soft | A notice board that lives on many computers at once and passes new messages along.
+=| bellovin-news | Netnews is a distributed bulletin board system.
+d| bellovin-news | Netnews was announced to the public in at a Usenix meeting in Boulder, Colorado, in January 1980.
+d| bellovin-news | at the University of North Carolina at Chapel Hill
+s| The big research network was closed to places without a military research contract, so students made something of their own. | bellovin-news | to be on the ARPANET, you needed to be part of the military, be a defense contractor, or have a Department of Defense research contract | bellovin-news | As a then-graduate student, I was one of the original designers and the first implementor of Netnews
+s| Each message was copied, so it existed on many computers at the same time. | bellovin-news | It was distributed: the contents existed simultaneously
+s| Long calls cost a lot, so one university did the calling and the others paid it back. | bellovin-news | that site would reimburse Duke for the phone calls
+<| unix | News traveled by UUCP, a program that came with Unix and copies files between machines. | bellovin-news | 7th Edition Unix came with a communications package known as UUCP, which ran on dial-up links
+<| telephone | News passed from one computer to the next over dial-up telephone lines. | bellovin-news | transmission was via dial-up modem
+<| soft-command-shell | The first version was a list of shell commands, which made it quick to try. | bellovin-news | Using the shell permitted what is now called rapid prototyping
+
+@soft-minitel | A terminal in every French home | 1982 | 1980 to 1982 | France | soft | A small free screen on the telephone line gives a whole country train tickets, shops, news and chat.
+=| spectrum-minitel | It allowed ordinary people to obtain and share information online | w:Minitel | users were able to make online purchases, book train tickets, access business information services | spectrum-minitel | news junkies gathered at 3615 LEMONDE
+d| w:Minitel | It was commercially introduced throughout France in 1982
+s| Nobody would join with nothing to read, and nobody would write with no readers. | spectrum-minitel | how could they convince entrepreneurs to create services unless the platform already had users?
+s| So the state gave the screens away to anyone with a telephone. | spectrum-minitel | made them available at no cost to everyone in the country who had a telephone line
+s| The first service was the telephone book. | spectrum-minitel | The first service available on Minitel was an electronic phone book
+s| By the end of the 1980s every adult in France could reach it. | spectrum-minitel | by the end of the 1980s, every adult living in France had access to the network
+?| Accounts of the start differ: some say 1982 for the whole country, some say the roll-out began in 1983. | w:Minitel | In 1982 commercial service using Minitel terminals was launched. | spectrum-minitel | In 1983, on orders from the president, computer engineers
+<| telephone | The small screen sent and got its pages over the ordinary telephone line. | spectrum-minitel | its telephone network was one of the worst in the industrialized world | spectrum-minitel | They outlined a plan for digitizing the telephone network
+<| soft-public-data-network | Its calls were carried over a public network for data, not over a line kept open for each talk. | spectrum-minitel | the switch created a virtual circuit over a public data network known as Transpac
+<| packet-switching | Transpac moved messages as packets, small pieces that each find their own way to the other end. | spectrum-minitel | These virtual circuits used the X.25 network protocol, the paradigmatic packet-switching technique
+
+@soft-smiley | The sideways smile | 1982 | 19 September 1982 | Pittsburgh, US | soft | Three typed marks, :-), tell the reader that a message is a joke.
+=| fahlman | the character sequence :-) would be an elegant solution
+d| fahlman | The exact date of the smiley's birth can now be determined: 19 September, 1982.
+d| fahlman | Computer Science community at Carnegie Mellon was making heavy use of online bulletin boards
+s| On the university's message boards, jokes were often taken seriously and started long quarrels. | fahlman | a few readers would fail to get the joke, and each of them would post a lengthy diatribe in response
+s| A typed line carries no smile and no tone of voice. | fahlman | we lack the body language or tone-of-voice cues that convey this information
+s| The post was lost for years and then found on old backup tapes. | fahlman | the original message was lost for many years | fahlman | They found the proper tapes, located a working tape drive that could read the ancient media
+?| Others may have typed it earlier, some say on teletypes. Its author agrees that he was probably not the first, but says his post is the one that spread. | fahlman | Some people have told me that the :-) or :) convention was used by teletype operators in the old days. | fahlman | I probably was not the first person ever to type these three letters in sequence | fahlman | I do believe that my 1982 suggestion was the one that finally took hold
+<| soft-letter-codes | The face is made only of plain signs from the standard letter code, because the screens could show nothing else. | fahlman | one that could be handled by the ASCII-based computer terminals of the day
+
+@soft-home-board-network | Home boards that pass mail on | 1984 | 1984 | San Francisco | soft | Home computers ring each other at night and hand on messages, until the mail has crossed the world.
+=| bush-fido | FidoNet is a point-to-point and store-and-forward email WAN which uses modems on the direct-dial telephone network.
+d| bush-fido | It was developed in 1984, and has over 20,000 public nodes worldwide.
+d| w:FidoNet | Jennings set up the system in San Francisco sometime in early 1984.
+s| Tom Jennings wanted to send messages from his own board to a friend's board. | bush-fido | Tom Jennings wished to move messages from his MS-DOS-based Fido BBS to that of a friend, John Madil
+s| By 1993 it had grown from about 100 boards to 20,000. | bush-fido | 1984 100 1985 600 ... 1993 20000 (Apr '93)
+s| Private people paid for nearly all of it. | bush-fido | FidoNet is almost entirely financed by private individuals
+<| soft-bulletin-board | It joins home computers that already answered the telephone and kept messages for their callers. | bush-fido | As Jennings was the author of the Fido BBS, he was able to quickly modify it
+<| telephone | The home computers rang each other over the telephone in the middle of the night, when calls were cheap. | bush-fido | As US telephone rates are much lower in the middle of the night
+
+@soft-car-navigation | A map in the car | 1985 | 1985 | California | soft | A small screen by the driver shows a street map that turns with the car, with no help from space.
+=| etak-maps | the vehicle remained at the center of the screen and the map moved and turned under the vehicle | hackaday-etak | another pre-GPS solution for the question that had vexed the motoring public
+d| etak-maps | The Etak Navigator launched 39 years (!) ago in 1985.
+d| w:Etak | Its original headquarters were in Sunnyvale, but the company later moved to 1430 O'Brien Drive in Menlo Park, California.
+s| Sensors on the wheels and an electronic compass followed every turn. | hackaday-etak | A fluxgate compass mounted on the vehicle's rear windshield kept track of heading relative to magnetic north
+s| Small errors pile up, so the program had a clever cure: cars drive on roads. | etak-maps | Whenever the vehicle turned you made the assumption that you're driving on a road.
+s| At each turn it moved the car back onto the nearest fitting street. | etak-maps | the location could be 'snapped' back to the road
+s| The idea came up on a racing yacht in 1983. | hackaday-etak | begins on a racing yacht off the coast of California in 1983
+?| It was not the first on sale. Honda sold one in 1981, but Etak's is called the first that was of real use. | w:Automotive navigation system | Honda's Electro Gyrocator was the first commercially available car navigation system | w:Etak | Etak's Navigator was the first commercially available automotive navigation system of any practical significance.
+<| processor | A small computer chip in the car ran the program that kept track of the car and turned the map. | etak-maps | the system relied on an Intel 8088 CPU which had 8-bits, ran at 5MHz and only had 29,000 transistors
+<| word-signal-cassette | The map data went on cassette tapes, which could be read at very high speed. | hackaday-etak | floppy drives didn't have the capacity needed to hold a usably large block of map data | etak-maps | The cassette tape drive was specially developed to read the tape at very high speed.
+<| sea-compass | It found the car's place the way a sailor does, from a compass and the distance traveled, so a compass was put on the car. | hackaday-etak | A fluxgate compass mounted on the vehicle's rear windshield kept track of heading relative to magnetic north | etak-maps | Stan thought a navigation system for automobiles could operate based on dead reckoning
+
+@soft-mailing-list | Mailing list that runs itself | 1986 | June 1986 | Paris | soft | A program adds people to a mail list and takes them off, with no person in the middle.
+=| lsoft-early | process all the requests INFO@BITNIC was handling manually
+d| lsoft-early | The first version of this Revised LISTSERV was released in June 1986.
+d| lsoft-early | Being located in Paris at the time, Eric was one of the many victims of these backlogs.
+s| Until then a person in an office typed in every change. | lsoft-early | The staff person reading INFO would then edit the file containing the addresses of all the subscribers
+s| With hundreds of requests a day, joining a list could take weeks. | lsoft-early | it could take days or even weeks to be added to a mailing list
+s| A student in Paris, Eric Thomas, could not get his own work done for the delays, so he wrote a program. | lsoft-early | Together with the other computer enthusiasts in his class, Eric Thomas decides to visit various universities in the Paris area | lsoft-early | It had reached a point where he was no longer able to get his work done
+?| An earlier program with the same name could already send mail to a list. What was new in 1986 was that the list looked after itself. | living-listserv | The first Listserv was conceived of by Ira Fuchs from BITNET | living-listserv | was eclipsed in 1986 by the new version developed by Eric Thomas
+<| email | You joined a list by writing a letter to it, so the list ran on e-mail. | lsoft-early | To join a mailing list, you would write to INFO@BITNIC
+<| soft-virtual-machine | The list program ran as a server inside a pretend computer of its own, answering requests from there. | lsoft-early | Eric had specialised in the writing of what VM people call "DVMs" (Disconnected Virtual Machines) | lsoft-early | a DVM is a kind of server that processes requests from clients
+
+@soft-net-chat | Internet chat | 1988 | August 1988 | Oulu, Finland | soft | People on machines all over the world type to each other in named rooms.
+=| rfc-irc | it supports a world-wide network of servers and clients
+d| stenberg-irc | The birthday of IRC was in August 1988.
+d| stenberg-irc | wrote the first IRC client and server at the University of Oulu, Finland
+s| Jarkko Oikarinen ran a message board at his university and wanted live talk on it. | stenberg-irc | to allow news the usenet style, real time discussions and similar BBS features
+s| He took the idea from Relay, a chat program on another university network, BITNET. | w:IRC | Oikarinen found inspiration in a chat system known as Bitnet Relay
+s| He wrote the chat part first, and it outgrew the board. | stenberg-irc | The first part he implemented was the chat part
+s| Within months it had left Finland and crossed the internet. | stenberg-irc | In November 1988, IRC had spread across the Internet.
+s| In early 1991 people used it to send live reports of the Gulf War. | stenberg-irc | In early 1991, live reports were available and more than 300 concurrent users were experienced for the first time.
+<| soft-bulletin-board | It began as an extra for people on a message board, so that they could chat. | rfc-irc | first implemented as a means for users on a BBS to chat amongst themselves
+<| internet | It was made on computers that already spoke the internet's common language, and that network carried it abroad. | rfc-irc | developed on systems using the TCP/IP network protocol | stenberg-irc | In November 1988, IRC had spread across the Internet.
+
+@soft-coffee-camera | A camera on a coffee pot | 1991 | 1991 | Cambridge, England | soft | A camera sends a small picture about three times a minute, so people elsewhere can see if there is coffee.
+=| qsf-coffee | The image was only updated about three times a minute
+d| qsf-coffee | It started back in the dark days of 1991, when the World Wide Web was little more than a glint in CERN's eye.
+d| w:Trojan Room coffee pot | University of Cambridge
+s| Some researchers climbed several flights of stairs to the pot and often found nothing in it. | qsf-coffee | had to navigate several flights of stairs to get to the coffee pot; a trip which often proved fruitless
+s| The system took about a day to build. | qsf-coffee | This system only took us a day or so to construct
+s| Later two colleagues put the picture on the web, and hundreds of thousands of people looked. | qsf-coffee | hundreds of thousands of people have looked at the coffee pot
+<| local-network | Each person's computer had to be joined to the one by the pot, over the office network. | qsf-coffee | a 'client' program which everybody could run, which connected to the server
+<| tv | A video camera did the looking, and a spare board made to catch video pictures passed them to the computer. | qsf-coffee | One of these had a video frame-grabber attached and was not being used at the time. | qsf-coffee | We fixed a camera to a retort stand, pointed it at the coffee machine
+
+@soft-video-call | Video calls on ordinary computers | 1992 | Begun in July 1992 | New York State | soft | Two or more people see each other move on the screens of cheap desk computers.
+=| dorcey | CU-SeeMe is a desktop videoconferencing system designed for use on the Internet or other IP networks.
+d| cuseeme-how | development of CU-SeeMe began in July 1992
+d| dorcey | by Tim Dorcey, Cornell University
+s| A maker of such a program, Paul Milazzo, had shown them his in 1991, and that gave them the idea. | dorcey | it was Paul Milazzo's demonstration of such a tool in 1991 that inspired development of CU-SeeMe
+s| Until then, video over the internet needed costly special machines. | cuseeme-how | the only real-time videoconferencing software for the Internet required expensive hardware
+s| The picture was small and had only 16 shades of gray. | dorcey | represented on a 16-level gray scale
+s| The first aim was reach, because a call is worth more when more people can answer. | dorcey | the value of a communication tool is largely determined by the number of people that can be reached with it
+s| By 1995 a camera and its adapter for a Macintosh cost under $100. | dorcey | can be purchased for the Macintosh for under $100
+<| processor | The way of packing the picture was chosen to be fast enough for the chips in the Macintosh computers people had in 1992. | dorcey | fast enough for real time videoconferencing on the typical Macintosh platforms that were available in mid-1992
+<| internet | The calls went over the open internet and needed no special line. | dorcey | requires no special equipment for video reception beyond a network connection
+
+@soft-smart-phone-first | A phone with a calendar | 1994 | 16 August 1994 | US | soft | A mobile phone that also keeps your calendar, takes notes and sends email.
+=| bbc-simon | It had a calendar, it could take notes and send emails and messages and combined all of this with a cell phone.
+d| bbc-simon | went on sale to the public on 16 August 1994
+s| IBM's Simon may have been the first phone in the shops with a touch screen. | time-simon | Simon is believed to be the first commercially available phone with a touchscreen
+s| It could not open web pages. | time-simon | The phone had no web browser
+s| About 50,000 were sold. | time-simon | Simon spent a mere six months on the market, with around 50,000 units sold.
+s| The battery lasted an hour, and there was no internet for phones yet. | bbc-simon | It only had an hour's battery, it was $899 and there was no mobile internet at the time.
+?| Sources differ on how long it was sold, six months or about two years. | time-simon | Simon spent a mere six months on the market | bbc-simon | its eventual disappearance from the market around two years after its launch
+<| mobile-phone | It was a mobile phone with a small computer added. | bbc-simon | combined mobile phone technology with a wide range of computing features
+<| soft-touch-screen | You worked its calendar and notes by touching the screen with a pen or a finger. | time-simon | Simon's interface could be navigated with an included stylus, and somewhat less easily with a finger.
+
+@soft-wiki | Wiki | 1995 | 25 March 1995 | Oregon, US | soft | A website that any reader can change.
+=| w:WikiWikiWeb | the first wiki, or user-editable website
+d| w:WikiWikiWeb | It was launched on 25 March 1995
+d| w:WikiWikiWeb | Cunningham devised the site as accompanying the Portland Pattern Repository website
+s| Ward Cunningham wanted programmers to write down together what they had learned. | cunningham | create an environment where we might link together each other's experience
+s| He wanted people who never write to feel able to. | cunningham | I wanted people who wouldn't normally author to find it comfortable authoring
+s| The name is Hawaiian for quick. | c2-name | wiki wiki meant quick
+s| He first heard it at an airport, where it was the name of a bus. | c2-name | The airport counter agent directed me to take the wiki wiki bus between terminals.
+s| In 2003 he guessed it held 10,000 or 15,000 patterns on 25,000 pages. | cunningham | There are probably 10,000 or 15,000 patterns on the wiki right now, documented on 25,000 pages.
+<| soft-card-stacks | It copies the idea of a card stack that people like to read and write in, but for many users at once. | cunningham | I knew people liked to read and author in that HyperCard stack, but it was single user.
+<| web | It is a website, so it is built on pages that can point to any other page. | cunningham | I decided that I needed to take that HyperCard stack and find a web equivalent
+
+@soft-auction-site | Strangers who trade | 1995 | Labor Day 1995 | San Jose, California | soft | A website where people who have never met sell things to each other by auction.
+=| ebay-history | bringing together buyers and sellers in an honest and open marketplace
+d| ebay-letter | I launched eBay's AuctionWeb on Labor Day, 1995.
+d| ebay-history | rent a small suite (#250) at 2005 Hamilton Avenue in San Jose, CA
+s| The first thing sold was a broken laser pointer. | ebay-history | the first item that eBay founder Pierre Omidyar listed on the site in 1995 -- a broken laser pointer
+s| The hard part was trust, so buyers and sellers were asked to judge each other in public. | ebay-letter | Give praise where it is due; make complaints where appropriate.
+s| After six months there had been close to 10,000 auctions and only a few dozen complaints. | ebay-letter | We've had close to 10,000 auctions since opening. And only a few dozen complaints.
+s| Researchers later wrote that such marks help people decide whom to trust. | resnick | these systems help people decide whom to trust, encourage trustworthy behavior
+s| Another auction site, Onsale, had opened a few months before, but there the company itself was the seller. | w:Online auction | The first online auction site was Onsale.com, founded by Jerry Kaplan in May 1995. | w:Online auction | Onsale's business model had the company act as the seller.
+<| web | It is a website, so the web gave strangers a place to meet and trade. | resnick | The Internet has created vast new opportunities to interact with strangers
+
+@soft-online-shop | The big online shop | 1995 | 16 July 1995 | Seattle, US | soft | A shop on the web where, by 1996, you could search a database of 1.1 million books.
+=| fortune-amazon | they can search a database of 1.1 million books by title, author, subject, or keyword
+d| bezos-academy | On July 16, 1995, Bezos opened his site to the world
+d| fortune-amazon | He chose the Seattle area because of its proximity to both high-tech talent and a major book distributor
+s| Jeff Bezos read that use of the web was growing by 2,300 percent a year. | bezos-academy | web usage in the spring of 1994 was growing at 2,300 percent a year
+s| He picked books because there are so many of them. | fortune-amazon | about 1.3 million books in print, vs. 300,000 music titles
+s| It also helped that the book trade already kept its lists on computers. | wired-bezos | two of the country's largest book distributors already had exhaustive electronic lists
+s| In 30 days it had sold books in all 50 US states. | bezos-academy | Amazon had sold books in all 50 states and 45 foreign countries
+s| Bezos first wanted to call it Cadabra, but friends thought it sounded like cadaver. | fortune-amazon | He decided to call the company Cadabra, but friends thought it sounded like “cadaver.”
+?| It was not the first bookshop online. Book Stacks Unlimited of Cleveland sold books by modem from 1992. | bookstacks | In 1992 Charles M. Stack founded Book Stacks Unlimited, an online bookstore selling new physical books. | bookstacks | began as a dial-up bulletin board located in Cleveland, Ohio
+W| 16 | Shopping from home by screen was shown in 1979. Its inventor says it had to wait until enough homes had a computer. | aldrich | did not become commercially viable until the 1990s when a critical mass of installed home computers was reached
+<| web | It is a shop on the web, since a paper list of that many books was too big to mail. | bezos-academy | any such catalogue would be too big to mail
+<| soft-secure-web | A card number could go through the web page safely, because it was put into secret code on the way. | fortune-amazon | the transaction is safeguarded by encryption
+<| home-computer | The shop front was a computer in the buyer's home. | aldrich | when a critical mass of installed home computers was reached
+
+@soft-instant-message | Is my friend online? | 1996 | November 1996 | Israel | soft | A small program that shows which friends are online now and carries short messages to them.
+=| calcalist-icq | notify each of them when the others are online
+d| tc-icq | released by its Israeli student creators in November 1996
+s| Its makers were trying to build something else, a pager that worked over the internet. | calcalist-icq | sought a way to receive the same messages via the Internet
+s| To work together they had to phone each other and say: get online now. | calcalist-icq | Goldfinger grew tired of the need to call his partners every time and tell them to get online
+s| Their fix for that nuisance became the product. | calcalist-icq | they realized their idea was much more interesting than the original one
+s| The name, ICQ, sounds like "I seek you". | w:ICQ | The name ICQ derives from the English phrase "I Seek You"
+s| Soon after the start, with almost no marketing, it had nearly half a million users. | calcalist-icq | with almost no marketing or PR efforts, ICQ acquired nearly half a million users
+?| Some call ICQ the first instant messenger. Showing who is online is older. A system called Zephyr did it inside the university MIT in the late 1980s. | calcalist-icq | they came up with the world’s first instant messaging software | w:Zephyr (protocol) | the ability to locate users in a distributed computing environment (known today as "presence detection") | w:Zephyr (protocol) | Created at the Massachusetts Institute of Technology as part of Project Athena
+~| telephone | Your modem first had to ring up a provider, so friends were not online all the time and people wanted to see who was. | calcalist-icq | getting online meant having your modem dial your Internet provider
+<| internet | The short messages travel from one friend to another over the internet. | calcalist-icq | receive the same messages via the Internet
+
+@soft-friend-list | A list of friends | 1997 | 1997 | New York | soft | A site where you make a page about yourself, list your friends and, from 1998, look through the lists of others.
+=| boyd-ellison | allowed users to create profiles, list their Friends and, beginning in 1998, surf the Friends lists
+d| boyd-ellison | the first recognizable social network site launched in 1997
+d| w:SixDegrees.com | was founded by CEO Andrew Weinreich in May 1996 and was based in New York City
+s| Each part had existed before, on dating sites and in chat programs. | boyd-ellison | SixDegrees was the first to combine these features.
+s| It drew millions of people and still closed in 2000. | boyd-ellison | in 2000, the service closed
+s| Most people did not yet have many friends online. | boyd-ellison | most did not have extended networks of friends who were online
+s| Members asked if they could post a paper photo and have it scanned. | spectrum-friended | If I mail in a picture, can you scan it for me and put my picture on your site?
+<| web | It was a website, made when people were already flocking to the internet to use it. | boyd-ellison | people were already flocking to the Internet
+<| soft-instant-message | It keeps the friends list of chat programs, but lets other people see your list too. | boyd-ellison | AIM and ICQ buddy lists supported lists of Friends, although those Friends were not visible to others.
+
+@soft-blog | Blogger, a blog without code | 1999 | 23 August 1999 | US | soft | You type into a form, and a free tool puts your words on your web page of short posts for anyone to read.
+=| blogger-about | a web page made up of usually short, frequently updated posts that are arranged chronologically
+d| blog-word | the blogging software product Blogger on 23 August 1999
+d| w:Blogger (service) | Blogger is an American online content management system founded in 1999
+s| The first bloggers had to be able to build a website. | blood | Weblogs could only be created by people who already knew how to make a website.
+s| At the start of 1999 one list knew of only 23 such pages. | blood | the 23 known to be in existence at the beginning of 1999
+s| A free tool called Pitas came a month before Blogger. | blood | July 1999 when Pitas, the first free build-your-own-weblog tool launched
+s| After Pitas there were hundreds of weblogs, and after Blogger there was an explosion. | blood | and suddenly there were hundreds | blood | the bandwagon-jumping turned into an explosion
+s| Peter Merholz wrote that he would say wee-blog, and it was cut to blog. The word may already have been in the air. | blood | Peter Merholz announced in early 1999 that he was going to pronounce it 'wee-blog' | blog-word | it seems likely that the word was “in the air” at the time
+?| Such pages are older than this tool. The word weblog was in use for them by December 1997, and Open Diary let anyone keep a diary on the web from October 1998. | w:Open Diary | Open Diary went online on October 20, 1998. | blog-word | the more familiar sense of weblog is in place by 23 December 1997 | blood | the 23 known to be in existence at the beginning of 1999
+<| web | The first blogs were lists of good links to other pages. | blood | The original weblogs were link-driven sites.
+<| soft-live-pages | A page that takes in a form and acts on it replaced writing the code by hand. | blogger-about | you make posts to your blog by submitting a simple form on the Blogger web site
+
+@soft-emoji | Emoji | 1997 | On phones from November 1997 | Japan | soft | Small pictures that you can type like letters in a phone message.
+=| emojipedia | released the SkyWalker DP-211SW with 90 distinct emoji characters
+d| emojipedia | 90 distinct emoji characters in November 1997
+s| Pagers had shown the wish for it, when Japanese teenagers filled their messages with a heart sign. | verge-emoji | add the heart symbol to its Pocket Bell devices let high school kids across the country inject a new level of sentiment
+s| The 1997 phone did not sell well. | emojipedia | The DP-211SW didn't sell well
+s| In 1999 the big phone company Docomo made 176 of them for its own phones. | verge-emoji | a complete set of 176 12-pixel by 12-pixel characters
+s| Its designer took ideas from comics and from written Japanese. | verge-emoji | manga and kanji
+?| Who was first is disputed. Many accounts name the Docomo set of 1999, but the SoftBank phone came two years before it. Pocket organizers from Sharp had such pictures earlier still, in 1988. | verge-emoji | Shigetaka Kurita is the man who created emoji | emojipedia | The 90 emojis from SoftBank in 1997 predate the set of 176 emojis released by Docomo in 1999 | sephton-emoji | I was able to confirm that the Japanese PA-8500 device, released in 1988, contains | w:Emoji | the 1988 Sharp PA-8500 harboring what can be defined as the earliest known emoji set
+<| mobile-phone | The set was made for a mobile phone, and only that one model could show it. | emojipedia | the first emoji set came to mobile phones | emojipedia | the emojis weren't supported on any other J-Phone device
+<| soft-letter-codes | Each emoji is stored as a number, taken from a region the Japanese text code left unused. | verge-emoji | exploit an unused region of the Shift JIS Japanese character encoding scheme
+
+@soft-email-money | Money by email | 1999 | 16 November 1999 | California | soft | You send money to a person when all you know is their email address.
+=| paypal-1999 | PayPal.com users only need an email address to beam a payment
+d| paypal-1999 | November 16, 1999 Beaming Money by Email is Web's Next Killer App
+d| paypal-1999 | PALO ALTO, Calif., Nov. 16
+s| One adviser had founded a company that made card readers, and said those sales hit a limit because only shops bought them. | paypal-1999 | we hit a wall because only merchants would buy them
+s| Until then, winners of web auctions posted paper checks. | paypal-history | paid for by checks and money orders sent through the regular U.S. mail
+s| By October 2000 it was paying for a quarter of all eBay sales. | paypal-history | PayPal was being used to pay for 25 percent of all eBay transactions
+<| email | The money goes to an email address, which anyone with email already has. | paypal-1999 | PayPal.com users only need an email address to beam a payment
+<| web | You signed up and paid on a web page. | paypal-1999 | the first Web-based service
+~| soft-auction-site | Strangers who traded on an auction site wanted an easy way to pay each other. | paypal-1999 | making a person-to-person payment for an online auction purchase
+
+@soft-net-calls | Skype, free calls over the net | 2003 | August 2003 | Tallinn, Estonia | soft | A program that lets two people talk for free over the internet, from one computer to another.
+=| tr-skype | The peer-to-peer masters at Skype are offering free Internet calling
+d| tr-skype | launching Luxembourg-based Skype Technologies in August 2003
+d| tr-skype | in a renovated Soviet-era factory in Tallinn, the capital of Estonia
+s| Its programmers in Estonia had already built a famous music-sharing program. | tr-skype | largely the same team that unleashed Kazaa
+s| Others had sent calls over the internet for years, but mostly through central computers they had to pay for. | tr-skype | most such services still depend on centralized computer servers to direct calls and track usage and must charge accordingly
+s| Here the users' own computers did the work, with no costly machines in the middle. | tr-skype | creating it without resorting to an expensive infrastructure of centralized computers
+s| A call needed only 32 thousand bits each second to sound fair. | skype-paper | maintain reasonable call quality at an available bandwidth of 32 kb/s
+?| It was not the first such program. An Israeli company, VocalTec, sold one called Internet Phone in 1995. | w:VocalTec | VocalTec released the first ever Internet VoIP application in February 1995.
+<| soft-music-sharing | Like the song-swapping program before it, it lets the users' own computers find each other directly. | skype-paper | Like its file sharing predecessor KaZaa, Skype is an overlay
+<| soft-shared-address | Many homes hide computers behind one shared address, so a call had to find its way through that box. | skype-paper | it can work almost seamlessly across NATs and firewalls
+<| internet | The voice rides on the internet instead of a phone line. | tr-skype | routing calls over the Internet for years
+
+@soft-held-payment | Money held until the parcel comes | 2004 | December 2004 | Hangzhou, China | soft | A payment service keeps your money and pays the seller only when you say the goods arrived.
+=| technode-alipay | withholds a payment until either the consumer confirms receipt of the goods
+d| krasia-alipay | born 15 years ago, on December 8, 2004
+d| w:Alipay | established in Hangzhou, China
+s| Alibaba's market site already existed, but buyers and sellers did not trust each other. | krasia-alipay | it failed to take off immediately due to a lack of trust among buyers and sellers
+s| Debit cards were far more common in China than credit cards. | warwick-alipay | debit cards are far more popular and influential than credit cards in China
+s| Holding the money for both sides like this is called escrow. | warwick-alipay | This is a type of escrow service.
+?| Sources differ on the start: 2003 inside the shop site, February 2004, or December 2004. | w:Alipay | The service was first launched in 2003, by Taobao. | w:Alipay | established in Hangzhou, China, in February 2004 | krasia-alipay | on December 8, 2004
+~| soft-auction-site | It served Taobao, a site where people sell to each other, which was opened to rival eBay. | w:Taobao | Responding to eBay's moves, Alibaba launched Taobao as a rival consumer-to-consumer platform.
+<| web | It is a service on the web, where people pay on a page and never meet the seller. | krasia-alipay | they needed to pay money to sellers in advance before they could even see the goods
+
+@soft-friend-network | A site for one university | 2004 | 4 February 2004 | Harvard, US | soft | Students put up a page about themselves and find each other by course, club or house.
+=| crimson-2004 | allow students to search for others in their courses, social organizations and Houses
+d| harvard-mag | February 4, 2004, the day Thefacebook.com
+s| The university was planning a site like it, and one student would not wait. | crimson-2004 | I can do it better than they can, and I can do it in a week.
+s| Within a week over 650 students had joined. | crimson-2004 | over 650 students had registered
+s| It ran on one computer that cost $85 a month. | crimson-2014 | running on a single server at a cost of $85 per month
+s| A bigger rival, Friendster, was gaining 9,500 people a day and could not buy computers fast enough. | spectrum-friended | struggling to buy enough servers to keep up with the growth
+?| Another student, Aaron Greenspan, had put a page called the Universal Face Book on a Harvard student site by September 2003. Facebook itself said so in 2009. | fb-think | By September 2003, houseSYSTEM featured a section (devised and implemented by Greenspan) called | fb-think | I appreciate his hard work and innovation that led to building houseSYSTEM, including the Universal Face Book feature.
+<| soft-friend-list | It took over the idea of a page about yourself with a list of friends. | crimson-2004 | can create an online network of friends
+~| camera-chip | Cheap cameras were everywhere, so students had plenty of photos to put on their pages. | spectrum-friended | For Sixdegrees, the major flaw was the absence of photographs. | spectrum-friended | Point-and-shoot cameras were ubiquitous. Broadband was cheap and available.
+<| web | It is a website, and by then people had fast internet lines at home to reach it. | spectrum-friended | had high-speed Internet connections and plenty of photos to share
+
+@soft-open-map | A map that anyone can draw | 2004 | 2004 | London | soft | A free map of the world, drawn by volunteers who walk, cycle and drive the streets.
+=| tc-coast | you can just drive or bike or walk around all the streets ... use that information to create a map
+d| osm-history | Steve Coast founded OpenStreetMap in 2004 while attending University College London.
+s| Steve Coast had a satellite receiver on his laptop and no map he could use with it. | tc-coast | there wasn't very much you could do with it because there wasn't any data
+s| Britain had big map records made with public money, but they were not shared freely. | osm-history | created huge data sets, but failed to freely and widely distribute them
+s| The first line on the map was a street by a London park, recorded from a bicycle. | osm-history | cycling around Regent's Park in London with a GPS receiver
+<| gps | The volunteers recorded the streets with GPS, small boxes that work out where they are from clocks in orbit. | tomtom-gps | turned off this Selective Availability, making GPS more responsive to civil and commercial users worldwide
+<| shared-encyclopedia | It copied the way Wikipedia works: anyone may add to it, and anyone may use it. | tc-coast | I copied many of the ways Wikipedia was built with | tc-coast | like open licensing, the ability for anybody to contribute
+<| laptop | The GPS receiver was plugged into a laptop that could be carried along. | tc-coast | I had a GPS unit attached to my laptop
+
+@soft-web-map | The map you can drag | 2005 | 8 February 2005 | Sydney and California | soft | A map on a web page that slides under your hand and loads more as you go.
+=| garrett-ajax | Use your cursor to grab the map and scroll around a bit.
+d| google-15 | On Feb 8, 2005, Google Maps was first launched for desktop
+d| atlassian-maps | set up an office in Noel's spare bedroom in Sydney
+s| It began as a program that you had to install. | atlassian-maps | a C++ application that people have to separately download and install
+s| Google wanted everything in the browser, so the team spent three weeks making a browser version to show to Google. | atlassian-maps | Google wants to keep everything in the browser | atlassian-maps | They endure three intense weeks of coding to get an app that works in the browser.
+s| The trick was to draw the maps beforehand, cut into small squares. | atlassian-maps | We just draw all the maps beforehand in tiles
+s| Older web maps drew a new picture for every move, and you waited. | atlassian-maps | That meant another eternity waiting for another map to be drawn.
+s| Two brothers, Lars and Jens Rasmussen, made the first prototype alone. Then they set up an office in a spare bedroom in Sydney, and Google bought the team in October 2004. | atlassian-maps | set up an office in Noel’s spare bedroom in Sydney | atlassian-maps | In October of 2004, Google acquired Where 2 Technologies.
+?| A Swiss site was there first. From October 2004 map.search.ch let you slide and zoom a map of Switzerland in the browser. | swissmaps | smoothly pan and zoom over an enormous and detailed map of Switzerland | swissmaps | It launched back in October
+<| soft-page-script | The page itself runs a small program that fetches the next squares. | atlassian-maps | dynamic HTML and Javascript to send and retrieve map data in the background
+<| web | The map is a page on the web, and the web was the only place where it could run. | atlassian-maps | The only platform for this technology is the web.
+
+@soft-cheap-phone-chat | Chat for a cent | 2005 | May 2005 | Stellenbosch, South Africa | soft | A program for simple phones that sends a message for a cent or two.
+=| dr-math | Messages sent via MXit cost approximately one or two cents
+d| mg-mxit | the message service was officially launched in May 2005
+s| A text message could cost fifty cents, and this cost one or two. | dr-math | Messages sent via MXit cost approximately one or two cents whereas SMSs could cost upwards to fifty cents
+s| It grew out of a phone game that failed because texts were too dear. | w:Mxit | not successful due to the high cost of SMS
+s| Nearly half its users were between 12 and 18. | dr-math | nearly 45% are between the ages of 12 and 18
+s| A project used it to help pupils with math homework after school. | dr-math | learners needed additional help with mathematics homework after school hours
+<| mobile-phone | It was built to run on plain mobile phones. | w:Mxit | Originally built for feature phones
+~| text-message | It did the same job as a text message at a fraction of the price. | dr-math | textually typed messages which are similar to SMS on cell phones
+<| soft-java | It needed a phone that could run small programs written in Java. | w:Mxit | required Java (J2ME) and internet connectivity
+
+@soft-short-posts | Posts as short as a text | 2006 | 21 March 2006 | San Francisco | soft | You type one short line, and it goes at once to the people who want to know what you are doing.
+=| sagolla | a service that uses SMS to tell small groups what you are doing
+d| chm-tweet | sent the first message at 9:50am on March 21st, 2006
+d| sagolla | worked at a podcasting company called Odeo, Inc. in South Park, San Francisco
+s| Jack Dorsey tried it in 2000 on an early pocket mail device. | dorsey | I tried it back in 2000 with the first device that RIM made
+s| It failed because his friends had nothing to read it on. | dorsey | the problem was that no one else had those devices
+s| The famous limit of 140 letters is a text message with room left for a name. | sagolla | They settled on 140, in order to leave room for the username and the colon in front of the message.
+s| One of the team says a tool called TXTMob, which protesters used in 2004 to text a whole crowd, was a direct inspiration. | livinglib-txt | to coordinate protest efforts via SMS was, says Henshaw-Plath, a direct inspiration for Twitter
+W| 6 | The idea was tried in 2000. It waited until texts could pass between rival phone companies in the US. | dorsey | We were limited until 2005-2006 when SMS took off in this country and I could finally send a message from Cingular to Verizon.
+<| text-message | A text message set the length of a post, because most basic phones cut messages at 160 letters. | dorsey | most basic phones are limited to 160 characters before they split the messages
+<| mobile-phone | Posts are sent from mobile phones as text, to people who want to know what you are doing. | sagolla | a dispatch service that connects us on our phones using text
+<| soft-instant-message | It keeps the line that says what you are up to in chat programs, but takes it off the desk. | dorsey | the problem with IM is that you're bound to the computer
+
+@soft-app-store | A shop inside the phone | 2008 | July 2008 | California | soft | You find and buy a program on the phone, and it arrives through the air.
+=| apple-march | browse, search, purchase and wirelessly download third party applications directly onto their iPhone
+d| apple-july | July 14, 2008 iPhone App Store Downloads Top 10 Million in First Weekend
+d| apple-july | CUPERTINO, California-July 14, 2008
+s| Apple said in 2007 that letting others write programs took time, because it feared harmful ones. | jobs-letter | protect iPhone users from viruses, malware, privacy attacks, etc. This is no easy task.
+s| Within days of opening it had more than 800 programs. | apple-july | More than 800 native applications are now available
+s| Makers set the price and kept 70 percent. | apple-march | retain 70 percent of all sales revenues
+s| Apple had to approve each program. | apple-march | must be approved by Apple and will be available exclusively through the App Store
+s| Apple said users downloaded more than 10 million programs in the first three days. | apple-july | a staggering 10 million applications downloaded in just three days
+?| Japan had this earlier. From 2001 NTT DoCoMo's phones could download and run small programs over its own network. | cw-iappli | allows customers to download and run small Java applets | w:App store | NTT DoCoMo launched i-mode, the first integrated online app store for mobile phones
+<| smartphone | The programs were made for a phone with a big touch screen. | apple-july | take advantage of iPhone's large display
+<| wireless-network | A program can arrive through the air, with no cable or disc. | apple-july | works over cellular networks and Wi-Fi
+
+@soft-open-phone | Free software for any phone | 2008 | 23 September 2008 | California | soft | The programs that run a phone, open for any company to build on.
+=| oha-2007 | the first truly open and comprehensive platform for mobile devices
+d| tmobile-g1 | Sep. 23, 2008 T-Mobile today announced the international launch of the world's first
+d| oha-2007 | MOUNTAIN VIEW, Calif.
+s| Its makers said phone companies worked together too little, and that this held back the people who write programs. | oha-2007 | the lack of a collaborative effort has made it a challenge for developers
+s| A group of companies agreed to share one system and to open it to others. | oha-2007 | made available under one of the most progressive, developer-friendly open-source licenses
+s| The first phone had both a touch screen and a keyboard. | tmobile-g1 | combines full touch-screen functionality and a QWERTY keyboard
+?| It was not the first free system for phones. Openmoko, backed by First International Computer, sold a phone with free software in 2007. | w:Openmoko | a Linux-based operating system designed for mobile phones, built using free software | w:Openmoko | Project Openmoko was announced 7 November 2006 by its founders First International Computer (FIC). | w:Openmoko | The first device released was the Neo 1973, in 2007
+<| free-software | At its heart is Linux, the free system whose inner text anybody may read, change and pass on. | android-kernel | The Android kernel is based on an upstream Linux
+<| mobile-phone | It is the software that runs a mobile phone, a device that nearly 3 billion people already used. | oha-2007 | With nearly 3 billion users worldwide, the mobile phone has become the most personal and ubiquitous communications device.
+
+@soft-crisis-map | A map of trouble | 2008 | January 2008 | Kenya | soft | People text what they saw, and each report goes on a map that all can read.
+=| ijnet | send reports of violence via SMS, email or a Web form to one integrated Google Mashup tool
+d| wharton-ushahidi | we were able to get the platform online on January 4, 2008
+d| wharton-ushahidi | Juliana Rotich was in Kenya in 2008 while the country was shaken by post-election violence.
+s| After an election turned violent, live news was banned in Kenya. | wharton-ushahidi | There was a ban on live media broadcasts.
+s| A lawyer who kept a blog asked on it if any techies could map the violence. | wharton-ushahidi | Any techies out there willing to do a mashup of where the violence and destruction is occurring using Google Maps?
+s| Volunteers had it working within a few days. | wharton-ushahidi | had the platform working within a few days
+s| It was used again after the earthquake in Haiti in 2010. | macfound | Following the earthquake in Haiti in 2010
+?| One founder remembers 4 January as the day it went online. But the call for help was posted only the day before, so it may have been a few days later. | wharton-ushahidi | we were able to get the platform online on January 4, 2008 | nieman-ush | I posted this idea on my blog on January 3, 2008 and asked for Kenyan techies
+<| text-message | Most reports came in as text messages from mobile phones. | ijnet | The vast majority of incidents were reported via SMS
+<| soft-web-map | It put each report on Google Maps, a map that was already there to build on. | wharton-ushahidi | combined Google Maps with crowd-sourced information
+<| soft-blog | The map was a joint effort built on a network of bloggers, people who already posted news for anyone to read. | wharton-ushahidi | a collaborative effort based on an existing network of bloggers
+
+@soft-number-chat | Your phone number is your name | 2009 | 2009 | California | soft | A chat program that finds your friends by the phone numbers you already have.
+=| ndss-wa | upload the user's address book to the server and compare the entries to a list of registered users | sequoia-wa | Registration is authenticated using a phone number
+d| wa-blog | in February 2009, when we started writing the first lines of code
+d| w:WhatsApp | Koum incorporated WhatsApp Inc. in California on February 24, 2009.
+s| It was first made only to show a line about what each friend was up to. | engadget-wa | simply to display status messages next to people's names in a phone's contact book
+s| Then phones learned to buzz when a program had news, and it turned into a chat. | engadget-wa | after Apple introduced push notifications on the iPhone later that year, it evolved into a full-blown messaging service
+s| There was no new name or password to remember. | sequoia-wa | a significant innovation that eliminates the frustration of remembering a username and password
+<| smartphone | It ran on smartphones, which had the data connection needed to swap unlimited messages. | engadget-wa | using nascent cellular data to swap unlimited messages with friends and family
+<| soft-app-store | It was a program sold through the new phone program shop, which its founder saw would start a whole new industry. | w:Jan Koum | Koum bought an iPhone and realized that the then seven-month-old App Store was about to spawn a whole new industry of apps
+~| text-message | It did the job of the paid text message without paying the phone company for each one. | engadget-wa | instead of paying mobile carriers per text
+<| soft-erlang | It is written in Erlang, a language for telephone networks that lets a small team serve huge crowds. | wired-wa | Erlang is particularly well suited to juggling communications from a huge number of users
+
+@soft-all-in-one-app | One app for everything | 2011 | January 2011 | Guangzhou, China | soft | A chat program that grew until people could also pay, shop and open other programs in it.
+=| quartz-wechat | allowed users to access third-party apps and services without leaving WeChat
+d| lbs-wechat | WeChat launched in January 2011, initially as a texting service.
+d| lbs-wechat | 10 people working in a 'little dark room' in Guangzhou
+s| As plain text chat it was no success. | jiemian | no one saw the point in free text chat
+s| Voice messages changed that. | jiemian | Voice messaging was the rock upon which the WeChat colossus was raised.
+s| Shops would not take its payments while nobody used them. | lbs-wechat | how do you get vendors to accept a mobile payment service when there are no users?
+s| The way out was an old custom, gifts of money in red envelopes, now sent by phone. | lbs-wechat | Building on the ancient Chinese custom of giving red envelopes filled with money at weddings and special occasions
+<| smartphone | It runs on smartphones, whose sales in China took off from 2010. | quartz-wechat | From 2010, smartphone sales in China took off, paving the way for the emergence of a unified platform
+<| soft-instant-message | It inherited functions from ICQ-style chat programs, through QQ, the chat program its maker already ran. | quartz-wechat | revenue via gaming and top-up services that WeChat could build on in the mobile era | w:Tencent QQ | The software inherited existing functions from ICQ
+
+@soft-bank-to-bank-phone | Bank to bank by phone | 2016 | April 2016 | India | soft | You send money by phone straight from your bank to someone else's.
+=| pib-upi | make direct bank-to-bank transactions through mobile devices
+d| pib-upi | UPI was launched on a pilot basis in April 2016 with 21 member banks.
+d| pib-upi | developed by the National Payments Corporation of India (NPCI)
+s| You do not need the other person's bank details. | bs-upi | users need not know the payee's bank account details
+s| One program can hold accounts at several banks. | pib-upi | powers multiple bank accounts through a single mobile application of any participating bank
+s| The public got it that August, when the banks put out their apps. | pib-upi | In August 2016, it was rolled out to the public
+<| mobile-phone | You reach your bank through the phone in your hand. | pib-upi | direct bank-to-bank transactions through mobile devices
+<| smartphone | It is a program for a smartphone, which each bank put in Google's shop. | inc42-upi | using a 'unique virtual address' on a smartphone | pib-upi | made their UPI-enabled mobile applications available on the Google Play Store

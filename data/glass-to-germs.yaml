@@ -1,0 +1,55 @@
+# The figures of a chart: a C| line in tree/f-*.txt names chain/node/metric. Every figure names its source.
+chain:
+  id: glass-to-germs
+sources:
+- id: lee-rhyu-2026
+  citation: 'Lee, H. & Rhyu, I.J. (2026). Antonie van Leeuwenhoek and the dawn of microscopic observation: a narrative review from Delft''s lens to the modern microscope. Applied
+    Microscopy 56:3.'
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12862032/
+  kind: paper
+- id: microscope-antiques-objectives
+  citation: de Groot, J. & Sobel, B. (with J. Solliday). The evolution of the microscope objective. microscope-antiques.com (2013-22).
+  url: https://microscope-antiques.com/evolutionobj.html
+  kind: web
+- id: sullivant-1868
+  citation: Sullivant, W.S. (1868). Notes on Mr. Charles Stodder's paper entitled 'Nobert's Test-Plate and Modern Microscopes'. American Journal of Science and Arts, Nov. 1868
+    (NLM digitized reprint; OCR is noisy).
+  url: https://digirepo.nlm.nih.gov/ext/dw/101665787/PDF/101665787.pdf
+  kind: primary
+- id: luminous-lint-woodward
+  citation: 'Luminous-Lint. Scientific microscopy: J.J. Woodward (virtual exhibition).'
+  url: https://luminous-lint.com/z01/vexhibit/_THEME_Scientific_Microscopy_Woodward_01/2/0/0
+  kind: web
+- id: wp-ernst-abbe
+  citation: Wikipedia contributors. Ernst Abbe. Wikipedia.
+  url: https://en.wikipedia.org/wiki/Ernst_Abbe
+  kind: encyclopedia
+nodes:
+- id: compound-microscope
+  name: Compound microscope
+  metrics:
+  - id: compound-resolution
+    name: Best compound-microscope resolution (demonstrated or estimated from aperture)
+    unit: micrometre
+    series:
+    - year: 1665
+      value: 7.5
+      sources: [lee-rhyu-2026]
+    - year: 1820
+      value: 2.0
+      sources: [microscope-antiques-objectives]
+    - year: 1834
+      value: 0.8
+      sources: [microscope-antiques-objectives, wp-ernst-abbe]
+    - year: 1842
+      value: 0.6
+      sources: [microscope-antiques-objectives, wp-ernst-abbe]
+    - year: 1865
+      value: 0.3
+      sources: [sullivant-1868]
+    - year: 1869
+      value: 0.226
+      sources: [luminous-lint-woodward, sullivant-1868]
+    - year: 1880
+      value: 0.2
+      sources: [microscope-antiques-objectives, wp-ernst-abbe]

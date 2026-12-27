@@ -1,0 +1,87 @@
+# Sources of soft-now. Wikipedia is cited in the data as `w:Title` and is not listed here.
+# name: who speaks. title: what the page is. kind: paper, museum, primary, reference or encyclopedia (tree/README.txt).
+malkov-2016: {name: "Yu. A. Malkov and D. A. Yashunin", title: "Efficient and robust approximate nearest neighbor search using Hierarchical Navigable Small World graphs", url: "https://arxiv.org/pdf/1603.09320", kind: paper}
+johnson-2017: {name: "Johnson, Douze and Jégou, 2017", title: "Billion-scale similarity search with GPUs", url: "https://arxiv.org/pdf/1702.08734", kind: paper}
+why-react: {name: "React blog, 2013", title: "Why did we build React?", url: "https://legacy.reactjs.org/blog/2013/06/05/why-react.html", kind: primary}
+react-stars: {name: "React blog, 2016", title: "Our first 50,000 stars", url: "https://legacy.reactjs.org/blog/2016/09/28/our-first-50000-stars.html", kind: primary}
+ts-ten: {name: "Daniel Rosenwasser, Microsoft", title: "Ten years of TypeScript", url: "https://devblogs.microsoft.com/typescript/ten-years-of-typescript/", kind: primary}
+marcotte-2010: {name: "Ethan Marcotte, A List Apart", title: "Responsive web design", url: "https://alistapart.com/article/responsive-web-design/", kind: primary}
+alvestrand-2011: {name: "Harald Alvestrand, 2011", title: "Google release of WebRTC source code", url: "https://lists.w3.org/Archives/Public/public-webrtc/2011May/0022.html", kind: primary}
+le-2014: {name: "Josh Aas, Let's Encrypt", title: "Let's Encrypt: delivering SSL/TLS everywhere", url: "https://letsencrypt.org/2014/11/18/announcing-lets-encrypt/", kind: primary}
+w3c-webauthn: {name: "W3C and FIDO Alliance, 2019", title: "Web standard for secure, passwordless logins", url: "https://www.w3.org/press-releases/2019/webauthn/", kind: primary}
+dremel-2010: {name: "Melnik and others, Google", title: "Dremel: interactive analysis of web-scale datasets", url: "https://research.google.com/pubs/archive/36632.pdf", kind: paper}
+spark-2010: {name: "Zaharia and others, Berkeley", title: "Spark: cluster computing with working sets", url: "https://www.usenix.org/legacy/event/hotcloud10/tech/full_papers/Zaharia.pdf", kind: paper}
+duckdb-2019: {name: "Raasveldt and Mühleisen, 2019", title: "DuckDB: an embeddable analytical database", url: "https://duckdb.org/pdf/SIGMOD2019-demo-duckdb.pdf", kind: paper}
+graphql-2015: {name: "Lee Byron, Facebook", title: "GraphQL: a data query language", url: "https://engineering.fb.com/2015/09/14/core-infra/graphql-a-data-query-language/", kind: primary}
+crdt-2011: {name: "Shapiro, Preguiça, Baquero and Zawirski", title: "Conflict-free replicated data types", url: "https://inria.hal.science/inria-00609399/document", kind: paper}
+local-first: {name: "Ink & Switch, 2019", title: "Local-first software", url: "https://www.inkandswitch.com/essay/local-first/", kind: paper}
+ratchet-2013: {name: "Moxie Marlinspike, Open Whisper Systems", title: "Advanced cryptographic ratcheting", url: "https://signal.org/blog/advanced-ratcheting/", kind: primary}
+free-isa: {name: "Asanović and Patterson, Berkeley", title: "Instruction sets should be free: the case for RISC-V", url: "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2014/EECS-2014-146.pdf", kind: paper}
+pcr-pi: {name: "PCR magazine, 2012", title: "Demand for Raspberry Pi crashes retail websites", url: "https://pcr-online.biz/2012/02/29/demand-for-raspberry-pi-crashes-retail-websites/", kind: reference}
+lwn-bpf: {name: "Jonathan Corbet, LWN", title: "BPF: the universal in-kernel virtual machine", url: "https://lwn.net/Articles/599755/", kind: reference}
+isovalent-ebpf: {name: "Isovalent", title: "The creation story of eBPF", url: "https://isovalent.com/blog/post/ebpf-documentary-creation-story", kind: reference}
+malkov-abs: {name: "arXiv", title: "Efficient and robust approximate nearest neighbor search, submission history", url: "https://arxiv.org/abs/1603.09320", kind: paper}
+parquet-twitter: {name: "Twitter engineering, 2013", title: "Announcing Parquet 1.0: columnar storage for Hadoop", url: "https://blog.twitter.com/engineering/en_us/a/2013/announcing-parquet-10-columnar-storage-for-hadoop", kind: primary}
+parquet-why: {name: "Apache Parquet", title: "Motivation", url: "https://parquet.apache.org/docs/overview/motivation/", kind: primary}
+parquet-apache: {name: "Apache Software Foundation, 2015", title: "Apache Parquet as a top-level project", url: "https://news.apache.org/foundation/entry/the_apache_software_foundation_announces75", kind: primary}
+snowflake-2016: {name: "Dageville, Cruanes and others, 2016", title: "The Snowflake elastic data warehouse", url: "https://www.cs.cmu.edu/%7E15721-f24/papers/Snowflake.pdf", kind: paper}
+totp-2011: {name: "M'Raihi, Machani, Pei and Rydell, 2011", title: "RFC 6238: time-based one-time password algorithm", url: "https://datatracker.ietf.org/doc/html/rfc6238", kind: primary}
+simian-2011: {name: "Netflix, 2011", title: "The Netflix Simian Army", url: "https://netflixtechblog.com/the-netflix-simian-army-16e57fbab116", kind: primary}
+dapper-2010: {name: "Sigelman and others, Google", title: "Dapper, a large-scale distributed systems tracing infrastructure", url: "https://research.google.com/pubs/archive/36356.pdf", kind: paper}
+prometheus-2015: {name: "Volz and Rabenstein, SoundCloud", title: "Prometheus: monitoring at SoundCloud", url: "https://developers.soundcloud.com/blog/prometheus-monitoring-at-soundcloud", kind: primary}
+banon-2012: {name: "Shay Banon, Elastic", title: "You know, for search! (inc)", url: "https://www.elastic.co/blog/you-know-for-search-inc", kind: primary}
+hashimoto-tf: {name: "HashiCorp", title: "The story of Terraform with Mitchell Hashimoto", url: "https://www.hashicorp.com/en/resources/the-story-of-hashicorp-terraform-with-mitchell-hashimoto", kind: primary}
+infoq-terraform: {name: "InfoQ, 2014", title: "Terraform: new tool from Vagrant's creator", url: "https://www.infoq.com/news/2014/08/terraform", kind: reference}
+firecracker-2020: {name: "Agache and others, Amazon", title: "Firecracker: lightweight virtualization for serverless applications", url: "https://www.usenix.org/system/files/nsdi20-paper-agache.pdf", kind: paper}
+nbc-embassy: {name: "NBC News, 2019", title: "Why Estonia is storing its data in Luxembourg", url: "https://www.nbcnews.com/news/world/data-security-meets-diplomacy-why-estonia-storing-its-data-luxembourg-n1018171", kind: reference}
+kyivpost-diia: {name: "Kyiv Post, 2021", title: "Ukraine makes digital passports legally equivalent to ordinary ones", url: "https://www.kyivpost.com/technology/ukraine-makes-digital-passports-legally-equivalent-to-ordinary-ones.html", kind: reference}
+cgap-mshwari: {name: "CGAP, 2015", title: "How M-Shwari works: the story so far", url: "https://www.findevgateway.org/sites/default/files/publications/files/how_m-shawri_works_-_the_story_so_far.pdf", kind: reference}
+tribune-mini: {name: "The Express Tribune, 2017", title: "WeChat rolls out mini programs", url: "https://tribune.com.pk/story/1289118/wechat-rolls-mini-programs-bid-kill-off-apps", kind: reference}
+technode-mini: {name: "TechNode, 2017", title: "Mini-apps are here. Here are our first impressions", url: "https://technode.com/2017/01/09/mini-apps-are-here-here-are-our-first-impressions/", kind: reference}
+sri-siri: {name: "SRI", title: "Siri", url: "https://www.sri.com/hoi/siri/", kind: reference}
+cmu-siri: {name: "Carnegie Mellon University, 2011", title: "Tracing Siri's DNA to Carnegie Mellon", url: "https://www.cmu.edu/news/stories/archives/2011/december/dec13_sirisdna.html", kind: reference}
+kotlin-2011: {name: "JetBrains blog, 2011", title: "Hello world: Project Kotlin", url: "https://blog.jetbrains.com/kotlin/2011/07/hello-world-2/", kind: primary}
+kotlin-oracle: {name: "Oracle Technology Network", title: "The advent of Kotlin: a conversation with Andrey Breslav", url: "https://www.oracle.com/technical-resources/articles/java/breslav.html", kind: primary}
+julia-2012: {name: "Bezanson, Karpinski, Shah and Edelman, 2012", title: "Why we created Julia", url: "https://julialang.org/blog/2012/02/why-we-created-julia/", kind: primary}
+sri-speech: {name: "SRI", title: "75 years of innovation: speech recognition", url: "https://sri.com/story/75-years-of-innovation-speech-recognition", kind: reference}
+duda-2013: {name: "Jarek Duda, 2013", title: "Asymmetric numeral systems: entropy coding combining speed of Huffman coding with compression rate of arithmetic coding", url: "https://arxiv.org/pdf/1311.2540", kind: paper}
+duda-abs: {name: "arXiv", title: "Asymmetric numeral systems, submission history", url: "https://arxiv.org/abs/1311.2540", kind: paper}
+corecursive: {name: "CoRecursive", title: "From project management to data compression, with Yann Collet", url: "https://corecursive.com/data-compression-yann-collet/", kind: reference}
+lsp-2016: {name: "The VS Code team, 2016", title: "A common protocol for languages", url: "https://code.visualstudio.com/blogs/2016/06/27/common-language-protocol", kind: primary}
+lsp-history: {name: "Microsoft", title: "Language server protocol: protocol history", url: "https://github.com/Microsoft/language-server-protocol/wiki/Protocol-History", kind: primary}
+npm-leftpad: {name: "npm, 2016", title: "kik, left-pad, and npm", url: "https://blog.npmjs.org/post/141577284765/kik-left-pad-and-npm", kind: primary}
+lbl-jupyter: {name: "Berkeley Lab, 2021", title: "Project Jupyter: a computer code that transformed science", url: "https://cs-newsarchive.lbl.gov/news/2021/project-jupyter-a-computer-code-that-transformed-science/", kind: reference}
+cdss-jupyter: {name: "University of California, Berkeley", title: "Project Jupyter celebrates 20 years, Fernando Pérez reflects", url: "https://cdss.berkeley.edu/news/project-jupyter-celebrates-20-years-fernando-perez-reflects-how-it-started-open-sciences", kind: reference}
+ipython-history: {name: "IPython documentation", title: "History", url: "https://ipython.readthedocs.io/en/1.x/about/history.html", kind: primary}
+nasa-ee: {name: "NASA Spinoff", title: "Landsat data enriches Google Earth", url: "https://spinoff.nasa.gov/node/10806", kind: reference}
+usgs-ee: {name: "US Geological Survey", title: "Thousands of Landsat scenes in Google's Earth Engine", url: "https://www.usgs.gov/land-resources/nli/landsat/december-5-2010-thousands-landsat-scenes-googles-earth-engine", kind: reference}
+archibald-draft: {name: "Jake Archibald, 2014", title: "Service worker: first draft published", url: "https://jakearchibald.com/2014/service-worker-first-draft/", kind: primary}
+sw-explainer: {name: "W3C service worker group", title: "Service workers explained", url: "https://github.com/w3c/ServiceWorker/blob/main/explainer.md", kind: primary}
+gates-mosip: {name: "Gates Foundation", title: "MOSIP digital ID systems", url: "https://www.gatesfoundation.org/stories/mosip-digital-id-systems", kind: reference}
+iiitb-mosip: {name: "IIIT Bangalore", title: "MOSIP", url: "https://www.iiitb.ac.in/projects/mosip-2", kind: primary}
+activitypub-2018: {name: "W3C, 2018", title: "ActivityPub", url: "https://www.w3.org/TR/activitypub/", kind: primary}
+mastodon-2y: {name: "Mastodon blog, 2018", title: "Mastodon's 2 year anniversary", url: "https://blog.joinmastodon.org/2018/10/mastodons-2-year-anniversary/", kind: primary}
+mastodon-ap: {name: "Mastodon blog, 2018", title: "Why ActivityPub is the future", url: "https://blog.joinmastodon.org/2018/06/why-activitypub-is-the-future/", kind: primary}
+quic-2017: {name: "Langley and others, Google, 2017", title: "The QUIC transport protocol: design and internet-scale deployment", url: "https://courses.cs.washington.edu/courses/cse550/21au/papers/CSE550.quic.pdf", kind: paper}
+chromium-quic: {name: "The Chromium project", title: "QUIC, a multiplexed transport over UDP", url: "https://www.chromium.org/quic", kind: primary}
+raft-2014: {name: "Ongaro and Ousterhout, Stanford", title: "In search of an understandable consensus algorithm (extended version)", url: "https://raft.github.io/raft.pdf", kind: paper}
+repro-def: {name: "Reproducible Builds project", title: "Definitions", url: "https://reproducible-builds.org/docs/definition/", kind: primary}
+repro-history: {name: "Reproducible Builds project", title: "History", url: "https://reproducible-builds.org/docs/history/", kind: primary}
+ts-handbook: {name: "TypeScript handbook", title: "TypeScript for JavaScript programmers", url: "https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html", kind: primary}
+le-first: {name: "Let's Encrypt, 2015", title: "Our first certificate is now live", url: "https://letsencrypt.org/2015/09/14/our-first-cert", kind: primary}
+le-ten: {name: "Let's Encrypt, 2025", title: "10 years of Let's Encrypt certificates", url: "https://letsencrypt.org/2025/12/09/10-years.html", kind: primary}
+fido-2026: {name: "FIDO Alliance, 2026", title: "Five billion passkeys", url: "https://fidoalliance.org/fido-alliance-reports-accelerating-global-passkey-adoption-on-world-passkey-day-2026/", kind: primary}
+prom-ten: {name: "Julius Volz, PromLabs", title: "Prometheus turns 10", url: "https://promlabs.com/blog/2022/11/24/prometheus-turns-10/", kind: primary}
+es-15: {name: "Elastic, 2025", title: "Elasticsearch: 15 years of indexing it all", url: "https://www.elastic.co/search-labs/blog/elasticsearch-history-15-years", kind: primary}
+tofu-2023: {name: "OpenTofu, 2023", title: "OpenTofu announces fork of Terraform", url: "https://opentofu.org/blog/opentofu-announces-fork-of-terraform/", kind: primary}
+ee-embassy: {name: "e-Estonia", title: "Data embassy", url: "https://e-estonia.com/service/e-governance/data-embassy/", kind: reference}
+diia-check: {name: "Diia, for firms", title: "Validation", url: "https://integration.diia.gov.ua/en/validation.html", kind: primary}
+plumgrid: {name: "Phys.org, 2012", title: "PLUMgrid funding advances efforts in software-defined networking", url: "https://phys.org/news/2012-08-plumgrid-funding-advances-efforts-software-defined.html", kind: reference}
+mosip-2026: {name: "Biometric Update, 2026", title: "MOSIP Connect 2026", url: "https://www.biometricupdate.com/202602/mosip-connect-2026-targets-sustainability-practical-use-cases-for-digital-id", kind: reference}
+chromium-2013: {name: "Chromium blog, 2013", title: "Experimenting with QUIC", url: "https://blog.chromium.org/2013/06/experimenting-with-quic.html", kind: primary}
+debconf-talk: {name: "DebConf13 schedule", title: "Byte-for-byte identical reproducible builds?", url: "https://penta.debconf.org/dc13_schedule/events/1063.en.html", kind: primary}
+err-embassy: {name: "ERR News, Estonia, 2017", title: "Estonian government approves setting up data embassy in Luxembourg", url: "https://news.err.ee/602273/", kind: reference}
+web-mini: {name: "Thomas Steiner, web.dev", title: "Mini app markup, styling, scripting, and updating", url: "https://web.dev/articles/mini-apps/mini-app-markup-styling-and-scripting", kind: reference}
+es-readme-2010: {name: "Elasticsearch, 2010", title: "Read-me of version 0.4.0", url: "https://raw.githubusercontent.com/elastic/elasticsearch/v0.4.0/README.textile", kind: primary}
+netflix-lessons: {name: "Netflix, 2010", title: "5 lessons we've learned using AWS", url: "https://netflixtechblog.com/5-lessons-weve-learned-using-aws-1f2a28588e4c", kind: primary}
+ee-ksi: {name: "e-Estonia", title: "KSI blockchain", url: "https://e-estonia.com/solutions/cyber-security/ksi-blockchain/", kind: reference}

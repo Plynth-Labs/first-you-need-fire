@@ -1,0 +1,25 @@
+name: The site is broken
+description: A page does not open, does not fit or does not do what it should.
+title: "Broken: "
+labels: [broken]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you do, and what happened?
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: On which page?
+      description: Copy its address.
+      placeholder: https://firstyouneedfire.com/
+  - type: input
+    id: with
+    attributes:
+      label: On which phone or computer, and in which browser?
+      placeholder: iPhone, Safari
+  - type: markdown
+    attributes:
+      value: This form is public. Please write nothing private in it.

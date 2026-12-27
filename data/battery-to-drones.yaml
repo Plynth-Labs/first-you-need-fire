@@ -1,0 +1,102 @@
+# The figures of a chart: a C| line in tree/f-*.txt names chain/node/metric. Every figure names its source.
+chain:
+  id: battery-to-drones
+sources:
+- id: ziegler-trancik-2021
+  citation: Ziegler, M.S. & Trancik, J.E. (2021). Re-examining rates of lithium-ion battery technology improvement and cost decline. Energy & Environmental Science 14, 1635-1651.
+    arXiv:2007.13920.
+  url: https://doi.org/10.1039/D0EE02681F
+  kind: paper
+- id: owid-cell-price
+  citation: 'Our World in Data (2025). Price of lithium-ion battery cells, World, 1991-2024, constant 2024 US$ per kWh. Data: Rupert Way (2026) based on Ziegler and Trancik
+    (2021), BloombergNEF and Avicenne Energy.'
+  url: https://ourworldindata.org/grapher/price-of-lithium-ion-battery-cells
+  kind: dataset
+- id: owid-battery-price-decline
+  citation: Our World in Data. 'Battery price decline' article (cell price $9,210/kWh in 1991 to $78/kWh in 2024; learning rate ~19% per doubling; 200 to 700+ Wh/L).
+  url: https://ourworldindata.org/battery-price-decline
+  kind: web
+- id: bu-204
+  citation: 'Battery University. BU-204: How do Lithium Batteries Work?'
+  url: https://batteryuniversity.com/article/bu-204-how-do-lithium-batteries-work
+  kind: web
+- id: ti-18650-trend
+  citation: 'Texas Instruments. Battery technology trends presentation (SLYP844): ''18650 Li-ion cell capacity development trend''.'
+  url: https://www.ti.com/jp/lit/ml/slyp844/slyp844.pdf
+  kind: web
+- id: amprius-2025
+  citation: Amprius Technologies (22 Jul 2025). Amprius ships high-performance SiCore cells to multiple drone customers from U.S. pilot line. Press release.
+  url: https://amprius.com/amprius-ships-high-performance-sicore-cells-to-multiple-drone-customers-from-u-s-pilot-line/
+  kind: primary
+nodes:
+- id: li-ion-cell
+  name: Lithium-ion cell
+  metrics:
+  - id: cell-price
+    name: Average Li-ion cell price, all chemistries
+    unit: USD 2024 per kWh
+    series:
+    - year: 1991
+      value: 9210
+      sources: [owid-cell-price]
+    - year: 1995
+      value: 6302
+      sources: [owid-cell-price]
+    - year: 2000
+      value: 2691
+      sources: [owid-cell-price]
+    - year: 2005
+      value: 803
+      sources: [owid-cell-price]
+    - year: 2008
+      value: 688
+      sources: [owid-cell-price]
+    - year: 2010
+      value: 551
+      sources: [owid-cell-price]
+    - year: 2013
+      value: 491
+      sources: [owid-cell-price]
+    - year: 2015
+      value: 332
+      sources: [owid-cell-price]
+    - year: 2018
+      value: 157
+      sources: [owid-cell-price]
+    - year: 2020
+      value: 123
+      sources: [owid-cell-price]
+    - year: 2022
+      value: 132
+      sources: [owid-cell-price]
+    - year: 2023
+      value: 111
+      sources: [owid-cell-price]
+    - year: 2024
+      value: 78
+      sources: [owid-cell-price, owid-battery-price-decline]
+  - id: cell-specific-energy
+    name: Best achievable Li-ion cell specific energy (energy-type cells, mostly 18650)
+    unit: Wh/kg
+    series:
+    - year: 1991
+      value: 80
+      sources: [ziegler-trancik-2021]
+    - year: 1994
+      value: 94
+      sources: [bu-204]
+    - year: 2001
+      value: 155
+      sources: [bu-204]
+    - year: 2007
+      value: 210
+      sources: [bu-204, ti-18650-trend]
+    - year: 2015
+      value: 262
+      sources: [ti-18650-trend]
+    - year: 2018
+      value: 250
+      sources: [ziegler-trancik-2021]
+    - year: 2025
+      value: 450
+      sources: [amprius-2025]

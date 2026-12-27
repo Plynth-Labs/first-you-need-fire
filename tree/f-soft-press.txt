@@ -1,0 +1,217 @@
+# News, press, marketing and measuring the web. How to write it: README.txt.
+
+@soft-press-split-words | Where to cut a word | 1962 | 1962 | Los Angeles | soft | A computer breaks the news into even lines, and decides where a long word is cut in two.
+=| split-norman | the hyphenation & justification program decided how to break the lines and punched out paper tape containing line breaks
+d| split-norman | In 1962 the Los Angeles Times newspaper drove Linotype hot metal typesetters with perforated tape created from an RCA 301 computer
+s| A machine can count letters with ease, but cutting English words is much harder, because English is not logical. | split-time | hyphenating words correctly is much harder to automate because it calls for knowledge of the illogical English language
+s| Until then, newspapers kept their human typesetters mostly because people knew where to put the hyphen. | split-time | newspapers had no choice except to retain their human typesetters, mostly for their nonmechanical skill in hyphenating words
+s| The computer looked for endings such as -ing first, then in a dictionary, and if both failed it cut the word anywhere and left the mistake to a proofreader. | split-time | a familiar ending, such as -ing or -tion | split-time | consults a dictionary of up to 300.000 words | split-time | chops it arbitrarily in two and leaves any errors to be corrected by a proofreader
+s| A simpler machine gave up at each word that had to be cut: it stopped and flashed a light, and a person came and cut the word with a key. | split-time | it stops and calls for help by flashing a light | split-time | presses a key that hyphenates it properly
+s| A newspaper in Palm Beach was trying the same thing at that time. | split-time | the Los Angeles Times and the Palm Beach Post-Times, are already deep in promising experiments that use computers
+<| computer | The lines were worked out by a program in an office computer, not by the person at the keys. | split-norman | development of a dictionary and a program to automate hyphenation and justification of text in columns
+<| line-casting | The computer made no letters, but its paper tape ran the hot metal machines that the paper already had. | split-norman | drove Linotype hot metal typesetters with perforated tape created from an RCA 301 computer
+
+@soft-press-wire-by-computer | News stories sent through a computer | 1970 | November 1970 | Columbia, South Carolina, and Atlanta | soft | A reporter writes and mends a story at a computer terminal, and a computer passes it on to the newspapers.
+=| wire-poynter | the first use of a computer terminal for writing, editing, and transmitting a story to a news service
+=| wire-time | The edited story is returned to the computer and sent to subscribing papers.
+d| wire-poynter | Nov. 8, 1970 - News copy is sent from a computer terminal at the Associated Press bureau in Columbia, South Carolina
+s| By 1973 editors at the two big American news agencies could ask the screen for every story of the last day. | wire-time | order the computer to display on-screen a list of all stories filed during the previous 24 hours
+s| The word "cursor" was so new that a magazine had to explain it as a lighted blip. | wire-time | he can maneuver a lighted blip called a "cursor" to make changes in the copy
+s| Old receiving machines still typed the news at 66 words a minute. A paper with a new printer got 1,050. | wire-time | still creep in over Teletype machines at the maximum rate of 66 words a minute | wire-time | high-speed printers can receive wire stories at 1,050 words a minute
+?| Poynter, a school for journalists, says only that it is reported to be the first use. | wire-poynter | This is reportedly the first use of a computer terminal
+<| computer | The story went from a terminal to a computer in another city. | wire-poynter | News copy is sent from a computer terminal at the Associated Press bureau in Columbia, South Carolina, to a computer in Atlanta
+
+@soft-press-newsroom-screen | A newsroom without typewriters | 1977 | 1973 to 1977 | Massachusetts | soft | Reporters and editors at a newspaper write and mend the same stories on screens that share one computer.
+=| atex-norman | connected reporters and editors via a paper-free system that allowed working on-screen instead of on typewriters
+d| atex-norman | Atex was founded in Massachusetts in 1973 by Douglas Drane and Charles and Richard Ying
+d| atex-norman | By 1977, Atex had successfully connected reporters and editors
+s| The first model of the screen sat in a cardboard box made for whiskey. | atex-norman | By 1974 they had created a prototype video display terminal, encased in a cardboard whiskey carton.
+s| The people in the newsroom could also send each other short messages on it. | atex-norman | The Atex system featured "Atex Messaging"
+s| With a paper in Minneapolis, the makers went on to build whole pages on the screen, so nobody had to paste strips of film by hand. | atex-norman | output of full editorial pages, eliminating the need for manual paste-up of strips of film
+<| time-sharing | One small computer served many writers at the same time, as in a computer that turns from one person to the next. | atex-norman | modified DEC PDP-11 minicomputer hardware running a custom Atex multi-user operating system
+<| tv | The computer sent each screen a television picture, since the screens were little more than keyboards. | atex-norman | Terminals were little more than keyboards, with the servers directly generating video signals for each terminal.
+
+@soft-press-paper-you-can-search | A whole newspaper on the telephone line | 1979 | Tried by outside users early in 1979 | Toronto | soft | Every word of a daily newspaper is kept in a computer, and people far away can search it.
+=| infoglobe | containing the full text of the Globe & Mail since November 14, 1977, is available online in a timesharing environment
+d| infoglobe | A new name in Toronto's information marketplace in recent months is "INFOGLOBE
+d| infoglobe | Early in 1979, the online file
+d| infoglobe | underwent a test period with a controlled user group
+s| The text went back to 14 November 1977. | infoglobe | containing the full text of the Globe & Mail since November 14, 1977
+s| The paper's own library is said to have stopped keeping cuttings in April 1979. | infoglobe | the Globe & Mail Library itself is reported to have discontinued storage of clippings
+s| An hour on the line, with a slow terminal, cost 90 dollars. | infoglobe | may use any 30 cps terminal at a rate of $90./per connect hour
+<| time-sharing | Many people in many places asked one big computer at once, in the way of a computer shared by many. | infoglobe | is available online in a timesharing environment
+<| newspaper | What it held was the whole text of a daily newspaper. | infoglobe | containing the full text of the Globe & Mail
+
+@soft-press-one-form-for-news | One form for every news story | 1979 | 1979 | International, news agencies | soft | News agencies agree how a story is wrapped for sending, so that a newspaper's computer can sort it.
+=| iptc-7901 | for use in the transmission of text messages to newspapers, news agencies and other recipients
+=| w:IPTC 7901 | Stories can be assigned to broad categories (such as sports or culture) and be given a higher or lower priority based upon importance.
+d| iptc-7901 | Starting in 1979, the IPTC formulated its Recommendation 7901
+s| It took ideas from American newspaper publishers, who marked each story with a letter: S for sports, P for politics. | iptc-7901 | has been influenced by the "Highspeed Wire Service Transmission Guidelines" | w:ANPA-1312 | sports articles were assigned category S, and articles about politics were assigned P
+s| It was made for computers, but an old printing machine could still take it in. | iptc-7901 | Although designed primarily for computerised information handling, the Recommendation 7901 is also suitable for transmission to non-computerised recipients.
+s| The first public version came out in the early 1980s. | iptc-7901 | The first public version appeared in the early 1980s
+s| It never quite went away: the council that made it says that nearly all news agencies still keep a feed in this form or its American twin. | iptc-7901 | Virtually all news agencies worldwide still maintain a feed using this format or its North American sibling
+<| soft-letter-codes | The form is written with the agreed numbers for letters. | iptc-7901 | originally designed for use in conjunction with versions of the 7-bit coded character set of ISO 646 | w:ANPA-1312 | based upon the 7-bit ASCII character set
+
+@soft-press-web-survey | Questions on a web page | 1994 | January 1994 | Atlanta | soft | Anyone who comes to the page can answer by clicking, and the server writes the answers down by itself.
+=| websurvey | users able to respond to surveys in an intuitive, non-labor intensive manner, but the results can be logged automatically via the HTTP server
+d| websurvey | we report results from a survey that was posted on the Web for a month, in January of 1994
+d| websurvey-gvu | Georgia Tech's College of Computing
+s| Two researchers wanted to learn who the users of the new web were, because nobody could say for sure. | websurvey | no reliable characterization exists of WWW users | websurvey | begin to describe the range of Web users
+s| A survey of web users that had to be answered by e-mail was sent out late that same month, and got 55 answers. | websurvey | required e-mail responses was posted to comp.infosystems.www in late January 1994 | websurvey | only fifty-five responses were gathered
+s| Theirs got 4,777. | websurvey | In one month, we had 4,777 respondents to our survey.
+s| They warned that people who choose to answer do not stand for everybody. | websurvey | representative of a particular class of WWW users, and therefore cannot yet be generalized to
+<| soft-live-pages | Behind the page, the web server ran a small program that took in the answers. | websurvey | execute programs (response logging software)
+<| web | The survey was a set of web pages with buttons to click. | websurvey | The surveys primarily used HTML+ forms.
+
+@soft-press-banner | The strip of advertising on a web page | 1994 | 27 October 1994 | San Francisco | soft | A company pays to have a picture at the top of a web page, and a click on it leads to the company's own page.
+=| banner-digiday | We wanted to run a strip on the top of the page that you could do something useful with
+=| banner-digiday | People were curious where the click-through would lead.
+d| banner-digiday | HotWired went live on Oct. 27, 1994. The first banner ads debuted with the launch of the site.
+d| banner-digiday | our old headquarters on the corner of Second and South Park [in San Francisco]
+s| An online magazine needed money, so it sold space the way paper magazines sell pages: 10,000 dollars a month. | banner-digiday | "How do we come up with money to pay for this thing on the internet?" | banner-digiday | we charged $10,000 a month for advertisers to have their ads run on a section of the website
+s| Lines were so slow that the makers took colors out of the pictures to make them smaller. | banner-digiday | Because colors added to the size of the download, we'd even strip out colors.
+s| Some buyers had no website yet, so the magazine made them a page from their paper brochures. | banner-digiday | didn't have a website set up when they bought the banners. They'd send us brochures and magazine ads
+s| The site crashed with the first visitors, and came back at once. | banner-digiday | which immediately crashed, but we immediately got it up again
+s| At first about 15 of 100 people clicked on such strips, says a man who made them for Yahoo, but that soon fell. | banner-digiday | Our click-through rates were 15 percent. But that soon started to drop.
+?| One advertisement is often called the first, but twelve companies had theirs on the site at the same time. | banner-digiday | The phrase "first banner ad" is a misnomer because HotWired simultaneously published ads in October 1994 from 12 different brands
+?| A web magazine called GNN had already sold an advertisement that people could click, to a law firm in 1993. | w:Web banner | The first clickable web ad (which later came to be known by the term "banner ad") was sold by Global Network Navigator (GNN) in 1993
+<| soft-picture-browser | The strip is a picture, and it could stand on the page by itself because the browser brought pictures in among the words. | ncsa-mosaic | the first published browser that automatically displayed pictures along with text | banner-digiday | Because colors added to the size of the download, we'd even strip out colors.
+<| web | A click leads from one page to another, and that is what the web does. | banner-digiday | People were curious where the click-through would lead.
+
+@soft-press-visitor-count | Who has read my page? | 1995 | July 1995 | Cambridge, England | soft | A program reads the diary that a web server keeps, and turns it into figures about the visits.
+=| analog-readme | Analog is a program which analyses logfiles from WWW servers.
+=| analog-readme | It is designed to be fast and to produce attractive statistics.
+d| analog-post | Date: Thu, 27 Jul 1995
+d| analog-post | Stochastic Networks Group, Statistical Laboratory, University of Cambridge
+s| At one big online magazine, people at first only counted the lines in the diary. | banner-digiday | what passed for web analytics was raw counts on the number of lines in the server log file
+s| Stephen Turner, who worked on statistics, wrote his own program because the one he used had faults and got slow when the diary grew. In July 1995 it was still being tested. | analog-post | getstats got buggy, not to mention very slow, when the logfile got big | analog-post | the program is now in the final stages of beta testing
+s| It did not do everything, he joked, but then it did not cost 695 dollars either. | analog-post | but then it doesn't cost $695 either
+<| web | The diary it reads is written by a web server. | analog-readme | a program which analyses logfiles from WWW servers
+
+@soft-press-web-memory | A library of old web pages | 1996 | 1996 | San Francisco | soft | Programs walk the web from link to link and keep a copy of each page, so that it can be read when the page itself is gone.
+=| archive-kahle | downloading a web page, then finding the links to graphics and other pages on it, and then downloading those and continuing the process
+=| archive-kahle | collecting the public materials on the Internet to construct a digital library
+d| archive-kahle | Internet Archive 11/4/96
+d| w:Internet Archive | American non-profit library founded in 1996 by Brewster Kahle that runs a digital library website
+d| w:Internet Archive | San Francisco, California, U.S.
+s| A web page lived 75 days on average, and nobody had kept the ones from the year before. | archive-kahle | the average lifetime of a document is 75 days and then it is gone | archive-kahle | no one recorded these documents and images from 1 year ago
+s| A writer feared that the pages he named in his book would be gone before it was printed. | archive-kahle | would get a familiar error message "404 Document not found" by the time the book was published
+s| Paper lasts well: a book by Gutenberg can be read after 400 years, a computer disk is often hard to read after 15. | archive-kahle | we can read the 400 year-old books printed by Gutenberg, it is often difficult to read a 15 year-old computer disk
+<| web | The program finds the next page only because pages point to each other. | archive-kahle | finding the links to graphics and other pages on it, and then downloading those
+
+@soft-press-two-versions | Two versions, and the visitors decide | 1998 | About 1998 | United States | soft | Some visitors of a website get the old page and others get a new one, and the counts show which works better.
+=| kohavi-paper | live users are randomly assigned to one of two variants
+d| linden-oreilly | It was 1998, and Greg Linden, one of Amazon's early engineers, had an idea.
+s| Greg Linden wanted an online shop to suggest one more thing to people who were about to pay. | linden-cart | I modified the Amazon.com shopping cart page to recommend other items you might enjoy adding to your cart
+s| A senior manager feared that it would keep people from paying, and Linden was told to stop. | linden-cart | His main objection was that it might distract people away from checking out | linden-cart | I was told I was forbidden to work on this any further
+s| He got it ready for a test anyway, because even a top manager found it hard to forbid a test. | linden-cart | Instead, I prepared the feature for an online test. | linden-cart | even for top executives, it was hard to block a test
+s| Tests of this kind came into use on the web in the late 1990s, and nobody knows for sure whose was the first. | kohavi-entry | Online Controlled Experiments started to be used in the late 1990s
+s| By his account it won by so much that not having it was costing the shop money. | linden-cart | won by such a wide margin that not having it live was costing Amazon a noticeable chunk of change
+<| field-trials | Chance decides which visitor sees which page, as it decided which plot got which treatment in the field tests of the 1920s. | kohavi-entry | theory of a controlled experiment dates back to Sir Ronald A. Fisher's experiments at the Rothamsted Agricultural Experimental Station in England in the 1920s
+<| soft-live-pages | A program on the server makes the page when somebody asks, so it can make one page for some visitors and another for the rest. | kohavi-paper | enable branching logic that produces a different user experience for each variant
+
+@soft-press-word-auction | An auction for every word | 1998 | February 1998 | California | soft | Companies bid for a word, and whoever bids most stands first when somebody searches for it.
+=| goto-web | Advertisers could visit this online marketplace and bid against one another for higher placement under certain search keywords.
+d| goto-web | he decided to unveil his new idea to the audience at the TED8 conference in February of 1998
+d| goto-inews | Pasadena, CA-based GoTo features a simple organizational structure.
+s| Search engines were plagued by junk pages that were stuffed with popular words to come out on top. | goto-web | filling up pages with overused keywords to trick search engines into giving them a top result
+s| Bill Gross thought that a price would keep the junk out, because cheats would not pay. | goto-web | Spam wouldn't be a problem because spammers wouldn't pay.
+s| When he told a hall full of people about it, most were confused and some were angry. | goto-web | was more confused than anything else. Some were even a bit angry.
+s| Bids began at one cent, and a company paid only when somebody clicked. | goto-web | Each result started at exactly 1 cent | goto-web | advertisers would only have to pay up when a user actually clicked a link, not just when they saw it
+s| To get visitors at all, he bought them from other sites for about four cents a click, and lost money at first. Later it earned very well. | goto-web | buy results on their pages for something like 4 cents a click | goto-web | They didn't make money. Not in the beginning. | goto-web | Goto actually did manage to become incredibly profitable
+<| search-engine | The places that were sold are the places in a list of answers. | goto-web | By making every result on his search engine paid for by advertisers
+<| web | What the bidders bought was a link to their own page, and they paid for each click on it. | goto-web | only have to pay up when a user actually clicked a link
+?| Neither half was quite new. An older search engine had put paid answers among the others, and in 1996 a list of websites already took money by the click. | goto-web | another search engine by the name of OpenText | goto-web | there were sponsored results mixed in with organic ones | w:Pay-per-click | in 1996, the first known and documented version of a PPC was included in a web directory called Planet Oasis
+
+@soft-press-short-link | A long address made short | 2002 | 2002 | Blaine, Minnesota | soft | You give a site a long web address, and it gives you a tiny one that leads to the same page.
+=| w:TinyURL | provides short aliases for redirection of long URLs
+d| tinyurl-ap | TinyURL, a free service started in 2002 by Kevin Gilbertson, a unicycle enthusiast from Blaine, Minn.
+s| Kevin Gilbertson rode a unicycle, and the long links in his unicycle group kept breaking in two in the mail. | tinyurl-ap | was tired of seeing URLs get split up in e-mails related to his online unicycle forum
+s| Years later, Twitter brought many more such sites, because a post there had room for only 140 letters and signs. | w:TinyURL | often made extensive use of shortened URLs to keep their tweets within the service-imposed 140-character limit | tinyurl-ap | the rise of Twitter and other social Web sites that encourage users to share small bursts of information
+<| web | The short address holds no page, and sends your browser on to the long one. | w:URL shortening | using a redirect which links to the web page that has a long URL
+
+@soft-press-front-page-by-program | A front page with no editor | 2002 | December 2001 to September 2002 | Mountain View, California | soft | A program gathers the news from thousands of papers, puts reports of the same event together, and chooses what stands on top.
+=| gnews-ten | gathering links in real time, grouping articles by story and ranking stories based on the editorial opinions of publishers worldwide
+d| gnews-retro | An internal test version of Google News from December 2001, nearly a year before its launch in September 2002
+d| alerts-inews | When the Mountain View, Calif.-based Google launched the news search service last September
+s| After the attacks of 11 September 2001, people who searched for news found only old stories. | gnews-retro | when people searched for news about the tragic 9/11 attacks in New York, the only information available was old stories
+s| Krishna Bharat had a first model six weeks later with 150 papers, and it opened to all with 4,000. | gnews-riptide | September 11th happened, a month and a half later I had my first prototype. 150 sources. | gnews-retro | went live on September 22, 2002 with 4,000 news sources
+s| Nobody can phone all the editors in the world every few minutes, he said, so the program looks at what they print. | gnews-riptide | call all the editors in the world, the best proxy to that is just look at their publishing actions
+<| search-engine | The machinery that fetches the web all day long was built for the search engine, and the news program stands on it. | gnews-riptide | The machinery that allows us to crawl the web in real time is not something that Google News, per se, maintains.
+<| newspaper | It writes nothing itself, and takes its order of stories from what the papers print. | gnews-ten | ranking stories based on the editorial opinions of publishers worldwide
+
+@soft-press-word-watch | Tell me when somebody writes about it | 2003 | August 2003 | California | soft | You give a word once, and when a new story contains it, you get an e-mail.
+=| alerts-inews | lets users specify keywords that are likely to appear in news articles that interest them
+=| alerts-inews | is used to deliver the e-mail alerts - either once a day or on an "as it happens" basis
+d| alerts-inews | Aug 8, 2003
+d| alerts-inews | When the Mountain View, Calif.-based Google launched
+s| People had long paid for this: in 1881 an office opened in London that cut pieces out of the papers for its customers. | romeike-time | since 1881 when Henry established the world's first clipping service in London
+s| In 1932, one New York office had about 60 young women who read 1,900 daily and 5,000 weekly papers and knew most of 7,000 names by heart. | romeike-time | About 60 young women sit at benches, expertly scanning the 1,900 dailies and 5,000 weeklies | romeike-time | The bulk of the 7,000 names and words for which she must watch is carried in her head.
+s| Naga Kataru, who had the idea for a program, says that his manager said no, because it sent people away from the site. | alerts-yourstory | If we set alerts, then we're losing money because we're sending people away from Google
+s| He went to the two founders, and the first words they tried were the company's name and "Larry Page". | alerts-yourstory | the first keywords ever used to test Google Alerts were "Google" and "Larry Page,"
+<| soft-press-front-page-by-program | It looks for your word in the news that the front page program has already gathered. | alerts-inews | The same technology the company uses to scrape more than 4,500 news sources to populate Google News is used to deliver the e-mail alerts
+<| email | The news comes to you as a letter, by e-mail. | alerts-inews | beta version of an e-mail notification service that allows personalized delivery of breaking news stories
+
+@soft-press-radio-to-keep | Radio that waits for you | 2001 | 2001 to 2003 | New York and Cambridge, Massachusetts | soft | You follow a show once, and each new episode comes to your computer by itself.
+=| podcast-tidbits | subscribe to specific shows and have the audio files automatically downloaded to your computer
+d| podcast-podnews | The feed launched on January 20, 2001: Inauguration Day
+d| podcast-podnews | not a lot happened with RSS audio enclosures until Dave arrived for a fellowship at Harvard in 2003
+d| podcast-tidbits | Dave Winer and Adam Curry met in New York City
+s| Adam Curry, once a music television host, waved his arms in a hotel room to explain it, and Dave Winer did not get it. | podcast-podnews | a former VJ from MTV | podcast-podnews | Adam was gesticulating and trying very hard to explain. Dave listened and didn't get it.
+s| Winer built it anyway and sent out a song by the Grateful Dead. | podcast-podnews | The feed contained one item: the Grateful Dead song, "US Blues."
+s| As far as he knows, nobody listened. | podcast-podnews | as far as I know nobody listened to it, nobody cared, nobody understood
+s| Two years later while he was at Harvard, he talked Chris Lydon into recording a show for it, and Lydon did not get it either. | podcast-podnews | he met Chris Lydon and talked him into recording that first episode | podcast-podnews | Chris, by his own admission, didn't get it either
+<| soft-web-feed | It is the web feed with one thing added, a place to hang a sound file. | podcast-podnews | Dave had finished the code changes to RSS to allow for the audio enclosures
+
+@soft-press-press-for-everyone | A free press that somebody else had left | 2003 | April 2003 | Houston and Stockport, England | soft | A free program lets anybody run a site of news or thoughts, and anyone may change the program itself.
+=| wordpress-book | As free software licensed under the GPL, it meant anyone could fork b2 and use it
+=| wordpress-book | two developers working on a small script to make their blogs better
+d| wordpress-book | April 1, 2003, Matt created a new branch of b2 on SourceForge, and, with the name coined by his friend Christine Tremoulet, called it WordPress.
+s| The program that Matt Mullenweg used for his site had been left alone, and nobody mended it any more. | wordpress-book | No one was maintaining b2 or fixing security issues.
+s| He wrote on his site that he might carry it on, and one person answered: Mike Little, in England. | wordpress-book | Mike Little responded: If you're serious about forking b2 I would be interested
+s| For more than a year, that was the only answer. | wordpress-book | for more than a year, that post sat there with just one comment
+s| The two worked from their homes on both sides of the Atlantic, and Mike Little was 22 years older. | wordpress-book | in their homes at opposite sides of the Atlantic | wordpress-book | Mike, who was 22 years older than Matt
+s| At the end of 2024 more than a fifth of the top million websites ran on it. | w:WordPress | it was used by 22.52% of the top one million websites as of December 2024
+<| soft-copyleft | The license of the abandoned program lets anybody copy and change it, so other people could take it and carry on. | wordpress-book | As free software licensed under the GPL, it meant anyone could fork b2 and use it, provided their fork retained the GPL license.
+<| soft-blog | The program they carried on began as its maker's own version of Blogger, so it copied that kind of tool. | wp-marmite | b2 vient de son « envie de créer [s]on propre Blogger | wordpress-book | a small script to make their blogs better
+<| soft-small-website-database | Each page is put together from posts that lie in this free database. | b2-site | Pages are generated dynamically from the MySQL database | wordpress-book | PHP and MySQL allowed Mike and Matt to scratch their blogging and hacking itches
+
+@soft-press-quake-writer | The reporter that never sleeps | 2012 | About 2012, widely known since 17 March 2014 | Los Angeles | soft | A program takes the figures of an earthquake and writes the news about it in a few minutes.
+=| quake-slate | extract the relevant data from the USGS report and plug it into a pre-written template
+d| quake-slate | Ken Schwencke, a journalist and programmer for the Los Angeles Times, was jolted awake at 6:25 a.m. on Monday by an earthquake
+d| quake-slate | March 17, 20145:30 PM
+d| quake-cjr | Schwencke began work on the technology in 2011, and the LAT has used Quakebot for just over two years
+s| In March 2014 a quake shook its maker, Ken Schwencke, out of bed, and the story was waiting. He read it over and sent it out. | quake-slate | was jolted awake at 6:25 a.m. on Monday by an earthquake | quake-cjr | into a post that Schwencke can just hit "publish" on
+s| It was on the newspaper's site about three minutes later. | quake-slate | "I think we had it up within three minutes,"
+s| By noon, writers and editors had changed it 71 times. | quake-slate | Quakebot's post had been updated 71 times by human writers and editors
+<| seismograph | The program writes from the size, place and depth of the earthquake that the earthquake office sends, which instruments measured. | quake-cjr | run the USGS data through a series of questions, pre-programmed by Schwencke, about the magnitude, location, and depth of the quake
+
+@soft-press-fair-place | The best place is not sold by price alone | 2002 | 20 February 2002 | Mountain View, California | soft | Advertisers still bid for a word, but how often people click on an advert counts too.
+=| adwords-2002 | ranking is determined by a combination of ad performance (click-thru rate) and how much an advertiser agrees to pay per click
+d| adwords-2002 | MOUNTAIN VIEW, Calif. - February 20, 2002 - Google Inc.
+s| The highest bid did not always get the first place. | adwords-2002 | is not automatically granted to the advertiser willing to pay the highest price
+s| So an advert that people often click can stand above one that pays more. Google said that this shows the most useful ones first. | adwords-2002 | is determined by a combination of ad performance (click-thru rate) and how much | adwords-2002 | This advertisement ranking method ensures that users see the most relevant ads first.
+?| Google always denied that it had used the older firm's patented idea. The two settled in 2004, and Google took a license. | adwords-pinsent | Google has always denied infringement. | adwords-phys | August 9, 2004 | adwords-phys | Google will take a license to U.S.
+<| soft-press-word-auction | It is the auction for words, paid by the click, with one more number in the sum. | adwords-pinsent | Its advertisers bid for placement on relevant search results and pay Overture only when someone clicks on their listings | adwords-2002 | how much an advertiser agrees to pay per click
+~| search-engine | Advertisers wanted their adverts to stand beside the answers of a search engine, where people look for things. | adwords-2002 | the top advertisement position (located to the right of Google's search results)
+
+@soft-press-true-sender | Was this letter really sent from there? | 2004 | 2003 to 2004 | Philadelphia | soft | The owner of a mail address publishes a list of the computers that may send its mail, and others can check it.
+=| spf-draft | possible sender authentication scheme for domains to describe the hosts from which they send mail
+d| spf-draft | Internet-Draft Sender Policy Framework Feb 8 2004
+d| spf-dp | runs a Philadelphia-based e-mail and Web service
+s| Anybody could write any sender on a letter, and the owner of the name could do nothing about it. | spf-draft | Domain owners want to control the use of their names in email, but are helpless because they lack the means.
+s| Paul Vixie wrote the idea up in 2002, when he cleaned out his inbox and found a letter about it from 1998. | spf-circleid | I finally wrote it up and identified the corner cases in 2002 | spf-circleid | cleaning out my inbox and found mail which Jim Miller had sent me describing the basic idea in 1998
+s| Meng Weng Wong, who ran a mail service in Philadelphia by day and wore a cowboy hat, joined two such plans into one. | spf-dp | He wears a cowboy hat and runs a Philadelphia-based e-mail and Web service. | w:Sender Policy Framework | Meng Weng Wong merged the RMX and DMP specifications
+<| soft-names-for-machines | The list is kept in the same worldwide address book that turns names into numbers. | spf-draft | introduces a language for domains to make email-related declarations in DNS
+<| soft-mail-relay | The check happens while one mail computer hands the letter to the next. | spf-draft | SMTP receivers can use this scheme to detect sender forgery.
+
+@soft-press-signed-photo | A photo with a signed note | 2023 | October 2023 | Germany | soft | The camera signs a picture as it takes it, and programs that know the rules add later changes to the same note.
+=| c2pa-spectrum | digitally signs the manifest with a secure chipset that has a stored private key
+=| c2pa-spectrum | can be edited only by C2PA compatible software which, in turn, leaves its own signature in the manifest
+d| c2pa-leica | The first Leica cameras with the C2PA standard are planned for release in 2023.
+d| c2pa-spectrum | Leica's M11-P, announced in late October, is the world's first camera with support for content credentials
+s| A newspaper, a maker of picture programs and Twitter had begun the work in 2019. | c2pa-spectrum | In 2019, Adobe, The New York Times, and Twitter partnered to solve that problem
+s| The first camera with it cost 9,195 dollars. | c2pa-spectrum | The Leica M11-P carries a steep price of US $9,195.
+?| The note can be fooled. In 2025 a photographer got a camera of another maker to sign a picture made by a computer, and that maker took back its keys. | c2pa-peta | he even managed to get his C2PA-enabled Z6 III to sign an AI-generated image | c2pa-peta | Nikon has taken the critical step to revoke all C2PA signatures issued before
+<| public-key | The camera locks the note with a key that it keeps secret, and anybody can test it with the open one. | c2pa-spec | The public key in the credential used to validate the signature | c2pa-spec | The digital signature on the claim using the private key of an actor.
+<| soft-certificate | A signed note says whose key it is, so that a stranger can trust the camera's signature. | c2pa-spec | A list of X.509 certificate trust anchors for C2PA signers

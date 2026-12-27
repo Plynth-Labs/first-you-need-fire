@@ -1,0 +1,107 @@
+# Sources of soft-new-ai. Wikipedia is cited in the data as `w:Title` and is not listed here.
+# name: who speaks. title: what the page is. kind: paper, museum, primary, reference or encyclopedia (tree/README.txt).
+tpu-2017: {name: "Jouppi and others, 2017", title: "In-datacenter performance analysis of a tensor processing unit", url: "https://arxiv.org/pdf/1704.04760", kind: paper}
+pytorch-2019: {name: "Paszke and others, 2019", title: "PyTorch: an imperative style, high-performance deep learning library", url: "https://arxiv.org/pdf/1912.01703", kind: paper}
+bpe-2015: {name: "Sennrich, Haddow and Birch, 2015", title: "Neural machine translation of rare words with subword units", url: "https://arxiv.org/pdf/1508.07909", kind: paper}
+bert-2018: {name: "Devlin and others, 2018", title: "BERT: pre-training of deep bidirectional transformers for language understanding", url: "https://arxiv.org/pdf/1810.04805", kind: paper}
+release-2019: {name: "Solaiman and others, 2019", title: "Release strategies and the social impacts of language models", url: "https://arxiv.org/pdf/1908.09203", kind: primary}
+scaling-2020: {name: "Kaplan and others, 2020", title: "Scaling laws for neural language models", url: "https://arxiv.org/pdf/2001.08361", kind: paper}
+chinchilla-2022: {name: "Hoffmann and others, 2022", title: "Training compute-optimal large language models", url: "https://arxiv.org/pdf/2203.15556", kind: paper}
+gpt3-2020: {name: "Brown and others, 2020", title: "Language models are few-shot learners", url: "https://arxiv.org/pdf/2005.14165", kind: paper}
+christiano-2017: {name: "Christiano and others, 2017", title: "Deep reinforcement learning from human preferences", url: "https://arxiv.org/pdf/1706.03741", kind: paper}
+instructgpt-2022: {name: "Ouyang and others, 2022", title: "Training language models to follow instructions with human feedback", url: "https://arxiv.org/pdf/2203.02155", kind: paper}
+rag-2020: {name: "Lewis and others, 2020", title: "Retrieval-augmented generation for knowledge-intensive NLP tasks", url: "https://arxiv.org/pdf/2005.11401", kind: paper}
+cot-2022: {name: "Wei and others, 2022", title: "Chain-of-thought prompting elicits reasoning in large language models", url: "https://arxiv.org/pdf/2201.11903", kind: paper}
+react-2022: {name: "Yao and others, 2022", title: "ReAct: synergizing reasoning and acting in language models", url: "https://arxiv.org/pdf/2210.03629", kind: paper}
+toolformer-2023: {name: "Schick and others, 2023", title: "Toolformer: language models can teach themselves to use tools", url: "https://arxiv.org/pdf/2302.04761", kind: paper}
+codex-2021: {name: "Chen and others, 2021", title: "Evaluating large language models trained on code", url: "https://arxiv.org/pdf/2107.03374", kind: paper}
+swebench-2023: {name: "Jimenez and others, 2023", title: "SWE-bench: can language models resolve real-world GitHub issues?", url: "https://arxiv.org/pdf/2310.06770", kind: paper}
+sweagent-2024: {name: "Yang and others, 2024", title: "SWE-agent: agent-computer interfaces enable automated software engineering", url: "https://arxiv.org/pdf/2405.15793", kind: paper}
+llama-2023: {name: "Touvron and others, 2023", title: "LLaMA: open and efficient foundation language models", url: "https://arxiv.org/pdf/2302.13971", kind: paper}
+bloom-2022: {name: "BigScience Workshop, 2022", title: "BLOOM: a 176B-parameter open-access multilingual language model", url: "https://arxiv.org/pdf/2211.05100", kind: paper}
+moe-2017: {name: "Shazeer and others, 2017", title: "Outrageously large neural networks: the sparsely-gated mixture-of-experts layer", url: "https://arxiv.org/pdf/1701.06538", kind: paper}
+lora-2021: {name: "Hu and others, 2021", title: "LoRA: low-rank adaptation of large language models", url: "https://arxiv.org/pdf/2106.09685", kind: paper}
+whisper-2022: {name: "Radford and others, 2022", title: "Robust speech recognition via large-scale weak supervision", url: "https://arxiv.org/pdf/2212.04356", kind: paper}
+clip-2021: {name: "Radford and others, 2021", title: "Learning transferable visual models from natural language supervision", url: "https://arxiv.org/pdf/2103.00020", kind: paper}
+latent-2021: {name: "Rombach and others, 2021", title: "High-resolution image synthesis with latent diffusion models", url: "https://arxiv.org/pdf/2112.10752", kind: paper}
+r1-2025: {name: "DeepSeek-AI, 2025", title: "DeepSeek-R1: incentivizing reasoning capability in LLMs via reinforcement learning", url: "https://arxiv.org/pdf/2501.12948", kind: paper}
+wavenet-2016: {name: "van den Oord and others, 2016", title: "WaveNet: a generative model for raw audio", url: "https://arxiv.org/pdf/1609.03499", kind: paper}
+gan-2014: {name: "Goodfellow and others, 2014", title: "Generative adversarial networks", url: "https://arxiv.org/pdf/1406.2661", kind: paper}
+distil-2015: {name: "Hinton, Vinyals and Dean, 2015", title: "Distilling the knowledge in a neural network", url: "https://arxiv.org/pdf/1503.02531", kind: paper}
+alphazero-2017: {name: "Silver and others, 2017", title: "Mastering chess and shogi by self-play with a general reinforcement learning algorithm", url: "https://arxiv.org/pdf/1712.01815", kind: paper}
+masakhane-2020: {name: "Nekoto and others, 2020", title: "Participatory research for low-resourced machine translation: a case study in African languages", url: "https://arxiv.org/pdf/2010.02353", kind: paper}
+arena-2024: {name: "Chiang and others, 2024", title: "Chatbot Arena: an open platform for evaluating LLMs by human preference", url: "https://arxiv.org/pdf/2403.04132", kind: paper}
+laion-2022: {name: "Schuhmann and others, 2022", title: "LAION-5B: an open large-scale dataset for training next generation image-text models", url: "https://arxiv.org/pdf/2210.08402", kind: paper}
+pangu-2022: {name: "Bi and others, 2022", title: "Pangu-Weather: a 3D high-resolution model for fast and accurate global weather forecast", url: "https://arxiv.org/pdf/2211.02556", kind: paper}
+mixed-2017: {name: "Micikevicius and others, 2017", title: "Mixed precision training", url: "https://arxiv.org/pdf/1710.03740", kind: paper}
+speculative-2022: {name: "Leviathan, Kalman and Matias, 2022", title: "Fast inference from transformers via speculative decoding", url: "https://arxiv.org/pdf/2211.17192", kind: paper}
+vllm-2023: {name: "Kwon and others, 2023", title: "Efficient memory management for large language model serving with PagedAttention", url: "https://arxiv.org/pdf/2309.06180", kind: paper}
+vit-2020: {name: "Dosovitskiy and others, 2020", title: "An image is worth 16x16 words: transformers for image recognition at scale", url: "https://arxiv.org/pdf/2010.11929", kind: paper}
+constitution-2022: {name: "Bai and others, 2022", title: "Constitutional AI: harmlessness from AI feedback", url: "https://arxiv.org/pdf/2212.08073", kind: paper}
+watermark-2023: {name: "Kirchenbauer and others, 2023", title: "A watermark for large language models", url: "https://arxiv.org/pdf/2301.10226", kind: paper}
+mcp-2024: {name: "Anthropic, 25 November 2024", title: "Introducing the Model Context Protocol", url: "https://www.anthropic.com/news/model-context-protocol", kind: primary}
+computer-use-2024: {name: "Anthropic, 22 October 2024", title: "Introducing computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku", url: "https://www.anthropic.com/news/3-5-models-and-computer-use", kind: primary}
+llamacpp: {name: "ggml, GitHub", title: "llama.cpp, the programme's own page", url: "https://github.com/ggml-org/llama.cpp", kind: primary}
+changelog-532: {name: "The Changelog, March 2023", title: "Bringing Whisper and LLaMA to the masses, an interview with Georgi Gerganov", url: "https://changelog.com/podcast/532", kind: reference}
+willison-llama: {name: "Simon Willison, 11 March 2023", title: "Running LLaMA 7B on a 64GB M2 MacBook Pro with llama.cpp", url: "https://simonwillison.net/2023/Mar/11/running-llama-7b-on-a-64gb-m2-macbook-pro-with-llamacpp", kind: primary}
+hynix-hbm: {name: "SK hynix", title: "The story of SK hynix's HBM development", url: "https://news.skhynix.com/the-story-of-sk-hynixs-hbm-development/", kind: primary}
+joongang-hbm: {name: "Korea JoongAng Daily", title: "How HBM split the paths of Samsung, AMD and SK hynix", url: "https://www.koreajoongangdaily.com/business/how-hbm-split-the-paths-of-samsung-amd-and-sk-hynix/11975341", kind: reference}
+nextplatform-buck: {name: "The Next Platform, 2015", title: "Inside the programming evolution of GPU computing", url: "https://www.nextplatform.com/2015/10/28/inside-the-programming-evolution-of-gpu-computing", kind: reference}
+nvidia-buck: {name: "NVIDIA developer blog", title: "Inside the programming evolution of GPU computing", url: "https://developer.nvidia.com/blog/inside-the-programming-evolution-of-gpu-computing", kind: primary}
+latent-mcp: {name: "Latent Space, 2025", title: "The creators of Model Context Protocol, an interview", url: "https://www.latent.space/p/mcp", kind: reference}
+lf-aaif: {name: "Linux Foundation, 9 December 2025", title: "Linux Foundation announces the formation of the Agentic AI Foundation", url: "https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation", kind: primary}
+gulf-laion: {name: "Gulf News and Bloomberg, 2023", title: "The future of AI relies on a high school teacher's free database", url: "https://gulfnews.com/technology/the-future-of-ai-relies-on-a-high-school-teachers-free-database-1.1682857561906", kind: reference}
+bfs-tr-gan: {name: "MIT Technology Review, 2018", title: "The GANfather: the man who's given machines the gift of imagination", url: "https://www.technologyreview.com/2018/02/21/145289/the-ganfather-the-man-whos-given-machines-the-gift-of-imagination/", kind: reference}
+github-copilot: {name: "GitHub, 29 June 2021", title: "Introducing GitHub Copilot: your AI pair programmer", url: "https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/", kind: primary}
+claude-code: {name: "Anthropic, 24 February 2025", title: "Claude 3.7 Sonnet and Claude Code", url: "https://www.anthropic.com/news/claude-3-7-sonnet", kind: primary}
+openai-swe-verified: {name: "OpenAI, 2024", title: "Introducing SWE-bench Verified", url: "https://openai.com/index/introducing-swe-bench-verified/", kind: primary}
+indictrans2: {name: "Gala and others, 2023", title: "IndicTrans2: high-quality and accessible machine translation models for all 22 scheduled Indian languages", url: "https://arxiv.org/pdf/2305.16307", kind: paper}
+functions-2023: {name: "OpenAI, 13 June 2023", title: "Function calling and other API updates", url: "https://openai.com/index/function-calling-and-other-api-updates/", kind: primary}
+hf-2019: {name: "Wolf and others, 2019", title: "Transformers: state-of-the-art natural language processing", url: "https://arxiv.org/pdf/1910.03771", kind: paper}
+metr-2025: {name: "Becker and others, METR, 2025", title: "Measuring the impact of early-2025 AI on experienced open-source developer productivity", url: "https://arxiv.org/pdf/2507.09089", kind: paper}
+batch-leak: {name: "deeplearning.ai, The Batch, 2023", title: "Runaway LLaMA: how Meta's LLaMA NLP model leaked", url: "https://www.deeplearning.ai/the-batch/how-metas-llama-nlp-model-leaked", kind: reference}
+wavenet-2017: {name: "DeepMind, 4 October 2017", title: "WaveNet launches in the Google Assistant", url: "https://deepmind.google/blog/wavenet-launches-in-the-google-assistant/", kind: primary}
+openai-swe-stop: {name: "OpenAI, 2026", title: "Why we no longer evaluate SWE-bench Verified", url: "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/", kind: primary}
+skills-donate: {name: "Anthropic, 2026", title: "Donating Agent Skills to the Agentic AI Foundation", url: "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation", kind: primary}
+skills-2025: {name: "Anthropic, 16 October 2025", title: "Equipping agents for the real world with Agent Skills", url: "https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills", kind: primary}
+abs-gan-2014: {name: "arXiv", title: "Generative adversarial networks, the page with its first date", url: "https://arxiv.org/abs/1406.2661", kind: primary}
+abs-bpe-2015: {name: "arXiv", title: "Neural machine translation of rare words with subword units, the page with its first date", url: "https://arxiv.org/abs/1508.07909", kind: primary}
+abs-distil-2015: {name: "arXiv", title: "Distilling the knowledge in a neural network, the page with its first date", url: "https://arxiv.org/abs/1503.02531", kind: primary}
+abs-wavenet-2016: {name: "arXiv", title: "WaveNet: a generative model for raw audio, the page with its first date", url: "https://arxiv.org/abs/1609.03499", kind: primary}
+abs-moe-2017: {name: "arXiv", title: "Outrageously large neural networks: the sparsely-gated mixture-of-experts layer, the page with its first date", url: "https://arxiv.org/abs/1701.06538", kind: primary}
+abs-mixed-2017: {name: "arXiv", title: "Mixed precision training, the page with its first date", url: "https://arxiv.org/abs/1710.03740", kind: primary}
+abs-christiano-2017: {name: "arXiv", title: "Deep reinforcement learning from human preferences, the page with its first date", url: "https://arxiv.org/abs/1706.03741", kind: primary}
+abs-alphazero-2017: {name: "arXiv", title: "Mastering chess and shogi by self-play with a general reinforcement learning algorithm, the page with its first date", url: "https://arxiv.org/abs/1712.01815", kind: primary}
+abs-bert-2018: {name: "arXiv", title: "BERT: pre-training of deep bidirectional transformers for language understanding, the page with its first date", url: "https://arxiv.org/abs/1810.04805", kind: primary}
+abs-hf-2019: {name: "arXiv", title: "Transformers: state-of-the-art natural language processing, the page with its first date", url: "https://arxiv.org/abs/1910.03771", kind: primary}
+abs-scaling-2020: {name: "arXiv", title: "Scaling laws for neural language models, the page with its first date", url: "https://arxiv.org/abs/2001.08361", kind: primary}
+abs-gpt3-2020: {name: "arXiv", title: "Language models are few-shot learners, the page with its first date", url: "https://arxiv.org/abs/2005.14165", kind: primary}
+abs-rag-2020: {name: "arXiv", title: "Retrieval-augmented generation for knowledge-intensive NLP tasks, the page with its first date", url: "https://arxiv.org/abs/2005.11401", kind: primary}
+abs-masakhane-2020: {name: "arXiv", title: "Participatory research for low-resourced machine translation: a case study in African languages, the page with its first date", url: "https://arxiv.org/abs/2010.02353", kind: primary}
+abs-vit-2020: {name: "arXiv", title: "An image is worth 16x16 words: transformers for image recognition at scale, the page with its first date", url: "https://arxiv.org/abs/2010.11929", kind: primary}
+abs-lora-2021: {name: "arXiv", title: "LoRA: low-rank adaptation of large language models, the page with its first date", url: "https://arxiv.org/abs/2106.09685", kind: primary}
+abs-latent-2021: {name: "arXiv", title: "High-resolution image synthesis with latent diffusion models, the page with its first date", url: "https://arxiv.org/abs/2112.10752", kind: primary}
+abs-cot-2022: {name: "arXiv", title: "Chain-of-thought prompting elicits reasoning in large language models, the page with its first date", url: "https://arxiv.org/abs/2201.11903", kind: primary}
+abs-instructgpt-2022: {name: "arXiv", title: "Training language models to follow instructions with human feedback, the page with its first date", url: "https://arxiv.org/abs/2203.02155", kind: primary}
+abs-bloom-2022: {name: "arXiv", title: "BLOOM: a 176B-parameter open-access multilingual language model, the page with its first date", url: "https://arxiv.org/abs/2211.05100", kind: primary}
+abs-react-2022: {name: "arXiv", title: "ReAct: synergizing reasoning and acting in language models, the page with its first date", url: "https://arxiv.org/abs/2210.03629", kind: primary}
+abs-pangu-2022: {name: "arXiv", title: "Pangu-Weather: a 3D high-resolution model for fast and accurate global weather forecast, the page with its first date", url: "https://arxiv.org/abs/2211.02556", kind: primary}
+abs-speculative-2022: {name: "arXiv", title: "Fast inference from transformers via speculative decoding, the page with its first date", url: "https://arxiv.org/abs/2211.17192", kind: primary}
+abs-constitution-2022: {name: "arXiv", title: "Constitutional AI: harmlessness from AI feedback, the page with its first date", url: "https://arxiv.org/abs/2212.08073", kind: primary}
+abs-watermark-2023: {name: "arXiv", title: "A watermark for large language models, the page with its first date", url: "https://arxiv.org/abs/2301.10226", kind: primary}
+abs-llama-2023: {name: "arXiv", title: "LLaMA: open and efficient foundation language models, the page with its first date", url: "https://arxiv.org/abs/2302.13971", kind: primary}
+abs-indictrans2: {name: "arXiv", title: "IndicTrans2: high-quality and accessible machine translation models for all 22 scheduled Indian languages, the page with its first date", url: "https://arxiv.org/abs/2305.16307", kind: primary}
+abs-vllm-2023: {name: "arXiv", title: "Efficient memory management for large language model serving with PagedAttention, the page with its first date", url: "https://arxiv.org/abs/2309.06180", kind: primary}
+abs-swebench-2023: {name: "arXiv", title: "SWE-bench: can language models resolve real-world GitHub issues?, the page with its first date", url: "https://arxiv.org/abs/2310.06770", kind: primary}
+abs-sweagent-2024: {name: "arXiv", title: "SWE-agent: agent-computer interfaces enable automated software engineering, the page with its first date", url: "https://arxiv.org/abs/2405.15793", kind: primary}
+abs-r1-2025: {name: "arXiv", title: "DeepSeek-R1: incentivizing reasoning capability in LLMs via reinforcement learning, the page with its first date", url: "https://arxiv.org/abs/2501.12948", kind: primary}
+ggerganov-home: {name: "Georgi Gerganov, GitHub", title: "The builder's own page", url: "https://github.com/ggerganov", kind: primary}
+metr-2026: {name: "METR, 24 February 2026", title: "We are changing our developer productivity experiment design", url: "https://metr.org/blog/2026-02-24-uplift-update/", kind: primary}
+arena-illusion-2025: {name: "Singh and others, 2025", title: "The leaderboard illusion", url: "https://arxiv.org/abs/2504.20879", kind: paper}
+arena-answer-2025: {name: "LMArena, 2025", title: "Our response to 'The leaderboard illusion' writeup", url: "https://news.lmarena.ai/our-response", kind: primary}
+laion-appeal-2025: {name: "Technology's Legal Edge, DLA Piper, December 2025", title: "Robert Kneschke v LAION, judgment of 10 December 2025", url: "https://www.technologyslegaledge.com/2025/12/robert-kneschke-v-laion-judgment-of-10-december-2025-ref-5-u-104-24/", kind: reference}
+computer-use-how: {name: "Anthropic, October 2024", title: "Developing a computer use model", url: "https://www.anthropic.com/news/developing-computer-use", kind: primary}
+openai-whisper: {name: "OpenAI, 21 September 2022", title: "Introducing Whisper", url: "https://openai.com/index/whisper/", kind: primary}
+openai-clip: {name: "OpenAI, 5 January 2021", title: "CLIP: connecting text and images", url: "https://openai.com/index/clip/", kind: primary}
+chesscom-reactions: {name: "Chess.com, December 2017", title: "AlphaZero: reactions from top GMs, Stockfish author", url: "https://www.chess.com/news/view/alphazero-reactions-from-top-gms-stockfish-author", kind: reference}
+ncar-reanalysis: {name: "NCAR Climate Data Guide", title: "Atmospheric reanalysis: overview and comparison tables", url: "https://climatedataguide.ucar.edu/climate-data/atmospheric-reanalysis-overview-comparison-tables", kind: reference}

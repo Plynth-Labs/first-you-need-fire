@@ -1,0 +1,35 @@
+/* The look of the whole site, in one place: colours, lettering, bar, signs, buttons. DESIGN.md says why. The tree, the reading pages, the puzzle and the wrong-address page all begin with this file
+   (the builds put it in front of their own rules), and tools/site/cards.py draws the pictures for link previews with its colours.
+   White ground, black words. Besley speaks: names, sentences, headings. Public Sans whispers: dates, captions, the chart's own words, buttons. Red is for fire and for the one thing that is chosen. */
+:root{color-scheme:only light;
+--fire:#d92a16;--want:#1d5fc4;--never:#6a6a6a;--mark:#b3210f;--paper:#f1f0ec;
+--bg:#ffffff;--ink:#111111;--soft:#5c5c5c;--rule:#111111;--hair:#d6d6d6;--faint:#a3a3a3;--dot:#b9b9b9;--hot:var(--soft);--violet:var(--never);
+--age:#ffffff;--on:#111111;--line:#111111;
+--say:Besley,Georgia,"Times New Roman",serif;--sans:"Public Sans",system-ui,-apple-system,Arial,sans-serif;--side:clamp(20px,3.4vw,48px)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:64px;background:#ffffff}
+body{margin:0;background:#ffffff;color:var(--ink);font:400 18px/1.55 var(--sans);overflow-wrap:break-word;overflow-x:clip}
+h1,h2,h3{font-family:var(--say);font-weight:600;line-height:1.08;letter-spacing:-.024em;text-wrap:balance;margin:0}
+h1{font-weight:700;letter-spacing:-.036em}
+h3{letter-spacing:-.012em;line-height:1.18}
+p{margin:0;text-wrap:pretty}
+a{color:inherit;text-decoration-color:#00000055;text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{text-decoration-color:var(--fire)}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--fire);outline-offset:3px}
+/* the two kinds of link, the same mark everywhere: a full line for what was needed, a broken one for why it was wanted */
+.kind{display:inline-block;width:1.5em;height:0;margin-right:.45em;vertical-align:.26em;border-top:3px solid var(--ink)}.kind.want{border-top:3px dashed var(--want)}
+/* the bar */
+.top{position:sticky;top:0;z-index:9;background:#ffffff;font-size:16px;line-height:1.5}
+.top .wrap{display:flex;align-items:stretch;gap:2px;max-width:1440px;margin:0 auto;padding:0 calc(var(--side) - 12px) 0 var(--side)}
+.top a,.top button{display:flex;align-items:center;min-height:52px;padding:0 12px;background:none;border:0;color:var(--ink);text-decoration:none;white-space:nowrap}
+.top a:hover,.top button:hover{text-decoration:underline;text-decoration-color:var(--fire);text-decoration-thickness:2px;text-underline-offset:6px}
+.top .home{font:800 19px/1.1 var(--say);letter-spacing:-.02em;margin-right:auto;padding-left:0}
+@media(max-width:700px){.top .w{display:none}}
+@media(max-width:480px){.top{font-size:15.5px}.top .wrap{gap:0;padding-right:calc(var(--side) - 9px)}.top a,.top button{padding:0 9px}.top .home{font-size:16.5px;white-space:normal;text-wrap:balance}}
+/* the one button */
+.go{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border:1.5px solid #111111;background:#111111;color:#ffffff;font-weight:600;text-decoration:none;white-space:nowrap}
+.go.plain{background:#ffffff;color:#111111}
+.go:hover{background:var(--fire);border-color:var(--fire);color:#ffffff}
+.site{max-width:1440px;margin:0 auto;padding:22px var(--side) calc(30px + env(safe-area-inset-bottom));font-size:15.5px;line-height:1.5;color:var(--soft)}
+.site .ways{display:flex;flex-wrap:wrap;gap:0 22px;border-top:1px solid var(--hair);padding-top:8px}.site a{display:inline-flex;align-items:center;min-height:44px}

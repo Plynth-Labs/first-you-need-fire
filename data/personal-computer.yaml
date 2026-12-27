@@ -1,0 +1,66 @@
+# The figures of a chart: a C| line in tree/f-*.txt names chain/node/metric. Every figure names its source.
+chain:
+  id: personal-computer
+sources:
+- id: kay-1972
+  citation: Kay, A.C. (1972). A Personal Computer for Children of All Ages. Proc. ACM National Conference, Boston, August 1972 (transcription at mprove.de).
+  url: https://mprove.de/visionreality/media/kay72.html
+  kind: primary
+- id: mccallum-memory
+  citation: McCallum, J.C. Memory Prices 1957-2018 (jcmit.net), archived copy of 10 Jan 2019. Rows cite Phister (1979) and dated advertisements.
+  url: https://web.archive.org/web/20190110143004/http://www.jcmit.net/memoryprice.htm
+  kind: dataset
+- id: chm-1103
+  citation: 'Computer History Museum, The Silicon Engine. 1970: MOS Dynamic RAM Competes with Magnetic Core Memory on Price.'
+  url: https://www.computerhistory.org/siliconengine/mos-dynamic-ram-competes-with-magnetic-core-memory-on-price/
+  kind: web
+nodes:
+- id: computer-memory
+  name: Computer memory (core, then chips)
+  metrics:
+  - id: price-per-bit
+    name: Best price of computer memory
+    unit: US cents per bit (nominal)
+    series:
+    - year: 1957
+      value: 4900
+      sources: [mccallum-memory]
+    - year: 1959
+      value: 810
+      sources: [mccallum-memory]
+    - year: 1960
+      value: 62.5
+      sources: [mccallum-memory]
+    - year: 1965
+      value: 31.5
+      sources: [mccallum-memory]
+    - year: 1970
+      value: 1.0
+      sources: [chm-1103]
+    - year: 1972
+      value: 1.0
+      sources: [kay-1972]
+    - year: 1975
+      value: 0.595
+      sources: [mccallum-memory]
+    - year: 1976
+      value: 0.275
+      sources: [mccallum-memory]
+    - year: 1978
+      value: 0.181
+      sources: [mccallum-memory]
+    - year: 1979
+      value: 0.08
+      sources: [mccallum-memory]
+    - year: 1982
+      value: 0.0236
+      sources: [mccallum-memory]
+    - year: 1985
+      value: 0.0036
+      sources: [mccallum-memory]
+    - year: 1990
+      value: 0.00055
+      sources: [mccallum-memory]
+    - year: 1993
+      value: 0.00033
+      sources: [mccallum-memory]

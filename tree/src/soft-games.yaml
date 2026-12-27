@@ -1,0 +1,85 @@
+# Sources of soft-games. Wikipedia is cited in the data as `w:Title` and is not listed here.
+# name: who speaks. title: what the page is. kind: paper, museum, primary, reference or encyclopedia (tree/README.txt).
+patent-nim: {name: "Condon, Tawney and Derr, 1940", title: "US patent 2,215,544: machine to play game of Nim", url: "https://patents.google.com/patent/US2215544A/en", kind: primary}
+jstor-nimatron: {name: "JSTOR Daily", title: "The Nimatron", url: "https://daily.jstor.org/the-nimatron/", kind: reference}
+hoi-nimatron: {name: "History of Information", title: "Nimatron: an early electromechanical machine to play the game of Nim", url: "https://historyofinformation.com/detail.php?id=4012", kind: reference}
+irisa-bouton: {name: "Irisa, Rennes", title: "Record of Charles Bouton's paper on Nim, 1901", url: "https://people.irisa.fr/Nicolas.Markey/biblio/am3(1-4)-Bou", kind: reference}
+nimrod-guide: {name: "Ferranti booklet, 1951, with notes", title: "Guide to the Nimrod computer", url: "https://www.goodeveca.net/nimrod/NIMROD_Guide.html", kind: primary}
+pongstory-1952: {name: "Pong-Story", title: "Noughts and Crosses, the oldest graphical computer game", url: "https://www.pong-story.com/1952.htm", kind: reference}
+hoi-oxo: {name: "History of Information", title: "Noughts and Crosses, the first graphical computer game", url: "https://historyofinformation.com/detail.php?id=694", kind: reference}
+bnl-tennis: {name: "Brookhaven National Laboratory", title: "The first video game?", url: "https://www.bnl.gov/about/history/firstvideo.php", kind: museum}
+graetz-1981: {name: "J. M. Graetz, one of the makers, 1981", title: "The origin of Spacewar", url: "https://www.wheels.org/spacewar/creative/SpacewarOrigin.html", kind: primary}
+chm-spacewar: {name: "Computer History Museum", title: "Spacewar!", url: "https://www.computerhistory.org/pdp-1/spacewar/", kind: museum}
+strong-spacewar: {name: "The Strong National Museum of Play", title: "Spacewar!", url: "https://www.museumofplay.org/games/spacewar/", kind: museum}
+sutherland-1968: {name: "Ivan Sutherland, final report, 1968", title: "Hardware for a three-dimensional display", url: "https://archive.computerhistory.org/resources/access/text/2017/04/102726905-05-01-acc.pdf", kind: primary}
+sutherland-1965: {name: "Ivan Sutherland, 1965", title: "The ultimate display", url: "https://worrydream.com/refs/Sutherland_1965_-_The_Ultimate_Display.pdf", kind: primary}
+twobit-bsp: {name: "Two-Bit History", title: "How much of a genius-level move was using binary space partitioning in Doom?", url: "https://twobithistory.org/2019/11/06/doom-bsp.html", kind: reference}
+catmull-1974: {name: "Edwin Catmull, thesis, 1974", title: "A subdivision algorithm for computer display of curved surfaces", url: "https://collections.lib.utah.edu/details?id=712681", kind: primary}
+phong-1975: {name: "Bui Tuong Phong, 1975", title: "Illumination for computer generated pictures", url: "https://users.cs.northwestern.edu/~ago820/cs395/Papers/Phong_1975.pdf", kind: primary}
+pwl-gouraud: {name: "Papers We Love", title: "Abstract of Gouraud's Continuous shading of curved surfaces", url: "https://paperswelove.org/papers/continuous-shading-of-curved-surfaces-83f28d8e/", kind: reference}
+spectrum-oscar: {name: "IEEE Spectrum", title: "And the Oscar goes to...", url: "https://spectrum.ieee.org/and-the-oscar-goes-to", kind: reference}
+chm-baer: {name: "Computer History Museum", title: "Games on your TV?", url: "https://www.computerhistory.org/revolution/computer-games/16/190", kind: museum}
+smithsonian-odyssey: {name: "Smithsonian Magazine", title: "The failure of the Magnavox Odyssey", url: "https://www.smithsonianmag.com/innovation/failure-magnavox-odyssey-future-gaming-180976303/", kind: reference}
+alcorn-oral: {name: "Allan Alcorn, Smithsonian oral history", title: "Transcript of an interview by Christopher Weaver", url: "https://mads.si.edu/mads/id/NMAH-AC1498_Transcript_AllanAlcorn", kind: primary}
+chm-pong: {name: "Computer History Museum", title: "Pong", url: "https://www.computerhistory.org/revolution/computer-games/16/183", kind: museum}
+chm-pong50: {name: "Computer History Museum", title: "50 years of fun with Pong", url: "https://computerhistory.org/blog/50-years-of-fun-with-pong/", kind: museum}
+jerz-2007: {name: "Dennis Jerz, Digital Humanities Quarterly", title: "Somewhere nearby is Colossal Cave", url: "https://dhq.digitalhumanities.org/vol/1/2/000009/000009.html", kind: paper}
+strong-adventure: {name: "The Strong National Museum of Play", title: "Colossal Cave Adventure", url: "https://www.museumofplay.org/games/colossal-cave-adventure/", kind: museum}
+ford-lawson: {name: "The Henry Ford museum", title: "Jerry Lawson and the Fairchild Channel F", url: "https://thehenryford.org/explore/blog/jerry-lawson-and-the-fairchild-channel-f-video-entertainment-system", kind: museum}
+strong-lawson: {name: "The Strong National Museum of Play", title: "Collection documents the career of Jerry Lawson", url: "https://www.museumofplay.org/blog/collection-documents-the-career-of-video-game-pioneer-jerry-lawson/", kind: museum}
+nishikado: {name: "GamesBeat, with Tomohiro Nishikado", title: "How Tomohiro Nishikado created Space Invaders", url: "https://gamesbeat.com/how-tomohiro-nishikado-created-space-invaders-46-years-ago-exclusive-interview/", kind: primary}
+strong-invaders: {name: "The Strong National Museum of Play", title: "Space Invaders", url: "https://www.museumofplay.org/games/space-invaders/", kind: museum}
+bartle-1990: {name: "Richard Bartle, one of the makers, 1990", title: "Early MUD history", url: "https://mud.co.uk/richard/mudhist.htm", kind: primary}
+blank-1980: {name: "Marc Blank and Stu Galley, 1980", title: "How to fit a large program into a small machine", url: "https://mud.co.uk/richard/htflpism.htm", kind: primary}
+whitted-1980: {name: "Turner Whitted, Bell Laboratories", title: "An improved illumination model for shaded display", url: "https://visualcomp.ucsd.edu/classes/cse168/sp25/readings/whitted.pdf", kind: primary}
+wichman-1997: {name: "Glenn Wichman, one of the makers, 1997", title: "A brief history of Rogue", url: "https://wichman.org/roguehistory.html", kind: primary}
+spill-rogue: {name: "Spillhistorie.no, with Glenn Wichman", title: "The story of Rogue", url: "https://spillhistorie.no/the-story-of-rogue/", kind: reference}
+gerasimov: {name: "Vadim Gerasimov, one of the makers", title: "Original Tetris: story and download", url: "https://vadim.oversigma.com/Tetris.htm", kind: primary}
+strong-tetris: {name: "The Strong National Museum of Play", title: "Tetris", url: "https://www.museumofplay.org/games/tetris/", kind: museum}
+cnn-tetris: {name: "CNN", title: "Tetris: the Soviet mind game that took over the world", url: "https://amp.cnn.com/cnn/style/article/tetris-video-game-history", kind: reference}
+spufford-2003: {name: "Francis Spufford, The Guardian", title: "Masters of their universe", url: "https://www.theguardian.com/books/2003/oct/18/features.weekend", kind: reference}
+register-elite: {name: "The Register, with Ian Bell", title: "40 years since Elite", url: "https://www.theregister.com/2024/01/18/elite_game_retro/", kind: reference}
+scimus-elite: {name: "Science Museum Group", title: "Revolutionary British video game Elite turns 40", url: "https://blog.sciencemuseumgroup.org.uk/revolutionary-british-video-game-elite-turns-40/", kind: museum}
+perlin-noise: {name: "Ken Perlin", title: "In the beginning: the pixel stream editor", url: "https://userpages.cs.umbc.edu/olano/s2001c24/ch02.html", kind: primary}
+iwata-mario: {name: "Nintendo, Iwata Asks", title: "Original Super Mario developers: the grand culmination", url: "https://iwataasks.nintendo.com/interviews/wii/mario25th/4/2/", kind: primary}
+iwata-sky: {name: "Nintendo, Iwata Asks", title: "Applying a single idea to both land and sky", url: "https://iwataasks.nintendo.com/interviews/wii/nsmb/1/5", kind: primary}
+strong-mario: {name: "The Strong National Museum of Play", title: "Super Mario Bros.", url: "https://www.museumofplay.org/games/super-mario-bros/", kind: museum}
+habitat-lessons: {name: "Chip Morningstar and Randall Farmer, its makers", title: "The lessons of Lucasfilm's Habitat", url: "https://www.fudco.com/chip/lessons.html", kind: primary}
+strong-simcity: {name: "The Strong National Museum of Play", title: "SimCity", url: "https://www.museumofplay.org/games/simcity/", kind: museum}
+stanford-maxis: {name: "Stanford University", title: "A brief chronology of Maxis' simulations", url: "https://web.stanford.edu/class/sts129/Alife/html/Wright2.htm", kind: reference}
+opengl-20: {name: "Khronos Group", title: "OpenGL 20th anniversary booklet", url: "https://khronos.org/files/opengl/OpenGL-20th-Booklet.pdf", kind: primary}
+opengl-design: {name: "Mark Segal and Kurt Akeley, Silicon Graphics", title: "The design of the OpenGL graphics interface: introduction", url: "https://archive.irixnet.org/siliconsurf/tech/openGL/paper.design/section3_1.html", kind: primary}
+opengl-title: {name: "Mark Segal and Kurt Akeley, Silicon Graphics", title: "The design of the OpenGL graphics interface: abstract", url: "https://archive.irixnet.org/siliconsurf/tech/openGL/paper.design/opengl.html", kind: primary}
+opengl-spec: {name: "Mark Segal and Kurt Akeley", title: "The OpenGL graphics system: a specification, version 1.0", url: "https://www.OpenGL.org/registry/specs/gl/glspec10.pdf", kind: primary}
+gamedev-doom: {name: "Game Developer, 1994", title: "Monsters from the Id: the making of Doom", url: "https://www.gamedeveloper.com/game-platforms/the-game-developer-archives-monsters-from-the-id-the-making-of-i-doom-i-", kind: reference}
+guinness-engine: {name: "Guinness World Records", title: "First company to licence its games engine", url: "https://www.guinnessworldrecords.com/world-records/117747-first-company-to-licence-its-games-engine", kind: reference}
+usenet-doom: {name: "Usenet, November 1992", title: "Official Doom information", url: "https://groups.google.com/g/comp.sys.ibm.pc.games/c/aKeDgimg-IA/m/TKLrAHmI7Z4J", kind: primary}
+mel-snake: {name: "MEL Magazine, with Taneli Armanto", title: "An oral history of Snake on Nokia", url: "https://melmagazine.com/en-us/story/snake-nokia-6110-oral-history-taneli-armanto", kind: primary}
+engadget-nexus: {name: "Engadget", title: "The Game Archaeologist travels to Nexus: the Kingdom of the Winds", url: "https://www.engadget.com/2015-01-29-the-game-archaeologist-travels-to-nexus-the-kingdom-of-the-wind.html", kind: reference}
+mittr-ultima: {name: "MIT Technology Review", title: "Welcome to the oldest part of the metaverse", url: "https://www.technologyreview.com/2023/02/17/1068027/ultima-online-oldest-metaverse/amp/", kind: reference}
+koster-uo: {name: "Raph Koster, lead designer", title: "Ultima Online's influence", url: "https://www.raphkoster.com/?p=31116", kind: primary}
+kato-1999: {name: "Hirokazu Kato and Mark Billinghurst, 1999", title: "Marker tracking and HMD calibration for a video-based augmented reality conferencing system", url: "https://www.hitl.washington.edu/artoolkit/Papers/IWAR99.kato.pdf", kind: primary}
+lindholm-2001: {name: "Lindholm, Kilgard and Moreton, 2001", title: "A user-programmable vertex engine", url: "https://discmaster.textfiles.com/file/16662/SIGGRAPH%202001:%20Conference%20Proceedings.iso/pc/papers/lindholm/lindholm.pdf", kind: primary}
+escapist-havok: {name: "The Escapist, 2006", title: "Cry Havok", url: "https://escapistmagazine.com/cry-havok", kind: reference}
+baraff-1994: {name: "David Baraff, 1994", title: "Fast contact force computation for nonpenetrating rigid bodies", url: "https://www.cs.cmu.edu/~baraff/papers/sig94.pdf", kind: primary}
+techcrunch-unity: {name: "TechCrunch", title: "How Unity built the world's most popular game engine", url: "https://techcrunch.com/2019/10/17/how-unity-built-the-worlds-most-popular-game-engine/", kind: reference}
+notch-2009: {name: "Markus Persson, its maker, 2009", title: "The origins of Minecraft", url: "https://web.archive.org/web/20100105052030/http://notch.tumblr.com/post/227922045/the-origins-of-minecraft", kind: primary}
+strong-minecraft: {name: "The Strong National Museum of Play", title: "Minecraft", url: "https://www.museumofplay.org/games/minecraft/", kind: museum}
+gsmarena-rift: {name: "GSMArena, March 2016", title: "Oculus Rift shipments begin", url: "https://m.gsmarena.com/oculus_rift_shipments_begin-news-17440.php", kind: reference}
+techcrunch-rift: {name: "TechCrunch, January 2016", title: "Oculus Rift headset priced at $599 for consumers", url: "https://techcrunch.com/2016/01/06/oculus-rift-headset-priced-at-599-for-consumers-ships-in-march/", kind: reference}
+spectrum-rift: {name: "IEEE Spectrum", title: "Oculus Rift takes virtual reality mainstream", url: "https://spectrum.ieee.org/consumer-electronics/gaming/oculus-rift-takes-virtual-reality-mainstream", kind: reference}
+phys-rift: {name: "Phys.org, December 2012", title: "Putting gamers on the spot with virtual-reality goggles", url: "https://phys.org/pdf274024814.pdf", kind: reference}
+gamedev-uo: {name: "Game Developer, with the makers", title: "Ultima Online creators remember the good and bad of its early days", url: "https://www.gamedeveloper.com/design/-em-ultima-online-em-creators-remember-the-good-and-bad-of-its-early-days", kind: reference}
+pcgamer-minecraft: {name: "PC Gamer", title: "The making of Minecraft", url: "https://www.pcgamer.com/the-making-of-minecraft/", kind: reference}
+siggraph-perlin: {name: "ACM SIGGRAPH History Archives", title: "An image synthesizer, by Ken Perlin", url: "https://history.siggraph.org/?p=107418", kind: reference}
+cam-edsac: {name: "University of Cambridge", title: "EDSAC: the Cambridge computer and its blue plaque", url: "https://www.cam.ac.uk/stories/edsac-cambridge-computer-blue-plaque", kind: reference}
+utah-gouraud: {name: "University of Utah library", title: "Record of Henri Gouraud, Computer display of curved surfaces, 1971", url: "https://collections.lib.utah.edu/details?id=706615", kind: museum}
+strasser-obit: {name: "TU Wien, computer graphics", title: "Obituary of Wolfgang Straßer", url: "https://www.cg.tuwien.ac.at/sites/default/files/lost-colleague/Wolfgang%20Strasser/WolfgangStrasser-Obituary.pdf", kind: reference}
+zmachine-history: {name: "The Z-Machine Standards Document", title: "A short history of the Z-machine", url: "https://www.inform-fiction.org/zmachine/standards/current/appd.html", kind: reference}
+infocom-paper: {name: "Hector Briceno and others, 2000", title: "Down from the top of its game: the story of Infocom", url: "https://archive.org/stream/infocom-paper-2000-12-15/infocom-paper_djvu.txt", kind: paper}
+siggraph-whitted: {name: "ACM SIGGRAPH History Archives", title: "Pioneer interview: Turner Whitted", url: "https://history.siggraph.org/?p=191458", kind: reference}
+siggraph-angler: {name: "ACM SIGGRAPH History Archives", title: "J. Turner Whitted: The Compleat Angler", url: "https://history.siggraph.org/?p=21167", kind: reference}
+gi-mario: {name: "Game Informer", title: "Making Mario: a look back at the first 30 years", url: "https://gameinformer.com/b/features/archive/2016/03/10/making-mario-a-look-back-at-the-first-30-years", kind: reference}
+hitl-history: {name: "HIT Lab, University of Washington", title: "ARToolKit: history", url: "https://www.hitl.washington.edu/artoolkit/documentation/history.htm", kind: primary}
+spectrum-nv20: {name: "IEEE Spectrum", title: "Chip Hall of Fame: Nvidia NV20", url: "https://spectrum.ieee.org/chip-hall-of-fame-nvidia-nv20", kind: reference}
+crpg-apple-manor: {name: "The CRPG Addict", title: "Beneath Apple Manor (1978)", url: "https://crpgaddict.blogspot.com/2012/12/game-79-beneath-apple-manor-1978.html", kind: reference}

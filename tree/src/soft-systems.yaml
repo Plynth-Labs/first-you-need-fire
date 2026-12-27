@@ -1,0 +1,72 @@
+# Sources of soft-systems. Wikipedia is cited in the data as `w:Title` and is not listed here.
+# name: who speaks. title: what the page is. kind: paper, museum, primary, reference or encyclopedia (tree/README.txt).
+interrupts: {name: "Mark Smotherman, Clemson University", title: "History and overview of interrupts", url: "https://people.computing.clemson.edu/~mark/interrupts.html", kind: reference}
+evolution: {name: "Per Brinch Hansen", title: "The Evolution of Operating Systems, 2000", url: "http://brinch-hansen.net/papers/2001b.pdf", kind: paper}
+beast: {name: "Edsger Dijkstra", title: "EWD1303, My recollections of operating system design", url: "https://www.cs.utexas.edu/~EWD/transcriptions/EWD13xx/EWD1303.html", kind: primary}
+patrick: {name: "Robert L. Patrick", title: "Operating Systems at Conception", url: "https://www.softwarepreservation.org/projects/os/gm.html", kind: primary}
+leo3: {name: "Computer Conservation Society", title: "LEO III, system summary", url: "https://www.ourcomputerheritage.org/Maincomp/Leo/ccs-l3x2.pdf", kind: museum}
+londonatlas: {name: "University of London Atlas, kept by the University of Manchester", title: "The London Atlas", url: "https://curation.cs.manchester.ac.uk/atlas/docs/london%20atlas%20book%20latestbb.pdf", kind: museum}
+varian: {name: "Melinda Varian", title: "VM and the VM Community: Past, Present, and Future", url: "http://www.leeandmelindavarian.com/Melinda/25paper.pdf", kind: paper}
+ewd123: {name: "Edsger Dijkstra", title: "EWD123, Cooperating sequential processes", url: "https://www.cs.utexas.edu/~EWD/transcriptions/EWD01xx/EWD123.html", kind: primary}
+ewd35: {name: "Edsger Dijkstra", title: "EWD35, On sequential processes (in Dutch)", url: "https://www.cs.utexas.edu/~EWD/transcriptions/EWD00xx/EWD35.html", kind: primary}
+daley: {name: "Robert Daley and Peter Neumann", title: "A General-Purpose File System for Secondary Storage, 1965", url: "https://multicians.org/fjcc4.html", kind: paper}
+ibm360: {name: "IBM", title: "The IBM System/360", url: "https://www.ibm.com/history/system-360", kind: reference}
+chm360: {name: "Computer History Museum", title: "Revolution: the System/360", url: "https://www.computerhistory.org/revolution/mainframe-computers/7/162", kind: museum}
+korolev: {name: "Russian Virtual Computer Museum", title: "Lev Nikolaevich Korolev", url: "https://www.computer-museum.ru/english/galglory_en/Korolev.htm", kind: museum}
+besm6: {name: "Russian Virtual Computer Museum", title: "BESM-6 computer", url: "https://www.computer-museum.ru/english/besm6.htm", kind: museum}
+govorun: {name: "Russian Virtual Computer Museum", title: "Nikolay Nikolaevich Govorun", url: "https://www.computer-museum.ru/english/galglory_en/Govorun.htm", kind: museum}
+denning: {name: "Peter Denning", title: "The Working Set Model for Program Behavior, 1968", url: "https://denninginstitute.com/pjd/PUBS/WSModel_1968.pdf", kind: paper}
+the: {name: "Edsger Dijkstra", title: "EWD196, The structure of the THE multiprogramming system", url: "https://www.cs.utexas.edu/~EWD/transcriptions/EWD01xx/EWD196.html", kind: paper}
+nucleus: {name: "Per Brinch Hansen", title: "The Nucleus of a Multiprogramming System, 1970", url: "http://brinch-hansen.net/papers/1970a.pdf", kind: paper}
+pouzin: {name: "Louis Pouzin", title: "The Origin of the Shell", url: "https://multicians.org/shell.html", kind: primary}
+ritchie: {name: "Dennis Ritchie, Bell Labs", title: "The Evolution of the Unix Time-sharing System", url: "https://www.nokia.com/bell-labs/about/dennis-m-ritchie/hist.html", kind: paper}
+hose: {name: "Doug McIlroy and Dennis Ritchie, Bell Labs", title: "Prophetic Petroglyphs, a memo of 1964", url: "https://www.nokia.com/bell-labs/about/dennis-m-ritchie/mdmpipe.html", kind: primary}
+liu: {name: "C. L. Liu and James Layland", title: "Scheduling Algorithms for Multiprogramming in a Hard-Real-Time Environment, 1973", url: "https://www.cs.ru.nl/~hooman/DES/liu-layland.pdf", kind: paper}
+cpm: {name: "Computer History Museum", title: "Early Digital Research CP/M source code", url: "https://computerhistory.org/blog/early-digital-research-cpm-source-code/", kind: museum}
+portable: {name: "Steve Johnson and Dennis Ritchie, Bell Labs", title: "Portability of C Programs and the UNIX System, 1978", url: "https://www.nokia.com/bell-labs/about/dennis-m-ritchie/portpap.html", kind: paper}
+twoports: {name: "USENIX", title: "20th Anniversary of the First Port of UNIX", url: "https://usenix.org/conference/1998-usenix-annual-technical-conference/20th-anniversary-first-port-unix", kind: reference}
+interdata: {name: "Computer History Wiki", title: "Interdata 7/32", url: "https://gunkies.org/wiki/Interdata_7/32", kind: reference}
+mckusick: {name: "Marshall Kirk McKusick", title: "Twenty Years of Berkeley Unix", url: "https://www.oreilly.com/openbook/opensources/book/kirkmck.html", kind: primary}
+v7chroot: {name: "Bell Labs, kept by The Unix Heritage Society", title: "Unix Seventh Edition manual, chdir and chroot", url: "https://minnie.tuhs.org/cgi-bin/utree.pl?file=V7/usr/man/man2/chdir.2", kind: primary}
+chrootorigin: {name: "Warner Losh", title: "Chroot Origins", url: "https://dotat.at/:/DPW2Z", kind: reference}
+jail: {name: "Poul-Henning Kamp and Robert Watson", title: "Jails: Confining the omnipotent root, 2000", url: "http://phk.freebsd.dk/pubs/sane2000-jail.pdf", kind: paper}
+msdos: {name: "Computer History Museum", title: "Microsoft MS-DOS early source code", url: "https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/", kind: museum}
+qnxstory: {name: "Bradford Morgan White, Abort Retry Fail", title: "The QNX Operating System", url: "https://www.abortretry.fail/p/the-qnx-operating-system", kind: reference}
+qnxdocs: {name: "QNX", title: "A little history", url: "https://get.qnx.com/developers/docs/7.0.0/com.qnx.doc.neutrino.getting_started/topic/preface_History.html", kind: reference}
+tokyo: {name: "University of Tokyo", title: "TRON real-time OS family recognised as an IEEE Milestone (in Japanese)", url: "https://www.u-tokyo.ac.jp/focus/ja/articles/z0115_00003.html", kind: reference}
+machvm: {name: "Richard Rashid and others, Carnegie Mellon", title: "Machine-Independent Virtual Memory Management, 1987", url: "https://www.cs.columbia.edu/~nieh/teaching/e6118_s00/papers/rashid_mivmm87.pdf", kind: paper}
+machhome: {name: "Carnegie Mellon University", title: "Project Mach home page", url: "https://www.cs.cmu.edu/afs/cs/project/mach/public/www/mach.html", kind: primary}
+minix30: {name: "Andrew Tanenbaum, Communications of the ACM", title: "Lessons Learned from 30 Years of MINIX", url: "https://cacm.acm.org/research/lessons-learned-from-30-years-of-minix/", kind: paper}
+sunvm: {name: "Robert Gingell, Joseph Moran and William Shannon, Sun", title: "Virtual Memory Architecture in SunOS, 1987", url: "https://cs.uwaterloo.ca/~brecht/courses/epfl/Possible-Readings/vm-and-gc/vm-arch-sunos.pdf", kind: paper}
+sharris: {name: "Guy Harris", title: "Post on shared libraries, 1989", url: "https://www.tuhs.org/Usenet/comp.unix.wizards/1989-November/018616.html", kind: primary}
+sundefault: {name: "A SunOS user", title: "Shared libraries are default in SunOS 4.0, 1988", url: "https://www.tuhs.org/Usenet/comp.sys.sun/1988-December/010964.html", kind: primary}
+gingell: {name: "The Unix Heritage Society", title: "Early shared library implementations, with Rob Gingell", url: "https://www.tuhs.org/pipermail/tuhs/2021-October/024536.html", kind: primary}
+posixfaq: {name: "The Open Group", title: "POSIX 1003.1 Frequently Asked Questions", url: "https://www.opengroup.org/austin/papers/posix_faq.html", kind: reference}
+posixname: {name: "Richard Stallman", title: "The origin of the name POSIX", url: "https://stallman.org/articles/posix.html", kind: primary}
+posixpost: {name: "John Quarterman", title: "What does POSIX stand for? 1990", url: "https://www.tuhs.org/Usenet/comp.std.unix/1990-May/000721.html", kind: primary}
+posixdoubt: {name: "Clem Cole and Greg Lehey, The Unix Heritage Society", title: "Origin of the name POSIX, 2024", url: "https://www.tuhs.org/pipermail/tuhs/2024-June/030325.html", kind: primary}
+lfs: {name: "Mendel Rosenblum and John Ousterhout", title: "The Design and Implementation of a Log-Structured File System, 1991", url: "https://people.eecs.berkeley.edu/~brewer/cs262/LFS.pdf", kind: paper}
+ban: {name: "Amir Ban, M-Systems", title: "US patent 5,404,485, Flash file system", url: "https://patents.google.com/patent/US5404485A/en", kind: primary}
+kawaguchi: {name: "Atsuo Kawaguchi and others, Hitachi", title: "A Flash-Memory Based File System", url: "https://www.usenix.org/legacy/publications/library/proceedings/neworl/full_papers/kawaguchi.a", kind: paper}
+flashsurvey: {name: "Eran Gal and Sivan Toledo, Tel Aviv University", title: "Algorithms and Data Structures for Flash Memories", url: "https://www.tau.ac.il/~stoledo/Pubs/flash-survey.pdf", kind: paper}
+disco: {name: "Edouard Bugnion and others, Stanford", title: "Disco: Running Commodity Operating Systems on Scalable Multiprocessors", url: "https://web.stanford.edu/class/cs240/old/sp2014/readings/disco.pdf", kind: paper}
+agesen: {name: "Ole Agesen and others, VMware", title: "The Evolution of an x86 Virtual Machine Monitor", url: "https://web.mit.edu/6.033/2012/wwwdocs/papers/agesen.pdf", kind: paper}
+techtarget: {name: "TechTarget", title: "Tracking VMware's expansion from humble beginnings", url: "https://www.techtarget.com/news/Tracking-VMwares-expansion-from-humble-beginnings/870500/", kind: reference}
+xen: {name: "Paul Barham and others, University of Cambridge", title: "Xen and the Art of Virtualization, 2003", url: "https://www.cl.cam.ac.uk/research/srg/netos/papers/2003-xensosp.pdf", kind: paper}
+zfsguide: {name: "Oracle", title: "Solaris ZFS Administration Guide: What is ZFS?", url: "https://docs.oracle.com/cd/E19253-01/819-5461/zfsover-2/index.html", kind: primary}
+zfslast: {name: "Bill Moore, Sun Microsystems", title: "ZFS: The Last Word in File Systems", url: "https://cs.utexas.edu/~dahlin/Classes/GradOS/papers/zfs_lc_preso.pdf", kind: primary}
+zfsstudy: {name: "Yupu Zhang and others, University of Wisconsin", title: "End-to-end Data Integrity for File Systems: A ZFS Case Study", url: "https://static.usenix.org/events/fast10/tech/full_papers/zhang.pdf", kind: paper}
+spectrum: {name: "IEEE Spectrum", title: "The Making of Arduino", url: "https://spectrum.ieee.org/the-making-of-arduino", kind: reference}
+wiring: {name: "Hernando Barragán", title: "The Untold History of Arduino", url: "https://arduinohistory.github.io/", kind: primary}
+sdtimes: {name: "SD Times", title: "Docker grows to harbor innovation", url: "https://sdtimes.com/docker-grows-to-harbor-innovation/", kind: reference}
+dockernine: {name: "Docker", title: "Docker: Nine Years YOUNG", url: "https://www.docker.com/blog/docker-nine-years-young/", kind: primary}
+lwn: {name: "LWN.net", title: "Notes from a container, 2007", url: "https://lwn.net/Articles/256389/", kind: reference}
+borg: {name: "Brendan Burns and others, Google, ACM Queue", title: "Borg, Omega, and Kubernetes", url: "https://queue.acm.org/detail.cfm?id=2898444", kind: paper}
+k8sorigin: {name: "Craig McLuckie, Google", title: "From Google to the world: the Kubernetes origin story", url: "https://cloudplatform.googleblog.com/2016/07/from-Google-to-the-world-the-Kubernetes-origin-story.html", kind: primary}
+sunlib: {name: "Robert Gingell and others, Sun", title: "Shared Libraries in SunOS, 1987", url: "https://www.cs.cornell.edu/courses/cs414/2001FA/sharedlib.pdf", kind: paper}
+tron: {name: "TRON Forum", title: "TRON Project", url: "https://www.tron.org/tron-project/", kind: primary}
+k8sten: {name: "Kubernetes project", title: "10 Years of Kubernetes", url: "https://kubernetes.io/blog/2024/06/06/10-years-of-kubernetes/", kind: primary}
+vmware99: {name: "VMware, in Linux Today", title: "VMware for Linux Released for Commercial Shipment, 1999", url: "https://www.linuxtoday.com/infrastructure/prnewswire-vmware-for-linux-released-for-commercial-shipment", kind: primary}
+chrono: {name: "Multicians", title: "Multics chronology", url: "https://multicians.org/chrono.html", kind: reference}
+lycklama: {name: "Heinz Lycklama and Clem Cole", title: "The Unix standards, a letter to the Unix Heritage Society, 2024", url: "https://inbox.vuxu.org/tuhs/9ca62def-3600-4b3d-a5d7-fcbd21fc6b18@osta.com", kind: primary}
+chmssd: {name: "Computer History Museum", title: "1991: Solid State Drive module demonstrated", url: "https://www.computerhistory.org/storageengine/solid-state-drive-module-demonstrated/", kind: museum}

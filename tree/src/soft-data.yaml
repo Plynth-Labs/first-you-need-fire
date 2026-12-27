@@ -1,0 +1,78 @@
+# Sources of soft-data. Wikipedia is cited in the data as `w:Title` and is not listed here.
+# name: who speaks. title: what the page is. kind: paper, museum, primary, reference or encyclopedia (tree/README.txt).
+haigh-bucket: {name: "Thomas Haigh, SIGMOD Record", title: "A Veritable Bucket of Facts: Origins of the Data Base Management System", url: "http://www.tomandmaria.com/Tom/Writing/VeritableBucketOfFactsSIGMOD.pdf", kind: paper}
+bachman-lecture: {name: "Charles Bachman, Communications of the ACM", title: "The Programmer as Navigator, 1973 Turing Award lecture", url: "https://people.csail.mit.edu/tdanford/6830papers/bachman-programmer-as-navigator.pdf", kind: primary}
+ibm-ramac: {name: "IBM", title: "RAMAC, IBM heritage", url: "https://www.ibm.com/history/ramac", kind: reference}
+search-history: {name: "Mark Sanderson and Bruce Croft", title: "The History of Information Retrieval Research", url: "https://ciir-publications.cs.umass.edu/getpdf.php?id=1066", kind: paper}
+smart-report: {name: "Gerard Salton, Harvard Computation Laboratory", title: "Information Storage and Retrieval, report ISR-9, August 1965", url: "https://sigir.org/files/museum/pub-08/frontmatter.pdf", kind: primary}
+salton-cornell: {name: "Cornell Computer Science", title: "The father of information retrieval, 40th anniversary book", url: "https://www.cs.cornell.edu/gries/40brochure/pg24_25.pdf", kind: reference}
+ibm-ims: {name: "IBM", title: "Information Management Systems, IBM heritage", url: "https://www.ibm.com/history/information-management-system", kind: reference}
+sparck-jones: {name: "Karen Spärck Jones, Journal of Documentation", title: "A statistical interpretation of term specificity and its application in retrieval", url: "https://www.staff.city.ac.uk/~sbrp622/idfpapers/ksj_orig.pdf", kind: primary}
+robertson-idf: {name: "Stephen Robertson, Journal of Documentation", title: "Understanding Inverse Document Frequency", url: "https://www.staff.city.ac.uk/~sbrp622/idfpapers/Robertson_idf_JDoc.pdf", kind: paper}
+sequel-paper: {name: "Donald Chamberlin and Raymond Boyce, IBM", title: "SEQUEL: A Structured English Query Language", url: "https://s3.us.cloud-object-storage.appdomain.cloud/res-files/2705-sequel-1974.pdf", kind: primary}
+system-r: {name: "Donald Chamberlin and others, Communications of the ACM", title: "A History and Evaluation of System R", url: "https://people.eecs.berkeley.edu/~brewer/cs262/SystemR.pdf", kind: primary}
+ibm-tables: {name: "IBM", title: "The relational database, IBM heritage", url: "https://www.ibm.com/history/relational-database", kind: reference}
+ingres-paper: {name: "Michael Stonebraker and others, ACM Transactions on Database Systems", title: "The Design and Implementation of INGRES", url: "https://www.seas.upenn.edu/~zives/cis650/papers/INGRES.PDF", kind: primary}
+stonebraker-chm: {name: "Computer History Museum", title: "Michael Stonebraker", url: "https://computerhistory.org/profile/michael-stonebraker/", kind: museum}
+chen-paper: {name: "Peter Chen, ACM Transactions on Database Systems", title: "The Entity-Relationship Model: Toward a Unified View of Data", url: "https://bit.csc.lsu.edu/~chen/pdf/erd-5-pages.pdf", kind: primary}
+chen-history: {name: "Peter Chen", title: "Entity-Relationship Modeling: Historical Events, Future Trends, and Lessons Learned", url: "https://bit.csc.lsu.edu/~chen/pdf/Chen_Pioneers.pdf", kind: primary}
+gray-locks: {name: "Eswaran, Gray, Lorie and Traiger, Communications of the ACM", title: "The Notions of Consistency and Predicate Locks in a Database System", url: "https://jimgray.azurewebsites.net/papers/On%20the%20Notions%20of%20Consistency%20and%20Predicate%20Locks%20in%20a%20Database%20System%20CACM.pdf", kind: primary}
+gray-transaction: {name: "Jim Gray, Tandem Computers", title: "The Transaction Concept: Virtues and Limitations", url: "https://jimgray.azurewebsites.net/papers/thetransactionconcept.pdf", kind: primary}
+lamport-clocks: {name: "Leslie Lamport, Communications of the ACM", title: "Time, Clocks, and the Ordering of Events in a Distributed System", url: "https://lamport.azurewebsites.net/pubs/time-clocks.pdf", kind: primary}
+lamport-writings: {name: "Leslie Lamport", title: "My Writings", url: "https://lamport.azurewebsites.net/pubs/pubs.html", kind: primary}
+sql-reunion: {name: "The System R team, IBM", title: "The 1995 SQL Reunion: People, Projects, and Politics", url: "https://www.mcjones.org/System_R/SQL_Reunion_95/sqlr95-System.html", kind: primary}
+oracle-timeline: {name: "Oracle, Profit magazine", title: "Defying Conventional Wisdom: 30 years of Oracle", url: "https://www.oracle.com/us/corporate/profit/p27anniv-timeline-151918.pdf", kind: reference}
+oracle-manual: {name: "Oracle", title: "Introduction to Oracle Database, with a brief history", url: "https://docs.oracle.com/cd/E11882_01/server.112/e40540/intro.htm", kind: reference}
+byzantine-paper: {name: "Lamport, Shostak and Pease, ACM Transactions on Programming Languages and Systems", title: "The Byzantine Generals Problem", url: "https://lamport.azurewebsites.net/pubs/byz.pdf", kind: primary}
+parallel-paper: {name: "David DeWitt and Jim Gray", title: "Parallel Database Systems: The Future of High Performance Database Processing", url: "https://pages.cs.wisc.edu/~dewitt/includes/paralleldb/cacm.pdf", kind: paper}
+teradata-manual: {name: "Teradata", title: "DBC/1012 Data Base Computer Concepts and Facilities, 1987", url: "http://bitsavers.org/pdf/teradata/C02-0001-04_DBC1012_Concepts_and_Facilities_Rel_3.0_1987.pdf", kind: primary}
+nfs-paper: {name: "Russel Sandberg, Sun Microsystems", title: "The Sun Network Filesystem: Design, Implementation and Experience", url: "https://www.cs.ucf.edu/~eurip/papers/sandbergnfs.pdf", kind: primary}
+nfs-rfc: {name: "Sun Microsystems, RFC 1094", title: "NFS: Network File System Protocol Specification", url: "https://www.rfc-editor.org/rfc/rfc1094.txt", kind: primary}
+ostep-nfs: {name: "Remzi and Andrea Arpaci-Dusseau, University of Wisconsin", title: "Sun's Network File System", url: "https://pages.cs.wisc.edu/~remzi/OSTEP/dist-nfs.pdf", kind: paper}
+postgres-back: {name: "Joseph Hellerstein, University of California, Berkeley", title: "Looking Back at Postgres", url: "https://arxiv.org/pdf/1901.01973", kind: paper}
+postgres-doc: {name: "PostgreSQL project", title: "A Brief History of PostgreSQL", url: "https://www.postgresql.org/docs/current/history.html", kind: primary}
+raid-paper: {name: "Patterson, Gibson and Katz, University of California, Berkeley", title: "A Case for Redundant Arrays of Inexpensive Disks (RAID)", url: "https://www.cs.cmu.edu/~garth/RAIDpaper/Patterson88.pdf", kind: primary}
+raid-abstract: {name: "University of California, Berkeley", title: "A Case for Redundant Arrays of Inexpensive Disks (RAID), technical report of 1987, summary", url: "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1987/5853.html", kind: primary}
+ostep-raid: {name: "Remzi and Andrea Arpaci-Dusseau, University of Wisconsin", title: "Redundant Arrays of Inexpensive Disks", url: "https://pages.cs.wisc.edu/~remzi/OSTEP/file-raid.pdf", kind: paper}
+devlin-page: {name: "Barry Devlin", title: "An architecture for a business and information system, IBM Systems Journal, 1988", url: "http://www.9sight.com/1988/02/art-ibmsj-ebis/", kind: primary}
+aries-paper: {name: "C. Mohan and others, IBM", title: "ARIES: A Transaction Recovery Method Supporting Fine-Granularity Locking", url: "https://web.stanford.edu/class/cs345d-01/rl/aries.pdf", kind: primary}
+aries-later: {name: "C. Mohan, IBM Almaden", title: "Repeating History Beyond ARIES", url: "https://www.vldb.org/conf/1999/P1.pdf", kind: primary}
+mysql-journal: {name: "David Axmark, Linux Journal", title: "MySQL Introduction", url: "https://www.linuxjournal.com/article/3609", kind: primary}
+mysql-manual: {name: "MySQL", title: "History of MySQL, reference manual", url: "https://docs.oracle.com/cd/E17952_01/mysql-8.0-en/history.html", kind: primary}
+rsync-problem: {name: "Andrew Tridgell and Paul Mackerras", title: "The rsync algorithm: the problem", url: "https://rsync.samba.org/tech_report/node1.html", kind: primary}
+rsync-method: {name: "Andrew Tridgell and Paul Mackerras", title: "The rsync algorithm", url: "https://rsync.samba.org/tech_report/node2.html", kind: primary}
+tridgell-thesis: {name: "Andrew Tridgell, Australian National University", title: "Efficient Algorithms for Sorting and Synchronization", url: "https://www.samba.org/~tridge/phd_thesis.pdf", kind: paper}
+hash-ring-paper: {name: "David Karger and others, MIT", title: "Consistent Hashing and Random Trees", url: "https://www.cs.princeton.edu/courses/archive/fall09/cos518/papers/chash.pdf", kind: primary}
+akamai-paper: {name: "Nygren, Sitaraman and Sun, Akamai", title: "The Akamai Network: A Platform for High-Performance Internet Applications", url: "https://groups.cs.umass.edu/ramesh/wp-content/uploads/sites/3/2019/12/The-akamai-network-a-platform-for-high-performance-internet-applications.pdf", kind: paper}
+leighton-fame: {name: "National Inventors Hall of Fame", title: "Tom Leighton", url: "https://www.invent.org/inductees/tom-leighton", kind: museum}
+akamai-patent: {name: "US patent 6,108,703", title: "Global hosting system", url: "https://patents.google.com/patent/US6108703A/en", kind: primary}
+paxos-paper: {name: "Leslie Lamport, ACM Transactions on Computer Systems", title: "The Part-Time Parliament", url: "https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf", kind: primary}
+chubby-paper: {name: "Mike Burrows, Google", title: "The Chubby lock service for loosely-coupled distributed systems", url: "https://research.google.com/archive/chubby-osdi06.pdf", kind: primary}
+seti-paper: {name: "David Anderson and others, Communications of the ACM", title: "SETI@home: An Experiment in Public-Resource Computing", url: "https://setiathome.berkeley.edu/sah_papers/cacm.php", kind: primary}
+seti-science: {name: "Eric Korpela and others, Computing in Science and Engineering", title: "SETI@home: Massively Distributed Computing for SETI", url: "https://setiathome.berkeley.edu/sah_papers/CISE.pdf", kind: primary}
+gimps: {name: "GIMPS", title: "History of the Great Internet Mersenne Prime Search", url: "https://www.mersenne.org/various/history.php", kind: primary}
+lucene-intro: {name: "Otis Gospodnetic, ONJava", title: "Introduction to Text Indexing with Apache Jakarta Lucene, 2003", url: "https://web.archive.org/web/2004/http://www.onjava.com/pub/a/onjava/2003/01/15/lucene.html", kind: reference}
+lucene-format: {name: "Apache Lucene project", title: "Index File Formats", url: "https://lucene.apache.org/core/3_6_2/fileformats.html", kind: primary}
+sqlite-paper: {name: "Kevin Gaffney, Richard Hipp and others, VLDB", title: "SQLite: Past, Present, and Future", url: "https://www.vldb.org/pvldb/vol15/p3535-gaffney.pdf", kind: paper}
+hipp-interview: {name: "Richard Hipp, CoRecursive podcast", title: "The Untold Story of SQLite", url: "https://corecursive.com/066-sqlite-with-richard-hipp/", kind: primary}
+column-survey: {name: "Daniel Abadi, Peter Boncz and others", title: "The Design and Implementation of Modern Column-Oriented Database Systems", url: "https://www.cs.umd.edu/~abadi/papers/abadi-column-stores.pdf", kind: paper}
+gfs-paper: {name: "Ghemawat, Gobioff and Leung, Google", title: "The Google File System", url: "https://research.google.com/archive/gfs-sosp2003.pdf", kind: primary}
+mapreduce-paper: {name: "Jeffrey Dean and Sanjay Ghemawat, Google", title: "MapReduce: Simplified Data Processing on Large Clusters", url: "https://research.google.com/archive/mapreduce-osdi04.pdf", kind: primary}
+hadoop-story: {name: "Derrick Harris, Gigaom", title: "The history of Hadoop: From 4 nodes to the future of data", url: "https://web.archive.org/web/2013/http://gigaom.com/2013/03/04/the-history-of-hadoop-from-4-nodes-to-the-future-of-data/", kind: reference}
+dynamo-paper: {name: "Giuseppe DeCandia and others, Amazon", title: "Dynamo: Amazon's Highly Available Key-value Store", url: "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf", kind: primary}
+spectrum-aadhaar: {name: "Joshua Romero, IEEE Spectrum", title: "India's Big Bet on Identity", url: "https://spectrum.ieee.org/indias-big-bet-on-identity", kind: reference}
+bbc-aadhaar: {name: "BBC News", title: "India to compile 'world's biggest' ID database, 29 September 2010", url: "https://www.bbc.com/news/world-south-asia-11433541", kind: reference}
+kafka-paper: {name: "Jay Kreps, Neha Narkhede and Jun Rao, LinkedIn", title: "Kafka: a Distributed Messaging System for Log Processing", url: "https://www.microsoft.com/en-us/research/wp-content/uploads/2017/09/Kafka.pdf", kind: primary}
+kreps-log: {name: "Jay Kreps, LinkedIn", title: "The Log: What every software engineer should know", url: "https://web.archive.org/web/2014/http://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying", kind: primary}
+spanner-paper: {name: "James Corbett and others, Google", title: "Spanner: Google's Globally-Distributed Database", url: "https://research.google.com/archive/spanner-osdi2012.pdf", kind: primary}
+lambda-press: {name: "Amazon", title: "Amazon Web Services Announces AWS Lambda", url: "https://press.aboutamazon.com/2014/11/amazon-web-services-announces-aws-lambda", kind: primary}
+lambda-blog: {name: "Jeff Barr, AWS", title: "AWS Lambda: Run Code in the Cloud, 13 November 2014", url: "https://aws.amazon.com/blogs/aws/run-code-cloud/", kind: primary}
+serverless-view: {name: "Eric Jonas and others, University of California, Berkeley", title: "Cloud Programming Simplified: A Berkeley View on Serverless Computing", url: "https://arxiv.org/pdf/1902.03383", kind: paper}
+red-book: {name: "Michael Stonebraker, Readings in Database Systems", title: "Traditional RDBMS Systems", url: "http://www.redbook.io/ch2-importantdbms.html", kind: paper}
+lucene-score: {name: "Apache Lucene project", title: "Scoring", url: "https://lucene.apache.org/core/3_6_2/scoring.html", kind: primary}
+lindsay-gray: {name: "Bruce Lindsay, SIGMOD Record, 2008", title: "Jim Gray at IBM: the transaction processing revolution", url: "https://sigmodrecord.org/publications/sigmodRecord/0806/p38.lindsay.pdf", kind: paper}
+monetdb-history: {name: "MonetDB, CWI", title: "Short history", url: "https://www.monetdb.org/documentation/user-guide/about-us/short-history", kind: primary}
+infoq-dynamo: {name: "InfoQ talk by an Amazon engineer", title: "Amazon DynamoDB: evolution of a hyperscale cloud database service", url: "https://www.infoq.com/presentations/dynamodb-scale-aws/", kind: primary}
+gray-1978: {name: "Jim Gray, IBM, 1978", title: "Notes on data base operating systems", url: "https://jimgray.azurewebsites.net/papers/dbos.pdf", kind: primary}
+elastic-lucene: {name: "Elastic", title: "Happy birthday, Lucene", url: "https://www.elastic.co/celebrating-lucene", kind: reference}
+lucene-who: {name: "Apache Lucene project", title: "Who we are", url: "https://svn.apache.org/repos/asf/lucene/java/tags/lucene_1_4_1/docs/whoweare.html", kind: primary}

@@ -1,0 +1,348 @@
+# The software inventions that have a page of their own. One line each; the page is made by: python3 tools/pages/build.py
+#   id | address | the name that people use, as it stands inside a sentence | title of the page, as a question that its first paragraph answers
+# The build says no when a record has under three cited story sentences, under two needs, nothing that came of it, or under 250 words of its own.
+# Every word with a capital in the name that people use must stand in the record, its sources or its quotes.
+# trips and themes: which ones get a page, by their id in trips.yaml and threads.yaml, with their address. The first trip stands first.
+# day: the day of release, as 2027-01-31. This one value is "published" and "updated" on each page, in its Markdown copy, the machine data and the lists.
+#   "not set" builds pages without a date, to look at and not to release. After a later correction add a line: day | updated | <that day>
+day | release | 2026-12-26
+day | updated | 2026-12-27
+# leave: records that no page names in its lists. The fields medicine, body and war are left out by the build itself.
+leave | soft-pc-virus
+leave | soft-net-worm
+leave | soft-fuzzing
+trip | news | news
+trip | instructions | instructions
+trip | time | clocks
+trip | far | telescope
+trip | bridges | bridge
+trip | pocket | pocket-computer
+trip | office | office-list
+theme | bicycle | bicycle
+theme | nothing | nothing
+theme | page | paper
+theme | electric | electric-car
+theme | play | go-champion
+theme | weather | weather
+theme | squeeze | small-song
+theme | lock | card-number
+theme | brain | brain-cell
+web | web | the web | What came before the web?
+email | email | e-mail | What came before e-mail?
+packet-switching | packet-switching | packet switching | What came before packet switching?
+soft-network-of-networks | tcp-ip | TCP/IP | What came before TCP/IP, the rules that join networks?
+search-engine | search-engine | the web search engine | What came before the search engine?
+soft-secure-web | https | SSL | What came before the lock on web pages?
+soft-page-script | javascript | JavaScript | What came before JavaScript?
+soft-web-map | google-maps | Google Maps | What came before the web map you can drag?
+soft-blog | blogger | Blogger | What came before Blogger?
+soft-bulletin-board | bulletin-board | the computer bulletin board | What came before the computer bulletin board?
+soft-instant-message | icq | ICQ | What came before instant messages?
+soft-online-shop | amazon-bookshop | Amazon | What came before the big online shop?
+soft-app-store | app-store | the App Store | What came before the App Store?
+soft-music-sharing | napster | Napster | What came before Napster?
+public-key | public-key-encryption | public keys | What came before public-key encryption?
+bitcoin | bitcoin | Bitcoin | What came before Bitcoin?
+unix | unix | Unix | What came before Unix?
+soft-command-shell | shell | the command shell | What came before the command shell?
+soft-pipes | unix-pipes | Unix pipes | What came before Unix pipes?
+soft-multiprogramming | multiprogramming | multiprogramming | How did a computer learn to run several programs at once?
+soft-virtual-memory | virtual-memory | virtual memory | What came before virtual memory?
+soft-virtual-machine | virtual-machine | the virtual machine | What came before the virtual machine?
+soft-containers | docker | Docker | What came before Docker?
+soft-pc-dos | ms-dos | PC DOS | What came before MS-DOS?
+soft-window-computer | macintosh | the Macintosh | What came before the Macintosh?
+relational-database | relational-database | the relational database | What came before the relational database?
+soft-query-language | sql | SQL | What came before SQL?
+compiler | compiler | the compiler | What came before the compiler?
+soft-subroutine-library | subroutine-library | the subroutine library | What came before the subroutine library?
+soft-fortran | fortran | Fortran | What came before Fortran?
+soft-algol | algol | Algol | What came before Algol?
+soft-basic | basic | Basic | What came before Basic?
+soft-smalltalk | smalltalk | Smalltalk | What came before Smalltalk?
+soft-git | git | Git | What came before Git?
+soft-continuous-integration | continuous-integration | continuous integration | What came before continuous integration?
+soft-every-script | unicode | Unicode | What came before Unicode?
+error-code | error-correcting-code | the error-correcting code | What came before the error-correcting code?
+soft-sound-as-numbers | digital-sound | digital sound | What came before digital sound?
+soft-photo-squeeze | jpeg | JPEG | What came before JPEG?
+mp3 | mp3 | MP3 | What came before MP3?
+soft-sketchpad | sketchpad | Sketchpad | What came before Sketchpad?
+soft-spacewar | spacewar | Spacewar | What came before Spacewar?
+soft-home-console | home-video-games | the home video game | What came before the home video game?
+soft-pong | pong | Pong | What came before Pong?
+soft-game-engine | game-engine | the game engine | What came before the game engine?
+soft-computed-weather | computer-weather-forecast | the computer weather forecast | What came before the computer weather forecast?
+soft-imitation-game | turing-test | the Turing test | What came before the Turing test?
+soft-ai-named | artificial-intelligence | artificial intelligence | How did artificial intelligence get its name?
+neural-net | perceptron | the perceptron | What came before the perceptron?
+backpropagation | backpropagation | backpropagation | What came before backpropagation?
+deep-learning | deep-learning | deep learning | What came before deep learning?
+transformer-model | transformer | the transformer | What came before the transformer?
+soft-chat-model | chatgpt | ChatGPT | What came before ChatGPT?
+soft-company-card-file | punched-card-collator | the punched-card collator | What came before the punched-card collator?
+soft-company-factory-payroll | payroll-by-computer | the factory payroll by computer | What came before a factory's payroll by computer?
+soft-company-shared-catalogue | shared-library-catalogue | the shared library catalog | What came before the shared library catalog?
+soft-company-parcel-scan | parcel-tracking | parcel tracking | What came before parcel tracking?
+soft-company-beer-nappies | beer-and-diapers | the beer and diapers search | What came before the beer and diapers search?
+soft-press-split-words | computer-hyphenation | hyphenation by computer | What came before hyphenation by computer?
+soft-press-banner | banner-ad | the banner ad | What came before the banner ad?
+soft-press-word-auction | pay-per-click | the auction for search words | What came before the auction for search words?
+soft-press-press-for-everyone | wordpress | WordPress | What came before WordPress?
+soft-rented-tax-sees-bill | electronic-invoice | Brazil's electronic invoice | What came before Brazil's electronic invoice?
+in-out-vacuum-tape | tape-drive | the vacuum tape drive | What came before the vacuum tape drive?
+machines-suitcase | k-202 | the K-202 | What came before the K-202?
+soft-now-eleven-lines | left-pad | the left-pad failure | What came before the left-pad failure?
+soft-now-same-to-the-bit | reproducible-builds | reproducible builds | What came before reproducible builds?
+soft-now-language-of-an-island | kotlin | Kotlin | What came before Kotlin?
+soft-new-ai-two-nets | gan | the generative adversarial network | What came before the generative adversarial network, or GAN?
+soft-new-ai-taught-by-choice | learning-from-human-feedback | learning from human feedback | What came before learning from human feedback?
+soft-new-ai-africa-translates | masakhane | Masakhane | What came before Masakhane, the translators for African languages?
+soft-new-ai-free-picture-list | laion | LAION | What came before LAION, the free list of pictures?
+soft-new-ai-model-on-a-laptop | llama-cpp | llama.cpp | What came before llama.cpp?
+chips-arm | arm-chip | the ARM chip | What came before the ARM chip?
+machines-radio-programs | galaksija | the Galaksija | What came before the Galaksija, the home computer of Yugoslavia?
+soft-rented-side-door | ebay-api | the eBay API | What came before the eBay API?
+machines-one-family | system-360 | the IBM System/360 | What came before the IBM System/360?
+soft-new-ai-show-an-example | gpt-3 | GPT-3 | What came before GPT-3?
+# leaf: pages of inventions that nothing in the tree has had to wait for. The build wants this said, so that a page without later things is never an accident.
+leaf | soft-company-factory-payroll
+leaf | soft-company-shared-catalogue
+leaf | soft-company-parcel-scan
+leaf | soft-company-beer-nappies
+leaf | soft-press-split-words
+leaf | soft-press-banner
+leaf | soft-press-press-for-everyone
+leaf | soft-rented-tax-sees-bill
+leaf | in-out-vacuum-tape
+leaf | machines-suitcase
+leaf | soft-now-eleven-lines
+leaf | soft-now-same-to-the-bit
+leaf | soft-now-language-of-an-island
+leaf | soft-new-ai-africa-translates
+leaf | soft-new-ai-model-on-a-laptop
+leaf | machines-radio-programs
+# say: the name that people use for an invention that has no page here, as it stands inside a sentence. Without a line, the record's own name is used.
+say | air-pump | the air pump
+say | air-tyre | the air tire
+say | alphabet | the alphabet
+say | amplifier-valve | the amplifier tube
+say | atomic-clock | the atomic clock
+say | ball-bearing | the ball bearing
+say | balloon | the hot-air balloon
+say | barometer | the barometer
+say | barrel | the barrel
+say | battery | the battery
+say | bessemer | cheap steel
+say | better-vacuum | a better vacuum
+say | binary | binary numbers
+say | blast-furnace-west | the blast furnace in Europe
+say | boolean | Boolean logic
+say | boring-mill | the boring mill
+say | bronze | bronze
+say | caisson | digging in compressed air
+say | calculus | calculus
+say | camera-chip | the camera chip
+say | camera-tube | the camera tube
+say | car | the car
+say | casting | metal casting
+say | chance | probability
+say | charcoal | charcoal
+say | cheap-calculator | the cheap pocket calculator
+say | chip | the microchip
+say | cloud | cloud computing
+say | coal-mine | the coal mine
+say | compact-disc | the compact disc
+say | computer | the electronic computer
+say | copper-smelting | copper smelting
+say | core-memory | core memory
+say | crank | the crank and rod
+say | crystal-radio | the crystal radio
+say | daniell-cell | the battery that lasts
+say | dice-method | the Monte Carlo method
+say | differential | the differential
+say | diving-bell | the diving bell
+say | draisine | the running machine
+say | dynamo | the dynamo
+say | electric-car | the new electric car
+say | electric-car-old | the first successful American electric car
+say | electromagnet | the electromagnet
+say | fax | the fax
+say | floppy-disk | the floppy disk
+say | force-pump | the force pump
+say | free-software | free software
+say | fulling-mill | the fulling mill
+say | gas-engine | the gas engine
+say | hard-disk | the hard disk
+say | hertz-waves | radio waves
+say | home-computer | the home computer
+say | ideas-gravity | the law of gravity
+say | ideas-oval-orbits | the oval paths of the planets
+say | ideas-relativity | relativity
+say | information-theory | information theory
+say | jacquard | the loom run by cards
+say | kiln | the pottery kiln
+say | laptop | the laptop
+say | lead-battery | the lead battery
+say | light-bulb | the light bulb
+say | light-chip | the chip that catches light
+say | liquid-rocket | the rocket with liquid fuel
+say | lithium-battery | the lithium battery
+say | locomotive | the locomotive
+say | mechanical-clock | the mechanical clock
+say | memory | cheap memory chips
+say | microphone | the microphone
+say | mine-rails | wagons on rails
+say | mirror-telescope | the telescope with a mirror
+say | mobile-phone | the mobile phone
+say | motor | the electric motor
+say | mouse | the computer mouse
+say | movable-type | movable type
+say | newcomen | the steam pump
+say | nickel-battery | the nickel battery
+say | oil | the oil well
+say | ox-yoke | the yoke
+say | paper-mill | paper mills
+say | paper-west | paper in Baghdad
+say | pattern-loom | the loom that remembers a pattern
+say | pedal-bicycle | the pedal bicycle
+say | pendulum-clock | the pendulum clock
+say | photograph | the photograph
+say | picture-chip | the graphics chip
+say | picture-tube | the picture tube
+say | piston-idea | the steam piston
+say | printing | the printing press
+say | processor | the microprocessor
+say | quartz-clock | the quartz clock
+say | radio-cells | radio cells
+say | radio-valve | the vacuum tube
+say | radio-voice | voice by radio
+say | relay | the relay
+say | rocket | the rocket
+say | roller-chain | the roller chain
+say | safety-bicycle | the bicycle
+say | satellite | the satellite
+say | savery-pump | Savery's steam pump
+say | screen-flat | the flat screen
+say | screw-press | the screw press
+say | sea-cable | the cable under the ocean
+say | shuttle-tile | the tile that sheds the heat
+say | sky-iron | iron from the sky
+say | sky-records | the forecast of eclipses
+say | sledge | the sledge
+say | slide-rule | the slide rule
+say | smartphone | the smartphone
+say | soft-algebra-compiler | the algebra compiler
+say | soft-assembly | assembly language
+say | soft-attention | attention
+say | soft-batch-monitor | the batch system
+say | soft-brain-cell-logic | the logic of brain cells
+say | soft-build-tool | the build tool
+say | soft-c | the language C
+say | soft-card-stacks | HyperCard
+say | soft-certificate | the certificate
+say | soft-chess-champion-beaten | the computer that beat the chess champion
+say | soft-chroot | chroot
+say | soft-cosine-transform | the cosine transform
+say | soft-desktop-icons | the desktop on the screen
+say | soft-draw-back-to-front | the sorted 3D scene
+say | soft-flow-chart | the flow chart
+say | soft-go-champion-beaten | the program that beat the Go champion
+say | soft-grammar-notation | a grammar for programming languages
+say | soft-hypertext | hypertext
+say | soft-interrupt | the interrupt
+say | soft-java | Java
+say | soft-learning-by-reward | learning from reward
+say | soft-learning-draughts | the program that learned checkers
+say | soft-letter-codes | letter codes
+say | soft-light-gun | the light gun
+say | soft-live-pages | pages made on request
+say | soft-many-forecasts | many forecasts at once
+say | soft-micro-system | the system for small computers
+say | soft-net-chat | internet chat
+say | soft-nim-machine | the machine that plays Nim
+say | soft-noughts-crosses | tic-tac-toe on a screen
+say | soft-objects | objects and classes
+say | soft-one-system-many-machines | one system for a family of machines
+say | soft-one-time-key | the key used once
+say | soft-picture-browser | the web browser with pictures
+say | soft-picture-library | millions of labeled pictures
+say | soft-picture-on-surface | pictures wrapped on 3D shapes
+say | soft-prefix-code | short codes for common letters
+say | soft-proof-of-work | proof of work
+say | soft-scanned-photo | the first scanned photograph
+say | soft-shared-radio | the shared radio channel
+say | soft-time-stamp | the time-stamp chain
+say | soft-unit-tests | tests that run themselves
+say | soft-version-control | version control
+say | soft-video-site | the video site
+say | soft-video-squeeze | compressed video
+say | soft-weather-by-hand | the weather worked out by hand
+say | south-asia-chess | chess
+say | space-shuttle | the space shuttle
+say | space-telescope | the telescope in space
+say | squeezed-crystal | current from a squeezed crystal
+say | stable-rubber | rubber that stays rubber
+say | stored-program | the program kept in memory
+say | strong-steam | high-pressure steam
+say | sulphuric-acid | acid by the ton
+say | suspension-bridge | the hanging bridge
+say | tabulator | the punched-card counting machine
+say | tape-recorder | the tape recorder
+say | telegraph | the telegraph
+say | telephone | the telephone
+say | telescope | the telescope
+say | time-sharing | time-sharing
+say | transistor | the transistor
+say | turing | Turing's machine for any sum
+say | tv | television
+say | typewriter | the typewriter
+say | water-clock | the water clock
+say | water-mill | the water mill
+say | watt | Watt's steam engine
+say | wheel | the wheel
+say | wire-bridge | the steel wire bridge
+say | wire-mill | the wire mill
+say | wire-rope | wire rope
+say | wire-wheel | the wire wheel
+say | wireless-network | the fast wireless network
+say | woodblock | printing from wood blocks
+say | word-signal-morse | Morse code
+say | word-signal-teleprinter | the teleprinter
+say | x-ray | the X-ray
+say | zinc | zinc
+say | gps | GPS
+say | local-network | the office network
+say | shared-encyclopedia | Wikipedia
+say | soft-code-hosting | GitHub
+say | soft-net-calls | Skype
+say | soft-berkeley-unix | Berkeley's Unix
+say | soft-swarm-download | BitTorrent
+say | paper-server | arXiv
+say | soft-chaos | the butterfly effect
+say | spreadsheet | the spreadsheet
+say | soft-wiki | the wiki
+say | barcode | the barcode
+say | vacuum-cleaner | the vacuum cleaner
+say | line-casting | the machine that casts a line of type
+say | word-signal-cassette | the music cassette
+say | erasable-chip | the memory chip that light wipes clean
+say | soft-package-manager | the package manager
+say | soft-module-archive | the shared shelf for code
+say | soft-parallel-database | the parallel database
+say | chips-few-orders | the processor with few orders
+say | chips-student-chip | the students' fast processor
+say | soft-new-ai-learn-from-captions | the net that learned from captions
+say | soft-new-ai-model-got-out | LLaMA, the model that got out
+say | soft-new-ai-withheld | GPT-2
+say | soft-new-ai-bigger-is-better | the rule for bigger nets
+say | soft-network-marked-text | text with tags
+say | soft-company-library-record | the library card that a computer can read
+say | chips-microprogram | the microprogram
+say | soft-merge-sort | merge sort
+say | in-out-computer-tape | computer tape
+say | drum-memory | the magnetic drum
+say | soft-rented-sheet-database | the database that looks like a sheet
+say | surface | the transistor under glass
+say | light-printing | printing with light
+say | glass-touch-layer | the touch screen of glass

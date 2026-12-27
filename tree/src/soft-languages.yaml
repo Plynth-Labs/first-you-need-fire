@@ -1,0 +1,57 @@
+# Sources of soft-languages. Wikipedia is cited in the data as `w:Title` and is not listed here.
+# name: who speaks. title: what the page is. kind: paper, museum, primary, reference or encyclopedia (tree/README.txt).
+sep-lambda: {name: "Stanford Encyclopedia of Philosophy", title: "The lambda calculus", url: "https://plato.stanford.edu/entries/lambda-calculus/", kind: reference}
+knuth-pardo: {name: "Donald Knuth and Luis Trabb Pardo, 1976", title: "The early development of programming languages", url: "https://archive.decromancer.ca/bitsavers.org/pdf/stanford/Stanford_CS_TR_Collection_2025-12-12/OCR/CS-TR-76-562-ocr.pdf", kind: paper}
+mccarthy-history: {name: "John McCarthy, 1979", title: "History of Lisp", url: "http://jmc.stanford.edu/articles/lisp/lisp.pdf", kind: primary}
+mccarthy-1960: {name: "John McCarthy, 1960", title: "Recursive functions of symbolic expressions and their computation by machine", url: "http://www-formal.stanford.edu/jmc/recursive.pdf", kind: paper}
+fortran-1957: {name: "Backus and colleagues, 1957", title: "The Fortran automatic coding system", url: "https://archive.computerhistory.org/resources/text/Fortran/102663113.05.01.acc.pdf", kind: primary}
+ibm-fortran: {name: "IBM", title: "Fortran", url: "https://www.ibm.com/history/fortran", kind: reference}
+backus-1959: {name: "John Backus, 1959", title: "The syntax and semantics of the proposed international algebraic language", url: "https://www.softwarepreservation.org/projects/ALGOL/paper/Backus-Syntax_and_Semantics_of_Proposed_IAL.pdf", kind: primary}
+algol-report: {name: "Peter Naur and colleagues", title: "Revised report on the algorithmic language Algol 60", url: "https://www.masswerk.at/algol60/report.htm", kind: primary}
+acm-naur: {name: "ACM Turing Award", title: "Peter Naur", url: "https://amturing.acm.org/award_winners/naur_1024454.cfm", kind: reference}
+acm-wirth: {name: "ACM Turing Award", title: "Niklaus Wirth", url: "https://amturing.acm.org/award_winners/wirth_1025774.cfm", kind: reference}
+bauer-ieee: {name: "IEEE Computer Society", title: "Friedrich L. Bauer", url: "https://www.computer.org/profiles/friedrich-bauer", kind: reference}
+bauer-pioneer: {name: "IEEE Computer Pioneers", title: "Friedrich L. Bauer", url: "https://history.computer.org/pioneers/bauer.html", kind: reference}
+zuse-pioneer: {name: "IEEE Computer Pioneers", title: "Konrad Zuse", url: "https://history.computer.org/pioneers/zuse.html", kind: reference}
+zuse-mactutor: {name: "University of St Andrews", title: "Konrad Zuse", url: "https://mathshistory.st-andrews.ac.uk/Biographies/Zuse/", kind: reference}
+church-mactutor: {name: "University of St Andrews", title: "Alonzo Church", url: "https://mathshistory.st-andrews.ac.uk/Biographies/Church/", kind: reference}
+booth-mactutor: {name: "University of St Andrews", title: "Kathleen Booth", url: "https://mathshistory.st-andrews.ac.uk/Biographies/Booth_Kathleen/", kind: reference}
+hopper-mactutor: {name: "University of St Andrews", title: "Grace Hopper", url: "https://mathshistory.st-andrews.ac.uk/Biographies/Hopper/", kind: reference}
+edsac-poster: {name: "Martin Richards, University of Cambridge", title: "The Edsac order code and initial orders", url: "https://www.cl.cam.ac.uk/~mr10/Edsac/edsacposter.pdf", kind: reference}
+hackaday-booth: {name: "Hackaday", title: "Kathleen Booth: assembling early computers while inventing assembly", url: "https://hackaday.com/2018/08/21/kathleen-booth-assembling-early-computers-while-inventing-assembly/", kind: reference}
+ershov-ussr: {name: "Andrei Ershov and Mikhail Shura-Bura", title: "The early development of programming in the USSR", url: "https://www.iis.nsk.su/files/articles/ershov_180.pdf", kind: primary}
+apl-evolution: {name: "Adin Falkoff and Kenneth Iverson, 1978", title: "The evolution of APL", url: "https://www.jsoftware.com/papers/APLEvol1.htm", kind: primary}
+chm-apl: {name: "Computer History Museum", title: "The APL programming language source code", url: "https://computerhistory.org/blog/the-apl-programming-language-source-code/", kind: museum}
+dartmouth-basic: {name: "Dartmouth College", title: "Basic at 50", url: "https://www.dartmouth.edu/basicfifty/basic.html", kind: reference}
+simula-history: {name: "Kristen Nygaard and Ole-Johan Dahl, 1978", title: "The development of the Simula languages", url: "https://hannemyr.com/cache/knojd_acm78.pdf", kind: primary}
+simula-birth: {name: "Stein Krogdahl, University of Oslo", title: "The birth of Simula", url: "https://www.mn.uio.no/english/services/it/simula/bibliography/history/sk-the-birth-of-simula.pdf", kind: paper}
+cox-regexp: {name: "Russ Cox", title: "Regular expression matching can be simple and fast", url: "https://swtch.com/~rsc/regexp/regexp1.html", kind: reference}
+wirth-50: {name: "Niklaus Wirth", title: "50 years of Pascal", url: "https://informatika-21.ru/wirth/Pascal50E.pdf", kind: primary}
+ritchie-c: {name: "Dennis Ritchie", title: "The development of the C language", url: "https://www.nokia.com/bell-labs/about/dennis-m-ritchie/chist.html", kind: primary}
+kay-smalltalk: {name: "Alan Kay, 1993", title: "The early history of Smalltalk", url: "http://worrydream.com/EarlyHistoryOfSmalltalk/", kind: primary}
+milner-1978: {name: "Robin Milner, 1978", title: "A theory of type polymorphism in programming", url: "https://homepages.inf.ed.ac.uk/wadler/papers/papers-we-love/milner-type-polymorphism.pdf", kind: paper}
+sml-history: {name: "David MacQueen, Robert Harper and John Reppy, 2020", title: "The history of Standard ML", url: "https://smlfamily.github.io/history/SML-history.pdf", kind: paper}
+chaitin-1981: {name: "Gregory Chaitin and colleagues, 1981", title: "Register allocation via coloring", url: "https://clei.org/proceedings_data/CLEI1981/TOMO 2/CLEI VIII 1981 T.2_por capitulo-OCR/CLEI VIII 1981 T.2_P13-P24_OCR.pdf", kind: paper}
+chaitin-1982: {name: "Gregory Chaitin, 1982", title: "Register allocation and spilling via graph coloring", url: "https://web.eecs.umich.edu/~mahlke/courses/583f18/reading/chaitin82.pdf", kind: paper}
+stroustrup-1993: {name: "Bjarne Stroustrup, 1993", title: "A history of C++, 1979 to 1991", url: "https://www.stroustrup.com/hopl2.pdf", kind: primary}
+deutsch-1984: {name: "Peter Deutsch and Allan Schiffman, 1984", title: "Efficient implementation of the Smalltalk-80 system", url: "https://www.cs.tufts.edu/comp/150FP/archive/peter-deutsch/efficient-smalltalk.pdf", kind: paper}
+aycock-2003: {name: "John Aycock, 2003", title: "A brief history of just-in-time", url: "https://www.csie.cgu.edu.tw/~jhchen/course/PL2/A%20brief%20history%20of%20just-in-time.pdf", kind: paper}
+armstrong-thesis: {name: "Joe Armstrong, 2003", title: "Making reliable distributed systems in the presence of software errors", url: "https://erlang.org/download/armstrong_thesis_2003.pdf", kind: paper}
+gcc-history: {name: "The GCC project", title: "GCC history", url: "https://gcc.gnu.org/wiki/History", kind: primary}
+gnu-1983: {name: "Richard Stallman, 1983", title: "Initial announcement of the GNU project", url: "https://www.gnu.org/gnu/initial-announcement.html", kind: primary}
+haskell-history: {name: "Hudak, Hughes, Peyton Jones and Wadler, 2007", title: "A history of Haskell", url: "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/07/history.pdf", kind: paper}
+python-foreword: {name: "Guido van Rossum", title: "Foreword for Programming Python", url: "https://www.python.org/doc/essays/foreword/", kind: primary}
+python-timeline: {name: "Guido van Rossum", title: "A brief timeline of Python", url: "https://python-history.blogspot.com/2009/01/brief-timeline-of-python.html", kind: primary}
+python-cwi: {name: "Guido van Rossum", title: "Personal history: CWI", url: "https://python-history.blogspot.com/2009/01/personal-history-part-1-cwi.html", kind: primary}
+lua-hopl: {name: "Ierusalimschy, de Figueiredo and Celes, 2007", title: "The evolution of Lua", url: "https://www.lua.org/doc/hopl.pdf", kind: paper}
+java-intro: {name: "Sun Microsystems", title: "Introduction to the Java language environment", url: "https://www.oracle.com/java/technologies/introduction-to-java.html", kind: primary}
+ruby-about: {name: "The Ruby project", title: "About Ruby", url: "https://www.ruby-lang.org/en/about/", kind: primary}
+matz-artima: {name: "Yukihiro Matsumoto, 2003", title: "The philosophy of Ruby", url: "https://www.artima.com/articles/the-philosophy-of-ruby", kind: primary}
+lattner-aosa: {name: "Chris Lattner", title: "LLVM, in The Architecture of Open Source Applications", url: "https://aosabook.org/en/v1/llvm.html", kind: primary}
+rust-1: {name: "The Rust project, 2015", title: "Announcing Rust 1.0", url: "https://blog.rust-lang.org/2015/05/15/Rust-1.0/", kind: primary}
+rust-mit: {name: "MIT Technology Review", title: "How Rust went from a side project to a widely loved language", url: "https://www.technologyreview.com/2023/02/14/1067869/rust-worlds-fastest-growing-programming-language/", kind: reference}
+norman-cobol: {name: "Jeremy Norman, History of Information", title: "Grace Hopper and colleagues introduce Cobol", url: "https://historyofinformation.com/detail.php?id=778", kind: reference}
+acm-dahl: {name: "ACM Turing Award", title: "Ole-Johan Dahl", url: "https://amturing.acm.org/award_winners/dahl_6917600.cfm", kind: reference}
+knuth-papers: {name: "Donald Knuth, Stanford", title: "Selected papers on computer languages", url: "https://www-cs-faculty.stanford.edu/~knuth/cl.html", kind: primary}
+acm-backus: {name: "ACM Turing Award", title: "John Backus", url: "https://amturing.acm.org/award_winners/backus_0703524.cfm", kind: reference}
+deremer-1969: {name: "Franklin DeRemer, 1969", title: "Practical translators for LR(k) languages", url: "https://ftp.mirrorservice.org/sites/www.bitsavers.org/pdf/mit/lcs/tr/MIT-LCS-TR-0065.pdf", kind: paper}

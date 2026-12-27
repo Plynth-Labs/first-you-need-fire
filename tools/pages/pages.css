@@ -1,0 +1,60 @@
+/* The reading pages. tools/look.css stands above this line: the colours, the lettering, the bar, the buttons. DESIGN.md says why.
+   The words keep one column; the pictures stand beside them on a wide window, large and with air. A date is small and grey. */
+main{max-width:1440px;margin:0 auto;padding:clamp(20px,3.4vw,52px) var(--side) 56px}
+main p,main>ul,main>ol,main>details,.tail>ul,.tail>details,.why{max-width:680px}
+h1{font-size:min(clamp(42px,7.4vw,112px),calc((100vw - 2*var(--side))/var(--w,9)/.62));line-height:.99;letter-spacing:-.046em;max-width:10.5em}
+.lead{font:400 clamp(21px,2.05vw,29px)/1.44 var(--say);letter-spacing:-.012em;margin-top:22px}
+h2{font-size:clamp(28px,3.2vw,46px)}main>h2,.tail>h2{margin-top:clamp(56px,6vw,84px)}h2+p,main>p+p,.words>p+p,.tail>p+p{margin-top:13px}
+.kinds>h2,.want>h2{margin-top:clamp(56px,6vw,84px)}.kinds h2::before{content:"";display:inline-block;width:.9em;height:0;margin-right:.32em;vertical-align:.27em;border-top:3px solid var(--ink)}.kinds .want h2::before{border-top:3px dashed var(--want)}
+.soft{color:var(--soft)}main>p.soft,.words>p.soft{margin-top:14px}
+figure{margin:26px 0 0}figure img{display:block;width:auto;height:auto;max-width:100%;max-height:640px}
+figcaption,.credit{font-size:14px;line-height:1.45;color:var(--soft);margin-top:9px}
+.facts{list-style:none;margin:12px 0 0;padding:0}
+main>ul:not(.facts),.tail>ul{margin:14px 0 0;padding-left:1.1em}main>ul:not(.facts) li,.tail>ul li{margin-top:10px}main li::marker{color:var(--soft)}
+main>ul.kids{list-style:none;padding:0}main>ul.kids li{margin:0;padding:12px 0;border-top:1px solid var(--hair);color:var(--soft)}main>ul.kids a{font:600 21px/1.25 var(--say);letter-spacing:-.01em;color:var(--ink);text-decoration:none}main>ul.kids a:hover{text-decoration:underline;text-decoration-color:var(--fire)}
+main>ul.small{font-size:16px;line-height:1.45;list-style:none;padding:0}main>ul.small li{margin:0;padding:9px 0;border-top:1px solid var(--hair)}
+/* the opening: words at the left, picture at the right */
+.intro .words{min-width:0}
+.sign h1{max-width:11em}.sign .yr{margin-top:8px;color:var(--soft);font-size:16px;line-height:1.4}
+main>ol.road{list-style:none;max-width:none;margin:clamp(56px,6vw,90px) 0 0;padding:0}
+.road>.step>.words,.road>.step>p,.road>.step>figure{max-width:680px}
+.road h2{font-size:clamp(30px,4.2vw,60px)}
+.road>.step{padding-bottom:clamp(48px,5.4vw,84px)}
+.road>.line{padding:16px 0 26px;border-top:1.5px solid #111;font-weight:600;font-size:17px;line-height:1.3}
+.road .words>p{margin-top:14px}.road .words>.why{font:400 21px/1.45 var(--say);letter-spacing:-.01em;margin-top:20px}
+.src{font-size:14.5px;line-height:1.5;color:var(--soft);margin-top:8px!important}.src q{font-family:var(--say);font-style:italic;font-size:16.5px}
+.more{font-size:17px}.more a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.card{max-width:680px;margin-top:34px}
+.card>h3{font-size:27px}.card .yr{color:var(--soft);font-size:16px}.card p{margin-top:6px}.card .more{margin-top:2px}
+.sources{margin:14px 0 0;padding-left:1.5em;font-size:16px;line-height:1.5}.sources li{margin-top:14px;padding-left:4px}.sources q{display:block;color:var(--soft);margin-top:4px}
+summary{display:flex;align-items:center;min-height:48px;margin-top:8px;cursor:pointer;font-weight:600}summary::before{content:"+";width:1.1em}details[open]>summary::before{content:"\2212"}
+.way{margin-top:44px}p.go{display:block;padding:0;border:0;background:none}.go a{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;background:#111;color:#fff;font-weight:600;text-decoration:none;white-space:normal}p.go:hover{background:none}.go a:hover{background:var(--fire)}
+.lead+.go{margin-top:24px}
+.wrong{font-size:16px;color:var(--soft);margin-top:32px!important}.wrong a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.dates{font-size:15px;color:var(--soft);margin-top:40px!important}
+/* the drawing of what fed what */
+.map{display:block;width:100%;max-width:640px;height:auto}.map path{fill:none;stroke:#111;stroke-width:1.4}.map rect{fill:#fff;stroke:#111;stroke-width:1.2}
+.map text{font:600 12.5px/1 var(--say);text-anchor:middle;fill:#111}.map .y{font:400 11px var(--sans);fill:var(--soft)}.map g:last-of-type rect{stroke:var(--fire);stroke-width:2.4}
+/* the page of all stories */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:52px clamp(20px,2.6vw,38px);margin-top:28px}
+.tile{min-width:0}.tile>div{padding:13px 0 0}.face{display:block}.face img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 25%}
+.tile h3{font-size:26px}.tile h3 a{text-decoration:none}.tile h3 a:hover{text-decoration:underline;text-decoration-color:var(--fire)}.tile p{margin-top:7px;line-height:1.5}.tile .credit{margin-top:9px;font-size:13.5px;line-height:1.45}
+.is-stories h2{font-size:clamp(33px,4.2vw,62px)}
+.shelves{columns:4 260px;column-gap:38px;margin-top:26px}.shelves section{break-inside:avoid;padding-bottom:28px}.shelves h3{font-size:22px}.shelves ul,main>ul.row{list-style:none;margin:4px 0 0;padding:0}.shelves li,.row li{color:var(--soft);font-size:16.5px}.shelves li a,.row li a{display:inline-flex;align-items:center;min-height:40px;margin-right:.3em;color:var(--ink)}main>ul.row li{margin:0}
+main>ul.row{max-width:none;columns:4 260px;column-gap:38px;margin-top:18px}
+.lost{min-height:60vh}
+@media(min-width:1000px){
+ .intro.pic,.step.pic{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,44%);gap:0 6vw;align-items:start}
+ .step.pic>.sign{grid-area:1/1}.step.pic>.words{grid-area:2/1}.step.pic>figure{grid-area:1/2/3/3;margin-top:8px}.step.pic{grid-template-rows:auto 1fr}
+}
+@media(max-width:999px){.intro{display:flex;flex-direction:column}}
+/* a page to read: on a wide window each heading stands at the left of its own words */
+@media(min-width:1000px){
+ .is-soft main,.is-about main{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:5vw;align-items:start}
+ :is(.is-soft,.is-about) :is(.kinds,.want){display:contents}
+ :is(.is-soft,.is-about) main>*,.is-soft .kinds>*,.is-soft .want>*{grid-column:2}
+ :is(.is-soft,.is-about) main>:is(h1,.sign,.intro,.lead){grid-column:1/-1}
+ :is(.is-soft,.is-about) main h2,.is-soft main .kinds>h2,.is-soft main .want>h2{grid-column:1;font-size:clamp(26px,2.7vw,38px);margin-top:clamp(52px,5vw,72px)}
+ :is(.is-soft,.is-about) main h2+*,.is-soft main .kinds>h2+*,.is-soft main .want>h2+*{margin-top:calc(clamp(52px,5vw,72px) + .35em)}
+}
+@media print{.top,.site,.go,.more{display:none}}

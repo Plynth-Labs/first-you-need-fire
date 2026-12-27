@@ -1,0 +1,26 @@
+name: Something is missing
+description: A thing that had to wait for something in the tree, or that something waited for.
+title: "Missing: "
+labels: [missing]
+body:
+  - type: input
+    id: thing
+    attributes:
+      label: What is missing?
+      description: We do not add things from medicine, disease, living things, poisons, explosives or weapons.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What did it have to wait for, or what came of it?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Where can we read about it?
+      placeholder: https://
+  - type: markdown
+    attributes:
+      value: This form is public. Please write nothing private in it.

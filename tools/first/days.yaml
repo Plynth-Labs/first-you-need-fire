@@ -1,0 +1,935 @@
+# The 28 days of "Which came first?", Monday to Sunday, four times. Themes and words by hand; dates, needs and quotes come from the tree.
+# name: the words on the card, no year in it, and exact enough that nobody can say "but there was an older one". fact: shown after the years unroll.
+# from: where the tree proves the fact. what = the sentence on what it is, s2 = second story line, d1 = first date line, n:id = the link to that need.
+# opens: the one card that opens at the end; its needs are links of the tree. After a change: python3 tools/first/days.py build
+- week: 1
+  title: They all sound modern
+  cards:
+  - id: tide-mill
+    name: Mill driven by the tide
+    fact: Monks on an Irish island let the sea fill a pond, and the pond turned the millstone.
+    from: what
+    read: 'Excavations.ie: ''dated by dendrochronology to AD 619''. Current Archaeology: the oldest one dug up so far, AD 619-621'
+  - id: solar-oven
+    name: Oven heated by the sun
+    fact: A box with a glass lid got hotter than boiling water, with nothing but sunshine.
+    from: s2
+    read: 'Wikipedia, Solar cooker: first described by de Saussure in 1767. Penn State: in the 1760s, 109 degrees C'
+  - id: fax
+    name: Fax
+    fact: The man who thought of it was a clockmaker. He sent pages down a telegraph wire.
+    from: s2
+    read: 'Gizmodo: applied for a patent on May 27, 1843'
+  - id: air-conditioning
+    name: Air conditioning
+    fact: It was made for a printing plant in Brooklyn, to keep the paper from swelling.
+    from: s2
+    read: 'Carrier: installed in the summer of 1902 at Sackett & Wilhelms'
+  - id: credit-card
+    name: Credit card that became Visa
+    fact: A bank in California posted a plastic card to its customers, who had not asked for one.
+    from: d1
+    read: 'History.com: in 1958 customers received a BankAmericard; the first ''true'' credit card. Pay-in-full charge cards came in 1950'
+  opens:
+    id: fax
+    lead: The fax is older than the telephone. It still had to wait for two things.
+    needs:
+    - id: telegraph
+      name: The telegraph
+      why: The picture traveled down a telegraph wire.
+    - id: pendulum-clock
+      name: The pendulum clock
+      why: A swinging pendulum read the page, line by line. Bain knew pendulums from his clocks.
+- week: 1
+  title: What's for dinner?
+  cards:
+  - id: ice-box
+    name: Box kept cold with ice
+    fact: Thomas Moore packed ice round a tin box to carry his butter, and called it a refrigerator.
+    from: s1
+    read: 'Monticello: in 1802 Moore invited Jefferson to view his new refrigerator'
+  - id: ice-cream-churn
+    name: Ice cream maker with a crank
+    fact: Nancy Johnson, a housewife, patented it. The can stands in a mix of ice and salt.
+    from: s1,n:salt-ice-cold
+    read: 'Library of Congress: patent on September 9, 1843'
+  - id: electric-cooker
+    name: Whole dinner cooked by electricity
+    fact: A hotel in Ottawa served it. The oven itself turned out to be a dud.
+    from: s1
+    read: 'Historical Society of Ottawa: 29 August 1892. The page says he did not invent the first electric oven, so the card names the dinner'
+  - id: sliced-bread
+    name: Bread sold in slices
+    fact: It took the inventor about sixteen years. On the way, a fire burned his plans.
+    from: s1
+    read: 'Lemelson-MIT: first loaf sold on July 7, 1928'
+  - id: east-asia-cup-noodles
+    name: Instant noodles in a cup
+    fact: The inventor saw shop managers in America eat his noodles from a cup, with a fork.
+    from: s1
+    read: 'Cupnoodles Museum and Wikipedia: 1971. The hob that stood here had been shown in the 1950s'
+  opens:
+    id: east-asia-cup-noodles
+    lead: The cup is the packet, the pot and the bowl. It had to wait for two things.
+    needs:
+    - id: instant-noodles
+      name: Instant noodles
+      why: It was the same noodle, by the same man. Now it was sold inside a cup.
+    - id: white-foam
+      name: Plastic foam
+      why: The first cup was a light one, made of this foam.
+- week: 1
+  title: A walk down the street
+  cards:
+  - id: paved-road
+    name: McAdam's road of small broken stones
+    fact: Women, boys and old men sat by the road and broke the stones with small hammers.
+    from: s1
+    read: 'Wikipedia, Macadam: elected surveyor of the Bristol roads on 15 January 1816, then the first stretch there. McAdam''s own book for the way it works'
+  - id: underground
+    name: Underground railway
+    fact: The first trains ran on steam, below the street. The ride was not pleasant.
+    from: s2
+    read: 'The Victorian Web: opened on 10 January 1863, the first of its kind'
+  - id: number-plate
+    name: Number plate
+    fact: Horse carriages in Paris had carried name plates for a hundred years already.
+    from: s1
+    read: 'AASHTO Transportation History: Paris Police Ordinance, August 14, 1893'
+  - id: postcode
+    name: Postcode for every town in a country
+    fact: Ukraine had it first, and dropped it after seven years.
+    from: s2
+    read: 'Ukrainian Philatelic and Numismatic Society: introduced in December of 1932, discontinued in 1939. London''s districts of 1857 were parts of one city, so the card names the country'
+  - id: door-camera
+    name: Camera at the front door
+    fact: The camera slid up and down behind peepholes, for tall visitors and for short ones.
+    from: s1
+    read: 'Wikipedia: application of August 1, 1966. Lemelson-MIT: invented in 1966. The patent itself for how it works'
+  opens:
+    id: door-camera
+    lead: Marie Van Brittan Brown wanted to see who was knocking. It had to wait for one thing.
+    needs:
+    - id: camera-tube
+      name: The television camera
+      why: Behind the peepholes slid a camera like the ones used in television.
+- week: 1
+  title: Come out and play
+  cards:
+  - id: line-camera
+    name: Cameras that see if the ball was out
+    fact: Cricket on television had it first. Tennis took it up later.
+    from: s1,s2
+    read: 'Topend Sports: launched in 2001. Older machines watched the line with beams, so the card names the cameras'
+  - id: playground
+    name: Swings in a public park
+    fact: Boys and girls had their own swings. Later the designer told other towns to be careful.
+    from: what,s1
+    read: 'Jon Winder, University of Kent: the 1846 plans for the parks'
+  - id: lawn-tennis
+    name: Lawn tennis, sold in a box
+    fact: Major Wingfield's box held everything you needed, except the lawn.
+    from: s1
+    read: 'International Tennis Hall of Fame: patent of February 23, 1874. Others had played much the same before, so the card names the boxed game'
+  - id: pinball
+    name: Pinball machine
+    fact: An old French parlor game went under glass and got a coin slot.
+    from: s1
+    read: 'The Strong: coin-operated pinball originated in 1931'
+  - id: plastic-brick
+    name: Lego brick with tubes inside
+    fact: The tubes made it grip. A brick from that year still fits a new one.
+    from: s4
+    read: 'Library of Congress: patent application of January 28, 1958. Bricks without tubes are older, so the card names the tubes'
+  opens:
+    id: lawn-tennis
+    lead: People had played tennis indoors for centuries. On grass, it had to wait for two things.
+    needs:
+    - id: stable-rubber
+      name: Rubber that keeps its shape
+      why: The boxed set came with a rubber ball.
+    - id: lawn-mower
+      name: The lawn mower
+      why: It is believed to have led to smooth grass courts. It comes up again on Sunday.
+- week: 1
+  title: Play it again
+  cards:
+  - id: concert-pitch
+    name: One tuning note for a whole country
+    fact: The note had crept higher for forty years. Military bands got the blame.
+    from: s1
+    read: 'Britannica 1911: official standard dating from 1859'
+  - id: jukebox
+    name: Music for a coin
+    fact: In a San Francisco saloon you paid a nickel and listened through a tube.
+    from: what
+    read: 'Wired: installed on Nov. 23, 1889'
+  - id: electric-guitar
+    name: Electric guitar
+    fact: The first to sell well was round with a long neck. They called it the Frying Pan.
+    from: s3
+    read: 'PBS: introduced in 1931. Wikipedia: made for sale from the summer of 1932'
+  - id: distortion-pedal
+    name: Pedal that makes a guitar growl
+    fact: The patent promised the sound of trumpets, trombones and tubas.
+    from: s1
+    read: 'US patent 3,213,181: filed May 3, 1962'
+  - id: compact-disc
+    name: Compact disc
+    fact: It held more than seventy minutes of music. A record held less than forty-five.
+    from: s2
+    read: 'StereoNET: October 1st 1982'
+  opens:
+    id: electric-guitar
+    lead: The strings make only a tiny current. The guitar had to wait for two things.
+    needs:
+    - id: amplifier-valve
+      name: The amplifier
+      why: It makes the tiny current from the strings large.
+    - id: loudspeaker
+      name: The loudspeaker
+      why: It turns the current back into sound.
+- week: 1
+  title: Tidy your desk
+  cards:
+  - id: rubber-eraser
+    name: Rubber eraser
+    fact: Edward Nairne said he picked up rubber by mistake. People used bread crumbs then.
+    from: s1
+    read: 'Wikipedia, Eraser: Priestley writes on April 15, 1770 that Nairne sells it. A suggestion of 1752 was not a product'
+  - id: postage-stamp
+    name: Postage stamp
+    fact: 'The Penny Black soon turned red: people could wash off the red postmark and use it again.'
+    from: s4
+    read: 'Royal Mint Museum: 1840, the world''s first; valid from 6 May 1840'
+  - id: hard-disk
+    name: Hard disk
+    fact: The first one weighed over a ton and held less than four megabytes.
+    from: s1
+    read: 'Computer History Museum: shipped in June 1956'
+  - id: floppy-disk
+    name: Floppy disk
+    fact: One disk held as much as 3,000 punched cards.
+    from: s2
+    read: 'IBM and Computer History Museum: sold and shipped in 1971'
+  - id: usb
+    name: USB plug
+    fact: Seven computer companies sat down together to agree on one plug.
+    from: s1
+    read: 'Wikipedia, USB: released in January 1996'
+  opens:
+    id: rubber-eraser
+    lead: People with a pencil had rubbed out their mistakes with bread. The eraser had to wait for one thing.
+    needs:
+    - id: rubber
+      name: Rubber
+      why: The gum came from trees in South America.
+- week: 1
+  title: Jobs for Sunday
+  cards:
+  - id: gas-meter
+    name: Gas meter
+    fact: Samuel Clegg could not make a dry one work, so he used one with water in it.
+    from: s1
+    read: 'Dictionary of National Biography: patented in 1816'
+  - id: lawn-mower
+    name: Lawn mower
+    fact: Edwin Budding took the idea from a machine that trimmed woolen cloth.
+    from: s1
+    read: 'Science Museum Group: patented in 1830'
+  - id: clothes-peg
+    name: Clothes peg with a spring
+    fact: The wind could not pull the washing out of this one.
+    from: s1
+    read: 'US patent 10,163: October 25, 1853. Pegs without a spring are older, so the card names the spring'
+  - id: linoleum
+    name: Linoleum
+    fact: At first, cloth was dipped in oil once a day, for weeks, until the skin was thick enough.
+    from: s2
+    read: 'Brentford and Chiswick Local History Society: major patent in April 1863'
+  - id: light-switch
+    name: Light switch that snaps
+    fact: 'It snaps for a reason: a slow switch draws a spark, and a spark can start a fire.'
+    from: s2
+    read: 'Heaton History Group: patented in 1884'
+  opens:
+    id: linoleum
+    lead: Frederick Walton saw the skin on a pot of paint and had an idea. It had to wait for one thing.
+    needs:
+    - id: oil-paint
+      name: Oil paint
+      why: The oil in paint dries to a skin, and the skin felt like rubber.
+- week: 2
+  title: Lost down the sofa
+  cards:
+  - id: playing-cards
+    name: Playing cards
+    fact: 'We know the year from a police report: two gamblers were caught with them.'
+    from: s1
+  - id: safety-pin
+    name: Safety pin
+    fact: Walter Hunt made it to pay back fifteen dollars that he owed a friend.
+    from: s2
+  - id: flint-lighter
+    name: Flint for a lighter
+    fact: The pure metal gives no spark. Mix in some iron, and it throws a shower of them.
+    from: s2
+  - id: tv-remote
+    name: TV remote that works by sound
+    fact: The one before it worked by light, and the sun could set it off.
+    from: s1
+    read: 'National Academy of Engineering: introduced in 1956. The one of 1955 worked by light, so the card names the sound'
+  - id: smartphone
+    name: iPhone
+    fact: The first one could not tell where it was by satellite.
+    from: s3
+  opens:
+    id: smartphone
+    lead: A phone with a computer inside had been shown fifteen years before. This one had to wait for two things.
+    needs:
+    - id: mobile-phone
+      name: The mobile phone
+      why: It calls over the same networks that mobile phones already used.
+    - id: lithium-battery
+      name: The light battery
+      why: It has to run all day on something that fits in a pocket.
+- week: 2
+  title: Hold on tight!
+  cards:
+  - id: balloon
+    name: Balloon ride over Paris
+    fact: The two passengers stayed up by forking straw onto a fire below the balloon.
+    from: s2
+  - id: roller-coaster
+    name: Roller coaster at Coney Island
+    fact: At five cents a ride, it paid for itself in three weeks.
+    from: s3
+  - id: autogiro
+    name: Autogiro, half plane and half helicopter
+    fact: Nothing drives the big rotor. It turns freely in the wind and holds the machine up.
+    from: what
+  - id: rocket-belt
+    name: Rocket to wear on your back
+    fact: The first flight lasted thirteen seconds. It never managed more than twenty-one.
+    from: s1,s2
+  - id: more-latin-america-city-cable-car
+    name: Cable cars to the hills of Medellín
+    fact: It is the lift of a ski slope, but people ride it to work.
+    from: n:ski-lift
+  opens:
+    id: roller-coaster
+    lead: The first slides were ramps of ice in Russia. A car on wheels had to wait for one thing.
+    needs:
+    - id: railway
+      name: The railway
+      why: It grew from a coal railway in Pennsylvania that people rode for fun.
+- week: 2
+  title: Stormy weather
+  cards:
+  - id: fresnel-lens
+    name: Lighthouse lens made of glass steps
+    fact: Sailors could see its light from more than twenty miles out at sea.
+    from: s1
+    read: 'Cordouan lighthouse: first lens put up in July 1823'
+  - id: weather-forecast
+    name: Weather forecast in the newspaper
+    fact: Robert FitzRoy had no permission to print it. He did it anyway.
+    from: s3
+  - id: soft-weather-by-hand
+    name: Book that worked out the weather with sums
+    fact: One forecast took six weeks, in an office that was a heap of hay. It came out wrong.
+    from: s2,s4
+  - id: weather-satellite
+    name: Weather satellite
+    fact: It worked for only 78 days and sent home more than 19,000 usable pictures.
+    from: s2
+  - id: soft-many-forecasts
+    name: Same forecast, run dozens of times
+    fact: If all the runs agree, you can trust the forecast. If they drift apart, take a coat.
+    from: what
+  opens:
+    id: weather-satellite
+    lead: Looking down on the clouds had to wait for two things.
+    needs:
+    - id: satellite
+      name: The satellite
+      why: 'It is a satellite with one job: to look at clouds.'
+    - id: tv
+      name: Television
+      why: Its eyes were television cameras, made very small.
+- week: 2
+  title: All aboard
+  cards:
+  - id: locomotive
+    name: Steam engine that pulls a train
+    fact: Seventy men climbed on for the ride, and the engine broke the rails.
+    from: s2,s3
+  - id: interlocking
+    name: Points and signals that cannot disagree
+    fact: Before it, somebody could move the points while a train was still passing over them.
+    from: s2
+  - id: more-south-asia-darjeeling-train
+    name: Little train up to Darjeeling
+    fact: Where the hill is too steep, the train backs up it in a zigzag.
+    from: what
+  - id: bullet-train
+    name: Bullet train
+    fact: Many people in Japan thought that trains were finished, because of cars and planes.
+    from: s3
+  - id: middle-east-two-continent-tunnel
+    name: Train under the sea from Europe to Asia
+    fact: The diggers found a lost harbor with old ships in it, and had to wait four years.
+    from: s3
+  opens:
+    id: locomotive
+    lead: Horses already pulled wagons on rails. The engine had to wait for two things.
+    needs:
+    - id: strong-steam
+      name: Strong steam
+      why: High pressure let a much smaller engine do the same work.
+    - id: boring-mill
+      name: The straight hole
+      why: Strong steam leaks past a piston that does not fit its cylinder.
+- week: 2
+  title: The kettle is on
+  cards:
+  - id: sugar-cube
+    name: Sugar cube
+    fact: The story says that the maker's wife cut her finger on hard sugar, and was furious.
+    from: s1
+  - id: smooth-chocolate
+    name: Chocolate that melts on the tongue
+    fact: The story says that Rodolphe Lindt left a machine running over a weekend.
+    from: s1
+  - id: coffee-filter
+    name: Paper coffee filter
+    fact: Melitta Bentz made the first with a brass pot, a nail and her son's blotting paper.
+    from: s1
+  - id: moka-pot
+    name: Moka pot for the stove
+    fact: Steam in the bottom pushes the water up through the coffee.
+    from: what
+  - id: self-stopping-kettle
+    name: Kettle that switches itself off
+    fact: Its own steam bends a strip of metal, and the strip throws the switch.
+    from: what
+  opens:
+    id: coffee-filter
+    lead: Coffee is an old drink with mud at the bottom. The clean cup had to wait for one thing.
+    needs:
+    - id: wood-paper
+      name: Paper made from trees
+      why: It made paper so cheap that you could use a sheet once and throw it away.
+- week: 2
+  title: Snow day
+  cards:
+  - id: ice-trade
+    name: Ice shipped to the tropics
+    fact: The first load arrived, but nobody there had a place to keep it, and it melted.
+    from: s1
+  - id: ice-rink
+    name: Ice rink with real ice made by machine
+    fact: An older rink had used pig fat and salts. It stank, and it closed.
+    from: s2,s3
+  - id: ski-binding
+    name: Ski held on by a spring cable
+    fact: A Swiss ski racer thought of it. The spring holds your heel down on the way downhill.
+    from: d1,what
+  - id: ice-resurfacer
+    name: Zamboni, the ice-mending machine
+    fact: Before it, five people needed an hour and a half. Now one driver needed fifteen minutes.
+    from: s1,s2
+  - id: snowboard
+    name: Snowboard
+    fact: A father bolted two skis together for his daughters.
+    from: s1
+  opens:
+    id: ice-rink
+    lead: People had skated on frozen ponds for centuries. Ice in the city, whatever the weather, had to wait for one thing.
+    needs:
+    - id: freezing-machine
+      name: The machine that makes cold
+      why: John Gamgee had tried to freeze meat for ships. The same trick froze a floor.
+- week: 2
+  title: Look up!
+  cards:
+  - id: satellite
+    name: Satellite
+    fact: It beeped for three weeks, until its batteries were empty.
+    from: s3
+  - id: moon
+    name: People on the Moon
+    fact: On the way down, the computer gave alarms that nobody expected. They landed anyway.
+    from: s2
+  - id: space-shuttle
+    name: Space shuttle
+    fact: It went up as a rocket and came down as a glider.
+    from: what
+  - id: mars-rover
+    name: Little cart that drove on Mars
+    fact: It landed inside airbags. It was the size of a microwave oven.
+    from: s1,what
+  - id: landing-rocket
+    name: Rocket that lifts satellites and then lands
+    fact: It came down nine kilometers from where it had left, standing up.
+    from: s4
+    read: 'collectSPACE: December 21, 2015. Smaller rockets had landed before, so the card names the satellites'
+  opens:
+    id: moon
+    lead: Only one American had been in space when they set the goal. It had to wait for two things.
+    needs:
+    - id: chip
+      name: The microchip
+      why: The computer on board had to be small and light. It was one of the first made of chips.
+    - id: fuel-cell
+      name: The fuel cell
+      why: It made the power for the trip, and also the drinking water.
+- week: 3
+  title: Cheers!
+  cards:
+  - id: coke-malt
+    name: Pale malt, dried over coke
+    fact: Raw coal would not do. Its smoke gave the beer a foul taste.
+    from: s1
+  - id: brewers-hydrometer
+    name: Book that taught brewers to measure
+    fact: The measuring tool in it was first made for the tax man.
+    from: n:spirits
+  - id: golden-lager
+    name: Golden lager
+    fact: It was first shown at a fair in Plzeň. Lager from Bavaria was brown.
+    from: d1,s1
+  - id: crown-cap
+    name: Crown cap on a bottle
+    fact: The clever part was that it was cheap enough to throw away.
+    from: s2
+  - id: beer-can
+    name: Beer in a can
+    fact: 'The first try, in the same firm, failed: the beer pushed the cans open.'
+    from: s1
+  opens:
+    id: golden-lager
+    lead: Lager from Bavaria was brown. A golden one had to wait for one thing.
+    needs:
+    - id: coke-malt
+      name: Pale malt
+      why: The oven for the pale malt probably came from England. It is the oldest card of today.
+- week: 3
+  title: Play nicely
+  cards:
+  - id: printed-board-game
+    name: Game of the Goose, printed in Rome
+    fact: It asks for no skill at all. Two dice decide everything.
+    from: s1
+  - id: kindergarten-blocks
+    name: Building blocks of the first kindergarten
+    fact: Friedrich Fröbel once sorted crystals in a museum. The blocks are crystals for small hands.
+    from: s1,s3
+  - id: landlords-game
+    name: The board game that became Monopoly
+    fact: Lizzie Magie made it as a warning about wealth. Players liked getting rich.
+    from: s1,s2
+  - id: play-etch-a-sketch
+    name: Etch A Sketch
+    fact: Hardly anybody looked at it at the toy fair. A year later everybody wanted one.
+    from: s3,s4
+  - id: soft-go-champion-beaten
+    name: Computer that beats a Go champion
+    fact: It had learned from people first, and then by playing against itself.
+    from: s2
+  opens:
+    id: play-etch-a-sketch
+    lead: You turn two knobs, and a line appears. The toy had to wait for one thing.
+    needs:
+    - id: aluminium
+      name: Cheap aluminum
+      why: The gray stuff that you draw in is aluminum, ground to dust.
+- week: 3
+  title: Up, up and away
+  cards:
+  - id: hydrogen-balloon
+    name: Balloon filled with hydrogen
+    fact: Jacques Charles guessed wrongly how the first balloon worked, and so made a new kind.
+    from: s1,s2
+  - id: airship
+    name: Airship driven by steam
+    fact: It could be steered only when there was hardly any wind.
+    from: s2
+  - id: lilienthal-glider
+    name: Glider of willow rods and cotton
+    fact: Otto Lilienthal kept his balance by throwing his weight about.
+    from: s4
+  - id: airliner
+    name: DC-3, the airliner that paid its way
+    fact: It began as a sleeper, with fourteen beds.
+    from: s2
+  - id: jumbo-jet
+    name: Jumbo jet
+    fact: It was made of four and a half million parts.
+    from: s2
+  opens:
+    id: hydrogen-balloon
+    lead: It was built in answer to news from another town. It had to wait for two things.
+    needs:
+    - id: sulphuric-acid
+      name: Acid by the ton
+      why: Acid poured on scrap iron gives hydrogen, and he needed a great deal of it.
+    - id: silk
+      name: Silk
+      why: The bag was silk, stitched together and varnished to hold the gas.
+- week: 3
+  title: Whose turn is it?
+  cards:
+  - id: chlorine-bleach
+    name: Bleach that whitens cloth in hours
+    fact: Before it, cloth lay on the grass for months, wet and in the sun.
+    from: s1
+  - id: electric-iron
+    name: Electric iron
+    fact: Houses had electric wires for their lamps. The iron borrowed them.
+    from: n:light-bulb
+  - id: self-working-powder
+    name: Washing powder that needs no rubbing
+    fact: The bleach in it had been sold alone first, and hardly anybody wanted it.
+    from: s3
+  - id: automatic-washer
+    name: Washing machine that does it all
+    fact: You set it and walked away. It filled, washed, rinsed and spun by itself.
+    from: s1,what
+  - id: screw-tap
+    name: Tap with a rubber washer
+    fact: The washer wears out, which is why old taps drip.
+    from: s2
+    read: 'Heritage page on Guest and Chrimes: patent of 1845'
+  opens:
+    id: automatic-washer
+    lead: A machine that washes by itself had to wait for two things.
+    needs:
+    - id: washing-machine
+      name: The electric washing machine
+      why: It turned the clothes, but it could not run the whole wash by itself.
+    - id: electromagnet
+      name: The electromagnet
+      why: Magnets worked by current open and shut the water valves.
+- week: 3
+  title: Are we nearly there yet?
+  cards:
+  - id: air-tyre
+    name: Tire full of air on a child's tricycle
+    fact: A boy had complained about the bumps on the way to school.
+    from: s1
+  - id: model-t
+    name: Ford Model T
+    fact: Farmers ran their sawmills with it.
+    from: s4
+  - id: car-radio
+    name: Motorola radio for the car
+    fact: The sparks of the engine spoiled the sound, until somebody cured it.
+    from: s1
+  - id: seat-belt
+    name: Volvo's seat belt over chest and hips
+    fact: Volvo let every other car maker use the patent for nothing.
+    from: s2
+  - id: self-driving-car
+    name: Car that drove itself across a desert
+    fact: The year before, not one car had finished the race.
+    from: s1
+  opens:
+    id: seat-belt
+    lead: A belt across the chest and the hips, shut with one hand. It had to wait for one thing.
+    needs:
+    - id: car
+      name: The car
+      why: Nils Bohlin had worked on seats for pilots. Volvo hired him to make a belt for cars.
+- week: 3
+  title: We only went in for milk
+  cards:
+  - id: self-service-shop
+    name: Grocery shop where you help yourself
+    fact: If you asked the staff to pick something for you, they politely refused.
+    from: s3
+  - id: shopping-trolley
+    name: Shopping cart
+    fact: Nobody wanted one, so the owner paid people to push them round the shop.
+    from: s2
+  - id: indoor-mall
+    name: Shopping mall with the same mild air all year
+    fact: Its architect came to hate shopping malls.
+    from: s2
+  - id: soft-shop-terminal
+    name: Computer in a record shop, for anyone to use
+    fact: People asked it for flats, music lessons and good bagels.
+    from: s2
+  - id: soft-auction-site
+    name: eBay, where strangers trade
+    fact: The first thing sold on it was a broken laser pointer.
+    from: s1
+    read: 'The founder wrote: launched on Labor Day, 1995. Onsale, a few months older, sold its own goods'
+  opens:
+    id: shopping-trolley
+    lead: Nobody needs a cart when a clerk brings the goods. It had to wait for one thing.
+    needs:
+    - id: self-service-shop
+      name: The shop where you help yourself
+      why: People walked the aisles, and their arms were full.
+- week: 3
+  title: Just five more minutes
+  cards:
+  - id: soft-screen-tennis
+    name: Tennis on a lab's round screen
+    fact: A scientist made it because he thought science shows were dull.
+    from: s1
+  - id: soft-pong
+    name: Pong
+    fact: Two weeks later the bar rang to say it was broken. It was only full of coins.
+    from: s1
+  - id: soft-side-scroller
+    name: Super Mario Bros.
+    fact: The clouds and the grass are the same drawing in two colors.
+    from: s4
+  - id: soft-phone-snake
+    name: Snake on a Nokia phone
+    fact: It was second choice. The makers of Tetris wanted a share of every phone.
+    from: s4
+  - id: soft-block-world
+    name: Minecraft
+    fact: Its maker was busy with another game, until he saw one about digging blocks.
+    from: s1
+  opens:
+    id: soft-pong
+    lead: It looks as simple as a game can be. It had to wait for two things.
+    needs:
+    - id: tv
+      name: Television
+      why: The screen was a cheap television from a shop.
+    - id: chip
+      name: The microchip
+      why: There was no computer inside, only ordinary chips from the shelf.
+- week: 4
+  title: Where did the money go?
+  cards:
+  - id: banknote-west
+    name: Banknote in Europe
+    fact: The largest Swedish coin weighed almost twenty kilos, so paper was welcome.
+    from: s1
+  - id: shared-fund
+    name: One fund for many small savers
+    fact: It came a year after a money crisis. The idea was to share the risk.
+    from: s1,what
+    read: 'Euronext: the first investment fund, 7 July 1774'
+  - id: money-by-wire
+    name: Money sent by telegraph
+    fact: A telegram was not private, so Wells Fargo wrote its money messages in secret code.
+    from: s1
+  - id: africa-gold-coin-savings
+    name: Krugerrand, a gold coin with no price on it
+    fact: Thirteen years later, nine out of ten gold coins sold in the world were this one.
+    from: s3
+    read: 'MoneyWeb and Wikipedia: first struck on 3 July 1967'
+  - id: phone-money
+    name: Money sent by text message in Kenya
+    fact: It was planned for small loans. People used it to send money to their families instead.
+    from: s1
+  opens:
+    id: phone-money
+    lead: In Kenya people sent money home with a bus driver. Something better had to wait for two things.
+    needs:
+    - id: text-message
+      name: The text message
+      why: Each payment is a text.
+    - id: mobile-phone
+      name: The mobile phone
+      why: It runs on the plainest phone. Nobody needed a clever one.
+- week: 4
+  title: One more song
+  cards:
+  - id: tuning-fork
+    name: Tuning fork
+    fact: Before it, players had wooden pipes that changed their note with the weather.
+    from: s2
+  - id: record-disc
+    name: Gramophone record
+    fact: The first ones were glass. Zinc came next, and then hard rubber.
+    from: s4
+    read: 'German patent office: Berliner''s patent of November 8, 1887'
+  - id: loudspeaker
+    name: Loudspeaker with a paper cone
+    fact: Two men worked it out. So did a third, on his own.
+    from: s3
+  - id: synthesizer
+    name: Moog synthesizer
+    fact: Bob Moog did not much want a keyboard on it. He took one from an organ.
+    from: s3
+  - id: soft-song-finder
+    name: Shazam, which names the song
+    fact: You rang a number and held the phone to the music. The answer came as a text.
+    from: s1,n:text-message
+  opens:
+    id: soft-song-finder
+    lead: You hold up a phone, and it names the song. It had to wait for two things.
+    needs:
+    - id: mobile-phone
+      name: The mobile phone
+      why: It needed a microphone that people always had with them.
+    - id: soft-hash-table
+      name: A quick way to look things up
+      why: Each song becomes short codes, so a million songs can be searched at once.
+- week: 4
+  title: Warm and cozy
+  cards:
+  - id: shallow-fireplace
+    name: Fireplace that heats the room, not the sky
+    fact: Count Rumford wrote that he had mended five hundred smoking chimneys himself.
+    from: s3
+  - id: thermostat
+    name: Thermostat with a metal strip that bends
+    fact: It was meant for textile mills. Hardly anybody used it.
+    from: s1,s2
+  - id: vacuum-flask
+    name: Vacuum flask
+    fact: James Dewar never patented it. Thermos did.
+    from: s2
+  - id: latex-foam
+    name: Foam rubber
+    fact: The milk of the rubber tree is whipped up with soap, like cream.
+    from: what
+  - id: rocket-stove
+    name: Rocket stove, a small stove for twigs
+    fact: Its designer went back to what the Romans knew about hot smoke.
+    from: s3
+  opens:
+    id: vacuum-flask
+    lead: It was made to keep things very cold, not to keep tea hot. It had to wait for one thing.
+    needs:
+    - id: better-vacuum
+      name: A better vacuum pump
+      why: Heat crosses air, so the air between the two glasses has to go.
+- week: 4
+  title: Is anybody there?
+  cards:
+  - id: telephone-exchange
+    name: Telephone exchange
+    fact: George Coy built it from carriage bolts, wire and the handles of teapot lids.
+    from: s2
+  - id: sos
+    name: SOS, agreed by many countries
+    fact: It did not stand for any words. People made those up later.
+    from: s1
+  - id: emergency-number
+    name: One number for every emergency
+    fact: A politician asked how a lady with a burglar in the house would remember it.
+    from: s4
+  - id: phone-satellite
+    name: Live TV across the ocean by satellite
+    fact: The satellite was a ball that weighed as much as a grown man.
+    from: s1
+  - id: text-message
+    name: Text message
+    fact: It said "Merry Christmas". The man who got it had no way to answer.
+    from: d1,s1
+  opens:
+    id: telephone-exchange
+    lead: The first telephones came in pairs and could reach only each other. It had to wait for one thing.
+    needs:
+    - id: telephone
+      name: The telephone
+      why: George Coy heard Alexander Graham Bell give a talk in his town.
+- week: 4
+  title: The drawer of everything
+  cards:
+  - id: wood-screw-machine
+    name: Wood screws cut by machine
+    fact: They had blunt ends. You had to make the hole first.
+    from: s2
+  - id: rubber-band
+    name: Rubber band cut from a tube
+    fact: It is a slice of the tube, so it has no join.
+    from: s2
+    read: 'The patent: sealed on March 17, 1845. People in Mexico tied an axe with rubber long before, so the card names the tube'
+  - id: corrugated-board
+    name: Corrugated cardboard for packing
+    fact: Before that, pleated paper was used to line tall hats.
+    from: s1
+    read: 'Wikipedia and the patent: 20 December 1871. A patent of 1856 was for hats, so the card names the packing'
+  - id: wall-plug
+    name: Plug that holds a screw in a wall
+    fact: The story says that the British Museum wanted lamps on its walls without hurting the stone.
+    from: s1
+  - id: super-glue
+    name: Super glue
+    fact: The same team had once thrown it out, because it stuck to everything.
+    from: s1
+  opens:
+    id: wall-plug
+    lead: A screw will not hold in a stone wall. The answer had to wait for one thing.
+    needs:
+    - id: wood-screw-machine
+      name: The wood screw
+      why: The screw pushes the plug open, and the plug grips the wall.
+- week: 4
+  title: Nothing to wear
+  cards:
+  - id: viscose
+    name: Viscose, a thread made from wood
+    fact: The wood turns into an orange liquid first. The same liquid also made clear wrapping.
+    from: what,s4
+    read: 'Science Museum Group: discovered in 1892'
+  - id: sewing-machine
+    name: Elias Howe's sewing machine
+    fact: It was already the fifth sewing machine with an American patent.
+    from: s1
+  - id: rivet-jeans
+    name: Jeans with metal rivets
+    fact: The rivets were lying on the tailor's table. They were meant for horse blankets.
+    from: s2
+  - id: polyester
+    name: Polyester that clothes are made of
+    fact: An American chemist had made threads like it and given them up for nylon.
+    from: n:nylon
+  - id: stretch-fibre
+    name: Stretchy spandex
+    fact: The name is the word "expands" with its letters mixed.
+    from: s4
+  opens:
+    id: stretch-fibre
+    lead: It began as a way to make a lighter girdle. It had to wait for two things.
+    needs:
+    - id: polyester
+      name: Polyester
+      why: Joseph Shivers got there by changing polyester.
+    - id: polyurethane
+      name: Polyurethane
+      why: The stretch comes from polyurethane in the thread.
+- week: 4
+  title: There's nothing on
+  cards:
+  - id: tv
+    name: Television
+    fact: John Logie Baird cut the picture into strips with a spinning disc full of holes.
+    from: s1,s2
+  - id: video-tape
+    name: Video tape
+    fact: The first tries needed so much tape that it ran at six meters a second.
+    from: s1
+  - id: soft-tv-shopping
+    name: Shopping by television from the sofa
+    fact: Michael Aldrich had the idea on a dog walk, while thinking about the dull weekly shop.
+    from: s1
+  - id: soft-coffee-camera
+    name: Camera that watched a coffee pot
+    fact: Later it went on the web, and hundreds of thousands of people looked at the pot.
+    from: s3
+  - id: soft-video-site
+    name: YouTube
+    fact: The first version was a dating site.
+    from: s2
+  opens:
+    id: soft-coffee-camera
+    lead: Nobody likes to climb the stairs to an empty pot. The answer had to wait for two things.
+    needs:
+    - id: local-network
+      name: Computers joined in one building
+      why: Everyone's screen had to reach the computer beside the pot.
+    - id: tv
+      name: Television
+      why: An ordinary video camera did the looking.

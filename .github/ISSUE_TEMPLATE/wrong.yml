@@ -1,0 +1,28 @@
+name: A date or fact is wrong
+description: Something in the tree is not right.
+title: "Wrong: "
+labels: [wrong]
+body:
+  - type: input
+    id: thing
+    attributes:
+      label: Which thing?
+      description: Its name in the tree.
+      placeholder: Basketball
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and what is right?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Where can we read that?
+      description: A link to a page that says so. Leave it empty if you have none.
+      placeholder: https://
+  - type: markdown
+    attributes:
+      value: This form is public. Please write nothing private in it.

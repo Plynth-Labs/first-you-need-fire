@@ -1,0 +1,87 @@
+# Sources of chips: processors, and the making of chips and boards. Wikipedia is cited in the data as `w:Title`.
+mm1: {name: "University of Manchester", title: "Mark 1 story: the Manchester Mark 1", url: "https://curation.cs.manchester.ac.uk/computer50/www.computer50.org/mark1/MM1.html", kind: reference}
+wilkes-53: {name: "Wilkes and Stringer, 1953", title: "Micro-programming and the design of the control circuits in an electronic digital computer", url: "https://research.microsoft.com/~gbell/Computer_Structures_Principles_and_Examples/csp0174.htm", kind: primary}
+ph-control: {name: "Patterson and Hennessy", title: "Historical perspective: control and microprogramming", url: "https://course.ccs.neu.edu/cs3650/ssl/TEXT-CD/Content/COD3e/CDSections/CD5.12.pdf", kind: paper}
+hoi-micro: {name: "History of Information", title: "Maurice Wilkes introduces microprogramming", url: "https://www.historyofinformation.com/detail.php?id=687", kind: reference}
+ibm-stretch: {name: "IBM", title: "The IBM 7030, aka Stretch", url: "https://www.ibm.com/history/stretch", kind: reference}
+hoi-cache: {name: "History of Information", title: "Maurice Wilkes introduces memory caching", url: "https://www.historyofinformation.com/detail.php?id=834", kind: reference}
+liptay: {name: "J. S. Liptay, IBM, 1968", title: "Structural aspects of the System/360 Model 85: the cache", url: "https://www.cs.auckland.ac.nz/courses/compsci703s1c/resources/Liptay.pdf", kind: primary}
+tomasulo-67: {name: "Robert Tomasulo, IBM, 1967", title: "An efficient algorithm for exploiting multiple arithmetic units", url: "https://www.cs.virginia.edu/evans/greatworks/tomasulo.pdf", kind: primary}
+chm-ttl: {name: "Computer History Museum", title: "Standard logic IC families introduced", url: "https://www.computerhistory.org/siliconengine/standard-logic-ic-families-introduced/", kind: museum}
+shirriff-alu: {name: "Ken Shirriff", title: "Inside the vintage 74181 ALU chip", url: "https://www.righto.com/2017/03/inside-vintage-74181-alu-chip-how-it.html", kind: reference}
+chm-mcu: {name: "Computer History Museum", title: "General-purpose microcontroller family is announced", url: "https://www.computerhistory.org/siliconengine/general-purpose-microcontroller-family-is-announced/", kind: museum}
+chm-8bit: {name: "Computer History Museum", title: "The 8-bit generation", url: "https://www.computerhistory.org/revolution/digital-logic/12/284", kind: museum}
+shirriff-dp: {name: "Ken Shirriff", title: "Tracing the roots of the 8086 instruction set to the Datapoint 2200", url: "https://www.righto.com/2023/08/datapoint-to-8086.html", kind: reference}
+spectrum-first: {name: "IEEE Spectrum", title: "The surprising story of the first microprocessors", url: "https://spectrum.ieee.org/the-surprising-story-of-the-first-microprocessors", kind: reference}
+spectrum-6502: {name: "IEEE Spectrum", title: "Chip hall of fame: MOS Technology 6502", url: "https://spectrum.ieee.org/chip-hall-of-fame-mos-technology-6502-microprocessor", kind: reference}
+mensch: {name: "Bill Mensch, IEEE", title: "Q&A with the co-creator of the 6502", url: "https://spectrum.ieee.org/q-a-with-co-creator-of-the-6502-processor", kind: reference}
+kahan-98: {name: "William Kahan, interviewed 1998", title: "An interview with the old man of floating-point", url: "https://people.eecs.berkeley.edu/~wkahan/ieee754status/754story.html", kind: primary}
+shirriff-87: {name: "Ken Shirriff", title: "Extracting ROM constants from the 8087 math coprocessor", url: "https://www.righto.com/2020/05/extracting-rom-constants-from-8087-math.html", kind: reference}
+ibm-risc: {name: "IBM", title: "RISC", url: "https://www.ibm.com/history/risc", kind: reference}
+reg-arm: {name: "The Register, with Wilson and Furber", title: "ARM creators Sophie Wilson and Steve Furber", url: "https://www.theregister.com/2012/05/03/unsung_heroes_of_tech_arm_creators_sophie_wilson_and_steve_furber/?page=3", kind: reference}
+archives-arm: {name: "Archives of IT", title: "Interview with Steve Furber", url: "https://archivesit.org.uk/?p=7334", kind: museum}
+ibm-power4: {name: "IBM", title: "The IBM Power4", url: "https://www.ibm.com/history/power", kind: reference}
+spectrum-multi: {name: "IEEE Spectrum", title: "Multicore CPU: processor proliferation", url: "https://spectrum.ieee.org/multicore-cpu-processor-proliferation", kind: reference}
+smt-97: {name: "Eggers, Emer, Levy, Lo, Stamm and Tullsen, 1997", title: "Simultaneous multithreading: a platform for next-generation processors", url: "https://dada.cs.washington.edu/smt/papers/ieee_micro.pdf", kind: paper}
+sutter: {name: "Herb Sutter, 2005", title: "The free lunch is over", url: "http://www.gotw.ca/publications/concurrency-ddj.htm", kind: primary}
+nyt-tejas: {name: "New York Times, 2004", title: "Intel halts development of 2 new microprocessors", url: "https://www.nytimes.com/2004/05/08/business/intel-halts-development-of-2-new-microprocessors.html", kind: reference}
+arm-big: {name: "Arm", title: "big.LITTLE: balancing power efficiency and performance", url: "https://www.arm.com/technologies/big-little", kind: primary}
+riscv-hist: {name: "RISC-V International", title: "History of RISC-V", url: "https://riscv.org/about/history/", kind: primary}
+moore-65: {name: "Gordon Moore, 1965", title: "Cramming more components onto integrated circuits", url: "https://www.cs.utexas.edu/~fussell/courses/cs352h/papers/moore.pdf", kind: primary}
+chm-moore: {name: "Computer History Museum", title: "Moore's law predicts the future of integrated circuits", url: "https://www.computerhistory.org/siliconengine/moores-law-predicts-the-future-of-integrated-circuits/", kind: museum}
+chm-scaling: {name: "Computer History Museum", title: "Scaling of IC process design rules quantified", url: "https://www.computerhistory.org/siliconengine/scaling-of-ic-process-design-rules-quantified/", kind: museum}
+geom-peddie: {name: "Jon Peddie, Electronic Design", title: "Geometry Engine: the legendary chip that launched SGI", url: "https://www.electronicdesign.com/technologies/embedded-revolution/article/21149941/jon-peddie-research-geometry-engine-the-legendary-chip-that-launched-sgi", kind: reference}
+buck-toms: {name: "Ian Buck, interviewed", title: "Nvidia's Ian Buck talks GPGPU", url: "https://www.tomshardware.com/reviews/ian-buck-nvidia,2393.html", kind: reference}
+buck-next: {name: "The Next Platform", title: "Inside the programming evolution of GPU computing", url: "https://www.nextplatform.com/2015/10/28/inside-the-programming-evolution-of-gpu-computing", kind: reference}
+brook-04: {name: "Buck and others, Stanford, 2004", title: "Brook for GPUs: stream computing on graphics hardware", url: "https://graphics.stanford.edu/papers/brookgpu/", kind: paper}
+tpu-paper: {name: "Jouppi and others, Google, 2017", title: "In-datacenter performance analysis of a Tensor Processing Unit", url: "https://arxiv.org/abs/1704.04760", kind: paper}
+tpu-blog: {name: "Google", title: "An in-depth look at Google's first Tensor Processing Unit", url: "https://cloud.google.com/blog/products/ai-machine-learning/an-in-depth-look-at-googles-first-tensor-processing-unit-tpu", kind: primary}
+tpu-wired: {name: "Wired", title: "Building an AI chip saved Google from building a dozen new data centers", url: "https://www.wired.com/2017/04/building-ai-chip-saved-google-building-dozen-new-data-centers/", kind: reference}
+hbm-joong: {name: "Korea JoongAng Daily", title: "How HBM split the paths of Samsung, AMD and SK hynix", url: "https://www.koreajoongangdaily.com/business/how-hbm-split-the-paths-of-samsung-amd-and-sk-hynix/11975341", kind: reference}
+hbm-kit: {name: "KitGuru", title: "AMD started to work on HBM technology nearly a decade ago", url: "https://www.kitguru.net/components/graphic-cards/anton-shilov/amd-started-to-work-on-hbm-technology-nearly-a-decade-ago/", kind: reference}
+ald: {name: "Riikka Puurunen, 2014", title: "A short history of atomic layer deposition: Tuomo Suntola's atomic layer epitaxy", url: "https://zenodo.org/record/3228179/files/Puurunen-2014-Chemical_Vapor_Deposition.pdf", kind: paper}
+aldmil: {name: "Millennium Technology Prize", title: "How ALD technology made the world lighter", url: "https://millenniumprize.org/news-articles/news/how-ald-technology-made-the-world-lighter/", kind: reference}
+bruel: {name: "European Patent Office", title: "Michel Bruel", url: "https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/michel-bruel", kind: reference}
+smart-ieee: {name: "IEEE Electron Devices Society", title: "Newsletter, April 2019: the Smart Cut", url: "https://www.ieee.org/ns/periodicals/EDS/EDS-APRIL-2019-HTML%202/InnerFiles/LandPage.html", kind: reference}
+bohr: {name: "Mark Bohr, Intel", title: "The invention of uniaxial strained silicon transistors at Intel", url: "https://peertje.daanberg.net/drivers/intel/download.intel.com/pressroom/kits/advancedtech/pdfs/Mark_Bohr_story_on_strained_silicon.pdf", kind: primary}
+bohr-doodle: {name: "Intel", title: "Strained silicon", url: "https://www.intel.com/pressroom/kits/advancedtech/doodle/ref_strain/strain.htm", kind: primary}
+high-k: {name: "Mark Bohr and others, IEEE Spectrum, 2007", title: "The high-k solution", url: "https://spectrum.ieee.org/the-highk-solution", kind: primary}
+chapin: {name: "John Chapin, patent", title: "Sputtering process and apparatus", url: "https://patents.google.com/patent/US4166018A/en", kind: primary}
+magnetron: {name: "VON ARDENNE", title: "Magnetron sputtering: how it began", url: "https://vonardenne.biz/news/magnetron-sputtering-how-it-began-and-how-von-ardenne-became-a-technology-pioneer/", kind: reference}
+wafer-300: {name: "American Vacuum Society, 2000", title: "Adventure of the first 300mm pilot line", url: "https://www2.avs.org/symposium2000/Papers/Paper_MS-WeA3.html", kind: paper}
+chm-turnkey: {name: "Computer History Museum", title: "Turnkey equipment suppliers change industry dynamics", url: "https://www.computerhistory.org/siliconengine/turnkey-equipment-suppliers-change-industry-dynamics/", kind: museum}
+smif: {name: "Chip History Center", title: "Asyst SMIF system", url: "https://www.chiphistory.org/159-asyst-smif-system", kind: museum}
+smif-patent: {name: "Hewlett-Packard, patent", title: "Particle-free dockable interface for integrated circuit processing", url: "https://patents.google.com/patent/US4532970A/en", kind: primary}
+pure-water: {name: "Semiconductor History Museum of Japan", title: "1950's: Ultra pure water", url: "https://www.shmj.or.jp/english/pdf/em/exhibi2414E.pdf", kind: museum}
+prober: {name: "Chip History Center", title: "Electroglas model 131B motorized manual prober", url: "https://www.chiphistory.org/76-electroglas-model-131b-motorized-manual-prober", kind: museum}
+j259: {name: "Chip History Center", title: "Teradyne J259 IC test system", url: "https://www.chiphistory.org/79-teradyne-j259-ic-test-system", kind: museum}
+chm-test: {name: "Computer History Museum", title: "Dedicated semiconductor test equipment enters commercial market", url: "https://www.computerhistory.org/siliconengine/dedicated-semiconductor-test-equipment-enters-commercial-market/", kind: museum}
+two-fine: {name: "Micron Technology, patent", title: "Method for reducing the minimum masking pitch of a photolithographic process", url: "https://patents.google.com/patent/US5328810A/en", kind: primary}
+phase-mask: {name: "IBM, patent", title: "Phase shifting mask for photolithography", url: "https://patents.google.com/patent/AU564369B2/en", kind: primary}
+photocircuits: {name: "Circuits Assembly", title: "Recollection: remembering the beginning of PCB manufacturing", url: "https://circuitsassembly.com/ca/news/293-news/2006-news/13118-recollection-remembering-the-beginning-of-pcb-manufacturing.html", kind: primary}
+hp-holes: {name: "Clyde Coombs, I-Connect007", title: "Hewlett-Packard's adoption, and controversy, of plated through-holes", url: "https://iconnect007.com/article/128028/hewlettpackards-adoptionand-controversyof-plated-throughholes/128031/design", kind: primary}
+hazeltine: {name: "Hazeltine Corporation, patent", title: "Multiplanar printed circuits and methods for their manufacture", url: "https://patents.google.com/patent/GB911718A/en", kind: primary}
+router-60: {name: "DeepPCB", title: "The 60-year routing problem nobody solved", url: "https://deeppcb.ai/the-60-year-routing-problem-nobody-solved/", kind: reference}
+moorby: {name: "Computer History Museum", title: "Philip Moorby", url: "https://computerhistory.org/profile/philip-moorby/", kind: museum}
+mpc: {name: "Lynn Conway, 1981", title: "The MPC adventures", url: "https://ai.eecs.umich.edu/people/conway/VLSI/MPCAdv/MPCAdv.html", kind: primary}
+chang: {name: "IEEE Spectrum", title: "Morris Chang: foundry father", url: "https://spectrum.ieee.org/morris-chang-foundry-father", kind: reference}
+chang-chip: {name: "Chip History Center", title: "Morris Chang and the pure-play foundry", url: "https://www.chiphistory.org/chc_upload/content/pdf/19/1505416825/1505416825.pdf", kind: museum}
+jtag: {name: "Texas Instruments, 1994", title: "A look at boundary scan from a designer's perspective", url: "https://ti.com/lit/an/scta028/scta028.pdf", kind: paper}
+gate-array: {name: "Computer History Museum", title: "Application specific integrated circuits employ computer-aided design", url: "https://www.computerhistory.org/siliconengine/application-specific-integrated-circuits-employ-computer-aided-design/", kind: museum}
+bga-report: {name: "Microprocessor Report, 1993", title: "On chip packages", url: "https://www.cecs.uci.edu/~papers/mpr/MPR/ARTICLES/071203.pdf", kind: reference}
+bga-patent: {name: "Motorola, patent", title: "Leadless pad array chip carrier", url: "https://patents.google.com/patent/US5241133A/en", kind: primary}
+chiplet-next: {name: "The Next Platform", title: "AMD on why chiplets, and why now", url: "https://www.nextplatform.com/2021/06/09/amd-on-why-chiplets-and-why-now", kind: reference}
+chiplet-spec: {name: "IEEE Spectrum, 2023", title: "What AMD learned from its big chiplet push", url: "https://spectrum.ieee.org/chiplet", kind: reference}
+big-chip: {name: "IEEE Spectrum, 2020", title: "Cerebras's giant chip will smash deep learning's speed barrier", url: "https://spectrum.ieee.org/cerebrass-giant-chip-will-smash-deep-learnings-speed-barrier", kind: reference}
+big-chip-facts: {name: "IEEE Spectrum, 2019", title: "6 things to know about the biggest chip ever built", url: "https://spectrum.ieee.org/tech-talk/semiconductors/processors/4-things-to-know-about-the-biggest-chip-ever-built", kind: reference}
+breadboard-had: {name: "Hackaday", title: "Retro gadgets: the 1974 breadboard project", url: "https://hackaday.com/2023/08/29/retro-gadgets-the-1974-breadboard-project", kind: reference}
+breadboard-ada: {name: "Adafruit", title: "Breadboards for beginners: what's up with the name?", url: "https://learn.adafruit.com/breadboards-for-beginners/whats-up-with-the-name.md", kind: reference}
+tcm: {name: "Glenn's Computer Museum", title: "IBM MCM technology", url: "https://www.glennsmuseum.com/items/ibm_mcm/", kind: museum}
+tcm-patent: {name: "IBM, patent", title: "Gas encapsulated cooling module", url: "https://patents.google.com/patent/US3993123A/en", kind: primary}
+noll: {name: "Communications of the ACM, 1971", title: "A. Michael Noll: scanned-display computer graphics", url: "https://cacm.acm.org/author/a-michael-noll", kind: paper}
+branch-report: {name: "Microprocessor Report, 1995", title: "New algorithm improves branch prediction", url: "https://www.cecs.uci.edu/~papers/mpr/MPR/ARTICLES/090405.pdf", kind: reference}
+risc-story: {name: "Berkeley Engineering", title: "Simplify: the RISC story", url: "https://engineering.berkeley.edu/news/2015/05/simplify-the-risc-story/", kind: reference}
+cocke: {name: "IEEE Computer Society", title: "Computer pioneers: John Cocke", url: "https://history.computer.org/pioneers/cocke.html", kind: reference}
+shibuya: {name: "Marc Levenson, Physics Today", title: "Wavefront engineering for photolithography", url: "https://physicstoday.aip.org/features/wavefront-engineering-for-photolithography", kind: paper}
+lee-61: {name: "C. Y. Lee, 1961", title: "An algorithm for path connections and its applications", url: "https://ieeexplore.ieee.org/document/5219222", kind: paper}
+chm-6600: {name: "Computer History Museum", title: "Supercomputers: the CDC 6600", url: "https://www.computerhistory.org/revolution/supercomputers/10/33", kind: museum}

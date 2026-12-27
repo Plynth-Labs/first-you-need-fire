@@ -1,0 +1,785 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>%NAME%</title>
+<!--HEAD-->
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ffffff'/%3E%3Cpath d='M5 25C14 25 13 10 21 10' fill='none' stroke='%23111111' stroke-width='3.4'/%3E%3Ccircle cx='6' cy='25' r='4' fill='%23111111'/%3E%3Ccircle cx='22' cy='10' r='8' fill='%23d92a16'/%3E%3C/svg%3E">
+<style>
+/*FONTS*/
+/*LOOK*/
+/* DESIGN.md holds the reasons. Type is the picture, photographs are large and stand in air, a year is a caption */
+.wrap{max-width:1440px;margin:0 auto;padding:0 var(--side)}
+.soft{color:var(--soft)}
+main:focus{outline:none}
+.key{display:flex;gap:26px;font-size:15px;line-height:1.4;color:var(--soft);padding-top:8px}
+/* never built: gray, with a broken line round it */
+.ghost{border:1.5px dashed var(--never)}
+.never{display:inline-block;color:var(--never);font-weight:600;font-size:15px;white-space:nowrap}
+.never::before{content:"";display:inline-block;width:7px;height:7px;margin:0 9px 1px 2px;border:1.5px solid var(--never);transform:rotate(45deg)}
+.sw{display:inline-flex;align-items:center;gap:12px;min-height:48px;cursor:pointer}
+.sw input{appearance:none;flex:none;width:44px;height:26px;margin:0;border:1.5px solid var(--ink);border-radius:13px;background:none;position:relative;cursor:pointer}
+.sw input::after{content:"";position:absolute;width:16px;height:16px;border-radius:50%;left:4px;top:3.5px;background:var(--ink)}
+.sw input:checked{background:var(--ink)}.sw input:checked::after{left:21px;background:#fff}
+.gem{width:8px;height:8px;border:1.5px solid var(--never);transform:rotate(45deg);margin-left:2px}
+.gapline{display:grid;grid-template-columns:auto 1fr auto;gap:0 12px;align-items:center;margin-top:20px}
+.gapline i{border-top:2px dashed var(--never);position:relative;font:400 16px/1.1 var(--sans);text-align:center;padding-top:8px;transform:translateY(14px)}
+.gapline b{font:600 21px/1.2 var(--say)}
+.gapline small{grid-row:2;color:var(--soft);font-size:15px;line-height:1.3;max-width:9em}.gapline small:last-child{text-align:right;grid-column:3;justify-self:end}
+.gx p+.what{margin-top:16px}.gx h3{font-size:25px;margin-top:32px}.gx h3+p{margin-top:6px}.gx .src{padding:2px 0 4px}.gx dl{margin:6px 0 0}.gx dt{font-weight:600;margin-top:12px}.gx dd{margin:0}
+.ghosts{margin-top:64px;padding:22px 22px 10px}.ghosts h2{font-size:clamp(26px,2.8vw,36px)}.ghosts>p{margin:6px 0 12px;max-width:38em}
+.gcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}.gcs .card{margin-top:0;border-top:0}.ghosts summary{min-height:50px;display:flex;align-items:center;cursor:pointer;font-weight:600}.ghosts .gcs{padding-bottom:12px}
+.card.ghost{border:1.5px dashed var(--never)}.card.ghost a.main{padding:12px 14px}.card.ghost h3{font-size:21px;margin-top:4px}
+.was .label{display:block;color:var(--soft);font-size:15px}
+/* the chart */
+.tree{position:relative}
+.tree canvas{display:block;width:100%;touch-action:pan-y;cursor:pointer;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.zoom{position:absolute;right:0;top:calc(100% + 8px);z-index:2;display:flex;border:1.5px solid #111;background:#fff}.zoom button{width:46px;height:44px;border:0;background:none;font-size:23px;line-height:1}.zoom button+button{border-left:1px solid var(--hair)}
+.key,.told{padding-right:116px}.strip{padding-bottom:4px}.inv .key{min-height:52px}.is-all .zoom{top:auto;bottom:calc(100% + 8px)}.is-all .all-h{padding-bottom:16px}.zoom button:disabled{color:var(--faint);cursor:default}
+.zoom button:not(:disabled):hover{color:var(--fire)}
+.tip{position:absolute;left:0;top:0;z-index:4;width:max-content;max-width:216px;padding:9px 12px 10px;background:#fff;border:1.5px solid #111;color:var(--ink);text-decoration:none;line-height:1.25;pointer-events:none}.tip[hidden]{display:none}
+.tip.held{pointer-events:auto}.tip img{display:block;width:190px;height:auto;max-height:150px;object-fit:cover;margin:-9px -12px 9px;width:calc(100% + 24px);max-width:none}
+.tip b{display:block;font:600 19px/1.15 var(--say);letter-spacing:-.01em}.tip small{display:block;margin-top:3px;font-size:14px;color:var(--soft)}.tip u{display:inline-block;margin-top:7px;font-weight:600;font-size:15px;text-decoration-color:var(--fire);text-decoration-thickness:2px;text-underline-offset:4px}
+/* the front page: one sentence, its picture, the chart */
+.open{padding:clamp(8px,1.6vw,22px) 0 0}
+.hd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,25vw);gap:0 4vw;align-items:start}
+.say{font-size:clamp(33px,4.1vw,64px);line-height:1.18;letter-spacing:-.034em;font-weight:400;text-wrap:pretty}
+.say.mid{font-size:clamp(30px,3.6vw,54px)}.say.long{font-size:clamp(25px,2.6vw,38px);line-height:1.28}
+.say a{font-weight:700;text-decoration:none}.say a:hover{text-decoration:underline;text-decoration-thickness:.05em;text-decoration-color:var(--fire)}.say .last{color:var(--fire)}
+.say span{animation:step .45s calc(var(--k)*.13s) both}@keyframes step{from{opacity:0}}@media(prefers-reduced-motion:reduce){.say span{animation:none}}
+.face{margin:.4vw 0 0}.face img{display:block;width:100%;height:auto;max-height:min(330px,37vh);object-fit:contain;object-position:right top}.face figcaption{text-align:right}
+.under{display:flex;align-items:center;gap:14px 44px;padding-top:14px}.under .lead{flex:1;font-size:18.5px;line-height:1.45;max-width:31em}
+.wander{display:flex;gap:12px;flex:none}
+.seek{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 4px;border:0;border-bottom:1.5px solid #111;background:#fff;color:var(--soft);text-align:left;width:250px}.seek:hover{border-color:var(--fire);color:var(--ink)}
+.seek svg{flex:none}
+.back{margin-top:20px}.first.low{display:flex;flex-direction:column}.low .under{order:3}.tight .say{font-size:min(3.1vw,46px)}
+.told{min-height:2.9em;padding-top:12px;font:400 clamp(19px,1.75vw,25px)/1.42 var(--say);letter-spacing:-.012em;max-width:52em}.told a{font-weight:600}.told .soft{font-size:.86em}
+/* each step with its reason, and the photograph where there is one */
+.whys{display:grid;gap:44px clamp(20px,2.6vw,38px);margin-top:28px;align-items:start}
+.whys li{min-width:0}.whys ol,.whys{list-style:none;padding:0}
+.whys figure{margin:20px 0 0}.whys img{display:block;width:100%;height:auto;max-height:340px;object-fit:contain;object-position:left top}
+.whys h3{font-size:24px;font-weight:400;line-height:1.24}.whys h3 b{font-weight:700}.whys p{margin-top:9px;line-height:1.5}
+.whys small{display:block;color:var(--soft);font-size:14.5px;margin-top:7px}
+.block{padding:clamp(72px,8vw,124px) 0 0}main>.block:last-of-type{padding-bottom:72px}
+.take,.block h2{font-size:clamp(33px,4.2vw,62px);font-weight:600}
+.take{margin-top:clamp(72px,8vw,124px)}
+.take+p,.block h2+p{margin-top:12px;max-width:34em;font-size:19px}
+/* the trips */
+.tours{display:grid;gap:44px clamp(20px,2.6vw,38px);margin-top:30px}
+.tour{display:flex;flex-direction:column;color:var(--ink);text-decoration:none}
+.tour img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
+.tour span{display:block;padding:13px 0 4px}
+.tour b{display:block;font:600 25px/1.16 var(--say);letter-spacing:-.018em;text-wrap:balance}
+.tour i{display:block;font-style:normal;color:var(--soft);font-size:15px;margin-top:6px}
+.tour:hover b,.thread:hover h3,.doors a:hover b,.doors button:hover b{text-decoration:underline;text-decoration-color:var(--fire);text-decoration-thickness:2px}
+.doors{display:grid;gap:26px 38px;margin:clamp(64px,7vw,100px) 0 0}
+.doors a,.doors button{display:flex;flex-direction:column;padding:0;border:0;background:none;text-align:left;text-decoration:none;color:var(--ink)}
+.doors b{display:block;font:600 30px/1.12 var(--say);letter-spacing:-.022em}.doors span{display:block;margin-top:8px;color:var(--soft);line-height:1.45;max-width:26em}
+/* a touched dot on the front page: its card stands where the chart is empty, or under the chart */
+.tip.bare{max-width:250px}.under-dot a{display:flex;gap:14px;align-items:center;min-height:56px;margin-top:34px;padding:9px 12px;border:1.5px solid #111;text-decoration:none;line-height:1.25;max-width:460px}.under-dot:empty{display:none}
+.under-dot img{flex:none;width:84px;height:64px;object-fit:cover}.under-dot div{flex:1;min-width:0}.under-dot b{font:600 20px/1.15 var(--say);letter-spacing:-.01em}.under-dot small{display:block;margin-top:3px;font-size:14px;color:var(--soft)}.under-dot u{flex:none;font-weight:600;font-size:16px;text-decoration-color:var(--fire);text-decoration-thickness:2px;text-underline-offset:4px}
+body.is-front{overflow-anchor:none}
+.pick{position:sticky;bottom:0;z-index:5;margin-top:10px;padding:10px 0 calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1.5px solid #111}
+.pick .wrap{display:flex;gap:14px;align-items:center;min-height:62px}
+.pick p img{float:left;width:auto;height:64px;max-width:110px;object-fit:cover;margin-right:14px}
+.pick p{flex:1;line-height:1.35}.pick p b{font:600 20px/1.2 var(--say)}
+.all-h{padding:clamp(14px,2vw,28px) 0 14px}.all-h .gsw{display:flex;align-items:center;gap:4px 18px;flex-wrap:wrap}.all-h .gsw p{margin:0;padding:0;font-size:15.5px}.all-h h1{font-size:clamp(34px,4.4vw,64px)}.all-h p{margin-top:8px;font-size:19px;max-width:40em}
+.threads{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:48px clamp(20px,2.6vw,38px);margin-top:30px}
+.thread{display:flex;flex-direction:column;text-decoration:none}
+.thread img,.thread svg{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 22%;display:block}
+.thread div{padding:13px 0 0}
+.thread h3{font-size:25px}
+.thread p{margin-top:6px;line-height:1.48}
+.waits{list-style:none;margin:24px 0 0;padding:0;max-width:60em}
+.waits a{display:grid;grid-template-columns:minmax(0,1fr) 130px;gap:4px 24px;padding:15px 0;border-top:1px solid var(--hair);text-decoration:none;align-items:baseline;line-height:1.48}
+.waits .yr{order:2;color:var(--soft);font-size:15px;text-align:right}
+.waits .never{display:block;white-space:normal;margin-top:3px}
+.waits small{font-size:15px;margin-left:.3em}
+.waits b{font:600 23px/1.2 var(--say);letter-spacing:-.012em}
+@media(max-width:480px){.waits a{grid-template-columns:1fr;gap:3px}.waits .yr{order:0;text-align:left}}
+.shelves{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:0 38px;margin-top:14px}
+.shelves a{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:50px;padding:7px 0;border-top:1px solid var(--hair);text-decoration:none;font-size:18px;line-height:1.2}
+.shelves span,.shelf summary span,.chips.big span{color:var(--soft);font-size:15px}
+.shelves a:hover,.list a:hover b,.waits a:hover b,.chips.big a:hover{text-decoration:underline;text-decoration-color:var(--fire);text-decoration-thickness:2px}
+.shelf{border-top:1px solid var(--hair)}.shelf:first-of-type{margin-top:20px}.shelf:last-of-type{border-bottom:1px solid var(--hair)}
+.shelf summary{display:flex;justify-content:space-between;align-items:center;min-height:64px;cursor:pointer;font:600 25px/1.1 var(--say);list-style:none}.shelf summary span{font-family:var(--sans);font-weight:400}
+.shelf summary::-webkit-details-marker{display:none}
+.shelf[open]{padding-bottom:18px}.shelf .shelves{margin-top:0}
+.rest{min-height:46px;margin:12px 0 10px;padding:0 18px;border:1.5px solid #111;background:none;font-weight:600}.rest:hover{border-color:var(--fire);color:var(--fire)}
+.sweep{font-size:19px;font-family:var(--sans);font-weight:600;letter-spacing:0;padding:26px 0 8px;border-top:1px solid var(--hair)}
+.rows+.rest{margin:-14px 0 26px}
+.layer{padding:0 0 26px}.layer h2{font-size:clamp(28px,3vw,40px)}
+.partsrc{padding:0 0 8px}.partsrc .src,.chart .src{padding:0}.partsrc .src+.src{margin-top:0}.figs{display:flex;flex-wrap:wrap;gap:10px 30px;margin-top:8px}.figs span{color:var(--soft);font-size:15px}.figs b{display:block;font:600 24px/1.2 var(--say);color:var(--ink)}
+.block h3.sub{font-size:25px;margin-top:38px}
+.ages{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:34px 38px;margin-top:28px}
+.ages a{text-decoration:none}
+.ages h3{font-size:26px}.ages span{display:block;margin-top:4px;font-size:15.5px}.ages a:hover h3{text-decoration:underline;text-decoration-color:var(--fire)}
+.block .huge{font-size:clamp(44px,8vw,122px);line-height:.98;letter-spacing:-.045em;font-weight:700;max-width:10em}.block .huge+p{margin-top:16px}
+/* one invention */
+.inv{padding:0 0 60px}
+.plate{display:grid;gap:14px 5vw;align-items:end;padding:clamp(18px,3vw,44px) 0 clamp(22px,2.6vw,36px)}
+.plate .yr{color:var(--soft);font-size:16px;line-height:1.4}
+.inv h1{font-size:clamp(46px,8.4vw,128px);line-height:.96;letter-spacing:-.05em;margin:6px 0 0 -.03em;overflow-wrap:normal}.inv h1.long{font-size:clamp(38px,5.9vw,90px);line-height:1}
+@media(max-width:350px){.inv h1:not(.long),.block .huge{font-size:38px}}
+.inv .what{font:400 clamp(21px,2.05vw,30px)/1.38 var(--say);letter-spacing:-.014em;max-width:24em;margin-top:clamp(18px,2.3vw,34px)}
+.plate figure{margin:0}.plate figure img{display:block;width:100%;height:auto;max-height:min(64vh,560px);object-fit:contain;object-position:right bottom}
+figcaption{font-size:14px;line-height:1.45;color:var(--soft);margin-top:9px}
+.strip{margin-top:4px}
+.pair{display:grid;gap:56px 6vw;margin-top:44px}.pair>*,.cols>*{min-width:0}
+.side h2{font-size:clamp(26px,2.75vw,40px);line-height:1.12}.side h2+p{color:var(--soft);margin-top:8px}.side h2.want{margin-top:52px}
+.card{display:block;position:relative;margin-top:26px}
+.card a.main{display:block;text-decoration:none;min-height:48px}
+.card h3{font-size:26px}.card a.main:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-decoration-color:var(--fire)}
+.card .d{font:400 15px/1.3 var(--sans);letter-spacing:0;color:var(--soft);margin-left:.35em}.card .d.one{white-space:nowrap}
+.card .why{padding-top:5px;line-height:1.5;font-size:19px;max-width:33em}
+.src{display:block;padding:3px 0 5px;font-size:14px;line-height:1.45;color:var(--soft)}
+.src a{padding:9px 0}
+.src+.src{margin-top:-6px}
+.quote{display:inline-block;min-height:40px;margin-left:4px;padding:0 8px;vertical-align:middle;background:none;border:0;color:var(--ink);font-weight:600;font-size:14px}.quote:hover{color:var(--fire)}
+.src q{display:block;font:italic 400 18px/1.5 var(--say);color:var(--ink);padding:2px 0 8px;max-width:36em}
+.tale{display:grid;gap:40px 6vw;margin-top:clamp(56px,6vw,90px)}.tale h2{font-size:clamp(26px,2.75vw,40px)}
+.inv .story{font:400 clamp(20px,1.65vw,24px)/1.56 var(--say);letter-spacing:-.008em;margin-top:14px;max-width:33em}
+.note{margin-top:20px;max-width:38em}.note b{font-weight:600}
+details.all{margin-top:26px;border-top:1px solid var(--hair)}
+details.all>summary{min-height:50px;display:flex;align-items:center;cursor:pointer;font-weight:600}
+details.all h3{font-size:19px;margin:14px 0 2px}
+.also{margin-top:32px}.also h3{font-size:22px}.also p{line-height:1.45}
+.chips{display:flex;flex-wrap:wrap;gap:0 22px;margin-top:8px}
+.chips a{display:inline-flex;align-items:center;min-height:44px;line-height:1.2;text-decoration-color:#0005}
+.chips.big{margin-top:22px;gap:4px 34px}.chips.big a{min-height:50px;font:600 clamp(22px,2.3vw,32px)/1.15 var(--say);letter-spacing:-.018em;gap:8px;text-decoration:none}.chips.big span{font-family:var(--sans);font-weight:400;letter-spacing:0}
+.list{list-style:none;margin:6px 0 0;padding:0}
+.list a{display:grid;grid-template-columns:minmax(0,46em) auto;gap:2px 24px;justify-content:space-between;padding:13px 0;border-top:1px solid var(--hair);text-decoration:none;align-items:baseline}
+.list li:first-child a{border-top:0}
+.list .y{order:2;color:var(--soft);font-size:15px;text-align:right}
+.list b{font:600 21px/1.2 var(--say);letter-spacing:-.01em}
+.list small{display:block;font-size:16.5px;line-height:1.45;color:var(--soft);margin-top:2px}
+@media(max-width:700px){.list a{grid-template-columns:minmax(0,1fr) auto;gap:2px 14px}.list .y{max-width:7em}}
+/* the way back */
+.road{margin-top:clamp(64px,7vw,100px)}
+.road h2{font-size:clamp(28px,3.4vw,50px)}
+.road ol{list-style:none;margin:16px 0 0;padding:0;max-width:62em}
+.road li>a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 24px;padding:13px 0;border-top:1px solid var(--hair);text-decoration:none;align-items:baseline}
+.road .y{order:2;color:var(--soft);font-size:15px;text-align:right}
+.road b{font:600 23px/1.18 var(--say);letter-spacing:-.012em}.road li>a:hover b{text-decoration:underline;text-decoration-color:var(--fire);text-decoration-thickness:2px}
+.road small{display:block;font-size:17px;line-height:1.45;margin-top:2px}
+.road li.turn{padding:13px 0;border-top:1px solid var(--hair);color:var(--fire);font-weight:600;font-size:16px}
+.road.long li>a{padding:7px 0}.road.long b{font-size:20px}
+.chart{margin-top:30px}
+.chart h3{font-size:22px}
+.chart svg{width:100%;height:auto;display:block;margin-top:6px}
+.chart text{font:400 14px var(--sans);fill:var(--ink)}
+.step{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 16px;margin-top:60px;border-top:1px solid var(--hair)}
+.step a{flex:1;min-width:min-content;max-width:100%;padding:16px 0;text-decoration:none;min-height:60px;font:600 20px/1.25 var(--say)}
+.step a:hover{text-decoration:underline;text-decoration-color:var(--fire)}
+.step a+a{text-align:right}
+/* no word is cut in the middle: a door is never narrower than its longest word, and two that do not fit beside each other stand under each other. On a phone the field stands under the two others */
+@media(max-width:700px){.step>:nth-child(2):not(:last-child){order:1;flex-basis:100%}}
+.step small{display:block;color:var(--soft);font:400 15px/1.5 var(--sans)}
+/* a thread */
+.th-open{padding:clamp(24px,3.6vw,54px) 0 40px}
+.th-open h1{font-size:clamp(44px,8vw,122px);max-width:10em;line-height:.98;letter-spacing:-.045em}
+.th-open p{font:400 clamp(21px,2vw,29px)/1.42 var(--say);max-width:29em;margin-top:22px}
+.stop{padding:0 0 clamp(44px,5vw,76px)}
+.stop .wrap{display:grid;gap:14px 5vw;align-items:start}
+.stop h2{font-size:clamp(30px,4vw,58px)}.stop .yr{color:var(--soft);font-size:16px}
+.stop p{max-width:33em;font-size:20px}
+.stop img{width:auto;height:auto;max-width:100%;max-height:520px;display:block}
+.stop .more{display:inline-flex;align-items:center;min-height:48px;margin-top:6px;font-weight:600}
+.gap{color:var(--soft);font-size:16px}
+/* the guided trips: a drawing of what fed what, a picture and a few words for each stop */
+.trip{display:flex;flex-direction:column;min-height:calc(100vh - 53px);min-height:calc(100dvh - 53px);touch-action:pan-y}
+.tmap{position:relative;flex:none;height:var(--map,clamp(150px,27vh,240px));overflow:hidden;border-bottom:1px solid var(--hair)}
+.fin{position:absolute;inset:0 0 auto;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.fin svg{position:absolute;left:0;top:0;overflow:visible}
+.fin .way path{fill:none;stroke:var(--hair);stroke-width:1.5}.fin .way polygon{fill:var(--hair)}
+.fin .way.seen path{stroke:#111;stroke-width:2}.fin .way.seen polygon{fill:#111}
+.fin .way.lit path{stroke:var(--fire);stroke-width:3.5}.fin .way.lit polygon{fill:var(--fire)}
+.fin a{position:absolute;display:flex;align-items:center;justify-content:center;text-align:center;padding:2px 1px;border:1.5px solid #111;background:#fff;color:#111;font:600 14px/1.08 var(--say);letter-spacing:-.012em;text-decoration:none;overflow-wrap:normal}.fin a span{min-width:0}.fin.sizing a{border-width:3px}.fin.sizing a:not(.goal){font-weight:700}
+.fin a:hover{border-color:var(--fire)}
+.fin a.near{border:3px solid #111}
+.fin a.blank{border:1.5px dashed var(--faint);background:#fff;pointer-events:none}.fin a.blank span{visibility:hidden}
+.fin a.now{background:var(--fire);border:3px solid var(--fire);color:#fff;font-weight:700}
+.fin a.goal{font-weight:700;font-size:19px;line-height:1.05}
+.stopcard{flex:1;padding:12px 20px 14px;background:#fff}
+.stopcard figure{margin:0 0 10px}
+.stopcard figure img{display:block;width:100%;height:var(--pic,clamp(96px,12.5vh,250px));object-fit:cover;object-position:50% 35%}
+.stopcard figure img.whole{object-fit:contain;object-position:left center}
+.stopcard figcaption{font-size:13.5px;margin-top:3px;line-height:1.3}
+.stopcard .yr{color:var(--soft);font-size:15.5px;line-height:1.35}
+.stopcard h1{font-size:var(--head,clamp(31px,4.1vw,60px));line-height:1;margin-top:3px}
+.stopcard .words{font-size:var(--tell,19px);line-height:1.42;margin-top:9px;max-width:32em}
+.stopcard .line{font-size:15px;color:var(--soft);line-height:1.35}
+.stopcard .how{margin-top:9px;font:400 18px/1.4 var(--say)}
+.stopcard .how a{display:inline-block;padding:8px 0;margin:-1px 0;font-weight:600}
+.stopcard .meet{margin:12px 0 0;padding:0;list-style:none}.stopcard .meet li{padding:7px 0;border-top:1px solid var(--hair)}
+.stopcard .more{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.tbar{position:sticky;bottom:0;z-index:5;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;padding:10px 20px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--hair)}
+.tbar .go{min-height:50px;justify-content:center}
+.tbar .on{min-width:118px}
+.tbar .off{visibility:hidden}
+/* one mark for each stop, full when the walk has come to it */
+.marks{display:flex;gap:5px;justify-content:center;align-items:center;height:12px}.marks i{flex:0 1 9px;aspect-ratio:1;border:1.5px solid var(--faint);border-radius:50%}.marks i.done{background:#111;border-color:#111}.marks i.done:not(:has(+.done)){background:var(--fire);border-color:var(--fire)}
+/* the last page: the whole drawing, under the last words on a phone and beside them on a wide screen */
+.trip.whole .tmap{order:1;height:auto;border-bottom:0}.trip.whole .stopcard{flex:none}.trip.whole .tbar{order:2;margin-top:auto}
+.backto{position:sticky;bottom:0;z-index:6;display:flex;align-items:center;justify-content:center;min-height:56px;padding:8px 20px calc(8px + env(safe-area-inset-bottom));background:#111;color:#fff;font-weight:600;text-align:center;line-height:1.25}
+@media(min-width:900px){
+ .tours{grid-template-columns:repeat(var(--c),minmax(0,1fr))}
+ .whys{grid-template-columns:repeat(var(--c),minmax(0,1fr))}
+ .trip{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(400px,1fr);grid-template-rows:1fr auto;height:calc(100vh - 53px);min-height:540px}
+ .trip .tmap{height:auto;grid-row:1/3;order:0;border-bottom:0;border-right:1px solid var(--hair)}.fin a{font-size:17px}.fin a.goal{font-size:25px}.stopcard{padding:22px 34px 16px;overflow-y:auto}.stopcard figure img{height:var(--pic,min(40vh,400px))}.stopcard .words{font-size:20px}.tbar{padding-inline:34px}
+ .doors{grid-template-columns:repeat(3,1fr)}
+ .plate.pic figcaption{text-align:right}.plate.pic{grid-template-columns:minmax(0,1fr) minmax(0,38vw)}
+ .pair{grid-template-columns:repeat(2,minmax(0,1fr))}.kinds{grid-template-rows:auto 1fr}.kinds>.was,.kinds>.mid{grid-column:1}.kinds>.led{grid-area:1/2/3/3}.kinds>.beside{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 6vw;align-items:start}.beside:empty{display:none!important}.beside>.chart{margin-top:0}
+ .tale{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}
+ .stop .wrap.pic{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}.stop .wrap.pic>figure,.stop .wrap.pic>img{grid-area:1/2/4/3}
+}
+@media(max-width:899px){
+ /* the chart comes straight after the sentence; the picture has its place under it */
+ .first{display:flex;flex-direction:column}.hd{display:contents}#face{order:5}.face{margin:22px 0 0}.face img{max-height:none}.face figcaption{text-align:left}
+ .open{padding-top:0}
+ .tight .say{font-size:25px;line-height:1.24}
+ .say{line-height:1.19}.under{display:block;padding-top:14px}.under .lead{font-size:16.5px;line-height:1.42}.wander{margin-top:12px}.wander .go{padding:0 13px;font-size:16px}.seek{font-size:15.5px;flex:1 1 0;min-width:0;width:auto;white-space:nowrap;gap:7px}
+ .back{margin-top:16px}
+ .tours{display:block}
+ .tours .tour{position:relative;min-height:104px;display:flex;flex-direction:row;align-items:center;padding:10px 0 10px 134px;border-top:1px solid var(--hair)}
+ .tours .tour img{position:absolute;left:0;top:10px;width:118px;height:calc(100% - 20px);aspect-ratio:auto}
+ .tours .tour span{min-width:0;padding:0}.tours .tour b{font-size:21px}
+ .road li>a{grid-template-columns:1fr;gap:1px}.road .y{order:0;text-align:left;font-size:14px}
+}
+body:has(#trip) .site,body:has(#trip) #aspage:not(.end){display:none}
+#aspage{display:flex;align-items:center;min-height:46px;padding:0 var(--side);max-width:1440px;margin:0 auto;font-size:15.5px}#aspage[hidden]{display:none}
+@media(max-width:389px){.pick p{font-size:15px;line-height:1.25}.seek svg{display:none}.wander{flex-wrap:wrap}.seek{white-space:nowrap;min-width:min-content}}
+/* where all else is not enough, the picture of a stop goes under its words */
+.trip.late .stopcard{display:flex;flex-direction:column}.trip.late figure{order:1;margin:10px 0 0}.trip.late .more{align-self:flex-start}
+/* and then what the stop was needed for: the drawing over the words shows it too */
+.trip.after .how,.trip.after .more{order:1}.trip.after figure{order:2}
+/* through time */
+.age-h{padding:clamp(22px,3.4vw,50px) 0 30px}
+.age-h h2{font-size:clamp(46px,8.4vw,128px);line-height:.96;letter-spacing:-.05em;font-weight:700}
+.age-h .yr{color:var(--soft);font-size:16px}
+.age-h .lead{font:400 clamp(21px,2.05vw,30px)/1.4 var(--say);max-width:27em;margin-top:18px}
+.gal{display:grid;grid-template-columns:repeat(var(--c),minmax(0,1fr));gap:26px clamp(20px,2.6vw,38px);align-items:end;margin:4px 0 34px}.gal a{text-decoration:none}.gal img{display:block;width:100%;height:auto;max-height:440px;object-fit:contain;object-position:left bottom}.gal>div>a{display:block;padding:11px 0 8px}.gal b{display:block;font:600 21px/1.2 var(--say)}
+@media(max-width:700px){.gal{grid-template-columns:1fr}.gal img{max-height:380px}.gal>:nth-child(n+3){display:none}}
+.jump{display:flex;gap:0;overflow-x:auto;scrollbar-width:none;position:sticky;top:52px;z-index:8;background:#fff;border-bottom:1px solid var(--hair);padding:0 calc(var(--side) - 12px)}
+.jump a{flex:0 0 auto;display:flex;align-items:center;min-height:46px;padding:0 12px;text-decoration:none;font-size:15px;color:var(--soft);white-space:nowrap}
+.jump a:focus-visible{outline-offset:-5px}.jump a[aria-current]{color:var(--ink);font-weight:600;box-shadow:inset 0 -3px var(--fire)}
+.rows{position:relative;list-style:none;margin:0;padding:0 0 26px}
+.rows svg{position:absolute;left:0;top:0;pointer-events:none}
+.rows a{display:flex;align-items:center;gap:10px;height:56px;text-decoration:none;padding-left:var(--rail);line-height:1.2}
+.rows .n{font:600 20px/1.1 var(--say);letter-spacing:-.01em;flex:1;min-width:0}
+.rows .y{color:var(--soft);font-size:15px;text-align:right;white-space:nowrap}
+.rows a:hover .n{text-decoration:underline;text-decoration-color:var(--fire)}
+@media(min-width:900px){.rows a{gap:26px}.rows .n{flex:0 0 310px}.rows .w{flex:1;color:var(--soft);font-size:16.5px;line-height:1.3;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+ .rows .y{flex:0 0 150px;white-space:normal;line-height:1.25}}
+/* after the rules above, or their nowrap wins and the long dates of the first age pass the edge of a phone */
+@media(max-width:899px){.rows .w{display:none}.rows .y{white-space:normal;max-width:104px;line-height:1.2}.rows .n{min-width:min-content}}
+.linekey{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:14px}
+.linekey button{min-height:44px;padding:0;border:0;background:none;color:var(--soft)}
+.linekey button:hover{color:var(--fire)}.linekey button[aria-pressed=true]{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-color:var(--fire);text-decoration-thickness:3px;text-underline-offset:7px}
+@media(max-width:700px){.linekey{flex-wrap:nowrap!important;overflow-x:auto;margin-inline:-20px;padding:4px 20px 8px}.linekey button{flex:none}}
+/* find */
+dialog{border:0;padding:0;margin:0;width:100%;max-width:none;height:100%;max-height:none;background:#fff;color:#111}
+dialog .wrap{padding-top:14px;max-width:820px}
+dialog form{display:flex;gap:10px;position:sticky;top:0;z-index:1;background:#fff;padding:6px 0 12px}
+dialog input{flex:1;min-width:0;font:400 26px/1.2 var(--say);min-height:58px;padding:0;border:0;border-bottom:2px solid #111;border-radius:0;background:#fff;color:inherit;appearance:none}dialog input:focus-visible{outline:0;border-color:var(--fire)}
+dialog input::placeholder{color:var(--soft);opacity:1}
+dialog button{min-height:52px;padding:0 12px;border:0;background:none;font-weight:600}
+dialog li a{display:block;padding:12px 0 13px;border-bottom:1px solid var(--hair);text-decoration:none}
+dialog li b{font:600 22px/1.15 var(--say)}
+dialog li .y{float:right;margin-left:14px;color:var(--soft);font-size:15px}
+dialog li small{display:block;font-size:16.5px;line-height:1.45;color:var(--soft)}
+dialog mark{background:none;color:var(--fire);font-weight:600}
+dialog li.on a{outline:2px solid var(--fire);outline-offset:-1px;margin-inline:-12px;padding-inline:12px}
+dialog .say{font:400 16px/1.5 var(--sans);letter-spacing:0;padding:4px 0 8px;color:var(--soft)}
+dialog ul{list-style:none;margin:0;padding:0 0 60px}
+@media(max-width:700px){.pick .wide{display:none}.pick p img{height:58px;width:38px;margin-right:9px}.pick p{font-size:14.5px}.pick p b{font-size:17px}.pick .go{font-size:16px}}
+@media(max-width:700px){.all-h p{font-size:16px;line-height:1.42}.all-h .gsw p.soft{display:none}.all-h .gsw p.key{padding:8px 0}}
+@media(max-width:480px){.pick .wrap{gap:8px}.pick .go{padding:0 13px}}
+</style>
+</head>
+<body>
+<nav class="top"><div class="wrap"><a class="home" href="#">%NAME%</a><a class="w" href="#time">Time</a><a class="w" href="#fields">Fields</a><a href="stories/">Stories</a><a href="game/">Game</a><button id="find">Find</button></div></nav>
+<main id="m" tabindex="-1"><!--PLAIN--></main>
+<!--FOOT-->
+<dialog id="dlg" aria-label="Find an invention"><div class="wrap"><form method="dialog"><input id="q" type="search" placeholder="Paper, iPhone, Turing, Baghdad, 1969" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Find an invention"><button value="close">Close</button></form><p class="say" id="hsay" role="status"></p><ul id="hits"></ul></div></dialog>
+<script>
+const undo=async t=>JSON.parse(await new Response(new Blob([Uint8Array.from(atob(t),c=>c.charCodeAt(0))]).stream().pipeThrough(new DecompressionStream('gzip'))).text());
+let D;
+</script>
+<script type="text/plain" id="code">
+const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+/* what opens first: names, years and links. The rest comes one field at a time. */
+const A=D.n.map((x,i)=>({i,id:x[0],name:x[1],y:x[2],short:x[3],li:x[4],f:x[5],approx:x[6],about:x[6]&&/^(AD )?\d/.test(x[3])&&!/century/.test(x[3]),needs:x[7],wants:x[8]||[],kids:[],wished:[]})), N=new Map(A.map(n=>[n.id,n]));
+A.forEach(n=>{n.a=D.from_.findLastIndex(y=>n.y>=y);n.needs.forEach(p=>A[p].kids.push(n.i));n.pic=D.pics[n.id]});
+/* never built: kept apart from A, so that no count of the true tree holds one */
+const G=(D.missed||[]).map(x=>{const i=A.findIndex(n=>n.y>x[2]);return{gh:1,id:x[0],name:x[1],y:x[2],short:x[3],li:x[4],gap:x[5],r:A[x[6]],ry:x[7],where:x[8],what:x[9],needs:x[10],v:x[11],play:x[12],at:i<0?A.length-1:i,a:D.from_.findLastIndex(y=>x[2]>=y)}}), GM=new Map(G.map(g=>[g.id,g]));
+let ghosts=true;try{ghosts=localStorage.getItem('could-have-been')!=='off'}catch(e){}
+const href=n=>(n.gh?'#missed/':'#i/')+n.id, seenG=()=>ghosts?G:[], yr=y=>y<0?-y+' BC':y<1000?'AD '+y:String(y);
+const HOW={'well':'Yes, we think so.','a little':'A little, or only for some things.','badly':'No. What they had was better.'};
+const sw=()=>G.length?`<label class="sw"><input type="checkbox" role="switch" data-sw ${ghosts?'checked':''}><span>Show what could have been</span><i class="gem"></i></label>`:'';
+let still=false;
+document.addEventListener('change',e=>{if(!e.target.matches('[data-sw]'))return;ghosts=e.target.checked;try{localStorage.setItem('could-have-been',ghosts?'on':'off')}catch(x){}const y=scrollY;still=true;route().then(()=>{still=false;scrollTo(0,y);const s=$('[data-sw]');if(s)s.focus({preventScroll:true})})});
+const START=N.get(D.start), ROOT=A.find(n=>!n.needs.length), SOFT=D.lines.length-1, soft=n=>n.li===SOFT;
+const got={}, waiting={};
+async function T(k,v){got[k]=await undo(v);(waiting[k]||[]).forEach(f=>f());delete waiting[k]}
+const part=k=>got[k]?Promise.resolve(got[k]):new Promise((yes,no)=>{if(waiting[k]){waiting[k].push(()=>yes(got[k]));return}waiting[k]=[()=>yes(got[k])];const s=document.createElement('script');s.src=`d/${k}.js?${D.v}`;s.onerror=()=>{delete waiting[k];s.remove();no(new Error('d/'+k))};document.head.append(s)});
+const fid=n=>D.fields[n.f][0], rec=n=>got[fid(n)].r[n.id];
+
+const reach=(n,k)=>{const s=new Set,t=[n.i];while(t.length)A[t.pop()][k].forEach(m=>{if(!s.has(m)){s.add(m);t.push(m)}});return s};
+const up=n=>n.up||(n.up=reach(n,'needs')), down=n=>n.down||(n.down=reach(n,'kids'));
+/* two ways back to the first stone tools: by the need that is named first each time (a program first looks for one from the age of computers), and the way with the most steps */
+const ways=n=>{if(n.l!=null)return;const p=n.needs.map(i=>A[i]);p.forEach(ways);if(!p.length){n.s=n.l=0;return}
+  n.sp=(soft(n)&&p.find(q=>q.y>1935))||p[0];n.s=n.sp.s+1;n.lp=p.reduce((a,b)=>b.l>a.l||(b.l===a.l&&b.y>a.y)?b:a);n.l=n.lp.l+1};A.forEach(ways);
+const road=(n,k)=>{const o=[n];while(o.at(-1)[k])o.push(o.at(-1)[k]);return o};
+const plural=(k,w)=>`${k.toLocaleString('en-US')} ${w}${k===1?'':'s'}`, low=s=>s.replace(/^(About|By|Between)/,x=>x.toLowerCase());
+const img=n=>n.pic?`<img src="img/${n.pic.f}" width="${n.pic.w}" height="${n.pic.h}" alt="${esc(n.pic.alt)}" loading="lazy">`:'';
+
+/* sources. A link opens the page at the quoted words, in browsers that can do that */
+const at=(u,q)=>{if(!q||/\.pdf($|[?#])|#/i.test(u))return u;const w=q.split(' ... ')[0].replace(/^["“”]|["“”]$/g,'');return u+'#:~:text='+encodeURIComponent(w).replace(/-/g,'%2D')};
+const link=(s,q)=>`<a href="${esc(at(s[1],q))}" target="_blank" rel="noopener">${esc(s[0])}</a>`;
+const pairs=c=>{const o=[];for(let i=0;i<c.length;i+=2)o.push([c[i],c[i+1]]);return o};
+const cites=(S,c)=>{const by=new Map;pairs(c).forEach(([s,q])=>by.set(s,[...(by.get(s)||[]),q]));
+  return [...by].map(([s,q])=>`<span class="src">${link(S[s],q[0])}<button class="quote" aria-expanded="false">Quote</button><span hidden>${q.map(x=>`<q>${esc(x)}</q>`).join('')}</span></span>`).join('')};
+document.addEventListener('click',e=>{const b=e.target.closest('.quote');if(!b)return;const s=b.nextElementSibling;s.hidden=!s.hidden;b.setAttribute('aria-expanded',!s.hidden)});
+
+/* the chart. Left to right is time: every invention has the same room, so the years stand closer where little was made. Up and down is the subject, in ten named rows (ROWS in tools/tree/build.py).
+   A dot that is picked is red; what it needed runs to it from the left and what it led to runs away to the right, on full lines; why people wanted it comes on a broken blue line. */
+const CSS=k=>getComputedStyle(document.documentElement).getPropertyValue('--'+k).trim(), C={fire:CSS('fire'),want:CSS('want'),never:CSS('never'),dot:CSS('dot'),soft:CSS('soft'),hair:CSS('hair'),ink:'#111111'};
+const ROW=[];D.rows.forEach(([,L],r)=>L.forEach(l=>{ROW[l]=r}));D.off.forEach(i=>{A[i].off=1});
+A.forEach(n=>n.wants.forEach(p=>A[p].wished.push(n.i)));
+const WANTS=A.some(n=>n.wants.length), key=()=>WANTS?'<p class="key"><span><i class="kind"></i>needed</span><span><i class="kind want"></i>wanted</span></p>':'';
+/* the names that stand on the chart before anything is picked: things that everybody knows */
+const KNOWN='fire farming wheel bronze paper printing spectacles telescope newcomen watt railway telegraph telephone light-bulb car plane radio computer transistor web smartphone photograph alphabet mechanical-clock spreadsheet chatgpt bread glass compass'.split(' ').map(i=>N.get(i)).filter(n=>n&&!n.off);
+const TICKS=[[-10000,'10,000 BC'],[-3000,'3000 BC'],[1,'AD 1'],[1000,'1000'],[1500,'1500'],[1700,'1700'],[1800,'1800'],[1850,'1850'],[1900,'1900'],[1925,'1925'],[1950,'1950'],[1960,'1960'],[1970,'1970'],[1980,'1980'],[1990,'1990'],[2000,'2000'],[2010,'2010'],[2020,'2020']];
+const memo={};
+function lay(W,H,left,foot){
+  const id=[W,H,left,foot].join();if(memo[id])return memo[id];
+  const len=W-left-10,cnt=D.rows.map((_,r)=>A.filter(n=>ROW[n.li]===r&&!n.off).length),wt=cnt.map(c=>Math.sqrt(c)+5),sum=wt.reduce((a,b)=>a+b),across=H-foot-4;let o=4;
+  const lane=wt.map(w=>{const h=w/sum*across,r=[o,h];o+=h;return r}),P=new Array(A.length),last=lane.map(()=>[]),gap=H<360?4.5:7;
+  A.forEach(n=>{const a=left+(n.i+.5)/A.length*len,r=ROW[n.li]??D.rows.length-1,[y,h]=lane[r],pad=Math.min(5,h*.16),k=Math.max(1,Math.floor((h-2*pad)/gap)),near=last[r];let best=y+h/2,bs=-1;
+    for(let j=0;j<k;j++){const b=y+pad+(j+.5+((n.i*.618)%1-.5)*.95)/k*(h-2*pad);let d=400;for(const q of near)d=Math.min(d,(q[0]-a)**2+(q[1]-b)**2);if(d>bs+.01){bs=d;best=b}}
+    if(!n.off){near.push([a,best]);if(near.length>18)near.shift()}P[n.i]=[a,best]});
+  return memo[id]={P,lane}}
+
+/* o.big: the page of the whole tree. o.page: on the page of one invention. Neither: the front page. */
+function tree(o){
+  const el=document.createElement('div'),c=document.createElement('canvas'),tip=document.createElement('a');el.className='tree';el.append(c,tip);tip.className='tip';tip.hidden=true;
+  c.setAttribute('role','img');c.setAttribute('aria-label',`Every invention is a dot. Left to right is time. Up and down is the subject: ${D.rows.map(r=>r[0]).join(', ')}. The words beside the chart say what the lines show.`);
+  const zoom=document.createElement('div');zoom.className='zoom';zoom.innerHTML='<button data-z="1.7" aria-label="Closer">+</button><button data-z=".588" aria-label="Further away">&minus;</button>';el.append(zoom);
+  let W,H,g,L,left,foot,R,sel=null,hot=null,full=null,k=1,z=1,ox=0,oy=0,cut=1,small,queued=false;
+  const X=n=>left+(L.P[n.i][0]-left)*z+ox, Y=n=>L.P[n.i][1]*z+oy, in_=(x,y)=>x>left-4&&x<W+4&&y>-4&&y<H-foot+3;
+  const clamp=()=>{z=Math.max(1,Math.min(14,z));ox=Math.min(0,Math.max(-(W-10-left)*(z-1),ox));oy=Math.min(0,Math.max(-(H-foot)*(z-1),oy));c.style.touchAction=z>1?'none':'pan-y';zoom.lastChild.disabled=z<=1};
+  const size=()=>{W=el.clientWidth;small=innerWidth<800;H=o.big?Math.max(small?360:460,Math.min(small?620:820,innerHeight-(small?434:420))):o.page?(small?250:300):small?Math.max(270,Math.min(330,innerHeight*.37)):Math.max(330,Math.min(430,innerHeight-512));
+    left=small?80:118;foot=small?22:26;R=(small?1.35:o.big?2.6:2);k=Math.min(2.5,devicePixelRatio||1);c.width=W*k;c.height=H*k;c.style.height=H+'px';L=lay(W,H,left,foot);g=c.getContext('2d');clamp()};
+  const dot=(x,y,r,col,hollow)=>{g.beginPath();g.arc(x,y,r,0,7);if(hollow){g.fillStyle='#fff';g.fill();g.strokeStyle=col;g.lineWidth=2;g.stroke()}else{g.fillStyle=col;g.fill()}};
+  const at_=(a,b,u,v,m,t)=>{const q=1-t;return[q*q*q*a+3*q*q*t*(a+m)+3*q*t*t*(u-m)+t*t*t*u,q*q*q*b+3*q*q*t*b+3*q*t*t*v+t*t*t*v]};
+  const curve=(a,b,u,v)=>{const m=Math.max(18,Math.abs(u-a)*.45);if(full)for(let j=0;j<=48;j++){const t=j/48;mark(...at_(a,b,u,v,m,t))}if(small)for(let j=1;j<32;j++)lines.push([...at_(a,b,u,v,m,j/32).map(p=>p-1),2,2]);g.beginPath();g.moveTo(a,b);g.bezierCurveTo(a+m,b,u-m,v,u,v);g.stroke()};
+  const join=(p,n,col,w,al=1,dash)=>{g.strokeStyle=col;g.lineWidth=w;g.globalAlpha=al;g.setLineDash(dash||[]);curve(X(p),Y(p),X(n),Y(n));g.setLineDash([]);g.globalAlpha=1};
+  /* where lines and names stand, in squares of 6 px: so the card of a touched dot finds a place that covers none of them */
+  const mark=(x,y,w=0,h=0)=>{const N=Math.ceil(W/6);for(let j=Math.floor(y/6);j<=Math.floor((y+h)/6);j++)for(let i=Math.floor(x/6);i<=Math.floor((x+w)/6);i++)if(i>=0&&j>=0&&i<N)full.add(j*N+i)};
+  const room=(n,w,h)=>{full=new Set;draw();taken.forEach(t=>mark(...t));const [x,y]=[X(n),Y(n)],N=Math.ceil(W/6);let best=null,far=1e9;
+    for(let b=6;b+h<=H-foot-4;b+=6)for(let a=Math.ceil(left/6)*6+6;a+w<=W-2;a+=6){const d=Math.hypot(Math.max(a-x,0,x-a-w),Math.max(b-y,0,y-b-h));if(d>=far)continue;let ok=true;for(let j=b/6-1;ok&&j<=(b+h)/6+1;j++)for(let i=a/6-1;i<=(a+w)/6+1;i++)if(full.has(j*N+i)){ok=false;break}if(ok){far=d;best=[a,b]}}
+    full=null;return best};
+  const spotG=n=>{const a=A[n.at],[y,h]=L.lane[ROW[n.li]??0];return[X(a),(y+h*(.25+(n.at*.618+G.indexOf(n)*.37)%1*.5))*z+oy]};
+  const gem=([a,b],r,full)=>{g.beginPath();g.moveTo(a,b-r);g.lineTo(a+r,b);g.lineTo(a,b+r);g.lineTo(a-r,b);g.closePath();g.fillStyle=full?C.never:'#fff';g.fill();g.strokeStyle=C.never;g.lineWidth=1.5;g.stroke()};
+  /* names, put where nothing stands yet: right, left, over, under. A name that finds no room is left out, but the picked one always gets its place.
+     A name that should be there may stand further off, on a thin line, or over a dot; never over another name, and its line crosses none. The names come in the order of their weight, so the one that is left out is the lesser */
+  let taken,named,lines,dots;const on=(L,x,y,w,h)=>L.some(t=>x<t[0]+t[2]&&x+w>t[0]&&y<t[1]+t[3]&&y+h>t[1]),within=(x,y,w,h)=>x>=left-2&&x+w<=W-2&&y>=0&&y+h<=H-foot,free=(...b)=>within(...b)&&!on(taken,...b);
+  const hold=(L,r=6)=>L.forEach(n=>{if(!n.off){taken.push([X(n)-r,Y(n)-r,2*r,2*r]);dots.push([X(n),Y(n)])}});
+  const name=(n,x,y,big,must,col=C.ink)=>{let s=big?(small?15:17):small?12.5:14.5;const yr=!small&&(big||must)?brief(n):'',t=el.way&&el.way.includes(n)?upper(says(n).replace(/^(an?|the) /,'')):n.name;g.font=`${big?700:600} ${s}px Besley,Georgia,serif`;let w=g.measureText(t).width;if(small&&w>W-left-8){s*=(W-left-8)/w;w=W-left-8}g.font=`400 ${s*.8}px "Public Sans",Arial,sans-serif`;const w2=yr?g.measureText(yr).width+6:0,ww=w+w2+4,h=s*1.25,r=big?11:8;
+    const at=[[x+r,y-h/2],[x-r-ww,y-h/2],[x-ww/2,y-h-r+2],[x-ww/2,y+r-2],[x+r-2,y-h-2],[x-r-ww+2,y-h-2],[x+r-2,y+3],[x-r-ww+2,y+3]];const mid_=Math.max(left,Math.min(W-ww-2,x-ww/2)),foot_=q=>[Math.max(q[0]+6,Math.min(q[0]+w-6,x)),q[1]<y?q[1]+h:q[1]+2],open_=q=>{const [u,v]=foot_(q);for(let i=0;i<=12;i++)if(on(named,x+(u-x)*i/12,y+(v-y)*i/12,.1,.1))return false;return true};
+    const spots=j=>[-1,1].flatMap(d=>{const yy=d<0?y-h-r-j*h*.8:y+r+j*h*.8;return[x+r,x-ww/2,x-r-ww,mid_,x+r+30,x+r+70].map(a=>[a,yy])}),thin=()=>{const [u,v]=foot_(p);if(full)for(let i=0;i<=12;i++)mark(x+(u-x)*i/12,y+(v-y)*i/12);g.strokeStyle=small?C.soft:col;g.lineWidth=small?.7:1;g.beginPath();g.moveTo(x,y);g.lineTo(u,v);g.stroke()};
+    /* on a small screen the place that covers the fewest lines, near the dot when it can, and no thin line passes another dot. Never on the touched dot: it is the first in taken */
+    let p,cost=1e9,far=0;if(small){const try_=(q,c,j)=>{if(c>=cost||!free(...q,ww,h)||j&&!open_(q))return;lines.forEach(t=>{if(on([t],...q,ww,h))c++});if(c<cost){cost=c;p=q;far=j}};at.forEach((q,i)=>try_(q,i*.1,0));if(must)for(let j=1;j<(must>1?7:3);j++)spots(j).forEach(q=>{const [u,v]=foot_(q);let c=5+3*j+Math.abs(u-x)/30;for(let i=2;i<=12;i++)if(dots.some(d=>Math.hypot(d[0]-x,d[1]-y)>9&&Math.hypot(x+(u-x)*i/12-d[0],y+(v-y)*i/12-d[1])<7)){c+=25;break}try_(q,c,j)});if(far)thin()}
+    else{p=at.find(q=>free(...q,ww,h));for(let j=1;must&&!p&&j<7;j++)if(p=spots(j).find(q=>free(...q,ww,h)&&open_(q)))thin()}
+    if(!p&&must>small){
+      if(!p){const last=[mid_,small&&y-h-r<0?y+r:Math.max(0,Math.min(H-foot-h,y-h-r))];p=[...at,last].find(q=>within(...q,ww,h)&&!on(named,...q,ww,h)&&!(small&&on(taken.slice(0,1),...q,ww,h)))||(named.length?null:last)}}
+    if(!p)return;
+    named.push([...p,ww,h]);taken.push([...p,ww,h]);g.lineJoin='round';g.lineWidth=4;g.strokeStyle='#fff';g.textBaseline='alphabetic';const b=p[1]+s*.98;g.font=`${big?700:600} ${s}px Besley,Georgia,serif`;g.strokeText(t,p[0]+2,b);g.fillStyle=col;g.fillText(t,p[0]+2,b);if(yr){g.font=`400 ${s*.8}px "Public Sans",Arial,sans-serif`;g.strokeText(yr,p[0]+8+w,b);g.fillStyle=C.soft;g.fillText(yr,p[0]+8+w,b)}return 1};
+  const draw=()=>{queued=false;if(!g||!el.isConnected&&!L)return;g.setTransform(k,0,0,k,0,0);g.clearRect(0,0,W,H);taken=[];named=[];lines=[];dots=[];
+    /* rows and years */
+    g.save();g.beginPath();g.rect(0,0,W,H-foot);g.clip();D.rows.forEach(([t],r)=>{const [y,h]=L.lane[r],a=y*z+oy,b=(y+h)*z+oy;g.strokeStyle=C.hair;g.lineWidth=1;if(r&&a>0){g.beginPath();g.moveTo(0,Math.round(a)+.5);g.lineTo(W,Math.round(a)+.5);g.stroke()}});g.restore();
+    g.font=`400 ${small?11.5:13}px "Public Sans",Arial,sans-serif`;let end=left-6;g.textBaseline='alphabetic';TICKS.forEach(([y,t])=>{const i=A.findIndex(n=>n.y>=y);if(i<0)return;const x=left+(L.P[i][0]-left)*z+ox;if(x<left||x>W-2)return;const w=g.measureText(t).width;g.fillStyle=C.soft;if(x<end+10||x+w>W)return;g.fillText(t,x,H-5);g.fillRect(x,H-foot+1,1,5);end=x+w});
+    g.save();g.beginPath();g.rect(left-5,0,W,H-foot);g.clip();
+    const s=sel&&!sel.gh?sel:null,lit=new Map,put=(i,v)=>{if(!lit.has(i)&&!A[i].off)lit.set(i,v)},r0=R*Math.min(2.2,Math.sqrt(z)),far=(L.P[A.length-1][0]-left)*cut+left;
+    A.forEach((n,i)=>{if(n.off||L.P[i][0]>far)return;const x=X(n),y=Y(n);if(in_(x,y))dot(x,y,r0,sel?C.dot:'#8d8d8d')});
+    if(cut<1){g.restore();names();return}
+    if(o.big)seenG().forEach(n=>{const p=spotG(n);if(in_(...p))gem(p,small?3.6:4.6)});
+    if(s){const way=el.way&&el.way[0]===s?el.way:null;
+      /* a small screen says less at once: a line and a name for the three followers that the sentence names (more of them when the chart is closer), a darker dot for the others, and no web of the earlier steps. While the way back to fire is told, that way alone */
+      const led=led_(s).filter(n=>!n.off),few=small?way?[]:led.slice(0,Math.round(3*z)):led;
+      if(small)led.forEach(n=>dot(X(n),Y(n),r0*1.3,'#777'));else up(s).forEach(i=>{const n=A[i];if(!n.off)n.needs.forEach(p=>{if(!A[p].off)join(A[p],n,C.ink,.7,way?.1:.13)})});
+      few.forEach(n=>{if(s.kids.includes(n.i)){join(s,n,C.ink,1.1,small?.8:.5);put(n.i,'led')}});if(!way)few.forEach(n=>{if(s.wished.includes(n.i)){join(s,n,C.want,1.3,small?.9:.75,[5,4]);put(n.i,'wish')}});
+      if(!way)s.wants.forEach(i=>{if(!A[i].off){join(A[i],s,C.want,2.2,1,[6,4]);put(i,'want')}});s.needs.forEach(i=>{if(!A[i].off){join(A[i],s,C.ink,2.2);put(i,'need')}});
+      if(way)way.forEach((n,i)=>{if(way[i+1]&&!n.off&&!way[i+1].off){join(way[i+1],n,'#fff',6);join(way[i+1],n,C.fire,small?2.6:3.4)}});
+      if(el.told)el.told.forEach((n,i,L)=>{if(L[i+1])join(L[i+1],n,C.fire,small?2.4:2.8)});
+      up(s).forEach(i=>{const n=A[i];if(!n.off&&!lit.has(i))dot(X(n),Y(n),r0*1.15,'#777')});
+      lit.forEach((v,i)=>dot(X(A[i]),Y(A[i]),v==='need'||v==='want'?(small?4:5):small?2.8:3.6,v==='want'||v==='wish'?C.want:C.ink,v==='want'));
+      if(way)way.forEach(n=>dot(X(n),Y(n),small?4.4:6,C.fire));dot(X(s),Y(s),small?7:9,'#fff');dot(X(s),Y(s),small?5.6:7.5,C.fire);
+      hold(way||[s,...[...s.needs,...s.wants].map(i=>A[i])]);if(small&&!way)hold(few,3);if(in_(X(s),Y(s)))name(s,X(s),Y(s),1,2,C.fire);
+      const say=(L,must)=>[...new Set(L)].forEach(n=>{if(!n.off&&n!==s&&in_(X(n),Y(n)))name(n,X(n),Y(n),0,must)});if(way)say([way.at(-1),...way],2);else{say(s.needs.map(i=>A[i]),2);say(s.wants.map(i=>A[i]),2);say(few,small?1:0)}}
+    if(sel&&sel.gh){const at=spotG(sel);g.setLineDash([6,5]);g.lineWidth=2.2;g.strokeStyle=C.never;sel.needs.forEach(p=>{if(!A[p].off)curve(X(A[p]),Y(A[p]),...at)});if(sel.r&&!sel.r.off)curve(...at,X(sel.r),Y(sel.r));g.setLineDash([]);sel.needs.forEach(p=>{if(!A[p].off)dot(X(A[p]),Y(A[p]),5,C.ink)});if(sel.r)dot(X(sel.r),Y(sel.r),5,C.ink);gem(at,9,1);name(sel,...at,1,2);[...sel.needs.map(p=>A[p]),...(sel.r?[sel.r]:[])].forEach(n=>{if(!n.off)name(n,X(n),Y(n),0,2)})}
+    if(!sel)hold(KNOWN,3);if(!sel)KNOWN.forEach(n=>{const x=X(n),y=Y(n);if(in_(x,y)&&name(n,x,y,0,0))dot(x,y,small?3:4,C.ink)});
+    if(z>1.6&&!hot&&!(small&&sel)){const most=Math.round((small?7:12)*z**.8);let got=0;A.filter(n=>!n.off&&!lit.has(n.i)&&n!==sel&&(sel||!KNOWN.includes(n))&&in_(X(n),Y(n))).sort((a,b)=>b.kids.length-a.kids.length).some(n=>{if(name(n,X(n),Y(n),0,0)){got++;dot(X(n),Y(n),small?3:4,sel?'#777':C.ink)}return got>=most})}
+    if(hot&&!hot.gh){dot(X(hot),Y(hot),small?7:9,'#fff');dot(X(hot),Y(hot),small?5.4:7,hot===s?C.fire:C.ink)}
+    g.restore();names()};
+  /* the rows' names stand still at the left while the chart moves under them */
+  const names=()=>{g.fillStyle='#fff';g.fillRect(0,0,left-5,H-foot);D.rows.forEach(([t],r)=>{const [y,h]=L.lane[r],a=Math.max(0,y*z+oy),b=Math.min(H-foot,(y+h)*z+oy);if(b-a<13)return;if(r&&a>0){g.fillStyle=C.hair;g.fillRect(0,Math.round(a),left-5,1)}g.fillStyle=C.ink;g.font=`600 ${small?12.5:15}px "Public Sans",Arial,sans-serif`;g.textBaseline='middle';g.fillText(t,0,(a+b)/2+1);g.textBaseline='alphabetic'})};
+  const soon=()=>{if(!queued){queued=true;requestAnimationFrame(draw)}};
+  /* the card at a dot: its picture, its name, its year. A touch holds it there, and it leads to the page of the thing */
+  const words=n=>`<b>${esc(n.name)}</b><small>${esc(n.gh?'Never built':(n.about?'about ':'')+low(n.short))}</small>`;
+  const card=(n,own)=>{hot=n;if(!n){tip.hidden=true;soon();return}
+    if(o.slot&&n===sel&&(own||!el.way)){tip.href=href(n);tip.classList.toggle('held',!!own);tip.classList.add('bare');tip.innerHTML=words(n)+'<u>Open</u>';tip.hidden=false;const at=small?null:room(n,tip.offsetWidth,tip.offsetHeight);
+      if(at)tip.style.transform=`translate(${at[0]}px,${at[1]}px)`;else{tip.hidden=true;o.slot().innerHTML=`<a href="${href(n)}">${shown===n?'':img(n).replace(' loading="lazy"','')}<div>${words(n)}</div><u>Open</u></a>`}soon();return}
+    tip.classList.remove('bare');const [x,y]=n.gh?spotG(n):[X(n),Y(n)],m=n.gh?0:n.needs.length,q=n.gh?0:n.kids.length;tip.href=href(n);tip.classList.toggle('held',!!own);
+    tip.innerHTML=`${img(n).replace(' loading="lazy"','')}${words(n)}${own?'<u>Open</u>':''}`;tip.hidden=false;
+    const w=tip.offsetWidth,h=tip.offsetHeight,over=y-h-16>-40,right=x+18+w<W;tip.style.transform=`translate(${Math.max(0,Math.min(W-w,right?x+16:x-w-16))}px,${Math.max(-40,Math.min(H-h,over?y-h-12:y+14))}px)`;soon()};
+  const near=(x,y,far=1e9)=>{let b=null,bd=far*far;A.forEach(n=>{if(n.off)return;const d=(X(n)-x)**2+(Y(n)-y)**2;if(d<bd&&in_(X(n),Y(n))){bd=d;b=n}});if(o.big)seenG().forEach(n=>{const[p,q]=spotG(n),d=((p-x)**2+(q-y)**2)*.5;if(d<bd){bd=d;b=n}});return b};
+  const spot=e=>{const r=c.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
+  const by=(f,x,y)=>{const was=z;z=Math.max(1,Math.min(14,z*f));const q=z/was;ox=x-left-(x-left-ox)*q;oy=y-(y-oy)*q;clamp();tip.hidden=true;hot=null;soon()};
+  const pick=(x,y)=>{const n=near(x,y,o.big||z>1?60:40);if(!n)return card(null);if(o.pick)o.pick(n);if(o.big)card(null);else card(n,1)};
+  /* a mouse shows what is under it, drags when the chart is larger than its window, and a click picks. The wheel stays the page's own; with ctrl, or two fingers on a pad, it goes closer */
+  let down_=null,moved=false;c.addEventListener('pointerdown',e=>{if(e.pointerType==='touch')return;down_=[e.clientX,e.clientY,ox,oy];moved=false;c.setPointerCapture(e.pointerId)});
+  c.addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;if(down_){const dx=e.clientX-down_[0],dy=e.clientY-down_[1];if(Math.hypot(dx,dy)>5)moved=true;if(moved&&z>1){ox=down_[2]+dx;oy=down_[3]+dy;clamp();tip.hidden=true;hot=null;soon()}return}if(tip.classList.contains('held')&&!tip.hidden)return;const n=near(...spot(e),26);if(n!==hot)card(n)});
+  c.addEventListener('pointerup',e=>{if(e.pointerType==='touch'||!down_)return;down_=null;if(!moved)pick(...spot(e))});el.addEventListener('pointerleave',e=>{if(e.pointerType!=='touch'){down_=null;card(null)}});
+  c.addEventListener('wheel',e=>{if(e.ctrlKey||e.metaKey){e.preventDefault();by(Math.exp(-e.deltaY*.01),...spot(e))}else if(z>1&&Math.abs(e.deltaX)>Math.abs(e.deltaY)){e.preventDefault();ox-=e.deltaX;clamp();soon()}},{passive:false});
+  /* fingers: one touches a dot, or moves the chart when it is larger than its window; two go closer */
+  let T=null;const mid=t=>{const r=c.getBoundingClientRect(),a=t[0],b=t[1]||a;return{x:(a.clientX+b.clientX)/2-r.left,y:(a.clientY+b.clientY)/2-r.top,d:Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)||1,n:t.length}};
+  c.addEventListener('touchstart',e=>{const m=mid(e.touches);T={...m,x0:m.x,y0:m.y,far:T?T.far:false};if(m.n>1){T.far=true;if(e.cancelable)e.preventDefault()}},{passive:false});
+  c.addEventListener('touchmove',e=>{if(!T)return;const m=mid(e.touches);if(m.n!==T.n){T={...T,...m};return}if(Math.hypot(m.x-T.x0,m.y-T.y0)>9)T.far=true;if(m.n>1){if(e.cancelable)e.preventDefault();ox+=m.x-T.x;oy+=m.y-T.y;by(m.d/T.d,m.x,m.y)}else if(z>1){if(e.cancelable)e.preventDefault();ox+=m.x-T.x;oy+=m.y-T.y;clamp();tip.hidden=true;hot=null;soon()}Object.assign(T,m)},{passive:false});
+  c.addEventListener('touchend',e=>{if(!T)return;if(!e.touches.length){const t=T;T=null;if(!t.far){if(e.cancelable)e.preventDefault();pick(t.x,t.y)}}else Object.assign(T,mid(e.touches))},{passive:false});c.addEventListener('touchcancel',()=>{T=null});
+  zoom.addEventListener('click',e=>{const b=e.target.closest('button');if(b){const s=sel&&!sel.gh&&!sel.off?sel:null,x=s?X(s):left+(W-left)/2,y=s?Y(s):(H-foot)/2;by(+b.dataset.z,Math.max(left,Math.min(W,x)),Math.max(0,Math.min(H-foot,y)))}});
+  /* It is drawn before anything is waited for: the page has its true height at once, so that Back finds its place. The names are drawn again when their letters arrive. */
+  el.start=()=>{if(!el.isConnected)return;size();const F=['600 14px Besley','400 13px "Public Sans"'];if(!F.every(f=>document.fonts.check(f)))Promise.all(F.map(f=>document.fonts.load(f))).then(()=>el.isConnected&&soon()).catch(()=>{});
+    if(!o.draw||calm()){draw();return}const t0=performance.now(),go=t=>{cut=Math.max(0,Math.min(1,(t-t0)/900));if(!el.isConnected)return;draw();if(cut<1)requestAnimationFrame(go)};cut=0;requestAnimationFrame(go)};
+  el.light=n=>{sel=n;hot=null;tip.hidden=true;if(o.slot)o.slot().innerHTML='';if(g)draw()};el.again=()=>{size();tip.hidden=true;draw()};
+  el.near=e=>near(...spot(e));el.names=()=>named;el.spot=n=>n.gh?spotG(n):[X(n),Y(n)];el.zoomed=()=>z;
+  return el}
+let trees=[], picked=null;
+
+/* a thread with no picture: its own way over the rows of the chart */
+const band=t=>{const S=t.steps.map(s=>N.get(s.id)),w=288/S.length,Y=n=>34+(ROW[n.li]+.5)/D.rows.length*172,x=i=>16+(i+.5)*w;return `<svg viewBox="0 0 320 240" aria-hidden="true"><rect width="320" height="240" fill="var(--paper)"/>${S.slice(1).map((n,i)=>`<path d="M${x(i)} ${Y(S[i])}C${x(i)+w/2} ${Y(S[i])} ${x(i+1)-w/2} ${Y(n)} ${x(i+1)} ${Y(n)}" fill="none" stroke="#111" stroke-width="2.5"/>`).join('')}${S.map((n,i)=>`<circle cx="${x(i)}" cy="${Y(n)}" r="${i===S.length-1?9:6}" fill="${i===S.length-1?'var(--fire)':'#111'}"/>`).join('')}</svg>`};
+const shelves=shut=>{const c=D.fields.map((_,k)=>A.filter(n=>n.f===k).length);return D.groups.map(([g,F])=>{const L=F.filter(k=>c[k]),t=L.reduce((s,k)=>s+c[k],0),row=`<div class="shelves">${L.map(k=>`<a href="#field/${D.fields[k][0]}">${esc(D.fields[k][1])}<span>${c[k]}</span></a>`).join('')}</div>`;return !L.length?'':shut?`<details class="shelf"><summary><b>${esc(g)}</b><span>${t}</span></summary>${row}</details>`:`<h3 class="sub">${esc(g)}</h3>${row}`}).join('')};
+/* a long list opens as its most needed things, with the rest one tap away */
+const wideOpen=new Set, best=(L,k)=>{const s=new Set([...L].sort((a,b)=>down(b).size-down(a).size||a.i-b.i).slice(0,k));return L.filter(n=>s.has(n))};
+const rest=(key,all,few)=>few<all?`<button class="rest" data-rest="${key}">Show all ${all}</button>`:'';
+document.addEventListener('click',e=>{const b=e.target.closest('[data-rest]');if(!b)return;wideOpen.add(b.dataset.rest);const y=scrollY;route().then(()=>scrollTo(0,y))});
+const glass='<svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="9.5" cy="9.5" r="6.5"/><path d="M14.5 14.5 20 20"/></svg>';
+
+/* the front page opens on the tree and follows one thing back, step by step, to the record that the site's settings name (fire): the first ones by the way that is chosen there, any other thing by the shortest way */
+const BACK=N.get('%BACK%')||N.get('fire'), WAYS=new Map('%FOLLOW%'.split(' ').map(w=>w.split('>')).filter(w=>w.every(i=>N.has(i))).map(w=>[w[0],w.map(i=>N.get(i))])), FOLLOW=[...WAYS.keys()];
+/* a way back to that record: one of the shortest, or a way of up to two steps more when the short one says nearly the same word twice ("smelting copper", "hammered copper"). At the same length the need that is named first wins */
+const FAR=(()=>{const d=new Map([[BACK.i,0]]),q=[BACK.i];for(let i=0;i<q.length;i++)A[q[i]].kids.forEach(k=>{if(!d.has(k)&&!A[k].off){d.set(k,d.get(q[i])+1);q.push(k)}});return d})();
+const STOP=new Set('that with from into made what when each more than only same like your them their does have without over under which first'.split(' ')), stems=n=>n.st||(n.st=new Set((says(n).toLowerCase().match(/\p{L}{4,}/gu)||[]).filter(w=>!STOP.has(w)).map(w=>w.replace(/(ing|ed|er|es|s|e)$/,''))));
+const steps_=n=>{if(n.way!==undefined)return n.way;if(!FAR.has(n.i)||n.off)return n.way=null;const least=FAR.get(n.i);let best=null,cost=1e9,tried=0;
+  const go=(way,c)=>{const m=way.at(-1);if(c+FAR.get(m.i)>=cost||tried>30000)return;if(m===BACK){best=[...way];cost=c;return}
+    m.needs.forEach((p,k)=>{const q=A[p];if(!FAR.has(p)||way.length+FAR.get(p)>least+2)return;tried++;
+      let twice=0;way.forEach((w,j)=>{if([...stems(q)].some(x=>stems(w).has(x)))twice+=j===way.length-1?2.4:1.3});way.push(q);go(way,c+1+twice+k*.01);way.pop()})};
+  go([n],0);return n.way=best};
+/* what the sentence names of it. "Blown glass, which needed glass, which needed a kiln" loses the bare second glass, and "making fire at will, which needed fire" is only fire; of a way with more than seven steps it leaves out the middle and says "further back". What needed a thing needed all that the thing needed, so both stay true */
+const said_=W=>{const S=[];W.forEach((n,k)=>{if(!(S.length&&k<W.length-1&&stems(n).size&&[...stems(n)].every(x=>stems(S.at(-1)).has(x))))S.push(n)});if(S.length>2&&says(S.at(-2)).split(' ').includes(says(BACK)))S.splice(-2,1);return S.length>8?[...S.slice(0,6),null,...S.slice(-2)]:S};
+/* the words of a thing inside a sentence: "a kiln", "blown glass", "the web". By rule or by hand, from tree/says.txt (tools/tree/says.py) */
+const says=n=>{const c=D.says[n.i];return typeof c==='string'?c:['','','a ','an ','the '][c]+(c?n.name[0].toLowerCase()+n.name.slice(1):n.name)}, upper=t=>t.replace(/^./,x=>x.toUpperCase());
+const joined=L=>L.length<2?L.join(''):L.slice(0,-1).join(', ')+' and '+L.at(-1), to_=n=>`<a href="#i/${n.id}">${esc(says(n))}</a>`;
+let shown=null,turnOf=0;
+/* what came of a thing, the most needed first */
+const led_=n=>[...new Set([...n.kids,...n.wished])].map(i=>A[i]).sort((a,b)=>b.kids.length-a.kids.length);
+/* a thing and its links, said as one sentence: the same two kinds of link as the lines of the chart */
+const tells=n=>{const near=n.needs.map(i=>A[i]),wish=n.wants.map(i=>A[i]),K=led_(n),few=K.slice(0,3),m=K.length-few.length;
+  return `<a href="${href(n)}">${esc(upper(says(n)))}</a> ${near.length?`needed ${joined(near.map(to_))}`:'is where the tree starts'}${wish.length?`. People wanted it because of ${joined(wish.map(to_))}`:''}.${few.length?` It led to ${m?few.map(to_).join(', ')+` and ${m} more`:joined(few.map(to_))}.`:' Nothing later in this tree rests on it yet.'}`};
+/* the front page says one way back to fire as one sentence, with the same way in red on the chart under it */
+const sentence_=W=>{const S=said_(W);let back=false;return `<h1 class="say${S.length>9?' long':S.length>6?' mid':''}">${S.map((n,k)=>{if(!n){back=true;return''}const j=back?' and, further back, ':k===0?'':k===1?' needed ':', which needed ';back=false;return `<span style="--k:${k}">${j}<a href="#i/${n.id}"${n===BACK?' class="last"':''}>${esc(k?says(n):upper(says(n))).replace(/^(an?) /i,'$1&nbsp;')}</a></span>`}).join('')}.</h1>`};
+const figure=(n,lazy)=>`<figure class="face">${lazy?img(n):img(n).replace(' loading="lazy"','')}<figcaption></figcaption></figure>`;
+function follow(n,touched){shown=n;const W=WAYS.get(n.id)||steps_(n)||road(n,'sp'),p=trees.find(t=>t.id==='peek'),face=W.find(m=>m.pic);if(p){p.way=touched?null:W;p.told=touched?W:null;p.light(n)}if(!touched){$('.back').style.marginTop='';$('.first').classList.remove('low','tight')}
+  $('#steps').innerHTML=sentence_(W);$('#face').innerHTML=face?figure(face):'';$('#told').innerHTML=touched?tells(n):`<span class="soft">${esc(upper(says(n)))} rests on ${plural(up(n).size,'earlier invention')} in all. Touch any dot to see what it needed.</span>`;
+  /* why each step had to wait, in the record's own words. They come with the fields of the steps */
+  const why=()=>{const S=W.slice(0,-1);if(S.length>8||!S.every(m=>got[fid(m)])){$('#whys').innerHTML='';return}$('#whys').innerHTML=`<h2 class="take">Why?</h2><ol class="whys" style="--c:${S.length>5?Math.ceil(S.length/2):S.length}">${S.map((m,i)=>`<li><h3><b>${esc(upper(says(m)))}</b> needed <b>${esc(says(W[i+1]))}</b></h3><p>${esc(rec(m).n[m.needs.indexOf(W[i+1].i)][0])}</p><small>${esc(m.name)}, ${esc((m.about?'about ':'')+low(m.short))}</small>${m.pic&&m!==face?`<figure>${img(m)}<figcaption></figcaption></figure>`:''}</li>`).join('')}</ol>`};
+  why();Promise.all([...new Set(W.slice(0,-1).map(fid))].map(part)).then(()=>{if(shown===n&&$('#whys'))why()}).catch(()=>{})}
+/* a touched dot: when it leads back to fire, the big sentence is about it; else the sentence stays, and the words under the chart say it.
+   The chart stays under the finger as long as the whole sentence has room over it: first with the buttons between them, then with the buttons under the chart, then in smaller letters. When there is no room, the page goes to the start of the sentence, so its first line is never cut.
+   A dot that does not lead back to fire gives the sentence, when its start is cut, the same room over the chart; when there is none, the page stays where it is, for that sentence is not about this dot */
+function touch(n,pk){const own=n!==BACK&&!n.off&&!!(WAYS.has(n.id)||steps_(n));
+  const top=x=>x.getBoundingClientRect().top,was=top(pk),bar=$('.top').offsetHeight+8,F=$('.first'),B=$('.back').style,S=$('#steps'),by=y=>scrollBy({top:y,behavior:'instant'}),
+    still_=()=>{by(top(pk)-was);const gap=was-top(pk);if(gap>.5)B.marginTop=parseFloat(getComputedStyle($('.back')).marginTop)+gap+'px'},
+    level=()=>{const old=[F.className,B.marginTop];B.marginTop='';F.classList.remove('low','tight');const full=()=>top(pk)-top(S)>was-bar;if(full())F.classList.add('low');if(full())F.classList.add('tight');
+      if(full()){if(own)return by(top(S)-bar);[F.className,B.marginTop]=old}still_()};
+  if(!own){pk.way=pk.told=null;pk.light(n);$('#told').innerHTML=tells(n);if(top(S)<bar)level();return}
+  follow(n,true);level();queueMicrotask(()=>queueMicrotask(level))}      /* and once more when the credit stands under the picture */
+function another(){turnOf++;if(turnOf<FOLLOW.length)return follow(N.get(FOLLOW[turnOf]));const B=A.filter(n=>n.y>1700&&n!==shown&&!n.off);for(let k=0;k<60;k++){const n=B[Math.random()*B.length|0],W=steps_(n);if(W&&W.length>3&&W.length<8&&!W.some(m=>m.off))return follow(n)}}
+
+function home(){const cols=TR.length>5?Math.ceil(TR.length/2):TR.length||1;
+  document.body.className='is-front';
+  $('#m').innerHTML=`<section class="open"><div class="wrap"><div class="first"><div class="hd"><div id="steps" aria-live="polite"></div><div id="face"></div></div>
+  <div class="under"><p class="lead">%SENTENCE%</p><div class="wander"><button class="go" id="next">Try another thing</button><button class="seek" data-find>${glass}<span>Find any invention</span></button></div></div>
+  <div class="back"><div id="peekbox"></div>${key()}<div class="under-dot" id="dot"></div><p class="told" id="told"></p></div></div>
+  <div id="whys"></div>
+  ${TR.length?`<h2 class="take">Take a short trip</h2><p class="soft">What was it waiting for? Walk there, one stop at a time.</p><div class="tripbox"><div class="tours" style="--c:${cols}">${TR.map(tourCard).join('')}</div></div>`:''}
+  <div class="doors"><a href="stories/"><b>Read the stories</b><span>Nine stories, and a page each for things like the web, Git and MP3.</span></a><a href="game/"><b>Play: %GAME%</b><span>A small puzzle, new every day.</span></a><a href="#all" id="totree"><b>See the whole tree</b><span>The chart, as large as your screen. Touch any dot.</span></a></div></div></section>
+  ${D.inside.length?`<section class="block"><div class="wrap"><h2>What is inside this?</h2><p class="soft">Open a thing and see how old each part of it is.</p><div class="chips big">${D.inside.slice(0,14).map(([i,c])=>`<a href="#inside/${A[i].id}">${esc(A[i].name)}<span>${c}</span></a>`).join('')}</div></div></section>`:''}
+  ${ghosts&&G.length?`<section class="gh block"><div class="wrap"><p class="never">Never built</p><h2>What everyone missed</h2><p class="soft">All the parts were there. Nobody there put them together, as far as we know.</p>${missList(G.slice(0,5))}<p style="margin-top:22px"><a class="go plain" href="#missed">All ${G.length} missed things</a></p></div></section>`:''}
+  <section class="block"><div class="wrap"><h2>Follow a thread</h2><p class="soft">Each one is a few minutes, one step at a time.</p><div class="threads">${(wideOpen.has('threads')?D.threads:D.threads.slice(0,6)).map(t=>{const n=N.get(t.pic);return `<a class="thread" href="#thread/${t.id}">${n&&n.pic?img(n):band(t)}<div><h3>${esc(t.name)}</h3><p>${esc(t.tease)}</p></div></a>`}).join('')}</div><div style="margin-top:20px">${rest('threads',D.threads.length,wideOpen.has('threads')?D.threads.length:6)}</div></div></section>
+  <section class="block"><div class="wrap"><h2>Pick a field</h2>${shelves(true)}</div></section>
+  <section class="block"><div class="wrap"><h2>The longest waits</h2><p class="soft">These could have come much sooner than they did.</p><ul class="waits">${[...D.waits].sort((a,b)=>num(b[1])-num(a[1])).map(([i,y,t])=>`<li><a href="#i/${A[i].id}"><span class="yr">${y}<small>years</small></span><span><b>${esc(A[i].name)}</b><br>${esc(t)}</span></a></li>`).join('')}</ul><p style="margin-top:22px"><a class="go plain" href="#waits">All ${D.allwaits} waits</a></p></div></section>
+  <section class="block"><div class="wrap"><h2>Walk through time</h2><div class="ages">${D.ages.map((g,k)=>`<a href="#time/${k}"><h3>${esc(g[1])}</h3><span class="soft">${esc(g[2])}</span></a>`).join('')}</div>${foot()}</div></section>`;
+  const pk=tree({draw:!still&&!shown,slot:()=>$('#dot'),pick:n=>touch(n,pk)});pk.id='peek';$('#peekbox').append(pk);trees=[pk];$('#next').onclick=()=>{another();const d=$('#steps').getBoundingClientRect().top-$('.top').offsetHeight-8;if(d<0)scrollBy({top:d,behavior:'instant'})};
+  pk.start();follow(shown||N.get(FOLLOW[0])||START)}
+/* the whole tree on one chart */
+function whole_(){document.body.className='is-all';if(picked&&picked.gh&&!ghosts)picked=null;
+  $('#m').innerHTML=`<div class="wrap"><div class="all-h"><h1>The whole tree</h1><p class="soft">Each dot is an invention. Left to right is time. Up and down is the subject, from the things in your hands to the ones in your head.</p>${G.length?`<div class="gsw">${sw()}${ghosts?`<p class="soft">The open diamonds were never built.</p>`:''}${key()}</div>`:key()}</div><div id="big"></div></div><div class="pick"><div class="wrap"><p id="say"></p><button class="go plain" id="any">Another</button><a class="go" id="open" href="#">Open</a></div></div>`;
+  const say=n=>{picked=n;t.light(n);$('#open').href=href(n);if(n.gh){$('#say').innerHTML=`<span class="never">Never built</span> <b>${esc(n.name)}</b><br><span class="soft">Possible ${esc(low(/^\d|^AD/.test(n.short)?'About '+n.short:n.short))}. The real one came about ${years(round(n.gap))} later.</span>`;return}const u=up(n).size;$('#say').innerHTML=`${img(n).replace(' loading="lazy"','')}<b>${esc(n.name)}</b> <span class="soft">${esc(n.about?'about ':'')}${esc(low(n.short))}</span><br><span class="soft">${u?`Rests on ${plural(u,'earlier step')}. <span class="wide">The main way back to stone tools has ${n.s}.</span>`:'Nothing here came before it.'}</span>`};
+  const t=tree({big:true,draw:!still&&!picked,pick:say});$('#big').append(t);trees=[t];$('#say').textContent='Touch any dot to see what it needed.';$('#open').href='#i/'+START.id;
+  $('#any').onclick=()=>{const B=A.filter(n=>n.y>1700&&!n.off);say(B[Math.random()*B.length|0])};t.start();if(picked)say(picked)}
+const gcs=C=>`<div class="gcs">${C.slice(0,6).join('')}</div>${C.length>6?`<details><summary>${C.length-6} more</summary><div class="gcs">${C.slice(6).join('')}</div></details>`:''}`;
+const missList=L=>`<ul class="waits">${L.map(g=>`<li><a href="#missed/${g.id}"><span class="yr">${round(g.gap).toLocaleString('en-US')}<small>${g.gap===1?'year':'years'} missed</small></span><span><b>${esc(g.name)}</b><br>${esc(g.what)}<span class="never">Never built. Possible ${esc(low(/^\d|^AD/.test(g.short)?'About '+g.short:g.short)).replace(/ BC/g,'&nbsp;BC').replace(/AD /g,'AD&nbsp;')}</span></span></a></li>`).join('')}</ul>`;
+const ghostCard=(g,t)=>`<div class="card gh ghost"><a class="main" href="#missed/${g.id}"><span class="never">Never built</span><h3>${esc(g.name)}</h3><p class="why">${esc(t)}</p></a></div>`;
+/* on a true page: what could have been made from this, and how much sooner this could have come */
+const could=n=>{const a=seenG().filter(g=>g.r===n),b=seenG().filter(g=>g.needs.includes(n.i)&&g.r!==n);return a.length+b.length?`<div class="gh ghosts ghost"><h2>What could have been</h2><p>This part is our own idea, not history.</p>${gcs([...a.map(g=>ghostCard(g,`Something like this was possible about ${years(round(g.gap))} sooner, in ${g.where}.`)),...b.map(g=>ghostCard(g,g.what))])}</div>`:''};
+function missed(){document.body.className='gh';$('#m').innerHTML=`<section class="gh block"><div class="wrap"><p class="never">Never built</p><h1 class="huge">What everyone missed</h1><p style="margin-top:10px;max-width:36em">None of these is history. They are our own idea: things that people could have made, because every part was there. The longest miss comes first.</p><p style="margin-top:10px">${sw()}</p>${ghosts?missList(G):'<p style="margin-top:16px">They are hidden now. The page shows true history only.</p>'}</div></section>`}
+async function miss(id,mine){const n=GM.get(id);if(!n)return missed();const M=await part('missed');if(!mine())return;const r=M.r[id],S=M.s,sure={high:'We are quite sure of this.',medium:'We are fairly sure of this.',low:'We are not sure of this.'},say=(h,L,g)=>L.length?`<dt>${h}</dt>${L.map(x=>`<dd>${esc(g?x:x[0])}${g?'':cites(S,x[1])}</dd>`).join('')}`:'';
+  document.body.className='gh';const lab={attested:'Attested: it was there',there:'Attested: it had come this far',likely:'Likely, not proven'};
+  $('#m').innerHTML=`<section class="gh inv"><div class="wrap"><div class="plate"><div><p class="never">Never built</p><h1${n.name.length>16?' class="long"':''}>${esc(n.name)}</h1></div></div><div class="strip" id="st"></div><div class="tale"><article class="mid gx"><p>It could have been made ${esc(low(r.w))}, in ${esc(n.where)}. Nobody there did, as far as we know.</p><p class="what">${esc(n.what)}</p>
+  <div class="gapline"><b>${esc(n.short)}</b><i>${years(round(n.gap))}</i><b>${esc(n.r?n.r.short:yr(n.ry))}</b><small>it was possible</small><small></small><small>${n.r?`<a href="#i/${n.r.id}" style="display:inline-block;padding:13px 0">${esc(n.r.name)}</a>`:'the real one came'}</small></div>
+  ${r.t?`<p style="margin-top:22px"><a class="go" href="${esc(r.t)}">Try it</a></p>`:''}
+  <h3>The one thing that was missing</h3><p>${esc(r.m)}</p>
+  <h3>Was it better than what they had?</h3><p><b>${HOW[n.v]}</b></p>${r.v.map(v=>`<p>${esc(v[0])}</p>${cites(S,v[1])}`).join('')}
+  <h3>What it might have changed</h3><p>${esc(r.i)} <span class="soft">This is our guess.</span></p>
+  <h3>What we know, and what we do not</h3><dl>${say('Attested',r.a)}${say('Likely',r.l)}${say('Our guess',r.g,1)}${say('What speaks against it',r.q)}</dl><p style="margin-top:14px"><b>${sure[r.h[0]]}</b> ${esc(r.h[1])}</p></article><div>
+  <div class="side was"><h2>What it needed</h2><p>All of these were real, and there in time. Follow them down to the first stone tools.</p>${r.n.map(([i,w,l,c])=>{const m=A[i];return `<div class="card">${m?`<a class="main" href="#i/${m.id}">${sign(m)}<p class="why">${esc(w)}</p></a>`:`<p>${esc(w)}</p>`}<span class="label">${lab[l]}</span>${cites(S,c)}</div>`}).join('')}</div>
+  <div class="side led" style="margin-top:52px"><h2>What really came</h2><p>The first one that we know of.</p>${n.r?card(n.r,r.r[0]+', '+r.r[1],S,r.r[2]):`<div class="card"><p>${esc(r.r[0]+', '+r.r[1])}</p>${cites(S,r.r[2])}</div>`}<details class="all"><summary>How we know that it works</summary>${cites(S,r.c)}</details></div></div></div>
+  <div class="step"><a href="#missed"><small>Never built</small>What everyone missed</a></div></div></section>`;
+  const t=tree({page:true});$('#st').append(t);trees=[t];t.start();t.light(n)}
+const num=s=>+s.replace(/,/g,'');
+const foot=()=>`<p class="soft" style="margin-top:34px;max-width:38em">${A.length.toLocaleString('en-US')} inventions, ${D.links.toLocaleString('en-US')} links and ${D.sources.toLocaleString('en-US')} sources. Every fact, date and link has a source and the words quoted from it. Where historians disagree, the page says so.</p>`;
+
+function chart(c){
+  const sm=innerWidth<800,W=sm?350:520,H=sm?200:230,l=8,r=14,t=34,b=30,lg=Math.log10,xs=c.s.map(p=>p[0]),x0=Math.min(...xs),x1=Math.max(...xs);
+  let vs=c.s.map(p=>p[1]);if(c.bar)vs=vs.concat(c.bar.v);const f=c.log?lg:(v=>v);let y0=c.log?Math.floor(lg(Math.min(...vs))):0,y1=c.log?Math.ceil(lg(Math.max(...vs))):Math.max(...vs)*1.08;
+  const X=v=>l+(v-x0)/(x1-x0)*(W-l-r),Y=v=>t+(y1-f(v))/(y1-y0)*(H-t-b),fm=c.fm||(v=>/^ ?hours$/.test(c.post)&&v<.01?`${+(v*3600).toPrecision(1)} seconds`:c.pre+(v>=1000?Math.round(v).toLocaleString('en-US'):+v.toPrecision(3))+c.post);
+  const A=c.s[0],Z=c.s.at(-1);
+  return `<div class="chart"><h3>${esc(c.title)}</h3><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(c.title)}: ${fm(A[1])} in ${A[0]}, ${fm(Z[1])} in ${Z[0]}"><line x1="${l}" x2="${W-r}" y1="${H-b}" y2="${H-b}" stroke="var(--rule)"/>
+  ${c.bar?`<line x1="${l}" x2="${W-r}" y1="${Y(c.bar.v)}" y2="${Y(c.bar.v)}" stroke="var(--ink)" stroke-dasharray="5 5"/><text x="${W-r}" y="${Y(c.bar.v)-7}" text-anchor="end">${esc(c.bar.t)}</text>`:''}
+  <polyline points="${c.s.map(p=>X(p[0])+','+Y(p[1])).join(' ')}" fill="none" stroke="var(--hot)" stroke-width="3" stroke-linejoin="round"/>${c.s.map(p=>`<circle cx="${X(p[0])}" cy="${Y(p[1])}" r="4" fill="var(--hot)"/>`).join('')}
+  <text x="${X(A[0])+8}" y="${Y(A[1])-12}">${fm(A[1])}</text><text x="${X(Z[0])}" y="${Z[1]>A[1]||Y(Z[1])>H-b-24?Math.min(...c.s.filter(p=>X(p[0])>W-r-90).map(p=>Y(p[1])))-12:Y(Z[1])+20}" text-anchor="end">${fm(Z[1])}</text><text x="${l}" y="${H-8}">${x0}</text><text x="${W-r}" y="${H-8}" text-anchor="end">${x1}</text></svg>${c.cites||`<span class="src" style="padding:2px 0">${c.note?esc(c.note)+' ':''}${link(c.src)}</span>`}</div>`}
+/* what something cost through the years: a chart from four points up, plain figures below that */
+const price=([tt,s,c],S)=>{const m=tt.match(/^(.{12,}?)[,;:] (.*)$/),t=(m?m[1]:tt).replace(/^./,x=>x.toUpperCase()),fine=m?`<p class="soft" style="font-size:16px;line-height:1.35">${esc(m[2].replace(/^./,x=>x.toUpperCase()))}.</p>`:'';const v=s.map(p=>p[1]),f=x=>x>=1000?Math.round(x).toLocaleString('en-US'):x<.001?x.toLocaleString('en-US',{maximumSignificantDigits:2}):String(+x.toPrecision(3)),src=cites(S,c);
+  return s.length>3?chart({title:t,pre:'',post:'',s,log:Math.min(...v)>0&&Math.max(...v)/Math.min(...v)>40,fm:f,cites:fine+src}):`<div class="chart"><h3>${esc(t)}</h3><p class="figs">${s.map(([y,x])=>`<span><b>${f(x)}</b>${y<0?-y+' BC':y}</span>`).join('')}</p>${fine}${src}</div>`};
+const sign=m=>`<h3>${esc(m.name)} <span class="d${m.short.length>22?'':' one'}">${esc(m.about?'about ':'')}${esc(low(m.short))}</span></h3>`;
+const card=(m,why,S,c)=>`<div class="card"><a class="main" href="#i/${m.id}">${sign(m)}<p class="why">${esc(why)}</p></a>${typeof c==='number'?`<span class="src">${link(S[c])}</span>`:cites(S,c)}</div>`;
+const rows=(L,why)=>`<ul class="list">${L.map((n,k)=>`<li><a href="#i/${n.id}"><span class="y">${esc(n.short)}</span><span><b>${esc(n.name)}</b>${why&&why[k]?`<small>${esc(why[k])}</small>`:''}</span></a></li>`).join('')}</ul>`;
+/* a program leads down into machines: the nearest ones under it that its own cards do not show */
+const under=n=>{if(!soft(n))return[];const o=[],s=new Set([n.i]);let q=[n];while(q.length){const z=[];q.forEach(p=>p.needs.forEach(i=>{if(s.has(i))return;s.add(i);const m=A[i];if(soft(m))z.push(m);else if(!n.needs.includes(i))o.push(m)}));q=z}return o};
+
+const inv=async(id,mine)=>{
+  const n=N.get(id);if(!n)return home();await part(fid(n));if(mine())show(n)};
+function show(n){
+  document.body.className='';const S=got[fid(n)].s,r=rec(n),u=up(n).size,d=down(n).size,pr=A[n.i-1],nx=A[n.i+1],by=L=>(L||[]).map(([i,w,s])=>({n:A[i],w,s})).sort((a,b)=>a.n.i-b.n.i),kids=by(r.k),wish=r.a||[],wished=by(r.b);
+  const few=K=>K.length>8?[...K].sort((a,b)=>down(b.n).size-down(a.n).size).slice(0,6).sort((a,b)=>a.n.i-b.n.i):K,um=under(n);
+  const more=(L,t)=>L.length?`<h3 style="margin-top:16px">${t}</h3>${rows(L.map(k=>k.n),L.map(k=>k.w))}`:'', others=(K,T)=>{const R=K.filter(k=>!T.includes(k));return R.length?`<details class="all"><summary>${R.length} more</summary>${more(R.filter(k=>!soft(k.n)),'Machines and things')}${more(R.filter(k=>soft(k.n)),'Programs')}</details>`:''};
+  const chip=m=>`<a href="#i/${m.id}">${esc(m.name)}</a>`, full='<i class="kind"></i>', dashed='<i class="kind want"></i>', top=few(kids), topw=few(wished);
+  const all=[['What it is',r.c],['When and where',r.d],...(r.s||[]).map(x=>[x[0],x[1]]),...(r.y?[['The wait',r.y[2]]]:[]),...(r.q||[]).map(x=>['Not settled',x[1]])].filter(x=>x[1].length),cnt=new Set(all.flatMap(x=>pairs(x[1]).map(p=>p[0]))).size;
+  const tale=`${r.s?`<h2>The story</h2><p class="story">${esc(r.s.map(x=>x[0]).join(' '))}</p>`:''}${r.y?`<p class="note"><b>A wait of about ${r.y[0]} years.</b> ${esc(r.y[1])}</p>`:''}${r.q?`<p class="note"><b>Not settled.</b> ${esc(r.q.map(x=>x[0]).join(' '))}</p>`:''}<details class="all"><summary>Where this comes from: ${plural(cnt,'source')}</summary>${all.map(([h,c])=>`<h3>${esc(h)}</h3>${cites(S,c)}`).join('')}</details>`;
+  const beside=`${r.i&&r.i.length>3?`<p class="within"><a class="go plain" href="#inside/${n.id}">What is inside this?</a></p>`:''}${(r.h||[]).map(chart).join('')}${(r.m||[]).map(m=>price(m,S)).join('')}${r.i&&r.i.length<4?`<div class="also"><h3>Inside it</h3><div class="chips">${r.i.map(([i])=>chip(A[i])).join('')}</div></div>`:''}${r.o?`<div class="also"><h3>You find it inside</h3><div class="chips">${r.o.map(([i])=>chip(A[i])).join('')}</div></div>`:''}${um.length?`<div class="also"><h3>The machines further down</h3><p>Follow its programs down and you come to these.</p><div class="chips">${um.slice(0,8).map(chip).join('')}</div>${um.length>8?`<details><summary style="min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:600">${um.length-8} more</summary><div class="chips">${um.slice(8).map(chip).join('')}</div></details>`:''}</div>`:''}`;
+  $('#m').innerHTML=`<section class="inv"><div class="wrap"><div class="plate${n.pic?' pic':''}"><div><p class="yr">${esc(r.w)} · ${esc(r.p)}</p><h1${n.name.length>16?' class="long"':''}>${esc(n.name)}</h1><p class="what">${esc(r.t)}</p></div>${n.pic?`<figure>${img(n).replace(' loading="lazy"','')}<figcaption>${esc(n.pic.alt)}. <a href="${esc(n.pic.u)}" target="_blank" rel="noopener">${esc(n.pic.c)}</a></figcaption></figure>`:''}</div>
+  <div class="strip" id="st"></div>${key()}
+  <div class="pair kinds"><div class="side was"><h2>${full}What made it possible</h2>${u?(u===n.needs.length?'':`<p>Behind ${n.needs.length>1?'these':'this'} stand ${(u-n.needs.length).toLocaleString('en-US')} more.</p>`):'<p>This is where the tree starts.</p>'}${n.needs.map((p,k)=>card(A[p],r.n[k][0],S,r.n[k][1])).join('')}
+  ${wish.length?`<h2 class="want">${dashed}Why people wanted it</h2><p>It could have been built without ${wish.length===1?'this':'these'}, but here is the reason why somebody did.</p><div class="want">${wish.map(([i,w,c])=>card(A[i],w,S,c)).join('')}</div>`:''}${r.u?'<p class="soft" style="margin-top:22px;font-size:15px">Some links here have not been sorted yet: one or another may only say why people wanted it.</p>':''}</div>
+  <div class="side led"><h2>${full}What came of it</h2>${d?(d===kids.length?'':kids.length?`<p>${plural(kids.length,'thing')} directly, and ${(d-kids.length).toLocaleString('en-US')} more through ${kids.length===1?'it':'these'}.</p>`:''):'<p>Nothing later in this tree rests on it yet.</p>'}${top.map(k=>card(k.n,k.w,S,k.s)).join('')}${others(kids,top)}
+  ${wished.length?`<h2 class="want">${dashed}What people wanted because of it</h2><div class="want">${topw.map(k=>card(k.n,k.w,S,k.s)).join('')}${others(wished,topw)}</div>`:''}</div><article class="mid">${tale}</article><div class="beside">${beside}</div></div>
+  ${n.needs.length?`<div class="road" id="road"></div>`:''}${could(n)}
+  <div class="step">${pr?`<a href="#i/${pr.id}"><small>Just before</small>${esc(pr.name)}</a>`:'<span></span>'}<a href="#field/${fid(n)}" style="text-align:center"><small>Same field</small>${esc(D.fields[n.f][1])}</a>${nx?`<a href="#i/${nx.id}"><small>Just after</small>${esc(nx.name)}</a>`:'<span></span>'}</div></div></section>`;
+  const t=tree({page:true});$('#st').append(t);trees=[t];t.start();t.light(n);
+  if(n.needs.length)way(n,'sp')}
+
+/* the way back, one layer under another */
+function way(n,k){
+  const el=$('#road'),R=road(n,k),long=k==='lp';el.className='road'+(long?' long':'');
+  const why=i=>{const p=R[i-1],c=R[i];return p&&got[fid(p)]?rec(p).n[p.needs.indexOf(c.i)][0]:''};
+  const draw=()=>{el.innerHTML=`<h2>Down to the first stone tools</h2><div class="linekey" role="group" aria-label="Which way back"><button data-k="sp" aria-pressed="${!long}">Main way: ${plural(n.s,'step')}</button>${n.l>n.s?`<button data-k="lp" aria-pressed="${long}">Longest way: ${plural(n.l,'step')}</button>`:''}</div><ol>${R.map((m,i)=>`${i&&soft(R[i-1])&&!soft(m)?`<li class="turn">Here the program meets the machine</li>`:''}<li><a href="#i/${m.id}"><span class="y">${esc(m.about?'About ':'')}${esc(m.short)}</span><span><b>${esc(m.name)}</b>${!long&&i?`<small>${esc(why(i))}</small>`:''}</span></a></li>`).join('')}</ol>`;
+    el.querySelectorAll('button').forEach(b=>b.onclick=()=>way(n,b.dataset.k))};
+  draw();if(!long)Promise.all([...new Set(R.slice(0,-1).map(fid))].filter(f=>!got[f]).map(part)).then(z=>{if(z.length&&el.isConnected&&!el.classList.contains('long'))draw()}).catch(()=>{})}
+
+function thread(id){
+  const t=D.threads.find(x=>x.id===id);if(!t)return home();const S=t.steps.map(s=>({...s,n:N.get(s.id)}));document.body.className='a'+S[0].n.a;
+  const i=D.threads.indexOf(t),nx=D.threads[(i+1)%D.threads.length],last=S.at(-1).n.a;
+  $('#m').innerHTML=`<section class="a${S[0].n.a} th-open"><div class="wrap"><h1>${esc(t.name)}</h1><p>${esc(t.intro)}</p></div></section>`+S.map((s,k)=>{const g=k?s.n.y-S[k-1].n.y:0;
+    return `<section class="stop"><div class="wrap ${s.n.pic?'pic':''}">${k&&g>0?`<div class="gap">${s.n.approx||S[k-1].n.approx?'About ':''}${years(s.n.approx||S[k-1].n.approx?round(g):span(S[k-1].n.y,s.n.y))} later</div>`:''}<div><p class="yr">${esc(s.n.approx?'About ':'')}${esc(s.n.short)}</p><h2>${esc(s.n.name)}</h2></div><div><p>${esc(s.t)}</p><a class="more" href="#i/${s.id}">See what it needed</a></div>${img(s.n)}</div></section>`}).join('')+
+  `<section class="block"><div class="wrap"><p style="font-size:21px;max-width:32em">${esc(t.end)}</p><p style="margin-top:24px"><a class="go" href="#thread/${nx.id}" style="white-space:normal;padding:10px 18px">Next: ${esc(nx.name)}</a></p></div></section>`}
+const years=g=>plural(g,'year'), span=(a,b)=>b-a-(a<0&&b>0?1:0), round=g=>g>=1e5?Math.round(g/1e4)*1e4:g>=1e4?Math.round(g/1e3)*1e3:g>=1000?Math.round(g/100)*100:Math.round(g/10)*10||g;
+
+/* the guided trips. Each asks what one thing, its goal, had to wait for: #t/<trip>/start asks, #t/<trip>/<stop> walks, #t/<trip>/end shows what fed what.
+   A stop knows what it needed (needs) and what needed it (feeds): both come from one list, and every arrow is a link of the tree */
+const TR=(D.trips||[]).map(([id,name,paper,ask,lines,S,end,face])=>{const T={id,name,paper,ask,lines,end,S:S.map(([i,t,line,x,y,needs],k)=>({n:A[i],t,line,x,y,needs,feeds:[],k}))};T.S.forEach(s=>s.needs.forEach(p=>T.S[p].feeds.push(s.k)));T.goal=T.S.at(-1);T.pic=face==null?T.goal.n:T.S[face].n;return T}), TM=new Map(TR.map(t=>[t.id,t]));
+const COUNT=['no','one','two','three','four'];
+const calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches, tourCard=t=>`<a class="tour a${t.paper}" href="#t/${t.id}/start">${img(t.pic).replace(' loading="lazy"','')}<span><b>${esc(t.name)}</b><i>${t.S.length} stops</i></span></a>`;
+const tripAt=(t,k)=>`t/${t.id}/${k<0?'start':k<t.S.length?t.S[k].n.id:'end'}`;
+let here=null,left=null;
+/* the drawing: every stop is a box, every arrow runs down from what was needed into what needed it, and the goal lies under them all.
+   A box has no name before the walk has come to it, or to something that feeds it. trips.py checks that no arrow runs through a box or across another (.45 and .29 are its measures too) */
+function tripMap(t){
+  const box=document.createElement('div'),fin=document.createElement('div');box.className='tmap';fin.className='fin';box.append(fin);
+  let W,V,px,py,tall,at=0,letters=[];const rows=t.goal.y,HW=.45,HH=.29;
+  const X=x=>W/2+(x-1.5)*px,Y=y=>(y+.5)*py;
+  const size=()=>{W=box.clientWidth;const wide=innerWidth>=900;px=(Math.min(W,780)-(wide?12:4))/4;V=box.clientHeight;py=wide?Math.max(88,Math.min(150,(V-20)/(rows+1))):88;letters=[];draw();
+    /* on a phone the letters of a box are as large as its longest word allows, in the heavy letters of the stop where one stands: no word is cut */
+    if(!wide){fin.classList.add('sizing');letters=[...fin.querySelectorAll('a')].map(e=>{const w=e.firstChild.scrollWidth,room=e.clientWidth-3;return w>room&&!e.classList.contains('goal')?Math.floor(56*room/w)/4:14});fin.classList.remove('sizing');draw()}
+    /* the rows get higher until the longest name, in the heavy letters of the stop where one stands, fits its box */
+    fin.classList.add('sizing');const need=(Math.max(...[...fin.querySelectorAll('span')].map(e=>e.offsetHeight))+8)/(2*HH);fin.classList.remove('sizing');if(need>py){py=need;draw()}box.least=Math.max(176,Math.ceil(1.5*py)+24)};
+  const draw=()=>{tall=(rows+1)*py;
+    const ways=t.S.flatMap(s=>s.needs.map(p=>{const q=t.S[p],x0=X(q.x),x1=s===t.goal?x0:X(s.x),y0=Y(q.y+HH),y1=Y(s.y-HH)-11,m=(y0+y1+11)/2;return `<g class="way" data-from="${p}" data-to="${s.k}"><path d="M${x0} ${y0}C${x0} ${m} ${x1} ${m} ${x1} ${y1}"/><polygon points="${x1-8},${y1-1} ${x1+8},${y1-1} ${x1},${y1+11}"/></g>`})).join('');
+    fin.style.height=tall+'px';fin.innerHTML=`<svg width="${W}" height="${tall}" aria-hidden="true">${ways}</svg>`+t.S.map(s=>{const g=s===t.goal,w=g?4*px-(px*(1-2*HW)):2*HW*px;return `<a href="#${tripAt(t,s.k)}" data-k="${s.k}" class="a${s.n.a}${g?' goal':''}" style="left:${(g?W/2:X(s.x))-w/2}px;top:${Y(s.y-HH)}px;width:${w}px;height:${2*HH*py}px${letters[s.k]<14?`;font-size:${letters[s.k]}px`:''}"><span>${esc(s.n.name)}</span></a>`}).join('')};
+  const show=k=>{at=k;const n=t.S.length,s=t.S[k],end=k>=n;
+    fin.querySelectorAll('a').forEach(e=>{const i=+e.dataset.k,q=t.S[i],feeds=s&&s.feeds.includes(i),need=s&&s.needs.includes(i),named=end||i<=k||feeds||q===t.goal;e.classList.toggle('blank',!named);e.classList.toggle('now',i===k||(k<0&&q===t.goal));e.classList.toggle('near',!!(feeds||need));e.tabIndex=named?0:-1;named?e.removeAttribute('aria-hidden'):e.setAttribute('aria-hidden','true');i===k?e.setAttribute('aria-current','step'):e.removeAttribute('aria-current')});
+    fin.querySelectorAll('.way').forEach(e=>{const a=+e.dataset.from,b=+e.dataset.to;e.classList.toggle('lit',a===k||b===k||end);e.classList.toggle('seen',a<=k&&b<=k)});
+    /* the window on the drawing stands so that a stop is seen with what it needed and what it feeds */
+    const room=box.room=box.clientHeight,mid=k<0?rows:s?s.needs.length?s.y:s.y+.45:0;fin.style.transition=calm()?'none':'';
+    fin.style.transform=`translateY(${end&&innerWidth<900?0:tall<=room?(room-tall)/2:Math.min(0,Math.max(room-tall,room/2-Y(mid)))}px)`;box.style.height=end&&innerWidth<900?tall+8+'px':''};
+  box.go=k=>{box.style.height='';if(box.clientWidth!==W||(innerWidth>=900&&box.clientHeight!==V))size();show(k)};
+  box.start=k=>{box.style.height='';size();show(k)};box.again=()=>box.start(at);box.look=()=>show(at);if(!document.fonts.check('700 14px Besley'))document.fonts.load('700 14px Besley').then(()=>{if(box.isConnected)box.again()}).catch(()=>{});box.walked=()=>at;
+  return box}
+const tripTo=(t,k)=>{clicked=true;location.hash=tripAt(t,k)};
+function trip(id,b){
+  const t=TM.get(id);if(!t)return home();const n=t.S.length,end=b==='end',k=end?n:t.S.findIndex(s=>s.n.id===b),s=t.S[k],a=(s||t.goal).n.a,nx=TR[(TR.indexOf(t)+1)%TR.length];
+  document.body.className='a'+a;here={t,k};left=null;
+  let box=$('#trip');const same=box&&box.dataset.id===id;
+  if(!same){$('#m').innerHTML=`<section id="trip" class="trip" data-id="${id}" aria-label="${esc(t.name)}"><div class="stopcard" aria-live="polite"></div><div class="tbar"></div></section>`;box=$('#trip');box.map=tripMap(t);box.prepend(box.map);
+    /* the buttons answer the touch itself: a browser can swallow the quick tap that follows a swipe */
+    let x0=null,y0,edge;box.addEventListener('touchstart',e=>{const p=e.touches[0];x0=e.touches.length===1?p.clientX:null;y0=p.clientY;edge=p.clientX<=24||p.clientX>=innerWidth-24},{passive:true});
+    box.addEventListener('touchend',e=>{if(x0===null)return;const p=e.changedTouches[0],dx=p.clientX-x0,dy=p.clientY-y0,b=e.target.closest('[data-walk]');x0=null;const d=Math.abs(dx)>50&&Math.abs(dx)>1.6*Math.abs(dy)?edge?0:dx<0?1:-1:b&&e.cancelable&&Math.hypot(dx,dy)<12?+b.dataset.walk:0;if(!d)return;if(e.cancelable)e.preventDefault();walk(d)},{passive:false})}
+  box.className=`trip a${a}${end?' whole':''}`;const card=box.querySelector('.stopcard'),bar=box.querySelector('.tbar'),held=bar.contains(document.activeElement),marks=`<div class="marks" role="img" aria-label="${end?`All ${n} stops`:k<0?`${n} stops`:`Stop ${k+1} of ${n}`}">${t.S.map((_,i)=>`<i class="a${_.n.a}${i<=k?' done':''}"></i>`).join('')}</div>`;
+  const pic=(m,p=m.pic)=>p?`<figure><img src="img/${p.f}" width="${p.w}" height="${p.h}" alt="${esc(p.alt)}"${p.w/p.h<1.15||p.w/p.h>2.3?' class="whole"':''}><figcaption>${esc(p.alt)}. <a href="${esc(p.u)}" target="_blank" rel="noopener">${esc(p.c.replace(/, (?:Wikimedia Commons|Flickr)$/,''))}</a></figcaption></figure>`:'', year=m=>`<p class="yr">${esc(m.about?'About ':'')}${esc(m.short)}<span class="soft" data-place></span></p>`, to=L=>joined(L.map(i=>`<a href="#${tripAt(t,i)}">${esc(t.S[i].n.name)}</a>`));
+  if(end){card.innerHTML=`<p class="yr">${esc(t.name)}</p><h1>What fed what</h1><p class="words">${esc(t.end)}</p>`;
+    bar.innerHTML=`<button class="go plain" data-walk="-1">Back</button>${marks}<a class="go on" href="#t/${nx.id}/start">Next trip</a>`}
+  else{const m=(s||t.goal).n;
+    card.innerHTML=s?`${pic(m)}<p class="line">${s.line?`Line ${s.line} of ${t.lines.length}: ${esc(t.lines[s.line-1])}`:'Here the lines meet'}</p>${year(m)}<h1>${esc(m.name)}</h1>${s.feeds.length?`<p class="how for">Needed for ${to(s.feeds)}.</p>`:''}<p class="words">${esc(s.t)}</p>${s.needs.length?`<p class="how">It had to wait for ${to(s.needs)}.</p>`:''}<a class="more" href="#i/${m.id}">See this invention in full</a>`
+      :`${pic(t.pic)}${t.pic===m?year(m):''}<h1>${esc(t.name)}</h1><p class="words">${esc(t.ask)}</p><ul class="meet" aria-label="The ${COUNT[t.lines.length]} lines that meet in it">${t.lines.map((l,i)=>`<li>Line ${i+1}: ${esc(l)}</li>`).join('')}</ul>`;
+    part('words').then(W=>{const e=card.querySelector('[data-place]');if(e&&here&&here.t===t&&here.k===k)e.textContent=' · '+W[m.i][0]}).catch(()=>{});
+    bar.innerHTML=`<button class="go plain${s?'':' off'}" data-walk="-1"${s?'':' tabindex="-1" aria-hidden="true"'}>Back</button>${marks}<button class="go on" data-walk="1">${s?k===n-1?'The end':'Next':'Set off'}</button>`;
+    const q=t.S[k+1];if(q&&q.n.pic)new Image().src='img/'+q.n.pic.f}
+  box.hand=held?bar.querySelector('.on'):null;card.scrollTop=0;if(same)box.map.go(k);else box.map.start(k);trees=[box.map]}
+/* on a phone the words of a stop end above the bar, however long they are: first the picture gets lower, then the drawing, then the letters get smaller, then the picture goes under the words, then the line "Needed for" too, and last the name and the words get smaller still, step by step, until they fit.
+   It runs before the screen is drawn, and again when a caption or a place comes in later */
+function fit(){const b=$('#trip');if(!b)return;const map=b.map,card=b.querySelector('.stopcard'),words=card.querySelector('.words'),im=card.querySelector('figure img'),set=(k,v)=>b.style.setProperty(k,v);
+  ['--map','--pic','--tell','--head'].forEach(k=>b.style.removeProperty(k));b.classList.remove('late','after');
+  if(words&&innerWidth<900&&!b.classList.contains('whole')){
+    const over=()=>Math.ceil(words.getBoundingClientRect().bottom-b.getBoundingClientRect().top+b.querySelector('.tbar').offsetHeight-innerHeight+$('nav').offsetHeight)+4;
+    const lower=(e,k,least)=>{const o=over(),h=e?e.offsetHeight:0;if(o>0&&h>least)set(k,Math.max(least,h-o)+'px')};
+    if(map.clientHeight<map.least)set('--map',map.least+'px');lower(im,'--pic',56);lower(map,'--map',map.least);if(over()>0)set('--tell','17px');if(im&&over()>0){b.classList.add('late');b.style.removeProperty('--pic')}
+    if(over()>0)b.classList.add('late','after');for(const [h,t] of [[28,17],[26,16],[24,15.5]])if(over()>0){set('--head',h+'px');set('--tell',t+'px')}}
+  /* on a wide screen the picture alone gives way, by as much as the words need */
+  if(words&&im&&innerWidth>=900){const o=Math.ceil(words.getBoundingClientRect().bottom+card.scrollTop-card.getBoundingClientRect().bottom)+4;if(o>0)set('--pic',Math.max(120,im.offsetHeight-o)+'px')}
+  if(map.clientHeight!==map.room)map.look()}
+new MutationObserver(fit).observe($('#m'),{childList:true,characterData:true,subtree:true});
+const walk=d=>{if(!here||!$('#trip'))return;const k=here.k+d;if(k<-1||k>here.t.S.length)return;tripTo(here.t,k)};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-walk]');if(b)walk(+b.dataset.walk)});
+addEventListener('keydown',e=>{if($('#dlg').open||e.altKey||e.ctrlKey||e.metaKey||!$('#trip'))return;const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();walk(d)}});
+/* somebody who leaves a trip to look at an invention finds one way back to the same stop. It goes when the first page or another trip opens */
+function backTo(a){const old=$('.backto');if(old)old.remove();if(a==='t')return;if(here){left=here;here=null}if(!a)left=null;if(!left)return;const {t,k}=left,l=document.createElement('a');l.className='backto';l.href='#'+tripAt(t,k);l.textContent=`Back to the trip: ${t.name}, ${k<0?'the start':k<t.S.length?`stop ${k+1}`:'the end'}`;$('#m').append(l)}
+
+/* through time, one age at a time */
+const brief=n=>innerWidth>=900||n.short.length<15||n.y<-9999?n.short:yr(n.y);
+let only=null;
+/* an age in stretches of at most about 40 things: whole decades once the dates are close together */
+const stretches=L=>{if(L.length<=45)return L.length?[L]:[];const ten={};L.forEach(n=>{const d=Math.floor(n.y/10);ten[d]=(ten[d]||0)+1});
+  const key=n=>n.y<1700?n.y:ten[Math.floor(n.y/10)]>70?Math.floor(n.y/5)*5:Math.floor(n.y/10)*10,G=[];L.forEach((n,i)=>i&&key(n)===key(L[i-1])?G.at(-1).push(n):G.push([n]));
+  const o=[];G.forEach(g=>{const c=o.at(-1);if(c&&(c.length<10||c.length+g.length<=42))c.push(...g);else o.push([...g])});if(o.length>1&&o.at(-1).length<8){const z=o.pop();o.at(-1).push(...z)}
+  o.forEach(c=>{const z=c.at(-1),e=key(z);c.end=ten[Math.floor(z.y/10)]>70?e+4:e+9;c.top=key(c[0])});return o};
+const sweep=C=>{const a=C[0],z=C.at(-1);if(a.y>=1700){const q=Math.min(C.end,new Date().getFullYear());return C.top===q?q:`${C.top} to ${q}`}const bare=s=>String(s).replace(/^(?:From about|From|About) /,''),p=bare(a.short),q=bare(z.short);return p===q?p:/ BC$/.test(p)&&/ BC$/.test(q)?`${p.replace(/ BC$/,'')} to ${q}`:`${p} to ${q}`};
+function rail(L,sp){
+  const rail=D.lines.length*sp+12,Rw=56,W=got.words;let s='';
+  D.lines.forEach((l,i)=>{if(only!==null&&only!==i)return;const all=A.filter(n=>n.li===i);if(!all.length||all[0].i>L.at(-1).i||all.at(-1).i<L[0].i)return;
+    const p=L.indexOf(all[0]),q=L.indexOf(all.at(-1));s+=`<line x1="${i*sp+8}" x2="${i*sp+8}" y1="${p>=0?p*Rw+28:0}" y2="${q>=0?q*Rw+28:L.length*Rw}" stroke="var(--hair)" stroke-width="1"/>`});
+  L.forEach((n,r)=>{const y=r*Rw+28,x=n.li*sp+8;new Set(n.needs.map(p=>A[p].li)).forEach(p=>{if(p!==n.li&&only===null){const px=p*sp+8;s+=`<path d="M${px} ${y-26}C${px} ${y-6} ${x} ${y-20} ${x} ${y}" fill="none" stroke="#bbb" stroke-width="1"/>`}});s+=`<circle cx="${x}" cy="${y}" r="${sp>10?5:3.5}" fill="#111"/>`});
+  return `<ul class="rows" style="--rail:${rail}px"><svg width="${rail}" height="${L.length*Rw}" aria-hidden="true">${s}</svg>${L.map(n=>`<li><a href="#i/${n.id}"><span class="n">${esc(n.name)}</span><span class="w">${W?esc(W[n.i][1]):''}</span><span class="y">${esc(brief(n))}</span></a></li>`).join('')}</ul>`}
+function time(k){
+  k=Math.max(0,Math.min(D.ages.length-1,k));document.body.className='a'+k;const g=D.ages[k],sp=innerWidth>=900?15:6,L=A.filter(n=>n.a===k&&(only===null||n.li===only)),W=got.words,Z=stretches(L);
+  $('#m').innerHTML=`<div class="jump">${D.ages.map((a,i)=>`<a href="#time/${i}" ${i===k?'aria-current="page"':''}>${esc(a[0])}</a>`).join('')}</div><section class="a${k}"><div class="wrap"><div class="age-h"><p class="yr">${esc(g[2])}</p><h2>${esc(g[1])}</h2><p class="lead">${esc(g[3])}</p></div>${(P=>P.length?`<div class="gal" style="--c:${P.length}">${P.map(n=>`<div><figure style="margin:0">${img(n)}<figcaption></figcaption></figure><a href="#i/${n.id}"><b>${esc(n.name)}</b></a></div>`).join('')}</div>`:'')(A.filter(n=>n.a===k&&n.pic&&!n.off).sort((a,b)=>b.kids.length-a.kids.length).slice(0,4).sort((a,b)=>a.i-b.i))}<div style="padding-bottom:20px"><div class="linekey" role="group" aria-label="Show one line only"><button data-l="" aria-pressed="${only===null}">Everything</button>${D.lines.map((l,i)=>A.some(n=>n.li===i&&n.a===k)||only===i?`<button data-l="${i}" aria-pressed="${only===i}">${esc(l)}</button>`:'').join('')}</div>${Z.length>1?`<p style="margin-top:16px">Each stretch opens with the things that most later ones rest on.</p>`:''}</div>
+    ${L.length?Z.map((C,c)=>{const key=`time/${k}/${only}/${c}`,F=Z.length<2||wideOpen.has(key)||C.length<13?C:best(C,9);return `${Z.length>1?`<h3 class="sweep">${esc(sweep(C))}</h3>`:''}${rail(F,sp)}${rest(key,C.length,F.length)}`}).join(''):'<p style="padding:20px 0 40px">Nothing of this kind in this age.</p>'}
+    ${(M=>M.length?`<div class="gh ghosts ghost"><h2>Never built in this age</h2><p>Our own idea, not history: these could have been made here.</p>${gcs(M.map(g=>ghostCard(g,g.what)))}</div>`:'')(seenG().filter(g=>g.a===k&&(only===null||g.li===only)).sort((a,b)=>a.y-b.y))}
+    <div class="step" style="margin:20px 0 50px">${k?`<a href="#time/${k-1}"><small>Before</small>${esc(D.ages[k-1][1])}</a>`:'<span></span>'}${D.ages[k+1]?`<a href="#time/${k+1}"><small>Next</small>${esc(D.ages[k+1][1])}</a>`:''}</div></div></section>`;
+  const j=$('.jump'),c=j.children[k];j.scrollLeft=c.offsetLeft-(j.clientWidth-c.clientWidth)/2;
+  document.querySelectorAll('.linekey button').forEach(b=>b.onclick=()=>{only=b.dataset.l===''?null:+b.dataset.l;const x=$('.linekey').scrollLeft;time(k);$('.linekey').scrollLeft=x});
+  if(!W&&innerWidth>=900)part('words').then(()=>{if(cur.startsWith('time')&&!$('.rows .w').textContent){const y=scrollY;time(k);scrollTo(0,y)}}).catch(()=>{})}
+
+/* a thing taken apart: its parts, the oldest at the bottom */
+async function inside(id,mine){const n=N.get(id);if(!n)return home();await part(fid(n));if(!mine())return;const r=rec(n),S=got[fid(n)].s,P=(r.i||[]).map(([i,w,c])=>({n:A[i],w,c})).sort((a,b)=>b.n.i-a.n.i);if(!P.length)return show(n);
+  const o=P.at(-1).n,g=n.y-o.y,more=P.filter(p=>D.inside.some(x=>x[0]===p.n.i));document.body.className='a'+n.a;
+  $('#m').innerHTML=`<section class="a${n.a} block"><div class="wrap"><p class="soft">What is inside</p><h1 class="huge">${esc(n.name)}</h1><p style="margin-top:10px;font-size:20px">${plural(P.length,'part')}, the newest on top.${g>0?` The oldest, ${esc(o.name)}, came ${o.approx||n.approx?'about ':''}${years(round(span(o.y,n.y)))} before.`:''}</p>
+  ${more.length?`<p class="soft" style="margin-top:14px">These open up too:</p><div class="chips">${more.map(p=>`<a href="#inside/${p.n.id}">${esc(p.n.name)}</a>`).join('')}</div>`:''}
+  <div class="road" style="margin-top:22px"><ol>${P.map(p=>`<li><a href="#i/${p.n.id}"><span class="y">${esc(p.n.about?'About ':'')}${esc(p.n.short)}</span><span><b>${esc(p.n.name)}</b><small>${esc(p.w)}</small></span></a><div class="partsrc">${cites(S,p.c)}</div></li>`).join('')}</ol></div>
+  <div class="step"><a href="#i/${n.id}"><small>What had to come first</small>${esc(n.name)}</a></div></div></section>`}
+
+const plain=(a,h,p,html)=>{document.body.className='a'+a;$('#m').innerHTML=`<section class="a${a} block"><div class="wrap"><h2 class="huge">${esc(h)}</h2>${p?`<p class="soft">${esc(p)}</p>`:''}${html}</div></section>`};
+const fields=()=>plain(2,'Fields',`${A.length.toLocaleString('en-US')} inventions in ${D.fields.length} fields.`,shelves());
+async function field(id,mine){const k=D.fields.findIndex(f=>f[0]===id);if(k<0)return fields();await part(id);if(!mine())return;const L=A.filter(n=>n.f===k),F=D.fields,s=got[id].r,b=F[(k+F.length-1)%F.length],c=F[(k+1)%F.length];
+  const G=D.ages.map((_,a)=>L.filter(n=>n.a===a)),cut=L.length>30;document.body.className='a'+L[0].a;
+  $('#m').innerHTML=`<section class="a${L[0].a} block" style="padding-bottom:26px"><div class="wrap"><h1 class="huge">${esc(F[k][1])}</h1><p class="soft" style="margin-top:8px">${plural(L.length,'invention')}, in order of time.</p></div></section>`+G.map((C,a)=>{if(!C.length)return'';const key=`field/${id}/${a}`,few=!cut||C.length<9||wideOpen.has(key)?C:best(C,6);return `<section class="a${a} layer"><div><div class="wrap" style="padding-block:34px 6px"><h2>${esc(D.ages[a][1])}</h2></div></div><div class="wrap">${rows(few,few.map(n=>s[n.id].t))}${rest(key,C.length,few.length)}</div></section>`}).join('')+
+  `<section class="a${L.at(-1).a}"><div class="wrap"><div class="step" style="margin:0;padding-bottom:50px"><a href="#field/${b[0]}"><small>Before</small>${esc(b[1])}</a><a href="#field/${c[0]}"><small>Next field</small>${esc(c[1])}</a></div></div></section>`}
+async function waits(mine){const W=await part('words');if(!mine())return;const L=A.filter(n=>W[n.i][3]).sort((a,b)=>num(W[b.i][3])-num(W[a.i][3]));
+  plain(4,'The longest waits','How long each thing could have come sooner, and what held it up.',`<ul class="waits">${L.map(n=>`<li><a href="#i/${n.id}"><span class="yr">${W[n.i][3]}<small>${W[n.i][3]==='1'?'year':'years'}</small></span><span><b>${esc(n.name)}</b><br>${esc(W[n.i][4])}</span></a></li>`).join('')}</ul>`)}
+
+const seen={};let cur='',turn=0;
+async function route(){
+  seen[cur]=scrollY;const h=decodeURIComponent(location.hash.slice(1)),[a,b]=h.split('/'),back=pop&&seen[h]!==undefined,me=++turn,mine=()=>me===turn;cur=h;pop=false;trees=[];
+  try{if(a==='i')await inv(b,mine);else if(a==='thread')thread(b);else if(a==='t')trip(b,h.split('/')[2],back);else if(a==='time')time(+b||0);else if(a==='fields')fields();else if(a==='field')await field(b,mine);else if(a==='inside')await inside(b,mine);else if(a==='waits')await waits(mine);else if(a==='all')whole_();else if(a==='find'){home();setTimeout(open)}else if(a==='missed')b?await miss(b,mine):missed();else home()}
+  catch(e){if(mine())plain(0,'This part did not load','Check the connection, then try again.','<p style="margin-top:20px"><button class="go" onclick="route()">Try again</button></p>')}
+  if(!mine())return;backTo(a);
+  const nm=a==='t'&&TM.has(b)?TM.get(b).name:a==='i'&&N.get(b)?N.get(b).name:a==='inside'&&N.get(b)?'Inside: '+N.get(b).name:a==='thread'?(D.threads.find(t=>t.id===b)||{}).name:a==='time'?'Through time':a==='field'?(D.fields.find(f=>f[0]===b)||[])[1]:a==='fields'?'Fields':a==='waits'?'The longest waits':a==='all'?'The whole tree':a==='missed'?(GM.has(b)?'Never built: '+GM.get(b).name:'What everyone missed'):'';document.title=(nm?nm+' · ':'')+'%NAME%';
+  scrollTo(0,back?seen[h]:0);(a==='t'&&$('#trip')&&$('#trip').hand||$('#m')).focus({preventScroll:true});document.body.dataset.at=h}
+let pop=false,clicked=false;history.scrollRestoration='manual';
+addEventListener('click',e=>{if(e.target.closest('a[href^="#"]'))clicked=true},true);
+addEventListener('hashchange',()=>{pop=!clicked;clicked=false;route()});
+let w=innerWidth;addEventListener('resize',()=>{if(innerWidth===w)return;const f=(w<800)!==(innerWidth<800)||(w<900)!==(innerWidth<900);w=innerWidth;if(f){const y=scrollY;route().then(()=>scrollTo(0,y))}else{trees.forEach(t=>t.again());fit()}});
+
+/* find: names at once, then places, headlines and every other word of the record */
+let pickd=0;
+const fold=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+A.forEach(n=>n.k=fold(n.name));
+const off=(a,b)=>{if(Math.abs(a.length-b.length)>2)return 9;let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const c=[i];for(let j=1;j<=b.length;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]!==b[j-1]));p=c}return p[b.length]};
+/* 2: the whole word is there; 1: a word begins with it */
+const word=(t,q)=>{let i=t.indexOf(q),b=0;while(i>=0){if(!i||!/[a-z0-9]/.test(t[i-1])){if(!/[a-z0-9]/.test(t[i+q.length]||' '))return 2;b=1}i=t.indexOf(q,i+1)}return b};
+const flat=s=>fold(s).replace(/(\w)-(?=\w)/g,'$1');
+const ready=()=>{const W=got.words,X=got.names;if(W&&!W.f)W.f=W.map(x=>[fold(x[0]),fold(x[1]),fold(x[2])]);if(X&&!X.f)X.f=X.map(x=>[fold(x),flat(x)])};
+function look1(q){
+  const W=got.words,X=got.names,ts=q.split(/\s+/).filter(Boolean),yr=/^\d{3,4}$/.test(q)?+q:null,O=[],tell=(l,g,t)=>{const i=l.split(' ').findIndex(x=>x.startsWith(t));return i<0?'':g.split(' ')[i]};
+  ready();
+  A.forEach(n=>{let s=0,why='';const p=word(n.k,q);
+    if(n.k===q)s=100;else if(yr&&n.y===yr)s=90;else if(p)s=(n.k.startsWith(q)?72:66)+p*4;
+    else{let m=0;for(const t of ts){let v=0,h;if(h=word(n.k,t))v=34+h*5;else{if(W){const f=W.f[n.i];if(h=word(f[1],t))v=16+h*6;else if(h=word(f[0],t))v=14+h*6;else if(h=word(f[2],t)){v=6+h*6;why=tell(f[2],W[n.i][2],t)}}
+      if(!v&&X){const f=X.f[n.i];if(h=Math.max(word(f[0],t),word(f[1],t))){v=h*5;why=tell(f[0],X[n.i],t)||tell(f[1],X[n.i],t)}}}
+      if(!v){m=-1;break}m+=v}
+      if(m>0)s=m/ts.length;if(m<0&&q.length>3&&n.k.includes(q))s=20}
+    if(s)O.push([s+Math.min(5,Math.log2(1+n.kids.length)),n,why])});
+  seenG().forEach(n=>{n.k=n.k||fold(n.name);n.w=n.w||fold(n.what+' '+n.id.replace(/-/g,' ')+' never built');const p=Math.max(word(n.k,q),word(n.id.replace(/-/g,' '),q));let s=n.k===q?98:p?(n.k.startsWith(q)?72:66)+p*4:0;if(!s){let m=0;for(const t of ts){const h=word(n.k,t)*5||0,j=word(n.w,t)*6;if(!h&&!j){m=0;break}m+=h?34+h:14+j}s=m/ts.length}if(s)O.push([s,n,''])});
+  if(!O.length&&q.length>3)A.forEach(n=>{const d=Math.min(...n.k.split(/[^a-z0-9]+/).filter(x=>x.length>3).map(x=>off(x,q)),off(n.k,q));if(d<=(q.length>6?2:1))O.push([10-d,n,''])});
+  /* a two or three letter word that is there whole, such as AI or GPS, hides words that only begin with it */
+  const Z=q.length<4&&O.some(o=>o[0]>=8&&whole(o[1],q))?O.filter(o=>whole(o[1],q)):O;
+  return Z.sort((a,b)=>b[0]-a[0]||a[1].y-b[1].y)}
+/* the words that were here before the American ones (SPELL: the word list of tools/tree/american.py), and what people elsewhere say: they still find the thing */
+const OLD=[[/\bpetrol stations?\b/g,'gas station'],[/\bpetrol\b/g,'gasoline'],[/\blorr(?:y|ies)\b/g,'truck'],[/\blifts?\b/g,'elevator'],[/\b(?:radio |electronic |thermionic )?valves?\b/g,'vacuum tube']], SPELL=/*SPELL*/{},british=RegExp('\\b(?:'+Object.keys(SPELL).join('|')+')\\b','g'),
+  today=q=>OLD.reduce((t,[a,b])=>t.replace(a,b),q.replace(british,w=>SPELL[w]||w));
+function look(q){
+  const O=look1(q),r=today(q);if(r===q)return O;const best=new Map;
+  [...look1(r),...O].forEach(o=>{const b=best.get(o[1]);if(!b||o[0]>b[0])best.set(o[1],o)});return [...best.values()].sort((a,b)=>b[0]-a[0]||a[1].y-b[1].y)}
+const whole=(n,q)=>word(n.k,q)>1||!n.gh&&[got.words,got.names].some(W=>W&&W.f&&W.f[n.i].some(t=>word(t,q)>1));
+function hits(){
+  const q=fold($('#q').value.trim()),W=got.words;pickd=0;
+  if(!q){$('#hsay').textContent='A thing, a person, a place or a year.';$('#hits').innerHTML='';return}
+  const O=look(q);$('#hsay').textContent=O.length?(O.length>60?`${O.length} found. The best 60:`:`${O.length} found`):W&&got.names?'Nothing here by that name. Try a simpler word, such as “glass” or “steel”.':'Looking...';
+  $('#hits').innerHTML=O.slice(0,60).map(([,n,why],i)=>`<li${i?'':' class="on"'}><a href="${href(n)}"><span class="y">${esc(n.short.length>22?brief(n):n.short)}</span><b>${esc(n.name)}</b>${n.gh?`<small><span class="never">Never built</span> ${esc(n.what)}</small>`:W?`<small>${esc(W[n.i][1])}${why?` Its page also says <mark>${esc(why)}</mark>.`:''}</small>`:''}</a></li>`).join('')}
+const open=()=>{$('#q').value='';hits();$('#dlg').showModal();$('#dlg').scrollTop=0;$('#q').focus();['words','names'].forEach(k=>part(k).then(()=>{ready();if($('#q').value)hits()}).catch(()=>{}))};
+$('#find').onclick=open;document.addEventListener('click',e=>{if(e.target.closest('[data-find]'))open()});$('#q').oninput=hits;
+addEventListener('keydown',e=>{if(e.key==='/'&&!$('#dlg').open&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();open()}});
+$('#q').onkeydown=e=>{const L=[...$('#hits').children],go=d=>{e.preventDefault();if(!L.length)return;L[pickd].classList.remove('on');pickd=(pickd+d+L.length)%L.length;L[pickd].classList.add('on');L[pickd].scrollIntoView({block:'nearest'})};
+  if(e.key==='ArrowDown')go(1);else if(e.key==='ArrowUp')go(-1);else if(e.key==='Enter'){e.preventDefault();const a=L[pickd]&&L[pickd].querySelector('a');if(a){clicked=true;$('#dlg').close();location.hash=a.getAttribute('href')}}};
+$('#hits').onclick=e=>{if(e.target.closest('a'))$('#dlg').close()};
+route().then(()=>document.fonts&&document.fonts.ready.then(()=>trees.forEach(t=>t.again())).then(fit));
+(window.requestIdleCallback||(f=>setTimeout(f,1500)))(()=>setTimeout(()=>part('words').then(()=>setTimeout(ready,50)).catch(()=>{}),1200));
+</script>
+<script>
+undo("/*DATA*/").then(d=>{D=d;const s=document.createElement('script');s.textContent=document.getElementById('code').textContent;document.body.append(s)})
+.catch(()=>{document.getElementById('m').innerHTML='<section class="block"><div class="wrap"><h1>%NAME%</h1><p>This page needs a newer browser: Safari 16.4, Chrome 80 or Firefox 113, or later. <a href="stories/">The stories</a> need no newer browser.</p></div></section>'});
+</script>
+</body>
+</html>

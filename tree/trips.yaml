@@ -1,0 +1,402 @@
+# Guided trips. Each one asks: what did this thing have to wait for? Separate lines are walked one after the other to the place where they meet.
+# Check it with: python3 tools/tree/build.py trips      Build the page with: python3 tools/tree/build.py page
+#
+# - id        short name, used in the address: #t/<trip>/start, #t/<trip>/<stop>, #t/<trip>/end
+#   name      the title on the first page
+#   paper     which age's colours the card on the first page has (0 to 9)
+#   ask       the first screen: what the goal is, and the question what it was waiting for. The goal is the last stop; its picture stands on the card
+#   face      only when the goal's picture does not suit the card, or stands on another card: the stop whose picture is used
+#   lines     the names of the separate lines, in the order in which they are walked
+#   stops     7 to 12 records of the tree. The stops of one line stand together. The last stop is the goal. Each has
+#     id        the record
+#     line      which line it is on (1, 2, 3 ...). The goal has none
+#     at        [column, row] in the drawing. Row 0 is on top, columns are 0 to 3 (halves are allowed). Every arrow runs down. The goal has none: it lies under all the rest
+#     needs     ALL the earlier stops of this trip that the tree says it needed. Leave it out only when there are none.
+#               The page makes "Needed for" out of the same list, so nobody writes it twice
+#     t         the problem, what it was waiting for, what it opened: short sentences for somebody who knows nothing. Each claim stands in the record or on one of its links
+#   end       the last words, beside the drawing of the whole trip
+# The check refuses: a stop that no later stop needs, a need that is left out, an arrow that the tree does not have, an arrow that runs up,
+# through another stop or across another arrow.
+- id: bridges
+  name: From string to a bridge of wire
+  paper: 5
+  ask: "In 1883 a road opens in New York that hangs from steel wire. It crosses the river in one leap of 486 meters, the longest in the world. What was it waiting for?"
+  lines: [Rope and wire, A road that hangs, Digging under water]
+  stops:
+  - id: string
+    line: 1
+    at: [0, 1]
+    t: "Twist plant fibers, then twist the strands together the other way, and they hold. People made rope like this for thousands of years. The great bridge will borrow the trick, but not the plant: ropes of hemp fray and break."
+  - id: iron
+    line: 1
+    at: [1, 0]
+    t: "There is far more iron in the ground than copper. But no early furnace could melt it. It came out as a hot sponge, and a hammer had to beat it into metal. Wire and bridge chains both had to wait for that."
+  - id: wire-mill
+    line: 1
+    at: [1, 1]
+    needs: [iron]
+    t: "To make wire, a man pulled iron through small holes with tongs. In Nuremberg a water wheel does the pulling, and wire is made in a mill. The bridge needs such a mill too. Its wire comes from one in Brooklyn that used to make wire for hoop skirts."
+  - id: wire-rope
+    line: 1
+    at: [0.5, 2]
+    needs: [string, wire-mill]
+    t: "In the German mines hemp ropes and chains have to lift the loads. Wilhelm Albert twists iron wires into a rope, and it is stronger than hemp. On the great bridge, more than a thousand wire ropes will hold up the road."
+  - id: suspension-bridge
+    line: 2
+    at: [2, 1]
+    needs: [iron]
+    t: "In Wales a whole road hangs from iron chains, 176 meters in one leap. Nobody had tried so long a span before. New York will take this idea, and put wire in place of the chains."
+  - id: diving-bell
+    line: 3
+    at: [3, 0]
+    t: "How can you work on the bottom of a lake? Put your head in a heavy tub that is open below. The air in it keeps the water out. In 1535 a man at a lake near Rome tried it, to look for a sunken ship."
+  - id: watt
+    line: 3
+    at: [2, 0]
+    t: "Steam moves a piston up and down. James Watt cools the steam in a separate box, so the hot cylinder can stay hot. By 1800 there are hundreds of his engines. Later, in France, a steam engine will drive two pumps that press air into a shaft."
+  - id: caisson
+    line: 3
+    at: [3, 1]
+    needs: [diving-bell, watt]
+    t: "A hole in wet sand fills with water. So a steam engine drives two pumps that press air into it, and the air holds the water out while people dig. The idea was 150 years old, but nobody had a reason to pay for it. The towers of a great bridge will need it."
+  - id: wire-bridge
+    needs: [wire-mill, wire-rope, suspension-bridge, caisson]
+    t: "People dig on the river bed in boxes full of pressed air, so that two towers can stand there. From the towers hang four cables, each of more than 5,000 thin steel wires. Wire ropes hang from them and hold the road. No air, no towers. No wire, no road."
+  end: "Pressed air did not come from bridges, and wire did not come from pressed air. Each grew up on its own. The bridge had to wait until all of them were there."
+- id: news
+  name: How the news got into your pocket
+  paper: 2
+  ask: "In 2007 a telephone brings the web into your pocket, and the news with it. You need no newspaper and no wire. What was it waiting for?"
+  lines: [Words down a wire, Words through the air, Small and light]
+  stops:
+  - id: telegraph
+    line: 1
+    at: [0.5, 0]
+    t: "Trains need a warning that runs ahead of them. In London, a current goes down a wire and moves needles at the far end. Two needles point to a letter. Now words can travel without anybody to carry them."
+  - id: telephone
+    line: 1
+    at: [0.5, 1]
+    needs: [telegraph]
+    t: "Bell is trying to send many telegraph messages at once down one wire. He ends up with a wire that speaks. The men who pay him are waiting for a better telegraph."
+  - id: internet
+    line: 1
+    at: [0, 2]
+    needs: [telephone]
+    t: "In 1965 two computers talk over a telephone line, and the test shows that the telephone system is not made for computers. So computers cut their messages into packets, and the packets share the lines. The first message was two letters long: then a machine crashed."
+  - id: web
+    line: 1
+    at: [0, 3]
+    needs: [internet]
+    t: "At a laboratory in Geneva people come and go, and what they know goes with them. Tim Berners-Lee wants a web of notes, where any page can point to any other. The network to carry the pages is already there."
+  - id: radio
+    line: 2
+    at: [1.5, 0]
+    t: "The telegraph needs a wire all the way. In Italy a spark makes a small current up to a mile away, with nothing between them. A spark is only on or off, so it can send dots and dashes."
+  - id: radio-voice
+    line: 2
+    at: [1.5, 1]
+    needs: [radio]
+    t: "A voice needs a steady wave, not a spark. In Massachusetts Reginald Fessenden shows it to his guests, and an Associated Press man in Plymouth, nine miles away, hears every word but one."
+  - id: radio-cells
+    line: 2
+    at: [2, 2]
+    needs: [radio-voice]
+    t: "There are only a few radio channels, and many people want to talk. So two engineers cut the town into small cells, each with a weak radio station of its own. A few cells away, the same channel can be used again. Now there is room for many callers."
+  - id: mobile-phone
+    line: 2
+    at: [1, 3]
+    needs: [telephone, radio-voice, radio-cells]
+    t: "The telephone carries a voice, but it hangs on a wire. Radio needs no wire, and cells make room for many callers. Put them together, and the telephone leaves the wall and the car. Ten years go by before anyone can buy one, for about 4,000 dollars."
+  - id: chip
+    line: 3
+    at: [3, 2]
+    t: "Jack Kilby joins the parts of a circuit one by one with fine gold wires. Then a whole circuit is printed at once on one piece of silicon. At first it costs many times more than loose transistors."
+  - id: processor
+    line: 3
+    at: [3, 3]
+    needs: [chip]
+    t: "A Japanese maker of office calculators asks for a set of chips. In California the answer is a chip with the thinking part of a whole computer on it. Now a small thing can have a computer inside."
+  - id: lithium-battery
+    line: 3
+    at: [2, 3]
+    t: "The common battery that you could refill was made of lead, and too heavy. An oil company, afraid that oil will run out, pays for the start of a light one. Then oil gets cheap again. Japan finishes it, for video cameras."
+  - id: smartphone
+    needs: [web, mobile-phone, processor, lithium-battery]
+    t: "The web has the news. The mobile phone catches it out of the air. The chip does the thinking, and is slowed down on purpose to save the battery. The battery must be light, and it is lithium-ion. Take away one of the four, and there is no news in your pocket."
+  end: "The wire first served trains. The wave first sent dots and dashes. The processor was made for a calculator. The battery was finished for video cameras. In 2007 they met in one pocket."
+- id: instructions
+  name: How a machine learned to follow instructions
+  paper: 4
+  ask: "In 1948 a machine in Manchester keeps its instructions in its own memory. Give it a new list, and it does a new job. No wire has to be moved. What was it waiting for?"
+  lines: [Holes in cards, An empty bulb, An idea on paper]
+  stops:
+  - id: jacquard
+    line: 1
+    at: [0, 1]
+    t: "A helper used to sit on top of the loom and lift the threads by hand. Now holes in a card say which threads go up, one card for each row of the picture. A machine takes orders from a card."
+  - id: tabulator
+    line: 1
+    at: [0, 2]
+    needs: [jacquard]
+    t: "Herman Hollerith is tired of counting census forms by hand. A colleague tells him of the loom, and he keeps the holes. His machine feels for a hole and counts, at least ten times faster than a clerk by hand. ENIAC will read its numbers from such cards."
+  - id: better-vacuum
+    line: 2
+    at: [1, 0]
+    t: "Leave some air in a glass bulb, and a glowing thread in it burns up. A hand pump leaves too much. Now falling mercury carries the air out. Two very different things are waiting for this empty glass."
+  - id: light-bulb
+    line: 2
+    at: [1, 1]
+    needs: [better-vacuum]
+    t: "With no air in the bulb, a thread glows and does not burn up. Scores of people had tried since 1802. And in one of his lamps Edison sees something odd: a current crosses the empty space."
+  - id: radio-valve
+    line: 2
+    at: [1, 2]
+    needs: [light-bulb]
+    t: "Nobody understood the current in Edison's lamp until the electron was found. Then John Fleming makes a bulb in which the current passes one way only. He made it to pick up radio signals. But it can also do the work of a switch, with no part that moves."
+  - id: computer
+    line: 2
+    at: [0.5, 3]
+    needs: [tabulator, radio-valve]
+    t: "Computers with switches that click are too slow. So thousands of vacuum tubes do the sums, and punched cards bring the numbers. It is fast. But for every new job, people set plugs and switches by hand, and that can take days."
+  - id: picture-tube
+    line: 2
+    at: [2, 1]
+    needs: [better-vacuum]
+    t: "The other thing that needed an empty glass. Ferdinand Braun wants to see a quick current rise and fall, so a thin beam draws it on the end of a glass tube. Fifty years later, spots on such a tube will be the memory of a computer."
+  - id: word-signal-teleprinter
+    line: 3
+    at: [3, 2]
+    t: "You type here, and a machine far away types the same words by itself. Railways want their messages on paper. Years later a mathematician will take its paper tape, read one sign at a time, as the model for a machine of his own."
+  - id: turing
+    line: 3
+    at: [3, 3]
+    needs: [word-signal-teleprinter]
+    t: "Alan Turing takes that tape for a question in pure mathematics. He imagines a simple machine that reads signs one by one. Put the right instructions among the signs, and this one machine can do the work of all others. There are no computers yet."
+  - id: stored-program
+    needs: [computer, picture-tube, turing]
+    t: "The computer was fast, but each new job meant new wiring. Turing's idea was the way out: let the machine read its instructions, like numbers. The picture tube gave a place to keep both. The first list had seventeen instructions."
+  end: "A loom, a lamp, a tube for a laboratory and a question in mathematics. The loom, the lamp and the tube were each made for another job. It needed them all."
+- id: time
+  name: How clocks came to show the way
+  paper: 3
+  ask: "Clocks circle the Earth and call out the time. A small box in your hand listens, and works out where you are. Since the 1990s this works all over the world. What was it waiting for?"
+  lines: [Better and better clocks, A thing that stays up, A second is not a second]
+  stops:
+  - id: water-clock
+    line: 1
+    at: [0, 0]
+    t: "How do you tell the hour when there is no sun? A bowl leaks at a steady rate, and marks inside it show the time. It needs neither sun nor stars. But somebody has to fill it again."
+  - id: gears
+    line: 1
+    at: [1, 0]
+    t: "A clock needs wheels whose teeth fit into one another. The oldest fine ones that we know lay in a wreck on the sea floor. They are of bronze, and follow the Sun and the Moon. Nothing so fine is known again for a thousand years."
+  - id: mechanical-clock
+    line: 1
+    at: [0.5, 1]
+    needs: [water-clock, gears]
+    t: "Men of the church must pray by day and by night, and nobody wants to stay awake for it. Now a weight falls one tick at a time and drives a train of toothed wheels. No water to fill. It has no face: it only rings a bell."
+  - id: pendulum-clock
+    line: 1
+    at: [1, 2]
+    needs: [mechanical-clock]
+    t: "The old clocks are wrong by about 15 minutes a day. Now a swinging weight sets the pace, and the error falls to a few minutes a day. And with a pendulum you can measure how hard the Earth pulls."
+  - id: squeezed-crystal
+    line: 1
+    at: [0, 2]
+    t: "Two brothers in Paris, 21 and 24 years old, press on a quartz crystal, and it gives a little electricity. It works the other way too. Give it electricity, and it shivers, always at nearly the same pace."
+  - id: quartz-clock
+    line: 1
+    at: [0.5, 3]
+    needs: [squeezed-crystal, pendulum-clock]
+    t: "A telephone company must know exactly how fast its currents swing. So it builds a clock with no swinging weight. A crystal shivers in its place, 50,000 times in a second, and the clock counts the beats."
+  - id: atomic-clock
+    line: 1
+    at: [0.5, 4]
+    needs: [quartz-clock]
+    t: "A crystal keeps nearly the same pace, but not quite. Atoms do better. They correct the crystal, and the crystal runs the clock. It would be one second wrong in 300 years, about 30 times better than the quartz clocks before it."
+  - id: ideas-gravity
+    line: 2
+    at: [2, 3]
+    needs: [pendulum-clock]
+    t: "Is the Moon held by the same pull that drops a stone? To show it, Newton had to know how strong the pull is down here, and Huygens had measured it with pendulums. The same pull holds the Moon round the Earth."
+  - id: satellite
+    line: 2
+    at: [2, 4]
+    needs: [ideas-gravity]
+    t: "Newton knew it: throw a thing fast enough, and it never comes down. In 1957 a shiny ball does that, and beeps. Two physicists work out its path from the beep. Their boss turns the question round: if you know the path, where are you?"
+  - id: ideas-relativity
+    line: 3
+    at: [3, 4]
+    t: "We think that a second is a second everywhere. In 1905 Albert Einstein shows that it is not: time is not the same for a clock that stands and a clock that moves. On your wall this does not matter. On a trip round the Earth it does."
+  - id: gps
+    needs: [atomic-clock, satellite, ideas-relativity]
+    t: "Satellites carry atomic clocks round the Earth. Each tick must be known to 30 billionths of a second, or the place comes out wrong. Up there the clocks do not keep our time: they gain 38 millionths of a second a day. Einstein's work says by how much."
+  end: "Better clocks alone would never have shown you the way. They had to go up, and stay up, and somebody had to know that time runs differently there."
+- id: far
+  name: How a telescope got above the air
+  paper: 9
+  ask: "The air makes the stars twinkle, and that spoils the view. In 1990 a telescope with a big mirror goes up above it, and takes pictures there. What was it waiting for?"
+  lines: [Glass and mirrors, An electric eye, A way up]
+  stops:
+  - id: clear-glass
+    line: 1
+    at: [0.5, 0]
+    t: "Sand holds a little iron, and that makes glass blue-green. Roman makers learn to take the color away, and daylight comes in through the window. More than a thousand years later, somebody holds such glass before the eyes."
+  - id: spectacles
+    line: 1
+    at: [0.5, 1]
+    needs: [clear-glass]
+    t: "Two lenses of glass on the nose make small letters sharp again. The man who found it would not tell how. A friar looked at a pair, worked it out, and shared it with everybody. Readers over forty want them. In Venice there are soon rules for selling them, and a guild of makers."
+  - id: telescope
+    line: 1
+    at: [0.5, 2]
+    needs: [spectacles]
+    t: "In Holland the spectacle maker Hans Lipperhey holds one lens in front of another, and far becomes near. He gets no patent: it is too easy to copy. Soon Galileo sees moons beside Jupiter. But such lenses add false colors."
+  - id: mirror-telescope
+    line: 1
+    at: [0.5, 3]
+    needs: [telescope]
+    t: "To get rid of the false colors, Newton leaves out the big lens. A curved metal mirror gathers the light. His is less than two inches across. The telescope that goes into space works the same way, and its mirror is 2.4 meters wide."
+  - id: light-to-current
+    line: 2
+    at: [2, 1]
+    t: "A man needs a part to test cables for the sea floor. His readings will not stay still. His helper sees why: the part lets more current through in the light. Nobody was looking for it. Now electricity can feel light."
+  - id: camera-tube
+    line: 2
+    at: [2, 2]
+    needs: [light-to-current]
+    t: "The first televisions cut up the picture with moving parts. Now a beam sweeps over a plate that feels light, and the picture comes out as a current. But the tube always needs that beam."
+  - id: light-chip
+    line: 2
+    at: [2, 3]
+    needs: [camera-tube]
+    t: "Two men want to be rid of the beam. In about an hour, on a blackboard, they draw a chip. Light makes small heaps of charge in it, and the heaps are passed along and read out. Now a small chip can take a picture. Star watchers want it too."
+  - id: liquid-rocket
+    line: 3
+    at: [3, 2]
+    t: "A powder rocket turns only about two percent of its heat into push. So Robert Goddard burns gasoline with liquid oxygen. His rocket rises about 12 meters. He has already written that a rocket could reach the Moon."
+  - id: space-shuttle
+    line: 3
+    at: [3, 3]
+    needs: [liquid-rocket]
+    t: "Goddard's kind of rocket can now lift a whole ship. But the shields of earlier ships could be used only once. This one has tiles that can be heated again and again. It goes up as a rocket, comes down as a glider, and goes up again."
+  - id: space-telescope
+    needs: [mirror-telescope, light-chip, space-shuttle]
+    t: "The shuttle takes it up, the mirror gathers the light, and light chips take the pictures. The pictures are blurred: the mirror has the wrong curve. Three years later astronauts bring the cure. It works like spectacles."
+  end: "A telescope above the air needed old glass, an odd reading in a cable test and a rocket that rose 12 meters. And when it saw badly, astronauts gave it something like spectacles."
+- id: pocket
+  name: How a room full of cabinets got into a pocket
+  face: computer
+  paper: 8
+  ask: "In 1945 a computer is 30 meters long, and thousands of hot glass tubes, called vacuum tubes, do its sums. In 2007 a far faster one lies in your hand. What was it waiting for?"
+  lines: [A plan for a machine, Small and smaller, Made to be carried]
+  stops:
+  - id: computer
+    line: 1
+    at: [0.5, 0]
+    t: "ENIAC does sums with electricity, and nothing has to move. That makes it fast. Its vacuum tubes work as switches, 18,000 of them in the end. But for each new job, people must set its plugs and switches again, and that can take days."
+  - id: stored-program
+    line: 1
+    at: [0, 1]
+    needs: [computer]
+    t: "A program is a list of small steps, called orders. In Manchester a machine keeps the list in its memory, the store where its numbers lie. A new job needs only a new list, and nobody moves a wire. One day this lets one thing be a telephone, a music player and the web."
+  - id: chips-few-orders
+    line: 1
+    at: [0, 3]
+    needs: [stored-program]
+    t: "The processor is the part that carries out the orders. In the 1970s it knows many, and some are complicated. A team in New York State throws out orders that programs never use. What is left is simple, and each is done in one tick of the computer's own clock."
+  - id: transistor
+    line: 2
+    at: [2, 0]
+    t: "A vacuum tube needs a hot wire inside, and you cannot rely on it. A speck of crystal, with two gold contacts pressed on it, does the same work without the hot wire. It is called a transistor. The first one is held together with a wedge of plastic."
+  - id: surface
+    line: 2
+    at: [1.5, 1]
+    needs: [transistor]
+    t: "Another kind of transistor was thought of in 1926, but the skin of the crystal spoils it. In 1955 gas in a furnace catches fire by accident, and that shows how to grow a skin of glass on the crystal. In 1959 the glass cures the trouble, and the new kind works."
+  - id: light-printing
+    line: 2
+    at: [2.5, 1]
+    needs: [transistor]
+    t: "How do you make parts too small for any hand? With light. It shines through a mask, a plate with the pattern on it, onto a coating. Where no light fell, the coating is washed away, and there acid cuts the layer below. The first strips made so are a fifth of a millimeter wide."
+  - id: chip
+    line: 2
+    at: [2, 2]
+    needs: [transistor, surface, light-printing]
+    t: "Now many transistors and the wires between them are printed at once on one piece of crystal. That is a chip. The wires lie on the skin of glass. At first it costs many times as much as loose transistors. Today nearly every chip is made with the new kind of 1959."
+  - id: processor
+    line: 2
+    at: [1, 3]
+    needs: [computer, surface, chip]
+    t: "A Japanese maker of calculators wants a set of chips. Federico Faggin has less than six months for four of them. One holds the whole thinking part of a computer, the processor. It has 2,300 transistors on one piece."
+  - id: chips-arm
+    line: 2
+    at: [0.5, 4]
+    needs: [chips-few-orders, processor]
+    t: "A firm in Cambridge needs a cheap processor, and makes one with only a few simple orders. In the first test the meter shows no power at all. The supply is not even joined on: the chip runs on what leaks in. It needs very little power, so later most phones have one of its family."
+  - id: lithium-battery
+    line: 3
+    at: [3, 3]
+    t: "A thing in your pocket has no cable to the wall. The common battery that you can fill again is made of lead, and heavy. In the new one, lithium slips to and fro between two layers. Japan finishes it, for video cameras and for telephones without a cord."
+  - id: glass-touch-layer
+    line: 3
+    at: [2, 4]
+    t: "The control room of a new machine near Geneva would need thousands of buttons. Bent Stumpe puts copper lines on glass, too fine to see, that feel a finger. A computer behind the glass changes what each button does, so a few can do the work of many."
+  - id: smartphone
+    needs: [processor, chips-arm, lithium-battery, glass-touch-layer]
+    t: "Its processor is of the simple kind that began in Cambridge. It is slowed down on purpose, to save the light battery. Its glass feels several fingers at once. And its programs wait in a memory, as they did in Manchester."
+  end: "No single invention did it. The plan came from machines for sums, the transistor from a telephone company, and the glass from a laboratory. The light battery was finished for video cameras. In 2007 they fitted into one hand."
+- id: office
+  name: From a card with holes to a list you share
+  face: jacquard
+  paper: 7
+  ask: "In 2014 the first invited people keep their lists on a page of rows and columns. It looks like a simple table. Underneath is a database, a store of facts that knows which of them belong together. What was it waiting for?"
+  lines: [Holes in a card, One big store, One machine on one desk]
+  stops:
+  - id: jacquard
+    line: 1
+    at: [1.5, 0]
+    t: "In Lyon a loom weaves its pattern from cards. Where a card has a hole, a thread goes up. Before, a helper had to sit on top of the loom and lift the threads by hand. Office machines will borrow the holes."
+  - id: tabulator
+    line: 1
+    at: [1.5, 1]
+    needs: [jacquard]
+    t: "The United States counts all its people, and clerks do it by hand. Herman Hollerith has worked in the office that does it, and he is tired of it. His machine feels for holes in cards. One clerk now does about 7,000 cards a day, at least ten times as fast as before."
+  - id: computer
+    line: 1
+    at: [1.5, 2]
+    needs: [tabulator]
+    t: "This machine does sums with thousands of vacuum tubes, glass bulbs with a hot wire inside. Nothing has to move. The American one, called ENIAC, still gets its numbers from cards with holes. For each new job, people must set its plugs and switches again."
+  - id: drum-memory
+    line: 2
+    at: [0, 2]
+    t: "Where can a machine keep its facts? Gustav Tauschek shows a drum with a magnetic skin. It turns under small magnets, and they write on it and read it again. The next thing will use the same trick, but flat."
+  - id: hard-disk
+    line: 2
+    at: [0, 3]
+    needs: [drum-memory]
+    t: "On a magnetic tape you must go through the facts in order. Here flat plates spin, and an arm jumps to the right place in under a second. The first one weighs over a ton, and has room for five million letters and figures."
+  - id: relational-database
+    line: 2
+    at: [0.5, 4]
+    needs: [computer, hard-disk]
+    t: "In older databases you had to follow set paths to a fact. Ted Codd puts everything in plain tables. You ask for what you want, and need not know where it is kept. It is just the thing for lists. But most people find it hard to use."
+  - id: processor
+    line: 3
+    at: [2.5, 3]
+    needs: [computer]
+    t: "A chip is a small piece of silicon with a whole circuit on it. A Japanese maker of office calculators asks for a set of them. Federico Faggin has less than six months to design four. One holds the whole thinking part of a computer, the processor."
+  - id: home-computer
+    line: 3
+    at: [2.5, 4]
+    needs: [processor]
+    t: "Now anybody can buy a processor, so one person can own a computer. The first comes as a box of parts to put together, with switches and small lamps. Three years later you can buy one ready to use."
+  - id: spreadsheet
+    line: 3
+    at: [2.5, 5]
+    needs: [home-computer]
+    t: "A business student daydreams of a calculator with a ball in its back, like a computer mouse. In one weekend, on a borrowed computer, he writes a first try: a page of numbers. Change one, and the whole page works itself out again. Later, people use such pages for plain lists too."
+  - id: soft-rented-sheet-database
+    needs: [relational-database, spreadsheet]
+    t: "One of the makers says that nearly nine in ten of people's spreadsheets hold no sum at all. They are lists. So the new thing looks like a spreadsheet, and is a database underneath. The tables keep the facts in order. The rows and columns make it easy to use."
+  end: "The database grew up on big computers with stores that many people shared. The spreadsheet grew up on a small one that stood on one desk. Behind both is a machine that was fed with cards full of holes. The office list had to wait until the two met."
