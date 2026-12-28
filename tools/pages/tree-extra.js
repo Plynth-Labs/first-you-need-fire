@@ -2,7 +2,7 @@
    as those licenses ask. PAGES is written into the page by the build. */
 (() => {
   const LAW = { 'CC BY 4.0': 'by/4.0', 'CC BY 3.0': 'by/3.0', 'CC BY 2.0': 'by/2.0', 'CC BY-SA 3.0': 'by-sa/3.0', 'CC BY-SA 4.0': 'by-sa/4.0', 'CC BY-SA 2.0': 'by-sa/2.0', 'CC BY-SA 2.0 fr': 'by-sa/2.0/fr', 'CC BY 2.5': 'by/2.5', 'CC BY-SA 2.5': 'by-sa/2.5',
-    'CC BY 1.0': 'by/1.0', 'CC BY-SA 1.0': 'by-sa/1.0', 'CC BY-SA 2.0 de': 'by-sa/2.0/de', 'CC BY-SA 3.0 de': 'by-sa/3.0/de', 'CC BY-SA 3.0 fr': 'by-sa/3.0/fr', 'CC BY-SA 3.0 us': 'by-sa/3.0/us' };
+    'CC BY 1.0': 'by/1.0', 'CC BY-SA 1.0': 'by-sa/1.0', 'CC BY-SA 2.0 de': 'by-sa/2.0/de', 'CC BY-SA 3.0 de': 'by-sa/3.0/de', 'CC BY-SA 3.0 fr': 'by-sa/3.0/fr', 'CC BY-SA 3.0 us': 'by-sa/3.0/us', 'CC BY 3.0 de': 'by/3.0/de', 'CC BY-SA 2.0 uk': 'by-sa/2.0/uk', 'CC BY-SA 2.0 kr': 'by-sa/2.0/kr', 'CC BY-SA 2.0 fr': 'by-sa/2.0/fr' };
   const who = p => p.c.replace(/, (public domain|CC [^,]+|free with this credit|BSD|Copyrighted free use), (?:Wikimedia Commons|Flickr)$/i, ''), plain = p => ({ Attribution: 'free to use with this credit', 'Copyrighted free use': 'free to use, says the owner', BSD: 'BSD license', own: 'free to use' })[p.lic] || p.lic;
   // every picture that the page knows by now: more of them come with each field that is opened
   let known = 0, files; const FILES = () => { const k = Object.keys(got).length + 1; if (k !== known) { known = k; files = new Map(A.flatMap(n => [n.pic, n.draw]).filter(Boolean).map(p => [file(p), p])); } return files; };

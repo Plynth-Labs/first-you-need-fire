@@ -313,7 +313,7 @@ C| low | A test.
         text = [(n["id"], t) for n in nodes for t in [n["name"], n["what"], n["when"], n["where"], *(x["t"] for x in n["story"] + n["doubt"]), *(l["w"] for l in n["needs"] + n["wants"] + n["inside"]), *(p["t"] for p in n["prices"]), *([n["wait"]["t"]] if n["wait"] else [])]] + list(says.forms(nodes).items())
         text += [(n["id"], t) for n in never for t in [n["name"], n["what"], n["when"], n["where"], *n["miss"], *n["change"], *n["guess"], *(p["w"] for p in n["parts"]), *(x["t"] for k in ("verdict", "attested", "likely", "doubt") for x in n[k])]]
         files = [B.TREE / "trips.yaml", B.TREE / "threads.yaml", B.TREE / "pages.txt", B.TREE / "pictures.json", B.ROOT / "tools/first/days.yaml", B.ROOT / "tools/first/sets.yaml", B.ROOT / "tools/pages/build.py"]
-        text += [(f.name, re.sub(r"\b[a-z]+(?:-[a-z0-9]+)+\b", "", l)) for f in files for l in f.read_text().splitlines()]      # an id (petrol-engine) is no word that a reader sees
+        text += [(f.name, re.sub(r"\b[a-z]+(?:-[a-z0-9]+)+\b", "", l)) for f in files for l in f.read_text().splitlines() if not (f.name == "pictures.json" and re.match(r'\s*"(title|u)": ', l))]      # the name and the address of a file on Commons stay as they are; an id (petrol-engine) is no word that a reader sees
         for word in ("gasoline", "truck", "elevator", "vacuum tube"): self.assertTrue(any(re.search(word, t, re.I) for _, t in text), word)      # it looks at the texts that have them
         self.assertEqual(bad, [])
         self.assertEqual([x for x in text if old.search(x[1])], [])

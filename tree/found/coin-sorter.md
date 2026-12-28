@@ -7,13 +7,17 @@ line: "We found this one in an old newspaper:"
 near: [coins, paper-money]
 at: "Winterbach, Württemberg, 1811"
 tease: "A village glazier said that with his machine one person could beat twelve. The king, he said, sent him 55 florins."
-# The library in Stuttgart asks for its consent before a picture of its page is shown. Until it agrees, the page is linked and not shown.
-# To show it then: put the picture into site/found/ and write f, w, h, lic, c, who, u, alt and say here, as in paper-cup.md.
 picture:
-  link: "See the page at the library in Stuttgart"
+  f: img/found-coin-sorter.webp
+  w: 1075
+  h: 985
+  lic: Public domain
+  c: "Württembergische Landesbibliothek Stuttgart, public domain"
+  who: "Württembergische Landesbibliothek Stuttgart, Public Domain Mark. The red is ours"
   u: "https://digital.wlb-stuttgart.de/content/urn:nbn:de:bsz:24-digibib-kxp776859692-181101257/jpg/default/00000006.jpg"
-  say: "Schwäbischer Merkur, January 25, 1811, page 36. Bloß's notice is the last one in the right column"
-share: {words: ["A machine to sort", "coins, in 1811"], say: "one person can count and sort faster than twelve others can with their bare hands"}
+  alt: "A notice in old German type from Winterbach about a newly invented machine for sorting and counting money, signed Johannes Bloß, with one sentence marked in pale red."
+  say: "Bloß's notice in the Schwäbischer Merkur, January 25, 1811, page 36. The marked sentence says that one person can count and sort faster than twelve others can with their bare hands"
+share: {words: ["A machine to sort", "coins, in 1811"], strip: [0, 195, 1075, 505]}
 quotes:
   q1: {lang: de, t: "eine Maschine …, wodurch vermischte GeldSorten vom 24KreuzerStück an abwärts äusserst leicht sortirt … werden können"}
   q2: {lang: de, t: "Vermittelst dieser Maschine kann eine Person schneller zählen und sortiren, als es zwölf andern mit blossen Händen möglich ist"}
