@@ -755,13 +755,15 @@ def pictures():
 
 
 def first_pictures(nodes, t, pics, draws, at):
-    """What the page has to know before any field is there: the pictures of the trips, of the ways on the front page, of the stories' cards, and four of each age. Every other picture comes with its field."""
+    """What the page has to know before any field is there: the pictures of the trips, of the ways on the front page, of the stories' cards, and four of each age. Every other picture comes with its field.
+    The four of an age are chosen among the first pictures and the pilot (`later` has the rounds after them), so that a new round of pictures moves nothing in the lists."""
     import trips, yaml
     T = trips.read(); go = {i for w in yaml.safe_load((ROOT / "site.yaml").read_text())["follow"] for i in w} | {s["id"] for x in T for s in x["stops"]} | {x["face"] for x in T if "face" in x}
+    later = {k for k, v in json.loads((TREE / "pictures.json").read_text()).items() if v.get("pilot", 0) > 1}
     age = lambda n: max(k for k, a in enumerate(AGES) if n["y"] >= a[0]); kids = collections.Counter(l["f"] for n in nodes for l in n["needs"])
-    gal = [sorted(sorted((at[n["id"]] for n in nodes if age(n) == k and n["id"] in pics and n["line"] != "war" and n["field"] not in NOT_DRAWN), key=lambda i: -kids[nodes[i]["id"]])[:4]) for k in range(len(AGES))]
+    gal = [sorted(sorted((at[n["id"]] for n in nodes if age(n) == k and n["id"] in pics and n["id"] not in later and n["line"] != "war" and n["field"] not in NOT_DRAWN), key=lambda i: -kids[nodes[i]["id"]])[:4]) for k in range(len(AGES))]
     see = go | {th["pic"] for th in t["threads"]} | {nodes[i]["id"] for g in gal for i in g}
-    return dict(pics={k: v for k, v in pics.items() if k in see and k in at}, draws={k: v for k, v in draws.items() if k in go and k in at}, gal=gal)
+    return dict(pics={k: v for k, v in pics.items() if k in see and k in at}, draws={k: v for k, v in draws.items() if k in go and k in at and k not in pics}, gal=gal)      # with a picture, the drawing is shown only on the thing's own page, and that waits for its field
 
 
 def shelf():

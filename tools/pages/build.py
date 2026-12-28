@@ -543,8 +543,9 @@ def about():
 def credits():
     art = json.loads((ROOT / "tools/first/art.json").read_text())
     pg = Page("credits", "Credits: pictures and lettering", f"Who made the {len(PHOTOS)} pictures and {len(DRAWN)} drawings in the tree and the {len(art)} drawings in the puzzle, under which license each is free to use.", "WebPage")
-    pg.head("Credits", 1); pg.p("Every picture here is free to use, and each one names its maker.", "lead")
-    pg.head("Pictures in the tree"); pg.ul([credit(v) for v in PHOTOS.values()], "small", False)
+    pg.head("Credits", 1); pg.p("Every picture here is free to use, and each one names its maker, if anybody knows who it was.", "lead")
+    pg.head("Pictures in the tree"); pg.p(f"{len(PHOTOS)} photographs and old pictures were made by other people, and each stays under the license of its maker. Every field has a page that lists its pictures, with the maker, the license and the place where the picture comes from.")
+    pg.ul([[(name, f"credits-{f}/"), f", {count(len(L), 'picture')}"] for f, name, L in photo_fields()], "small", False)
     mine = [v for v in DRAWN.values() if v.get("s")]
     pg.head("Drawings made for the tree", id="made"); pg.p(f"{len(mine)} drawings in the tree were made for this site, by a program that an AI wrote, from the words of the source beside each. A drawing shows how a thing works. It is not a record of what one of them looked like. {len(DRAWN) - len(mine)} more are drawings of the puzzle, which stand below.")
     pg.ul([credit(v) for v in mine], "small", False)
@@ -553,6 +554,29 @@ def credits():
     pg.head("Lettering"); pg.p([("Besley", "fonts/OFL-besley.txt"), " and ", ("Public Sans", "fonts/OFL-public-sans.txt"), ", both under the SIL Open Font License."])
     pg.group, pg.id, pg.card = "about", "", "site"
     return pg
+
+
+def count(n, thing): return f"{n} {thing}" + "s" * (n != 1)
+
+
+def photo_fields():
+    """The photographs by field, in the order of the fields: (key, name, their records from the oldest on)."""
+    at = collections.defaultdict(list)
+    for i in PHOTOS: at[B.shelf_of(N[i])].append(N[i])
+    return [(f, name, sorted(at[f], key=lambda n: (n["y"], n["id"]))) for f, name in B.FIELDS.items() if at[f]]
+
+
+def field_credits():
+    """One page of credits for each field: every photograph with its thing, its maker, its license and its source."""
+    out = []
+    for f, name, L in photo_fields():
+        pg = Page(f"credits-{f}", f"Picture credits: {name}", f"Who made the {count(len(L), 'picture')} in the field {name}, under which license each one is free to use, and where it comes from.", "WebPage")
+        pg.head(f"Picture credits: {name}", 1)
+        pg.p("These pictures were made by other people, and each stays under the license of its maker.", "lead")
+        pg.p(["The maker, the license and the source stand beside each one. A picture under CC BY-SA keeps that license here too: who shares it, or a changed copy of it, has to give the same license. All were made smaller for this site. The other fields stand on the page of all ", ("credits", "credits/"), "."])
+        pg.ul([[(n["name"], f"@i/{n['id']}"), ": ", *credit(PHOTOS[n["id"]])] for n in L], "small", False)
+        pg.group, pg.id, pg.card = "about", "", "site"; out.append(pg)
+    return out
 
 
 def SHELF(p):
@@ -732,7 +756,7 @@ def main():
     soft = [invention(*x) for x in LIST["soft"]]
     for p in soft:
         if p.bad: thin += 1; print(f"BAD {p.id}: {'; '.join(p.bad)}")
-    pages += soft + [deep(*x) for x in the_deep()]; first = front(pages); all_ = pages + [stories(pages), about(), credits()]
+    pages += soft + [deep(*x) for x in the_deep()]; first = front(pages); all_ = pages + [stories(pages), about(), credits(), *field_credits()]
     if (x := {p.slug for p in all_} & {"d", "img", "fonts", "assets", "cards", "game", "tree"}): raise SystemExit(f"these addresses are taken by the site itself: {x}")
     tree(out, pages, first); puzzle(out)
     (out / "assets").mkdir(); (out / "assets/pages.css").write_text(FONTS + LOOK + (HERE / "pages.css").read_text())
@@ -758,7 +782,7 @@ def main():
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {ADDRESS}sitemap.xml\n")
     (out / "pages.json").write_text(json.dumps([dict(address=url(p), title=p.title, description=p.desc, **(dict(updated=up) if up else {})) for p in [first, *all_]], ensure_ascii=False, indent=1) + "\n")
     (out / "llms.txt").write_text(f"# {TITLE}\n\n> {sentence()} Made by {MAKER}. Each fact has a source and the words quoted from it.\n\nEach page has a Markdown copy: take off the trailing slash and add `.md`. The front page's copy is {copy(ADDRESS)}\n\n## Pages\n\n"
-        + "".join(f"- [{p.title}]({url(p)}): {p.desc}\n" for p in [first, *all_]) + f"- [{GAME}]({ADDRESS}game/): a small puzzle for every day; it needs JavaScript\n")
+        + "".join(f"- [{p.title}]({url(p)}): {p.desc}\n" for p in [first, *all_] if not p.slug.startswith("credits-")) + f"- [{GAME}]({ADDRESS}game/): a small puzzle for every day; it needs JavaScript\n")
     if DAY: (out / "feed.xml").write_text(f'<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">\n<title>{E(TITLE)}</title>\n<subtitle>{E(sentence())}</subtitle>\n<id>{ADDRESS}</id>\n<link href="{ADDRESS}"/>\n<link rel="self" href="{ADDRESS}feed.xml"/>\n<updated>{up}T00:00:00Z</updated>\n<author><name>{E(MAKER)}</name><uri>{SET["maker_site"]}</uri></author>\n'
         + "".join(f'<entry><title>{E(p.title)}</title><id>{url(p)}</id><link href="{url(p)}"/><published>{DAY["published"]}T00:00:00Z</published><updated>{up}T00:00:00Z</updated><summary>{E(p.desc)}</summary></entry>\n' for p in pages if p.group in ("trip", "theme")) + "</feed>\n")
     (out / "_headers").write_text(SITE.HEADERS); (out / ".assetsignore").write_text(".made-here\n")
