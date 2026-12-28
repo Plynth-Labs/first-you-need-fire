@@ -137,6 +137,12 @@ def points(text, where, bad):
     return out
 
 
+def kind_of(text):
+    """The first part of a '<|' line: (earlier id, does it say 'grew out of', the shared need that the earlier thing fills there)."""
+    k, _, i = (x.strip() for x in text.rpartition(":"))
+    return i, k == "grew out of", "" if k == "grew out of" else k
+
+
 def number_of(i, f):
     """The number of the link from record i to the earlier record f."""
     return hashlib.sha1(f"{i}<{f}".encode()).hexdigest()[:8]
@@ -201,7 +207,9 @@ def read_file(f, bad):
             else: cur["wait"] = dict(n=p[0], t=p[1], c=cites(p[2:], where, bad), at=where)
         elif k == "<":
             if len(p) < 2: bad.append(f"{where}: a link needs an id and a reason")
-            else: cur["needs"].append(dict(f=p[0], w=p[1], c=cites(p[2:], where, bad), at=where, old=number_of(cur["id"], p[0]) in unsorted()))
+            else:
+                i, grew, need = kind_of(p[0])
+                cur["needs"].append(dict(f=i, w=p[1], c=cites(p[2:], where, bad), at=where, old=number_of(cur["id"], i) in unsorted(), grew=grew, need=need))
         elif k == "~":
             if len(p) < 2: bad.append(f"{where}: a link needs an id and a reason")
             else: cur["wants"].append(dict(f=p[0], w=p[1], c=cites(p[2:], where, bad), at=where))
@@ -386,6 +394,9 @@ def check(nodes, quotes=True, field=None, strict=False, bad=None):
         ids[n["id"]] = n
     lanes, ch, todo, today = {k for k, _ in LINES}, chains(), [], datetime.date.today().year
     others = index(field) if field else {}
+    import shared
+    common = shared.read(bad)
+    if common: check_sources("needs", bad, warn, strict)
     planned = {i: (v[1], f) for f, p in plan().items() for i, v in p["new"].items()} if field else {}
     for f in ([field] if field else sorted({n["field"] for n in nodes})):
         if f not in FIELDS and f not in MORE: bad.append(f"f-{f}.txt: no such field")
@@ -440,6 +451,7 @@ def check(nodes, quotes=True, field=None, strict=False, bad=None):
         for j in n["joins"]:
             c, _, i = j.partition("/")
             if c not in ch or i not in ch[c]["nodes"]: bad.append(f"{at}: no {j} in the deep chains")
+        bad += shared.check_links(n, common)
         yr = re.search(r"\b(1\d{3}|20\d\d)\b", n["when"])
         if yr and n["y"] > 1000 and not any(str(n["y"]) in q for _, q, _ in n["dates"]): warn.append(f"{at}: {me} says {n['y']}, but no date quote has that year")
         used = [c for _, _, cs, _ in claims(n) for c in cs]
@@ -453,6 +465,8 @@ def check(nodes, quotes=True, field=None, strict=False, bad=None):
             elif what == "explanation" and sentences(words) > 1: bad.append(f"{w}: {me}: an 'x|' line is one sentence: {words[:70]}")
             m = NO_WORDS.search(words)
             if m: bad.append(f"{w}: {me}: house style, take out {m[0]!r}")
+    if common and (year := {**{i: v[0] for i, v in others.items()}, **{i: n["y"] for i, n in ids.items()}}): bad += shared.check(common, year, None if field else shared.users(nodes))
+    todo += [("needs", r, q, w, bool(some)) for d in common.values() for _, _, cs, _ in shared.claims(d) for r, q, w in cs]
     unused = {}
     for fld, r, q, w, one in todo:
         unused.setdefault(fld, set()).add(r)
@@ -476,7 +490,7 @@ def check(nodes, quotes=True, field=None, strict=False, bad=None):
                 elif far > 3000 + len(q): warn.append(f"{w}: the parts of this quote are {far} letters apart; do they belong together?")
             except Exception as e:
                 bad.append(f"{w}: {r}: {str(e)[:200]}")
-    for f in ([field] if field else sorted({n["field"] for n in nodes})):
+    for f in ([field] if field else sorted({n["field"] for n in nodes})) + (["needs"] if common else []):
         for i in sorted(set(S.sources(f)) - unused.get(f, set())): warn.append(f"src/{f}.yaml: {i} is not used")
     import missed
     bad += missed.guard(nodes)      # a thing that was never built stays out of the true tree
@@ -547,7 +561,7 @@ def cite_report(nodes):
 def count(nodes):
     links = [l for n in nodes for l in n["needs"] + n["wants"]]
     refs = {S.address(r, n["field"]) for n in nodes for _, _, cs, _ in claims(n) for r, _, _ in cs}
-    return dict(inventions=len(nodes), links=len(links), made_it_possible=sum(not l["old"] for n in nodes for l in n["needs"]), why_wanted=sum(len(n["wants"]) for n in nodes), not_sorted=sum(l["old"] for n in nodes for l in n["needs"]), links_with_source=sum(1 for l in links if l["c"]), links_our_reading=sum(1 for l in links if not l["c"]),
+    return dict(inventions=len(nodes), links=len(links), made_it_possible=sum(not l["old"] for n in nodes for l in n["needs"]), grew_out_of=sum(l["grew"] for n in nodes for l in n["needs"]), by_shared_need=sum(bool(l["need"]) for n in nodes for l in n["needs"]), why_wanted=sum(len(n["wants"]) for n in nodes), not_sorted=sum(l["old"] for n in nodes for l in n["needs"]), links_with_source=sum(1 for l in links if l["c"]), links_our_reading=sum(1 for l in links if not l["c"]),
                 sources=len(refs), encyclopedia=sum(r.startswith("w:") for r in refs), disputed=sum(bool(n["doubt"]) for n in nodes), waits=sum(bool(n["wait"]) for n in nodes),
                 joined_to_deep_chains=sum(len(n["joins"]) for n in nodes), deep_chains=len({j.split("/")[0] for n in nodes for j in n["joins"]}))
 
@@ -793,6 +807,10 @@ def write_page(nodes, never=(), tours=()):
     core, parts = out(nodes)
     import american, says
     core["says"] = says.packed(nodes)
+    import shared
+    common, at = shared.read([]), {n["id"]: i for i, n in enumerate(nodes)}; order = list(common)
+    core["how"] = {at[n["id"]]: shared.signs(n, order) for n in nodes if any(l["grew"] or l["need"] for l in n["needs"])}
+    core["need"], parts["needs"] = shared.page(common, nodes, at, cite)
     core["sorts"], core["sort"] = [[k, *v] for k, v in SORTS.items()], "".join(n["sort"][0][0] if n.get("sort") else "-" for n in nodes)      # one letter for each record: f, m, t, or - for a closed subject
     if tours:
         import trips

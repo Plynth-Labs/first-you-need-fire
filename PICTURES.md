@@ -1,6 +1,6 @@
 # The pictures: maker, source and license
 
-## The 1432 pictures of the tree (`site/history/img/`)
+## The 1433 pictures of the tree (`site/history/img/`)
 
 All were made smaller, and some were cropped. "Public domain" and the other words are what the page of the source says. The licenses of the pictures from Wikimedia Commons were looked up there again on 27 December 2026. A picture under CC BY-SA stays under CC BY-SA, also when you change it.
 
@@ -490,6 +490,7 @@ All were made smaller, and some were cropped. "Public domain" and the other word
 | `gas-trough.webp` | Priestley's pneumatic trough with its jars standing in water | [Joseph Priestley](https://commons.wikimedia.org/wiki/File:Priestley_Joseph_pneumatic_trough.jpg) | Public domain |
 | `gas-turbine-power.webp` | A drawing of a later gas turbine for power stations, cut open | [United States Department of Energy](https://commons.wikimedia.org/wiki/File:GE_H_series_Gas_Turbine.jpg) | Public domain |
 | `gauge-blocks.webp` | A later set of gauge blocks in its box | [Speedy1910](https://commons.wikimedia.org/wiki/File:Herbert_Hoffmann_GmbH,_112_pcs.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `gears.webp` | The biggest piece of the bronze gears from Antikythera | [Logg Tandy](https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_A_%28Front%29.webp) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | `gears.webp` | The biggest piece of the bronze gears from Antikythera | [Logg Tandy](https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_A_%28Front%29.webp) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | `gedser-turbine.webp` | The Gedser wind turbine with its three long blades | [Villy Fink Isaksen](https://commons.wikimedia.org/wiki/File:Gedserm%C3%B8llens_vinger.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 | `gel-spun-fibre.webp` | A rope of today made of this fiber | [Justsail](https://commons.wikimedia.org/wiki/File:LIROS_Dyneema_hollow.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
@@ -1445,15 +1446,17 @@ Drawn for this site by a program, in 2026. CC BY 4.0, as our words: "First You N
 
 `draw-africa-gum-glue.webp`, `draw-amplifier-valve.webp`, `draw-arch.webp`, `draw-bellows.webp`, `draw-bessemer.webp`, `draw-better-vacuum.webp`, `draw-binary.webp`, `draw-compiler.webp`, `draw-core-memory.webp`, `draw-crane.webp`, `draw-diesel.webp`, `draw-distilling.webp`, `draw-electromagnet.webp`, `draw-error-code.webp`, `draw-force-pump.webp`, `draw-freezing-machine.webp`, `draw-geometry.webp`, `draw-hydro-station.webp`, `draw-ideas-gravity.webp`, `draw-kiln.webp`, `draw-laser.webp`, `draw-lost-wax.webp`, `draw-microphone.webp`, `draw-more-south-asia-rock-fountain.webp`, `draw-motor.webp`, `draw-optical-fibre.webp`, `draw-packet-switching.webp`, `draw-painters-dark-room.webp`, `draw-persia-arab-soap-tower.webp`, `draw-petrol-engine.webp`, `draw-picture-tube.webp`, `draw-public-key.webp`, `draw-qanat.webp`, `draw-radio-valve.webp`, `draw-reinforced-concrete.webp`, `draw-relational-database.webp`, `draw-silicon-junction.webp`, `draw-soft-merge-sort.webp`, `draw-soft-sound-as-numbers.webp`, `draw-soft-virtual-memory.webp`, `draw-split-light.webp`, `draw-steam-turbine.webp`, `draw-strong-steam.webp`, `draw-time-sharing.webp`, `draw-transformer.webp`, `draw-turing.webp`, `draw-wave-sums.webp`, `draw-weaving.webp`, `draw-wing-and-groove-stage.webp`
 
-## The 3 old pages in the stories that we found (`site/found/`)
+## The 5 old pages in the stories that we found (`site/found/`)
 
 Cut out of newspapers and magazines from before 1931, which are in the public domain; the libraries mark them so, looked up again on 28 December 2026. The pale red over a line is ours.
 
 | File | What | Library and page | License |
 |---|---|---|---|
 | `found-coin-sorter.webp` | A notice in old German type from Winterbach about a newly invented machine for sorting and counting money, signed Johannes Bloß, with one sentence marked in pale red. | [Württembergische Landesbibliothek Stuttgart, public domain](https://digital.wlb-stuttgart.de/content/urn:nbn:de:bsz:24-digibib-kxp776859692-181101257/jpg/default/00000006.jpg) | Public domain |
+| `found-handkerchief-boat.webp` | An old engraving of a lake. On the left floats a thick blown-up ring with a flag and a paddle. Behind it a woman sits in such a ring and fires a pistol. On the right a man paddles a boat of skins. The caption on the left is marked in pale red. | [Jacob Leupold, Theatrum Pontificiale, 1726, Getty Research Institute, Internet Archive, not in copyright](https://archive.org/details/gri_33125008633287/page/n184) | Public domain |
 | `found-paper-cup.webp` | An advertisement in old German type for railway drinking cups, with the words for paper and for taking the drink into the carriage marked in pale red. | [Sächsische Landesbibliothek – Staats- und Universitätsbibliothek Dresden (SLUB), public domain](https://digital.slub-dresden.de/id480674442-18610518) | Public domain |
 | `found-paper-napkin.webp` | Two sentences in French print about napkins of soft paper; the second one is marked in pale red. | [Revue du Lyonnais, 1865, digitized by Google, Internet Archive, public domain](https://archive.org/details/revuedulyonnaisarlins31/page/n233) | Public domain |
+| `found-tea-alarm.webp` | A paragraph in English print about a mechanic in Hulme and his machine for waking up early, with the bell, the match and the oil lamp marked in pale red. | [P. L. Simmonds, Science and Commerce, 1872, University of California Libraries, Internet Archive, not in copyright](https://archive.org/details/sciencecommercet00simmrich/page/n166) | Public domain |
 
 ## The 89 old drawings of the puzzle (`site/first/art/`)
 

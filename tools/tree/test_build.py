@@ -169,6 +169,23 @@ class Checker(unittest.TestCase):
         self.write(LOOM + want + "\n" + felt)
         self.fails("which is later")
 
+    def test_shared_needs(self):
+        """A link may name a shared need. The list says who gives it; an old line, with the id alone, stays valid."""
+        tail = " | dig | hand tools were made"; old = "<| stone-tools | The tools came first." + tail
+        more = lambda i, link: STONE.replace("@stone-tools | Stone tools", f"@{i} | {i}").replace("-3300000", "-20000") + link + " | It cut the wood." + tail + "\n"
+        def put(link="an-edge: stone-tools", need="@ an-edge | a sharp edge | Something that cuts.\n=| dig | hand tools were made\n+| stone-tools | A stone cuts." + tail + "\n!| hut | made it cheap | A splinter cuts." + tail + "\n", others="an-edge: stone-tools"):
+            self.write(LOOM.replace(old, f"<| {link} | It cut the wood." + tail), STONE + "\n" + more("hut", "<| stone-tools") + "\n" + more("bone", f"<| {others}") + "\n" + more("stick", f"<| {others}"))
+            (self.tree / "needs.txt").write_text(need)
+        (self.tree / "src/needs.yaml").write_text(SRC)
+        put(); self.passes("--strict")
+        put("an-edge: hut"); self.passes("--strict")
+        put("grew out of: stone-tools"); self.fails("2 of the records name it")
+        put("a-fire: stone-tools"); self.fails("there is no shared need 'a-fire' in tree/needs.txt; write one that is there (an-edge)")
+        put("an-edge: bone"); self.fails("bone is not listed as giving a sharp edge; add '+| bone |")
+        put(need="@ an-edge | a sharp edge | Something that cuts.\n=| dig | hand tools were made\n+| stone-tools | A stone cuts." + tail + "\n"); self.fails("only 1 thing gives it, so it is no shared need")
+        put(need="@ an-edge | a sharp edge | Something that cuts.\n=| dig | hand tools were made\n!| stone-tools | made it cheap | A stone cuts." + tail + "\n+| hut | A splinter cuts." + tail + "\n"); self.fails("is the first that gave it")
+        put(need="@ an-edge | a sharp edge | Something that cuts.\n+| stone-tools | A stone cuts." + tail + "\n+| hut | A splinter cuts." + tail + "\n"); self.fails("no source for this")
+
     def test_one_home(self):
         self.write(LOOM + LOOM.replace("@weaving", "@hut"))
         self.fails("planned for stone-build", "--field", "cloth")

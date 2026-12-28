@@ -106,7 +106,7 @@ s| In the end they did not use the chip. | chm-8bit | In the end, CTC didn’t u
 s| Odd habits of today's PC processors come from that forgotten desk machine. | shirriff-dp | compatibility with a computer dating back before the creation of the microprocessor
 ?| Texas Instruments worked on the same chip and was first, but it found no buyer. | shirriff-dp | Texas Instruments was first with a chip called the TMX 1795 | shirriff-dp | unsuccessfully tried to find a customer for their TMX 1795 chip
 <| machines-tablecloth | The chip was to do the work of the processor board in the desk machine, order for order. | spectrum-first | CTC arranged for Intel to build a single MOS chip to replace the Datapoint processor board
-<| surface | Transistors with a glass skin could be packed so tightly that a whole processor fitted on one chip. | spectrum-first | the increasing density of MOS transistors would eventually allow a complete computer processor to be put on a single chip
+<| electric-mosfet | Transistors with a glass skin could be packed so tightly that a whole processor fitted on one chip. | spectrum-first | the increasing density of MOS transistors would eventually allow a complete computer processor to be put on a single chip
 
 @chips-microcontroller | Microcontroller | 1974 | 1971 to 1974 | Texas, US | comp | One cheap chip holds the processor, the program and the memory, for things like ovens and toys.
 a| A whole small computer on one chip
@@ -298,7 +298,7 @@ d| chm-scaling | IBM researcher Robert Dennard's paper on process scaling on MOS
 t| thought
 s| A museum calls it the first try to work out how size, power and speed go together. | chm-scaling | This was the first attempt to relate a geometry shrink to the resulting power reduction and performance improvement.
 s| The rule held for some thirty years, until tiny transistors began to leak. | w:Dennard scaling | since around 2005–2007 Dennard scaling appears to have broken down
-<| surface | It is a rule for the kind of transistor with a glass skin. | chm-scaling | this was particularly relevant to the MOS transistor
+<| electric-mosfet | It is a rule for the kind of transistor with a glass skin. | chm-scaling | this was particularly relevant to the MOS transistor
 
 @chips-geometry | Geometry Engine graphics chip | 1981 | 1980 to 1981 | Stanford, California | comp | One chip does the sums that turn, cut and shrink a drawn shape before it goes on the screen.
 a| The chip that turns shapes
@@ -425,7 +425,7 @@ s| Knocking metal loose in this way was seen already in 1852, inside a glowing t
 s| Without the magnet it was too slow for large pieces. | chapin | have not achieved deposition rates high enough to be useful for many large scale deposition operations
 s| The thin metal layers on chips are often made in this way. | w:Sputter deposition | Sputtering is used extensively in the semiconductor industry to deposit thin films
 ?| Several people found it at about the same time, and some did not know of the others. | magnetron | Chapin almost simultaneously developed the first sputtering sources | magnetron | without any knowledge of Dorodnov’s work
-<| air-pump | The atoms fly through a vessel from which a pump has taken almost all the air. | magnetron | bombarding them with gas ions in vacuum
+<| air-pump | With almost all the air out of the chamber, particles can fly straight to the surface they coat. | w:Sputter deposition | making the technique suited for ultrahigh vacuum applications | w:Sputter deposition | can ballistically fly from the target in straight lines and impact energetically on the substrates or vacuum chamber | w:Sputter deposition | at higher gas pressures, the ions collide with the gas atoms
 
 @chips-dinner-plate | 300-millimeter silicon wafer | 1998 | 1998 to 2000 | Dresden, Germany | comp | Chips are made on round slices of silicon 300 millimeters across.
 a| Wafers as big as a dinner plate

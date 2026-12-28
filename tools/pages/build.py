@@ -22,6 +22,7 @@ sys.path.insert(0, str(ROOT / "tools/tree"))
 import build as B
 import trips as TR
 import says as SAY
+import shared
 _s = importlib.util.spec_from_file_location("site_build", ROOT / "tools/site/build.py"); SITE = importlib.util.module_from_spec(_s); _s.loader.exec_module(SITE)
 try: import ours      # a file of the site at its own address: old forwards and the settings of its host. No other copy needs it
 except ImportError: ours = None
@@ -55,6 +56,7 @@ PHOTOS = {k: v for k, v in json.loads((TREE / "pictures.json").read_text()).item
 DRAWN = {k: v for k, v in json.loads((TREE / "drawings.json").read_text()).items() if k in N}
 PICS = DRAWN | PHOTOS                                 # the one picture of a thing where there is room for one
 where = lambda v: v["f"] if "/" in v["f"] else "img/" + v["f"]
+SHARED = shared.read([])
 KID, WISHED = collections.defaultdict(list), collections.defaultdict(list)      # what each thing made possible, and what people wanted because of it
 for _n in nodes:
     for _l in _n["needs"]: KID[_l["f"]].append((_n, _l))
@@ -317,6 +319,13 @@ def clip(t, n=158):
     return keep if len(keep) > 60 else t[:n - 3].rsplit(" ", 1)[0].rstrip(",;:") + "..."
 
 
+def by_need(needs):
+    """The links as the page of the tree says them: what the thing needs itself, each shared need (tree/needs.txt), and what it grew out of."""
+    o = [("", [l for l in needs if not l["need"] and not l["grew"]])]
+    for i in dict.fromkeys(l["need"] for l in needs if l["need"]): o.append((f"It needed {SHARED[i]['name']}. Here it came from:", [l for l in needs if l["need"] == i]))
+    return [x for x in [*o, ("It grew out of:", [l for l in needs if l["grew"]])] if x[1]]
+
+
 def links_of(L):
     o = []
     for k, i in enumerate(L):
@@ -357,7 +366,9 @@ def invention(id, slug, name, title):
         pg.own -= sum(words(q) for _, q, _ in l["c"][:1])       # the same words stand once more in the list of sources
         pg.p([("What came before it?" if p["id"] in SLUG else "Open it in the tree", ref(p["id"]))], "more", False); pg.raw("</section>")
     pg.raw("<div class=kinds>"); pg.head("What made it possible"); pg.p("Without these it could not have been made in this way.", count=False)
-    for l in needs: card(l)
+    for say, L in by_need(needs):
+        if say: pg.p(say, count=False)
+        for l in L: card(l)
     if wants:
         pg.raw("<div class=want>"); pg.head("Why people wanted it"); pg.p(f"It could have been { {'found': 'found', 'thought': 'thought up'}.get((n.get('sort') or [''])[0], 'built')} without {'this' if len(wants) == 1 else 'these'}, but here is the reason why somebody did.", count=False)
         for l in wants: card(l)
@@ -497,8 +508,13 @@ def proof_picture(pg, f, first=False):
            f'![{v["alt"]}]({ADDRESS}{where(v)})\n\n{pg.text(cap_, False)[1]}')
 
 
+# Every story says at its top what is certain and what is not (the owner, 28 December 2026)
+GUESS = "The old page is real, and you can read it below. That this is the earliest one, and that it really happened as the page says, is not proven."
+
+
 def found_story(f):
     pg = Page(f["address"], f["title"], f["desc"]); pg.head(f["title"], 1); pg.p(f["at"], "yr", False); lead = True
+    pg.raw(f'<p class=guess><b>Speculative.</b> {E(GUESS)}</p>', f"**Speculative.** {GUESS}")
     for t in f["words"]:
         if t == "[picture]": proof_picture(pg, f); continue
         if t.startswith("## "): pg.head(t[3:]); continue
@@ -525,7 +541,7 @@ def found_front():
     for k, f in enumerate(FOUND):
         v = f["picture"] if seen_here(f) else None; face = ""
         if v: pg.pics.append(v); face = f'<a class=face href="../{f["address"]}/" tabindex=-1 aria-hidden=true><img src="../{where(v)}" width="{v["w"]}" height="{v["h"]}" alt="{E(v["alt"])}"{" loading=lazy" if k else ""}></a>'
-        pg.raw(f'<article>{face}<div><p class=yr>{E(f["at"])}</p><h2><a href="../{f["address"]}/">{E(f["title"])}</a></h2>', f"## [{f['title']}]({ADDRESS}{f['address']}/)\n\n{f['at']}")
+        pg.raw(f'<article>{face}<div><p class=yr>{E(f["at"])}<span class=guess>Speculative</span></p><h2><a href="../{f["address"]}/">{E(f["title"])}</a></h2>', f"## [{f['title']}]({ADDRESS}{f['address']}/)\n\n{f['at']}. Speculative.")
         pg.p(f["tease"])
         if v: pg.p("Picture: " + stop(v["who"]), "credit", False)
         pg.raw("</div></article>")
@@ -780,7 +796,7 @@ def tree(out, pages, first):
     t = SITE.once(t, "<!--FOOT-->", foot(""))
     if FOUND:      # the way to the found stories, in the bar and beside the other two doors
         t = SITE.once(t, '<a href="stories/">Stories</a><a href="game/">', '<a href="stories/">Stories</a>' + found_link("") + '<a href="game/">')
-        t = SITE.once(t, '<a href="game/"><b>Play:', f'<a href="found/"><b>Found in old newspapers</b><span>{NUMBER(len(FOUND))} invention{"s" * (len(FOUND) != 1)} that we came upon ourselves, each with the page to prove it.</span></a>' + '<a href="game/"><b>Play:')
+        t = SITE.once(t, '<a href="game/"><b>Play:', f'<a href="found/"><b>Found in old newspapers</b><span>{NUMBER(len(FOUND))} invention{"s" * (len(FOUND) != 1)} that we came upon ourselves, each marked speculative, with the old page to read.</span></a>' + '<a href="game/"><b>Play:')
     t = SITE.once(t, ".catch(()=>{document.getElementById('m').innerHTML=", ".catch(()=>{document.documentElement.className='';document.getElementById('m').innerHTML=")
     if not t.rstrip().endswith("</script>\n</body>\n</html>"): raise SystemExit("the tree's page does not end as expected")
     to = dict(i={p.id: p.slug for g in ("deep", "soft") for p in pages if p.group == g and p.id}, t={p.id: p.slug for p in pages if p.group == "trip"}, thread={p.id: p.slug for p in pages if p.group == "theme"})

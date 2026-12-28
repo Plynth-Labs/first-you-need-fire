@@ -169,7 +169,7 @@ s| In 1997 it went into the heads of hard disks. | chm-mr-head | in 1997 IBM int
 W| 131 | Kelvin wrote in 1857 that a magnet changes the resistance of iron. The much larger effect needs layers a few atoms thick, and ways to make such layers came only from the 1970s. | nobel-gmr | In 1857, the British physicist Lord Kelvin had already published an article showing that the resistance diminishes along the lines of magnetization | nobel-gmr | fine layers of metals on the nanometre scale which started to develop in the 1970s
 P| hard-disk | It is the read head of a hard disk. | nobel-gmr | the new technology becoming standard in hard disks very soon after the first commercial GMR-head had been produced in 1997
 <| crystal-layer | The layers must be grown one on another, a few atoms at a time. | nobel-gmr | The method used by both Grünberg and Fert (known as epitaxy)
-<| air-pump | The thin metal layers were laid down in a near vacuum, made with a pump that takes the air out. | nobel-gmr | they were forced to work at near vacuum
+<| air-pump | Fert’s group laid down layers of iron and chromium in a chamber with almost no air left. | w:Giant magnetoresistance | The Fert group used (001)Fe/(001) Cr superlattices wherein the Fe and Cr layers were deposited in a high vacuum
 
 @upright-bits | Perpendicular magnetic recording | 2005 | 1970s to 2005 | Japan | comp | Each magnetic bit points into the disk instead of lying along it, so more fit side by side.
 a| Bits that stand up
@@ -199,7 +199,6 @@ t| made
 s| Boyd Watkins described it in 1965, Bell Labs replaced the metal gate in 1967, and Fairchild made the first silicon-gate IC in 1968. | chm-silicon-gate | Boyd Watkins described a similar self-aligned, silicon-gate structure at General Microelectronics in 1965 but patent filing was delayed until 1969.
 s| Chips became three to five times faster in half the space. | chm-silicon-gate | it delivered 3 to 5 times faster speed in half the chip area of conventional MOS
 s| With it, Faggin could make the 4004 microprocessor fit on a die that could be manufactured. | chm-silicon-gate | he was able to design the 4004 microprocessor CPU to fit on a manufacturable die size
-<| surface | The transistor with the glass skin was there already, and only its gate is now made of something else. | chm-silicon-gate | by replacing the aluminum metal gate electrode with a polycrystalline layer of silicon
 <| electric-mosfet | It is this transistor, with a gate of silicon in place of aluminum. | w:Integrated circuit | Modern integrated circuits (ICs) are based on the metal–oxide–semiconductor field-effect transistor (MOSFET), forming MOS ICs.
 ~| chip | Makers wanted more transistors on one chip, working faster and more reliably, and this gate gave that. | chm-silicon-gate | improve the reliability, packing density, and speed of MOS ICs with a silicon-gate structure
 
@@ -217,7 +216,7 @@ s| The other kind was written by burning tiny fuses, once only. | chm-eprom | �
 s| It held the programs of machines built around a microprocessor, while their makers were still changing them. | chm-eprom | storing and modifying program codes as firmware in microprocessor-based system designs
 s| Flash memory came from it by way of a kind that current can empty. | chm-eprom | Fujio Masuoka modified the EEPROM architecture to increase the speed of programming, appropriately naming it "flash."
 <| silicon-gate | The chip keeps its charges in tiny parts called gates, and with gates of metal it would have cost too much to make. | chm-silicon-gate | enabled the development of EPROM memories (1971 Milestone) that could not be accomplished economically with metal gate technology
-<| surface | The charge stays in the chip only because a skin of oxide, a kind of glass, closes it in on all sides. | w:EPROM | is completely insulated by the surrounding layers of oxide
+<| silicon-oxide | The charge stays in the chip only because a skin of oxide, a kind of glass, closes it in on all sides. | w:EPROM | is completely insulated by the surrounding layers of oxide
 
 @static-memory | SRAM, a fast computer memory | 1963 | 1963 to 1965 | California, US | comp | Each bit is held by a latch circuit, so it stays as it is while the power is on, with no refresh.
 a| Memory that needs no refresh
@@ -423,7 +422,7 @@ t| made
 s| The glass skin under the gate had been thinned down to five atoms, and current went through it. | spectrum-highk | that insulation had become a scant five atoms thick | spectrum-highk | wasting power by letting electrons rain through it
 s| The new film is based on hafnium oxide. | shmj-424 | Hafnium-oxide based materials are widely used for high-k materials
 s| It did not go well with a silicon gate, so metal came back after some forty years. | shmj-424 | which also hinders the thinning of the gate insulating film, so the use of metal for the gate electrode has progressed | spectrum-highk | the first big redesign in CMOS transistors since the late 1960s
-<| surface | It is the same kind of transistor, with a new film in place of the old glass skin. | spectrum-highk | that sliver of SiO2 insulation was so thin that it had begun to lose its insulating properties
+<| electric-mosfet | It is the same kind of transistor, with a new film in place of the old glass skin. | spectrum-highk | that sliver of SiO2 insulation was so thin that it had begun to lose its insulating properties
 ~| silicon-gate | The silicon gate got in the way of making the gate film thinner, so makers put metal in its place. | shmj-424 | which also hinders the thinning of the gate insulating film, so the use of metal for the gate electrode has progressed
 
 @chip-stack-wires | Through-silicon via (wire through a chip) | 2009 | 1958 to 2009 | US and Japan | elec | Thin metal posts run through the silicon, so chips can be stacked like floors with elevators between them.
@@ -691,7 +690,7 @@ t| made
 s| The power switch of the time, the MOSFET, was easy to drive, but its resistance when on grew fast as the voltage it could hold went up. | shmj-325 | it has a disadvantage that the ON-resistance value rapidly increases with the increase in breakdown voltage
 s| The first form had a latch-up fault that could destroy it. | shmj-325 | latch-up phenomenon easily occurs, destroying the device, and practical application was difficult
 s| Akio Nakagawa at Toshiba invented a form that did not latch up in 1984, and Toshiba commercialized it in 1986. | shmj-325 | Akio Nakagawa of Toshiba invented and released a non-latch-up type IGBT in 1984 ... In 1986, Toshiba commercialized this device
-<| surface | It is a new form of a power switch that a small voltage works through a skin of silicon glass. | shmj-325 | For the purpose of reducing the ON-resistance value of the high voltage power MOSFET
+<| electric-mosfet | It is a new form of a power switch that a small voltage works through a skin of silicon glass. | shmj-325 | For the purpose of reducing the ON-resistance value of the high voltage power MOSFET
 P| washing-machine | It is the power switch in the inverter of a washing machine. | shmj-325 | for white goods such ... as air conditioners, washing machines, refrigerators
 
 @diode-laser | Laser diode | 1962 | 1962 | United States | glass | A speck of gallium arsenide that gives laser light when current runs across a joint inside it. At first it needed great cold.
@@ -754,7 +753,7 @@ s| In 1978 Bell Labs gathered electrons in a pure GaAs layer beside a silicon-do
 s| A French company showed almost the same thing at the same meeting. | shmj-313 | Thomson (France) also reported a successful operation of the similar device, with only a tiny time difference
 s| It was meant for supercomputers, but it needed great cold for that and found its work in radio. | shmj-313 | it developed as an element for microwave and millimeter wave communication rather than a logic device | shmj-313 | aimed to develop elements for super computers in 10 years plan
 <| crystal-layer | Two crystals must meet at a perfectly sharp border, and a new way of growing crystals made that possible. | shmj-313 | molecular beam epitaxy (MBE) crystal growth technology which was necessary for realizing heterojunction with steep composition change
-<| surface | It is a switch worked by an electric field, like the transistor built on silicon under a skin of glass. | shmj-313 | got an idea of making a field effect transistor
+<| electric-mosfet | It is a switch worked by an electric field, like the transistor built on silicon under a skin of glass. | shmj-313 | got an idea of making a field effect transistor
 
 @gallium-nitride-switch | Gallium nitride transistor | 2003 | 2003 to 2010, as a product | Japan | power | A tougher crystal than silicon that switches fast at high voltage. It serves phone masts and small power supplies.
 =| shmj-332 | GaN crystal has a high potential as a high frequency high output device
@@ -835,7 +834,7 @@ d| totta-bumps | the summer of 1962, IBM reduced to practice the glass passivate
 t| made
 s| The first had three bumps, each with a copper ball inside so that the chip could not sink. | totta-bumps | only 3 bumps per chip with a 5 mil copper ball embedded in each to act as a "standoff"
 s| Later chips had more than seven thousand. | totta-bumps | the number of bumps on IBM chips has grown from 3 to 7018
-<| surface | The chip lies face down in solder, so its face needs a skin of glass to seal it. | totta-bumps | glass passivated flip chip transistor
+<| silicon-oxide | The chip lies face down in solder, so its face needs a skin of glass to seal it. | totta-bumps | glass passivated flip chip transistor
 <| soldering | The wires are gone and solder does their work. | totta-bumps | with solder bump connections
 
 @hidden-hole-board | Build-up circuit board (HDI) | 1991 | 1991 | Japan | elec | A circuit board grown layer by layer on both faces, which gives it room for very fine wires.
@@ -1048,7 +1047,7 @@ t| made
 s| The glowing thread in a lamp gives off gas after the pump has done its work. | patent-malignani | the carbon filament is then brought to intensive incandescence, which has the effect of generating the gases
 s| Arturo Malignani let a vapor join with that gas and fall as a solid, which left an almost perfect vacuum. | patent-malignani | so that an almost perfect vacuum is obtained
 ~| light-bulb | It clears the last traces of gas out of electric light bulbs, which glow in a bulb with no air. | patent-malignani | The present invention consists of a process for evacuating incandescent lamps and bulbs
-<| better-vacuum | The lamp is first pumped nearly empty of air, and the getter then takes up the last traces. | patent-malignani | The lamp is then connected with a vacuum pump of any kind
+<| good-vacuum: better-vacuum | The lamp is first pumped nearly empty of air, and the getter then takes up the last traces. | patent-malignani | The lamp is then connected with a vacuum pump of any kind
 
 @silicon-steel | Steel for transformers | 1903 | Filed in June 1903 | Sheffield, England | fire | Iron with a little silicon in it. It carries magnetism well and wastes little in transformers.
 =| patent-hadfield | valuable on account of its high magnetic permeability, its high electrical resistance, and low hysteresis for efficient use in transformers
@@ -1370,7 +1369,7 @@ s| Good plates of the crystal came late, because it has to be grown from vapor a
 s| Plates two inches wide could be had only from the late 1990s. | shmj-1000 | in the latter half of the 1990s, wafers of 2" diameter became available, and device development became active
 s| In 2014 Mitsubishi sold large ones to drive trains. | shmj-1000 | It commercialized an inverter for railway cars
 <| silicon-carbide-wafer | It is cut from crystals grown out of vapor. | shmj-1000 | Bulk crystal growth by sublimation method at higher than 2,000°C is required
-<| surface | It is the surface switch of silicon chips, made in another crystal. | shmj-1000 | MOSFET can be made using SiC
+<| electric-mosfet | It is the surface switch of silicon chips, made in another crystal. | shmj-1000 | MOSFET can be made using SiC
 
 @usb | USB | 1996 | January 1996 | Intel, US, and six other companies | comp | One standard socket for the things you plug into a computer, in place of serial, parallel and game ports.
 a| One plug for everything

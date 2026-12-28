@@ -103,7 +103,7 @@ s| It was lost in the troubles when the Jin dynasty began, and near the end of t
 s| It was made to impress people with the power of the emperor. | uh-chariot | built to impress the people with the mystic powers of the emperor
 s| It could not be trusted for long: small errors add up, so the arm drifts. | w:South-pointing chariot | inherently prone to cumulative errors and uncertainties
 ?| What gears were inside is not certain. One writer says that it had a differential, like a car. Another says only that some may have had one. | uh-chariot | Its heart was a differential gear, like the one in your car. | w:South-pointing chariot | Some chariots' mechanisms may have had differential gears.
-<| gears | Toothed wheels carry the turning of the cart wheels to the figure. | w:South-pointing chariot | the rotating road wheels mechanically operated a geared mechanism to keep the pointer aimed correctly
+<| toothed-wheel | Gears passed the motion of the cart wheels to the pointer. | w:South-pointing chariot | the rotating road wheels mechanically operated a geared mechanism to keep the pointer aimed correctly
 <| wheel | It reads the direction from its own two road wheels, which turn the figure on top. | uh-chariot | As the wheels turned, so did the figure on top.
 
 @maya-blue | Maya blue | -50 | About 50 BC, common by AD 300 | Calakmul, Mexico, then across Mesoamerica | chem | A plant dye is baked into a white clay, and the color lasts through centuries of tropical rain.
@@ -261,7 +261,7 @@ s| The receiver was a knitting needle, a coil of wire and a wooden box. | mfk-re
 s| It stopped because people took it for a toy, good at best for music. | dhm-reis | der Apparat mehr oder weniger als Spielzeug betrachtet, das bestenfalls zur Übertragung von Musik geeignet sei
 s| Reis did not patent it, and he died in 1874, two years before Bell's patent. | aberdeen-reis | Reis didn’t patent his invention. | mfk-reis | the physicist died in 1874 | aberdeen-reis | Bell's 1876 and 1877 patents
 ?| Could it carry speech? Many said no: it switched the current on and off, and lost how loud the sound was. | aberdeen-reis | Some people looked at the mechanism and said that it couldn’t. | aberdeen-reis | no information on the amplitude of the signal was conveyed | aberdeen-reis | stronger sounds broke the circuit readily, interrupting the current
-<| battery | The sound travels as pulses of current from a battery. | aberdeen-reis | Telephony by Means of the Galvanic Current
+<| steady-current: battery | The sound travels as pulses of current from a battery. | aberdeen-reis | Telephony by Means of the Galvanic Current
 <| electromagnet | A coil turned the needle into a magnet over and over, and that made it ring. | mfk-reis | this created a magnetic field and the needles inside the coil
 
 @secret-subway | Beach Pneumatic Transit (air-driven subway) | 1870 | 1870 to 1873 | Broadway, New York | move | A round car is blown through a tube under the street by a giant fan, and sucked back again.
@@ -488,7 +488,7 @@ s| In Manchester a professor and his student built one out of a children's const
 s| Copies at the Moore School and the army's Aberdeen ground were too slow for gun tables, and that inspired work on a faster electronic machine. | chm-bush | used copies of Bush's Differential Analyzer to compute artillery tables. These were too slow, inspiring work on the faster ENIAC.
 s| MIT changed to digital machines by 1950, and its last big one stopped in 1954. | chm-bush | MIT shifted to digital machines by 1950, but the RDA operated until 1954
 ?| The idea was older. James Thomson and his brother Lord Kelvin had described such a machine in 1876. | w:Differential analyser | was published in 1876 by James Thomson | w:Differential analyser | his younger brother, Lord Kelvin, which represents the invention of the differential analyser
-<| gears | The numbers are turns of shafts, and gears add them and pass them on. | chm-bush | a complicated array of gears and shafts
+<| toothed-wheel | Gears passed the turn from shaft to shaft. | chm-bush | a complicated array of gears and shafts
 <| motor | Electric motors turn the long shafts. | chm-bush | gears and shafts driven by electric motors
 
 @better-keyboard | Dvorak keyboard layout | 1936 | 1932, patent in 1936 | United States | word | The most used letters lie under the resting fingers, so the hands move less.
@@ -748,7 +748,7 @@ s| New rules on clean air made the car makers look at electric cars again. | doe
 s| It went 80 miles on one charge and reached 50 miles an hour in seven seconds. | doe-ev | With a range of 80 miles and the ability to accelerate from 0 to 50 miles per hour in just seven seconds
 s| It cost too much to make, and GM stopped it in 2001. | doe-ev | because of high production costs, the EV1 was never commercially viable, and GM discontinued it in 2001
 s| Drivers could only rent it, and GM took almost all of them back and destroyed them. | si-ev1 | almost all were destroyed once the leases ran out
-<| lead-battery | The car ran on current from a battery of lead and acid that can be filled again and again. | si-ev1 | complete with its (now inert) lead acid battery
+<| steady-current: lead-battery | The car ran on current from a battery of lead and acid that can be filled again and again. | si-ev1 | complete with its (now inert) lead acid battery
 
 @standing-scooter | Segway, a self-balancing scooter | 2001 | 3 December 2001 to 2020 | United States | move | You stand between two wheels and lean, and it rolls the way you lean.
 a| Scooter that balances itself

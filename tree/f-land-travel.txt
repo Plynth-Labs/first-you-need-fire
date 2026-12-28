@@ -276,7 +276,7 @@ s| In 1912 an electric car cost almost three times as much as a gasoline one. | 
 s| The first one held six people and went 14 miles an hour at most. | doe-ev | His six-passenger vehicle capable of a top speed of 14 miles per hour was little more than an electrified wagon
 ?| America calls Morrison's the first good one. But Gustave Trouvé had driven an electric tricycle down a Paris street in 1881. | doe-ev | the first successful electric car made its debut around 1890 | w:History of the electric vehicle | tested along a Paris street in April 1881
 <| motor | It runs on an electric motor that is good enough to pull people. | doe-ev | from the battery to the electric motor
-<| lead-battery | An electric car has to carry its electricity along, and this was the battery that could be charged again and again. | w:History of the electric vehicle | Rechargeable batteries that provided a viable means for storing electricity on board a vehicle did not come into being until 1859
+<| steady-current: lead-battery | An electric car has to carry its electricity along, and this was the battery that could be charged again and again. | w:History of the electric vehicle | Rechargeable batteries that provided a viable means for storing electricity on board a vehicle did not come into being until 1859
 
 @container | Shipping container | 1956 | 1956 | Newark, New Jersey | move | A truck's box goes onto a ship as one piece, with its load inside.
 =| tg-ideal-x | The containers were loaded in less than eight hours, substantially faster than conventional handling of break-bulk cargo. | tg-ideal-x | Containers and chassis became separate intermodal units.
@@ -317,7 +317,7 @@ t| made
 s| Its tank is full in about three minutes. | toyota-mirai | a hydrogen refueling time of about three
 s| But it needs its own filling stations, and Japan then had plans for 45. | marklines-mirai | construct hydrogen stations at 45 locations in Japan
 s| By November 2022 a little over 21,000 had been sold in the whole world. | w:Toyota Mirai | As of November 2022, global sales totaled 21,475 units
-<| fuel-cell | The car makes its current on board with a fuel cell, from hydrogen and oxygen. | toyota-mirai | features both fuel cell technology and hybrid technology
+<| steady-current: fuel-cell | The car makes its current on board with a fuel cell, from hydrogen and oxygen. | toyota-mirai | features both fuel cell technology and hybrid technology
 <| motor | The car is driven by an electric motor. | toyota-mirai | quiet but powerful acceleration provided by the electric motor
 <| hybrid-car | The system joins fuel cells to the technology of a hybrid car. | toyota-mirai | features both fuel cell technology and hybrid technology
 
@@ -581,7 +581,7 @@ s| Onésiphore Pecqueur drew it for a steam car that was never built. | uh-pecqu
 s| He was a watchmaker, and watches already had such gears. | uh-pecqueur | Watches, as it turns out, have long used differential gears.
 <| pocket-watch | Such gears were long used in watches, and the maker took the idea from his work on watches. | uh-pecqueur | Watches, as it turns out, have long used differential gears. | w:Onésiphore Pecqueur | It was derived from his work as a watchmaker
 ~| watt | The gears were made for a car driven by a steam engine, whose two driven wheels must turn at different speeds on a bend. | uh-pecqueur | took an interest in James Watt’s new steam engines. So, he designed a steam car.
-<| gears | The differential is made of toothed wheels, whose cogs move at different rates. | w:Onésiphore Pecqueur | It was derived from his work as a watchmaker, whereby cogs move at different rates.
+<| toothed-wheel | The gears let the two sides turn at different speeds. | w:Onésiphore Pecqueur | It was derived from his work as a watchmaker, whereby cogs move at different rates.
 
 @electric-train | Electric train | 1879 | 1879 | Berlin, Germany | move | A small engine takes its power from the rails and pulls three cars.
 =| w:Siemens locomotive of 1879 | the first electric locomotive powered by a generator | w:Siemens locomotive of 1879 | The small locomotive had three open passenger cars, each for six people.
@@ -596,7 +596,7 @@ s| The current came through the rails and an iron strip between them. | w:Siemen
 s| An Aberdeen chemist, Robert Davidson, tried a battery engine on the Edinburgh to Glasgow line in 1842. | w:Robert Davidson (inventor) | It was tested on the Edinburgh–Glasgow line in September 1842
 s| It could carry only itself, at four miles an hour, and no passengers or goods. | w:Robert Davidson (inventor) | it did not haul any passengers or goods
 <| motor | An electric motor pulls the train, and such motors had first been used standing still in workshops. | w:Siemens locomotive of 1879 | electric motors were built, initially used in stationary applications | w:Siemens locomotive of 1879 | Siemens then tried to use the electric motor in vehicles
-<| dynamo | The current for the motor came from a dynamo, a machine that makes strong current cheaply. | siemens-history | This advance made it possible to generate and distribute large amounts of electrical energy at low cost.
+<| steady-current: dynamo | The current for the motor came from a dynamo, a machine that makes strong current cheaply. | siemens-history | This advance made it possible to generate and distribute large amounts of electrical energy at low cost.
 <| railway | It borrowed the rails, which also carried the current to the train. | w:Siemens locomotive of 1879 | transmitted via the two rails
 
 @roller-chain | Roller chain | 1880 | 1880 | Salford, England | make | A chain of little rollers carries turning force from one toothed wheel to another.
@@ -626,7 +626,7 @@ s| Siemens wrote that people would get used to the speed. | siemens-letter | I t
 s| In 1888 a line planned at twelve miles, with steep hills, opened in Richmond, Virginia. | ieee-sprague | began revenue service 2 February 1888 | ieee-sprague | was twelve miles in length, with sharp curves and grades as steep as ten percent
 <| electric-train | It is the electric railway shown at a fair two years before, now made a public street car. | siemens-history | In 1879, the world’s first electric railway carried visitors around the grounds
 <| motor | A motor under each car turns the wheels. | w:Gross-Lichterfelde Tramway | Each car was originally equipped with a 180-volt DC 4 kW (5.4 hp) traction motor
-<| dynamo | The current is made by dynamos in one place and used by the tram in another. | siemens-history | made it possible to generate and distribute large amounts of electrical energy at low cost
+<| steady-current: dynamo | The current is made by dynamos in one place and used by the tram in another. | siemens-history | made it possible to generate and distribute large amounts of electrical energy at low cost
 
 @motorcycle | Motorcycle | 1885 | 1885 | Cannstatt, Germany | move | A small gasoline engine is built into a wooden two-wheeler.
 =| ingenieur-reitwagen | ein hölzernes Zweirad mit eisernen Reifen und Stützrädern
@@ -706,7 +706,7 @@ s| The crank could kick back and break a wrist. | popsci-starter | the crank som
 s| Charles Kettering had put a motor in a cash register some years before. It showed him that a small motor will do if it works only in short bursts. | ieee-kettering | designing an electrically powered cash register | ieee-kettering | the motor needed to operate only in short intense bursts, and not continuously
 s| It helped gasoline cars to push out the electric cars of that time. | doe-ev | eliminating the need for the hand crank and giving rise to more gasoline-powered vehicle sales
 <| motor | The starter is a small electric motor that turns the engine over. | ieee-kettering | a system that would use a single motor for starting the car
-<| lead-battery | The motor takes its current from a battery that is filled again while the car runs. | ieee-kettering | He switched from dry cells to a storage battery, with the electric motor serving as a generator to recharge the battery
+<| steady-current: lead-battery | The motor takes its current from a battery that is filled again while the car runs. | ieee-kettering | He switched from dry cells to a storage battery, with the electric motor serving as a generator to recharge the battery
 ~| car | A gasoline engine had to be cranked by hand before it would run, and a starter does that work. | popsci-starter | it had to be cranked by hand
 <| cash-register | The motor needed to work only in short strong bursts, as the motor in the electric cash register did. | ieee-kettering | designing an electrically powered cash register | ieee-kettering | the motor needed to operate only in short intense bursts, and not continuously
 

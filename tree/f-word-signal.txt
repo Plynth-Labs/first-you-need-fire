@@ -130,7 +130,7 @@ s| It needed five wires, and those cost too much. | smj-telegraph | the cost of 
 s| Its first line to earn money ran 13 miles beside the Great Western Railway, from Paddington to West Drayton, in 1838. | w:Cooke and Wheatstone telegraph | installed in 1838 on the Great Western Railway over the 13 miles (21 km) from Paddington station to West Drayton
 ?| It was not the first of its kind. Pavel Schilling of Russia had shown a telegraph with needles in 1832, and in 1833 Gauss and Weber in Germany ran a wire of 1,200 meters over the roofs of Göttingen. | w:Electrical telegraph | The Schilling telegraph, invented by Baron Schilling von Canstatt in 1832, was an early needle telegraph | w:Electrical telegraph | In 1833, Carl Friedrich Gauss, together with the physics professor Wilhelm Weber in Göttingen, installed a 1,200-metre-long (3,900 ft) wire above the town's roofs
 <| electromagnet | At the far end of the wire the current makes a magnet, and the magnet turns the needle that points to the letter. | w:Electrical telegraph | creating a much more powerful electromagnet which could operate a telegraph | w:Cooke and Wheatstone telegraph | a number of needles that could be moved by electromagnetic coils to point to letters on a board
-<| battery | The battery gave a steady current, where before there were only short sparks. | w:Electrical telegraph | far less limited than the momentary discharge of an electrostatic machine
+<| steady-current: battery | The battery gave a steady current, where before there were only short sparks. | w:Electrical telegraph | far less limited than the momentary discharge of an electrostatic machine
 
 @fax | Fax | 1843 | 1843 | London | word | A pendulum scans a page line by line and sends the marks down a wire.
 =| giz-bain | added electromagnetic pendulums (like his clock) that would scan the image
@@ -696,7 +696,7 @@ s| Hughes took no patent and gave it away. | shure-carbon | Hughes never sought 
 s| It then served in telephones for about a hundred years. | shure-carbon | were a mainstay in telephony for the next 100 years
 ?| Who was first went to court and stayed there for some fifteen years. | engines-mic | a legal battle between Berliner and Edison that dragged on for a decade and a half | engines-mic | in many circles Hughes is considered the inventor of the microphone
 ~| telephone | The first telephone had a microphone with liquid in it, and the carbon one took its place. | shure-carbon | Carbon mics replaced Bell’s liquid-based mic
-<| battery | The carbon makes no current of its own, it only squeezes and frees a current that comes from a battery. | shure-carbon | External power is applied to generate a current flow through the microphone
+<| steady-current: battery | The carbon makes no current of its own, it only squeezes and frees a current that comes from a battery. | shure-carbon | External power is applied to generate a current flow through the microphone
 
 @photo-in-print | Halftone printing | 1880 | 1880 | New York | word | A photograph becomes thousands of small black dots, and a press can print dots.
 a| Photographs in a newspaper
@@ -1032,7 +1032,7 @@ s| To find out which letters are most used, his helper counted the letters in th
 s| Germany changed some signs around 1851, and most of the signs used today come from there. | ws-calvert | adaptation of the original code to the requirements of the German language around 1851 | w:Morse code | is copied from Gerke's revision
 ?| Who made up the code? It bears Morse's name, but many think that his helper Alfred Vail did it. Vail himself never said so. | ws-calvert | I believe that the final code was devised by Alfred Vail | ws-calvert | gives no hint of who was responsible
 <| electromagnet | A magnet at the far end makes the click, and it was wound with very many turns of fine wire. | ws-calvert | Gale introduced him to the 'intensity' electromagnets of Joseph Henry
-<| battery | A row of many battery cells pushed the current down the long wire. | ws-calvert | were used with batteries of many cells
+<| steady-current: battery | A row of many battery cells pushed the current down the long wire. | ws-calvert | were used with batteries of many cells
 
 @word-signal-teleprinter | Teleprinter | 1908 | 1908 to 1910 | Chicago, US | word | You type here, and a machine far away types the same words by itself.
 a| Typewriter at the end of a wire
@@ -1063,7 +1063,7 @@ s| Lou Ottens had a block of wood cut to fit his jacket pocket, to show how smal
 s| The block is lost, because he once propped up his car with it to change a wheel. | ws-npr-ottens | was lost when Lou used it to prop up his jack
 s| Sony pressed Philips to let other makers use it for free. They had to keep to its rules, so every cassette fits every machine. | w:Compact Cassette | After yielding to pressure from Sony to license the Compact Cassette format to them free of charge | ws-philips-cassette | provided they would adhere to certain technical regulations
 <| tape-recorder | It is a tape recorder made small, with the tape in a case in place of big open reels. | ws-philips-cassette | This was to replace the tape recorders common at the time. | ws-npr-ottens | large reel-to-reel tapes that provided high-quality sound but were seen as too clunky and expensive
-<| dry-battery | The small recorder for it had to be carried, and it ran on batteries that do not spill. | ws-philips-cassette | a small battery-powered magnetic recorder and accompanying cassette tape
+<| steady-current: dry-battery | The small recorder for it had to be carried, and it ran on batteries that do not spill. | ws-philips-cassette | a small battery-powered magnetic recorder and accompanying cassette tape
 
 @word-signal-pocket-player | Walkman | 1979 | 1979 | Tokyo, Japan | word | A small player and light headphones let you hear your own music anywhere.
 a| Music in your pocket
@@ -1079,7 +1079,7 @@ s| The first one had two sockets, so that two people could listen together. | ws
 s| The headphones were new too, and weighed only 50 grams. | ws-ieee-walkman | specially designed headphones that weighed only 50 grams
 s| Andreas Pavel, a German-Brazilian, had thought of a player on a belt some years before. Sony made peace with him by contract in 2004. | w:Walkman | German-Brazilian inventor Andreas Pavel devised a method for carrying a player of this type on a belt around the waist | w:Walkman | led to both parties signing a contract and confidentiality agreement in 2004
 <| word-signal-cassette | It plays the small cassette, and an open reel would not fit in a pocket. | ws-ieee-walkman | Ibuka asked for a portable cassette player
-<| dry-battery | It ran on two small batteries. | ws-ieee-walkman | ran on a pair of AA batteries
+<| steady-current: dry-battery | It ran on two small batteries. | ws-ieee-walkman | ran on a pair of AA batteries
 
 @word-signal-train-telegraph | Telegraph from a moving train | 1886 | 1886 to 1887 | New York and Cincinnati, US | word | A coil on the train and a wire along the track feel each other's current without touching, and messages jump the gap.
 =| wp-woods-patent | transmits the signals to and from the vehicle by means of induction
@@ -1153,3 +1153,13 @@ s| The ink runs from the tank to the nib through a feed, by gravity and by capil
 ?| Pens that held ink are older, and Waterman was not first. A reservoir pen is told of in the 900s, one of two quills in 1636, an English patent in 1809 and a French one in 1827. | w:Fountain pen | the Fatimid caliph Al-Mu'izz li-Din Allah (reigned 953–975) in Arab Egypt demanded a pen that would not stain his hands or clothes | w:Fountain pen | The Romanian inventor Petrache Poenaru received a French patent on 25 May 1827
 <| ink | The pen is filled with a water-based ink, which has to flow freely. | w:Fountain pen | A fountain pen is a writing instrument that uses a metal nib to apply water-based ink to paper | tc-hoi-waterman | The development of free-flowing ink was the invention of the American insurance salesman
 <| hard-rubber | The barrel and the feed were made of hard rubber. | tc-hoi-waterman | iridium-tipped gold nib, hard rubber, and free-flowing ink
+
+@sea-line | Insulated cable under water | 1850 | Laid on August 28, 1850 | English Channel | word | An insulating coat surrounds a telegraph wire on the sea floor.
+=| channel-wire | original Cross-Channel submarine telegraph cable | channel-wire | a single copper wire, with gutta-perch insulation
+x| The cable across the English Channel had just one copper wire inside its coat. | channel-wire | This cable consists of a single copper wire, with gutta-perch insulation, but no armouring
+x| Lead weights every 100 yards held it on the sea floor. | channel-wire | held down to the bed of the sea by lead weights attached at 100-yard (91.4 m) intervals
+d| channel-wire | laid on 28th August 1850 between Dover and Calais
+t| made
+s| The cable failed on the first night, but a second one went down the next year. | channel-wire | failed during the first night | channel-wire | a second cable was laid the following year in 1851
+<| insulation: cable-gum | A coat of gutta-percha kept the copper wire apart from the water. | channel-wire | a single copper wire, with gutta-perch insulation
+<| telegraph | The wire took the telegraph across the water from England to France. | channel-wire | original Cross-Channel submarine telegraph cable laid on 28th August 1850 between Dover and Calais

@@ -83,12 +83,24 @@ use it only when both parts speak of the same thing. The check proves the words 
 LINKS
 Put the thing it needed most first: the page walks back to the first stone tools by the first link of every record.
 (From a program it takes the first link that is later than 1935, when there is one.)
-Two kinds, and no third (the test, with examples, stands in tree/LINKS.md):
+Two marks, and no third (the test, with examples, stands in tree/LINKS.md):
   <|  the thing could not be made or work without the earlier one, or is a new form of it. Every record needs at least one, except the first stone tools. No circles.
   ~|  the earlier thing made people want this one: a need, a fault to cure, a job, a buyer. It does not hold a record up. A circle is allowed.
+A '<|' may say more in front of the id:
+  <| blown-glass | ...                  it needs this very thing. The old lines all stand like this, and most of them are not looked at yet
+  <| steady-current: battery | ...      it has a shared need, and in this case the battery gave it (see SHARED NEEDS)
+  <| grew out of: charcoal | ...        it is a newer form of this, or took its working idea from it
 The reason is one plain sentence. After `<|` it may not name a wish; after `~|` it may not say needed or possible. The check refuses both.
 tree/unsorted.txt lists, by number only, the links on subjects that nobody sorted (medicine, disease, living things, poisons, weapons). A new link never goes in there.
 Both take the id of any record, in any field, that is not later than this one.
+
+SHARED NEEDS (tree/needs.txt, sources in src/needs.yaml)
+What many inventions need and several things give. Write the need once, and let the links name it.
+  @ steady-current | a steady electric current | What it is, in one sentence.
+  =| source | quote                                        proof of what it is
+  +| battery | How it gives it. | source | quote           one line for each thing that gives it, any order
+  !| dynamo | made it cheap | How. | source | quote        the one that changed most, at most one, with a few words for what it changed
+Who gave it first follows from the years. The check refuses a need that only one thing gives or that fewer than three records name, and a link to a thing that is not listed there.
 
 CHECKS
 python3 tools/tree/build.py check <record> <record>          the rules for the whole tree, and the quotes of these records against their sources: for a small change
