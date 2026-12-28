@@ -59,8 +59,9 @@ python3 -m http.server --directory out/site 8000     # then open http://localhos
 | `tools/pages/`, `tools/site/`, `tools/look.css` | the reading pages, and the look |
 | `tools/first/`, `site/first/` | the daily puzzle and its drawings |
 | `site/history/img/` | the pictures |
+| `site/history/models/` | 3D models of 76 inventions (GLB), each with a still picture; what each shows: `tree/library/models.txt` |
 | `site.yaml` | the name, the address and the maker. If you put up your own copy, change them |
 
 ## May I use it?
 
-Yes. The code is under the MIT license ([LICENSE](LICENSE)). The records are under CC BY 4.0 ([LICENSE-DATA](LICENSE-DATA)): use them for anything, and say "First You Need Fire, by Jono Matusky", with a link. Quotes, pictures and lettering belong to others and keep their own terms: [NOTICE.md](NOTICE.md) and [PICTURES.md](PICTURES.md).
+Yes. The code is under the MIT license ([LICENSE](LICENSE)). The records and the 3D models are under CC BY 4.0 ([LICENSE-DATA](LICENSE-DATA)): use them for anything, and say "First You Need Fire, by Jono Matusky", with a link. Quotes, pictures and lettering belong to others and keep their own terms: [NOTICE.md](NOTICE.md) and [PICTURES.md](PICTURES.md).

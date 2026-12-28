@@ -7,6 +7,8 @@
 | The quotes | after the sources in `tree/`, and in `kept.json` | the writer of each source | nothing from us: we cannot give you rights in them |
 | The pictures | `site/history/img/` | many makers | what stands beside each in [PICTURES.md](PICTURES.md) |
 | The drawings of the puzzle | `site/first/art/` | 196 drawn for this site, 89 old ones | ours: CC BY 4.0. The old ones are free in the United States. Both lists in [PICTURES.md](PICTURES.md) |
+| The 3D models and their still pictures | `site/history/models/` | First You Need Fire | use and change them for anything, with the credit "First You Need Fire, by Jono Matusky" and a link: CC BY 4.0, [LICENSE-DATA](LICENSE-DATA) |
+| The viewer that turns a model | `site/history/see.js` | First You Need Fire; it holds [three.js](https://threejs.org/) by the three.js authors | use, change and sell it: MIT. The license of three.js stands at the top of the file |
 | The figures of the charts | `data/`, and the lines that start with `$` in `tree/` | the source that is named beside them | numbers are facts, and the source is named. Two sets have terms of their own, below |
 | The lettering | `site/history/fonts/` | Besley and Public Sans | use it under the SIL Open Font License, which lies beside it |
 

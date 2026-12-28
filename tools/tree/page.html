@@ -133,6 +133,8 @@ body.is-front{overflow-anchor:none}
 /* a drawing is never larger than it was drawn. A photograph and a drawing of one thing stand under each other */
 img.ink{max-width:min(100%,var(--w,100%));background:#fff}.plate img.ink{margin-left:auto}.both{display:grid;gap:26px}.two img{max-height:min(46vh,420px)!important}
 figcaption{font-size:14px;line-height:1.45;color:var(--soft);margin-top:9px}
+/* the model: a still picture until it is seen, then it turns under the finger. Up and down still moves the page */
+.turn{margin:0 0 clamp(26px,3vw,44px);max-width:560px}.turn>div{position:relative;aspect-ratio:1;max-height:72vh}.turn>div>*{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.turn>div>div{opacity:0}.turn>.on>div{opacity:1}.turn>.on>img{visibility:hidden}.turn canvas:focus:not(:focus-visible){outline:0}
 .strip{margin-top:4px}
 /* where one came from, and why the two are joined */
 .trail{padding-top:14px;font-size:17px;line-height:1.45;color:var(--soft);max-width:46em}.trail a{padding:12px 0;font-weight:600;color:var(--ink)}.trail span{display:block}
@@ -644,8 +646,15 @@ const touches=(at,n)=>({self:n,pick:m=>enter(m===n?at:at+'/'+m.id,(history.state
 /* nothing came of it: that is said, and the way goes on from here */
 const last_=(n,wished)=>`<div class="kin"><p>${wished?'Nothing that we know of was built on it. But it made people want other things: they stand below.':'Nothing that we know of came of it. Many good things are like that: they did their work and led to nothing new. It may also be that we have not found it yet.'}</p>${n.needs.length?`<h3>It was made from</h3>${rows(n.needs.map(i=>A[i]))}`:''}${(K=>K.length?`<h3>${K.every(k=>k.far)?'Made near it in time':'Its nearest relatives'}</h3>${rows(K.map(k=>k.n),K.map(k=>k.w))}`:'')(kin(n))}</div>`;
 
+/* the model of a thing. First there is only its still picture; the viewer (see.js) and the model itself are fetched when it comes into view. Without them the picture stays */
+let viewer;
+function turn_([file,shows]){
+  $('.plate').insertAdjacentHTML('afterend',`<figure class="turn"><div id="turn"><img src="models/${file}.webp" width="640" height="640" alt="${esc(shows)}" loading="lazy"></div><figcaption>Model: ${esc(shows)}. <span id="how"></span></figcaption></figure>`);
+  const el=$('#turn');new IntersectionObserver((E,o)=>{if(!E.some(e=>e.isIntersecting))return;o.disconnect();
+    (viewer??=new Promise((yes,no)=>{const s=document.createElement('script');s.src='see.js?'+D.v;s.onload=yes;s.onerror=()=>{viewer=null;s.remove();no()};document.head.append(s)})).then(()=>{if(!el.isConnected)return;const d=document.createElement('div');el.append(d);
+      See(d,`models/${file}.glb`,{label:shows+'. Drag it or use the arrow keys to turn it.',onready(){el.classList.add('on');$('#how').textContent='Drag it to turn it.'},onfail(){d.remove()}})}).catch(()=>{})},{rootMargin:'120px'}).observe(el)}
 const inv=async(id,mine)=>{
-  const n=N.get(id);if(!n)return home();await part(fid(n));if(mine())show(n)};
+  const n=N.get(id);if(!n)return home();await part(fid(n));if(mine()){show(n);const z=rec(n).z;if(z)turn_(z)}};
 function show(n){
   document.body.className='';const S=got[fid(n)].s,r=rec(n),u=up(n).size,d=down(n).size,pr=A[n.i-1],nx=A[n.i+1],by=L=>(L||[]).map(([i,w,s])=>({n:A[i],w,s})).sort((a,b)=>a.n.i-b.n.i),kids=by(r.k),wish=r.a||[],wished=by(r.b);
   const few=K=>K.length>8?[...K].sort((a,b)=>down(b.n).size-down(a.n).size).slice(0,6).sort((a,b)=>a.n.i-b.n.i):K,um=under(n);

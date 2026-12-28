@@ -35,6 +35,8 @@
       else if (fig) { const c = fig.querySelector('figcaption'); if (c) { c.textContent = p.alt + '. '; c.append(credit(p, true, i.closest('.stopcard') ? '' : undefined)); } }
       else { const f = make('figure', { className: 'credited' }); i.replaceWith(f); f.append(i, credit(p, true)); }
     });
+    const t = document.querySelector('.turn figcaption:not([data-credit])');      // the model: ours, and free to use with our name
+    if (t) { t.dataset.credit = '1'; const c = make('small', { className: 'credit' }); c.append(a('credits/#models', 'First You Need Fire'), ', ', a('https://creativecommons.org/licenses/by/4.0/', 'CC BY 4.0'), ': free to use with this credit.'); t.append(' ', c); }
     wrong(); const s = story(); page.hidden = !s; page.classList.toggle('end', s && /^t\//.test(document.body.dataset.at || '')); if (s && page.getAttribute('href') !== `${s}/`) page.setAttribute('href', `${s}/`);
   }
   const page = make('a', { id: 'aspage', textContent: 'Read this as a page', hidden: true }); document.querySelector('nav').after(page);

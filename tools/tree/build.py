@@ -690,6 +690,7 @@ def famous_words(n):
 def out(nodes):
     """The page in parts: (what opens first, {file name: what is fetched when it is needed})."""
     pics, draws = pictures()
+    turns = models()
     ch, li, fi = chains(), {k: i for i, (k, _) in enumerate(LINES)}, {k: i for i, k in enumerate(FIELDS)}
     at, core, parts, t = {n["id"]: i for i, n in enumerate(nodes)}, [], {}, threads()
     for f in {shelf_of(n) for n in nodes}:
@@ -721,6 +722,7 @@ def out(nodes):
             if n["charts"]: r["h"] = [chart(c, ch) for c in n["charts"]]
             if n["id"] in pics: r["g"] = pics[n["id"]]
             if n["id"] in draws: r["v"] = draws[n["id"]]
+            if n["id"] in turns: r["z"] = turns[n["id"]]
             recs[n["id"]] = r
         parts[f] = dict(s=[list(x) for x in table], r=recs)
     for n in nodes:
@@ -752,6 +754,14 @@ def pictures():
     """The photographs and old pictures, and the drawings, of the records: each {id: what the page has to know of it}."""
     bare = lambda f: {k: {a: b for a, b in v.items() if a not in ("title", "pilot")} for k, v in json.loads((TREE / f).read_text()).items()}
     return bare("pictures.json"), bare("drawings.json")
+
+
+def models():
+    """The model that the page of a record shows: {id: [name of the file, what it shows]}. The first line of a record in tree/library/models.txt."""
+    o = {}
+    for l in (TREE / "library/models.txt").read_text().splitlines():
+        if l and l[0] != "#": i, f, _, shows = [x.strip() for x in l.split("|")][:4]; o.setdefault(i, [f, shows])
+    return o
 
 
 def first_pictures(nodes, t, pics, draws, at):
@@ -832,6 +842,8 @@ def main(a):
             import american, says
             bad += american.wrong()
             says.forms(nodes)      # stops at a line of tree/says.txt that is not right
+            if TREE == S.ROOT / "tree":
+                ids = {n["id"] for n in nodes}; bad += [f"library/models.txt: {i}: no record, or no file {f}" for i, (f, _) in models().items() if i not in ids or not all((SITE / "models" / (f + e)).exists() for e in (".glb", ".webp"))]
         print("\n".join(["BAD " + b for b in bad] + ["look " + w for w in warn] + ["later " + x for x in later]))
         print(f"{len(nodes)} inventions; {len(bad)} wrong, {len(warn)} to look at, {len(later)} links wait for another field. "
               + ("The quotes of " + ", ".join(sorted(some)) + " were looked for. " if some else "No quote was looked for. " if closed else "")

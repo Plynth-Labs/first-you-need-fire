@@ -549,6 +549,9 @@ def credits():
     mine = [v for v in DRAWN.values() if v.get("s")]
     pg.head("Drawings made for the tree", id="made"); pg.p(f"{len(mine)} drawings in the tree were made for this site, by a program that an AI wrote, from the words of the source beside each. A drawing shows how a thing works. It is not a record of what one of them looked like. {len(DRAWN) - len(mine)} more are drawings of the puzzle, which stand below.")
     pg.ul([credit(v) for v in mine], "small", False)
+    turns = B.models()
+    pg.head("3D models", id="models"); pg.p([f"{len(turns)} things in the tree have a model that you can turn. The models were made for this site, by a program that an AI wrote. You may use and change them for anything, also in things that you sell, under the license ", ("CC BY 4.0", SITE.LAW["CC BY 4.0"]), f". Give this credit: {TITLE}, with a link to {ADDRESS}.", *([" The files are ", ("on GitHub", REPO + "/tree/main/site/history/models"), "."] if REPO else [])])
+    pg.p(["A model is turned by ", ("three.js", "https://threejs.org/"), ", which is free under the MIT license."])
     pg.head("Drawings in the puzzle", id="drawings"); pg.p("Some drawings on the stamps are patent drawings and engravings from before 1931, or pictures of the United States government; all of those are free to use. The others were drawn for this puzzle. In the round of the things that were never built, all three stamps are drawn by the same hand, so a drawing gives nothing away. Where a thing has no body, such as a postcode, something stands for it. Numbers and dates were taken off, and all were made smaller.")
     pg.ul([[stop(v["what"]) + " ", (v["src"], v["url"])] if v.get("url") else [stop(v["what"]) + " " + stop(v["src"])] for v in art.values()], "small", False)
     pg.head("Lettering"); pg.p([("Besley", "fonts/OFL-besley.txt"), " and ", ("Public Sans", "fonts/OFL-public-sans.txt"), ", both under the SIL Open Font License."])
