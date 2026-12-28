@@ -58,3 +58,13 @@ main>ul.row{max-width:none;columns:4 260px;column-gap:38px;margin-top:18px}
  :is(.is-soft,.is-about,.is-deep) main h2+*,.is-soft main .kinds>h2+*,.is-soft main .want>h2+*{margin-top:calc(clamp(52px,5vw,72px) + .35em)}
 }
 @media print{.top,.site,.go,.more{display:none}}
+/* found: a story from an old newspaper. The words keep the column; the original of a quote stands under it on a phone and beside it on a wide window */
+.is-found h1{max-width:11em;font-size:min(clamp(38px,6vw,88px),calc((100vw - 2*var(--side))/var(--w,9)/.62))}.is-found .yr{color:var(--soft);font-size:16px;line-height:1.4;margin-top:12px}.is-found main>p,.said>p{font-size:19px;line-height:1.6}.is-found main>p+p,.said+p,.is-found main>p+.said,.said+.said{margin-top:18px}
+.is-found main>.lead,.said>.lead{font:400 clamp(21px,2.05vw,27px)/1.46 var(--say);margin-top:22px}.is-found main .yr+.said{margin-top:0}
+.orig{margin-top:8px;max-width:680px}.orig p{font:italic 400 16px/1.5 var(--say);color:var(--soft)}.orig p+p{margin-top:8px}
+.old{max-width:900px;margin:34px 0}.is-found main .old figcaption{max-width:680px}.old img{max-height:none!important;width:100%!important}
+.is-found main>.see{margin:34px 0;padding:18px 20px;background:var(--paper);max-width:680px}.is-found main>.see a{font-weight:600}.is-found main>.see+p{margin-top:0}
+.is-found main .dates{font-size:15px}
+.finds article{margin-top:clamp(48px,6vw,84px)}.finds h2{margin-top:6px;font-size:clamp(30px,4.2vw,58px);max-width:14em}.finds h2 a{text-decoration:none}.finds h2 a:hover{text-decoration:underline;text-decoration-color:var(--fire)}.finds p{margin-top:12px;max-width:680px}.finds .face{max-width:900px}.finds .face img{aspect-ratio:auto}.finds article>div{padding-top:14px}
+.earlier{font:400 21px/1.45 var(--say);margin-top:26px}
+@media(min-width:1000px){.said{display:grid;grid-template-columns:minmax(0,680px) minmax(0,360px);column-gap:5vw;align-items:start}.said .orig{margin-top:.5em}.said>.lead+.orig{margin-top:28px}}

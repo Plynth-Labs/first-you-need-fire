@@ -1,0 +1,16 @@
+# What we found ourselves in old newspapers. Each story is one file: tree/found/<address>.md. tools/pages/build.py (the part "found") makes the pages.
+# A new story is one new file; copy the form of paper-cup.md. Between the two lines "---" stands what the page needs besides the words:
+#   year     the year of the find; the stories stand in this order
+#   day      the day on which the story was first public
+#   thing    the record of the tree that the story is about. Its page then says `line`, with the link. When there is no such record, the story says so and names what is `near`
+#   quotes   [q1] in the story is taken out, and the original stands beside the paragraph
+#   picture  the old page. f: a file in site/found/, only when it is free to use (a work from before 1931, and the library says so); or link: words for a link, when it may not be shown. May be left out
+#   share    the picture for sharing: words, one for each line, and under them strip: a part of the picture, or say: a sentence. The build draws it (tools/site/found_cards.py)
+# Then "# " and the title, "Description: ", the story with one line [picture], and "## How we know".
+# public: false means that a normal build leaves these pages out. To look at them: python3 tools/pages/build.py --found
+public: true
+# {n} is the number of stories, in words
+intro:
+  desc: "{n} things that we found in old newspapers and magazines, each the earliest of its kind that we have found, with the page to prove it."
+  lead: "Old newspapers and magazines are full of inventions that nobody remembers. We go looking for them, and tell you what we found, with the page to prove it and the parts we are not sure of."
+  how: "AI agents search millions of scanned pages for the name of a thing, in the years before it is supposed to exist. Other agents then try to show that the find is wrong, or that somebody was earlier. Most finds do not survive this. What is left is the earliest that we have found, and an older one may still turn up."

@@ -16,6 +16,12 @@
     const p = make('p', { className: 'wrong' }), q = encodeURIComponent;
     p.append(a(`${REPO}/issues/new?template=wrong.yml&title=${q('Wrong: ' + n.name)}&thing=${q(`${n.name} (${n.id})`)}`, 'Something wrong?'), ' Tell us on GitHub.'); step.before(p);
   };
+  // a thing that we found an earlier one of, in an old newspaper: the line, and the way to the story. EARLIER is empty until there is one
+  const earlier = () => {
+    const [k, id] = decodeURIComponent(location.hash.slice(1)).split(/[/@]/), e = k === 'i' && EARLIER[id], what = document.querySelector('#m .inv .what');
+    if (!e || !what || document.querySelector('#m .earlier')) return;
+    const p = make('p', { className: 'earlier' }); p.append(e[0] + ' ', a(`${e[2]}/`, e[1]), '.'); what.after(p);
+  };
   // a drawing says so in its caption; an old one names the patent or the book it is from, one of ours the page whose words it was drawn from
   const credit = (p, links, name = p.lic === 'own' ? '' : p.alt.startsWith('Drawing: ') ? 'From: ' : 'Picture: ') => {
     const el = make('small', { className: 'credit' });
@@ -37,12 +43,12 @@
     });
     const t = document.querySelector('.turn figcaption:not([data-credit])');      // the model: ours, and free to use with our name
     if (t) { t.dataset.credit = '1'; const c = make('small', { className: 'credit' }); c.append(a('credits/#models', 'First You Need Fire'), ', ', a('https://creativecommons.org/licenses/by/4.0/', 'CC BY 4.0'), ': free to use with this credit.'); t.append(' ', c); }
-    wrong(); const s = story(); page.hidden = !s; page.classList.toggle('end', s && /^t\//.test(document.body.dataset.at || '')); if (s && page.getAttribute('href') !== `${s}/`) page.setAttribute('href', `${s}/`);
+    earlier(); wrong(); const s = story(); page.hidden = !s; page.classList.toggle('end', s && /^t\//.test(document.body.dataset.at || '')); if (s && page.getAttribute('href') !== `${s}/`) page.setAttribute('href', `${s}/`);
   }
   const page = make('a', { id: 'aspage', textContent: 'Read this as a page', hidden: true }); document.querySelector('nav').after(page);
   const css = document.createElement('style');
   css.textContent = `.credit{display:block;margin-top:6px;font-size:13.5px;line-height:1.45;color:var(--soft)}figcaption .credit{display:inline;margin:0}.credited{margin:0;min-width:0}
-.credits{margin-top:16px}.wrong{margin-top:44px;font-size:16px;color:var(--soft)}.wrong a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}.stopcard .credit{font-size:13px;line-height:1.3}`;
+.credits{margin-top:16px}.earlier{margin-top:16px;font:600 18px/1.45 var(--sans)}.wrong{margin-top:44px;font-size:16px;color:var(--soft)}.wrong a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}.stopcard .credit{font-size:13px;line-height:1.3}`;
   document.head.append(css);
   new MutationObserver(dress).observe(document.querySelector('#m'), { childList: true, subtree: true });
   new MutationObserver(dress).observe(document.body, { attributes: true, attributeFilter: ['data-at'] }); dress();

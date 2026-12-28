@@ -6,6 +6,7 @@
 | Our words: names, sentences, stories, reasons, the choice of things and the links between them | `tree/`, `tools/first/*.yaml`, `*.json`, `site/first/days.js`, `sets.js`, these guides | First You Need Fire | use and change them for anything, with the credit "First You Need Fire, by Jono Matusky" and a link: CC BY 4.0, [LICENSE-DATA](LICENSE-DATA) |
 | The quotes | after the sources in `tree/`, and in `kept.json` | the writer of each source | nothing from us: we cannot give you rights in them |
 | The pictures | `site/history/img/` | many makers | what stands beside each in [PICTURES.md](PICTURES.md) |
+| The old pages in the stories that we found | `site/found/` | newspapers and magazines from before 1931 | use them freely: public domain. The library of each stands in [PICTURES.md](PICTURES.md) |
 | The drawings of the puzzle | `site/first/art/` | 196 drawn for this site, 89 old ones | ours: CC BY 4.0. The old ones are free in the United States. Both lists in [PICTURES.md](PICTURES.md) |
 | The 3D models and their still pictures | `site/history/models/` | First You Need Fire | use and change them for anything, with the credit "First You Need Fire, by Jono Matusky" and a link: CC BY 4.0, [LICENSE-DATA](LICENSE-DATA) |
 | The viewer that turns a model | `site/history/see.js` | First You Need Fire; it holds [three.js](https://threejs.org/) by the three.js authors | use, change and sell it: MIT. The license of three.js stands at the top of the file |

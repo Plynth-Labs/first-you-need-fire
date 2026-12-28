@@ -27,6 +27,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 .top .home{font:800 19px/1.1 var(--say);letter-spacing:-.02em;margin-right:auto;padding-left:0}
 @media(max-width:700px){.top .w{display:none}}
 @media(max-width:480px){.top{font-size:15.5px}.top .wrap{gap:0;padding-right:calc(var(--side) - 9px)}.top a,.top button{padding:0 9px}.top .home{font-size:16.5px;white-space:normal;text-wrap:balance}}
+@media(max-width:380px){.top a,.top button{padding:0 5px}}      /* large letters on a 360 phone need the room */
+@media(max-width:350px){.top .f{display:none}}      /* the foot of every page has it too */
 /* the one button */
 .go{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border:1.5px solid #111111;background:#111111;color:#ffffff;font-weight:600;text-decoration:none;white-space:nowrap}
 .go.plain{background:#ffffff;color:#111111}

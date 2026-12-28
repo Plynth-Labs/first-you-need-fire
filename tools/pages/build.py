@@ -4,6 +4,7 @@
   build.py                  out/site/ is the folder to publish or to look at; out/site-lists/ holds the table of old addresses and the forwards
   build.py --fresh          the same after a record was changed: writes the tree out of the records first. Needs no web
   build.py --all            the same after records were added or joined: checks them and builds the tree again first (one command for everything)
+  build.py --found          the same with the "Found" pages (tree/found/), also while they are not public yet
   also: [--out out/site] [--address https://name.example/]
 
 The name, the address and the maker stand in site.yaml and nowhere else. What gets a page stands in tree/pages.txt. The words come from
@@ -347,6 +348,7 @@ def invention(id, slug, name, title):
     if id in PHOTOS and id in DRAWN: pg.pic(id, v=DRAWN[id])
     pg.head("When and where")
     pg.ul([["When: " + n["when"]], ["Where: " + n["where"]], *([[": ".join(B.SORTS[n["sort"][0]])]] if n.get("sort") else []), *([["In our tree it is called: " + n["name"]]] if n["name"].lower() != re.sub("^the ", "", name).lower() else [])], "facts", False)
+    if id in FOUND_OF: pg.p([FOUND_OF[id]["line"] + " ", (FOUND_OF[id]["title"], FOUND_OF[id]["address"] + "/"), "."], "earlier", False)
     pg.head("The story"); pg.p(" ".join(stop(s["t"]) for s in n["story"]))
     if n["wait"]: pg.p([f"It could have come {B.number(n['wait']['n'])} years sooner. {n['wait']['t']}"])
     def card(l, cls=""):
@@ -450,6 +452,92 @@ def gone_back(firm=False):
     return len(got) - 1
 
 
+# ---- found: what we found in old newspapers ourselves. One file for each story: tree/found/<address>.md; found.yaml says how it is written
+
+NUMBER = lambda k: "One Two Three Four Five Six Seven Eight Nine Ten Eleven Twelve".split()[k - 1] if k < 13 else str(k)
+
+
+def the_found():
+    """The stories, the oldest find first. Nothing of them is built before found.yaml says `public: true`, or with --found, to look at."""
+    F = yaml.safe_load((TREE / "found/found.yaml").read_text()); out = []
+    if not (F["public"] is True or "--found" in sys.argv): return []
+    for file in sorted((TREE / "found").glob("*.md")):
+        say = lambda x: SystemExit(f"found/{file.name}: {x}")
+        m = re.fullmatch(r"---\n(.*?)\n---\n(.*?)\n## How we know\n(.*)", file.read_text(), re.S)
+        if not m: raise say("it starts with '---', what the page needs, and '---', and ends with '## How we know'")
+        f = yaml.safe_load(m[1]); L = [x.strip() for x in m[2].split("\n\n") if x.strip()]; top = L[0].splitlines(); know = [x.strip() for x in m[3].split("\n\n") if x.strip()]
+        if lack := [k for k in ("year", "day", "thing", "name", "line", "at", "tease", "share", "quotes", "sources") if not f.get(k)]: raise say(f"it has no {', '.join(lack)}")
+        if len(top) != 2 or not top[0].startswith("# ") or not top[1].startswith("Description: ") or not know: raise say("after the second '---' come '# ' and a title and a line 'Description: '")
+        f.update(slug=file.stem, title=top[0][2:], desc=top[1][13:], words=L[1:], know=know, picture=f.get("picture"), address="found-" + file.stem, day=dict(published=str(f["day"]), updated=str(f.get("updated") or f["day"])))
+        tags = re.findall(r"\[(q\d+)\]", m[2])
+        if (x := set(tags) ^ set(f["quotes"])) or len(tags) != len(set(tags)): raise say(f"the quotes of the story and of its head are not the same: {sorted(x) or 'a tag stands twice'}")
+        if L.count("[picture]") != bool(f["picture"]): raise say("a story with a picture needs one line [picture], and one without needs none")
+        if seen_here(f) and (lack := [k for k in ("w", "h", "lic", "c", "who", "u", "alt", "say") if not f["picture"].get(k)]): raise say(f"the picture has no {', '.join(lack)}")
+        if f["thing"] not in N and not all(i in N for i in f.get("near") or [""]): raise say("its thing is not in the tree, and neither is what is near it")
+        out.append(f)
+    for f in out: f["intro"] = F["intro"] | dict(desc=F["intro"]["desc"].replace("{n} things", NUMBER(len(out)) + (" things" if len(out) != 1 else " thing")))
+    return sorted(out, key=lambda f: (f["year"], f["slug"]))
+
+
+def seen_here(f): return bool(f["picture"] and f["picture"].get("f"))      # else the old page is linked and not shown, because its library was not asked yet
+
+
+def linked(t):
+    """A paragraph with Markdown links, as the parts that Page.text takes."""
+    M = r"(\[[^\]]+\]\([^)\s]+\))"
+    return [tuple(x[1:-1].split("](")) if re.fullmatch(M, x) else x for x in re.split(M, t) if x]
+
+
+def proof_picture(pg, f, first=False):
+    """The old page itself. A touch opens it large, so that it can be read."""
+    v = f["picture"]
+    if not seen_here(f): pg.p([(v["link"], v["u"]), ": " + stop(v["say"])], "see", False); return
+    pg.pics.append(v); src = f"{pg.up}{where(v)}"; cap_ = [stop(v["say"]) + " ", ("See it at the library", v["u"]), ". Picture: " + stop(v["who"])]
+    pg.raw(f'<figure class=old><a href="{src}"><img src="{src}" width="{v["w"]}" height="{v["h"]}" alt="{E(v["alt"])}"{"" if first else " loading=lazy"}></a><figcaption>{pg.text(cap_, False)[0]}</figcaption></figure>',
+           f'![{v["alt"]}]({ADDRESS}{where(v)})\n\n{pg.text(cap_, False)[1]}')
+
+
+def found_story(f):
+    pg = Page(f["address"], f["title"], f["desc"]); pg.head(f["title"], 1); pg.p(f["at"], "yr", False); lead = True
+    for t in f["words"]:
+        if t == "[picture]": proof_picture(pg, f); continue
+        if t.startswith("## "): pg.head(t[3:]); continue
+        tags = re.findall(r"\[(q\d+)\]", t); t = linked(re.sub(r"\s?\[q\d+\]", "", t))
+        if tags: pg.raw("<div class=said>")
+        pg.p(t, "lead" if lead else ""); lead = False
+        if tags:
+            pg.raw("<div class=orig>")
+            for q in tags: q = f["quotes"][q]; pg.raw(f'<p lang={q["lang"]}><q>{E(q["t"], quote=False)}</q></p>', f'> {q["t"]}')
+            pg.raw("</div></div>")
+    pg.head("How we know", id="how")
+    for t in f["know"]: pg.p(linked(t))
+    pg.head("Read it yourself"); pg.ul([[tuple(s[:2]), ". " + stop(s[2])] for s in f["sources"]], "small", False)
+    pg.head("In the tree"); own = f["thing"] in N
+    pg.p([(common(f["thing"]), ref(f["thing"])), " has its place there, with what it had to wait for.", *([" Near it: ", *links_of(f["near"]), "."] if f.get("near") else [])] if own else [f"{f['name']} is not in the tree yet. Near it: ", *links_of(f["near"]), "."], count=False)
+    if len(FOUND) > 1: pg.head("More that we found"); pg.ul([[(o["title"], o["address"] + "/"), f" ({o['at']})"] for o in FOUND if o is not f], "kids", False)
+    pg.group, pg.id, pg.card, pg.face, pg.tease, pg.day = "found", "", f["address"], None, f["tease"], f["day"]
+    return pg
+
+
+def found_front():
+    pg = Page("found", "Found in old newspapers and magazines", FOUND[0]["intro"]["desc"], "CollectionPage"); pg.head("Found", 1)
+    pg.p(FOUND[0]["intro"]["lead"], "lead"); pg.raw("<div class=finds>")
+    for k, f in enumerate(FOUND):
+        v = f["picture"] if seen_here(f) else None; face = ""
+        if v: pg.pics.append(v); face = f'<a class=face href="../{f["address"]}/" tabindex=-1 aria-hidden=true><img src="../{where(v)}" width="{v["w"]}" height="{v["h"]}" alt="{E(v["alt"])}"{" loading=lazy" if k else ""}></a>'
+        pg.raw(f'<article>{face}<div><p class=yr>{E(f["at"])}</p><h2><a href="../{f["address"]}/">{E(f["title"])}</a></h2>', f"## [{f['title']}]({ADDRESS}{f['address']}/)\n\n{f['at']}")
+        pg.p(f["tease"])
+        if v: pg.p("Picture: " + stop(v["who"]), "credit", False)
+        pg.raw("</div></article>")
+    pg.raw("</div>"); pg.head("How we look"); pg.p(FOUND[0]["intro"]["how"])
+    pg.group, pg.id, pg.card, pg.day = "found", "", FOUND[0]["address"], dict(published=min(f["day"]["published"] for f in FOUND), updated=max(f["day"]["updated"] for f in FOUND))
+    return pg
+
+
+FOUND = the_found(); FOUND_OF = {f["thing"]: f for f in FOUND}
+for _f in FOUND: SAID[_f["address"]] = _f["title"]
+
+
 def ways():
     """The ways of the front page, chosen by hand in site.yaml. Each link has to be in the tree and firm."""
     W = SET["follow"]
@@ -466,7 +554,7 @@ def ways():
 
 
 def sentence(): return SET["sentence"].replace("{n}", f"{len(nodes):,}").replace("{k}", f"{gone_back():,}")
-num = lambda pages, g: (lambda k: "One Two Three Four Five Six Seven Eight Nine Ten Eleven Twelve".split()[k - 1] if k < 13 else str(k))(sum(p.group == g for p in pages))
+num = lambda pages, g: NUMBER(sum(p.group == g for p in pages))
 
 
 def front(pages):
@@ -475,6 +563,7 @@ def front(pages):
     pg.raw("<div class=nojs>")
     pg.p("The picture of the tree needs JavaScript. These pages do not."); pg.p([("All stories and pages", "stories/")])
     for g, h in (("trip", "trips"), ("theme", "stories")): pg.head(f"{num(pages, g)} {h}"); pg.ul([[(p.title, p.slug + "/"), ". " + p.desc] for p in pages if p.group == g])
+    if FOUND: pg.head("Found in old newspapers and magazines"); pg.ul([[(f["title"], f["address"] + "/"), ". " + f["desc"]] for f in FOUND])
     pg.head("What came before it?"); pg.ul([[(p.name, p.slug + "/")] for p in pages if p.group == "soft"])
     pg.raw("</div>"); pg.group, pg.id, pg.card = "front", "", "site"
     return pg
@@ -498,6 +587,7 @@ def stories(pages):
         pg.raw("</div>")
     pg.head(num(pages, "trip") + " trips"); pg.p("Each trip asks what one thing was waiting for, and walks there step by step."); cards([p for p in pages if p.group == "trip"])
     pg.head(num(pages, "theme") + " stories"); pg.p("One thread through the tree at a time."); cards([p for p in pages if p.group == "theme"])
+    if FOUND: pg.head("Found in old newspapers and magazines"); pg.p(FOUND[0]["intro"]["lead"]); pg.ul([[(f["title"], f["address"] + "/"), f" ({f['at']})"] for f in FOUND], "kids"); pg.p([("How we look for them", "found/")], "more", False)
     made = [p for p in pages if p.group == "soft"]; soft = [p for p in made if p.field not in MACHINES]; hard = [p for p in made if p.field in MACHINES]
     pg.head("What came before your software?", id="software"); pg.p(f"{len(soft)} programs and ideas, each with what it needed and what came of it so far.")
     by = collections.OrderedDict()
@@ -549,6 +639,9 @@ def credits():
     mine = [v for v in DRAWN.values() if v.get("s")]
     pg.head("Drawings made for the tree", id="made"); pg.p(f"{len(mine)} drawings in the tree were made for this site, by a program that an AI wrote, from the words of the source beside each. A drawing shows how a thing works. It is not a record of what one of them looked like. {len(DRAWN) - len(mine)} more are drawings of the puzzle, which stand below.")
     pg.ul([credit(v) for v in mine], "small", False)
+    if old := [f for f in FOUND if f["picture"]]:
+        pg.head("Old pages in the stories that we found", id="found"); pg.p(["Each of these stories, ", ("Found", "found/"), ", rests on a page of a newspaper or a magazine from before 1931. Those pages are in the public domain. We cut out the part that matters and marked a line in pale red. A page that we only link is not shown here, because its library asks for its consent first."])
+        pg.ul([[(f["title"], f["address"] + "/"), ": ", *([stop(f["picture"]["alt"]) + " Picture: ", (f["picture"]["c"].removesuffix(", public domain"), f["picture"]["u"]), ", public domain."] if seen_here(f) else ["not shown. " + stop(f["picture"]["say"]) + " ", (f["picture"]["link"], f["picture"]["u"]), "."])] for f in old], "small", False)
     turns = B.models()
     pg.head("3D models", id="models"); pg.p([f"{len(turns)} things in the tree have a model that you can turn. The models were made for this site, by a program that an AI wrote. You may use and change them for anything, also in things that you sell, under the license ", ("CC BY 4.0", SITE.LAW["CC BY 4.0"]), f". Give this credit: {TITLE}, with a link to {ADDRESS}.", *([" The files are ", ("on GitHub", REPO + "/tree/main/site/history/models"), "."] if REPO else [])])
     pg.p(["A model is turned by ", ("three.js", "https://threejs.org/"), ", which is free under the MIT license."])
@@ -598,10 +691,10 @@ HOME_SHELF = {"web": "soft-network", "email": "soft-network", "packet-switching"
 
 def data(pg):
     """schema.org, with nothing that the page does not show. The publisher is a person."""
-    url = ADDRESS + (pg.slug + "/" if pg.slug else ""); site = {"@type": "WebSite", "@id": ADDRESS + "#website", "name": TITLE, "url": ADDRESS, "publisher": {"@id": WHO["@id"]}}
-    crumbs = [(TITLE, ADDRESS)] + ([("Stories", ADDRESS + "stories/")] if pg.group in ("trip", "theme", "soft", "deep") else []) + ([(pg.title, url)] if pg.slug else [])
+    D = getattr(pg, "day", DAY); url = ADDRESS + (pg.slug + "/" if pg.slug else ""); site = {"@type": "WebSite", "@id": ADDRESS + "#website", "name": TITLE, "url": ADDRESS, "publisher": {"@id": WHO["@id"]}}
+    crumbs = [(TITLE, ADDRESS)] + ([("Stories", ADDRESS + "stories/")] if pg.group in ("trip", "theme", "soft", "deep") else [("Found", ADDRESS + "found/")] if pg.group == "found" and pg.slug != "found" else []) + ([(pg.title, url)] if pg.slug else [])
     a = {"@type": pg.kind, "@id": url + "#page", "headline" if pg.kind == "Article" else "name": pg.title, "description": pg.desc, "url": url, "mainEntityOfPage": url, "inLanguage": "en",
-         **(dict(datePublished=DAY["published"], dateModified=DAY["updated"]) if DAY else {}), "author": {"@id": WHO["@id"]}, "publisher": {"@id": WHO["@id"]}, "isPartOf": {"@id": ADDRESS + "#website"}}
+         **(dict(datePublished=D["published"], dateModified=D["updated"]) if D else {}), "author": {"@id": WHO["@id"]}, "publisher": {"@id": WHO["@id"]}, "isPartOf": {"@id": ADDRESS + "#website"}}
     if pg.kind != "Article": a.pop("mainEntityOfPage")
     ims = []
     for v in pg.pics:
@@ -615,12 +708,12 @@ def data(pg):
 ICON = re.search(r'<meta name="theme-color"[^>]*>\n<link rel="icon"[^>]*>', (ROOT / "tools/tree/page.html").read_text())[0]
 LOOK = (ROOT / "tools/look.css").read_text()      # the colors, the lettering and the bar: one file for every page
 FONTS = (ROOT / "tools/tree/fonts.css").read_text().replace("url(fonts/", "url(../fonts/")
-KIND = dict(trip="trip", theme="story", soft="page", deep="page")
+KIND = dict(trip="trip", theme="story", soft="page", deep="page", found="story")
 
 
 def head(title, desc, path, card, up, kind="website"):
     """What stands in the head of every page: the words and the picture of a link preview, the address, the icon."""
-    og = [("og:type", kind), ("og:site_name", TITLE), ("og:title", title), ("og:description", desc), ("og:url", ADDRESS + path), ("og:image", f"{ADDRESS}cards/{card}.png"), ("og:image:width", "1200"), ("og:image:height", "630"), ("og:image:alt", f"{TITLE}. {SAID[card]}")]
+    og = [("og:type", kind), ("og:site_name", TITLE), ("og:title", title), ("og:description", desc), ("og:url", ADDRESS + path), ("og:image", f"{ADDRESS}cards/{card}.png"), ("og:image:width", "1200"), ("og:image:height", "675" if card.startswith("found-") else "630"), ("og:image:alt", f"{TITLE}. {SAID[card]}")]
     return f"""<meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{ADDRESS}{path}">
 {chr(10).join(f'<meta property="{k}" content="{E(v)}">' for k, v in og)}
@@ -629,20 +722,24 @@ def head(title, desc, path, card, up, kind="website"):
 <link rel="alternate" type="application/atom+xml" title="{E(TITLE)}" href="{up}feed.xml">"""
 
 
+def found_link(up): return f'<a class=f href="{up}found/">Found</a>' if FOUND else ""
+
+
 def bar(up, cls=""):
     """The bar of the map, with the same places in it."""
-    return f'<nav class="top{cls}" aria-label="The site"><div class=wrap><a class=home href="{up or "./"}">{E(TITLE)}</a><a class=w href="{up or "./"}#time">Time</a><a class=w href="{up or "./"}#fields">Fields</a><a href="{up}stories/">Stories</a><a href="{up}game/">Game</a><a href="{up or "./"}#find">Find</a></div></nav>'
+    return f'<nav class="top{cls}" aria-label="The site"><div class=wrap><a class=home href="{up or "./"}">{E(TITLE)}</a><a class=w href="{up or "./"}#time">Time</a><a class=w href="{up or "./"}#fields">Fields</a><a href="{up}stories/">Stories</a>{found_link(up)}<a href="{up}game/">Game</a><a href="{up or "./"}#find">Find</a></div></nav>'
 
 
 def foot(up):
     pg = Page("x", ""); made = pg.text(list(MADE), False)[0]
-    return f'<footer class=site><p class=ways><a href="{up or "./"}">The tree</a><a href="{up}stories/">Stories</a><a href="{up}game/">Game</a><a href="{up}about/">About</a><a href="{up}credits/">Credits</a></p><p class=made>{made}</p></footer>'
+    ours_ = f'<a href="{up}found/">Found</a>' if FOUND else ""
+    return f'<footer class=site><p class=ways><a href="{up or "./"}">The tree</a><a href="{up}stories/">Stories</a>{ours_}<a href="{up}game/">Game</a><a href="{up}about/">About</a><a href="{up}credits/">Credits</a></p><p class=made>{made}</p></footer>'
 
 
 def frame(pg):
-    url = ADDRESS + (pg.slug + "/" if pg.slug else ""); up = pg.up
+    url = ADDRESS + (pg.slug + "/" if pg.slug else ""); up = pg.up; D = getattr(pg, "day", DAY)
     full = pg.title if TITLE in pg.title or len(pg.title) > 60 else f"{pg.title} | {TITLE}"
-    dates = f"Published <time datetime=\"{DAY['published']}\">{day(DAY['published'])}</time>. Updated <time datetime=\"{DAY['updated']}\">{day(DAY['updated'])}</time>. " if DAY else ""
+    dates = f"Published <time datetime=\"{D['published']}\">{day(D['published'])}</time>. Updated <time datetime=\"{D['updated']}\">{day(D['updated'])}</time>. " if D else ""
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -668,8 +765,8 @@ def frame(pg):
 
 
 def markdown(pg):
-    url = ADDRESS + (pg.slug + "/" if pg.slug else ""); h, rest = pg.m[0], pg.m[1:]
-    return "\n\n".join([h, f"URL: {url}\nThis copy: {copy(url)}\n" + (f"Published: {DAY['published']}\nUpdated: {DAY['updated']}\n" if DAY else "") + f"Cite as: {MAKER}, \"{pg.title}\", {TITLE}, {url}" + (f", updated {DAY['updated']}" if DAY else ""), *rest,
+    D = getattr(pg, "day", DAY); url = ADDRESS + (pg.slug + "/" if pg.slug else ""); h, rest = pg.m[0], pg.m[1:]
+    return "\n\n".join([h, f"URL: {url}\nThis copy: {copy(url)}\n" + (f"Published: {D['published']}\nUpdated: {D['updated']}\n" if D else "") + f"Cite as: {MAKER}, \"{pg.title}\", {TITLE}, {url}" + (f", updated {D['updated']}" if D else ""), *rest,
                         f"Made by {MAKER}, who runs [{SET['runs']}]({SET['runs_site']})."]) + "\n"
 
 
@@ -681,10 +778,13 @@ def tree(out, pages, first):
                   '<script>document.documentElement.classList.add("js",...(location.hash.length>1?["deep"]:[]))</script>')
     t = SITE.once(t, "<!--PLAIN-->", f'<section class="open plain"><div class="wrap">{chr(10).join(first.h)}</div></section>')
     t = SITE.once(t, "<!--FOOT-->", foot(""))
+    if FOUND:      # the way to the found stories, in the bar and beside the other two doors
+        t = SITE.once(t, '<a href="stories/">Stories</a><a href="game/">', '<a href="stories/">Stories</a>' + found_link("") + '<a href="game/">')
+        t = SITE.once(t, '<a href="game/"><b>Play:', f'<a href="found/"><b>Found in old newspapers</b><span>{NUMBER(len(FOUND))} invention{"s" * (len(FOUND) != 1)} that we came upon ourselves, each with the page to prove it.</span></a>' + '<a href="game/"><b>Play:')
     t = SITE.once(t, ".catch(()=>{document.getElementById('m').innerHTML=", ".catch(()=>{document.documentElement.className='';document.getElementById('m').innerHTML=")
     if not t.rstrip().endswith("</script>\n</body>\n</html>"): raise SystemExit("the tree's page does not end as expected")
     to = dict(i={p.id: p.slug for g in ("deep", "soft") for p in pages if p.group == g and p.id}, t={p.id: p.slug for p in pages if p.group == "trip"}, thread={p.id: p.slug for p in pages if p.group == "theme"})
-    t = t[:t.rindex("</body>")] + f'<script>const PAGES={json.dumps(to, separators=(",", ":"))},REPO={json.dumps(REPO)}</script>\n<script src="extra.js"></script>\n</body>\n</html>\n'
+    t = t[:t.rindex("</body>")] + f'<script>const PAGES={json.dumps(to, separators=(",", ":"))},REPO={json.dumps(REPO)},EARLIER={json.dumps({i: [f["line"], f["title"], f["address"]] for i, f in FOUND_OF.items()}, ensure_ascii=False).replace("</", "<" + chr(92) + "/")}</script>\n<script src="extra.js"></script>\n</body>\n</html>\n'
     f.write_text(t); SITE.public_missed(out / "d/missed.js"); shutil.copy(HERE / "tree-extra.js", out / "extra.js")
 
 
@@ -747,7 +847,7 @@ def check(out, pages):
 
 def main():
     global ADDRESS
-    a = argparse.ArgumentParser(); a.add_argument("--fresh", action="store_true"); a.add_argument("--all", action="store_true"); a.add_argument("--out", default=str(ROOT / "out/site")); a.add_argument("--address", default=SET["address"]); a = a.parse_args()
+    a = argparse.ArgumentParser(); a.add_argument("--fresh", action="store_true"); a.add_argument("--all", action="store_true"); a.add_argument("--found", action="store_true"); a.add_argument("--out", default=str(ROOT / "out/site")); a.add_argument("--address", default=SET["address"]); a = a.parse_args()
     if not re.fullmatch(r"https?://[^/\s\"<>]+/(?:[^\s\"<>?#]*/)?", a.address): raise SystemExit("the address is a full one that ends with /")
     ADDRESS, out = a.address, Path(a.out).expanduser().resolve(); lists = out.with_name(out.name + "-lists"); base = urlsplit(ADDRESS).path
     if out.exists():
@@ -759,9 +859,10 @@ def main():
     soft = [invention(*x) for x in LIST["soft"]]
     for p in soft:
         if p.bad: thin += 1; print(f"BAD {p.id}: {'; '.join(p.bad)}")
-    pages += soft + [deep(*x) for x in the_deep()]; first = front(pages); all_ = pages + [stories(pages), about(), credits(), *field_credits()]
+    pages += soft + [deep(*x) for x in the_deep()]; first = front(pages); all_ = pages + [stories(pages), about(), credits(), *field_credits()] + ([found_front(), *map(found_story, FOUND)] if FOUND else [])
     if (x := {p.slug for p in all_} & {"d", "img", "fonts", "assets", "cards", "game", "tree"}): raise SystemExit(f"these addresses are taken by the site itself: {x}")
     tree(out, pages, first); puzzle(out)
+    for f in filter(seen_here, FOUND): shutil.copy(ROOT / "site/found" / Path(f["picture"]["f"]).name, out / "img")
     (out / "assets").mkdir(); (out / "assets/pages.css").write_text(FONTS + LOOK + (HERE / "pages.css").read_text())
     for p in all_: (out / p.slug).mkdir(); (out / p.slug / "index.html").write_text(frame(p)); (out / (p.slug + ".md")).write_text(markdown(p))
     (out / "index.md").write_text(markdown(first))
@@ -771,7 +872,16 @@ def main():
     elif not made.exists() or json.loads(made.read_text()) != want:
         print("the pictures for link previews are drawn again (tools/site/cards.py)", flush=True)
         if subprocess.run(["uv", "run", "--no-project", "--with", "pillow==11.3.0,fonttools==4.59.0,brotli==1.1.0,pyyaml==6.0.3", "python", str(ROOT / "tools/site/cards.py"), json.dumps(want)], stdin=subprocess.DEVNULL).returncode: raise SystemExit("no pictures for link previews")
-    shutil.copytree(ROOT / "site/cards", out / "cards", ignore=shutil.ignore_patterns("made.json", "icon.png")); shutil.copy(ROOT / "site/cards/icon.png", out / "icon.png")
+    # and the picture for sharing of each found story, when its words or its strip are new
+    made = ROOT / "site/cards/found.json"; was = json.loads(made.read_text()) if made.exists() else {}
+    want = {f["address"]: dict(share=f["share"], at=f["at"], picture=hashlib.sha1((ROOT / "site/found" / Path(f["picture"]["f"]).name).read_bytes()).hexdigest()[:8] if seen_here(f) else "", name=TITLE, look=hashlib.sha1(LOOK.encode()).hexdigest()[:8]) for f in FOUND}
+    if new := {k: v | dict(file=f"site/found/{Path(f['picture']['f']).name}" if seen_here(f) else "") for (k, v), f in zip(want.items(), FOUND) if was.get(k) != v or not (ROOT / f"site/cards/{k}.png").exists()}:
+        if not shutil.which("uv"):
+            if any(not (ROOT / f"site/cards/{k}.png").exists() for k in new): raise SystemExit("a found story has no picture for sharing; to draw it this needs uv (https://docs.astral.sh/uv/)")
+            print("the pictures for sharing of these stories are the old ones: " + ", ".join(new))
+        elif subprocess.run(["uv", "run", "--no-project", "--with", "pillow==11.3.0,fonttools==4.59.0,brotli==1.1.0,pyyaml==6.0.3", "python", str(ROOT / "tools/site/found_cards.py"), json.dumps(new)], stdin=subprocess.DEVNULL).returncode: raise SystemExit("no pictures for sharing")
+        else: made.write_text(json.dumps(want, ensure_ascii=False, indent=1) + "\n")
+    shutil.copytree(ROOT / "site/cards", out / "cards", ignore=shutil.ignore_patterns("made.json", "found.json", "icon.png", *([] if FOUND else ["found-*"]))); shutil.copy(ROOT / "site/cards/icon.png", out / "icon.png")
     lost = (ROOT / "tools/site/404.html").read_text().replace("<!--ICON-->", ICON).replace("<!--NAV-->", bar(base)).replace("<!--FOOT-->", foot(base)).replace("%BASE%", base); (out / "404.html").write_text(lost)
     # the names go in at the end, in one place
     word = {"%NAME%": TITLE, "%GAME%": GAME, "%SENTENCE%": sentence(), "%BACK%": SET["back_to"], "%FOLLOW%": " ".join(">".join(w) for w in ways())}

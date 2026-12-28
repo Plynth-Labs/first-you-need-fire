@@ -605,6 +605,15 @@ Drawn for this site by a program, in 2026. CC BY 4.0, as our words: "First You N
 
 `draw-africa-gum-glue.webp`, `draw-amplifier-valve.webp`, `draw-arch.webp`, `draw-bellows.webp`, `draw-bessemer.webp`, `draw-better-vacuum.webp`, `draw-binary.webp`, `draw-compiler.webp`, `draw-core-memory.webp`, `draw-crane.webp`, `draw-diesel.webp`, `draw-distilling.webp`, `draw-electromagnet.webp`, `draw-error-code.webp`, `draw-force-pump.webp`, `draw-freezing-machine.webp`, `draw-geometry.webp`, `draw-hydro-station.webp`, `draw-ideas-gravity.webp`, `draw-kiln.webp`, `draw-laser.webp`, `draw-lost-wax.webp`, `draw-microphone.webp`, `draw-more-south-asia-rock-fountain.webp`, `draw-motor.webp`, `draw-optical-fibre.webp`, `draw-packet-switching.webp`, `draw-painters-dark-room.webp`, `draw-persia-arab-soap-tower.webp`, `draw-petrol-engine.webp`, `draw-picture-tube.webp`, `draw-public-key.webp`, `draw-qanat.webp`, `draw-radio-valve.webp`, `draw-reinforced-concrete.webp`, `draw-relational-database.webp`, `draw-silicon-junction.webp`, `draw-soft-merge-sort.webp`, `draw-soft-sound-as-numbers.webp`, `draw-soft-virtual-memory.webp`, `draw-split-light.webp`, `draw-steam-turbine.webp`, `draw-strong-steam.webp`, `draw-time-sharing.webp`, `draw-transformer.webp`, `draw-turing.webp`, `draw-wave-sums.webp`, `draw-weaving.webp`, `draw-wing-and-groove-stage.webp`
 
+## The 2 old pages in the stories that we found (`site/found/`)
+
+Cut out of newspapers and magazines from before 1931, which are in the public domain; the libraries mark them so, looked up again on 28 December 2026. The pale red over a line is ours.
+
+| File | What | Library and page | License |
+|---|---|---|---|
+| `found-paper-cup.webp` | An advertisement in old German type for railway drinking cups, with the words for paper and for taking the drink into the carriage marked in pale red. | [Sächsische Landesbibliothek – Staats- und Universitätsbibliothek Dresden (SLUB), public domain](https://digital.slub-dresden.de/id480674442-18610518) | Public domain |
+| `found-paper-napkin.webp` | Two sentences in French print about napkins of soft paper; the second one is marked in pale red. | [Revue du Lyonnais, 1865, digitized by Google, Internet Archive, public domain](https://archive.org/details/revuedulyonnaisarlins31/page/n233) | Public domain |
+
 ## The 89 old drawings of the puzzle (`site/first/art/`)
 
 Patent drawings, engravings from before 1931 and pictures of the United States government. They are free in the United States; in another country look at its own rules. Numbers and dates were taken off, and all were made smaller.
