@@ -11,8 +11,10 @@ t| thought
 s| Many homes there lit the evening with kerosene, and spent a fifth of their income on it and on charging a phone. | gsma-mkopa | people will typically spend 20% of their income on kerosene and charging their mobile phones alone
 s| The set was a small solar station, three lamps and a phone charger, for about 40 cents a day after a first payment. | gsma-mkopa | After paying an initial deposit of KES2500, customers pay daily instalments of KES40 (or about $0.4)
 s| A mobile phone part inside each set told the company how much was used. | hughes-mkopa | includes embedded GSM technology for monitoring and metering usage
+p| 3
 <| phone-money | The small daily payments are made with money sent by phone, at any time. | gsma-mkopa | using a mobile money system (M-Pesa) allows customers to buy units of credit for their lighting system at any time
 <| solar-panel | The light runs on sun, through a solar panel, in homes with no power line. | hughes-mkopa | This lighting system is solar powered | gsma-mkopa | are still off the power grid
+<| sim-card | A SIM card built into the set links it to the phone network. | safaricom-mkopa | Using embedded Safaricom enabled sim cards
 
 @africa-prepaid-power | Prepaid electricity meter | 1989 | First asked for in 1989, work on one standard from 1993 | South Africa | elec | You buy some electricity in a shop, and the meter at home lets that much through.
 a| Electricity paid before you use it
@@ -28,15 +30,19 @@ s| The power company wanted to reach the great many homes that had no electricit
 s| Bills would not work there: people had no fixed address, no post and no bank account. | eskom-prepay | There were no fixed addresses for customers, they did not have permanent jobs or bank accounts and there are no postal services
 s| From 1994 the plan was 300,000 new meters a year. | eskom-prepay | 200 000 meters for 1993 and 300 000 per year from 1994
 s| The standard for these meters was later taken over for the whole world. | eskom-prepay | the STS standard has since been adopted by the IEC
+s| Prepaid meters were not new in 1989: a British one was made in 1906. | science-museum-g-980 | Electricity supply meter, ampere/hour and prepayment MADE: 1906 SUPPLIER: Mordey-Fricker Electricity Meter Co. Ltd.
+p| 2
 <| electric-meter | It is still a meter, but one that counts what you have paid for. | eskom-prepay | Prepayments meters (also called Electricity Dispensers or EDs)
 <| magnetic-stripe | What you bought must get from the shop to your meter, and one way is a paper card with a magnetic stripe. | eskom-operation | Disposable paper cards with a magnetic stripe
-<| soft-standard-cipher | The code from the shop is scrambled by a method that is built on the cipher made for all banks. | sts-cipher | Encryption Algorithms used to create and/or decrypt tokens in the meter and vending system | sts-cipher | STA 64-bit DES based
+<| helped by: soft-standard-cipher | The code from the shop is scrambled by a method that is built on the cipher made for all banks. | sts-cipher | Encryption Algorithms used to create and/or decrypt tokens in the meter and vending system | sts-cipher | STA 64-bit DES based
 
-@africa-tellurometer | Tellurometer (radio distance meter) | 1957 | Tested in 1955, shown to the world in 1957 | Near Johannesburg and Cape Town, South Africa | time | Two boxes far apart send a radio wave there and back, and the trip of the wave gives the distance.
+@africa-tellurometer | Radio distance meter | 1957 | Tested in 1955, shown to the world in 1957 | Near Johannesburg and Cape Town, South Africa | time | Two boxes far apart send a radio wave there and back, and the trip of the wave gives the distance.
 a| Measuring land with radio waves
+e| the Tellurometer
 =| w:Tellurometer | The remote station carries a transponder that reradiates the incoming wave | w:Tellurometer | The resulting phase shift is a measure of the two-way distance travelled
 x| A tellurometer is an instrument that measures a long distance over land with radio waves. | w:Tellurometer | was the first successful microwave electronic distance measurement equipment | w:Tellurometer | high accuracy distance measurements over geodetic distances
-x| Before it, map makers who needed an exact long distance had to hang long tapes or wires over the ground, which took 20 to 40 people several weeks. | coord-telluro | any long distance that was required to be measured as accurately as possible | coord-telluro | was determined using long tapes or wires suspended in catenary | coord-telluro | with each requiring 20 to 40 personnel over a period of several weeks
+x| Before it, map makers who needed an exact long distance mostly had to hang long tapes or wires over the ground, which took 20 to 40 people several weeks. | coord-telluro | any long distance that was required to be measured as accurately as possible | coord-telluro | was determined using long tapes or wires suspended in catenary | coord-telluro | with each requiring 20 to 40 personnel over a period of several weeks | joseph-f-dracup-857 | The C&GS obtained its first electronic distance measuring instrument (EDMI) a Model 1 Geodimeter in 1953
+x| A device that measured with light, the Geodimeter, was already in use in the United States in 1953. | joseph-f-dracup-857 | The C&GS obtained its first electronic distance measuring instrument (EDMI) a Model 1 Geodimeter in 1953
 x| One box sends out a wave, a second box far away sends it back, and the change in the wave shows how far it went. | w:Tellurometer | The remote station carries a transponder that reradiates the incoming wave | w:Tellurometer | The resulting phase shift is a measure of the two-way distance travelled
 d| coord-telluro | he was making measurements on a test site north of Johannesburg, with a first “routine” measurement on 14 June 1955
 d| coord-telluro | By 22 January 1957 a demonstration was given at a hotel in Constantia, south of Cape Town
@@ -45,11 +51,14 @@ s| Before that, 20 to 40 people carried long tapes and wires over the land for w
 s| In Kenya it did in 20 minutes a line on which a crew had just spent some six weeks. | coord-telluro | measure in 20 minutes to comparable accuracy one of the baselines that had taken some six weeks
 s| Trevor Wadley was measuring with it little more than two months after he took up the idea. | coord-telluro | In a matter of little more than two months he was making measurements
 s| The tests also showed that the accepted figure for the speed of light was a little too low. | coord-telluro | the velocity figure should be 299792.6 rather than the then accepted value of 299792.0 km/s
-<| radar | Radar had shown that the time a radio wave takes tells how far away a thing is. | coord-telluro | developments in radar for detection purposes based on speed and time to determine distance
+p| 2
 <| picture-tube | The answer is read from a picture tube, where the beam draws a circle. | w:Tellurometer | The results appear on a cathode ray tube with circular sweep
+<| radio-sender: klystron | A klystron, a special radio tube, makes the very short radio waves that travel between the two boxes. | telluro-hw | Independent 10GHz carrier (Klystron) frequency modulated independently by slave and master
+<| helped by: radar | Radar had shown that the time a radio wave takes tells how far away a thing is. | coord-telluro | developments in radar for detection purposes based on speed and time to determine distance
 
-@africa-cybertracker | CyberTracker | 1996 | September 1996 | Karoo National Park, South Africa | comp | A tracker who cannot read taps little pictures on a small computer, and it saves what the animal did and where.
+@africa-cybertracker | Animal tracking app with pictures | 1996 | September 1996 | Karoo National Park, South Africa | comp | A tracker who cannot read taps little pictures on a small computer, and it saves what the animal did and where.
 a| Tracker's computer without words
+e| CyberTracker
 =| wipo-cyber | Icon User Interface for oralate (people who cannot read or write) trackers | wipo-cyber | recording observations of animal movements quickly and easily
 x| CyberTracker is a computer program for writing down what animals do in the wild, with little pictures to tap in place of words. | wipo-cyber | for recording observations of animal movements quickly and easily | wipo-cyber | the CyberTracker Icon User Interface for oralate (people who cannot read or write) trackers was developed
 x| Trackers find animals by their footprints and other signs, and some of the best of them cannot read or write. | wipo-cyber | by looking for proof of their activity: their footsteps or other signs of their presence | wipo-cyber | some of the best indigenous trackers in Africa are non-literate
@@ -59,6 +68,7 @@ t| made
 s| Some of the best trackers in Africa cannot read or write. | wipo-cyber | some of the best indigenous trackers in Africa are non-literate
 s| Karel Benadie, a tracker, helped to design the pictures and was the first to use them. | wipo-cyber | was developed in 1996 with the help of Karel Benadie | cyber-karoo | was the first nonliterate tracker to use the CyberTracker
 s| A tracker could note more than a hundred things in a day. The first aim was to follow the rare black rhino. | cyber-karoo | a tracker can generate more than 100 observations in one day | cyber-karoo | to monitor the highly endangered Desert Black Rhino
+p| 2
 <| pocket-pen-computer | The first one ran on the Apple Newton, a computer for the hand that you touch with a pen. | cyber-karoo | they were able to use the handheld Apple Newton computer
 <| gps | A satellite receiver, wired on by hand, added the place to the animal's record. | cyber-karoo | An Apple Newton touch-screen PDA was hand-wired to a Garmin GPS
 
@@ -66,7 +76,8 @@ s| A tracker could note more than a hundred things in a day. The first aim was t
 a| Machine that husks tiny fonio seeds
 =| aramco-fonio | a way to abrade the grain with enough force to break up the brittle husks, yet gently enough to leave the seeds intact | aramco-fonio | Two thin husks surround each seed
 x| This machine takes the husks, the thin dry skins, off the tiny seeds of fonio, a grain of West Africa. | aramco-fonio | the dream of a mechanical fonio husker | aramco-fonio | Two thin husks surround each seed, and they must be removed before the fonio can be cooked
-x| By hand it was such hard work that people had almost stopped growing fonio, though it feeds well and stands drought. | aramco-fonio | the cultivation of fonio has all but disappeared because, as the saying implies, preparing it is a task of legendary difficulty | aramco-fonio | this nutritious and tasty cereal | aramco-fonio | weathers both drought and flood
+x| By hand it was very hard work, but fonio feeds well and stands drought. | aramco-fonio | the cultivation of fonio has all but disappeared because, as the saying implies, preparing it is a task of legendary difficulty | aramco-fonio | this nutritious and tasty cereal | aramco-fonio | weathers both drought and flood
+x| Even so, farmers still grew a lot of it: Guinea alone grew about 80,000 tonnes in 1993. | fao-997 | La production agricole brute pour 1993
 x| The machine must rub hard enough to break the husks, but gently enough to keep the seeds whole. | aramco-fonio | with enough force to break up the brittle husks, yet gently enough to leave the seeds intact
 d| aramco-fonio | Diakité's first full-scale test, in 1993, was a success | aramco-fonio | a teacher of manufacturing technology at a Dakar vocational training institute
 t| made
@@ -74,10 +85,13 @@ s| One kilogram holds about two million seeds. | aramco-fonio | Each kilogram of
 s| Women pounded it with sand and then had to wash the sand out again. | aramco-fonio | adding sand to the grain as an abrasive | aramco-fonio | the tedious separation of seeds from sand, a process that requires large amounts of precious water
 s| Sanoussi Diakité longed for fonio, and worked on the machine for three years after work. | aramco-fonio | It was Diakité's nostalgia | aramco-fonio | It took him three years, working after hours
 s| In the first test it husked two kilograms in six minutes, a job of an hour or more by hand. | aramco-fonio | in only six minutes, compared to the hour or more that manual husking would have required
-<| threshing-machine | It is a machine of the kind that beats and husks grain, made cheap enough for fonio. | aramco-fonio | for far less than the cost of rice- or millet-husking machines
+p| 1 open | The plates that rub the grain are of a plastic that bends, but the kind of plastic is not known.
+<| turning-power: motor | An electric motor turns the plates that rub the skins off the grain. | fonio-myhero | Some of the machines run off an electric motor | fonio-myhero | flexible plastic plates that rotate over the fonio seed and gently rub off the husks
+<| helped by: east-asia-water-pounder | Machines had long taken the husks off rice and millet, and this one was made cheap enough for fonio. | aramco-fonio | for far less than the cost of rice- or millet-husking machines
 
-@africa-water-roller | Hippo water roller | 1991 | 1991 | South Africa | move | The water rides inside a big plastic drum, and the drum rolls over the ground, so nobody has to carry it.
+@africa-water-roller | Rolling water barrel | 1991 | 1991 | South Africa | move | The water rides inside a big plastic drum, and the drum rolls over the ground, so nobody has to carry it.
 a| Water barrel you can roll
+e| the Hippo water roller
 =| w:Hippo water roller | a barrel-shaped container that holds the water and can roll along the ground, and a handle attached to the axis
 x| A Hippo water roller is a barrel for drinking water with a handle, and a person rolls it along the ground. | w:Hippo water roller | is a device used to carry drinking water | w:Hippo water roller | a barrel-shaped container that holds the water and can roll along the ground, and a handle attached to the axis
 x| The old way was to carry a large bucket on top of the head, which is heavy and can hurt the neck. | w:Hippo water roller | with far less risk of neck injury compared to the traditional method of a large bucket balanced on top of the head | kopernik-q | Water in adequate quantities is too heavy to carry
@@ -87,11 +101,13 @@ t| made
 s| Two engineers thought of a kind of wheelbarrow, but the wheel cost the most, so they put the water inside the wheel. | w:Hippo water roller | They were considering a wheelbarrow-style design | w:Hippo water roller | The wheel was the most expensive component. And then Pettie had the "eureka moment" of putting the water inside the wheel
 s| Two brothers, also in South Africa, made a drum with a hole through the middle, and you pull it with a rope. | kopernik-q | WHY NOT PUT A HOLE IN THE MIDDLE AND ADD A ROPE
 s| Its makers say that even a child can pull 50 liters of water that way on flat ground. | kopernik-q | EVEN A CHILD CAN PULL A 50 LITRE DRUM OVER FLAT TERRAIN
+p| 2
 <| wheel | The barrel is its own wheel, which carries the water as it rolls. | w:Hippo water roller | putting the water inside the wheel | kopernik-q | By rolling the water in a cylindrical container
 <| polyethylene | The drum is made of a kind of polyethylene that stands sun and rough ground. | w:Hippo water roller | made from UV-stabilized linear low-density polyethylene and is designed to cope with the rough surfaces found in rural areas
 
-@africa-self-steering-bogie | Scheffel bogie (self-steering train wheels) | 1975 | 1975 | South Africa | move | The frame under a railway wagon can bend a little, so the wheels turn into the curve and do not shake.
+@africa-self-steering-bogie | Self-steering train bogie | 1975 | 1975 | South Africa | move | The frame under a railway wagon can bend a little, so the wheels turn into the curve and do not shake.
 a| Train wheels that steer themselves
+e| the Scheffel bogie
 =| heritage-bogie | a flexible “cross anchor” bogie with a high wheel profile | heritage-bogie | dampened the lateral forces that caused vibration
 x| A bogie is the little cart with four wheels under each end of a railroad car, and this one can bend. | heritage-bogie | A bogie is a four-wheeled undercarriage positioned at each end of a goods wagon or passenger coach | w:Scheffel bogie | is a flexible, high-stability radial bogie
 x| The older ones were stiff, and critics said that trains on narrow tracks were not steady enough in curves to go fast. | heritage-bogie | previous types of bogie chassis were rectangular on plan and rigid | heritage-bogie | The main technical criticism of the Cape Gauge has been that high speed running was not possible due to instability on curves
@@ -101,10 +117,12 @@ t| made
 s| South Africa had laid narrow tracks since 1873, and critics said that trains could not run fast on them. | heritage-bogie | when in 1873 the decision was made to reduce the gauge | heritage-bogie | high speed running was not possible due to instability on curves
 s| Herbert Scheffel, an engineer of the railway, gave up the stiff frame of the older ones. | heritage-bogie | The inventor of this bogie was Dr. Herbert Scheffel | heritage-bogie | previous types of bogie chassis were rectangular on plan and rigid
 s| Wheels and rails wore out more slowly, and speeds of 245 kilometers an hour became possible on the narrow track. | heritage-bogie | it reduced wear on both wheels and rail heads | heritage-bogie | speeds of 245 kph (152 mph) to be reached on the narrower Cape Gauge
-<| trailing-wheels | It is a better bogie, the small truck with wheels that sits under each end of a wagon. | heritage-bogie | Before the invention of the Scheffel Bogie previous types of bogie chassis were rectangular on plan and rigid
+p| 0 open | What the frame, the wheels and the bending joints of the first ones were made of.
+<| grew out of: trailing-wheels | It is a better bogie, the small truck with wheels that sits under each end of a wagon. | heritage-bogie | Before the invention of the Scheffel Bogie previous types of bogie chassis were rectangular on plan and rigid
 
-@africa-eastgate | Eastgate Centre, Harare | 1996 | Planned from 1992, open in 1996 | Harare, Zimbabwe | make | Cool night air blows through heavy concrete, and the concrete keeps the offices cool the next day.
+@africa-eastgate | Building cooled by night air | 1996 | Planned from 1992, open in 1996 | Harare, Zimbabwe | make | Cool night air blows through heavy concrete, and the concrete keeps the offices cool the next day.
 a| Office tower that breathes at night
+e| the Eastgate Centre in Harare
 =| asme-termites | pull in night air to cool concrete and masonry structures | asme-termites | chill incoming air by running it over those structures during the day
 x| The Eastgate Centre is a building with shops and offices in Harare, Zimbabwe, that is cooled by night air. | w:Eastgate Centre, Harare | is a shopping centre and office block in the business centre of Harare, Zimbabwe | w:Eastgate Centre, Harare | by harvesting cool night air and dispensing it around the interior of Eastgate during the day
 x| A building of that size normally needs huge machines for heating and cooling, and the architect wanted to do without them. | asme-termites | He wanted to eliminate the huge heating and cooling plants a 340,000 square feet development typically needed
@@ -117,8 +135,10 @@ s| Mick Pearce got the idea from a television film, in which a man climbed into 
 s| Under each floor lie blocks of concrete with teeth, which give the air more surface to touch. | asme-termites | concrete blocks with protruding teeth, whose high surface area enabled them to cool down and heat up efficiently
 s| The warm air leaves through 48 brick chimneys on the roof. | asme-termites | 48 brick chimneys that ran along their roofs
 ?| Later research found that termite nests do not work the way the architect thought. The building works all the same. | asme-termites | built on a wrong conception of how termites regulate the temperature of their nests | asme-termites | as successful as it is, got it wrong
+p| 3
 <| reinforced-concrete | The heavy concrete is the store for the cold, and the tower is built of concrete. | asme-termites | to cool concrete and masonry structures. They would act like the soil in a termite nest to store cooling
 <| chimney | Tall chimneys let the warm air out of the offices, as a chimney lets out smoke. | asme-termites | it rose and exited through a central atrium connecting the two towers and 48 brick chimneys
+<| electric-fan | Rows of fans push the cool air through the shops and offices. | asme-termites | Banks of fans drove the cool air through the shopping area and seven floors of offices
 
 @africa-lake-gas | Power from the gas in a lake | 2016 | On the grid from 1 January 2016 | Lake Kivu, Rwanda | power | A barge pulls water up from deep in a lake, the gas bubbles out of it, and the gas makes electricity.
 =| mit-kivu | draws up water from 350 meters below the surface, extracts the methane, and sends it to an onshore power plant | wartsila-kivu | as the water rises and gases bubble out
@@ -127,15 +147,17 @@ x| Most people in Rwanda had no electricity, and nearly a third of the power was
 x| The gas is also a danger, because one day it could burst out of the lake and choke whole towns. | mit-kivu | could cause the gas to be released, suffocating entire towns along the lake
 d| mit-kivu | May 16, 2016 | mit-kivu | beginning to feed the grid on January 1 | mit-kivu | from the Rwandan lakeside town of Kibuye
 t| made
-s| Volcanoes nearby fill the deep water with gas, more than in any other lake on Earth. | mit-kivu | at a scale not seen anywhere else on Earth, are billions of cubic meters of methane and carbon dioxide, which result from nearby volcanic activity
+s| Volcanoes nearby feed the deep water with carbon dioxide, and tiny living things in it make most of the methane that the plant burns. No other lake on Earth holds so much gas. | mit-kivu | at a scale not seen anywhere else on Earth, are billions of cubic meters of methane and carbon dioxide, which result from nearby volcanic activity | wits-university-1087 | Most of the methane produced is due to microbial activity.
 s| It works like a soda bottle: deep down the weight of the water keeps the gas in, and higher up it bubbles out. | wartsila-kivu | It’s like a soda bottle | power-kivu | These dissolved gases are held in solution by pressures in the depths of the lake
 s| Taking the gas out also makes the lake safer, because too much of it could one day burst out. | wartsila-kivu | the rising methane levels could eventually cause the lake to explode | wartsila-kivu | By taking out the methane, we are reducing the gas pressure and making the lake safer
 ?| It was not the first try. A small test plant made power on the shore years before. | power-kivu | a 3.6-MW pilot had already begun producing power on the lake’s shores | mit-kivu | the only industrial-scale plant of its kind in the world
+p| 2
 <| gas-engine | On the shore the gas burns in big engines that run the generators. | wartsila-kivu | The gas engine we have can burn methane
 <| polyethylene | The gas comes to the shore through a pipe of polyethylene that floats under the water. | power-kivu | uses polyethylene submerged floating pipework
 
-@africa-playpump | PlayPump | 1989 | Shown in 1989, first two set up in 1994 | South Africa | power | Children spin a playground roundabout, and it pumps water from the ground into a tank.
+@africa-playpump | Playground roundabout water pump | 1989 | Shown in 1989, first two set up in 1994 | South Africa | power | Children spin a playground roundabout, and it pumps water from the ground into a tank.
 a| Water pump in a roundabout
+e| the PlayPump
 =| w:Roundabout PlayPump | a playground merry-go-round attached to a water pump. The spinning motion pumps underground water into a 2,500-liter tank
 x| A PlayPump is a water pump joined to a merry-go-round, so that children at play do the pumping. | w:Roundabout PlayPump | a playground merry-go-round attached to a water pump | w:Roundabout PlayPump | uses the energy created by children playing to operate a water pump
 x| The makers wanted to bring drinking water to thousands of villages in Africa, and the play of the children was to give the power. | columbia-playpump | supposed to bring drinking water to thousands of African communities by harnessing the power of children at play
@@ -146,8 +168,10 @@ s| It looked like a perfect idea. People gave millions of dollars, and more than
 s| But the children grew bored of it, and in some places grown women had to push the wheel round. | byu-playpump | adult women taking turns to laboriously turn the merry-go-round that children had grown bored of
 s| Some broke and nobody mended them, and in many villages the old hand pumps came back. | byu-playpump | broken and unrepaired | columbia-playpump | PlayPumps have been removed and hand pumps reinstalled
 s| It is now a textbook example of help that went wrong. | byu-playpump | textbook example of humanitarianism gone wrong
+p| 2
 <| carousel | The top half is a roundabout that children spin, a ride that machines had turned before. | byu-playpump | a water pump powered by a playground merry-go-round
 <| force-pump | The bottom half is a pump in a deep hole, which lifts water with pistons and valves. | w:Roundabout PlayPump | the pump can raise up to 1400 liters of water per hour from a depth of 40 meters
+<| helped by: playground | Children play on it, as in a playground, while the adults collect the water. | byu-playpump | children play on the merry-go-round, and the adults collect the water from the pump
 
 @africa-nko | The N'Ko letters | 1949 | 14 April 1949 | Bingerville, Ivory Coast | word | One man makes a new alphabet that fits the tones and the long vowels of his people's languages.
 =| donaldson-2020 | a unique writing system with conventions adapted to the tonal and vowel lengthening systems of West African languages
@@ -160,7 +184,8 @@ s| Sulemaana Kantè had read a book that called African languages impossible to 
 s| He tried Arabic letters for three years and Latin letters for two before he made his own. | donaldson-2020 | For three years, he initially experimented with writing Manding with the Arabic script | donaldson-2020 | spent two years experimenting with the Latin script
 s| N'Ko means "I say" in all these languages. | w:N'Ko script | which means I say in all Manding languages
 ?| The story of the book about birds is loved by users of N'Ko. A newer study says that the Muslims he met at that time probably mattered as much. | w:N'Ko script | An anecdote popular with N'Ko proponents | donaldson-2020 | Likely equally important and not sufficiently taken into account in previous analyses, however, are the voices of his fellow Manding-speaking Muslims that he encountered
-<| alphabet | It is an alphabet too, with twenty-eight letters that stand for sounds, though they are not Arabic or Latin letters. | donaldson-2020 | the non-Arabic, non-Latin-based script of twenty-eight characters
+p| 0 idea
+<| grew out of: alphabet | It is an alphabet too, with twenty-eight letters that stand for sounds, though they are not Arabic or Latin letters. | donaldson-2020 | the non-Arabic, non-Latin-based script of twenty-eight characters
 
 @africa-adlam | Adlam alphabet | 1990 | Begun in 1990 | Nzérékoré, Guinea | word | Two brothers, 14 and 10 years old, make the letters for a language that millions speak.
 a| Alphabet made by two boys
@@ -175,7 +200,8 @@ s| Their father wrote letters for neighbors in Arabic script, and one boy asked 
 s| After school they drew new shapes, and sometimes they shut their eyes and let the pen find them. | ms-adlam | Sometimes they closed their eyes, letting their hand guide the pen
 s| Within six months they had 28 letters. | ms-adlam | Within six months they’d developed a working script: 28 letters
 s| In 2016 the letters got their place in Unicode, the common list of letters for computers. | omniglot-adlam | ADLaM was added to Unicode in 2016
-<| alphabet | They already wrote letters in Arabic script, and like Arabic their own runs from right to left. | ms-adlam | The boy was used to transcribing letters into Arabic script | ms-adlam | written right to left, like Arabic
+p| 0 idea
+<| grew out of: alphabet | They already wrote letters in Arabic script, and like Arabic their own runs from right to left. | ms-adlam | The boy was used to transcribing letters into Arabic script | ms-adlam | written right to left, like Arabic
 
 @africa-adinkra | Cloth stamped with proverbs | 1817 | Oldest known cloth from 1817, the art is older | Kumase, Ghana | make | Small stamps cut from dried gourd print signs on cloth, and each sign stands for a saying.
 =| bas-adinkra | stamped using small calabash gourds carved in relief | bas-adinkra | each of which was associated with an Akan proverb or saying
@@ -189,7 +215,10 @@ s| The ink is made of boiled tree bark. | bas-adinkra | an ink made from boiled 
 s| Sometimes the makers put in waste from the iron furnace. | bas-adinkra | sometimes, slag trailings left over from iron smelting or smithing
 s| An English visitor brought one home, and the British Museum has had it since 1818. | bas-adinkra | these objects had been at the institution since 1818, when the Englishman Thomas Bowdich presented them to the museum
 ?| Everybody calls it Asante, but its roots lie with many different peoples of the Asante Empire. | bas-adinkra | regarded as a quintessentially Asante cultural form, yet its formal and material roots are in diverse communities throughout the Asante Empire
+p| 3
 <| strip-loom | The cloth that is stamped is made of long narrow strips sewn together. | bas-adinkra | made from cotton woven in long strips on small foot looms, and sewn together into large swathes
+<| materials-gourd | The stamps are pieces of dried gourd with a sign carved into them. | bas-adinkra | stamped using small calabash gourds carved in relief
+<| tree-bark | The ink is boiled out of the bark of a tree. | bas-adinkra | using an ink made from boiled badie tree bark
 
 @africa-kente | Kente, cloth of unpicked silk | 1735 | Seen in the 1730s | Kumase, Ghana | make | Weavers pull bought silk cloth apart thread by thread, and weave the threads again into bright strips.
 =| clarke-kente | silk fabrics which were carefully unpicked to obtain thread which could then be re-woven into narrow-strip cloth
@@ -201,8 +230,10 @@ t| made
 s| The king bought silk and other cloth in every color. His weavers mixed the threads with their own cotton. | clarke-kente | brought silk taffeta and materials of all colours. The artist unravelled them | clarke-kente | which they mixed with their cotton and got many colours
 s| A second set of loops on the loom lets the pattern threads hide the threads that run lengthwise. | clarke-kente | the use of a second set of heddles | clarke-kente | bunching together groups of warp threads allowing them to be hidden by the weft
 s| In one famous cloth the pattern covers everything. Its name means "fullness of ornament". | clarke-kente | completely covered the underlying warp design | clarke-kente | a cloth named Adwinasa, meaning “fullness of ornament.”
+p| 3
 <| strip-loom | It is woven in narrow strips that are sewn together. | clarke-kente | probably the ultimate achievement of the West African narrow-strip weavers art
 <| silk | The bright thread came from silk cloth made in Europe, and some of it crossed the Sahara. | clarke-kente | The raw material for this artistry came from Europe in the form of silk fabrics | clarke-kente | via the trans-Saharan caravan trade
+<| old-world-cotton | Cotton thread was woven together with the bright silk. | clarke-kente | woollen and silk threads which they mixed with their cotton and got many colours
 
 @africa-starch-cloth | Adire eleko cloth | 1910 | About 1910, perhaps some years earlier | Lagos and Abeokuta, Nigeria | make | Women paint cassava paste on cloth, dye it blue, and the painted lines stay white.
 a| Blue cloth drawn with starch
@@ -216,11 +247,14 @@ s| The brush is a hen's feather or a rib of palm leaf. | oyelola-adire | hen’s
 s| The paste is cooked with a salt called alum, or it would melt in the dye pot. | horniman-adire | If no alum were added, the starch would dissolve in the indigo vat
 s| The patterns show things the makers knew: frogs, a snake, an umbrella, the pillars of Mapo Hall. | oyelola-adire | pillars of Mapo Hall and spoons. 2nd from right: frogs. 2nd row: 3rd from left: snake and stars. lst on right: umbrella
 ?| The start is not certain. People asked in Ibadan and Abeokuta gave dates from 1880 to 1925. | oyelola-adire | indicated dates varying from 1880 to 1925 | horniman-adire | is not older than in 1910
-<| power-loom | The painting needs a smooth cloth, which probably came first from the machine looms of Europe. | oyelola-adire | it is highly probable that adire eleko is connected with the introduction of European machine—woven textiles which have the smooth surface
+p| 2
 <| manioc | The paste is made of cassava, another name for manioc. | horniman-adire | The starch used for painting these patterns is cassava flour
+<| american-indigo | Indigo dyes the cloth blue wherever there is no paste. | horniman-adire | Indigo dyed, hand painted Eleko cloth
+<| helped by: power-loom | The painting needs a smooth cloth, which probably came first from the machine looms of Europe. | oyelola-adire | it is highly probable that adire eleko is connected with the introduction of European machine—woven textiles which have the smooth surface
 
-@africa-abu-simbel | Moving of the Abu Simbel temples | 1968 | 1964 to 1968 | Abu Simbel, Egypt | make | Two temples carved in a cliff are sawn into more than a thousand blocks and built again on higher ground.
+@africa-abu-simbel | Moving a stone building in blocks | 1968 | 1964 to 1968 | Abu Simbel, Egypt | make | Two temples carved in a cliff are sawn into more than a thousand blocks and built again on higher ground.
 a| Temple cut up and moved uphill
+e| the moving of the Abu Simbel temples
 =| natgeo-simbel | cut into more than a thousand blocks and relocated to a higher spot
 x| This was a rescue, not a machine: two old temples in Egypt were taken apart and put together again in a higher place. | natgeo-simbel | moving the blocks, and putting the pieces back together | natgeo-simbel | Abu Simbel was inaugurated in its new, higher location
 x| A new dam on the river Nile was going to put them under water. | natgeo-simbel | plans to dam the Nile threatened to submerge them
@@ -232,24 +266,27 @@ s| A new dam on the Nile would have put them under water. | natgeo-simbel | plan
 s| Where people can see the cuts, men made them with hand saws, no more than 8 millimeters wide. | icomos-simbel | the cuts had to be very thin (maximum 8 mm), was done practically exclusively by meansofhand saws
 s| A block from the front could weigh up to 30 tons. | icomos-simbel | the weight of the blocks taken from the façades was not to exceed 30 tons
 s| The hill behind the great temple is hollow: a concrete dome 60 meters wide holds it up. | icomos-simbel | The dome over the Great Temple has a free span of about 60 m. and a height of 25 m
+p| 3
 <| epoxy | Bars were glued with epoxy into the bottom of deep holes, so each fragile block stayed whole when lifted. | icomos-simbel | Because of the fragility of the sandstone | icomos-simbel | embedded, at the bot tom of the holes, with epoxy mortar
 <| reinforced-concrete | A concrete dome with iron in it keeps the weight of the new hill off the old rooms. | icomos-simbel | The concrete dome protecting each temple and bearing
 <| crane | Every block was lifted again and again on its way, with a crane. | icomos-simbel | Lifting frorn its original position, by means of a derrick crane
 
-@africa-wind-up-radio | Wind-up radio | 1995 | Working in 1991, made by a firm in Cape Town from 1995 | Cape Town, South Africa | word | You turn a crank for a short time, a big spring runs down slowly, and it gives the radio its power.
+@africa-wind-up-radio | Wind-up radio | 1995 | Working in 1991, made by a firm in Cape Town from 1995 | Eel Pie Island, England | word | You turn a crank for a short time, a big spring runs down slowly, and it gives the radio its power.
 a| Radio you wind up
 =| csm-freeplay | Wind it up for 20 seconds, and users can listen to 30 minutes of AM, FM, and shortwave broadcasts | w:Trevor Baylis | stores energy in a spring which then drives an electrical generator
 x| A wind-up radio is a radio that needs no batteries and no plug, because the listener turns a crank to give it power. | w:Trevor Baylis | The radio, instead of relying on batteries or an external electrical source, is powered by the user winding a crank
 x| In many parts of Africa radio was the only way to reach a lot of people, but they often had no electricity or batteries, so they missed news and advice. | lemelson-baylis | in many areas in Africa the only means of mass communication was the radio | lemelson-baylis | as people often lacked electricity and/or access to batteries, they weren't able to hear about news and advice
 x| The crank winds a spring, and the spring drives a small generator, a machine that makes electricity. | w:Trevor Baylis | This stores energy in a spring which then drives an electrical generator
-d| lemelson-baylis | set up BayGen Power Industries in Cape Town, South Africa, in 1995 | csm-freeplay | Since its launch in 1995
+d| lemelson-baylis | set up BayGen Power Industries in Cape Town, South Africa, in 1995 | csm-freeplay | Since its launch in 1995 | eel-pie-island-m-1003 | lead him straight to his in-house workshop to come up with a solution. The result was the ‘Clockwork Radio’
 t| made
 s| Trevor Baylis, an inventor, had seen a television film about parts of Africa where many people had no electricity or batteries. | lemelson-baylis | people often lacked electricity and/or access to batteries
 s| He took a small radio, the motor of a toy car and a spring, and by 1991 he had 14 minutes of sound. | lemelson-baylis | an electric motor taken from a toy car | lemelson-baylis | could play for 14 minutes with a two-minute wind
 s| At first few wanted to make it. Then a businessman from South Africa and others found the money. | lemelson-baylis | At first, interest was lukewarm at best | lemelson-baylis | South African entrepreneur Rory Stear, saw potential in the product right away
 ?| The year of the first sale is given as 1995 or 1996. | csm-freeplay | Since its launch in 1995 | lemelson-baylis | Production of the radios began a year later
+p| 3
 <| transistor | It began as a small transistor radio, and a wound spring was then made to drive it. | lemelson-baylis | Baylis began experimenting with a small transistor radio
 <| spring | A wound spring lets go at an even pace, and that drives the radio like a clockwork. | lemelson-baylis | a clockwork mechanism that allowed a spring to be wound and then to unwind at a controlled pace
+<| motor | In the first one, the spring turned a small motor from a toy car, which made current for the radio. | lemelson-baylis | an electric motor taken from a toy car | w:Trevor Baylis | stores energy in a spring which then drives an electrical generator
 
 @africa-log-drum | Amapiano log drum | 2016 | Late 2010s | South Africa | play | A ready-made sound in a music program becomes the deep bass of a new kind of dance music.
 a| The log drum of amapiano
@@ -263,11 +300,14 @@ s| It can be made to sound like a stick on a metal roof, or like somebody hittin
 s| The little program asks so little of a computer that even an old one can run many copies at once. | mixmag-wave | uses very little CPU, meaning even the oldest spec computer can comfortably load many instances of it
 s| In 2023 other musicians gave money to the producer Mdu, to thank him for the sound. | mixmag-trp | have come together to donate money to Mdu Aka TRP
 ?| Who used it first is not certain. One paper says only that Mdu is thought to be the one, and others say that such a sound was used in African music before. | mixmag-trp | the producer thought to be behind the creation of the iconic log drum sound | w:Amapiano | The use of an electronic or the log drum sound in African music predates amapiano
+p| 2
 <| soft-fm-sound | The little program copies the Yamaha DX7, a keyboard that makes its sounds by letting one wave shake another very fast. | mixmag-wave | Ostensibly a Yamaha DX7 replica | w:Yamaha DX7 | a means of generating sounds via frequency modulation
-<| drum-machine | The music program that holds the sound began as a simple drum machine. | mixmag-wave | The sound of the log drum originates from the “Log Drum” preset on FL Studio’s native VST | w:FL Studio | The program was originally a four-channel MIDI drum machine
+<| any-computer: laptop | Music makers run the sound program on a plain laptop, even an old one. | mixmag-wave | The laptop I used back in the day | mixmag-wave | even the oldest spec computer can comfortably load many instances of it
+<| helped by: drum-machine | The music program that holds the sound began as a simple drum machine. | mixmag-wave | The sound of the log drum originates from the “Log Drum” preset on FL Studio’s native VST | w:FL Studio | The program was originally a four-channel MIDI drum machine
 
-@africa-call-me-back | Please Call Me message | 2001 | March 2001 | South Africa | word | A phone with no money left on it can still send a message that asks the other person to call.
+@africa-call-me-back | Free call-me-back text message | 2001 | March 2001 | South Africa | word | A phone with no money left on it can still send a message that asks the other person to call.
 a| Message from an empty phone: please call me
+e| the Please Call Me message
 =| techcentral-pcm | allows customers without airtime to send a text message asking the recipient to call them
 x| A Please Call Me is a text message that asks somebody to call you, and you can send it when you have no money left on your phone. | techcentral-pcm | allows customers without airtime to send a text message asking the recipient to call them
 x| Your phone sends a short signal, with both phone numbers in it, to a computer of the phone company. | techcentral-pcm | A USSD message, which includes Party A and Party B's phone numbers, gets sent from the cellular phone of Party A
@@ -276,8 +316,9 @@ d| techcentral-pcm | when Vodacom launched it in March 2001
 t| thought
 s| It was made for people who pay for calls before they make them, and whose money has run out. | techcentral-pcm | targeted customers with a prepaid cellphone but no airtime
 s| The computer of the phone company writes the message for them. | techcentral-pcm | composes a message in the form of an actual text message
-s| Nkosana Makate, who used to work at the company, had to go to court, and in 2016 he was found to be the inventor. | techcentral-pcm | its former employee Nkosana Makate | techcentral-pcm | The constitutional court in 2016 found in favour of Makate as the inventor
+s| Nkosana Makate, who used to work at the company, had to go to court. In 2016 the Constitutional Court ruled in his favor, and he then began talks with the company about his pay. | techcentral-pcm | its former employee Nkosana Makate | techcentral-pcm | The constitutional court in 2016 found in favour of Makate as the inventor | w:Vodacom | Eight years later, Makate eventually won his case in the Constitutional Court
 ?| Another phone company had a service of this kind first, and a lawyer says that he filed a patent for it. The court accepted that the two were very different. | techcentral-pcm | MTN was the first to provide a “please call me”-type service | techcentral-pcm | he filed a patent on a “please call me”-type innovation on behalf of MTN | techcentral-pcm | the innovations launched by MTN and Vodacom were vastly different
+p| 2
 <| text-message | The person who is asked gets a plain text message. | techcentral-pcm | allows customers without airtime to send a text message
 <| mobile-phone | It was made for people who have a mobile phone and no money on it. | techcentral-pcm | the cellular phone of Party A (the person with no airtime)
 
@@ -292,11 +333,13 @@ s| Night watchmen used to wind the wire round their sticks. | berea-wire | watch
 s| Elliot Mkhize, watchman at a theater, tried the same with a bowl. | berea-wire | he started adapting the technique by weaving traditional bowls
 s| In 2001 a basket of this kind, made by Ntombifuthi Magwaza, went to the mother of the Queen of England as a present. | rct-wire | A gift to Queen Elizabeth The Queen Mother from President and Mrs. Mbeki on their State Visit in 2001
 ?| A museum in Oxford puts the start about 20 years later. | prm-wire | moved from villages to towns and cities in the early 1990s and found work as night watchmen | berea-wire | credited as being the innovator of wire basket weaving in the early 1970s
-<| telephone | The men wove with waste wire from telephone lines that lay about where they worked. | prm-wire | the potential offered by the discarded telephone wire that they saw lying about in the buildings they were guarding
-<| basket | The shape is that of the old grass baskets, but the wire needed a new way of winding. | prm-wire | The general form of the baskets is traditional but the telephone wire did not lend itself to traditional coiled basketry techniques
+p| 0 from = telephone wire | Colored telephone wire is wound round and round in a spiral until it is a bowl. | berea-wire | brightly-coloured baskets made from telephone wire
+<| helped by: telephone | The men wove with waste wire from telephone lines that lay about where they worked. | prm-wire | the potential offered by the discarded telephone wire that they saw lying about in the buildings they were guarding
+<| grew out of: basket | The shape is that of the old grass baskets, but the wire needed a new way of winding. | prm-wire | The general form of the baskets is traditional but the telephone wire did not lend itself to traditional coiled basketry techniques
 
-@africa-wonderbag | Wonderbag | 2008 | 2008 | South Africa | food | A pot comes to the boil on the fire, goes into a thick soft bag, and cooks on for hours with no fire.
+@africa-wonderbag | Insulated cooking bag | 2008 | 2008 | South Africa | food | A pot comes to the boil on the fire, goes into a thick soft bag, and cooks on for hours with no fire.
 a| Bag that goes on cooking
+e| the Wonderbag
 =| sbs-wonderbag | The meal cooks on a fire for a short period of time and then gets wrapped in the bag | sbs-wonderbag | The bag keeps cooking the meal, as any slow cooker does
 x| The Wonderbag is a thick bag that keeps a hot pot hot, so that the food in it goes on cooking without a stove. | w:Wonderbag | is an insulated non-electric cooking bag | w:Wonderbag | acts as a thermal cooker to cook the food to completion
 x| Cooking on an open fire can take hours, and many stoves in poor countries burn wood, charcoal or waste from farms. | sbs-wonderbag | eliminates hours of cooking over an open fire | sbs-wonderbag | The majority rely on agricultural waste, animal waste, charcoal, or simply wood
@@ -306,10 +349,13 @@ t| made
 s| Sarah Collins thought of it when the electricity kept going off. | w:Wonderbag | developed the idea for the Wonderbag during power outages in South Africa in 2008
 s| Food in the bag stays warm for up to 12 hours. | sbs-wonderbag | keeps it warm for up to 12 hours
 ?| The idea is older. A book of 1989 calls the box of hay that does the same work well known, and tells of cushions full of plastic foam in South Africa. | w:Wonderbag | described by author Anna Pearce in 1989 to be the then well known idea of the haybox turned into polystyrene filled cushions | sbs-wonderbag | South Africa–based Sarah Collins launched Wonderbag in 2008
+p| 2
 <| white-foam | Bits of old white foam keep the heat in, in an inner layer of the bag. | w:Wonderbag | an inner layer of insulation containing recycled polystyrene foam
+<| cloth: polyester | The cover is a cloth of polyester and cotton threads, which holds the foam around the pot. | w:Wonderbag | a covering of polyester-cotton blend textiles
 
-@africa-home-video-film | Nollywood home video | 1992 | 1992 | Lagos, Nigeria | play | A film is shot with a home video camera and goes straight to the market on tape, with no cinema at all.
+@africa-home-video-film | Straight-to-video film | 1992 | 1992 | Lagos, Nigeria | play | A film is shot with a home video camera and goes straight to the market on tape, with no cinema at all.
 a| Films sold on tape at the market
+e| the Nollywood home video
 =| aiac-nollywood | an industrial model of direct-to-video production that the entire industry would replicate for the next two decades | w:Living in Bondage | The film was shot with a VHS camcorder | aiac-nollywood | through informal markets in Lagos, Enugu, and beyond
 x| Nollywood home video is film making without a cinema: a story is shot on video tape, and the tape is sold for people to watch at home. | mubi-bondage | Filmed with a VHS camcorder and produced straight-to-video | aiac-nollywood | an industrial model of direct-to-video production
 x| Real film had become too expensive in Nigeria, and cinemas were closing. | mubi-bondage | celluloid film production was becoming expensive due to inflation | mubi-bondage | cinemas were also steadily shutting down
@@ -320,8 +366,9 @@ s| Kenneth Nnebue brought video tapes from Taiwan and sold them in hard times. |
 s| So he put a story on the tapes and sold that. | aiac-nollywood | When the tapes stopped selling, he put an original story on them instead
 s| It had a shiny color cover, like the films from Hollywood. | aiac-nollywood | packaged with a glossy, full-color cover styled after pirated Hollywood tapes
 ?| It was not the first Nigerian film on video. Makers of films in the Yoruba language used the same kind of tape four years before. | aiac-nollywood | Yoruba filmmakers moved onto VHS format in 1988, four years before Living in Bondage | aiac-nollywood | If the question is who touched the video format first, it wasn’t Nnebue
+p| 1 open | The part inside the home video camera that turned the pictures into electric signals.
 <| video-tape | The film was shot on tape, with a video camera made for the home. | w:Living in Bondage | The film was shot with a VHS camcorder
-<| cinema | It is the film of the cinema made on tape, and film makers took it up when real film became too dear. | mubi-bondage | celluloid film production was becoming expensive due to inflation, a hike in import costs, and post-production fees | mubi-bondage | Video film production rose to the fore
+<| grew out of: cinema | It is the film of the cinema made on tape, and film makers took it up when real film became too dear. | mubi-bondage | celluloid film production was becoming expensive due to inflation, a hike in import costs, and post-production fees | mubi-bondage | Video film production rose to the fore
 
 @africa-epoxy-putty | Epoxy putty | 1962 | Early 1960s | Near Johannesburg, South Africa | chem | Two soft lumps are kneaded together by hand, and the lump turns hard, even under water.
 a| Glue you knead like dough
@@ -335,6 +382,7 @@ t| made
 s| Monty Pratley only wanted something to hold the parts in an electrical box. | iol-pratley | a glue and insulator that would hold components together in an electrical box
 s| Later it closed holes in two ships that had sunk, and they sailed again. | iol-pratley | used to repair holes in two sunken ships off the South African coast
 ?| The makers and a newspaper call it the first putty of its kind in the world. We found no source from outside South Africa that checks this. | iol-pratley | It was the first putty of its type in the world | pratley-home | The worlds first epoxy putty was developed in our lab
+p| 1 open | What is mixed into the glue to make it as thick as clay is not proven yet.
 <| epoxy | It is an epoxy: two soft parts that harden when they are mixed. | w:Epoxy putty | that activates the substance for use by catalysing an epoxide polymerisation reaction
 
 @africa-foggara | Foggara (desert water tunnel) | -300 | The last centuries BC | Fazzan, Libya | power | People dig long tunnels under the desert, and water runs down them to the fields by itself.
@@ -349,7 +397,8 @@ t| made
 s| The tunnels go together with the rise of the Garamantes, who farmed hard and began to live in towns. | cup-foggara | the rise of Garamantian civilisation, which featured intensive agriculture and incipient urbanism
 s| The springs had dried up and the water under the ground had sunk, so the fields had to be watered. | libyan-foggara | soon after the desiccation of the springs and presumably in response to the fall in the water table
 s| Later the water sank still more and the tunnels gave less, and that helped to bring the Garamantes down. | w:Foggara | As the groundwater levels fell, the effectiveness of the foggaras diminished, and the water shortage contributed to the decline of Garamant society
-<| qanat | A foggara is a qanat, a water tunnel that began in old Iran and spread from there. | w:Foggara | qanat technology was developed by the ancient Iranians sometime in the early 1st millennium BCE and slowly spread westward and eastward
+p| 0 open | The tools of the people who dug the first tunnels in Libya.
+<| grew out of: qanat | A foggara is a qanat, a water tunnel that began in old Iran and spread from there. | w:Foggara | qanat technology was developed by the ancient Iranians sometime in the early 1st millennium BCE and slowly spread westward and eastward
 
 @africa-tall-furnace | Iron furnace that needs no bellows | 700 | By the 700s | Burkina Faso; later also Bassar, Togo | fire | The furnace is so tall that hot air rises in it like in a chimney and pulls fresh air in below.
 =| w:Iron metallurgy in Africa | by using a chimney effect – hot air leaving the top of the furnace draws in more air through openings at the base | bassar-iron | iron ore was smelted in tall natural draft furnaces
@@ -361,7 +410,10 @@ d| bassar-iron | The earliest evidence of natural draft furnaces yet recovered i
 t| made
 s| Smiths let in more air or less with bits of wet clay in the air pipes. | bassar-iron | Air flow into the furnace is controlled by partial or full closure of the tuyères from the exterior using a piece of kneaded clay
 s| The people of Bassar made iron in tall furnaces from about 1200 until about 1950. | bassar-iron | the Later Iron Age (LIA, AD 1200-1950) when iron ore was smelted in tall natural draft furnaces
-<| african-iron | It grew out of older iron furnaces, which probably worked with bellows. | bassar-iron | it is likely that the EIA furnaces were bellowsdriven
+p| 2
+<| fire-metal-iron-ore | Iron ore, a stone that holds iron, goes in, and the heat turns it into iron. | bassar-iron | iron ore was smelted in tall natural draft furnaces
+<| fuel: charcoal | Charcoal burns in the furnace and makes the great heat. | w:Iron metallurgy in Africa | The fuel used was invariably charcoal
+<| grew out of: african-iron | It grew out of older iron furnaces, which probably worked with bellows. | bassar-iron | it is likely that the EIA furnaces were bellowsdriven
 ~| bellows | Bellows worked by hand could feed only a furnace of a certain size, and people wanted a bigger one. | w:Iron metallurgy in Africa | a way to increase the size of their furnaces, and thus the amount of metal produced per charge, without using bellows
 
 @africa-vault-tubes | Vaulting tubes (clay tubes for a roof) | 200 | From the 100s to the 600s | Tunisia | make | Hollow clay tubes, each with its nose in the next one, make a light curved roof.
@@ -376,8 +428,10 @@ t| made
 s| Other round roofs need a big wooden frame until they are done, and this one needs very little. | cners-tube | Traditional Roman construction methods required substantial wooden centring and scaffolding | cners-tube | could be erected with minimal support
 s| That was good for places with few trees. | cners-tube | an especially appealing method in areas with little timber
 s| Sailors hid tubes in their ships and sold them in Rome, where they cost four times as much. | archaeology-tubes | hid them everywhere on the ship, and resold them in Rome | archaeology-tubes | cost a quarter of what builders paid for them in Rome
+p| 2
 <| arch | The tubes lean on one another as the stones of an arch do. | cners-tube | set at a slight angle to one another in order to form an arch over the room to be spanned
-<| potters-wheel | Potters turned the tubes quickly, one after the other, on the wheel. | cners-tube | by a potter’s fingers while the tube was being fashioned upon the wheel
+<| pottery | The tubes are pottery: hollow pipes of baked clay. | cners-tube | are hollow terracotta tubes which were employed in Roman architecture
+<| helped by: potters-wheel | Potters turned the tubes quickly, one after the other, on the wheel. | cners-tube | by a potter’s fingers while the tube was being fashioned upon the wheel
 
 @africa-kanga | Kanga, the cloth that talks | 1885 | About 1885 | Zanzibar, Tanzania | make | A bright printed cloth with a border and one line of words, so the wearer can say something without speaking.
 =| illinois-kanga | often with a border along all four sides | illinois-kanga | which differs in design from the borders and the writing | si-kanga | often using proverbs or religious messages to share an idea or make a point
@@ -389,7 +443,10 @@ t| made
 s| The first ones had black and white spots on a dark ground, and buyers named them after the guinea fowl. | illinois-kanga | a pattern of black and white spots on a dark background | illinois-kanga | after the noisy, sociable guinea-fowl that has elegant black and white dotted colors
 s| The words came later, perhaps about 1910. | illinois-kanga | writings may have been added to the design around 1910
 ?| Date and place are not sure. One history puts the start about 30 years earlier, and perhaps in Mombasa. | illinois-kanga | Kangas originated from the East African coast in the mid 19th century. It is not clear whether the origin was in Mombasa or Zanzibar | si-kanga | created on the island of Zanzibar in the mid-1880s
-<| south-asia-block-printed-cotton | Early kangas were stamped by hand with carved wooden blocks, some of which came from India. | bm-kanga | Early kangas were hand-stamped onto plain cotton sheeting using carved wooden blocks | bm-kanga | imported from India where a long tradition of hand-stamping textiles exists
+p| 2
+<| cloth: old-world-cotton | The kanga is a piece of plain cotton cloth before the pattern goes on. | bm-kanga | hand-stamped onto plain cotton sheeting
+<| picture-plate: woodblock | A carved wooden block holds the pattern and stamps it onto the cloth. | bm-kanga | using carved wooden blocks
+<| grew out of: south-asia-block-printed-cotton | Early kangas were stamped by hand with carved wooden blocks, some of which came from India. | bm-kanga | Early kangas were hand-stamped onto plain cotton sheeting using carved wooden blocks | bm-kanga | imported from India where a long tradition of hand-stamping textiles exists
 
 @africa-cowrie-money | Sea shells as money | 1350 | By the 1300s | Mali | trade | Small shiny shells from islands in the Indian Ocean are counted out as money on the other side of Africa.
 =| haour-cowrie | by the 14th century, cowries are described as currency, and an import on which vast profits were made | chicago-cowrie | a small yellow shell from the Maldive Islands in the Indian Ocean
@@ -401,8 +458,9 @@ t| thought
 s| They are small and light, and all look nearly the same. | chicago-cowrie | Small and light, with little variation in size and form
 s| Forty shells went on a string, and fifty strings made a "head". | chicago-cowrie | forty shells to a "string" and fifty strings to a "head"
 s| In later centuries hundreds of millions of them changed hands, and Europeans also paid with them for enslaved people. | chicago-cowrie | Hundreds of millions of the glossy little shells were exchanged, both by Europeans for the purchase of slaves and locally for smaller daily transactions
-<| camel | The shells came through the Sahara, and camels carried the goods there. | w:Trans-Saharan trade | cowry shells from the north (for use as currency) | w:Trans-Saharan trade | Trade was conducted by caravans of camels
-<| shell-beads | The shells were first worn in women's hair as ornaments, and later counted out as money. | haour-cowrie | Cowries in West Africa are first mentioned in the mid-10th century, as ornaments in women’s hair
+p| 0 raw
+<| helped by: camel | The shells came through the Sahara, and camels carried the goods there. | w:Trans-Saharan trade | cowry shells from the north (for use as currency) | w:Trans-Saharan trade | Trade was conducted by caravans of camels
+<| helped by: shell-beads | The shells were first worn in women's hair as ornaments, and later counted out as money. | haour-cowrie | Cowries in West Africa are first mentioned in the mid-10th century, as ornaments in women’s hair
 
 @africa-gold-glass | Gold cleaned with melted glass | 1000 | 900s and 1000s | Tadmekka, Mali | fire | Gold dust full of sand is melted with broken glass beads, the glass takes up the dirt, and clean gold stays.
 =| uea-tadmekka | a process separating freshly-panned gold concentrate from residual mineral inclusions, by melting the concentrate together with crushed glass beads
@@ -414,8 +472,10 @@ t| made
 s| For caravans that crossed the Sahara to the south, Tadmekka was the last stop. | w:Tadmekka | For caravans travelling south, the town served as the last stopping place before entering the Sudan
 s| Two broken bits of a melting pot gave the trick away: there were grains of gold in the glass. | uea-tadmekka | contain numerous gold particles and mineral grains in a matrix of lightly-coloured glass-based crucible slag
 s| In 2019 scientists in America told how they had tried it, with sand from Lake Michigan, and it worked very well. | northwestern-gold | The team used sand from nearby Lake Michigan, gold dust and recycled glass | northwestern-gold | found the process works incredibly well
+p| 3
 <| glass | Glass melts and swallows sand but not gold, so it cleans the gold. | northwestern-gold | heating a mixture of gold, sand and glass to high temperatures and separating out the gold
 <| gold-working | What had to be cleaned was gold dust, freshly washed out of sand. | uea-tadmekka | freshly-panned gold concentrate
+<| pottery | A clay pot, the crucible, held the gold and the glass while they melted. | northwestern-gold | Humble fragments of clay crucibles and coin molds flecked with gold
 
 @africa-nubian-vault | Nubian vault | 2000 | Since 2000 | Burkina Faso | make | Masons learn a very old way from the Nile: a round roof of mud bricks that needs no wood and no metal.
 a| Mud roofs for the Sahel
@@ -428,6 +488,7 @@ t| made
 s| Beams of wood are dear and hard to get there, and sheets of metal come from other countries. | w:Nubian vault | neither imported sheet metal for the roofing, nor expensive and increasingly rare timber beams
 s| Each row of bricks leans on the one before it, so nothing has to hold the roof up while it is built. | archdaily-vault | leaning the first bricks against the gable wall. Subsequent bricks are laid leaning against these bricks | archdaily-vault | its ability to be constructed without formwork
 s| The way was very old on the Nile, but nobody in West Africa knew it. | un-vault | traditionally used in Sudan and central Asia, but until now unknown in West Africa
+p| 2
 <| mud-brick | The whole roof is made of mud bricks dried in the sun. | w:Nubian vault | The earth bricks are laid leaning at a slight slope
 <| arch | The roof is an arch, shaped like a hanging chain turned upside down. | archdaily-vault | a catenary arch, the natural form assumed by a hanging cable when suspended from two points and then inverted
 
@@ -444,11 +505,15 @@ s| Its sail was a mat of palm leaves, and still it was fast. | boats-mtepe | a s
 s| Two men worked at each seam, one inside and one outside, and pulled the cord tight with a stick. | boats-mtepe | The man outside would wrap the cord around a short stick
 s| A piece with its holes and its string belongs to a museum in London; it was found in the ceiling of the fort in Mombasa. | rmg-mtepe | Fragment of a mtepe boat with sewing holes, trenails and coir, from the ceiling of Mobasa fortress
 ?| Its age is not known. Sewn boats on this coast are named in very old books, but they may have been other boats. | boats-mtepe | there are references to sewn boats in the region that date back to classical antiquity | boats-mtepe | these might have been other designs that were similar to mtepes in some respects
-<| plank-boat | It belongs to the old family of boats with planks tied edge to edge. | boats-mtepe | the world's last large sewn vessel
+p| 3
 <| string | Cord made of coconut fiber held the planks together. | w:Mtepe | planks are held together by wooden pegs and coir
+<| stone-build-shaped-wood | The body of the ship is made of planks of mangrove wood. | boats-mtepe | with smooth-laid planks of mangrove wood
+<| sail | One square sail of palm leaf mats caught the wind and drove the ship. | boats-mtepe | consisted of a single square sail of palm leaf matting
+<| grew out of: plank-boat | It belongs to the old family of boats with planks tied edge to edge. | boats-mtepe | the world's last large sewn vessel
 
-@africa-bush-pump | Zimbabwe Bush Pump | 1933 | First version 1933, made new about 1960 and after 1980 | Zimbabwe | power | The handle of a strong hand pump turns on a block of hard wood.
+@africa-bush-pump | Hand pump with a wooden block | 1933 | First version 1933, made new about 1960 and after 1980 | Zimbabwe | power | The handle of a strong hand pump turns on a block of hard wood.
 a| Village pump with a block of wood
+e| the Zimbabwe Bush Pump
 =| rwsn-bush | The typical feature of this pump is the “Hardwood block” that acts as both, bearing and lever mechanism
 x| The Zimbabwe Bush Pump is a strong water pump that stands over a deep, narrow well and is worked by hand. | w:Bush pump | used to extract water from a bore hole well | w:Bush pump | It extracts water from a depth up of 18 to 100m | rwsn-bush | is a robust conventional lever action handpump
 x| In poor places, often in the countryside, hand pumps that many people share are a cheap way to get safe water. | w:Hand pump | hand-operated community pumps are considered the most sustainable low-cost option for safe water supply in resource-poor settings, often in rural areas
@@ -459,7 +524,10 @@ t| made
 s| One pump can serve 300 people. | rwsn-bush | It is designed for heavy-duty use, serving communities of 300 persons
 s| Many people in Zimbabwe see it as a national treasure, and in 1997 it was shown on a stamp. | w:Bush pump | regarded by many as a national treasure, and was in 1997 pictured on its own postal stamp
 ?| Sources do not agree on how easy it is to look after. | w:Bush pump | The bush pump is easy and inexpensive to build, modify and maintain | rwsn-bush | It requires special skills for installation as well as for the maintenance
-<| force-pump | It is a pump with a piston in a tube, set deep in the hole, which lifts water with every stroke. | w:Bush pump | a down-hole cylinder containing a piston, that lifts water with every lever stroke
+p| 2
+<| stone-build-shaped-wood | The handle turns on a block of hard wood, which is part of the handle too. | w:Bush pump | the hardwood block that acts as a bearing and its lever mechanism
+<| piston-cylinder | A piston moves in a tube deep in the hole and lifts the water. | w:Bush pump | a down-hole cylinder containing a piston, that lifts water with every lever stroke
+<| grew out of: force-pump | It is a pump with a piston in a tube, set deep in the hole, which lifts water with every stroke. | w:Bush pump | a down-hole cylinder containing a piston, that lifts water with every lever stroke
 
 @africa-boy-windmill | Windmill from a bicycle | 2002 | 2001 or 2002 | Wimbe, Malawi | power | A boy builds a wind machine from scrap, and it lights the lamps in his house.
 =| scienceblog-wind | a 5-metre tower from blue gum poles, a broken bicycle and a tractor fan | scienceblog-wind | the dynamo lit four bulbs and two radios
@@ -474,11 +542,15 @@ s| In a small village library he found a school book about energy, with windmill
 s| He made the blades from plastic pipes that he melted flat over a fire. | scienceblog-wind | He melted plastic pipes over a fire and flattened them into blades
 s| Neighbors had looked on with scorn, and later they stood in line to charge their phones. | scienceblog-wind | The village had watched all this with open scorn | scienceblog-wind | neighbours queued to charge phones
 ?| Some say 2001 and some 2002. | w:William Kamkwamba | in 2001 when he built a wind turbine | scienceblog-wind | about 2% in 2002, and a 14-year-old sent home from school
-<| wind-power | The boy built what he had seen in a book: a wind machine that makes electricity. | yale-wind | after seeing a picture of one in an old textbook | scienceblog-wind | the text explained that they could pump water and generate electricity
+p| 3
 <| safety-bicycle | The wheel and the chain of a broken bicycle made the turning fast enough. | scienceblog-wind | the wheel’s chain-and-sprocket gearing spins the dynamo fast enough to make useful current
-<| dynamo | A small dynamo for a bicycle lamp made the current. | scienceblog-wind | he got the crucial component, a bicycle dynamo
+<| pvc | A plastic water pipe was cut open and pressed flat, and it became the blades that catch the wind. | kamkwamba-pvc | For blades, I took plastic PVC pipe from my friend Gilbert’s bathhouse | scienceblog-wind | He melted plastic pipes over a fire and flattened them into blades
+<| grew out of: wind-power | The boy built what he had seen in a book: a wind machine that makes electricity. | yale-wind | after seeing a picture of one in an old textbook | scienceblog-wind | the text explained that they could pump water and generate electricity
+<| alternator | A small generator for a bicycle lamp made the current. | scienceblog-wind | he got the crucial component, a bicycle dynamo
 
-@africa-brck | BRCK, an internet box for power cuts | 2013 | Shown in 2013 | Nairobi, Kenya | comp | A tough box joins phones and computers to the internet, and goes on working when the power goes out.
+@africa-brck | Internet router for power cuts | 2013 | Shown in 2013 | Nairobi, Kenya | comp | A tough box joins phones and computers to the internet, and goes on working when the power goes out.
+a| BRCK, an internet box for power cuts
+e| the BRCK
 =| ted-brck | a wireless, rugged, battery-powered modem ready for any environment
 x| The BRCK is a modem, a box that connects phones and computers to the internet, made by a company in Kenya. | ted-brck | Now the Kenyan company is set to do the same with the BRCK, a wireless, rugged, battery-powered modem
 x| It has a strong case and a battery inside, so it can be used where the power often fails. | ted-brck | wireless, rugged, battery-powered modem ready for any environment | ted-brck | Ours is made to deal with power on/power off all the time
@@ -489,6 +561,7 @@ t| made
 s| After a power cut it was to last for a whole working day. | ted-brck | if the power goes out, you’ll still have a full eight-hour work day’s worth of connectivity
 s| It can run on a solar panel or on the battery of a car. | ted-brck | so you could plug in any solar kit | ted-brck | If you want something seriously off-grid for a long time, then grab a car battery
 s| Several can be stacked like bricks. | ted-brck | the devices stack like bricks
+p| 2
 <| sim-card | With any SIM card in it, the box goes over the phone network. | ted-brck | you can just pop any SIM card into it for 3G connectivity
 <| wireless-network | One box makes a network without wires for 20 people. | ted-brck | can be shared with 20 people | ted-brck | That automatically creates a wifi hotspot that you can move anywhere
 
@@ -502,8 +575,10 @@ t| made
 s| Nzambi Matee was tired of seeing plastic bags along the streets. | unep-gjenge | routinely coming across plastic bags strewn along Nairobi’s streets
 s| The neighbors complained about her noisy machine, and she asked them for one more year. | unep-gjenge | The neighbours complained about the noisy machine she was using, so Matee pleaded for one year’s grace
 s| Later her factory made 1,500 stones a day. | unep-gjenge | Each day, the business churns out 1,500 plastic pavers
-~| plastic-bag | Thrown-away plastic bags lay along the streets of Nairobi, and making stones was a way to put such waste to use. | unep-gjenge | was inspired to launch her business after routinely coming across plastic bags strewn along Nairobi’s streets
+p| 2
 <| polyethylene | The stones are made of waste plastic, and polyethylene is one of the plastics that the workshop collects. | mwananchi-gjenge | We collect Low-Density Polyethelyne, High-Density Polyethelyne and Propylene
+<| glass-light-quartz-sand | River sand is mixed into the hot plastic. | mwananchi-gjenge | We use locally available river sand | w:Sand | is silica (silicon dioxide, or SiO2), usually in the form of quartz
+~| plastic-bag | Thrown-away plastic bags lay along the streets of Nairobi, and making stones was a way to put such waste to use. | unep-gjenge | was inspired to launch her business after routinely coming across plastic bags strewn along Nairobi’s streets
 
 @africa-vuvuzela | Vuvuzela | 2002 | Plastic ones all over South Africa from about 2002 | South Africa | play | A long plastic horn that plays one loud note, blown by thousands of football fans at once.
 =| pi-vuvuzela | a two foot long injection-molded plastic horn. It only plays one note: a B flat
@@ -517,10 +592,12 @@ s| After a cup in 2009, television companies in Europe complained and some peopl
 s| Many of them together can be loud enough to hurt your ears. | smithsonian-vuvuzela | has warned they can damage hearing
 s| One fan says that it began at football games. He blew a bicycle horn there for his team, then a long metal one, and then asked for one of plastic. | pi-vuvuzela | used to bring a bike horn to local football games to support his team | pi-vuvuzela | asked him to make a plastic version of the Boogie Blast
 ?| Who made the first one is an old quarrel. A fan called Saddam Maake shows photos of himself with a metal one in the 1970s, a company made the plastic one common, and a church says that it had the horn first. | mg-vuvuzela | the first picture taken in the 1970s, of him holding a long aluminium vuvuzela | w:Vuvuzela | Plastics factory Masincedane Sport popularised the ubiquitous plastic vuvuzela | w:Vuvuzela | the Nazareth Baptist Church claimed the vuvuzela belonged to their church
+p| 1 from = plastic | Hot, soft plastic is pressed into a mold and comes out as a long horn. | w:Vuvuzela | a horn with an inexpensive injection-moulded plastic shell
 <| injection-moulding | The common ones are cheap, because plastic is squirted into a mold. | w:Vuvuzela | a horn with an inexpensive injection-moulded plastic shell
 
-@africa-meerkat | MeerKAT radio telescope | 2018 | Opened 13 July 2018 | The Karoo, South Africa | glass | Sixty-four big dishes in a dry, empty land work together as one telescope for radio waves from space.
+@africa-meerkat | Array of many radio dishes | 2018 | Opened 13 July 2018 | The Karoo, South Africa | glass | Sixty-four big dishes in a dry, empty land work together as one telescope for radio waves from space.
 a| MeerKAT, 64 dishes that listen to space
+e| the MeerKAT telescope
 =| w:MeerKAT | is a radio telescope consisting of 64 antennas
 x| MeerKAT is a radio telescope: 64 big dishes that catch radio waves from the stars, where other telescopes catch light. | w:MeerKAT | is a radio telescope consisting of 64 antennas | w:Radio telescope | used to detect radio waves from astronomical radio sources in the sky | w:Radio telescope | just as optical telescopes are used to make observations in the visible portion of the spectrum
 x| Radio waves from space are very weak, because the stars are so far away, and it takes a very large dish to catch enough of them. | w:Radio telescope | the radio waves coming from them are extremely weak, so radio telescopes require very large antennas to collect enough radio energy | w:Radio telescope | such as planets, stars, nebulas and galaxies are very far away
@@ -530,8 +607,10 @@ t| made
 s| It stands in a zone where radio noise is kept low. | w:MeerKAT | MeerKAT is located inside a radio quiet zone within the park
 s| The picture shown at the opening was of the middle of our own galaxy, 25,000 light-years away. | skao-meerkat | The centre of the Milky Way, 25,000 light-years from Earth
 s| Clouds of dust hide that place from every normal telescope. | skao-meerkat | making it invisible from Earth using optical telescopes
-<| radio-telescope | Radio telescopes began when an engineer found that radio noise reaches us from space, and this telescope hears it too. | eos-meerkat | found that the radio interference came from outer space
+p| 2
 <| optical-fibre | Buried threads of glass bring the signals of all dishes to one place. | w:MeerKAT | transported to the Karoo Array Processor Building (KAPB) via buried optical fibres
+<| clock: atomic-clock | Very exact clocks give the time signals that turn what the dishes hear into numbers. | w:MeerKAT | This TFR system comprises two hydrogen maser clocks, two rubidium atomic clocks | w:MeerKAT | provides clock and absolute time signals required by the digitisers
+<| grew out of: radio-telescope | Radio telescopes began when an engineer found that radio noise reaches us from space, and this telescope hears it too. | eos-meerkat | found that the radio interference came from outer space
 
 @africa-kora | Kora | 1799 | First written about in 1799; probably from the 1700s | Gambia and the lands near it | play | Half a giant gourd, a long neck and 21 strings make a harp.
 =| w:Kora (instrument) | built from a gourd, cut in half and covered with cow skin to make a resonator, with a long hardwood neck | amis-kora | The kora, a 21-stringed harp
@@ -543,7 +622,11 @@ t| made
 s| The thumbs and first fingers pluck, and they have to work together closely. | amis-kora | the subtle, intricate coordination between the thumbs and indexes
 s| The traveler Mungo Park counted 18 strings, and today there are 21. | amis-kora | the korro, a large harp with eighteen strings | amis-kora | The kora, a 21-stringed harp
 s| The harps of hunters in the same lands are smaller and have seven or eight strings. | amis-kora | these two hunter’s harps are smaller in size, have relatively few strings (seven to eight)
-<| arched-harp | It probably grew out of older and smaller harps with a gourd for a body. | amis-kora | it follows that it developed as an evolution of these harps
+p| 3
+<| materials-gourd | Half a big gourd is the body, and it makes the sound louder. | w:Kora (instrument) | built from a gourd, cut in half and covered with cow skin to make a resonator
+<| hide-clothes | Cow skin covers the open gourd, and the strings were once thin strips of skin too. | w:Kora (instrument) | covered with cow skin to make a resonator | w:Kora (instrument) | Strings were traditionally made from thin strips of hide, such as cow or antelope skin
+<| stone-build-shaped-wood | A long neck of hard wood holds the upper ends of the strings. | w:Kora (instrument) | with a long hardwood neck
+<| grew out of: arched-harp | It probably grew out of older and smaller harps with a gourd for a body. | amis-kora | it follows that it developed as an evolution of these harps
 
 @africa-sherd-floor | Potsherd pavement | 1200 | From the 1000s to the 1400s | Ile-Ife, Nigeria | make | Pieces of broken pots stand on edge, close together, and make a hard floor with a pattern like fish bones.
 a| Ground paved with broken pots
@@ -556,6 +639,7 @@ t| made
 s| Most of the pieces come from the sides of pots, where the patterns were, and not from the rims. | ifra-sherds | the sherds used are usually decorated bodies of pots and not rims
 s| Such floors did the work that tar and concrete do on our roads. | ifra-sherds | had the same function as our present day tar/concrete pavements and roads
 s| Floors of the same kind turn up in other towns of the region too. | ifra-sherds | is very common in central Yorubaland
+p| 1 from | Broken pots are set on edge in the ground, close together. | ifra-sherds | the dominant type being pure potsherd
 <| african-pottery | Most of these floors are made of nothing but broken pots. | ifra-sherds | the dominant type being pure potsherd
 
 @africa-copper-cross | Copper cross | 1350 | Large ones from the 1300s | The Copperbelt, Congo and Zambia | trade | Copper is poured into a mold shaped like an X. Such crosses were traded far, and later served as money.
@@ -569,6 +653,7 @@ s| The big ones are 20 to 30 centimeters long and weigh 3 to 5.5 kilograms. | pl
 s| Some traveled a long way. Tests of the metal show where it came from. | plos-copper | croisette ingots were traveling significant distances to reach their eventual sites of deposition | agris-copper | Chemical and lead isotope analysis have been carried out for 45 precolonial copper artefacts with the aim of illuminating their provenance
 s| Much later, one cross would buy ten kilos of flour or five or six hens. | w:Katanga Cross | would buy about 10 kilograms (22 lb) of flour, five or six fowls
 ?| It is not sure that the early ones were money. They may have been a store of copper, or a sign of rank. | plos-copper | used as stores of copper or as forms of prestige | agris-copper | archaeological copper currencies in Central and Southern Africa: croisette ingots
+p| 2
 <| copper-smelting | The copper came out of the furnace, sometimes straight into the mold. | plos-copper | copper was 1) tapped directly into molds
 <| casting | The shape comes from a mold into which the copper is poured. | plos-copper | Molds for casting these ingots have been found mostly in the Central African Copperbelt
 
@@ -583,8 +668,9 @@ s| The whole dish cooks at once, and the steam carries the smell of the stew int
 s| A wet strip of cloth closes the gap between the pots, so no steam gets lost. | ephaistos-couscous | a wet strip of fabric, a kaffal, is tied around the
 s| Women roll the grains by hand from flour and water, and that is a lot of work. | ephaistos-couscous | In an extremely labor-intensive process, women sprinkle coarse or medium durum wheat granules
 ?| Nobody knows when people first made couscous. Pots much like this one were found in Algeria from the 800s, and pots a little like it in graves from the 200s BC. | w:Couscous | It is unclear when couscous originated | w:Couscous | Cooking utensils that closely resemble couscoussiers dating back to the 9th century were found in Tiaret, Algeria | w:Couscous | cooking vessels akin to couscoussiers have been found in graves from the 3rd century BC
+p| 1 from | Two pots are shaped from clay and fired, and the floor of the upper one gets holes. | ephaistos-couscous | In rural areas however, couscous pots were made of terracotta
 <| pottery | In the villages the pot was made of clay, shaped and fired. | ephaistos-couscous | In rural areas however, couscous pots were made of terracotta
-<| rotary-quern | Couscous is rolled from the hardest bits of the wheat, which the millstone does not crush. | w:Couscous | the hardest part of the grain of durum wheat (the hardest of all forms of wheat), which resists the grinding of the millstone
+<| helped by: rotary-quern | Couscous is rolled from the hardest bits of the wheat, which the millstone does not crush. | w:Couscous | the hardest part of the grain of durum wheat (the hardest of all forms of wheat), which resists the grinding of the millstone
 
 @africa-zellij | Zellij tilework | 1150 | Mid 1100s in Morocco; older in Algeria | Marrakesh, Morocco | make | Glazed tiles are chipped by hand into small shapes, and the pieces are fitted together into a pattern, often a star.
 a| Walls of cut tiles
@@ -598,7 +684,10 @@ s| One scholar counted 360 different shapes. Some are named after ducks, combs a
 s| One fountain can take 5,000 pieces. | aramco-zillij | Benslimane figures about 5000 furmah will be needed
 s| The hammer has a head like a chisel. A cutter and his helper can make several hundred small crosses with it in a day. | aramco-zillij | Striking it with a chisel-headed hammer | aramco-zillij | whose shape is a Greek cross with tapered ends | aramco-zillij | can make several hundred of these shapes per day
 ?| The craft is older further east. Fine floors of cut tiles from the 1000s were dug up in Algeria. | w:Zellij | as attested in the elaborate pavements found at the Hammadid capital, Qal'at Bani Hammad, in Algeria | w:Zellij | the earliest reliably-dated example of zellij in Morocco
-<| kiln | The square tiles are fired twice in a kiln, once for the clay and once for the color. | aramco-zillij | first in the kiln's hotter lower level before being glazed and again in the upper story
+p| 2
+<| stone-build-clay | The tiles are shaped from fine clay that breaks in clean lines after it is fired. | aramco-zillij | Tiles are molded of a special, fine-bodied clay
+<| stone-build-shaped-wood | On the oldest one in Morocco, a wooden frame in the wall held the pieces, which were nailed to it. | w:Zellij | the tiles could be affixed by nails to a wooden frame set into a mortar surface
+<| helped by: kiln | The square tiles are fired twice in a kiln, once for the clay and once for the color. | aramco-zillij | first in the kiln's hotter lower level before being glazed and again in the upper story
 
 @africa-coal-petrol | Gasoline made from coal | 1955 | 1955 | Sasolburg, South Africa | chem | A country with much coal turns the coal into gas, and the gas into gasoline.
 =| w:Sasol | South Africa has large deposits of coal | w:Fischer–Tropsch process | must first convert the solid fuel into gases | sparks-sasol | producing oil-from-coal via the synthetic Fischer-Tropsch technology
@@ -610,10 +699,13 @@ t| made
 s| Two German chemists had found the way in 1925. | w:Fischer–Tropsch process | first developed by Franz Fischer and Hans Tropsch at the Kaiser Wilhelm Institute for Coal Research in Mülheim an der Ruhr, Germany, in 1925
 s| In its first years the works had to be shut down again and again. | sparks-sasol | The plant had to be repeatedly shut down and did not run smoothly “for even 48 hours at a stretch”
 s| It cost more than buying oil, so the state had to pay a part. | sparks-sasol | considerably less economic than importing and refining conventional crude oil | sparks-sasol | needed financial subsidisation by the state
+p| 2
 <| coal-mine | The gasoline starts as coal, which people dig out of the ground. | sparks-sasol | producing oil-from-coal via the synthetic Fischer-Tropsch technology
 <| catalyst | Gas turns into gasoline only when it touches the right metal, which acts as a catalyst. | w:Fischer–Tropsch process | These reactions occur in the presence of metal catalysts
 
-@africa-pool-cleaner | Kreepy Krauly, the pool cleaner | 1974 | 1974 | Springs, South Africa | power | A small machine on a hose creeps over the floor of a swimming pool by itself and cleans it.
+@africa-pool-cleaner | Automatic pool cleaner | 1974 | 1974 | Springs, South Africa | power | A small machine on a hose creeps over the floor of a swimming pool by itself and cleans it.
+a| Kreepy Krauly, the pool cleaner
+e| the Kreepy Krauly
 =| w:Automated pool cleaner | The suction action of the pool's pump provides the needed force for the machine to randomly traverse the floor and walls of the pool | w:Automated pool cleaner | usually attached via a 1.5-inch hose
 x| The Kreepy Krauly is a vacuum cleaner for swimming pools that moves about by itself. | w:Automated pool cleaner | is a vacuum cleaner that is designed to collect debris and sediment from swimming pools with minimal human intervention | w:Automated pool cleaner | introduced the Kreepy Krauly in Springs, South Africa, in 1974
 x| Cleaning a pool was so much work that many owners did not like their pools, and the inventor's son, who sold things for pools, saw that. | kreepy-story | most pool owners disliked their pools, as a result of the laborious task of keeping them clean | kreepy-story | son, grew up and began selling pool equipment and chemicals door to door | kreepy-story | Danny discussed the possibility of an automatic pool cleaner with his father
@@ -623,5 +715,7 @@ t| made
 s| Ferdinand Chauvier was an engineer who had owned a factory for pumps. | kreepy-story | was a qualified hydraulics engineer, and had previously owned a hydraulic pump factory
 s| He and his son melted the first ones together on the kitchen stove. | kreepy-story | were melted together on the kitchen stove
 ?| It was not the first machine of its kind. Others that also worked by suction had been made in America before. | w:Automated pool cleaner | In 1953, another notable suction-side pool cleaner was created by Joseph Eistrup | w:Automated pool cleaner | Independently from his American counterparts, Ferdinand Chauvier
-<| vacuum-cleaner | It is a vacuum cleaner that works under water. | w:Automated pool cleaner | is a vacuum cleaner that is designed to collect debris and sediment from swimming pools
-<| rubber | The first ones were made of wood and rubber hose. | kreepy-story | the first machines were made from wood and rubber tubing
+p| 2
+<| rubber | A rubber tube is part of the machine, and the water and the dirt run through it. | kreepy-story | the first machines were made from wood and rubber tubing | w:Automated pool cleaner | pumps water out of the pool via its skimmer or drains
+<| stone-build-shaped-wood | The body of the first machines was made of wood. | kreepy-story | the first machines were made from wood and rubber tubing
+<| grew out of: vacuum-cleaner | It is a vacuum cleaner that works under water. | w:Automated pool cleaner | is a vacuum cleaner that is designed to collect debris and sediment from swimming pools

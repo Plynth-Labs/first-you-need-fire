@@ -49,7 +49,7 @@ threads:
   - {id: air-pump, t: "Ten years later a pump empties a copper ball so well that two teams of horses cannot pull it apart."}
   - {id: newcomen, t: "In 1712 a steam engine makes an empty space in a cylinder, again and again, and the weight of the air does the work."}
   - {id: better-vacuum, t: "Then drops of mercury take out nearly all the air that is left."}
-  - {id: light-bulb, t: "A thread can now glow for hours without burning."}
+  - {id: light-bulb, t: "A filament can now glow for hours without burning."}
   - {id: x-ray, t: "Send a current through a very empty tube, and it gives off rays that show your bones."}
   - {id: amplifier-valve, t: "Add a bent wire to a light bulb with a plate in it, and a small current can steer a large one."}
   - {id: computer, t: "Take eighteen thousand of those, and you have a computer."}
@@ -157,12 +157,12 @@ threads:
   steps:
   - {id: relay, t: "A relay is a switch that a current can move. Enough of them can follow a rule."}
   - {id: soft-nim-machine, t: "In 1940 a cabinet with 116 relays plays Nim against visitors in New York. Its maker thinks it is just a game."}
-  - {id: soft-noughts-crosses, t: "In 1952 a computer in Cambridge, one that keeps its own list of instructions, can be told to play. The board shows on a screen, and you choose a square with a telephone dial."}
+  - {id: soft-noughts-crosses, t: "In 1952 a computer in Cambridge, one that keeps its own list of instructions, can be told to play. The board shows on a screen, and you choose a square by waving a hand over a light sensor."}
   - {id: soft-learning-draughts, t: "Arthur Samuel writes a program that plays against itself, and, he says, it soon plays better than he does."}
   - {id: soft-chess-champion-beaten, t: "In 1997 a machine beats the chess champion. It looks at 200 million positions a second."}
   - {id: picture-chip, t: "Meanwhile, a chip made to draw games takes the picture sums off the main chip. It does many small sums side by side."}
   - {id: deep-learning, t: "In 2012 two graphics cards teach a net to say what is in a photograph."}
-  - {id: soft-go-champion-beaten, t: "In 2016 a program beats Lee Sedol, one of the best Go players, four games to one. Go has too many moves to try them all. So it looks at the board like a picture, learns from human games and from games against itself, and runs on picture chips."}
+  - {id: soft-go-champion-beaten, t: "In 2016 a program beats Lee Sedol, one of the best Go players, four games to one. Go has too many moves to try them all. So it looks at the board like a picture, learns from human games and from games against itself, and runs on chips made for such nets."}
   end: Counting was enough for chess. Go needed the chip that was made for play.
 - id: weather
   name: Tomorrow's weather, by hand
@@ -209,7 +209,7 @@ threads:
   - {id: public-key, t: "In 1976 Whitfield Diffie and Martin Hellman describe a lock that anyone may close and only you can open, and three others soon find one that works. The open key can be shown to anyone."}
   - {id: soft-certificate, t: "But whose key is it? In 1978 a student, Loren Kohnfelder, proposes a signed note that says so."}
   - {id: web, t: "Then the web arrives, where every page can point to any other."}
-  - {id: soft-secure-web, t: "In 1995 one engineer, Kipp Hickman, builds both into the Netscape browser in about three months."}
+  - {id: soft-secure-web, t: "In 1994 one engineer, Kipp Hickman, builds both into the Netscape browser in about three months."}
   - {id: soft-online-shop, t: "And in 1995 Amazon opens a bookshop where nobody meets anybody."}
   end: The idea of the lock came first to a man in the British secret service, who could not tell anyone.
 - id: brain
@@ -226,6 +226,6 @@ threads:
   - {id: soft-picture-library, t: "Strangers on the web check the labels of 3.2 million pictures. Now there is something to learn from."}
   - {id: deep-learning, t: "In 2012, with those pictures and two cards made for games, the old idea suddenly works: a net names what is in a photograph."}
   - {id: soft-attention, t: "In 2014, for translation, a net learns to look back at the words that matter just then."}
-  - {id: transformer-model, t: "In 2017 another team keeps only the looking back."}
+  - {id: transformer-model, t: "In 2017 another team builds a net around the looking back."}
   - {id: soft-chat-model, t: "In 2022 anyone can talk to a model built this way. It can sound right and be wrong, and its makers say so."}
   end: The newspapers of 1958 said the machine would talk. They were early by more than sixty years.

@@ -13,6 +13,7 @@ s| The makers were Neanderthals. | kozowyk-2017 | during a time when only Neande
 s| In the simplest method, a roll of bark is buried in hot ash. | kozowyk-2023 | A small roll of birch bark is buried in a pile of hot ashes and embers.
 s| Ash keeps out the air, but too much of it cools the bark. | kozowyk-2017 | Ash keeps the oxygen out, but too much will lower the temperature.
 ?| It was once taken as proof of a clever, planned process. Newer tests found easier ways, so some now say that tar proves less about the Neanderthal mind. | kozowyk-2017 | to manipulate adhesive properties are believed to require advanced mental traits | kozowyk-2023 | suggests that birch tar should not be used as a proxy for Neanderthal
+p| 1 from = birch bark | The bark is heated with little air until a black tar comes out. | kozowyk-2017 | Tar is synthesized from the dry (destructive) distillation of organic material, commonly birch bark
 <| fire-making | The bark is heated with little air to give the tar, so people had to know how to make and keep such a fire. | kozowyk-2023 | all methods require some degree of knowledge about the use of fire
 ~| hafting | A stone blade fixed in a handle is the thing that needs glue, so people wanted a glue. | kozowyk-2017 | The oldest known tar-hafted stone tools were discovered at a Middle Pleistocene site in Italy
 
@@ -27,7 +28,8 @@ d| umm-el-tlel | Middle Palaeolithic bitumen use at Umm el Tlel around 70 000 BP
 t| made
 s| Its chemical make-up led to a source 40 km away, so somebody carried it home. | umm-el-tlel | The bitumen was tracked to a source 40km away
 s| Eleven tools with traces of it are known from this one site. | niekus-2019 | Umm El Tlel 11 flint Levallois products with bitumen
-<| hafting | People already fixed stone blades to handles, and the tar held the blade there. | niekus-2019 | bitumen in Syria and pine resin in Italy applied to stone tools for hafting
+p| 0 raw
+<| made for: hafting | People already fixed stone blades to handles, and the tar held the blade there. | niekus-2019 | bitumen in Syria and pine resin in Italy applied to stone tools for hafting
 
 @egyptian-blue | Egyptian blue | -2575 | About 2575 BC | Egypt | chem | Sand, lime, soda and copper are baked into a blue that does not fade.
 a| First made color
@@ -41,10 +43,12 @@ t| made
 s| The Egyptian name for it means artificial lapis lazuli, after a precious blue stone. | rsc-egyptian-blue | it was known as hsbd-iryt, which means artificial lapis lazuli
 s| Natural blue from the copper ore azurite turns green in time. | rsc-egyptian-blue | azurite, a weathered form of copper carbonate ... but over time this changes to green malachite
 s| The made blue stays blue through thousands of years of sun. | rsc-egyptian-blue | Egyptian blue that has been exposed for thousands of years to sun and heat on monuments in Egypt
-s| After about AD 660 it falls out of use, and the recipe is lost. | rsc-egyptian-blue | after 660 CE the deep blue of the Egyptians disappears from popular use; the recipe is lost
+s| After about AD 660 it became rare, though some artists still used it in the 900s and 1000s, and the recipe stayed in old books. | rsc-egyptian-blue | after 660 CE the deep blue of the Egyptians disappears from popular use; the recipe is lost | trinity-college-521 | a procedure for doing so was set out in Vitruvius’s De architectura, copies of which were certainly available on the Continent
 ?| A bowl from Hierakonpolis may have it some 700 years earlier. | w:Egyptian blue | an alabaster bowl dated to the late pre-dynastic period or Naqada III (circa 3250 BC), excavated at Hierakonpolis | rsc-egyptian-blue | The earliest evidence for the use of Egyptian blue is in the Fourth Dynasty (c.2575-2467 BCE).
+p| 3
 <| kiln | The mix needs 800 to 900 degrees, the heat of a kiln. | rsc-egyptian-blue | requires temperatures of 800 to 900 °C
 <| copper-smelting | The color comes from copper, and scraps of the metal went into the mix. | rsc-egyptian-blue | fragments of bronze or copper were heated and fused into a glaze
+<| glass-light-quartz-sand | Quartz sand is heated with copper and lime, and together they turn into blue crystals. | w:Egyptian blue | produced by heating together quartz sand, a copper compound, calcium carbonate
 
 @strong-acids | Nitric acid | 1300 | After 1300 | Europe | chem | Copper or iron salts are distilled with saltpeter, and nitric acid drips out.
 a| Acid that eats silver
@@ -58,12 +62,15 @@ s| The first known recipe is in a Latin book that borrowed the name of an Arab a
 s| With a little sal ammoniac added, the acid dissolves even gold. | vitriol-2002 | if it be mixed with some sal ammoniac, for then it will dissolve gold, silver, and sulfur
 s| It changed what people thought metals and minerals were. | vitriol-2002 | had a strong effect on existing ideas about minerals, metals, and their chemical composition
 ?| The date is not firm, because nobody knows quite when these books were written. | vitriol-2002 | dating the discovery of nitric acid is likewise uncertain | vitriol-2002 | dating the works of the Pseudo-Geber corpus is problematic
-<| gunpowder | It needs saltpeter, and gunpowder made people take more interest in saltpeter. | vitriol-2002 | The discovery of gunpowder in China around the ninth century AD led to an increased interest in saltpeter (KNO3).
+p| 3
 <| distilling | The acid comes over as a vapor and is caught as a liquid. | vitriol-2002 | Submit the whole to distillation, in order to withdraw a liquor which has a high solvent action
+<| chemistry-saltpeter | Saltpeter, also called niter, is heated with the vitriol, and the acid drips out. | w:Nitric acid | These works describe the distillation of a mixture containing niter and green vitriol, which they call eau forte
+<| chemistry-vitriol | Vitriol, a metal salt, is heated with the saltpeter to drive off the acid. | w:Nitric acid | Take five parts of pure flowers of nitre, three parts of Cyprus vitriol and two parts of Yemen alum.
+<| helped by: gunpowder | It needs saltpeter, and gunpowder made people take more interest in saltpeter. | vitriol-2002 | The discovery of gunpowder in China around the ninth century AD led to an increased interest in saltpeter (KNO3).
 
-@gas-law | Boyle's law | 1662 | 1662 | Oxford, England | chem | Squeeze air into half the space and it pushes back twice as hard.
+@gas-law | Boyle's law | 1662 | 1662 | Oxford, England | chem | Squeeze a closed bit of air into half the space, keeping it at the same warmth, and it pushes back twice as hard.
 a| The spring of the air
-=| lh-boyle | the more you compress the particles, the more they push back, and their behavior is predicted by a simple mathematical law | lh-boyle | pressure x volume is a constant
+=| lh-boyle | the more you compress the particles, the more they push back, and their behavior is predicted by a simple mathematical law | lh-boyle | pressure x volume is a constant | plato-flap-unive-519 | for a fixed mass of gas at a constant temperature.
 x| Boyle's law is a discovery about gases such as air, not a machine: the less room a gas has, the harder it pushes. | shi-boyle | the volume of a gas varies inversely with pressure | w:Boyle's law | when the volume is halved, the pressure is doubled
 x| Air behaves like a handful of wool: squeeze it, and it pushes back. | lh-boyle | air particles behave like a handful of wool | lh-boyle | when you squeeze the fibers, they push back
 x| Boyle poured mercury, a liquid metal, into one side of a tube bent like a J, and it squeezed the air in the other side. | w:Boyle's law | after pouring mercury from one side he forced the air on the other side to contract under the pressure of mercury | w:Boyle's law | Boyle used a closed J-shaped tube
@@ -74,8 +81,11 @@ t| found
 s| Boyle hired Robert Hooke to build his air pumps. | lh-boyle | he hired an assistant, Robert Hooke, to build the pumps
 s| Boyle called the push of the air its spring. | lh-boyle | it has "spring", as Boyle called it
 s| It gave a plain rule: more pressure, less volume. | shi-boyle | the volume of a gas varies inversely with pressure
-<| air-pump | An air pump could take the air out of a jar, and that helped to show how air pushes. | shi-boyle | he used an air pump to create a vacuum
-<| barometer | A tube of mercury had already shown that air presses on everything. | lh-boyle | he discovered that mercury would stay up in the tube of a barometer, which is best explained by the hypothesis that air has weight
+p| 2
+<| glass-tube | A glass tube, bent like a J and closed at its short end, holds the air that is squeezed. | sh-boyle | poured mercury into a glass J-shaped tube, which was sealed at the short end and left open at the tall end
+<| fire-metal-mercury | Heavy mercury is poured in at the open end, and its weight squeezes the air. | sh-boyle | As they kept pouring in mercury, the air trapped in the short end grew increasingly compressed
+<| helped by: air-pump | An air pump could take the air out of a jar, and that helped to show how air pushes. | shi-boyle | he used an air pump to create a vacuum
+<| helped by: barometer | A tube of mercury had already shown that air presses on everything. | lh-boyle | he discovered that mercury would stay up in the tube of a barometer, which is best explained by the hypothesis that air has weight
 
 @phosphorus | Phosphorus | 1669 | 1669 | Hamburg, Germany | chem | A man looking for gold boils down urine and gets a wax that glows in the dark.
 =| shi-phosphorus | a tar-like substance produced by boiling down about 1,200 gallons of urine over two weeks | shi-phosphorus | The glowing, waxy substance had never been seen before.
@@ -87,8 +97,9 @@ t| found
 s| Fifty buckets gave about 120 grams. | rsc-phosphorus | boiling 50 buckets of urine to obtain 120 g of the element
 s| It would not turn lead into gold, so he sold the secret. | rsc-phosphorus | it proved unsuccessful in transforming lead to gold | rsc-phosphorus | Desperate for funds, he sold his secret to Daniel Kraft of Dresden
 s| Later it went into matches, fertilizer and bombs. | shi-phosphorus | the element was making its way into matches, fertilizer, and bombs
-~| alchemy | The man who found it was looking for the stone of the alchemists, which was said to turn metal into gold. | shi-phosphorus | attempted to create the philosophers’ stone ... pursued by alchemists for centuries
+p| 1 from = urine | It is boiled down, and what is left is heated until the phosphorus comes off. | rsc-phosphorus | boiled it down and dry-distilled the residue
 <| distilling | The dried residue was heated until the phosphorus came off, as in a still. | rsc-phosphorus | boiled it down and dry-distilled the residue
+~| alchemy | The man who found it was looking for the stone of the alchemists, which was said to turn metal into gold. | shi-phosphorus | attempted to create the philosophers’ stone ... pursued by alchemists for centuries
 
 @fixed-air | Carbon dioxide | 1754 | 1754 | Scotland | chem | Heated magnesia and limestone give off a gas that puts out flames: carbon dioxide.
 a| A gas that is not air
@@ -102,6 +113,7 @@ d| lh-black | In 1756, Black presented a paper to the Philosophical Society of E
 t| found
 s| Joseph Black noticed that the powder got lighter, and the missing weight was gas. | lh-black | the weight loss was due to an "air" that is given off during heating
 s| He called it fixed air, because it could be locked up in a solid. | lh-black | he called "fixed air", because it could be fixed into a solid substance
+p| 2
 <| lime | Burning limestone was old, and the gas was found by asking what leaves the stone when it is burned. | lh-black | The same air could be extracted from other minerals, such as limestone.
 <| scales | The clue was a loss of weight when the stone was heated. | lh-black | it loses weight, and he found that the weight loss was due to an "air"
 
@@ -117,26 +129,31 @@ s| Priestley got it by heating a red mercury powder with a big lens. | shi-lavoi
 s| A mouse in a closed jar did well in it. | shi-lavoisier | trapping a live mouse within an enclosed jar of it
 s| Scheele in Sweden had found it first and called it fire air, but he printed it late. | lh-scheele | he did not get around to announcing the discovery until 1777
 s| Priestley told Lavoisier in Paris, and Lavoisier gave it its name. | shi-lavoisier | Priestley traveled to Paris in 1774 | shi-lavoisier | the calx instead emitted a particular gas, which Lavoisier named “oxygen.”
-?| Who found it? Scheele had it first but told nobody until 1777, Priestley usually gets the credit, and Lavoisier may have got there himself. | lh-scheele | he did not get around to announcing the discovery until 1777 | lh-scheele | so had Antoine Lavoisier, possibly on his own, with Priestley usually receiving the credit
-<| fixed-air | The first gas known apart from air showed that there is more than one kind of air, and the search for others began with it. | shi-priestley | was first identified in 1755 by Joseph Black (1728–1799) ... Priestley devised several methods to produce fixed air
+?| Who found it? Scheele had it first and wrote about it to Lavoisier, but he printed it only in 1777, Priestley usually gets the credit, and Lavoisier may have got there himself. | lh-scheele | he did not get around to announcing the discovery until 1777 | lh-scheele | so had Antoine Lavoisier, possibly on his own, with Priestley usually receiving the credit | w:Carl Wilhelm Scheele | Scheele wrote about his findings to Lavoisier who was able to see the significance of the results.
+p| 3
 <| polished-lens | The heat that drove the gas out was made with a big burning lens. | shi-lavoisier | Priestley heated a calx of mercury using a large burning lens.
 <| gas-trough | Priestley caught the new gas in a pneumatic trough when he heated mercury oxide. | tc-priestley-aps | heating a sample of mercuric oxide using a pneumatic trough
+<| fire-metal-mercury | Heating the red mercury powder lets the new air escape. | w:Joseph Priestley | Priestley is credited with his independent discovery of oxygen by the thermal decomposition of mercuric oxide, having isolated it in 1774.
+<| helped by: fixed-air | The first gas known apart from air showed that there is more than one kind of air, and the search for others began with it. | shi-priestley | was first identified in 1755 by Joseph Black (1728–1799) ... Priestley devised several methods to produce fixed air
 
-@lavoisier | Conservation of mass | 1789 | 1789 | Paris | chem | Weigh everything before and after, the gases too, and the sums agree.
+@lavoisier | Conservation of mass | 1789 | 1774 to 1789 | Paris | chem | Weigh everything before and after, the gases too, and the sums agree.
 a| Nothing is lost
 =| shi-lavoisier | matter can neither be created nor destroyed, only transformed | shi-lavoisier | carefully weighing all components in a chemical reaction, including the gasses
 x| The conservation of mass is a law of nature: when one stuff turns into another, the weight at the end is the same as at the start. | w:Conservation of mass | the mass of the chemical components before the reaction is equal to the mass of the components after the reaction
 x| Before, people thought that a burning metal gives something off, and then it was a puzzle why it got heavier. | shi-lavoisier | metals like lead and tin weighed more when they were burned: according to phlogiston theory they should have lost phlogiston
 x| The French chemist Antoine Lavoisier weighed everything, the gases too, and showed that oxygen had joined the metal and made it heavier. | shi-lavoisier | carefully weighing all components in a chemical reaction, including the gasses | shi-lavoisier | oxygen combined with the metal, increasing its mass | w:Antoine Lavoisier | was a French nobleman and chemist
 x| The law led to the way chemists still write down such changes. | w:Antoine Lavoisier | which led to the development of the balanced physical and chemical reaction equations that are used today
-d| shi-lavoisier | Title page of Traité Élémentaire de Chimie by Antoine-Laurent Lavoisier, 1789. 
+d| shi-lavoisier | Title page of Traité Élémentaire de Chimie by Antoine-Laurent Lavoisier, 1789.  | t-p-hilditch-430 | In 1774 he heated tin in a closed vessel and found the weight to be exactly the same before and after the process
 d| shi-lavoisier | a well-equipped laboratory at the Paris Arsenal
 t| found
 s| People had said that a burning thing gives something off. | shi-lavoisier | released phlogiston into the air as it burned
 s| Lavoisier showed that a burned metal gets heavier, because it takes up oxygen. | shi-lavoisier | oxygen combined with the metal, increasing its mass
 s| He also showed that water is not a simple stuff, but hydrogen and oxygen. | shi-lavoisier | He proved that water was composed of hydrogen and oxygen
-<| oxygen | Things that burn take up oxygen from the air, so its weight had to be counted before the sums agreed. | shi-priestley | Lavoisier quickly came to see that Priestley’s new air was one of the gasses that made up the atmosphere
+p| 3
 <| scales | It all rests on careful weighing of everything before and after. | shi-lavoisier | Lavoisier’s new chemistry emphasized precise measurements of weight
+<| blown-glass | A closed glass vessel let nothing get away, not even the gases. | w:Antoine Lavoisier | carefully weighed the reactants and products of a chemical reaction in a sealed glass vessel so that no gases could escape
+<| gas-trough | A pneumatic trough caught the gases, so that they could be measured too. | w:Antoine Lavoisier | used a pneumatic trough, a set of balances, a thermometer, and a barometer
+<| helped by: oxygen | Things that burn take up oxygen from the air, so its weight had to be counted before the sums agreed. | shi-priestley | Lavoisier quickly came to see that Priestley’s new air was one of the gasses that made up the atmosphere
 
 @soda-works | Leblanc process (soda from salt) | 1791 | 1791 | Saint-Denis, France | chem | Common salt becomes the soda that glass and soap makers need.
 =| shi-soda | he reacted salt (sodium chloride) with sulfuric acid ... and then added limestone and charcoal to produce ... the much-desired soda ash | ebsco-leblanc | essential to the manufacture of glass, paper, and soap
@@ -151,9 +168,10 @@ s| Until then soda came mostly from the ash of burned plants and seaweed, and th
 s| France bought most of its soda from Spain. | ebsco-leblanc | France obtained most of its soda from Spain
 s| The French academy of sciences offered a prize for a way to make it from salt. | shi-soda | offered a large prize for “the simplest and most economical method” for producing soda ash from common salt
 s| War took all his acid, the state took his works, and Leblanc killed himself in 1806. | shi-soda | In 1794 his still idle plant was seized and his patent suspended. ... committed suicide in 1806 | shi-soda | All sulfuric acid supplies went toward the war effort
+p| 3
 <| sulphuric-acid | The first step is salt and strong sulfuric acid. | ebsco-leblanc | He reacted common salt with concentrated sulfuric acid
 <| salt | Salt is the raw material. | shi-soda | he reacted salt (sodium chloride) with sulfuric acid
-<| lime | Limestone and charcoal were added to the product of salt and acid, and that finished the soda. | shi-soda | then added limestone and charcoal
+<| charcoal | Charcoal, baked with the salt and the limestone, turns them to soda. | shi-soda | then added limestone and charcoal
 
 @splitting-water | Electrolysis of water | 1800 | 1800 | London | chem | Two wires from a battery turn water into hydrogen and oxygen.
 a| Splitting with current
@@ -169,8 +187,11 @@ t| made
 s| It happened only weeks after the first battery. | w:Electrolysis of water | Alessandro Volta invented the voltaic pile, while a few weeks later
 s| Humphry Davy built bigger batteries and pulled out new metals such as potassium and sodium. | shi-davy | He constructed increasingly large batteries, which he used to isolate and name several chemical elements, including potassium, sodium
 ?| Two Dutchmen had already sent sparks through water in 1789, but from a spark machine and not a steady current. | w:Electrolysis of water | In 1789, Jan Rudolph Deiman and Adriaan Paets van Troostwijk used an electrostatic machine to make electricity | lh-nicholson | Electrolysis was first announced in the July 1800 issue of Nicholson’s Journal | w:Adriaan Paets van Troostwijk | was a Dutch businessman and an amateur chemist
+p| 3
 <| steady-current: battery | The battery gave the steady current that splits water into two gases. | w:Voltaic pile | the first electrical battery that could continuously provide an electric current to a circuit | lh-nicholson | shortly after Alessandro Volta announced the invention of the Voltaic pile
-<| lavoisier | It had been shown what water is made of, so the two gases made sense. | shi-lavoisier | He proved that water was composed of hydrogen and oxygen
+<| fire-metal-wire | Two brass wires carry the current from the battery into the water, and gas bubbles up at one. | nicholson-1809 | they caused the ends of two brass wires, coming from the two ends of the pile, to be immersed in water
+<| glass-tube | A chemist who repeated the test kept the water in a glass tube with a wire at each end. | nicholson-1809 | He employed a glass tube, filled with water, having a cork at each end, through which wires of silver were passed
+<| helped by: chemistry-hydrogen | It had been shown that water is made of hydrogen and oxygen, so the two gases made sense. | shi-lavoisier | He proved that water was composed of hydrogen and oxygen
 
 @atoms | Dalton's atomic theory | 1808 | 1808 | Manchester, England | chem | Each element has its own kind of atom, and each kind has its own weight.
 a| Atoms with weights
@@ -187,9 +208,11 @@ s| John Dalton was a schoolmaster who kept a weather diary all his life. | shi-d
 s| Air led him to atoms. | shi-dalton | Dalton arrived at his view of atomism by way of meteorology
 s| Many of his weights were wrong, because he thought water was one hydrogen and one oxygen. | lh-dalton | he assumed that water is HO and ammonia is NH ... many of the relative weights were wrong
 W| 2,200 | Atoms were an idea without numbers. They began to work only when chemists could weigh what goes into a compound. | lh-dalton | it was all a very vague idea | lh-dalton | recent discoveries about the pressure of gases and proportions in compounds could only be explained
-<| lavoisier | Chemists had learned to weigh all that goes in and comes out, and atoms with weights came out of such numbers. | shi-lavoisier | carefully weighing all components in a chemical reaction, including the gasses
-<| oxygen | The idea came from how oxygen joins with nitrogen, only in fixed steps of weight. | lh-dalton | when two elements, such as nitrogen and oxygen, combine to form two different compounds
-<| gas-law | What had been found out about the pressure of gases was a clue that led to atoms with weights. | lh-dalton | recent discoveries about the pressure of gases
+p| 1 idea
+<| scales | Careful weighing showed how much of each stuff joins with another, and Dalton worked out his atoms from such numbers. | w:John Dalton | his own precise measurements of combining ratios | shi-lavoisier | carefully weighing all components in a chemical reaction | w:Atomic theory | Dalton's system was based on relative weights
+<| helped by: lavoisier | Chemists had learned to weigh all that goes in and comes out, and atoms with weights came out of such numbers. | shi-lavoisier | carefully weighing all components in a chemical reaction, including the gasses
+<| helped by: oxygen | The idea came from how oxygen joins with nitrogen, only in fixed steps of weight. | lh-dalton | when two elements, such as nitrogen and oxygen, combine to form two different compounds
+<| helped by: gas-law | What had been found out about the pressure of gases was a clue that led to atoms with weights. | lh-dalton | recent discoveries about the pressure of gases
 
 @match | Match | 1826 | 1826 to 1827 | Stockton, England | chem | A stick with a dry chemical tip bursts into flame when it is scraped.
 =| stockton-walker | it "spluttered and caught fire" | stockton-walker | the friction head was added to the stick by dipping
@@ -203,7 +226,10 @@ s| John Walker, a chemist, scraped his mixing stick on the hearth and it caught 
 s| He sold them at a hundred for one shilling and twopence, with a piece of sandpaper. | stockton-walker | at 1s 2d (6 new pence) per 100 in a tin case with piece of sandpaper to ignite them
 s| He took no patent, and others copied him. | stockton-walker | John Walker did not patent his invention as he thought it would benefit mankind | stockton-walker | other inventors were not so benevolent and did protect their
 s| Later matches used yellow phosphorus, which rotted the jaws of the people who made them. | rsc-phosphorus | match workers of developing yellow phosphorus-induced necrosis of the jaw bone (phossy jaw)
-<| percussion-cap | He seems to have been mixing a paste for gun caps. | stockton-walker | perhaps as material to be used in percussion caps for the gun trade
+p| 2
+<| stone-build-shaped-wood | The stick is a thin splint of wood. | stockton-walker | 3 inch splints of wood were soon substituted
+<| chemistry-sulfur | The first match heads held sulfur, and the tip grew out of an older match of that kind. | w:Match | The head of the match consisted of a mixture of potassium chlorate, sulfur, gum arabic and sugar | w:Match | Having mixed his percussion powder with a Chancel match
+<| helped by: percussion-cap | He seems to have been mixing a paste for gun caps. | stockton-walker | perhaps as material to be used in percussion caps for the gun trade
 ~| fire-making | Fire came from flint, steel and tinder in a box, which was slow, so people wanted a quick light. | stockton-walker | the most practical way to generate a flame was to use a tinder box | stockton-walker | created with a flint and steel, would be used to ignite the tinder
 
 @urea | Urea made in a laboratory (Wöhler synthesis) | 1828 | 1828 | Berlin | chem | A substance from living bodies is made in a flask, with no body in it.
@@ -218,7 +244,10 @@ d| w:Friedrich Wöhler | From 1826 to 1831, Wöhler taught chemistry at the Gewe
 t| made
 s| Chemists thought that such substances needed a vital force. | shi-wohler | a “vital force” beyond the understanding of chemists was necessary to explain their existence
 s| Friedrich Wöhler was after a plain salt and got the main solid of urine. | shi-wohler | the ammonium salt of cyanic acid is urea | shi-wohler | when he was attempting to prepare ammonium cyanate
-<| atoms | It has the same atoms as the stuff it was made from, only joined in another way, so the idea of atoms explains it. | shi-wohler | defined not simply by the number and kind of atoms in the molecule but also by the arrangement of those atoms
+p| 2
+<| electric-sal-ammoniac | Sal ammoniac is one of the two salts that were mixed. | w:Urea | prepared urea by treating silver cyanate with ammonium chloride | w:Sal ammoniac | is also the archaic name for the chemical compound ammonium chloride
+<| silver-from-lead | The other salt was made with silver. | w:Urea | prepared urea by treating silver cyanate with ammonium chloride
+<| helped by: atoms | It has the same atoms as the stuff it was made from, only joined in another way, so the idea of atoms explains it. | shi-wohler | defined not simply by the number and kind of atoms in the molecule but also by the arrangement of those atoms
 
 @soda-tower | Solvay process | 1864 | 1864 | Couillet, Belgium | chem | Salt water, ammonia and carbon dioxide make soda, and the ammonia is used again.
 a| Soda in a tower
@@ -233,10 +262,11 @@ s| Ernest Solvay's first plant, in 1861, made soda and then blew up. | shi-soda 
 s| By 1869 it ran well and output had tripled. | shi-soda | by 1869 he had solved his difficulties, and the plant had tripled its production
 s| It gave the world cheap glass and paper. | shi-soda | gave the everyday world cheap glass and paper
 W| 53 | The reaction is said to have been seen in 1811, but a big plant kept breaking down, and its heat and pressure were hard to control. | w:Solvay process | It has been reported that in 1811 French physicist Augustin Jean Fresnel discovered | shi-soda | equipment breakdowns and problems controlling pressures and temperatures
-<| gas-light | The ammonia was waste from works that made gas for lamps. | shi-soda | an uncle, who managed a gasworks | shi-soda | ammonia liquor, a by-product of producing gas from coal
-~| soda-works | Older works had already made a big market for soda, so people wanted a cheaper way to make it. | shi-soda | As the number of Leblanc-process plants grew, so did the demand for soda ash
+p| 2
 <| salt | The salt water in the tower is common salt dissolved in water. | w:Solvay process | a concentrated aqueous solution of sodium chloride (table salt, NaCl) and ammonia
 <| fixed-air | The tower runs on carbon dioxide gas, the gas of the earlier record. | w:Solvay process | carbon dioxide (CO2) passes through a concentrated aqueous solution of sodium chloride
+<| helped by: gas-light | The ammonia was waste from works that made gas for lamps. | shi-soda | an uncle, who managed a gasworks | shi-soda | ammonia liquor, a by-product of producing gas from coal
+~| soda-works | Older works had already made a big market for soda, so people wanted a cheaper way to make it. | shi-soda | As the number of Leblanc-process plants grew, so did the demand for soda ash
 
 @periodic-table | Periodic table | 1869 | 1869 | St Petersburg, Russia | chem | Put the elements in order of weight and their habits come round again.
 =| shi-periodic | Mendeleev succeeded in arranging all known elements into one table.
@@ -246,13 +276,14 @@ x| Mendeleev left gaps for elements that nobody had found yet, and he told ahead
 d| shi-periodic | worked out the “periodic law,” which was first published in papers in 1869
 d| shi-periodic | he was appointed to the chair of chemistry at the University of St
 t| found
-s| More than sixty elements were known, and no system held them. | shi-periodic | more than 60 known elements | shi-periodic | For some time chemists had been trying to devise a logical system of classification
+s| More than sixty elements were known, and no system held them all. De Chancourtois had shown in 1862 that like elements come round again. | shi-periodic | more than 60 known elements | shi-periodic | For some time chemists had been trying to devise a logical system of classification | royal-society-of-434 | de Chancourtois was the first to use a periodic arrangement of all of the known elements
 s| Mendeleev wanted order for a textbook he was writing. | shi-periodic | writing a textbook proved to be the impetus for developing the periodic table
 s| Meyer in Germany was working on the same thing. | shi-periodic | Meyer used atomic weights to arrange 28 elements into 6 families
 s| Doubters came round when new elements turned up and fitted the empty places. | shi-periodic | gradually converted by the independent discovery of elements that fit into the blanks in the tabular arrangement
 W| 61 | Dalton gave atoms their weights in 1808, but chemists were not sure how to find the right ones. A talk at a meeting in Karlsruhe in 1860 cleared the way. | shi-periodic | the Karlsruhe Congress, and both were impressed with Stanislao Cannizzaro’s presentation | shi-periodic | confusion over how to determine atomic weights thwarted their attempts
+p| 1 idea
 <| atoms | It is a list of the elements by the weight of their atoms. | shi-periodic | arranging the elements by atomic weight
-<| splitting-water | The current from batteries had found several of the elements that the table puts in order. | shi-davy | which he used to isolate and name several chemical elements, including potassium, sodium, calcium, and magnesium
+<| helped by: battery | The current from batteries had found several of the elements that the table puts in order. | shi-davy | which he used to isolate and name several chemical elements, including potassium, sodium, calcium, and magnesium
 
 @noble-gas | Argon, the first noble gas | 1894 | 1894 | London | chem | One part in a hundred of the air is a gas that joins with nothing.
 a| Gas that does nothing
@@ -269,8 +300,9 @@ s| The new gas was named argon, the lazy one. | lh-ramsay | named it "argon," th
 s| It had no place in Mendeleev's table, so some refused to believe in it. | lh-ramsay | many chemists, including Mendeleev himself, initially rejected argon as an element
 s| In the end the table got a whole new column. | lh-ramsay | there had been a whole column missing
 W| 109 | Cavendish had a small bubble left over in the 1780s and could not say what it was. | ramsay-1904 | he had obtained a small residue, amounting to not more than 1/125th of the whole | w:Argon | An unreactive gas was suspected to be a component of air by Henry Cavendish in 1785.
+p| 1 from = air | The other gases are taken out of the air, and this one is left. | lh-ramsay | could be used to scrub gases such as nitrogen, oxygen, and carbon dioxide out of the atmosphere to see what was left
 <| oxygen | The gas was found by taking the oxygen and the nitrogen out of air and looking at what was left. | lh-ramsay | could be used to scrub gases such as nitrogen, oxygen, and carbon dioxide out of the atmosphere to see what was left
-<| flame-colours | Its light showed a unique set of lines, which showed that the gas was new. | lh-ramsay | a unique spectrum, and did not react with any other elements
+<| helped by: flame-colours | Its light showed a unique set of lines, which showed that the gas was new. | lh-ramsay | a unique spectrum, and did not react with any other elements
 
 @faience | Egyptian faience (glazed quartz) | -4400 | About 4400 to 4000 BC | Egypt | chem | Beads of soft stone, and later of crushed quartz, are baked until they wear a shiny blue-green skin.
 =| australian-museum | Those faience beads were formed using glazed steatite – a soapstone rich in talc. | w:Egyptian faience | composed of crushed quartz or sand, with small amounts of calcite lime and a mixture of alkalis
@@ -284,8 +316,11 @@ s| Its Egyptian name means the gleaming one. | w:Egyptian faience | literally "t
 s| It stood in for turquoise and for lapis lazuli, which came from far away. | w:Egyptian faience | substitute for blue-green materials such as turquoise, found in the Sinai Peninsula, and lapis lazuli from Afghanistan
 s| It is no clay pot, and it is close to glass. | w:Egyptian faience | Egyptian faience is a non-clay based ceramic | w:Egyptian faience | Glazed composition is related to glass 
 ?| The museum puts a workshop at Abydos at 7,500 years old, which would be older than these beads. Others say that no faience workshop in Egypt has been confirmed. | australian-museum | The earliest evidence of faience production comes from a 7500 years old workshop | w:Egyptian faience | there have been no confirmed workshops found during excavation of ancient Egyptian sites
+p| 4
 <| kiln | Faience has to be fired at 800 to 1,000 degrees, the heat of a kiln. | w:Egyptian faience | indicate that faience is fired in the range of 800–1000 °C
 <| copper-mine | The blue-green of the skin comes from copper. | w:Egyptian faience | often containing copper pigments to create a bright blue-green luster
+<| glass-light-quartz-sand | The body is crushed quartz or sand, pressed into shape. | w:Egyptian faience | a non-clay based ceramic composed of crushed quartz or sand
+<| glass-light-plant-ash | The ash of plants from dry and salty places makes the skin melt and shine. | w:Egyptian faience | was the major source of alkali until the Ptolemaic Period
 
 @soap | Soap | -2500 | About 2500 BC | Girsu, southern Iraq | chem | Fat and the salts of plant ash join into something that lifts grease off wool.
 =| garshana | The alkalis and oils combine together to form the soapy solution which was required to wash the textiles. | soap-time | the chemical reaction between alkalis and fats | soap-time | Alkalis are found in the ashes of burned wood
@@ -298,7 +333,10 @@ t| made
 s| Raw wool is greasy, and dye does not take on it. | soap-time | To properly dye wool, a weaver must remove the lanolin fats from the textiles
 s| Around 2030 BC one fuller's workshop was sent sesame oil, pig fat and an alkali. | garshana | In the present example, the oils listed are sesame oil and pig fat. | garshana | the fulling agents supplied to the workshop of a fuller in Garšana (2032-2026 BC)
 s| It was probably found by accident long before anybody wrote it down. | soap-time | most scholars suspect someone long before Nini first created the reaction accidentally
-<| fire-making | The alkali comes from the ash of burned wood, so people had to make a fire first to get it. | soap-time | Alkalis are found in the ashes of burned wood
+p| 2
+<| glass-light-plant-ash | The ash of burned plants gives the alkali, the stuff that joins with the fat. | garshana | Soda and potash were used from plant and wood ash as the most common washing substances
+<| food-land-pig | Pig fat, or oil from seeds, joins with the ash to make the soap. | garshana | the oils listed are sesame oil and pig fat | garshana | The alkalis and oils combine together to form the soapy solution
+<| helped by: fire-making | The alkali comes from the ash of burned wood, so people had to make a fire first to get it. | soap-time | Alkalis are found in the ashes of burned wood
 ~| woolly-sheep | People had wool to wash before they dyed it, and the oldest writing about soap is about that work. | soap-time | concerns the washing and dyeing of wool
 
 @distilling | Distilling | -1200 | About 1200 BC | Assur, Mesopotamia | chem | A liquid is boiled off and caught again, and it leaves its dirt behind.
@@ -310,9 +348,10 @@ x| The oldest text about it is a recipe for perfume, written on a clay tablet fo
 d| w:Tapputi | As mentioned in a cuneiform tablet dated around 1200 BC, she used flowers, oil, and calamus
 d| w:Tapputi | She was a perfumer active in Assur during the reign of Tukulti-Ninurta I.
 t| made
-s| The first perfumer we know by name is a woman: Tapputi, who made perfume for the king. | tapputi-text | What we know of the first perfumer in the historical record comes from one tablet. | tapputi-text | The tablet describes her perfume as, fit for the king.
+s| Tapputi, a woman who made perfume for the king, is the best-known perfumer of that time. An older record from Girsu already names a perfumer, Lumagula. | tapputi-text | What we know of the first perfumer in the historical record comes from one tablet. | tapputi-text | The tablet describes her perfume as, fit for the king. | cdl-press-210 | SAT 1 49 (Girsu, AS 1/05) ... der Parfümeur (ì-rá-rá) Lumagula.
 s| Her recipe has water, flowers and balsam go through the pot again and again. | w:Tapputi | after adding water and other solvents were distilled and filtered several times
 ?| It may be far older. A jar from Tepe Gawra in Iraq, made some 3,000 years earlier, was read as part of a still. Copies of such pots do work, but that does not prove how the old ones were used. | exarc-gawra | recognized a Late Chalcolithic jar from Tepe Gawra as the lower part of a distilling apparatus | exarc-gawra | verifying the reliability of Levey's hypothesis about the possible function of some vases | tapputi-text | proto-distillation goes back to early Sumer, almost 3,000 years before
+p| 2
 <| pottery | The oldest stills that people found are clay pots, so work with clay made them. | exarc-gawra | recognized a Late Chalcolithic jar from Tepe Gawra as the lower part of a distilling apparatus
 <| fire | The liquid has to be heated over a fire before anything boils off, so someone must keep a fire going. | tapputi-text | You kindle a fire. When the solution is heated
 
@@ -322,7 +361,7 @@ a| White from lead
 x| White lead is a white color for paint, made from the gray metal lead. | lead-white-hal | generally refers to a pigment made of lead carbonate | lead-white-hal | manufacture processes starting from metallic lead
 x| The air above vinegar slowly turns the outside of the metal white, and the white is scraped off. | lead-white-hal | were produced by exposing metallic lead to vinegar vapors | lead-white-hal | collected the pigment by scraping it off the lead substrate
 x| Painters used it because it lasts and hides what is under it. | lead-white-hal | owing to its chemical stability, low solubility in water and organic binders and high opacity
-x| It is poisonous, so in the 20th century it was banned, and whites made from zinc and titanium took its place. | lead-white-hal | Prior being banned because of its toxicity and replaced by zinc and titanium whites in the 20 c.
+x| It is poisonous, so in the 20th century it was banned for most uses, and whites made from zinc and titanium took its place. | lead-white-hal | Prior being banned because of its toxicity and replaced by zinc and titanium whites in the 20 c. | us-consumer-prod-451 | The following products are exempt from the scope of the ban established by part 1303 (no cautionary labeling is required):
 d| beck-lead-white | This production process was first mentioned by Theophrastus in the 4th–3rd centuries BC
 d| beck-lead-white | were employed as cosmetics, eye remedies and white pigment (known as lead white) from the 4th century BC
 t| made
@@ -330,8 +369,11 @@ s| The same white, dug from the ground, was a face paint in old Egypt. | lead-wh
 s| The way of making it hardly changed for two thousand years. | beck-lead-white | was used up to the 19th century with minor modifications
 s| Later makers packed the lead in horse dung, which gives warmth and gas. | lead-white-hal | a source of carbon dioxide was systematically used, typically horse manure | lead-white-hal | the decomposition of manure is exothermic
 s| It is poisonous, and it was the most used white of all until the last century. | lead-white-hal | Prior being banned because of its toxicity ... LW had been by far the most employed white pigments of all times
-<| silver-from-lead | It starts with lead metal, and people smelted lead partly for the silver in its ore. | lead-white-hal | exposing metallic lead to vinegar vapors | w:Lead | Interest in silver helped initiate widespread extraction and use of lead
+s| The United States left artists' paints out of its ban. | us-consumer-prod-451 | The following products are exempt from the scope of the ban established by part 1303 (no cautionary labeling is required):
+p| 2
 <| wine | The metal turns white in the vapor of vinegar, and the vinegar of the Greeks was often wine gone sour. | lead-white-hal | were produced by exposing metallic lead to vinegar vapors | w:Vinegar | The Greeks and Romans frequently used vinegar made from wine
+<| fire-metal-lead | Pieces of lead hang in the vapor, and a white crust grows on them. | lead-white-hal | exposing metallic lead to vinegar vapors
+<| helped by: silver-from-lead | It starts with lead metal, and people smelted lead partly for the silver in its ore. | lead-white-hal | exposing metallic lead to vinegar vapors | w:Lead | Interest in silver helped initiate widespread extraction and use of lead
 
 @alchemy | Alchemist's workshop | 300 | About AD 300 | Panopolis, Egypt | chem | People who want to color and change metals build stills, baths and furnaces, and write down how.
 =| maria-unibo | an alembic called tribikos (τρίβικος), namely a still with three reception vases (bikoi)
@@ -344,9 +386,10 @@ d| maria-unibo | Zosimus of Panopolis
 t| made
 s| Zosimos of Panopolis leaned on the book of an older master, a woman called Maria. | maria-unibo | a Treatise on Furnaces (καµινογραφία) ascribed to Maria
 s| She described a still with three spouts, and a pot that held metal leaf in hot vapor. | maria-unibo | an instrument where metallic leaves were exposed to the vapors of dyeing substances
+p| 2
 <| distilling | One of the tools of the workshop was a still with three pots to catch what drips out. | maria-unibo | namely a still with three reception vases
 <| kiln | The workshop heated its metals in furnaces, closed chambers that hold in the heat as a potter's kiln does. | maria-unibo | He cites a Treatise on Furnaces
-<| fixed-dye | They colored metal with the vapor of dyeing stuffs. | maria-unibo | metallic leaves were exposed to the vapors of dyeing substances
+<| helped by: fixed-dye | They colored metal with the vapor of dyeing stuffs. | maria-unibo | metallic leaves were exposed to the vapors of dyeing substances
 
 @oil-paint | Oil paint | 650 | About AD 650 | Bamiyan, Afghanistan | chem | Color is mixed into an oil that dries hard instead of into egg or glue.
 =| esrf-bamiyan | recently identified drying oils in some of the samples they studied from the Bamiyan caves | physicsworld-bamiyan | the pigments must have been bound with oil | esrf-bamiyan | Protein-based material can indicate the use of hide glue or egg.
@@ -360,7 +403,10 @@ s| Twelve of fifty painted caves have it, perhaps with walnut and poppy seed oil
 s| A writer called Theophilus set down a recipe with linseed oil in about 1125. | eclectic-oil | the work of Theophilus Presbyter | eclectic-oil | in linseed oil medium, in Schedula diversarium artium, dated to about 1125
 s| A painted cross in Gotland has it from about 1180. | eclectic-oil | a painted crucifix from the ancient stave church at Hemse, on the island of Gotland, Sweden, dated to about 1180
 ?| Books used to say that the van Eyck brothers invented it around 1420. That story comes from Vasari, and it is wrong. | eclectic-oil | Vasari claimed that it was the van Eyck brothers who invented oil painting, around 1420 | eclectic-oil | oil paints were in use long before the Northern Renaissance and the likes of the van Eycks
-<| cave-picture | Painting on cave walls is far older, and only the binder of the paint is new. | w:Cave painting | One of the oldest known figurative paintings | physicsworld-bamiyan | when oils were first used to bind pigments
+p| 2
+<| pigment: white-lead | White lead powder gives the paint its white color. | esrf-bamiyan | Within the various pigments, the scientists found a high use of lead whites
+<| chemistry-drying-oil | The oil holds the colored powder together and turns hard in the air. | esrf-bamiyan | using perhaps walnut and poppy seed drying oils
+<| grew out of: cave-picture | Painting on cave walls is far older, and only the binder of the paint is new. | w:Cave painting | One of the oldest known figurative paintings | physicsworld-bamiyan | when oils were first used to bind pigments
 
 @ether | Ether | 1540 | 1540 | Germany | chem | Strong alcohol and strong acid are boiled together into what was called the sweet oil of vitriol.
 =| wfsa-ether | distilled sulfuric acid with fortified wine to create oleum vitrioli dulce (sweet oil of vitriol)
@@ -388,8 +434,12 @@ t| made
 s| Before that it was made in big glass jars, which were dear and broke. | ebsco-roebuck | using fragile glass vessels, leading to high costs and restricted availability
 s| John Roebuck, a doctor, read that this acid does not eat lead. | caveman-acid | he found a passage to the effect that sulfuric acid does not react with lead
 s| Cloth, metals, fertilizer and explosives all came to depend on it. | ebsco-roebuck | its widespread use in industries such as textiles, metals, and later in the production of fertilizers and explosives
-<| gunpowder | It starts from sulfur and saltpeter, which were already being gathered for gunpowder. | caveman-acid | a convert to the fellowship of saltpeter and sulfur | caveman-acid | the government needs sulfur as well as saltpeter if it's going to make gunpowder
-<| lead-pipe | Lead can be made into sheets, as the Romans did for their pipes, and a sheet can line a box. | w:Roman lead pipe inscription | The lead was poured into sheets of a uniform 3 m (10 ft) length | caveman-acid | he lined wooden boxes, or "chambers," with lead foil
+p| 3
+<| chemistry-sulfur | Burning sulfur makes the gas that the chamber turns into acid. | w:Lead chamber process | Sulfur dioxide for the process was provided by burning elemental sulfur
+<| chemistry-saltpeter | Saltpeter heated with acid gives the gas that speeds up the making of the acid. | w:Lead chamber process | nitrogen oxides were produced by the decomposition of niter at high temperature in the presence of acid
+<| fire-metal-lead | Sheet lead lines the big boxes, because it is strong and cheaper than glass. | w:Lead chamber process | sulfuric acid in lead-lined chambers, which were stronger and less expensive and could be made much larger than the glass containers
+<| helped by: gunpowder | It starts from sulfur and saltpeter, which were already being gathered for gunpowder. | caveman-acid | a convert to the fellowship of saltpeter and sulfur | caveman-acid | the government needs sulfur as well as saltpeter if it's going to make gunpowder
+<| helped by: lead-pipe | Lead can be made into sheets, as the Romans did for their pipes, and a sheet can line a box. | w:Roman lead pipe inscription | The lead was poured into sheets of a uniform 3 m (10 ft) length | caveman-acid | he lined wooden boxes, or "chambers," with lead foil
 
 @coal-tar | Coal tar | 1834 | 1834 | Oranienburg, Germany | chem | A chemist takes apart the black waste of the gas works and finds useful things in it.
 =| mcgill-aniline | distilled a sample of coal tar and isolated a liquid with a fishy smell that turned blue
@@ -403,6 +453,8 @@ d| gdch-runge | Runge beginnt 1831 seine Tätigkeit für die Chemische Produkten
 t| made
 s| Friedlieb Runge wanted a factory for dyes made from tar, and nobody listened. | mcgill-aniline | proposed the building of a factory for the manufacture of synthetic dyes and other coal tar products, but the suggestion fell on deaf ears
 s| Nine years later his blue stuff proved to be the same as one made from indigo: aniline. | mcgill-aniline | showed that kyanol and crystalline were one and the same | mcgill-aniline | the common name for the plant that produces indigo
+s| Chemists had found naphthalene in coal tar already in 1819; the date above is when Runge took the tar apart. | us-tariff-commis-208 | The discovery of naphthalene in coal tar was made simultaneously by Garden and Brande in 1819
+p| 2
 <| gas-light | Making gas from coal left heaps of tar, and the chemist took that tar apart. | mcgill-aniline | a thick, black goo called “coal tar” that accumulated in large amounts
 <| distilling | You take the tar apart by heating it and catching what comes off. | mcgill-aniline | distilled a sample of coal tar and isolated a liquid
 
@@ -418,9 +470,10 @@ t| found
 s| Berzelius saw that several odd results were one and the same thing, and he gave it a name. | nobel-catalysis | He termed the phenomenon catalysis.
 s| For decades chemists thought the word was useless. | nobel-catalysis | gradually fell utterly into discredit | nobel-catalysis | Some 50 years later Wilhelm Ostwald carried out a number of studies
 s| Later it was found to be how living bodies work too. | nobel-catalysis | the enzymes, so-called, which are extremely important for the chemical processes within living organisms, act as catalysts
-<| ether | In making ether the acid is not used up, which was one of the first signs that a helper can work unchanged. | ostwald-1909 | had equally found that no consumption of the sulphuric acid occurs during the process
-<| beer | Malt, the sprouted grain that brewers use, was one of the first things seen to bring about such a change: it turns starch into sugar. | ostwald-1909 | the same transformation by malt extract (Kirchhoff, 1814)
-<| sulphuric-acid | A little of this strong acid sets off a change and is all still there at the end. | ostwald-1909 | had equally found that no consumption of the sulphuric acid occurs during the process
+p| 0 idea
+<| helped by: ether | In making ether the acid is not used up, which was one of the first signs that a helper can work unchanged. | ostwald-1909 | had equally found that no consumption of the sulphuric acid occurs during the process
+<| helped by: beer | Malt, the sprouted grain that brewers use, was one of the first things seen to bring about such a change: it turns starch into sugar. | ostwald-1909 | the same transformation by malt extract (Kirchhoff, 1814)
+<| helped by: sulphuric-acid | A little of this strong acid sets off a change and is all still there at the end. | ostwald-1909 | had equally found that no consumption of the sulphuric acid occurs during the process
 
 @stable-rubber | Vulcanized rubber | 1839 | 1839 | Woburn, Massachusetts | chem | Rubber cooked with sulfur no longer melts in summer or cracks in winter.
 a| Rubber that stays rubber
@@ -436,8 +489,10 @@ s| Charles Goodyear is said to have dropped a lump on a hot stove. | lh-goodyear
 s| It took him five more years to get it right and patent it. | lh-goodyear | It took Goodyear 5 years to perfect his process and secure a U.S. patent in 1844.
 ?| Hancock in England got his patent first. He may have worked it out alone, or from samples of Goodyear's rubber. | lh-goodyear | Thomas Hancock discovered vulcanization on his own (or perhaps with the help of a few Goodyear rubber samples | lh-hancock | Charles Goodyear had already discovered vulcanization in the United States | lh-goodyear | he received a British patent a few weeks before Goodyear got his
 W| 3,400 | People in Mexico had rubber that lasts by 1600 BC. Makers in the north began again from nothing, with rubber that melted in the heat. | w:Rubber | Mesoamericans had used stabilized rubber for balls and other objects as early as 1600 BC | ct-goodyear | rubber products that sagged and melted into blobs in extreme temperatures
+p| 2
 <| rubber | It begins with the same tree milk, rubber, which is then cooked with sulfur. | w:Rubber | Charles Goodyear redeveloped vulcanization in 1839, although Mesoamericans had used stabilized rubber
-<| white-lead | Goodyear mixed both sulfur and white lead into the rubber before he heated it, and his patent says that the mixture then no longer goes soft in the sun. | goodyear-patent | combining of sulphur and white lead with the indie-rubber | goodyear-patent | altered in its qualities as not to become softened by the action of the solar ray
+<| chemistry-sulfur | Sulfur is mixed into the rubber, and heat then changes the two together. | w:Vulcanization | the treatment of natural rubber with sulfur and heat
+<| helped by: white-lead | Goodyear mixed both sulfur and white lead into the rubber before he heated it, and his patent says that the mixture then no longer goes soft in the sun. | goodyear-patent | combining of sulphur and white lead with the indie-rubber | goodyear-patent | altered in its qualities as not to become softened by the action of the solar ray
 
 @petri-dye | Mauveine, a purple dye made from coal tar | 1856 | 1856 | London | chem | An eighteen-year-old tries to make quinine out of coal tar and gets purple.
 a| Color from coal
@@ -450,8 +505,12 @@ d| sci-hist-perkin | In 1856, during Easter vacation from London’s Royal Colle
 t| made
 s| William Perkin's teacher was against it, but Perkin built a factory with his father's help. | sci-hist-perkin | Against Hofmann’s recommendation and with the financial support of his father | sci-hist-perkin | In 1857 he opened his factory at Greenford Green
 s| The dye trade grew from it, and so did its near relative, the drug trade. | sci-hist-perkin | the highly innovative chemical industry of synthetic dyestuffs and its near relative, the pharmaceutical industry
+p| 4
 <| coal-tar | The dye was made from the black waste of the gas works. | sci-hist-perkin | the first commercialized synthetic dyestuff—from chemicals derived from coal tar
-<| quinine-bark | He was looking for a way to make the malaria drug, which came only from a tree. | sci-hist-perkin | at that time was derived solely from the bark of the cinchona tree
+<| oil-of-vitriol | Aniline, a stuff from coal tar, was dissolved in sulfuric acid and water. | w:Mauveine | involves dissolving aniline, p-toluidine, and o-toluidine in sulfuric acid and water
+<| fire-metal-chromium | A salt of chromium, potassium dichromate, changed the aniline into the dye. | w:Mauveine | Perkin oxidized aniline using potassium dichromate | w:Potassium dichromate | As with all hexavalent chromium compounds
+<| spirits | Alcohol washed the purple out of the black stuff in the flask. | w:Mauveine | Cleaning the flask with alcohol, Perkin noticed purple portions of the solution
+<| helped by: quinine-bark | He was looking for a way to make the malaria drug, which came only from a tree. | sci-hist-perkin | at that time was derived solely from the bark of the cinchona tree
 
 @carbon-ring | Benzene ring (six carbon atoms) | 1865 | 1865 | Ghent, Belgium | chem | Six carbon atoms can join in a circle, and that explains benzene and its relatives.
 a| Ring of six
@@ -467,9 +526,10 @@ t| found
 s| August Kekulé said that it came to him half asleep, as a snake that bit its own tail. | rocke-kekule | One of the snakes had seized its own tail, and the figure whirled mockingly before my eyes.
 s| German chemists took it up fast, at least as a working tool. | rocke-kekule | was soon adopted by most German chemists, at least as a valuable heuristic convention
 ?| Couper and Loschmidt had drawn other shapes before him, but little was known then to choose between them. | w:Benzene | Archibald Scott Couper in 1858 and Johann Josef Loschmidt in 1861 suggested possible structures | w:Benzene | chemists were unable to adduce appropriate evidence to favor any particular formula
-<| gas-light | Faraday found benzene in 1825 in the oily gas that was made for lamps, and the ring explains it. | rocke-kekule | Michael Faraday isolated the hydrocarbon that would be called benzol or benzene from compressed illuminating gas
-<| coal-tar | Coal tar gave chemists plenty of benzene, the stuff whose six carbon atoms sit in a ring. | w:Benzene | Mansfield began the first industrial-scale production of benzene, based on the coal-tar method
+p| 1 idea
 <| atoms | You cannot draw a ring of atoms before you count atoms. | w:Benzene | Kekulé's symmetrical ring could explain these curious facts, as well as benzene's 1:1 carbon-hydrogen ratio
+<| helped by: gas-light | Faraday found benzene in 1825 in the oily gas that was made for lamps, and the ring explains it. | rocke-kekule | Michael Faraday isolated the hydrocarbon that would be called benzol or benzene from compressed illuminating gas
+<| helped by: coal-tar | Coal tar gave chemists plenty of benzene, the stuff whose six carbon atoms sit in a ring. | w:Benzene | Mansfield began the first industrial-scale production of benzene, based on the coal-tar method
 
 @celluloid | Celluloid | 1869 | 1869 | Albany, New York | chem | Cotton, acid and camphor make a plastic that softens with heat and can be molded.
 =| hyatt-patent | the material is easily softened byheat, and may be molded into any desirable form | w:Nitrocellulose | plasticizing the nitrocellulose with camphor
@@ -485,8 +545,11 @@ s| The patent warns that the mix must stay damp, or it burns or blows up. | hyat
 d| hyatt-patent | both of Albany, in the county of Albany and State of New York
 t| made
 ?| Alexander Parkes in England had made much the same stuff years earlier, but his firm went bankrupt. | w:Celluloid | was made in 1855 in Birmingham, England, by Alexander Parkes | shi-plastics | The first synthetic polymer was invented in 1869 by John Wesley Hyatt | w:Celluloid | his firm went bankrupt due to scale-up costs
-<| old-world-cotton | The raw material of the plastic is cotton. | shi-plastics | By treating cellulose derived from cotton fiber with camphor
+p| 4
+<| plant-fiber: old-world-cotton | The raw material of the plastic is cotton. | shi-plastics | By treating cellulose derived from cotton fiber with camphor
 <| sulphuric-acid | Cotton is first soaked in two strong acids. | w:Nitrocellulose | uses a mixture of nitric acid and sulfuric acid to convert cellulose into nitrocellulose
+<| strong-acids | Nitric acid turns the cotton fibers into nitrocellulose, the base of the plastic. | w:Celluloid | This is achieved by exposing the cellulose fibers to an aqueous solution of nitric acid
+<| chemistry-camphor | Camphor mixed in makes the stiff cotton stuff soft enough to mold. | w:Celluloid | it was the Hyatt brothers who recognized the value of camphor and its use as a plasticizer for cellulose nitrate
 
 @bakelite | Bakelite, a plastic | 1907 | 1907 | Yonkers, New York | chem | Two chemicals, phenol and formaldehyde, are cooked into a hard solid that stands heat and stops current.
 =| lh-baekeland | phenol and formaldehyde, to combine to form a hard, heat-resistant, acid-resistant substance that could be molded into any desired shape | lh-baekeland | the further advantage of having an extremely high resistance to electrical current
@@ -497,10 +560,12 @@ x| Unlike celluloid, another plastic, it was well suited to being made by machin
 d| lh-baekeland | Baekeland in 1907 discovered how to get two chemicals, phenol and formaldehyde, to combine
 d| w:Bakelite | It was developed by chemist Leo Baekeland in Yonkers, New York, in 1907
 t| made
-s| Leo Baekeland was after a stand-in for shellac, a varnish that comes from beetles. | shi-baekeland | shellac, which at that time was made from the shells of Asian lac beetles
-s| It was the first plastic with nothing from nature in it. | shi-plastics | the first fully synthetic plastic, meaning it contained no molecules found in nature
+s| Leo Baekeland was after a stand-in for shellac, a varnish that comes from scale insects, tiny bugs that live on trees. | shi-baekeland | shellac, which at that time was made from the shells of Asian lac beetles | us-department-of-389 | a scale insect that feeds on host trees
+s| It was the first fully man-made plastic, though makers often mixed its resin with natural things such as wood flour or cotton. | shi-plastics | the first fully synthetic plastic, meaning it contained no molecules found in nature | harry-lintsen-et-388 | The phenol resin resulting from the reaction was then mixed with different fillers such as wood flour, asbestos fibre, cotton fabrics
 s| It went into insulators, pot handles, kitchen knobs and radios. | lh-baekeland | used for insulators, pot handles, kitchen-stove knobs, radios
+p| 2
 <| coal-tar | One of the two chemicals is phenol, which was found in coal tar. | w:Phenol | who extracted it (in impure form) from coal tar
+<| chemistry-formaldehyde | The other chemical is formaldehyde, a gas with a sharp smell, and heat and pressure join the two. | w:Bakelite | By controlling the pressure and temperature applied to phenol and formaldehyde, he produced a hard moldable material
 ~| power-station | Homes on the new electric mains were in want of something that stops the current, so people wanted such a plastic. | shi-plastics | a natural electrical insulator, to meet the needs of the rapidly electrifying United States
 ~| celluloid | Celluloid had shown what a plastic is good for, but it did not suit machines, so people wanted a new one. | shi-plastics | heat resistant, and, unlike celluloid, ideally suited for mechanical mass production
 ~| shellac | Shellac was costly and in great demand, so chemists looked for a copy of it, and Baekeland began by trying to make one. | tc-henryford-bakelite | industrial chemists sought substitutes for shellac and hard rubber | tc-sciencehistory-baekeland | His first objective was to find a replacement for shellac | tc-ebsco-baekeland | an artificial shellac, as he knew there would be a wide market for any reasonably priced substitute for shellac
@@ -518,8 +583,9 @@ t| found
 s| Friedrich Reinitzer was a botanist and was only asking what cholesterol does in plants. | kent-lc | While studying the function of cholesterol in plants, Friedrich Reinitzer, an Austrian botanist
 s| He sent some to Otto Lehmann in Aachen, who had a microscope with a heater in it. | w:Liquid crystal | he wrote to Otto Lehmann, at that time a Privatdozent in Aachen | kent-lc | using his state-of-the-art microscope with a gas heating stage
 s| Much later the stuff went into flat screens. | w:Liquid crystal | useful in applications in displays (notably Liquid-crystal displays), sensors, and soft robotics
-<| microscope | Watching the stuff melt under a microscope showed crystals in the cloudy part. | kent-lc | Through his careful observations of the melting of the substance using his state-of-the-art microscope | w:Liquid crystal | Lehmann examined the intermediate cloudy fluid, and reported seeing crystallites.
-<| polarised-light | The stuff was heated and looked at in polarized light, which shows up crystals. | w:Liquid crystal | He was able to make observations in polarized light, and his microscope was equipped with a hot stage
+p| 0 from = cholesterol | The stuff that melts twice was made out of cholesterol, a fatty stuff. | w:Liquid crystal | examined the physico-chemical properties of various derivatives of cholesterol
+<| helped by: microscope | Watching the stuff melt under a microscope showed crystals in the cloudy part. | kent-lc | Through his careful observations of the melting of the substance using his state-of-the-art microscope | w:Liquid crystal | Lehmann examined the intermediate cloudy fluid, and reported seeing crystallites.
+<| helped by: polarised-light | The stuff was heated and looked at in polarized light, which shows up crystals. | w:Liquid crystal | He was able to make observations in polarized light, and his microscope was equipped with a hot stage
 
 @liquid-air | Liquid air | 1895 | 1895 | Munich, Germany | chem | Air is squeezed, cooled and let out again and again until it drips.
 =| linde-patent | processes for producing very low temperatu res, especially for the purpose of liqucfying gases or mixtures of the same, such as atmospheric air | w:Hampson–Linde cycle | introduced regenerative cooling, a positive-feedback cooling system
@@ -530,18 +596,20 @@ x| To make it, air is squeezed and let out through a valve, and that makes it co
 d| w:Hampson–Linde cycle | Hampson on 23 May 1895 and Linde on 5 June 1895 
 d| linde-patent | CARL LINDE OF MUNICH, GERMANY
 t| made
-s| Two men found the same way within two weeks: William Hampson in England and Carl von Linde in Germany. | w:Hampson–Linde cycle | William Hampson and Carl von Linde independently filed for patents of the cycle in 1895
+s| Two men found the same way within two weeks: William Hampson in England and Carl von Linde in Germany. Small amounts of liquid air had been made before, as by Olszewski in 1891, who got 200 cubic centimeters. | w:Hampson–Linde cycle | William Hampson and Carl von Linde independently filed for patents of the cycle in 1895 | popular-science-385 | As early as 1891 Olszewski obtained as much as two hundred cubic centimetres of liquid air by this method
 s| When the liquid warms up, nitrogen leaves first, so what stays behind is richer and richer in oxygen. | linde-patent | the nitrogen is first evaporated on volatilizing the liquefied mixture, so that the mixture will become richer in oxygen
 W| 43 | Joule and Thomson saw in the 1850s that air grows cooler when it rushes out through a valve. Linde needed a long double pipe that lets the cold add up. | linde-patent | made by Joule and Thomson more than forty years ago that atmospheric air when discharged through a valve | linde-patent | These'pi'pes should be of great length-say one hundred meters
-<| freezing-machine | A cooler run on cold brine or liquid ammonia chills the air first. | linde-patent | consisting of a coil cooled by suitable means, such as cold brine or liquid ammonia
+p| 2
+<| power-air-compressor | The compressor squeezes the air, again and again. | linde-patent | delivering it to the suction of the compressor | w:Hampson–Linde cycle | The gas is sent back to the compressor
+<| power-heat-exchanger | Two long pipes, one inside the other, let the cold air going out chill the air coming in. | linde-patent | of two coiled pipes, one within the other | w:Hampson–Linde cycle | the cooler gas leaving the last stage cools the gas going to the last stage
+<| helped by: freezing-machine | A cooler run on cold brine or liquid ammonia chills the air first. | linde-patent | consisting of a coil cooled by suitable means, such as cold brine or liquid ammonia
 ~| oxygen | Air is partly oxygen, and making it liquid was a way to take the oxygen out. | linde-patent | the method of separating the components of atmospheric air | linde-patent | oxygen, although having a boiling-point higher than nitrogen
-<| heat-is-work | It rests on careful measuring of heat and work, which had shown that air cools when it is let out. | linde-patent | made by Joule and Thomson more than forty years ago
 
 @contact-acid | Contact process (sulfuric acid) | 1879 | 1879 | Muldenhütten, Germany | chem | Gas from burnt ore goes over platinum, which gets it ready to become very strong acid.
 a| Acid with a catalyst
 =| w:Contact process | Platinum was originally used as the catalyst for this reaction | w:Contact process | a more economical process for producing concentrated sulfuric acid
 x| The contact process is a way to make strong sulfuric acid, which factories use above all to make fertilizer. | w:Contact process | a more economical process for producing concentrated sulfuric acid | w:Sulfuric acid | It is most commonly used in fertilizer manufacture
-x| The older way used rooms lined with lead, and the acid that came out of them was only about one third acid. | w:Lead chamber process | Sulfuric acid produced in the reaction chambers is limited to about 35% concentration | w:Lead chamber process | upon the lead walls
+x| The older way used rooms lined with lead, and the acid that came out of them was only about two thirds acid. | w:Lead chamber process | Sulfuric acid produced in the reaction chambers is limited to about 35% concentration | w:Lead chamber process | upon the lead walls | w:Lead chamber process | large chambers lined with sheet lead where the gases are sprayed down with water and chamber acid (62–70% sulfuric acid)
 x| Makers of the new dyes from coal tar could not do without strong acid. | gdch-contact | Für die Synthese der Teerfarbstoffe aber war konzentrierte Schwefelsäure oder, wenn die Synthese wie im Falle des Alizarinrots über einen Sulfonierungsschritt führte, sogar Oleum unerlässlich
 x| The name comes from the gas touching the catalyst, the stuff that makes it change. | w:Contact process | It is named for the "contact" of the sulfur dioxide and oxygen with the catalyst
 d| gdch-contact | Undoubtedly the first commercial contact plant was working in 1879 at Muldenhuetten.
@@ -550,7 +618,10 @@ s| Clemens Winkler, a professor in Freiberg, worked out the basics in his labora
 s| BASF then grew so big in it that by 1895 the first plant could no longer make money. | gdch-contact | Nur ein Jahr später waren die Preise so weit gefallen, dass sich auch in Muldenhütten kein Geld mehr mit Oleum verdienen ließ.
 s| The new way made strong acid for less than the lead boxes. | w:Contact process | a more economical process for producing concentrated sulfuric acid than the previous lead chamber process
 W| 48 | A vinegar maker in Bristol patented the idea in 1831. But even a little arsenic in the gas weakens or kills the platinum, so cleaning the gas was the hard part. | gdch-contact | Schon 1831 hatte der Essigfabrikant Peregrine Phillips (1800-1888) aus Bristol ein englisches Patent | gdch-contact | Der Platinkontakt indes wird schon durch geringe Arsenmengen beeinträchtigt bzw. völlig unwirksam.
-<| catalyst | The platinum is there as a catalyst, a helper that is not used up. | w:Contact process | Platinum was originally used as the catalyst for this reaction
+p| 2
+<| fire-metal-platinum | The gas touches very fine platinum, which makes it join with oxygen. | gdch-contact | Als Kontaktsubstanz wählte Winkler Platin | w:Contact process | Platinum was originally used as the catalyst for this reaction
+<| materials-pyrite | Ore with much pyrite in it is roasted, and the sulfur gas that comes out is turned into acid. | gdch-contact | spanische Rio-Tinto-Erze, die vergleichsweise arsenarm sind | w:Riotinto-Nerva mining basin | Among the minerals extracted from Riotinto were copper and pyrite
+<| helped by: catalyst | The platinum is there as a catalyst, a helper that is not used up. | w:Contact process | Platinum was originally used as the catalyst for this reaction
 ~| sulphuric-acid | The lead boxes were costly and weak, so makers wanted a better way to make strong acid. | w:Contact process | than the previous lead chamber process
 
 @chromatography | Chromatography | 1903 | 1903 | Warsaw | chem | Leaf juice runs down a tube of chalk, and its colors part into bands.
@@ -568,7 +639,11 @@ s| Chemists turned it down, and then forgot it for 25 years. | lh-tsvet | it was
 s| It came back in the 1930s, long after he had died. | lh-tsvet | Beginning in the 1930s, column chromatography was rediscovered
 s| Tsvet took over a column method that chemists had first used to separate the parts of petroleum. | w:History of chromatography | the new methods of column fractionation that had been developed in the 1890s for separating the components of petroleum
 ?| Others had been close. Runge and Schönbein had used filter paper for something like it years before. | nobel-1952-chem | several investigators, among them Runge, Schönbein, and Goppelsroeder, had used filter paper for a kind of chromatographic analysis | nobel-1952-chem | It was discovered in 1906 by the Russian-Polish Michael Tsvett
-<| paper | The idea came from filter paper: some liquids washed leaf colors out of the paper and others did not. | w:History of chromatography | He found the same pattern as from leaf extractions | w:History of chromatography | Tsvet applied his observations with filter paper extraction to the new methods of column fractionation
+p| 3
+<| chemistry-chalk | Fine white chalk fills the tube and holds some of the leaf colors longer than others. | lh-tsvet | passed the solution through a column of ground calcium carbonate (chalk)
+<| glass-tube | A narrow tube of glass holds the chalk, so the colored bands can be seen. | tswett-1906 | calcium carbonate which is firmly pressed into a narrow glass tube
+<| oil-refinery | Petroleum ether, a thin liquid from crude oil, carries the leaf colors down through the chalk. | tswett-1906 | If a petroleum ether solution of chlorophyll filters through a column | w:Petroleum ether | is the petroleum fraction consisting of aliphatic hydrocarbons
+<| helped by: paper | The idea came from filter paper: some liquids washed leaf colors out of the paper and others did not. | w:History of chromatography | He found the same pattern as from leaf extractions | w:History of chromatography | Tsvet applied his observations with filter paper extraction to the new methods of column fractionation
 
 @cellophane | Cellophane | 1908 | 1908 | Thaon, France | chem | Wood is dissolved and set again as a thin, clear sheet.
 a| Clear film
@@ -583,6 +658,7 @@ t| made
 s| Jacques Brandenberger saw wine spill on a tablecloth and wanted a cloth that does not stain. | shi-cellophane | early experiments in making waterproof fabric began after he watched a spilled glass of wine stain a tablecloth
 s| His film was too stiff for cloth, but it was plainly good for other things. | shi-cellophane | an adhesive film that proved too stiff to use on fabric but had obvious potential for more novel uses
 s| Damp still went through it until DuPont added a lacquer in 1927. | w:Cellophane | Following the introduction of moisture-proof Cellophane in 1927, sales tripled between 1928 and 1930 | w:Cellophane | developing a nitrocellulose lacquer that, when applied to Cellophane, made it moisture-proof
+p| 2
 <| viscose | It is the same thick liquid that makes viscose thread, let out through a slit. | shi-cellophane | Using liquid viscose, Brandenberger created an adhesive film | w:Cellophane | The solution is then extruded through a slit | w:Cellophane | the viscose solution is extruded through a spinneret, to form cellulose filaments
 <| sulphuric-acid | A bath of acid turns the thick liquid back into a solid sheet. | w:Cellophane | extruded through a slit into a bath of dilute sulfuric acid and sodium sulfate to reconvert the viscose into a cellulose film
 
@@ -599,8 +675,9 @@ t| thought
 s| Søren Sørensen worked in a laboratory paid for by a brewery. | shi-sorensen | directed the chemical department of the Carlsberg Laboratory, which was supported by the beer company of the same name
 s| Nobody had an agreed way to say how acid a thing is. | shi-sorensen | Until Sørensen developed the pH scale, there was no widely accepted way of expressing hydrogen ion concentrations
 s| He also gave a set of colored liquids, so anybody could compare. | museion-ph | by applying a series of organic substances that shift colour depending on acidity, the pH of an unknown solution could be determined
+p| 1 idea
 <| logarithms | The number is a logarithm, which squeezes a huge range of sourness into a short scale from 0 to 14. | shi-sorensen | the negative logarithm of hydrogen ion concentration
-<| battery | The new electrical way of measuring acid used the current of an electric cell. | shi-sorensen | current generated in an electrochemical cell by ions migrating
+<| helped by: battery | The new electrical way of measuring acid read the voltage of an electric cell, and no current flowed through it. | shi-sorensen | current generated in an electrochemical cell by ions migrating | chemistry-intern-545 | the pH of an unknown solution (X) is obtained from the potential, E (measured in potentiometric conditions; i.e., null current)
 
 @crystal-x-ray | X-ray crystallography | 1912 | 1912 to 1913 | Munich, Germany, and Leeds, England | chem | X-rays bounce off a crystal and leave dots that tell where each atom sits.
 a| Seeing where atoms sit
@@ -615,8 +692,10 @@ t| made
 s| Max von Laue reasoned that if X-rays are waves, a crystal should break them into a pattern. | lh-laue | hypothesized that if X-rays are electromagnetic waves, and if crystals have a regular lattice-like structure
 s| A father and son called Bragg used such patterns to map crystals, table salt among them. | lh-whbragg | They were able to work out the physical structure of sodium chloride (table salt) and a few other simple structures. | lh-whbragg | working with his son William Lawrence
 s| In 1953 it helped to show the shape of DNA. | lh-whbragg | including, most notably, that of DNA in 1953
+p| 3
 <| x-ray | The rays that fall on the crystal come out of an X-ray tube. | nobel-1915 | The rays falling on the crystal were produced by X-ray tubes
-<| film | The dots were caught on photographic film. | lh-lawrence | X-rays were bounced off a slab of rock salt and directed at a piece of photographic film
+<| light-keeper: film | The dots were caught on photographic film. | lh-lawrence | X-rays were bounced off a slab of rock salt and directed at a piece of photographic film
+<| chemistry-vitriol | The first crystal in the X-rays was copper sulfate, the blue kind of vitriol. | w:X-ray crystallography | shine a beam of X-rays through a copper sulfate crystal | w:Copper(II) sulfate | Older names for the pentahydrate include blue vitriol
 
 @titanium-white | The whitest paint | 1916 | 1916 | Fredrikstad, Norway, and Niagara Falls, US | chem | An iron ore gives a white paint that is not poisonous.
 =| wip-titanium | digesting titanium ores with sulfuric acid | wip-titanium | Most importantly, it was not poisonous.
@@ -640,9 +719,10 @@ t| found
 s| Hermann Staudinger's fellow chemists thought that such stuff was only small molecules in a clump. | shi-staudinger | entities of low molecular weight that sometimes “aggregated” to display characteristics like those found in the polymers rubber and polystyrene
 s| They took a long time to agree. | shi-staudinger | But the world of chemistry took a long time to agree with him.
 s| A Swedish machine that spins samples very fast helped to prove him right. | shi-staudinger | ultracentrifuge spinning samples at 100,000 times the force of gravity gave further evidence of the high molecular weights
-<| rubber | The idea grew from the study of rubber, because its molecules had been measured and were very heavy. | w:Hermann Staudinger | Zurich, Staudinger began research in the chemistry of rubber, for which very high molecular weights had been measured
-<| carbon-ring | The ring of six had helped to show how atoms join up inside a molecule, and the long chains build on that. | nobel-1953 | the work of the German Kekulé and the Dutchman van ‘t Hoff, knowledge was gained of important principles in the architecture of the molecules
-<| crystal-x-ray | X-ray pictures of natural stuffs hinted at long chains. | shi-staudinger | X-ray crystallographic evidence of the structures of various natural polymers suggested that such macromolecules might exist
+p| 0 idea
+<| helped by: rubber | The idea grew from the study of rubber, because its molecules had been measured and were very heavy. | w:Hermann Staudinger | Zurich, Staudinger began research in the chemistry of rubber, for which very high molecular weights had been measured
+<| helped by: carbon-ring | The ring of six had helped to show how atoms join up inside a molecule, and the long chains build on that. | nobel-1953 | the work of the German Kekulé and the Dutchman van ‘t Hoff, knowledge was gained of important principles in the architecture of the molecules
+<| helped by: crystal-x-ray | X-ray pictures of natural stuffs hinted at long chains. | shi-staudinger | X-ray crystallographic evidence of the structures of various natural polymers suggested that such macromolecules might exist
 
 @pvc | Soft vinyl (PVC) | 1926 | 1926 | Akron, Ohio | chem | A useless hard plastic is cooked in a heavy liquid and comes out soft and stretchy.
 =| invent-semon | by heating PVC in a solvent, he discovered a substance that was both flexible and elastic
@@ -653,16 +733,19 @@ d| invent-semon | In 1926, Waldo Semon, newly employed at The BF Goodrich Compan
 t| made
 s| Waldo Semon was after a glue to stick rubber to metal. | invent-semon | to create an adhesive for bonding rubber to metal
 s| People then thought PVC was worth no more than rubbish. | lemelson-semon | considered to be no more valuable than refuse
-s| Now it is the second best selling plastic in the world. | invent-semon | decades later PVC has become the world's second-best selling plastic
+s| Now it is the third most widely used plastic in the world. | invent-semon | decades later PVC has become the world's second-best selling plastic | pvc-information-478 | PVC is the third most widely used plastic in the world, after polyethylene (PE) and polypropylene (PP).
 s| His patent already sees it as the skin on electric wire. | semon-patent | very useful in insulating electric wire
-<| chlorine-bleach | More than half of this plastic is chlorine, a gas that chemists had learned to make for bleaching cloth. | w:Polyvinyl chloride | About 57% of the mass of PVC is chlorine
+p| 2
+<| chemistry-chlorine | More than half of the weight of this plastic is chlorine. | w:Polyvinyl chloride | About 57% of the mass of PVC is chlorine
+<| chemistry-acetylene | The gas that turns into this plastic was made from acetylene, by a way found in 1912. | w:Vinyl chloride | patented a means to produce vinyl chloride from acetylene and hydrogen chloride
+<| helped by: salt | The chlorine in it is made from salt water. | w:Chlorine | Elemental chlorine is commercially produced from brine by electrolysis
 
-@safe-coolant | Gas for the fridge | 1930 | 1930 | Dayton, Ohio | chem | A gas that cools as well as the old ones but does not burn or poison anybody.
-=| smithsonian-midgley | freon could be breathed by people and wasn't flammable
+@safe-coolant | Gas for the fridge | 1930 | 1930 | Dayton, Ohio | chem | A gas that cools as well as the old ones and does not burn, and is far safer, though breathing too much of it can still make a person pass out.
+=| smithsonian-midgley | freon could be breathed by people and wasn't flammable | niosh-cdc-405 | dizziness, tremor, asphyxia, unconsciousness, cardiac arrhythmias, cardiac arrest
 d| ebsco-midgley | Midgley announced the discovery at a meeting of the American Chemical Society held in Atlanta, Georgia, in April, 1930
 d| ebsco-midgley | Midgley, who was working at Dayton, Ohio, with the challenge to develop such a new gas
 s| The fridges of the 1920s ran on dangerous gases, and sometimes they leaked. | smithsonian-midgley | they used dangerous gases that sometimes leaked
-s| Thomas Midgley's team had an answer in three days. | ebsco-midgley | This astonishingly successful research project was completed in three days.
+s| Thomas Midgley's team had an answer in three days in 1928, and it was made public in 1930. | ebsco-midgley | This astonishingly successful research project was completed in three days. | ashrae-404 | Clorofluorocarbon refrigerants synthesized by General Motors Research Lab team of Thomas Midgley | ashrae-404 | Announced publicly in 1930
 s| To show that it was safe, he breathed it in and blew out a candle with it. | ebsco-midgley | He inhaled deeply of its vapors and exhaled gently into a jar containing a burning candle.
 s| In 1974 two chemists saw that the gas drifts up and eats the ozone layer. | nobel-1995 | in 1974, when Mario Molina and Sherwood Rowland published their widely noted Nature article on the threat to the ozone layer 
 ?| A story often told says that a leaking fridge killed more than a hundred people in a Cleveland hospital in 1929. The Encyclopedia of Cleveland History puts it down to burning X-ray film. | smithsonian-midgley | One leak from a refrigerator at a hospital in Cleveland, Ohio, in 1929 killed more than a hundred people. | case-cleveland | it is believed that nitro-cellulose x-ray film, exposed to heat from an unguarded 100-watt incandescent light bulb, released smoke and poisonous gases
@@ -683,8 +766,9 @@ s| Dale Kleist was trying to stick glass blocks together by spraying melted glas
 s| It did not stick, but a shower of fine threads came out. | iandt-fiberglass | got a shower of ultrafine, threadlike fibers
 s| The same company already sold glass thread in air filters. | iandt-fiberglass | Owens-Illinois filters went on the market in early 1932 | iandt-fiberglass | to make glass-fiber air filters for ventilating equipment
 W| 90 | A dress of glass thread was made in 1842, but the thread was stiff, it broke, and nobody could make it in bulk. | iandt-fiberglass | As early as 1842 a British silk weaver made a dress from glass fibers | iandt-fiberglass | It was hard to make them thin enough to be completely flexible, and no reliable method of mass production existed.
+p| 1 from | Melted glass is blown into fine threads. | iandt-fiberglass | high-pressure steam or compressed air is blown on them
 <| glass | It is plain glass, pulled thin. | iandt-fiberglass | Anyone who has melted and stretched a glass rod in chemistry class has made fiberglass.
-<| strong-steam | A jet of strong steam tears the melted glass into threads. | iandt-fiberglass | high-pressure steam or compressed air is blown on them
+<| helped by: steam-boiler | A jet of strong steam tears the melted glass into threads. | iandt-fiberglass | high-pressure steam or compressed air is blown on them
 
 @polyethylene | Polyethylene | 1933 | 1933 | Northwich, England | chem | A gas is squeezed until it turns into a white wax, the stuff of plastic bags.
 =| w:Polyethylene | Upon applying extremely high pressure (several hundred atmospheres) to a mixture of ethylene and benzaldehyde they again produced a white, waxy material. | rsc-polythene | Low density polythene is used for things like polythene bags
@@ -700,12 +784,15 @@ s| Their machine had leaked, and the bit of oxygen that got in had done it. | ed
 s| In the war it was a secret, used inside radar sets. | rsc-polythene | During World War II, polythene was used in radar sets, and was placed on the secret list.
 s| Household things came only in the late 1940s. | rsc-polythene | Polythene began to be used for household goods only in the late 1940s. 
 ?| A German chemist had made the same stuff by accident in 1898, but from a different chemical. | w:Polyethylene | first synthesized by the German chemist Hans von Pechmann, who prepared it by accident in 1898 while investigating diazomethane | rsc-polythene | Eric Fawcett and Reginald Gibson discovered the polymerisation of ethene by accident on 24th March 1933.
-<| oxygen | A little oxygen has to be there, and too much makes it blow up. | polythene-patent | If more than the critical amount of oxygen is present the temperature rises locally in the gas
+p| 2
+<| chemistry-ethylene | Ethylene is the light gas that joins up into long chains of plastic. | w:Polyethylene | The ingredient or monomer is ethylene (IUPAC name ethene), a gaseous hydrocarbon with the formula C2H4.
+<| chemistry-pressure-vessel | A strong closed vessel squeezes the gas to hundreds of times air pressure, until white wax forms. | w:Polyethylene | Upon applying extremely high pressure (several hundred atmospheres) to a mixture of ethylene and benzaldehyde they again produced a white, waxy material.
+<| helped by: oxygen | A little oxygen has to be there, and too much makes it blow up. | polythene-patent | If more than the critical amount of oxygen is present the temperature rises locally in the gas
 
 @made-rubber | Synthetic rubber | 1930 | 1930 to 1937 | Germany and the US | chem | Simple chemicals join into long chains that bounce like the rubber of the tree.
 a| Rubber from a factory
 =| shi-carothers | chloroprene, which spontaneously polymerized to produce a rubberlike solid
-x| Synthetic rubber is rubber that a factory makes from oil, while other rubber comes from the sap of a tree. | w:Synthetic rubber | is made from petroleum chemicals unlike other rubber that comes from chemicals in tree sap
+x| Synthetic rubber is rubber that a factory makes from chemicals, often from oil but for early neoprene from coal, limestone and water, while other rubber comes from the sap of a tree. | w:Synthetic rubber | is made from petroleum chemicals unlike other rubber that comes from chemicals in tree sap | mrs-bulletin-407 | Neoprene is manufactured from ... made from coal, limestone, and water.
 x| Bicycle tires made people want more and more rubber, and Germany wanted to make its own, so as not to depend on other countries. | w:Synthetic rubber | created increased demand for rubber | evonik-buna | prepare the German economy for wartime production and make it more or less independent of foreign supplies
 x| The tiny parts of a liquid join into very long ones, and the liquid becomes solid and stretchy. | shi-carothers | a new liquid compound, chloroprene, which spontaneously polymerized to produce a rubberlike solid | w:Polymer | very large molecules, or macromolecules, that are constituted by many repeating subunits
 x| It also stands heat and oil better than rubber from the tree. | w:Synthetic rubber | superior to natural rubbers in two major respects: thermal stability, and resistance to oils
@@ -716,9 +803,12 @@ s| In the US it was neoprene, which cost more but beat tree rubber at some jobs.
 s| In Germany it was Buna, for tires. | evonik-buna | It was originally used exclusively in the tire industry.
 s| Germany wanted it so as not to depend on other countries in a war. | evonik-buna | prepare the German economy for wartime production and make it more or less independent of foreign supplies 
 ?| A team at Bayer in Germany had already made a rubber in 1909. The date here is that of neoprene, the first to sell well. | w:Synthetic rubber | In 1909, a team headed by Fritz Hofmann, working at the Bayer laboratory in Elberfeld, Germany, succeeded in polymerizing isoprene, making the first synthetic rubber. | shi-carothers | became the first commercially successful, though never inexpensive, specialty rubber
-<| stable-rubber | Rubber from a factory is cooked with sulfur too, just as the rubber of the tree is, so that it lasts. | buna-patent | vulcanized in the presence of a finely divided soot variety
-<| giant-molecules | The chemist who led the work set out to build very long chains, the giant molecules. | shi-staudinger | Wallace Carothers’s work creating various synthetic polymers at DuPont gave further credence to the macromolecular hypothesis
-<| soap | One of the German kinds is made as tiny drops in soapy water, with a soap to hold them. | buna-patent | the mixture is emulsified by means of a solution of 15 parts of an emulsifying agent (for example, sodium stearate
+p| 2
+<| chemistry-acetylene | The American kind starts from the gas acetylene, whose small molecules are joined in pairs. | w:Chloroprene | acetylene is dimerized to give vinyl acetylene | w:Neoprene | Collins focused on monovinyl acetylene
+<| chemistry-salt-acid | The gas of hydrochloric acid joins with it and makes the liquid that turns into rubber. | w:Neoprene | allowed it to react with hydrogen chloride gas, manufacturing chloroprene
+<| helped by: stable-rubber | Rubber from a factory is cooked with sulfur too, just as the rubber of the tree is, so that it lasts. | buna-patent | vulcanized in the presence of a finely divided soot variety
+<| helped by: giant-molecules | The chemist who led the work set out to build very long chains, the giant molecules. | shi-staudinger | Wallace Carothers’s work creating various synthetic polymers at DuPont gave further credence to the macromolecular hypothesis
+<| helped by: soap | One of the German kinds is made as tiny drops in soapy water, with a soap to hold them. | buna-patent | the mixture is emulsified by means of a solution of 15 parts of an emulsifying agent (for example, sodium stearate
 
 @non-stick | Teflon | 1938 | 1938 | New Jersey, US | chem | A gas goes missing inside a steel bottle and leaves a white powder that nothing sticks to.
 =| shi-plunkett | to have very low surface friction so that most other substances would not adhere to it
@@ -728,11 +818,14 @@ x| It is made from a gas whose small molecules link up into very large ones and 
 d| shi-plunkett | at the DuPont Company’s Jackson Laboratory in 1938, was an accidental invention
 d| w:Polytetrafluoroethylene | he was working in Chemours Chambers Works plant in New Jersey for DuPont
 t| made
-s| Roy Plunkett opened the valve and nothing came out, but the bottle was as heavy as before. | shi-plunkett | none of the gas came out—yet the cylinder weighed the same as before
+s| Plunkett's helper, Jack Rebok, opened the valve and nothing came out, but the bottle was as heavy as before. | shi-plunkett | none of the gas came out—yet the cylinder weighed the same as before | american-heritag-411 | when he opened the valve on the TFE container, nothing came out.
 s| So they opened the bottle up. | shi-plunkett | They opened it and found a white powder
 s| Its first job was in the making of the atom bomb, because it stood up to fluorine. | shi-plunkett | Its first use was fulfilling the requirements of the gaseous diffusion process of the Manhattan Project for materials that could resist corrosion by fluorine
-<| safe-coolant | It turned up by accident when a chemist was working on new gases for fridges. | shi-plunkett | Plunkett’s first assignment at DuPont was researching new chlorofluorocarbon refrigerants
-<| scales | The weight was the clue that the bottle was not empty. | shi-plunkett | yet the cylinder weighed the same as before
+p| 2
+<| chemistry-fluorspar | The fluorine in the plastic comes from this mineral. | w:Polytetrafluoroethylene | consisting wholly of carbon and fluorine | w:Fluorite | which is the intermediate source of most fluorine-containing fine chemicals
+<| iron | The iron wall of the closed gas bottle helped the small molecules join into long ones. | w:Polytetrafluoroethylene | with the iron from the inside of the container having acted as a catalyst at high pressure
+<| helped by: safe-coolant | It turned up by accident when a chemist was working on new gases for fridges. | shi-plunkett | Plunkett’s first assignment at DuPont was researching new chlorofluorocarbon refrigerants
+<| helped by: scales | The weight was the clue that the bottle was not empty. | shi-plunkett | yet the cylinder weighed the same as before
 
 @epoxy | Epoxy glue | 1938 | 1938 | Zurich, Switzerland | chem | A plastic resin sets hard with heat and grips glass.
 =| castan-patent | They adhere very well to glass, porce- | castan-patent | They harden quickly at temperatures between
@@ -746,7 +839,9 @@ t| made
 s| Pierre Castan thought of false teeth and billiard balls. | castan-patent | electro-technical articles, billiard balls, dentures
 s| Sylvan Greenlee in the US took out patents of his own. | epoxy-europe | Sylvan Greenlee in the United States following suit by developing and patenting epoxy resins
 ?| Paul Schlack in Germany had made something like it four years earlier, but for treating cloth. | epoxy-europe | uncovered the crosslinking of epoxides with amines, giving birth to high-molecular polyamine derivatives for textile auxiliaries | epoxy-europe | Pierre Castan, saw the immense potential of epoxy compounds in producing plastic products
+p| 2
 <| coal-tar | One half of the glue is made from phenols, which a chemist found in coal tar. | castan-patent | the product of reaction, in alkaline solution, of a phenol having at least two phenolic hydroxy groups | w:Phenol | who extracted it (in impure form) from coal tar
+<| chemistry-lye | In a bath of strong lye the first two chemicals join into the resin. | castan-patent | are dissolved in 2 gramme-molecules of a 20% solution of caustic soda
 
 @silicone | Silicone | 1943 | 1943 | Michigan and New York State | chem | Part glass and part plastic, it stands heat and still bends.
 =| paint-silicones | higher thermal stability than plastics and more flexibility than glass
@@ -762,7 +857,10 @@ s| Its first big job was to keep sparks from jumping between the wires of high-f
 s| A cheap way to make it was found at General Electric in 1940. | paint-silicones | he invented the direct synthesis of methyl chlorosilanes from a reaction of methyl chloride gas and elemental silicon in the presence of copper
 s| General Electric wanted to see what it could do for electric motors. | paint-silicones | determining what benefits silicone resins could provide to electric motors
 W| 39 | Frederic Kipping made it in 1904 and saw only sticky messes. | paint-silicones | he reported in 1904 the first silicone polymers and described them as “sticky messes with no particular use.”
-<| catalyst | The cheap way needs copper to help, as a catalyst. | ptonline-silicone | reacting methyl chloride with elemental silicon using copper as a catalyst
+p| 2
+<| chemistry-silicon | Silicon atoms are in the long chains that make up silicone. | paint-silicones | Silicones represent a class of compounds that are based on silicon
+<| fire-metal-magnesium | Magnesium helped to fix groups of carbon atoms to the silicon. | w:James Franklin Hyde | by using Grignard's magnesium-containing reagent | ptonline-silicone | the Grignard reagent utilizes magnesium
+<| helped by: catalyst | The cheap way needs copper to help, as a catalyst. | ptonline-silicone | reacting methyl chloride with elemental silicon using copper as a catalyst
 
 @detergent | Detergent | 1946 | 1933 to 1946 | Cincinnati, Ohio | chem | A washing powder that does not leave scum in hard water.
 =| acs-tide | it cleaned clothes in hard water without leaving curds
@@ -774,28 +872,32 @@ d| acs-tide | P&G began test marketing Tide in October 1946 in six cities
 d| acs-tide | Procter & Gamble headquarters in Cincinnati, Ohio
 t| made
 s| In the First World War Germans had no soap, and one cloth mill washed with the gall of cattle. | acs-tide | when Germans were unable to obtain soap—German chemists had visited a little textile plant that used bile from slaughtered cattle
-s| An American soap maker saw what came of that and bought the rights. | acs-tide | P&G was then free to develop and market alkyl sulfates as synthetic detergents in the household and laundry fields
+s| An American soap maker saw what came of that and bought the rights. The first man-made detergent had been made in Germany in 1916; the dates above are of the American ones. | acs-tide | P&G was then free to develop and market alkyl sulfates as synthetic detergents in the household and laundry fields | american-cleanin-819 | 1916, when the first synthetic detergent was developed in Germany in response to a
 s| An early strong mix cleaned well but left shirts like sandpaper. | acs-tide | it left the shirt feeling like sandpaper
 s| Dick Byerly went on for years after he had stopped telling his bosses. | acs-tide | long since given up putting this [Product X work] in his weekly report
-~| soap | Soap leaves scum in hard water, so people wanted a washing powder that does not. | acs-tide | traditional soaps did not work well in hard water, where they deposited a residue of scum, or curds
+p| 3
 <| catalyst | It is made from fat, turned into an alcohol with the help of a catalyst. | acs-tide | was producing saturated fatty alcohols by catalytic hydrogenation
+<| contact-acid | The alcohol from the fat is joined with a sulfur gas, the one that sulfuric acid is made from, so it can wash. | w:Tide (brand) | creating an alkyl sulfate-based detergent | w:Sodium dodecyl sulfate | Dodecyl alcohol is sulfated using sulfur trioxide
+<| phosphorus | A salt with phosphorus in it takes the hardness out of the water. | w:Tide (brand) | the optimal builder was sodium tripolyphosphate | w:Sodium triphosphate | industrial jargon for a water softener
+~| soap | Soap leaves scum in hard water, so people wanted a washing powder that does not. | acs-tide | traditional soaps did not work well in hard water, where they deposited a residue of scum, or curds
 
-@magnetic-fingerprint | Nuclear magnetic resonance (NMR) | 1946 | 1946 | California and Massachusetts | chem | In a strong magnet, the hearts of atoms answer to one radio note, and each kind has its own.
+@magnetic-fingerprint | Nuclear magnetic resonance (NMR) | 1946 | 1945 to 1946 | California and Massachusetts | chem | In a strong magnet, the hearts of atoms answer to one radio note, and each kind has its own.
 a| Atoms that answer a radio
 =| nobel-1952-phys | each kind of atom and its isotopes have a sharply defined and characteristic nuclear frequency
 x| Nuclear magnetic resonance is an effect in nature, not a machine: the centers of atoms, held in a strong magnet, take in radio waves and send out a signal. | w:Nuclear magnetic resonance | nuclei in a strong constant magnetic field | w:Nuclear magnetic resonance | could absorb RF energy when placed in a magnetic field | w:Nuclear magnetic resonance | respond by producing an electromagnetic signal
-x| Each center acts like a tiny spinning top that wobbles. | nobel-1952-phys | in the manner of the top, the gyroscope, which spins and precesses about the perpendicular
+x| Many centers act like tiny spinning tops that wobble, but some have no spin and give no signal. | nobel-1952-phys | in the manner of the top, the gyroscope, which spins and precesses about the perpendicular | ut-health-san-an-487 | not all nuclei yield an observable NMR signal
 x| So one can put a thing between the poles of a magnet and find out with radio waves which atoms are in it. | nobel-1952-phys | we can in any object placed between the poles of an electromagnet seek out and examine with radio waves all the various kinds of atom
 x| Chemists use it to learn how molecules, which are atoms joined together, are built. | w:Nuclear magnetic resonance | widely used to determine the structure of organic molecules in solution
-d| aps-nmr | MRI technology is based on nuclear magnetic resonance in liquids and solids, first reported in 1946.
+d| aps-nmr | MRI technology is based on nuclear magnetic resonance in liquids and solids, first reported in 1946. | edwin-d-becker-486 | December 15, 1945, they observed the first N M R signal | edwin-d-becker-486 | In early January 1946, they observed a signal from the hydrogen nuclei in a sample of liquid water
 d| aps-nmr | At the Massachusetts Institute of Technology, Edward Purcell, Henry Torrey, and Robert Pound | aps-nmr | Felix Bloch, William Hansen, and Martin Packard of Stanford University in California
 t| found
-s| Two teams found it in the same year, one with a block of wax and one with a spoonful of water. | aps-nmr | filled an electromagnetic cavity with almost a liter of solid paraffin | aps-nmr | set a vessel containing about two cubic centimeters of water in an adjustable magnetic field
+s| Two teams found it within weeks, one with a block of wax in December 1945 and one with a spoonful of water in January 1946. | aps-nmr | filled an electromagnetic cavity with almost a liter of solid paraffin | aps-nmr | set a vessel containing about two cubic centimeters of water in an adjustable magnetic field | edwin-d-becker-486 | December 15, 1945, they observed the first N M R signal | edwin-d-becker-486 | In early January 1946, they observed a signal from the hydrogen nuclei in a sample of liquid water
 s| Isidor Rabi had done it before, but only with thin beams of atoms. | aps-nmr | Rabi and his collaborators experimented on beams of nuclei passing through magnetic fields
 s| Hospital scanners came out of it. | aps-nmr | eventually led to magnetic resonance imaging (MRI)
-<| radio | The atoms are found by sending radio waves through them. | aps-nmr | The team then sent waves at a fixed radio frequency (RF) into the cavity
-<| radar | One of its finders had worked on radar in the war, and what he learned there about radio waves led him to it. | w:Nuclear magnetic resonance | Purcell had worked on the development of radar during World War II | w:Nuclear magnetic resonance | laid the foundation for his discovery of NMR in bulk matter
+p| 1 idea
 <| ideas-nucleus | It is the heart of the atom, the nucleus, that answers the radio note. | w:Nuclear magnetic resonance | NMR results from specific magnetic properties of certain atomic nuclei.
+<| helped by: radio | The atoms are found by sending radio waves through them. | aps-nmr | The team then sent waves at a fixed radio frequency (RF) into the cavity
+<| helped by: radar | One of its finders had worked on radar in the war, and what he learned there about radio waves led him to it. | w:Nuclear magnetic resonance | Purcell had worked on the development of radar during World War II | w:Nuclear magnetic resonance | laid the foundation for his discovery of NMR in bulk matter
 
 @molecular-sieve | Molecular sieve (a crystal full of holes) | 1950 | 1949 to 1954 | Tonawanda, New York | chem | A stone is grown with holes so even that it lets small molecules in and keeps big ones out.
 =| pmc-zeolite | exclude molecules too large to enter the pores and admit smaller ones
@@ -810,7 +912,10 @@ s| It first cleaned oxygen out of argon. | pmc-zeolite | the first synthetic zeo
 s| Later it helped to make gasoline, and it went into washing powder and double windows. | pmc-zeolite | has improved insulated windows, automobile air-conditioning, refrigerators, air brakes on trucks, laundry detergents | pmc-zeolite | as hydrocarbon-conversion catalysts in 1959
 s| It came from a firm that sold the gases of the air and wanted an easier way to part them. | wiley-zeolite | to initiate studies in zeolite synthesis in search of new approaches for separation  and puriﬁcation of air
 W| 193 | The natural stone was described in 1756. Growing such stones to order began in earnest only in the late 1940s. | wiley-zeolite | The history of zeolites began in 1756 when the Swedish mineralogist Cronstedt discovered the | pmc-zeolite | synthesis of small-port mordenite at high temperatures and pressures heralded the era of synthetic zeolites
-<| crystal-x-ray | Each new crystal is known by the pattern that X-rays make when they bounce off its atoms. | wiley-zeolite | The discoverer of a synthetic species based on a characteristic X-ray powder diffraction pattern
+p| 2
+<| fire-metal-alumina | Alumina, a white powder, brings the aluminum into the crystal. | w:Zeolite | The principal raw materials used to manufacture zeolites are silica and alumina
+<| glass-light-quartz-sand | Silica, the stuff of quartz sand, builds the rest of the crystal. | w:Zeolite | The principal raw materials used to manufacture zeolites are silica and alumina | w:Silicon dioxide | commonly found in nature as quartz
+<| helped by: crystal-x-ray | Each new crystal is known by the pattern that X-rays make when they bounce off its atoms. | wiley-zeolite | The discoverer of a synthetic species based on a characteristic X-ray powder diffraction pattern
 
 @plastic-by-catalyst | Low-pressure plastic (Ziegler-Natta catalyst) | 1953 | 1953 to 1954 | Mülheim, Germany, and Milan, Italy | chem | With the right metal compounds, a gas turns into strong plastic without being squeezed.
 a| Plastic at low pressure
@@ -824,10 +929,13 @@ d| shi-ziegler | the Institute for Coal Research at Mülheim, in what would beco
 t| made
 s| It took only a few days of what Karl Ziegler called an almost dramatic course of events. | ziegler-lecture | observed-during only a few days of an almost dramatic course of events
 s| The new plastic was stiffer and stood more heat. | ziegler-lecture | not only has a better resistance to elevated temperatures and a higher density, but is also more rigid
-s| Within months Giulio Natta in Milan did the same with another gas and got polypropylene. | natta-lecture | At the beginning of 1954 we succeded in polymerizing propylene
-<| polyethylene | It makes the same plastic as before, which had needed 1,000 to 2,000 times the pressure of the air. | ziegler-lecture | was being prepared under pressures of 1000-2000 atmospheres
+s| Within months Giulio Natta in Milan did the same with another gas and got polypropylene. Two chemists at Phillips Petroleum had found a similar way about a year earlier. | natta-lecture | At the beginning of 1954 we succeded in polymerizing propylene | shi-ziegler | Robert Banks and J. Paul Hogan of Phillips Petroleum had discovered a similar process about a year earlier
+p| 3
 <| catalyst | It all hangs on the helper, a catalyst that is easy to prepare. | ziegler-lecture | ethylene gas will polymerize very rapidly with certain catalysts that are extremely easy to prepare
-<| crystal-x-ray | X-rays had shown how atoms sit in crystals, and one of its makers used them to study how substances are built. | natta-lecture | At that time I began to apply X-ray study of the structures of crystals
+<| chemistry-ethylene | Ethylene is the gas whose small pieces join into the long chains of the plastic. | ziegler-lecture | ethylene gas will polymerize very rapidly with certain catalysts
+<| aluminium | A liquid with aluminum in it is one half of the catalyst that Ziegler mixed. | ziegler-lecture | prepared by mixing aluminium triethyl, or diethyl aluminium chloride, with titanium tetrachloride
+<| grew out of: polyethylene | It makes the same plastic as before, which had needed 1,000 to 2,000 times the pressure of the air. | ziegler-lecture | was being prepared under pressures of 1000-2000 atmospheres
+<| helped by: crystal-x-ray | X-rays had shown how atoms sit in crystals, and one of its makers used them to study how substances are built. | natta-lecture | At that time I began to apply X-ray study of the structures of crystals
 
 @made-diamond | Synthetic diamond | 1953 | 1953 and 1954 | Stockholm, Sweden, and Schenectady, New York | chem | Carbon with a little metal is squeezed and heated until it turns into diamond.
 a| Diamond from a press
@@ -844,23 +952,28 @@ s| A Swedish electrical company did it first, but told nobody until General Elec
 s| At General Electric, the polishers sent one lump back because it was ruining their wheel. | scifri-diamond | they were unable to polish his sample because it was destroying the polishing wheel
 s| Tracy Hall got his with an older kind of press and had to sit down. | scifri-diamond | using an older bit of technology, a high-pressure press called a belt | scifri-diamond | Indescribable emotion overcame me and I had to find a place to sit down!
 ?| Two men at General Electric have a claim. Strong's run began on 8 December 1954. Hall's came on 16 December, but he could do it again. | scifri-diamond | On the evening of 8 December 1954, Herbert Strong began Experiment 151 | scifri-diamond | On 16 December 1954, Hall performed a similar experiment by himself ... verified his original results rather decisively
+p| 2
 <| hard-metal | The press squeezed with anvils made of hard metal, tungsten carbide. | w:Synthetic diamond | The GE team used tungsten carbide anvils within a hydraulic press | diamond-patent | cemented carbide which comprises 94 percent tungsten carbide and 6 percent cobalt
-<| crystal-x-ray | X-rays proved that the stones were diamond. | scifri-diamond | Subsequent X-ray analysis confirmed that the diamonds in question were, in fact, laboratory made.
+<| word-signal-graphite | Graphite is the carbon that goes into the press and turns into diamond. | diamond-patent | Diamonds were formed from graphite and iron by filling a cylindrical graphite tube
+<| helped by: crystal-x-ray | X-rays proved that the stones were diamond. | scifri-diamond | Subsequent X-ray analysis confirmed that the diamonds in question were, in fact, laboratory made.
 
 @clean-exhaust | Catalytic converter | 1975 | 1975 | US | chem | Car fumes pass through a ceramic honeycomb with a skin of platinum and come out far cleaner.
 a| Catalyst in the exhaust
 =| utah-converter | routes exhaust through a ceramic substrate coated with a catalytic washcoat that can contain platinum, palladium and/or rhodium
 x| A catalytic converter is a part of a car's exhaust that turns harmful gases from the engine into less harmful ones. | w:Catalytic converter | converts toxic gases and pollutants in exhaust gas from an internal combustion engine into less-toxic pollutants
 x| Inside is a ceramic block, which is hard like a dinner plate, with many narrow channels and a thin coat of metals such as platinum. | corning-converter | a honeycomb-like component with about 200 tubular channels | utah-converter | a ceramic substrate coated with a catalytic washcoat that can contain platinum
-x| The fumes flow through it, and at the metal they change into carbon dioxide, nitrogen and water. | utah-converter | routes exhaust through a ceramic substrate | utah-converter | to convert toxic gases in exhaust to carbon dioxide, nitrogen and water
+x| The fumes flow through it, and at the metal they change into carbon dioxide and water; converters made from about 1980 also cut down the nitrogen oxides. | utah-converter | routes exhaust through a ceramic substrate | utah-converter | to convert toxic gases in exhaust to carbon dioxide, nitrogen and water | us-environmental-577 | Oxidation converters are the early generation of converters that were designed to reduce hydrocarbons (HC) and carbon monoxide (CO).
 x| In the 1950s and 60s, factories and new cars had covered cities with smog, a dirty haze. | corning-converter | Decades of industrial growth and new cars on the road | corning-converter | created blankets of smog over cities in the U.S. and other developed countries during the 1950s and 60s
 d| corning-converter | the converter would be required equipment for all vehicles by 1975
 t| made
 s| In 1970 the law asked for nine tenths less dirt from new cars within five years. | corning-history | The 1970 Act required a 90% reduction in emissions from new cars by 1975, with no exceptions
 s| The honeycomb is pressed through a brass die and has about 200 tubes in each square inch. | corning-converter | they created a brass die to extrude the material into a honeycomb-like component with about 200 tubular channels, or cells, per square inch
 s| Cars also had to run on gasoline without lead. | corning-history | automakers had to design vehicles that could run on unleaded gasoline 
-?| Eugene Houdry had worked on one for cars from the mid-1950s and held a patent. The date here is when the law made new cars need one. | w:Catalytic converter | In the mid-1950s, he began research to develop catalytic converters for gasoline engines used on cars | corning-converter | the converter would be required equipment for all vehicles by 1975
-<| catalyst | The metal in the thin coat does the work as a catalyst. | utah-converter | coated with a catalytic washcoat
+?| Eugene Houdry had worked on one for cars from the mid-1950s and held a patent. The date here is when the law set limits that most new cars could meet only with one. | w:Catalytic converter | In the mid-1950s, he began research to develop catalytic converters for gasoline engines used on cars | corning-converter | the converter would be required equipment for all vehicles by 1975 | honda-576 | This was the first production auto engine to meet the 1975 EPA standard without a catalytic converter
+p| 2
+<| fire-metal-platinum | A very thin coat of platinum makes the harmful gases change when they touch it. | utah-converter | coated with a catalytic washcoat that can contain platinum, palladium and/or rhodium
+<| stone-build-clay | The block with the narrow channels is formed from a mix with clay in it and then baked hard. | cordierite-patent | orienting the clay platelets in a consistently planar orientation in a formed batch prior to firing | w:Catalytic converter | The cordierite ceramic substrate used in most catalytic converters was invented by Rodney Bagley, Irwin Lachman, and Ronald Lewis
+<| helped by: catalyst | The metal in the thin coat does the work as a catalyst. | utah-converter | coated with a catalytic washcoat
 ~| car | Car fumes dirtied the air, so people wanted a way to clean them, and the exhaust catalyst cleans up after the engine. | corning-history | to reduce carbon monoxide and hydrocarbons from car exhaust by 90%
 
 @carbon-ball | Buckyball (60 carbon atoms) | 1985 | September 1985 | Houston, Texas | chem | Sixty carbon atoms close up into a ball with the pattern of a football.
@@ -876,9 +989,11 @@ t| found
 s| Harold Kroto had come to find out about carbon in the gas between stars. | nobel-1996 | analysing gas in space, both in stellar atmospheres and in interstellar gas clouds
 s| Some welcomed it, and some did not believe it. | nobel-1996 | had a mixed reception – both criticism and enthusiastic acceptance
 s| In 1990 others made enough to work with, using an electric arc between two graphite rods. | nobel-1996 | for the first time produced isolable quantities of C60 by causing an arc between two graphite rods to burn in a helium atmosphere
+p| 3
 <| laser | A laser turns the carbon to gas. | nobel-1996 | directing an intense pulse of laser light at a carbon surface
+<| word-signal-graphite | The carbon came from a turning disk of graphite. | w:Buckminsterfullerene | A solid rotating graphite disk was used as the surface from which carbon was vaporized using a laser beam
+<| chemistry-helium | A stream of helium carries the hot carbon atoms while they join into balls. | nobel-1996 | The released carbon atoms are mixed with a stream of helium gas and combine to form clusters
 ~| radio-telescope | Astronomers wanted to know what gas in space is made of, and radio telescopes had shown them signs of it. | nobel-1996 | thanks to the growth of radioastronomy can be used for analysing gas in space
-<| noble-gas | The carbon has to cool in a gas that does nothing to it, helium. | nobel-1996 | The released carbon atoms are mixed with a stream of helium gas
 
 @graphene | Graphene | 2004 | October 2004 | Manchester, England | chem | A sheet of carbon only one atom thick is peeled off with sticky tape.
 a| One layer of pencil
@@ -893,9 +1008,11 @@ s| Andre Geim's group took the tape out of a bin. | geim-lecture | he just fishe
 s| Many had thought that so thin a sheet would fall apart. | nobel-2010 | when many believed it was impossible for such thin crystalline materials to be stable
 s| Traces of it are in every pencil line. | geim-lecture | found in every pencil trace, if one searches carefully enough in an optical microscope
 W| 40 | Such thin layers were known from the 1960s, but nobody could lift one off and measure it. | nobel-2010-adv | already known of since the 1960’s14-17 but there were experimental difficulties in isolating single layers
-<| pencil | It is peeled from the same graphite that is the lead of a pencil. | nobel-2010 | extracted the graphene from a piece of graphite such as is found in ordinary pencils
-<| atom-microscope | People who used the microscope that feels atoms cleaned graphite with sticky tape, and such tape peeled off the one layer. | geim-lecture | a fresh surface of graphite is normally prepared by removing a top layer with sticky tape
-<| silicon-oxide | On a slice of silicon with a thin glassy skin, a flake shows up in color. | geim-lecture | If placed on an oxidised Si wafer, transparent crystals give rise to various shades of blue
+p| 2
+<| word-signal-graphite | Graphite is a stack of such sheets, and the thinnest flakes come off it. | w:Graphene | using a piece of graphite and adhesive tape
+<| sticky-tape | Sticky tape pulls thin layers off the graphite. | nobel-2010 | Using regular adhesive tape they managed to obtain a flake of carbon with a thickness of just one atom
+<| helped by: atom-microscope | People who used the microscope that feels atoms cleaned graphite with sticky tape, and such tape peeled off the one layer. | geim-lecture | a fresh surface of graphite is normally prepared by removing a top layer with sticky tape
+<| helped by: silicon-oxide | On a slice of silicon with a thin glassy skin, a flake shows up in color. | geim-lecture | If placed on an oxidised Si wafer, transparent crystals give rise to various shades of blue
 
 @chemistry-soy-hormones | Hormones from soybeans | 1939 | About 1939 | Chicago, US | chem | A white solid out of soybean oil is changed, step by step, into a hormone of the human body, by the pound.
 =| wp-julian-shi | develop an innovative industrial process for converting it to progesterone in bulk, producing five to six pounds of progesterone per day
@@ -919,9 +1036,11 @@ s| Cavendish made the gas by pouring acid on metals. | w:Henry Cavendish | was p
 s| He called it inflammable air, because it burns. | w:Henry Cavendish | which he referred to as "Inflammable Air"
 s| He weighed it and found it very light. | w:Henry Cavendish | He described the density of inflammable air, which formed water on combustion, in a 1766 paper
 s| Robert Boyle had made the gas in 1671 but had not noticed that it burns. | w:Hydrogen | Boyle did not note that the gas was flammable
-?| The date depends on what you count. Cavendish showed the gas was its own substance in 1766, but the name and the idea of an element came from Lavoisier in 1783. | w:Hydrogen | Henry Cavendish, in 1766–1781, identified hydrogen gas as a distinct substance | w:Hydrogen | In 1783, Antoine Lavoisier identified the element that came to be known as hydrogen
+?| The date depends on what you count. Cavendish showed the gas was its own substance in 1766, but the name hydrogen first appeared in 1787, in the new chemical names that Lavoisier and his colleagues made. | w:Hydrogen | Henry Cavendish, in 1766–1781, identified hydrogen gas as a distinct substance | w:Hydrogen | In 1783, Antoine Lavoisier identified the element that came to be known as hydrogen | foundations-of-c-269 | an analysis of Lavoisier's articles prior to 1787 shows that he used the term “inflammable air” when referring to hydrogen
+p| 3
 <| gas-trough | He caught gases in bottles held upside down over water, and that is how the trough works. | w:Henry Cavendish | which he collected, along with other gases, in bottles inverted over water or mercury
 <| iron | The gas came from iron or other metals eaten by acid. | w:Hydrogen | discovered and described the reaction between iron filings and dilute acids
+<| oil-of-vitriol | Weak sulfuric acid eats the metal, and hydrogen bubbles out. | w:Sulfuric acid | Even diluted sulfuric acid reacts with many metals via a single displacement reaction, like other typical acids, producing hydrogen gas and salts
 
 @chemistry-silicon | Silicon | 1823 | 1823 | Sweden | chem | Sand and quartz hide a gray element, and a Swedish chemist pulled it out as a brown powder.
 =| w:Silicon | It is a hard, brittle crystalline solid with a blue-grey metallic lustre
@@ -935,10 +1054,13 @@ s| He could not pull the oxygen out, because silicon holds on to oxygen so hard.
 s| Gay-Lussac and Thénard made a dirty form in 1811 with the metal potassium. | w:Silicon | Gay-Lussac and Thénard are thought to have prepared impure amorphous silicon in 1811
 s| Today the very pure kind goes into the chips of nearly every computer and phone. | w:Silicon | The small portion of very highly purified elemental silicon used in semiconductor electronics (<15%) is essential to the transistors and integrated circuit chips
 ?| One museum page gives 1824 for the isolation, and one gives 1823. | tc-silicon-cameo | Silicon was discovered in 1787 by Lavoisier but not isolated until 1824 by Baron J. | tc-silicon-waterloo | the first preparation and characterization of silicon by Swedish chemist Jöns Jakob Berzelius in 1823
-<| lavoisier | It rests on Lavoisier's idea that a substance like silica can be an element joined with oxygen. | w:Silicon | In 1787, Antoine Lavoisier suspected that silica might be an oxide of a fundamental chemical element
+p| 2
+<| glass-light-quartz-sand | Silicon hides in silica, the stuff of sand, and the salt that he heated can be made from it. | w:Silicon tetrafluoride | first prepared in 1771 by Carl Wilhelm Scheele by dissolving silica in hydrofluoric acid
+<| chemistry-potassium | Hot potassium pulls the fluorine off the silicon salt and leaves silicon behind. | w:Berzelius | In a variation of this experiment Berzelius heated potassium fluorosilicate with potassium.
+<| helped by: oxygen | It rests on Lavoisier's idea that a substance like silica can be an element joined with oxygen. | w:Silicon | In 1787, Antoine Lavoisier suspected that silica might be an oxide of a fundamental chemical element
 
-@chemistry-helium | Helium found on Earth | 1895 | 26 March 1895 | London, England | chem | A gas that had been seen only in the light of the Sun is freed from a rock by acid and shows the same yellow line.
-=| w:William Ramsay | He also isolated helium, which had only been observed in the spectrum of the sun, and had not previously been found on earth.
+@chemistry-helium | Helium found on Earth | 1895 | 26 March 1895 | London, England | chem | A gas that had been seen only in the light of the Sun and of a far-off cloud of gas, the Orion Nebula, is freed from a rock by acid and shows the same yellow line.
+=| w:William Ramsay | He also isolated helium, which had only been observed in the spectrum of the sun, and had not previously been found on earth. | astronomical-soc-538 | D3 was discovered in the Orion nebula by Copeland in 1886
 x| Helium is a very light gas, the one that makes balloons and airships float. | w:Helium | A small but well-known use is as a lifting gas in balloons and airships | w:Helium | It is the second-lightest and second-most abundant element in the observable universe
 x| Astronomers had seen a yellow line in sunlight that did not fit sodium, the element they expected, and one of them said that it came from a new one. | tc-aps-helium | the wavelength of the yellow line supposedly indicating the presence of sodium didn't actually match up | w:Helium | only Lockyer proposed that the line was due to a new element, which he named after the Sun
 x| Many colleagues laughed at that, and others thought helium was only in the Sun, until William Ramsay got some out of a rock on Earth. | tc-aps-helium | Many colleagues doubted this could be a new element and ridiculed their conclusions | tc-aps-helium | Others thought helium could exist only in the sun | w:Helium | Sir William Ramsay isolated helium on Earth by treating the mineral cleveite
@@ -947,9 +1069,10 @@ t| found
 s| Ramsay was looking for argon in the gas from the rock cleveite when he saw a bright yellow line. | w:Helium | Ramsay was looking for argon | w:Helium | he noticed a bright yellow line that matched the D3 line observed in the spectrum of the Sun
 s| The Sun's line had been seen in 1868, and the new gas was named for the Sun. | tc-aps-helium | helium was discovered only in 1868
 s| Two Swedish chemists freed the same gas from cleveite in the same year, in Uppsala. | w:Helium | It was independently isolated from cleveite in the same year by chemists Per Teodor Cleve and Abraham Langlet in Uppsala, Sweden
-<| noble-gas | Ramsay had just found argon, a gas that joins with nothing, and he was looking for it in this rock. | tc-aps-helium | isolated a new gas with no chemical reactivity | w:Helium | Ramsay was looking for argon
-<| flame-colours | He knew the new gas by its spectrum, the colored lines that each element gives. | tc-aps-helium | Its spectrum matched that of the proposed new element observed in the sun’s chromosphere
+p| 1 from = cleveite, a uranium ore | Acid was poured on the rock, and the gas that was locked inside came out. | w:Helium | isolated helium on Earth by treating the mineral cleveite
 <| sulphuric-acid | The gas came out of the mineral when acid was poured on it. | w:Helium | liberated by sulfuric acid
+<| helped by: noble-gas | Ramsay had just found argon, a gas that joins with nothing, and he was looking for it in this rock. | tc-aps-helium | isolated a new gas with no chemical reactivity | w:Helium | Ramsay was looking for argon
+<| helped by: flame-colours | He knew the new gas by its spectrum, the colored lines that each element gives. | tc-aps-helium | Its spectrum matched that of the proposed new element observed in the sun’s chromosphere
 
 @oil-of-vitriol | Sulfuric acid (oil of vitriol) | 1585 | Known by 1585, possibly before 1264 | German account, possibly earlier in France | chem | Sulfuric acid is a strong acid once made by heating a mineral called green vitriol.
 =| w:Sulfuric acid | sulfuric acid is a strong acid | w:Sulfuric acid | it was prepared by roasting iron(II) sulfate or green vitriol in an iron retort
@@ -959,4 +1082,391 @@ d| jacobson-acid | In 1585, Andreas Libavius (1540–1616; Figure 1.11), a Germa
 t| made
 s| The French writer Vincent de Beauvais may have described the acid centuries earlier. | jacobson-acid | Vincent de Beauvais (1190–1264), a French philosopher | jacobson-acid | The acid was probably dissolved sulfuric acid | jacobson-acid | de Beauvais may have been the first to record its observation
 s| Libavius found that he could get the acid from a mineral called green vitriol. | jacobson-acid | found that sulfuric acid, referred to at the time as “oil of vitriol,” could also be extracted from “green vitriol“
+p| 2
 <| distilling | An old account describes how people distilled green vitriol to get an oil that was probably sulfuric acid. | w:Sulfuric acid | obtained through the distillation of iron(II) sulfate (green vitriol), which was likely 'oil of vitriol' or sulfuric acid
+<| chemistry-vitriol | Green vitriol is roasted in an iron pot, and the strong acid comes out. | w:Vitriol | it was prepared by roasting "green vitriol" (typically a mixture of iron and copper sulfates) in an iron retort
+
+@chemistry-black-stone | Manganese dioxide (a black stone) | -50000 | About 50,000 years ago | Southwestern France | chem | A soft black stone that people collected long before they knew that it is full of oxygen.
+=| w:Manganese dioxide | This blackish or brown solid occurs naturally as the mineral pyrolusite
+x| Manganese dioxide is a black or brown stone that is found in the ground. | w:Manganese dioxide | This blackish or brown solid occurs naturally as the mineral pyrolusite
+x| Today most of it goes into dry batteries. | w:Manganese dioxide | The principal use for MnO2 is for dry-cell batteries
+d| w:Manganese dioxide | Excavations at the Pech-de-l'Azé cave site in southwestern France have yielded blocks of manganese dioxide, which date back 50,000 years
+t| found
+p| 0 raw
+<| helped by: stone-tools | It is a stone that is picked up or dug out like others. | w:Manganese dioxide | have yielded blocks of manganese dioxide, which date back 50,000 years and have been attributed to Neanderthals
+
+@chemistry-salt-acid | Hydrochloric acid (acid from salt) | 1589 | First clear recipe 1589, made strong in 1625 | Italy and Germany | chem | Common salt and strong acid are heated together, and a gas comes off that makes water sharp and sour.
+=| w:Hydrochloric acid | Hydrochloric acid, also known as muriatic acid or spirits of salt, is an aqueous solution
+x| Hydrochloric acid is a strong acid made from ordinary salt. | w:Hydrochloric acid | Because it was produced from rock salt according to the methods of Johann Rudolph Glauber
+x| Alchemists called it spirits of salt. | w:Hydrochloric acid | was historically called by European alchemists spirits of salt
+d| w:Hydrochloric acid | The first clear instance of the preparation of hydrochloric acid appears in the writings of Della Porta, (1589 and 1608) | w:Johann Rudolf Glauber | He was the first to produce concentrated hydrochloric acid in 1625
+t| made
+p| 2
+<| salt | The acid was made from common salt. | w:Hydrochloric acid | Because it was produced from rock salt according to the methods of Johann Rudolph Glauber
+<| oil-of-vitriol | Strong sulfuric acid drives the new acid out of the salt. | w:Johann Rudolf Glauber | by combining sulfuric acid and table salt
+
+@chemistry-chlorine | Chlorine | 1774 | 1774 | Sweden | chem | A yellow-green gas comes out of acid and a black stone, and it takes the color out of things.
+=| w:Chlorine | Chlorine is a yellow-green gas at room temperature. | w:Chlorine | the bleaching effect on litmus
+x| Chlorine is one half of common salt, and by itself it is a yellow-green gas with a sharp smell. | w:Chlorine | Chlorine is a yellow-green gas at room temperature.
+x| Carl Wilhelm Scheele got it by pouring acid on a black stone. | w:Chlorine | Scheele produced chlorine by reacting MnO2 (as the mineral pyrolusite) with HCl
+d| w:Chlorine | Carl Wilhelm Scheele wrote a description of chlorine gas in 1774
+t| found
+p| 2
+<| chemistry-salt-acid | The chlorine comes out of the acid. | w:Chlorine | Scheele produced chlorine by reacting MnO2 (as the mineral pyrolusite) with HCl
+<| chemistry-black-stone | The oxygen in the black stone sets the chlorine of the acid free. | w:Chlorine | Scheele produced chlorine by reacting MnO2 (as the mineral pyrolusite) with HCl
+
+@chemistry-sulfur | Sulfur | -2000 | Before 2000 BC | Volcanic lands, in many parts of the world | chem | A bright yellow stone, lying in the ground near volcanoes, that melts and burns with a blue flame.
+=| w:Sulfur | Elemental sulfur is a bright yellow, crystalline solid at room temperature.
+x| Sulfur is a bright yellow stone that is soft and has no smell. | w:Sulfur | Elemental sulfur is a bright yellow, crystalline solid at room temperature. | w:Sulfur | Octasulfur is a soft, bright-yellow solid that is odorless.
+x| It lies in the open near hot springs and volcanoes, so people found it long ago. | w:Sulfur | Elemental sulfur can be found near hot springs and volcanic regions in many parts of the world | w:Sulfur | sulfur was known in ancient times
+x| When it burns, it melts into a red liquid and gives a blue flame. | w:Sulfur | when burned, sulfur melts into a blood-red liquid and burns with a blue flame
+x| The old English name is brimstone, which means burning stone. | w:Sulfur | Historically and in literature sulfur is also called brimstone, which means "burning stone".
+d| w:Sulfur | Discovery before 2000 BCE
+d| w:Sulfur | Elemental sulfur can be found near hot springs and volcanic regions in many parts of the world
+t| found
+s| In old Greece people burned it to clean the air of a house. | w:Sulfur | The use of sulfur for fumigation is very ancient and was already a practice in preclassical Greece
+s| In China a natural kind called shiliuhuang was known from the 6th century BC. | w:Sulfur | A natural form of sulfur known as shiliuhuang | w:Sulfur | was known in China since the 6th century BC
+p| 0 raw
+<| helped by: fire | A flame shows what this stone is, because it melts and burns with a blue flame. | w:Sulfur | when burned, sulfur melts into a blood-red liquid and burns with a blue flame
+
+@chemistry-vitriol | Vitriol | -600 | About 600 BC | Mesopotamia | chem | Green and blue crystals that grow in the water of old mines are the salts of iron and copper.
+=| w:Vitriol | Vitriol is the general chemical name encompassing a class of chemical compounds comprising sulfates of certain metals
+x| Vitriol is the old name for the salts of iron and copper: green vitriol holds iron and blue vitriol holds copper. | w:Vitriol | green vitriol for hydrated iron(II) sulfate and blue vitriol for hydrated copper(II) sulfate
+x| The crystals grew when ground water ran through rock and dried in pools on the floors of old mines. | w:Vitriol | formed by evaporation of groundwater that percolated through sulfide minerals and collected in pools on the floors of old mines
+x| The name means little glass, because the crystals looked like small pieces of colored glass. | w:Vitriol | The word vitriol comes from the Latin word vitriolum, lit. 'small glass', as those crystals resembled small pieces of colored glass.
+d| vitriol-2002 | a Sumerian word list dating from around 600 BC, in which types of vitriol are listed according to
+d| vitriol-2002 | The most ancient literary evidence of familiarity with such substances is from Sumero-Assyrian dictionaries
+t| found
+s| The old alchemists heated green vitriol in an iron pot and got a strong acid. | w:Vitriol | it was prepared by roasting "green vitriol" (typically a mixture of iron and copper sulfates) in an iron retort
+p| 0 raw
+<| helped by: copper-mine | The crystals grew from the water that ran through old mines and gathered in pools on their floors. | w:Vitriol | collected in pools on the floors of old mines
+
+@chemistry-saltpeter | Saltpeter | -350 | 4th century BC | China | chem | A white salt that forms like frost on soil, on cave walls and on the walls of stables.
+=| w:Niter | It is a soft, white, highly soluble mineral found primarily in arid climates or cave deposits.
+x| Saltpeter is a soft white salt that dissolves easily in water. | w:Niter | It is a soft, white, highly soluble mineral found primarily in arid climates or cave deposits.
+x| It grows as a white crust on cave walls and on the ground in dry lands. | w:Niter | It occurs in the soils of arid regions and as massive encrustations and efflorescent growths on cavern walls and ceilings
+x| A kind of it also formed on the walls of stables, from the urine of the animals. | w:Potassium nitrate | Calcium nitrate, or lime saltpetre, was discovered on the walls of stables, from the urine of barnyard animals.
+x| An old Chinese text calls it solve-stone, a frost that grows out of the ground. | saltpetre-ijhs | Solve-stone is in fact a ground frost, an efflorescence of the soil.
+d| saltpetre-ijhs | The name hsiao shih appears first in the 4th century BC text Chi Ni-Tzu
+t| found
+?| The old word niter was mixed up with natron, a soda salt, so some old names may not mean this salt. The Chinese name goes back at least to the 4th century BC. | w:Niter | there is much historical confusion with natron (an impure sodium carbonate/bicarbonate) | saltpetre-ijhs | The name hsiao shih appears first in the 4th century BC text Chi Ni-Tzu
+p| 0 raw
+<| helped by: fire | It melts easily when heated, which is one way to tell it from other white salts. | w:Niter | is soft (Mohs hardness 2), highly soluble in water, and easily fusible
+
+@chemistry-silver-salts | Salts of silver that turn dark in light | 1717 | About 1717 | Germany | chem | Silver dissolved in nitric acid makes a salt that turns dark in sunlight, and the test shows that light does it, not heat.
+=| w:Johann Heinrich Schulze | the darkening in sunlight of various substances mixed with silver nitrate is due to the light, not the heat as other experimenters believed
+x| Silver nitrate is a colorless solid that makes many other silver salts. | w:Silver nitrate | It is a colorless solid that is a precursor to many other silver compounds.
+x| Sunlight turns the mix dark, but the heat of a fire does not. | w:Johann Heinrich Schulze | was darkened by sunlight, but not by exposure to the heat from a fire
+x| Schulze put paper words on a bottle of the mix, and in the sun the words showed up dark on it. | w:Johann Heinrich Schulze | applied stencils of words to a bottle filled with the mixture ... which produced copies of the text in dark characters
+d| w:Johann Heinrich Schulze | Schulze's experiments with silver nitrate were undertaken in about 1717.
+d| w:Johann Heinrich Schulze | was a German professor and polymath
+t| found
+s| The pictures lasted only until the bottle was shaken or the light spoiled all of it. | w:Johann Heinrich Schulze | The impressions persisted until they were erased by shaking the bottle or until overall exposure to light obliterated them.
+s| Around 1800 other men printed shadows on paper and leather, but those pictures did not last either. | w:Johann Heinrich Schulze | Thomas Wedgwood and Humphry Davy produced more substantial but still impermanent shadow images on coated paper and leather around the year 1800.
+s| Some German writers call Schulze the inventor of photography. | w:Johann Heinrich Schulze | many German sources and some international ones credit Schulze as the inventor of photography
+p| 2
+<| silver-from-lead | The silver is the metal that is dissolved in the mix, and its salt is what goes dark. | w:Johann Heinrich Schulze | into which some silver had been dissolved
+<| strong-acids | Nitric acid eats the silver and makes it dissolve into the mix. | w:Johann Heinrich Schulze | a slurry of chalk and nitric acid
+
+@chemistry-camphor | Camphor | 851 | 851 | Barus, on the island of Sumatra | chem | A white waxy stuff with a strong smell that is got from the wood of a tree by heating the chips.
+=| w:Camphor | is a waxy, colorless solid with a strong aroma derived from the wood of the camphor laurel
+x| Camphor is a waxy white solid with a strong smell. | w:Camphor | is a waxy, colorless solid with a strong aroma derived from the wood of the camphor laurel | w:Camphor | White, translucent crystals
+x| It comes from the wood of two kinds of tree, one in East Asia and one in Southeast Asia. | w:Camphor | a large evergreen tree found in East Asia ... a tall timber tree from South East Asia
+x| People heat chips of the wood, and the camphor rises as a vapor and then settles out as crystals. | w:Camphor | condensed from the vapor given off by the roasting of woodchips cut from Camphora officinarum | w:Camphora officinarum | allowing the camphor to crystallize on the inside of a crystallization box
+x| In old Malay it was called kapur barus, the chalk of Barus, after a port on Sumatra that sold it. | w:Camphor | In Old Malay, camphor was called kapur barus, meaning "the chalk of Barus"
+d| w:Barus | who wrote in 851 of gold mines and "plantations called Fansur, where one obtains a superior quality of camphor"
+d| w:Barus | Barus was well known for its production of camphor.
+t| found
+?| Egyptians used it on their dead too, but the source does not say when. | w:Camphor | Ancient Egyptians used it in ritual embalming. | w:Camphor | has been produced as a forest product for centuries
+p| 1 from = the wood of a tree | Chips of the wood are heated, and the vapor is caught. | w:Camphor | condensed from the vapor given off by the roasting of woodchips cut from Camphora officinarum
+<| distilling | Heat drives the camphor out of the wood chips as a vapor, and the vapor is cooled and caught as a solid. | w:Camphor | condensed from the vapor given off by the roasting of woodchips cut from Camphora officinarum
+
+@chemistry-potassium | Potassium metal | 1807 | 1807 | Royal Institution, London | chem | A soft silvery metal that Humphry Davy pulled out of potash with a strong electric current.
+=| w:Potassium | first isolated in 1807 by Humphry Davy, who derived it by electrolysis of molten caustic potash (KOH) with the newly discovered voltaic pile
+x| Potassium is a silvery white metal that is soft enough to cut with a knife. | w:Potassium | It is a silvery white metal that is soft enough to easily cut with a knife.
+x| It fights with water so hard that it gets hot enough to set the hydrogen on fire. | w:Potassium | Elemental potassium reacts vigorously with water, generating sufficient heat to ignite hydrogen resulting from the reaction
+x| Davy melted potash and sent a current from the new voltaic pile through it, and the metal came out. | w:Potassium | first isolated in 1807 by Humphry Davy, who derived it by electrolysis of molten caustic potash (KOH) with the newly discovered voltaic pile
+d| w:Humphry Davy | Davy discovered potassium in 1807, deriving it from caustic potash (KOH).
+d| w:Humphry Davy | As professor at the Royal Institution, Davy repeated many of the ingenious experiments he learnt from Dunkin.
+t| found
+s| The name comes from potash, the ashes of plants soaked in water in a pot. | w:Potassium | It was first isolated from potash, the ashes of plants, from which its name derives. | w:Potassium | placing in a pot the ash of burnt wood or tree leaves, adding water, heating, and evaporating the solution
+p| 2
+<| chemistry-lye | Davy melted caustic potash, which is the strong lye of wood ash, and the metal came out of it. | w:Potassium | electrolysis of molten caustic potash (KOH)
+<| steady-current: battery | The current that tore the metal out of the melted potash came from a voltaic pile. | w:Potassium | with the newly discovered voltaic pile
+
+@chemistry-lye | Potash lye | 150 | Second century AD | The Roman world | chem | Water poured through wood ashes makes a strong cleaning liquid, and lime makes it stronger.
+=| w:Lye | Lye is the common name of various alkaline solutions ... potash lye (a solution of potassium hydroxide)
+x| Potash lye is a strong liquid that turns fat into soap and cleans. | w:Potassium hydroxide | fats on the skin are rapidly converted to soap and glycerol | w:Lye | Lyes are used as cleaning products, as ingredients in soapmaking
+x| People made it by pouring water over wood ashes in a pot, and that is where the word potash comes from. | w:Lye | Traditionally, lye was made by leaching wood ashes in water in pots (originating the word potash), creating an alkaline liquor rich in potassium carbonate.
+x| A little slaked lime in it makes it stronger. | w:Lye | The alkalinity could be increased by the addition of slaked lime, which would cause the solute to become potassium hydroxide or caustic potash.
+d| w:Soap | Galen, a second-century AD physician, describes soap-making using lye
+t| made
+?| Ashes were used to make soap-like washing stuff far earlier, in Babylon about 2800 BC. The source does not say when lime was first added. | w:Soap | The earliest recorded evidence of the production of soap-like materials dates back to c. 2800 BC in ancient Babylon. | w:Lye | Depending on local resources, lye was produced from wood ashes, which yield potash-rich alkaline solutions, or from lime produced by calcining limestone or marine shells
+p| 2
+<| glass-light-plant-ash | Water poured through the ash of burned wood washes out the strong part that makes the lye. | w:Lye | Traditionally, lye was made by leaching wood ashes in water in pots
+<| lime | Lime that has been wet, called slaked lime, is added to make the lye stronger. | w:Lye | The alkalinity could be increased by the addition of slaked lime
+
+@chemistry-lithium | Lithium | 1821 | 1821, after it was found in a stone in 1817 | Royal Institution, London | chem | A very light, soft, silvery metal, first pulled out of a salt found in a Swedish stone.
+=| w:Lithium | It is a soft, silvery-white alkali metal.
+x| Lithium is a soft silvery metal that a knife can cut. | w:Lithium | It is a soft, silvery-white alkali metal. | w:Lithium | Lithium metal is soft enough to be cut with a knife.
+x| It rusts and burns so fast in air that it has to be kept under oil. | w:Lithium | must be stored in vacuum, inert atmosphere, or inert liquid such as purified kerosene or mineral oil
+x| In 1817 a young chemist found it as a new part of a stone called petalite, from a mine on an island in Sweden. | w:Lithium | detected the presence of a new element while analyzing petalite ore | w:Lithium | in a mine on the island of Utö, Sweden
+x| Nobody could get the pure metal until 1821, when William Brande used electricity on a lithium salt. | w:Lithium | It was not isolated until 1821, when William Thomas Brande obtained it by electrolysis of lithium oxide
+d| w:William Thomas Brande | In 1821 he was the first to isolate the element lithium, which he did by electrolysis of lithium oxide.
+d| w:William Thomas Brande | he succeeded in the chair of chemistry at the Royal Institution, London
+t| found
+s| It is named for the Greek word for stone, because it was found in a rock, not in plants or in blood. | w:Lithium | to reflect its discovery in a solid mineral, as opposed to potassium, which had been discovered in plant ashes
+p| 1 from = lithium oxide | An electric current splits the metal from the oxygen. | w:William Thomas Brande | which he did by electrolysis of lithium oxide
+<| steady-current: battery | A steady current sent through melted lithium oxide split the metal from the oxygen. | w:William Thomas Brande | which he did by electrolysis of lithium oxide
+<| grew out of: chemistry-potassium | It was pulled out the way Davy pulled out potassium and sodium, with electricity. | w:Lithium | a process that had previously been employed by the chemist Sir Humphry Davy to isolate the alkali metals potassium and sodium
+
+@chemistry-germanium | Germanium | 1886 | 6 February 1886 | Freiberg, Germany | chem | A gray, brittle metal that hides in a silver mineral, in the empty place that Mendeleev had left on his table.
+=| w:Germanium | It is lustrous, hard-brittle, grayish-white and similar in appearance to silicon.
+x| Germanium is a shiny gray-white element that is hard and brittle, and looks like silicon. | w:Germanium | It is lustrous, hard-brittle, grayish-white and similar in appearance to silicon.
+x| Mendeleev foretold it in 1869 from a gap in his table of the elements and called it ekasilicon. | w:Germanium | In 1869, Dmitri Mendeleev predicted its existence and some of its properties from its position on his periodic table, and called the element ekasilicon.
+x| Clemens Winkler found it in a mineral called argyrodite that came from a mine near Freiberg. | w:Germanium | On February 6, 1886, Clemens Winkler at Freiberg University found the new element, along with silver and sulfur, in the mineral argyrodite. | w:Germanium | In mid-1885, at a mine near Freiberg, Saxony, a new mineral was discovered and named argyrodite because of its high silver content.
+x| For the first ten years of electronic parts, it was the only stuff used. | w:Germanium | Historically, the first decade of semiconductor electronics was based entirely on germanium.
+d| w:Germanium | On February 6, 1886, Clemens Winkler at Freiberg University found the new element, along with silver and sulfur, in the mineral argyrodite.
+t| found
+s| Winkler first thought it was eka-antimony and then saw that it was eka-silicon. | w:Germanium | He initially considered the new element to be eka-antimony, but was soon convinced that it was instead eka-silicon.
+s| He named it for Germany, where he was born. | w:Germanium | Winkler named the element after Germany, his country of birth.
+p| 1 from = a sulfide in silver ore | Hot hydrogen takes the sulfur away step by step. | w:Germanium | By heating the disulfide in a current of hydrogen, the monosulfide (GeS) is formed
+<| chemistry-hydrogen | Hot hydrogen gas takes away some of the sulfur from the germanium sulfide. | w:Germanium | By heating the disulfide in a current of hydrogen, the monosulfide (GeS) is formed
+<| helped by: periodic-table | The empty place on the table told chemists what the new element would look like. | w:Germanium | Dmitri Mendeleev predicted its existence and some of its properties from its position on his periodic table
+
+@chemistry-ethylene | Ethylene | 1669 | 1669 | Germany | chem | A gas with no color that burns, made by heating alcohol with sulfuric acid.
+=| w:Ethylene | It is a colourless, flammable odorless gas.
+x| Ethylene is a gas with no color and no smell, and it burns easily. | w:Ethylene | It is a colourless, flammable odorless gas.
+x| Heating alcohol with sulfuric acid makes it. | w:Ethylene | It can be produced via dehydration of ethanol with sulfuric acid
+x| Johann Becher found it this way, and he wrote about the gas in a book of 1669. | w:Ethylene | Ethylene appears to have been discovered by Johann Joachim Becher, who obtained it by heating ethanol with sulfuric acid | w:Ethylene | he mentioned the gas in his Physica Subterranea (1669)
+x| Plants make it too, and fruit ripens when it gives off the gas. | w:Ethylene | Ethylene is also an important natural plant hormone and is used in agriculture to induce ripening of fruits.
+d| w:Ethylene | he mentioned the gas in his Physica Subterranea (1669)
+d| w:Johann Joachim Becher | like the German Johann Becher, who produced sober and unexceptionable work on mineralogy called Physica Subterranea
+t| found
+s| In 1777 a Mr. Enée in Amsterdam made the gas the same way. | w:Ethylene | Ingenhousz saw ethylene synthesized in the same way by a Mr. Enée in Amsterdam in 1777
+s| In 1795 four Dutch chemists found that it holds both carbon and hydrogen. | w:Ethylene | The properties of ethylene were studied in 1795 by four Dutch chemists | w:Ethylene | found that it differed from hydrogen gas and that it contained both carbon and hydrogen
+p| 2
+<| spirits | Alcohol, the part of wine that burns, is the stuff that loses water and becomes the gas. | w:Ethylene | obtained it by heating ethanol with sulfuric acid
+<| oil-of-vitriol | Strong sulfuric acid pulls the water out of the alcohol. | w:Ethylene | dehydration of ethanol with sulfuric acid
+
+@chemistry-pressure-vessel | Steel vessel for very high pressure | 1913 | 1913 | Oppau, Germany | chem | A tube of hard steel lined with softer steel holds a gas at a very high pressure without bursting.
+=| w:Haber–Bosch process | Bosch therefore developed tube reactors, consisting of a pressure-bearing higher-carbon steel tube fitted with a second, lower-carbon steel tube as a liner
+x| It is a strong steel tube, with a softer steel tube inside it, made to hold gas under a very high pressure. | w:Haber–Bosch process | Bosch therefore developed tube reactors, consisting of a pressure-bearing higher-carbon steel tube fitted with a second, lower-carbon steel tube as a liner
+x| The first ones burst, because hydrogen got into the steel and made cracks. | w:Haber–Bosch process | The first reactors were prone to bursting under the high pressures used | w:Haber–Bosch process | would partially recombine into methane and produce cracks in the material
+x| Small holes in the outer steel let the hydrogen escape that soaks through the inner tube. | w:Haber–Bosch process | Hydrogen that diffused through the inner layer would then be able to escape to the outside via small so-called Bosch holes
+d| w:Haber–Bosch process | The first industrial plant opened in 1913 at Oppau.
+d| w:Haber–Bosch process | Haber showed it working in the laboratory in 1909, and Bosch scaled it up for the German company BASF.
+t| made
+?| The year is that of the first factory that worked with it. A small one ran in a laboratory in 1909. | w:Haber–Bosch process | The first industrial plant opened in 1913 at Oppau. | w:Haber–Bosch process | Haber showed it working in the laboratory in 1909
+p| 1 from | A soft steel tube is put inside a hard steel tube. | w:Haber–Bosch process | a pressure-bearing higher-carbon steel tube fitted with a second, lower-carbon steel tube as a liner
+<| bessemer | The wall that holds the pressure is a tube of steel with more carbon in it, which is strong. | w:Haber–Bosch process | a pressure-bearing higher-carbon steel tube
+
+@chemistry-selenium | Selenium | 1817 | 1817 | Gripsholm, Sweden | chem | A red mud in an acid works turns out to hold a new element.
+=| w:Selenium | was discovered in 1817 by Jöns Jacob Berzelius and Johan Gottlieb Gahn | w:Selenium | produced a red solid precipitate in the lead chambers
+x| Selenium is an element that can be a red powder, a black glassy solid, or a gray solid that looks like metal. | w:Selenium | including a brick-red powder, a vitreous black solid, and a grey metallic-looking form
+x| Gray selenium lets electricity through more easily in the light, so it was used in light meters. | w:Selenium | the electrical conductivity of grey selenium was affected by light | w:Selenium | used in the design of light meters and similar devices
+x| Today people use it most for making glass and for colors. | w:Selenium | The chief commercial uses for selenium today are glassmaking and pigments
+d| w:Selenium | was discovered in 1817 by Jöns Jacob Berzelius and Johan Gottlieb Gahn | w:Selenium | Both chemists owned a chemistry plant near Gripsholm, Sweden
+t| found
+s| At first Berzelius took it for tellurium, an element that was known already; in 1818 he wrote that it was a new one. | w:Selenium | first letter to Alexander Marcet stated that this was a tellurium compound | w:Selenium | in 1818 he wrote a second letter to Marcet describing a newly found element
+p| 1 from = red mud of an acid works | The mud was taken apart until a new element was left. | w:Selenium | produced a red solid precipitate in the lead chambers
+<| sulphuric-acid | It lay in the red mud that was left in the lead rooms of a sulfuric acid works. | w:Selenium | Pyrite samples from the Falun Mine produced a red solid precipitate in the lead chambers
+
+@chemistry-iodine | Iodine | 1811 | 1811 | France | chem | A violet vapor rises from the ash of seaweed and turns into dark crystals.
+=| w:Iodine | Courtois added an excess of sulfuric acid to the waste remaining and a cloud of violet vapour arose | w:Iodine | the vapour crystallised on cold surfaces, forming dark crystals
+x| Iodine is an element that is a dark, shiny solid and turns into a violet gas when it is heated. | w:Iodine | semi-lustrous, non-metallic solid that melts to form a deep violet liquid | w:Iodine | boils to a violet gas
+x| Its name comes from the Greek word for violet. | w:Iodine | after the Ancient Greek word Ιώδης, meaning 'violet'
+x| People need a little of it, and a lack of it can harm how the mind grows. | w:Iodine | Iodine deficiency affects about two billion people and is the leading preventable cause of intellectual disabilities
+d| w:Iodine | was discovered by the French chemist Bernard Courtois in 1811
+t| found
+s| Courtois came from a family that made saltpeter for gunpowder, and he was trying to find out what ate away his copper vessels. | w:Iodine | born to a family of manufacturers of saltpetre (an essential component of gunpowder) | w:Iodine | While investigating the cause of corrosion to the copper vessels used in the process
+p| 2
+<| glass-light-plant-ash | The iodine was hidden in the ash of burned seaweed. | w:Bernard Courtois | he discovered iodine after he added sulfuric acid to the seaweed ash
+<| oil-of-vitriol | Sulfuric acid drove the iodine out of the ash as a violet vapor. | w:Iodine | Courtois added an excess of sulfuric acid to the waste remaining and a cloud of violet vapour arose
+
+@chemistry-formaldehyde | Formaldehyde | 1859 | 1859, made from wood alcohol a few years later | Russia and Germany | chem | A gas with a sharp smell that chemists use to make plastics hard.
+=| w:Formaldehyde | is a pungent colorless gas mainly used in the production of industrial resins
+x| Formaldehyde is a gas without color, but one notices it at once by its sharp smell. | w:Formaldehyde | is a pungent colorless gas
+x| It is used to make plastics and glues for wooden boards, and mixed with water it keeps samples in laboratories from rotting. | w:Formaldehyde | production of industrial resins, such as for particle board, coatings, plastics | w:Formaldehyde | is used to preserve tissue samples in labs
+x| Hofmann found the way that factories still use: he led the vapor of wood alcohol over a hot platinum wire. | w:Formaldehyde | He announced its production by passing methanol vapor in air over hot platinum wire | w:Formaldehyde | Hofmann's method remains the basis of the modern industrial route
+d| w:Formaldehyde | Formaldehyde was discovered in 1859 by the Russian chemist Aleksandr Butlerov
+t| made
+p| 2
+<| distilling | Wood was heated in a still, and wood alcohol came out, which is turned into the gas. | w:Methanol | it was once produced through destructive distillation of wood | w:Formaldehyde | He announced its production by passing methanol vapor in air over hot platinum wire
+<| fire-metal-platinum | A hot platinum wire makes the vapor of the alcohol change into the gas. | w:Formaldehyde | He announced its production by passing methanol vapor in air over hot platinum wire
+
+@tree-bark | Tree bark | -200000 | About 200,000 years ago | Campitello, Italy | make | The outer layer of a tree, which people peel off and use.
+=| w:Bark (botany) | Bark is the outermost layer of stems and roots of woody plants
+x| Bark is the outer layer of a tree, and it lies around the wood. | w:Bark (botany) | Bark is the outermost layer of stems and roots of woody plants | w:Bark (botany) | It overlays the wood and consists of the inner bark and the outer bark
+x| It keeps water in the tree and keeps insects out. | w:Bark (botany) | protects the stem against water loss, the invasion of insects into the stem
+x| People get cork, spices and tannin for leather from it. | w:Bark (botany) | tanbark for tannin, resin, latex, medicines
+d| w:Birch tar | Neanderthals produced tar through dry distillation of birch bark as early as 200,000 years ago
+d| w:Birch tar | two tools from the Italian site Campitello show that Neanderthals used birch bark tar
+t| found
+p| 0 raw
+<| helped by: fire | The oldest sign that people used bark is the tar that they cooked out of it with fire. | w:Birch tar | Neanderthals produced tar through dry distillation of birch bark as early as 200,000 years ago
+
+@bisphenol-a | Bisphenol A | 1891 | 1891 | Russia | chem | Two small stuffs join into white grains from which hard plastics and glues are made.
+=| w:Bisphenol A | is a chemical compound primarily used in the manufacturing of various plastics
+x| Bisphenol A is a solid with no color that is used to make plastics. | w:Bisphenol A | is a chemical compound primarily used in the manufacturing of various plastics | w:Bisphenol A | It is a colourless solid
+x| It is made from phenol and acetone, with a strong acid as a helper. | w:Bisphenol A | with two equivalents of phenol is catalyzed by a strong acid, such as concentrated hydrochloric acid
+x| Epoxy glue is made from it too. | w:Bisphenol A | is used in the manufacture of epoxy resins and vinyl ester resins
+d| w:Bisphenol A | was first reported in 1891 by the Russian chemist Aleksandr Dianin
+t| made
+p| 2
+<| coal-tar | Phenol, the bigger half of it, came out of coal tar at that time. | w:Bisphenol A | with two equivalents of phenol is catalyzed by a strong acid | w:Phenol | Coal tar remained the primary source until the development of the petrochemical industry
+<| chemistry-salt-acid | A strong acid makes the phenol and the acetone join. | w:Bisphenol A | is catalyzed by a strong acid, such as concentrated hydrochloric acid | w:Bisphenol A | The synthesis of BPA still follows Dianin's general method
+
+@chemistry-drying-oil | Oil that dries hard | 500 | About AD 500 | Eastern Roman Empire | chem | An oil pressed from nuts or seeds turns into a hard skin when it stands in the air.
+=| w:Drying oil | is an oil that hardens to a tough, solid film after a period of exposure to air
+x| Oils from walnuts, poppy seeds and flax seeds do this. | w:Drying oil | Some commonly used drying oils include linseed oil, tung oil, poppy seed oil, perilla oil and walnut oil
+x| The oil does not dry up like water; it takes oxygen from the air and turns solid. | w:Drying oil | by the action of oxygen (not through the evaporation of water or other solvents)
+x| It is used in oil paint and in varnish, a clear coat that protects wood. | w:Drying oil | Drying oils are an important component of oil paint and some varnishes
+d| w:Oil paint | Greek writers such as Aetius Amidenus recorded recipes involving the use of oils for drying, such as walnut, poppy | w:Aëtius of Amida | he wrote at the very end of the 5th century or the beginning of the 6th
+t| made
+p| 0 from = walnuts or poppy seeds | The nuts or seeds are pressed until the oil runs out. | w:Linseed oil | The oil is obtained by pressing
+<| helped by: screw-press | A press squeezes the oil out of the seeds. | w:Linseed oil | The oil is obtained by pressing
+
+@chemistry-acetylene | Acetylene | 1836 | 1836 | Ireland | chem | A gas with no color that burns, and chemists build bigger things from it.
+=| w:Acetylene | This colorless gas is widely used as a fuel and a chemical building block
+x| It was found by accident, when a chemist was trying to make the metal potassium. | w:Edmund Davy | It was an accidental discovery while attempting to isolate potassium metal
+x| Ash salt and carbon were heated very strongly, and when water touched what was left, the gas came out. | w:Edmund Davy | By heating potassium carbonate with carbon at very high temperatures | w:Edmund Davy | which reacted with water to release the new gas
+x| Since 1892 it has been made cheaply from lime and coke. | w:Calcium carbide | from a mixture of lime and coke | w:Calcium carbide | The electric arc furnace method was discovered in 1892
+d| w:Edmund Davy | In 1836, Edmund Davy discovered a gas | w:Edmund Davy | and at the Royal Dublin Society from 1826
+t| found
+p| 2
+<| glass-light-plant-ash | The salt from plant ash was heated with carbon to make the stuff that gives off the gas. | w:Edmund Davy | By heating potassium carbonate with carbon | w:Potash | either plant ashes or wood ashes that were soaked in water in a pot
+<| charcoal | Charcoal is carbon, and the carbon ends up in the gas. | w:Edmund Davy | By heating potassium carbonate with carbon at very high temperatures | w:Charcoal | black residue made of carbon
+
+@chemistry-fluorspar | Fluorspar | 1530 | Described in 1530 | Germany | chem | A soft, glassy mineral, often purple or green, that holds the element fluorine.
+=| w:Fluorite | Colorless, although samples are often deeply colored owing to impurities; Purple, lilac, golden-yellow, green | w:Fluorite | are a source of fluoride for hydrofluoric acid manufacture
+x| Smiths threw it into the furnace, because it makes the waste from the ore run more easily. | w:Fluorite | is used as a flux in iron smelting to decrease the viscosity of slag
+x| With strong acid it gives a gas, and most other things with fluorine in them start from that gas. | w:Hydrofluoric acid | Digestion of the mineral with sulfuric acid at elevated temperatures releases a mixture of gases, including hydrogen fluoride
+d| w:Fluorite | was first printed in a 1530 work | w:Fluorite | Agricola, a German scientist with expertise in philology, mining, and metallurgy
+t| found
+p| 0 raw
+<| helped by: cast-iron | Workers at iron furnaces learned that this stone helps the waste to melt. | w:Fluorite | is used as a flux in iron smelting to decrease the viscosity of slag
+
+@chemistry-chalk | Chalk | -2600 | Between 2600 and 2000 BC | Yorkshire, England | chem | A soft white stone that is easily cut and ground to powder.
+=| w:Chalk | is a soft, white, porous, sedimentary carbonate rock
+x| Whole cliffs are made of it, such as the White Cliffs of Dover in England. | w:Chalk | It forms the famous White Cliffs of Dover in Kent, England
+x| It is a kind of limestone, only softer and lighter in color. | w:Chalk | a fine-textured, earthy type of limestone distinguished by its light colour, softness, and high porosity
+x| People of the Stone Age carved it, and later people wrote with it on blackboards. | w:Folkton Drums | are made of locally quarried chalk and are decorated with stylised human faces | w:Chalk | It is also used for "blackboard chalk" for writing and drawing
+d| w:Folkton Drums | a Neolithic grave dating to the time of Stonehenge, estimated to be between 2600 and 2000 BC
+t| found
+p| 0 raw
+<| helped by: flint-mine | Miners dug through thick chalk to get at the flint below it. | w:Grime's Graves | shafts dug into the natural chalk to reach seams of flint
+
+@chemistry-cellulose-acetate | Cellulose acetate | 1865 | 1865 | France | chem | A clear, tough plastic is made from cotton or wood with a strong relative of vinegar.
+=| w:Cellulose acetate | cellulose reacts with acetic anhydride to form cellulose acetate | w:Cellulose acetate | is based on cotton or tree pulp cellulose
+x| Cellulose is the stuff that cotton threads are made of, and in a chemical bath it turns into this plastic. | w:Cellulose acetate | cellulose reacts with acetic anhydride to form cellulose acetate | w:Cellulose acetate | is based on cotton or tree pulp cellulose
+x| It became the clear strip under the picture in photographic film, because it burns far less easily than the older kind. | w:Cellulose acetate | cellulose acetate film replaced nitrate film in the 1950s, being far less flammable
+x| It is also spun into threads and used for the frames of glasses. | w:Cellulose acetate | as a frame material for eyeglasses; it is also used as a synthetic fiber
+d| w:Cellulose acetate | In 1865, French chemist Paul Schützenberger discovered that cellulose reacts with acetic anhydride
+t| made
+p| 1 from | Cotton is treated with a strong relative of vinegar. | w:Cellulose acetate | cellulose reacts with acetic anhydride to form cellulose acetate | w:Cellulose acetate | is based on cotton or tree pulp cellulose
+<| old-world-cotton | Cotton gives the cellulose that the plastic is made from. | w:Cellulose acetate | is based on cotton or tree pulp cellulose
+
+@chemistry-gallium | Gallium | 1875 | 1875 | Paris, France | chem | A soft, silvery metal that hides in zinc ore.
+=| w:Gallium | elemental gallium is a soft, silvery metal | w:Gallium | in trace amounts in zinc ores
+x| Gallium is a soft metal that shines like silver. | w:Gallium | elemental gallium is a soft, silvery metal
+x| It is never found by itself in nature, only as a trace in other minerals. | w:Gallium | does not occur as a free element in nature
+x| Joined with arsenic it makes a crystal that is used in fast electronics and in lights that we cannot see. | w:Gallium | is used in microwave circuits, high-speed switching circuits, and infrared circuits
+d| w:Gallium | Discovered by the French chemist Paul-Émile Lecoq de Boisbaudran in Paris, France, 1875
+t| found
+p| 1 from | The metal is taken out of the ore in steps, and at the end an electric current sets it free. | w:Gallium | obtained the free metal by electrolysis of the hydroxide in potassium hydroxide solution
+<| zinc-ore | Gallium was found as a trace in zinc ore. | w:Gallium | in a sample of sphalerite | w:Gallium | in trace amounts in zinc ores
+<| helped by: flame-colours | Two violet lines in its light showed that there was a new metal in the ore. | w:Gallium | from its characteristic spectrum (two violet lines)
+<| helped by: splitting-water | An electric current took the metal out of the solution, as it takes water apart. | w:Gallium | obtained the free metal by electrolysis of the hydroxide
+
+@chemistry-borax | Borax | 300 | About AD 300 | China | chem | White crystals from dry lake beds go into glass and glaze.
+=| w:Borax | as a component of glass, enamel, and pottery glazes
+x| Borax is a white or clear mineral that dissolves in water. | w:Borax | It is a white crystalline solid that dissolves in water
+x| People dug it from the beds of dried lakes in Asia. | w:Borax | naturally occurring borax historically mined from dry lake beds in various parts of Asia
+x| It goes into glass, enamel and the glaze of pots. | w:Borax | as a component of glass, enamel, and pottery glazes
+d| w:Boron | first saw use as a glaze, beginning in China circa 300 AD
+t| found
+p| 0 raw
+<| helped by: east-asia-ash-glaze | Potters in China already put glazes on their pots, and borax was first used as a glaze. | w:Boron | first saw use as a glaze, beginning in China circa 300 AD
+
+@chemistry-baking-soda | Baking soda | 1801 | 1801 | Berlin | chem | A mild white powder gives off carbon dioxide when it meets an acid.
+=| w:Sodium bicarbonate | commonly known as baking soda | w:Sodium bicarbonate | When it reacts with acid or is heated, carbon dioxide is released
+x| Baking soda is a white powder of tiny crystals. | w:Sodium bicarbonate | is a white solid that is crystalline but often appears as a fine powder
+x| With an acid, such as vinegar, it makes bubbles of gas, and the bubbles lift the dough of cakes and bread. | w:Sodium bicarbonate | When it reacts with acid or is heated, carbon dioxide is released, which causes expansion of the batter | w:Sodium bicarbonate | lactic acid and vinegar
+d| w:Sodium bicarbonate | Pharmacist Valentin Rose the Younger is credited with the discovery of sodium bicarbonate in 1801 in Berlin
+t| made
+p| 2
+<| soda-works | It is made from soda, a white stuff that factories made from salt. | w:Sodium bicarbonate | to produce baking soda from sodium carbonate and carbon dioxide | w:Leblanc process | was an early industrial process for making soda ash (sodium carbonate)
+<| fixed-air | The dissolved soda takes up carbon dioxide and turns into baking soda. | w:Sodium bicarbonate | is dissolved in water and treated with carbon dioxide. Sodium bicarbonate precipitates as a solid from this solution
+
+@chemistry-sodium | Sodium | 1807 | 1807 | London, England | chem | A soft, silvery metal that changes at once in the air.
+=| w:Sodium | is a soft silvery metal that combines with oxygen in the air
+x| Sodium is a metal so soft and lively that it changes at once in the air. | w:Sodium | It is a soft, silvery-white, highly reactive metal | w:Sodium | combines with oxygen in the air, forming sodium oxides
+x| It is kept in oil, so that no air gets to it. | w:Sodium | Bulk sodium is usually stored in oil
+d| w:Sodium | Sodium was first isolated by Humphry Davy in 1807 by the electrolysis of sodium hydroxide
+t| found
+p| 1 from = caustic soda | An electric current pulls the metal out of caustic soda. | w:Sodium | Sodium was first isolated by Humphry Davy in 1807 by the electrolysis of sodium hydroxide
+<| steady-current: battery | A big battery gave the current that split the caustic soda. | w:Humphry Davy | Davy was a pioneer in the field of electrolysis using the voltaic pile
+
+@chemistry-hydrogen-peroxide | Hydrogen peroxide | 1818 | 1818 | France | chem | A clear liquid like water, with more oxygen in it, that bleaches things and can give off hot steam.
+=| w:Hydrogen peroxide | it appears colorless due to the faintness of the blue coloration | w:Hydrogen peroxide | It is used as an oxidizer, bleaching agent, and antiseptic
+x| Hydrogen peroxide is a clear liquid that people mostly use mixed with a lot of water. | w:Hydrogen peroxide | it appears colorless due to the faintness of the blue coloration | w:Hydrogen peroxide | usually as a dilute solution (3%–6% by weight) in water for consumer use
+x| It takes the color out of things, so it can bleach hair. | wellcome-peroxide | clean contact lenses and bleach hair
+x| When it is strong, it can break up with great force, and that has been used to drive rockets. | w:Hydrogen peroxide | decomposes explosively when heated and has been used as both a monopropellant and an oxidizer in rocketry
+d| w:Hydrogen peroxide | Hydrogen peroxide was discovered in 1818 by the French chemist Louis-Jacques Thenard
+t| made
+p| 1 from = barium peroxide | Barium peroxide is mixed with an acid, and the new liquid forms. | brewminate-peroxide | first isolated in 1818 by Louis Jacques Thénard by reacting barium peroxide with nitric acid
+<| strong-acids | Nitric acid acts on the barium peroxide and sets the new liquid free. | brewminate-peroxide | by reacting barium peroxide with nitric acid
+
+@chemistry-carbon-black | Carbon black | 1872 | 1872 | New Cumberland, West Virginia | chem | A very fine black soot, made in a factory from burning gas, colors ink and makes rubber strong.
+=| haer-carbon-black | manufacture carbon black, a black pigment used in the manufacture of printer's ink, rubber | haer-carbon-black | incomplete combustion of a natural gas flame against a metal surface
+x| Carbon black is a velvety black powder, almost pure carbon. | haer-carbon-black | It is a velvety black pigment that is distinct from lamp black | usgs-carbon-black | Chemically they are nearly pure elementary carbon
+x| In the first factory, gas flames burned under slabs of stone, and the soot settled on the stone. | haer-carbon-black | natural gas jets were arranged below slabs of soapstones
+x| It makes rubber tires wear more slowly, and it colors ink and paint. | usgs-carbon-black | used chiefly as reinforcing agents in the | usgs-carbon-black | coloring pigments in the ink and paint industries
+d| usgs-carbon-black | was erected by Howarth and Lamb at New Cumberland, W. Va., in 1872
+t| made
+p| 1 from = natural gas | Natural gas burns with too little air, and its soot is scraped off a cold slab. | howarth-black | the carbon resulting from the imperfect combustion
+<| fire | The gas has to burn with a smoky flame, which leaves the soot. | howarth-black | each burner is opened and the gas lighted
+<| helped by: oil | Wells drilled for oil also let out the gas that was burned. | howarth-black | gas which escapes in considerable quantities from the tubular wells
+
+@chemistry-cerium | Cerium | 1875 | 1875, found as an oxide in 1803 | Germany | chem | A soft, silvery metal that catches fire easily when it is scraped into bits.
+=| w:Cerium | is a soft, ductile, and silvery-white metal | w:Cerium | metallic cerium can be highly pyrophoric
+x| Cerium is a soft metal that shines like silver and turns dull in the air. | w:Cerium | is a soft, ductile, and silvery-white metal that tarnishes when exposed to air
+x| It was found in a heavy stone from a mine in Sweden. | w:Cerium | Cerium was the first of the lanthanides to be discovered, in Bastnäs, Sweden
+x| Lighters use it because its little bits burn in the air. | w:Cerium | Cerium metal is used in ferrocerium lighters for its pyrophoric properties
+d| w:Cerium | in 1875 William Francis Hillebrand became the first to isolate the metal
+d| w:William Francis Hillebrand | He then worked with Robert Bunsen for two semesters. His research on metallic cerium
+t| found
+p| 0 from = the ore cerite | The ore is turned into a salt, the salt is melted, and an electric current sets the metal free. | rsc-cerium | achieved by passing an electric current through molten cerium chloride
+<| helped by: splitting-water | An electric current took the metal out of the melted salt, as it takes water apart. | rsc-cerium | achieved by passing an electric current through molten cerium chloride
+
+@chemistry-zirconia | Zirconia | 1789 | 1789 | Berlin, Germany | chem | A white stuff from the stone zircon stands great heat and makes a hard ceramic.
+=| w:Zirconium dioxide | is a white crystalline oxide of zirconium | w:Zirconium dioxide | is one of the most studied ceramic materials
+x| Zirconia is the metal zirconium joined with oxygen. | w:Zirconium dioxide | is a white crystalline oxide of zirconium
+x| It comes from zircon, a stone that is also cut into gems. | w:Zircon | is also the principal precursor not only to metallic zirconium ... but also to all compounds of zirconium including zirconium dioxide | w:Zirconium | are cut into gemstones for use in jewelry
+x| It melts only at about 2,700 degrees Celsius. | w:Zircon | an important refractory oxide with a melting point of 2,717 °C
+d| w:Zirconium | not known to contain a new element until 1789, when Klaproth analyzed a jargoon from the island of Ceylon | w:Martin Heinrich Klaproth | became an unsalaried member of the Berlin Academy of Sciences
+t| found
+p| 1 from = zircon | Stuff taken out of the stone is heated strongly until the white oxide is left. | w:Zirconium dioxide | Zirconia is produced by calcining zirconium compounds
+<| fire | Strong heat drives off everything but the oxide. | w:Zirconium dioxide | Zirconia is produced by calcining zirconium compounds
+
+@chemistry-barium-titanate | Barium titanate | 1940 | 1940 | United States | chem | A white baked ceramic lets a small electric part hold much charge.
+=| w:Barium titanate | is a dielectric ceramic used in capacitors, with a dielectric constant value of approximately 7,000 | w:Barium titanate | appears white as a powder
+x| Barium titanate is a white powder, and large crystals of it are clear. | w:Barium titanate | appears white as a powder and is transparent when prepared as large crystals
+x| It took the place of mica, a mineral that became scarce when the Second World War began. | w:Barium titanate | was primarily motivated by the critical shortage of mica (previously the standard material for capacitors) during the onset of World War II
+x| Capacitors made with it sit in home electronics, in cars and in many other electronic things. | w:Barium titanate | are widely used in consumer electronics, telecommunications, and automotive electronics
+d| w:Barium titanate | In 1940, Westinghouse Research Laboratories explored combining titanium dioxide with alkali earth metal oxides | w:Westinghouse Electric Corporation | was an American manufacturing company
+t| made
+p| 1 from = a barium salt | The salt is heated together with a white powder, titanium dioxide, and the two join. | w:Barium titanate | can also be manufactured by heating barium carbonate and titanium dioxide
+<| titanium-white | This white powder, titanium dioxide, is heated with the barium salt and joins with it. | w:Barium titanate | can also be manufactured by heating barium carbonate and titanium dioxide | w:Titanium dioxide | When used as a pigment, it is called titanium white
+
+@chemistry-palladium | Palladium | 1802 | July 1802 | London, England | chem | A silvery metal much like platinum is taken out of raw platinum ore.
+=| w:Palladium | a soft silver-white metal that resembles platinum | w:Palladium | Wollaston found palladium in crude platinum ore from South America
+x| Palladium is a rare, shiny metal, and it is named after an asteroid. | w:Palladium | is a rare and lustrous silvery-white metal | w:Palladium | He named it after the asteroid 2 Pallas
+x| It is soft, but working it cold makes it much stronger. | w:Palladium | It is soft and ductile when annealed and is greatly increased in strength and hardness when cold-worked
+x| In electronics it is mostly used for the thin metal layers inside tiny capacitors, parts that hold charge. | w:Palladium | The primary application of palladium in electronics is in multi-layer ceramic capacitors
+d| w:Palladium | William Hyde Wollaston noted the discovery of a new noble metal in July 1802 | w:William Hyde Wollaston | before moving to London in 1797
+t| found
+p| 2
+<| andes-platinum-grains | The raw platinum from South America holds a little palladium. | w:Palladium | Wollaston found palladium in crude platinum ore from South America
+<| strong-acids | Nitric acid mixed with another acid dissolves the ore, so the metals can be parted. | w:Palladium | by dissolving the ore in aqua regia | w:Aqua regia | is a mixture of nitric acid and hydrochloric acid

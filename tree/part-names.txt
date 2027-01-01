@@ -1,0 +1,317 @@
+# What a thing is called when it is a part of another thing: the stuff or the piece that is in there, not the work that gave it.
+#   id | name            a name for the page of an invention ("Made from"). Without a line here the page takes the name of the record, and leaves out what stands in brackets or behind a comma
+#   id | name | with     a tool, a fire, a sum or a way of working: it stands under "Made with", because it is no piece of the finished thing. The name may be left empty
+#   record/need | name         the name of this part in one thing only: the cloth of a vacuum cleaner is its filter
+#   id | name | runs     what it runs on, such as a fuel or a current: "Works with"
+#   id of a shared need | | with      the same for a need of tree/needs.txt
+#   id of a shared need | a filament  how a sentence says it: "it needed a filament". Without a line the label itself stands there
+# Read by tools/tree/made.py.
+
+# things
+copper-smelting | copper
+fire | fire | with
+stone-build-clay | clay
+stone-build-shaped-wood | wood
+stone-build-cut-stone | cut stone
+stone-build-bone-tools | bone
+aluminium | aluminum
+cheap-aluminium | aluminum
+silver-from-lead | silver
+gold-working | gold
+string | string or rope
+wheel | wheel
+toothed-wheel | toothed wheels
+charcoal | charcoal | with
+fire-metal-wire | wire
+fire-metal-platinum | platinum
+fire-metal-mercury | mercury
+fire-metal-samarium | samarium
+clear-glass | clear glass
+cast-iron | cast iron
+blast-furnace-west | blast furnace | with
+coke | coke | with
+coal-mine | coal
+copper-mine | copper ore
+tin-mine | tin
+oil | oil well
+oil-refinery | fuel from crude oil | runs
+internet | | runs
+web | | runs
+spring | spring
+book | book
+scales | scales | with
+salt | salt
+silicon-junction | p-n junction
+silicon-oxide | skin of oxide on silicon
+light-printing | printing with light | with
+materials-reed | reeds
+hide-clothes | skins sewn together
+wire-mill | wire from a wire mill
+fire-making | fire | with
+cooking | cooking | with
+animals | farm animals
+food-land-cattle | cattle
+food-land-pig | pigs
+woolly-sheep | wool
+milk | milk
+horse | horses
+old-world-cotton | cotton
+american-cotton | cotton
+spirits | strong alcohol
+chemistry-lye | lye
+chemistry-helium | helium
+bessemer | steel
+open-hearth | steel
+cheap-steel | steel
+cementation-steel | steel
+squeezed-crystal | crystal that answers to pressure
+glass-plastic | fiberglass
+metal-type | metal letters
+movable-type | loose letters
+galvanising | galvanized iron
+canning | tin can
+fixed-dye | dye
+zinc-west | zinc
+chemistry-silver-salts | silver salts
+soda-works | soda
+chocolate | cacao
+concrete | concrete
+grown-crystal | large pure crystal
+crystal-layer | crystal grown in layers | with
+plastic-by-catalyst | polypropylene or strong polyethylene
+piece-mould | mold in pieces | with
+letters-for-numbers | letters that stand for numbers | with
+noble-gas | argon
+titanium | titanium
+titanium-white | white paint
+carbon-fibre | carbon fiber
+clear-conductor | glass that carries current
+chips-cache | small fast memory
+safe-coolant | gas that cools
+nixtamal | corn dough
+copper-saw | metal saw | with
+bow-drill | drill | with
+chemistry-drying-oil | oil that dries hard
+paper-west | paper
+african-pottery | pottery
+african-iron | iron
+sea-compass | compass
+rudder-west | rudder
+fire-clay-crucible | crucible | with
+puddling | wrought iron | with
+stone-printing | lithography | with
+fire-metal-tantalum | tantalum
+flute | flute
+american-indigo | indigo
+africa-indigo-plant | indigo
+americas-indigo-plant | indigo
+hide-glue | glue from skin
+bark-tanning | leather | with
+strip-loom | woven strips
+conductors | wires and insulators
+painters-dark-room | camera obscura
+nitro-lacquer | clear film
+balance-spring | balance spring
+carriage-spring | steel springs
+arc-light | arc lamp
+elevator | safe elevator
+shellac | shellac
+screw-standard | standard screw
+nichrome | nichrome wire
+spark-plug | spark plug
+chemistry-pressure-vessel | strong steel vessel
+electric-light-frees-current | light that frees electricity
+wire-resistor | resistor
+carousel | carousel
+water-turbine | water turbine
+ion-gun-doping | atoms shot into silicon | with
+weighed-silver | weighed silver
+ard | plow
+year-calendar | calendar
+americas-andes-copper | copper
+stone-build-volcanic-ash | volcanic ash
+fat-lamp | oil lamp
+lead-pipe | lead pipe
+polished-lens | rock crystal lens
+european-porcelain | porcelain
+chemistry-potassium | potassium
+more-southeast-asia-hand-dug-oil | oil
+electric-steel-magnet | steel magnet
+air-space-wing-warping | steering in three ways
+ideas-nucleus | atomic nucleus
+steel-body | steel body
+strong-bottle | strong bottle
+quinine-bark | bark against malaria
+urea | urea
+food-land-wild-grain | wild grain
+knitting | knitting | with
+hops | hops
+cork-and-screw | cork
+iron-bridge | iron bridge
+blue-led | blue or white LED
+lithium-cobalt | cobalt plate
+carbon-anode | carbon plate
+memory | memory chip
+printing | printing press | with
+kiln | | with
+needle | | with
+weaving | | with
+weighted-loom | | with
+wood-lathe | | with
+lathe | | with
+casting | | with
+soldering | | with
+distilling | | with
+lost-wax | | with
+stone-tools | | with
+grinding-stone | | with
+ground-axe | | with
+stone-build-adze | | with
+shears | | with
+power-loom | | with
+spindle | | with
+jacquard | | with
+pattern-loom | | with
+rotary-quern | | with
+screw-press | | with
+electroplating | | with
+arc-welding | | with
+boring-mill | | with
+milling-machine | | with
+wood-screw-machine | | with
+dividing-engine | | with
+power-hydraulic-press | | with
+injection-moulding | | with
+potters-wheel | | with
+fire-metal-reverberatory-furnace | | with
+planar-process | | with
+gas-doping | | with
+dry-etch | | with
+chip-polishing | | with
+deep-light-printing | | with
+stepper | | with
+wire-bonding | | with
+chips-atom-coat | | with
+clean-room | | with
+etching | | with
+copper-engraving | | with
+silk-screen | | with
+woodblock | | with
+geometry | | with
+chance | | with
+calculus | | with
+algebra | | with
+logarithms | | with
+sine-table | | with
+tunnel-shield | | with
+rotary-drilling | | with
+steam-shovel | | with
+dynamite | | with
+fulling-mill | | with
+spinning-machine | | with
+spinning-mule | | with
+glass-light-blowpipe | | with
+bottle-machine | | with
+farming | | with
+irrigation | | with
+pressure-cooker | | with
+vacuum-pan | | with
+cocoa-press | | with
+crane | | with
+line-casting | | with
+compiler | | with
+soft-c | | with
+soft-java | | with
+soft-python | | with
+soft-fortran | | with
+soft-assembly | | with
+soft-page-script | | with
+soft-basic | | with
+soft-cobol | | with
+soft-lisp | | with
+soft-ruby | | with
+soft-rust | | with
+soft-algol | | with
+soft-smalltalk | | with
+soft-erlang | | with
+soft-logic-language | | with
+food-land-digging-stick | | with
+hafting | | with
+soft-unit-tests | | with
+soft-version-control | | with
+soft-git | | with
+soft-build-tool | | with
+triangulation | | with
+vernier | | with
+slide-rule | | with
+cubit-rod | | with
+spirit-level | | with
+photoresist | | with
+contact-acid | | with
+splitting-water | | with
+curves-as-sums | | with
+wave-sums | | with
+backpropagation | | with
+soft-learning-by-reward | | with
+interchangeable | | with
+assembly-line | | with
+tunnel-borer | | with
+threshing-machine | | with
+sky-records | | with
+crystal-x-ray | | with
+bayes | | with
+soft-subroutine-library | | with
+soft-chip-design-rules | | with
+oil-cracking | | with
+sea-power-cable | power cable under the sea
+
+# shared needs
+program-language | a programming language | with
+grinder | a grinder | with
+dwelling | a house
+mouth-bar | a bar in the mouth
+hull | a hull
+lens | a lens
+picture-plate | a printing plate
+ship-drive | a paddle or a screw
+curved-mirror | a curved mirror
+clock | a clock
+steam-engine | a steam engine
+lifting-rope | a lifting rope
+light-keeper | a light-sensitive surface
+current-meter | a current meter
+magnetic-field | a magnetic field
+program-control | a programmable machine
+thermometer | a thermometer
+floating-stuff | a float
+glow-thread | a filament
+airtight-wires | a seal around the wires
+heating-element | a heating element
+rechargeable-power | a rechargeable battery
+good-vacuum | a vacuum
+radio-sender | a radio transmitter
+radio-finder | a radio detector
+voice-current | a microphone
+magnet-layer | a magnetic recording layer
+semiconductor | a semiconductor
+amplifier | an amplifier
+controlled-switching | an electric switch
+radio-link | a radio link
+radio-set | a radio receiver
+light-sensor | a light sensor
+antenna | an antenna
+photoconductor | a photoconductor
+data-line | a data line
+changing-display | a display
+any-computer | a computer
+small-computer | a computer inside a device
+laser-light | a laser
+type-in | a way to type on a computer
+data-in | a way to put data in
+number-store | a memory
+elastic-stuff | rubber
+hard-setting-powder | a binder
+steady-current | | runs
+high-voltage | | runs
+fuel | | runs
+vacuum-cleaner/cloth | cloth filter

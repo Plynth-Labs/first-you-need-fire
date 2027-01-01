@@ -55,6 +55,15 @@ class Checker(unittest.TestCase):
         self.assertEqual(code, 1, out)
         self.assertIn(words, out)
 
+    def test_an_example_stands_in_its_invention_and_has_no_links(self):
+        case = "\n@old-loom | The loom of Çatalhöyük | 1962 | 1962 | Turkey | make | One loom.\nE| weaving | the loom of Çatalhöyük\n=| dig | Weavers used flax thread there.\nd| dig | loom at Çatalhöyük was found in 1962\nt| made\n"
+        self.write(LOOM + case)
+        code, out = self.check("--strict"); self.assertEqual(code, 0, out); self.assertIn("2 inventions", out)
+        moved = self.py("import build as B; print(B.moved(B.read()))").stdout; self.assertIn("{'old-loom': 'weaving'}", moved)
+        self.write(LOOM + case + "<| stone-tools | The tools came first. | dig | hand tools were made\n"); self.fails("carries no '<|' line", "--strict")
+        self.write(LOOM + case.replace("E| weaving", "E| nothing")); self.fails("which is no record", "--strict")
+        self.write(LOOM + case.replace("found in 1962", "found in 1066")); self.fails("not on the page")
+
     def test_a_persons_mail_address_in_a_quote_fails(self):
         for a in ("ann@example.org", "{ann, bob}@example.org"):
             self.write(LOOM.replace("| Weavers used flax\n", f"| Weavers used flax {a}\n"))
@@ -169,6 +178,41 @@ class Checker(unittest.TestCase):
         self.write(LOOM + want + "\n" + felt)
         self.fails("which is later")
 
+    def test_parts_and_ways(self):
+        """A thing with 'p|' opens into its parts; a part that names a need opens into the ways to get it."""
+        tail = " | dig | hand tools were made"
+        felt = lambda p, links: f"\n@felt | Felt | 1970 | 1970 | Asia | make | Wool pressed flat.\n=| dig | Weavers used flax thread there.\nd| dig | puts the loom in 1971\nt| made\np| {p}\n" + "".join(f"<| {l}{tail}\n" for l in links)
+        loom = LOOM.replace("<| stone-tools", "p| 1 from | Threads are laid over each other. | dig | hand tools were made\n<| stone-tools")
+        stone = STONE + "p| 0 raw\n"
+        (self.tree / "PLAN.txt").write_text("[stone-build]\nhas: stone-tools\n[cloth]\nhas: weaving, felt\n")
+        (self.tree / "starts.txt").write_text("felt | it is known\n"); (self.tree / "src/needs.yaml").write_text(SRC)
+        need = "@ a-thread | a thread | Something long and thin.\n=| dig | Weavers used flax\n+| weaving | It is pulled out of cloth." + tail + "\n+| late | It is new." + tail + "\n"
+        late = "\n@late | Late thread | 1971 | 1971 | Asia | make | A new thread.\n=| dig | Weavers used flax thread there.\nd| dig | puts the loom in 1971\nt| made\np| 1 open | what the thread was made of\n<| stone-tools | It is cut." + tail + "\n"
+        def put(p="2", links=("a-thread: weaving | The thread.", "stone-tools | The edge."), more=late, l=loom, s=stone, need=need):
+            (self.tree / "needs.txt").write_text(need); self.write(l + felt(p, links) + more, s)
+        put(); self.passes("--strict")
+        out = self.dir / "explore.json"; subprocess.run([sys.executable, str(HERE / "build.py"), "explore", str(out)], env=self.env, check=True, capture_output=True); d = json.loads(out.read_text())
+        self.assertEqual(d["things"]["felt"]["parts"], [dict(need="a-thread", thing="weaving", why="The thread."), dict(need=None, thing="stone-tools", why="The edge.")])
+        self.assertEqual([(w["thing"], w["year"]) for w in d["needs"]["a-thread"]["ways"]], [("weaving", 1962), ("late", 1971)])
+        self.assertTrue(d["things"]["felt"]["canStart"]); self.assertEqual(d["things"]["stone-tools"]["kind"], "raw"); self.assertEqual(d["things"]["late"]["missing"], "what the thread was made of")
+        self.assertEqual(d["things"]["weaving"]["from"], dict(thing="stone-tools", name="Stone tools", how="Threads are laid over each other."))
+        put(l=LOOM); self.fails("weaving can be opened from felt, and nobody has judged its parts", "--strict")
+        put(p="3"); self.fails("'p|' says 3 parts, and 2 of its '<|' lines are parts")
+        put(p="1", links=("a-thread: weaving | The thread.", "helped by: stone-tools | The edge.")); self.fails("felt has 1 parts; name at least 2")
+        put(p="2 raw"); self.fails("is said to be 'raw' and has 2 parts")
+        one = ("stone-tools | The edge.", "helped by: weaving | The thread.")
+        put(p="1 raw", links=one); self.fails("straight from nature, and has a part")
+        put(p="1 open", links=one); self.fails("the line says what is missing")
+        put(p="1 from", links=one); self.fails("the line says how, with a source")
+        put(p="0 from | It is pressed. | dig | hand tools were made", links=("helped by: weaving | The thread.",)); self.fails("or the line names it in words")
+        put(p="1 idea", links=one); self.fails("a need is shared by three or more")      # no record uses the need a-thread here
+        put(p="1 idea", links=one, need=""); self.passes()
+        put(links=("a-thread: late | The thread.", "stone-tools | The edge.")); self.fails("cannot have used late (1971) first: it is younger")
+        put(links=("a-thread: weaving | The thread.", "a-thread: stone-tools | The edge.")); self.fails("names the part 'a-thread' twice")
+        put(p="6", links=[f"{i} | A part." for i in ("weaving", "stone-tools", "a", "b", "c", "d")]); self.fails("felt has 6 parts; 5 at most")
+        self.write(loom + felt("2", ["a-thread: weaving | The thread."]).rstrip() + "\n<| stone-tools | The edge.\n" + late, stone); self.fails("the part stone-tools has no source")
+        (self.tree / "starts.txt").write_text("nothing\n"); put(); self.fails("starts.txt: nothing is no record", "--strict")
+
     def test_shared_needs(self):
         """A link may name a shared need. The list says who gives it; an old line, with the id alone, stays valid."""
         tail = " | dig | hand tools were made"; old = "<| stone-tools | The tools came first." + tail
@@ -177,8 +221,11 @@ class Checker(unittest.TestCase):
             self.write(LOOM.replace(old, f"<| {link} | It cut the wood." + tail), STONE + "\n" + more("hut", "<| stone-tools") + "\n" + more("bone", f"<| {others}") + "\n" + more("stick", f"<| {others}"))
             (self.tree / "needs.txt").write_text(need)
         (self.tree / "src/needs.yaml").write_text(SRC)
-        put(); self.passes("--strict")
-        put("an-edge: hut"); self.passes("--strict")
+        ends = self.tree / "open-ends.txt"
+        put(); self.fails("the list says that hut gives a sharp edge, but no record was made with it")
+        ends.write_text("hut | nobody has looked yet\n"); put(); self.passes("--strict")
+        put("an-edge: hut"); self.fails("hut has a link onward now: take it out of tree/open-ends.txt")
+        ends.unlink(); put("an-edge: hut"); self.passes("--strict")
         put("grew out of: stone-tools"); self.fails("2 of the records name it")
         put("a-fire: stone-tools"); self.fails("there is no shared need 'a-fire' in tree/needs.txt; write one that is there (an-edge)")
         put("an-edge: bone"); self.fails("bone is not listed as giving a sharp edge; add '+| bone |")

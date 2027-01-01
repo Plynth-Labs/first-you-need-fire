@@ -10,8 +10,9 @@ s| Not everybody did it: one maker of programs said that he, like most strong pr
 ?| A 1946 army report by Haskell Curry and Willa Wyatt printed a flow chart first, but Curry gave the credit for the idea to von Neumann and Goldstine. | ensmenger-flow | The first printed use of a flowchart in the context of electronic computing can be found in a 1946 report | ensmenger-flow | Curry credited the original idea to John von Neumann and Herman Goldstine
 <| computer | What it draws is a program for a computer, and the first printed one planned a calculation for one. | ensmenger-flow | describing a method for performing inverse interpolation on the ENIAC
 
-@soft-program-check | Turing's program verification | 1949 | June 1949 | Cambridge, England | soft | Alan Turing shows how to prove on paper that a program does what it should.
+@soft-program-check | Proof that a program is correct | 1949 | June 1949 | Cambridge, England | soft | Alan Turing shows how to prove on paper that a program does what it should.
 a| Turing checks a program
+e| Turing's proof of 1949
 =| wiedijk-turing | Alan Turing had the main concepts that still are the basis for the best approach to program verification known today
 x| Program verification is a proof, as in mathematics, that a computer program does what it was meant to do. | jones-turing | proving that a program satisfies its specification
 x| People want one because it is very hard to get a program quite right. | jones-turing | Anyone who has written one knows how frustratingly difficult it can be to perfect a computer program
@@ -21,8 +22,9 @@ t| thought
 s| He compared it to adding up long columns: check each small step and the whole must be right. | leroy-lecture | the checker's work is much easier being split up into the checking of the various
 s| His example was a small program for factorials, which used only addition. | leroy-lecture | Turing's program: the factorial function Compute n! using additions only.
 s| The paper had little effect. | jones-turing | Sadly his paper had little impact.
+p| 1 idea
 <| soft-flow-chart | The program is drawn as a flow chart, and beside it stands what must stay true as it runs. | wiedijk-turing | In the paper the program is only presented as a flow chart | wiedijk-turing | how to use invariants to establish the correctness of this program
-<| stored-program | The programs to be proved right are those that a machine keeps in its own memory, and such machines had just begun to run. | wiedijk-turing | in 1949 the Manchester machines already were operational | turing-archive | the inaugural conference of the EDSAC computer
+<| helped by: stored-program | The programs to be proved right are those that a machine keeps in its own memory, and such machines had just begun to run. | wiedijk-turing | in 1949 the Manchester machines already were operational | turing-archive | the inaugural conference of the EDSAC computer
 
 @soft-subroutine-library | Subroutine library | 1950 | In use by 1950, book 1951 | Cambridge, England | soft | Useful pieces of program are kept on a shelf, so nobody has to write them twice.
 a| A library of ready parts
@@ -39,13 +41,16 @@ s| David Wheeler, a research student, found the neat way to join the parts to a 
 s| It began with a shock: while Wilkes wrote his very first program, he saw that much of his life would go on finding the errors in his own programs. | kelly-wwg | a good part of the remainder of my life was going to be spent in finding the errors in my own programs
 s| Each part did one job, such as working out a sine or a cube root. | wwg-book | such as the evaluation of a sine or a cosine, or the extraction of a cube root
 s| In 1951 its makers wrote a book that Communications of the ACM calls the first textbook on programming. | kelly-wwg | Maurice Wilkes, David Wheeler, and Stanley Gill produced the first textbook on programming
-<| stored-program | The computer kept its program in memory, and a library tape could be copied into that program. | kelly-wwg | laid out the design of the electronic stored program computer | kelly-wwg | began to sketch out the design of a machine he called the EDSAC
+?| The idea of a part that many programs can call is older. Mauchly and Antonelli thought of it on ENIAC, and this group is credited with the closed subroutine. | w:Function (computer programming) | The idea of a callable unit was initially conceived by John Mauchly and Kathleen Antonelli during their work on ENIAC | w:Function (computer programming) | Maurice Wilkes, David Wheeler, and Stanley Gill are generally credited with the formal invention of this concept
+p| 3
 <| soft-assembly | The small program that turned short names into the machine's own numbers also read the ready parts in and fitted them together. | kelly-wwg | The initial orders were something of a cross between a bootstrap loader and an assembly routine.
 <| machines-for-everyone | The ready parts were pieces of program for EDSAC, the university's computer, and they ran on it. | kelly-wwg | the group wrote a report (with British spelling) The Preparation of Programmes for the EDSAC.
-?| The idea of a part that many programs can call is older. Mauchly and Antonelli thought of it on ENIAC, and this group is credited with the closed subroutine. | w:Function (computer programming) | The idea of a callable unit was initially conceived by John Mauchly and Kathleen Antonelli during their work on ENIAC | w:Function (computer programming) | Maurice Wilkes, David Wheeler, and Stanley Gill are generally credited with the formal invention of this concept
+<| paper | Each piece of program is a paper tape with holes, and all the tapes lie in a steel cabinet. | kelly-wwg | Programs, which were punched on paper tape | kelly-wwg | The library was kept in a small steel cabinet containing master copies of the different subroutines
+<| helped by: stored-program | The computer kept its program in memory, and a library tape could be copied into that program. | kelly-wwg | laid out the design of the electronic stored program computer | kelly-wwg | began to sketch out the design of a machine he called the EDSAC
 
-@soft-user-group | SHARE, a club of computer users | 1955 | August 1955 | Los Angeles area, US | soft | The customers of one computer meet to swap programs instead of each writing their own.
+@soft-user-group | Computer user group | 1955 | August 1955 | Los Angeles area, US | soft | The customers of one computer meet to swap programs instead of each writing their own.
 a| Users who share programs
+e| SHARE
 =| chm-share | The name was chosen to promote the idea of sharing information and programs between installations.
 x| SHARE is a club of people who use big IBM computers, and its members run it themselves. | w:SHARE (computing) | is a volunteer-run user group for IBM mainframe computers
 x| Its full name says what it is for: a society to help avoid doing the same work twice. | si-share | SHARE (Society to Help Avoid Redundant Effort)
@@ -57,8 +62,9 @@ t| thought
 s| It started in a phone booth, where Jack Strong, Frank Wagner, Lee Amaya and Paul Armer called everybody who had ordered the machine. | si-share | Jack Strong and Frank Wagner of North American Aviation, Lee Amaya of Lockheed, and Paul Armer | si-share | placed calls to all known 704 customers from a phone booth in Los Angeles
 s| The name is also spelled out as a promise not to do work twice. | si-share | Society to Help Avoid Redundant Effort
 s| Programs went round by post. | norman-share | print-outs of programs, decks of punched cards, programs on magnetic tape
-<| computer | Seventeen groups had ordered the same big IBM computer, so their programs could run on each other's machines. | chm-share | seventeen groups that had ordered the IBM 704 mainframe computer
-<| tabulator | A program could go by post as a pack of punched cards. | norman-share | SHARE distributions were made by mail, including correspondence, print-outs of programs, decks of punched cards
+p| 2
+<| any-computer: stored-program | Seventeen groups had ordered the same big IBM computer, so their programs could run on each other's machines. | chm-share | seventeen groups that had ordered the IBM 704 mainframe computer | w:Manchester Baby | describing that computer architecture, still used in almost all computers
+<| tabulator | Members sent each other programs by mail as packs of punched cards. | norman-share | SHARE distributions were made by mail, including correspondence, print-outs of programs, decks of punched cards
 
 @soft-debugger | The debugger | 1960 | July 1960 | Massachusetts, US | soft | A helper program stops yours in the middle, so you can look inside and find the mistake.
 =| pdp1-talks | it allowed break point tracing of programs at execution
@@ -73,8 +79,10 @@ s| Jack Dennis and Thomas Stockham called it FLIT, after the Flexowriter, the ty
 s| The programmer could use the names from the program instead of bare numbers. | pdp1-talks | this was a symbolic debugger, it actually could use the symbolic addresses from the symbol table generated by the assembler
 s| Students carried the idea to the PDP-1 as DDT. | chm-ddt | written by MIT professor Jack Dennis and translated in 1964 for the PDP-1 by a group of students at MIT
 ?| Its maker believes it was the first to join both abilities, but Cambridge had a checking program years before that ran another program step by step. | pdp1-talks | As far as we can tell, this was the first interactive debugger with those two facilities | kelly-wwg | A different debugging idea was invented by Stanley Gill, another of Wilkes' research students.
+p| 3
 <| soft-assembly | The names for places in the program come from the table made by the assembler that turns short names into machine steps. | pdp1-talks | the symbolic addresses from the symbol table generated by the assembler
-<| typewriter | The Flexowriter carried the talk both ways: you typed in, it typed back, and it punched paper tape. | mckenzie-tx0 | Flexowriter used to type-in, type-out and to punch-out paper tape
+<| type-in: typewriter | The Flexowriter carried the talk both ways: you typed in, it typed back, and it punched paper tape. | mckenzie-tx0 | Flexowriter used to type-in, type-out and to punch-out paper tape
+<| any-computer: machines-no-valves | It ran on the PDP-1, a computer built from transistors. | pdp1-talks | we could run our DDT debugger developed for the PDP-1 | w:PDP-1 | The PDP-1 uses 2,700 transistors
 
 @soft-structure-theorem | Structured program theorem | 1966 | 1966 | Rome | soft | Any program can be rebuilt from a few simple patterns, with no wild jumps.
 a| Three shapes are enough
@@ -89,11 +97,13 @@ t| thought
 s| Giuseppe Jacopini, in a paper with Corrado Böhm, showed that any tangle of boxes and arrows can be broken down into three basic drawings. | knuth-goto | first proved by G. Jacopini in 1966, in a paper written jointly with | bohm-jacopini | which allow them to be decomposed into base diagrams of three types (first result) or of two types (second result)
 s| So a jump from one place in a program to another is never strictly needed. | knuth-goto | Thus, in principle, go to statements can always be removed.
 ?| How much this mattered is argued: Knuth said many writers overrated it, and that a rebuilt program can lose all its order. | knuth-goto | caused many authors to cite Jacopini's result as a significant breakthrough | knuth-goto | but we've actually lost all the structure
+p| 1 idea
 <| soft-flow-chart | The proof is about flow diagrams, which programmers had used from the start. | bohm-jacopini | which was used at the beginning of automatic computing
-<| turing | The authors used it to show something new about Turing's imaginary machines, which they rebuilt from these shapes. | bohm-jacopini | every Turing machine is reducible into
+<| helped by: turing | The authors used it to show something new about Turing's imaginary machines, which they rebuilt from these shapes. | bohm-jacopini | every Turing machine is reducible into
 
-@soft-proof-language | Automath, a language for proofs | 1967 | 1967 | Eindhoven, Netherlands | soft | A mathematician writes a proof so exactly that a computer can check every line.
+@soft-proof-language | Proof checking by computer | 1967 | 1967 | Eindhoven, Netherlands | soft | A mathematician writes a proof so exactly that a computer can check every line.
 a| Proofs a machine can check
+e| Automath
 =| jutting-landau | Texts in these languages can be checked mechanically (i.e. by a computer).
 x| Automath is a language for mathematics, so strict that a computer can test what is written in it. | w:Automath | is a formal language | w:Automath | an included automated proof checker can verify their correctness
 x| A proof, a chain of steps that shows that something must be true, can be so long and tiring that people want a machine to check it. | w:Mathematical proof | showing that the stated assumptions logically guarantee the conclusion | jutting-landau | A need for this may be felt where a proof is extremely long, complicated and tedious
@@ -104,13 +114,15 @@ d| jutting-landau | at the Technological University of Eindhoven
 t| made
 s| N.G. de Bruijn wanted machines to make mathematics more reliable. | geuvers-proof | This language should be computer checkable and it should be helpful in improving the reliability of mathematical results.
 s| L.S. van Benthem Jutting put a whole textbook on numbers into it, and the last page was checked in 1975. | jutting-landau | L.S. Jutting, the first collaborator on the project, would be the one to carry out this task | jutting-landau | The last page of the book was checked in September 1975.
-s| Some later proof programs grew from its ideas. | geuvers-automath | Its goals and syntactic ideas inspired Th. Coquand and G. Huet
+s| Some later proof programs grew from its ideas. It was not the first: Paul Abrahams had a program that checked proofs in 1963. | geuvers-automath | Its goals and syntactic ideas inspired Th. Coquand and G. Huet | john-harrison-jo-604 | A pioneering implementation of an interactive theorem prover in the modern sense was the Proofchecker program developed by Paul Abrahams [1963].
 ?| The start is given as 1967 by some and 1968 by others. | geuvers-proof | initiated by De Bruijn in 1967 | geuvers-automath | conceived by N.G. de Bruijn in 1968
-<| computer | The textbook of proofs was run and checked on a large Burroughs computer. | jutting-landau | was executed on the Burroughs B6700 computer
+p| 2
+<| any-computer: stored-program | The textbook of proofs was run and checked on a large Burroughs computer. | jutting-landau | was executed on the Burroughs B6700 computer | w:Manchester Baby | describing that computer architecture, still used in almost all computers
 <| soft-lambda-calculus | A proof is stored as an expression in the old language in which every calculation is a function. | geuvers-proof | where M is a direct encoding (as a λ-term) of the deduction
 
-@soft-no-goto | Go To Statement Considered Harmful | 1968 | March 1968 | Eindhoven, Netherlands | soft | A short letter says programs that jump about are too hard to follow.
+@soft-no-goto | Structured programming (no wild jumps) | 1968 | March 1968 | Eindhoven, Netherlands | soft | A short letter says programs that jump about are too hard to follow.
 a| A case against the jump
+e| the letter Go To Statement Considered Harmful
 =| ewd215 | the go to statement should be abolished from all "higher level" programming languages
 x| "Go To Statement Considered Harmful" is a letter in a computer magazine against one command in programming, "go to". | w:Considered harmful | Edsger Dijkstra's letter "Go To Statement Considered Harmful", published in the March 1968 Communications of the ACM
 x| The command makes a program jump to another line. | w:Goto | is a control flow statement that transfers control to another line of source code
@@ -124,7 +136,8 @@ s| His reason was the reader: with jumps everywhere, you can no longer say where
 s| The famous title was not on his own typescript. | ewd215 | under the title "Go To Statement Considered Harmful"
 s| Doubts about the jump in programs were already voiced at a meeting in early 1959 that planned the Algol language. | ewd215 | at the pre-ALGOL meeting in early 1959 in Copenhagen
 ?| Knuth answered in 1974 that both sides had a point. | knuth-goto | some merit is found on both sides of this question
-<| soft-structure-theorem | A proof had already shown that the jump is not needed, and the letter builds on that. | ewd215 | Jacopini seems to have proved the (logical) superfluousness of the go to statement.
+p| 0 idea
+<| helped by: soft-structure-theorem | A proof had already shown that the jump is not needed, and the letter builds on that. | ewd215 | Jacopini seems to have proved the (logical) superfluousness of the go to statement.
 
 @soft-software-crisis | The software crisis | 1968 | October 1968 | Garmisch, Germany | soft | Experts from eleven countries admit that big programs come late and do not do what was promised.
 =| nato-1968 | from eleven different countries | nato-1968 | the difficulties of meeting schedules and specifications on large software projects
@@ -137,7 +150,8 @@ s| They called the meeting software engineering to provoke, because it asked for
 s| One speaker said programmers still worked as the Wright brothers did. | nato-1968 | build the whole thing, push it off the cliff, let it crash, and start over again
 s| IBM's one operating system for a whole family of machines cost over fifty million dollars a year while it was made, a costly example of a big program. | nato-1968 | OS/360 cost IBM over $50 million dollars a year during its preparation
 ?| Not all of them saw a crisis everywhere. | nato-1968 | There are many areas where there is no such thing as a crisis
-<| computer | The big programs that came late were programs for computers, and ten thousand of those stood in Europe alone. | nato-1968 | In Europe alone there are about 10,000 installed computers
+p| 0 idea
+<| helped by: stored-program | The big programs that came late were programs for computers, and ten thousand of those stood in Europe alone. | nato-1968 | In Europe alone there are about 10,000 installed computers | w:Manchester Baby | describing that computer architecture, still used in almost all computers
 
 @soft-program-logic | Hoare logic, rules for proving programs right | 1969 | October 1969 | Belfast, Northern Ireland | soft | Tony Hoare writes down a few rules that let you prove a program right, line by line.
 a| Rules for proving a program
@@ -151,12 +165,14 @@ t| thought
 s| Hoare hoped proof would replace trial and error, which often took more than half the time of a project. | hoare-1969 | The time spent in this program testing is often more than half the time spent on the entire programming project
 s| Forty years later he said he had not seen what tests are good for. | hoare-2009 | I did not realize that the success of tests is that they test the programmer, not the program.
 W| 20 | Turing had the main ideas in 1949, but his paper had little effect. | jones-turing | Sadly his paper had little impact.
-<| soft-flow-chart | Rules for proving a program right had been made for flow charts, and these rules do the same for written programs. | hoare-1969 | essentially due to Floyd but is applied to texts rather than flowcharts
-<| geometry | It borrows the method of geometry: a few plain rules, and everything else proved from them. | hoare-1969 | which were first applied in the study of geometry
+p| 0 idea
+<| grew out of: soft-flow-chart | Rules for proving a program right had been made for flow charts, and these rules do the same for written programs. | hoare-1969 | essentially due to Floyd but is applied to texts rather than flowcharts
+<| helped by: geometry | It borrows the method of geometry: a few plain rules, and everything else proved from them. | hoare-1969 | which were first applied in the study of geometry
 ~| soft-algol | Algol was written down exactly, but what its programs mean was left loose, and rules for proofs put that right. | hoare-2009 | implemented an early compiler for ALGOL 60 ... that was left informal in the language definition
 
-@soft-sold-alone | IBM unbundling (software sold alone) | 1969 | 1969 | US | soft | IBM stops giving many of its programs away with its computers, and programs become goods with a price.
+@soft-sold-alone | Software sold on its own | 1969 | 1969 | US | soft | IBM stops giving many of its programs away with its computers, and programs become goods with a price.
 a| Programs sold on their own
+e| IBM's unbundling
 =| chm-software-product | In 1969, IBM unbundled many programs (separating software from hardware). | chm-software-product | software changed from a giveaway to a competitive commercial product
 x| The unbundling is a business decision, not a machine: in 1969 IBM began to treat many programs as goods apart from its computers. | chm-software-product | In 1969, IBM unbundled many programs (separating software from hardware)
 x| Before, many makers gave programs away with their computers, so there was little money in selling a program. | chm-software-product | programs with their computers—that software was free | chm-software-product | there was a limited commercial market for it
@@ -166,8 +182,8 @@ t| thought
 s| Until then a program was a gift that helped to sell the machine. | chm-software-product | Free software was a means to both ends
 s| A few small firms had already tried to sell programs, but customers waited for a free one from IBM. | goetz-1996 | They were getting a poor product for free and had this hope that IBM would come out with something new.
 s| One rival that complained and went to court believes it helped to push IBM. | adapso-ibm | I do think that ADR and other companies helped push IBM to unbundle voluntarily
-~| soft-user-group | Users shared their programs in IBM's huge free library, so programs had no price of their own until IBM changed that. | chm-software-product | With a huge community of users willing to share programs, IBM amassed a vast, free software library.
-<| soft-one-system-many-machines | Many firms ran the same IBM machines, so one program written for them could be sold to all. | goetz-1996 | It was really when we got into the 1401 and the 360 that we really had some type of organized and planned effort
+p| 0 idea
+<| helped by: soft-one-system-many-machines | Many firms ran the same IBM machines, so one program written for them could be sold to all. | goetz-1996 | It was really when we got into the 1401 and the 360 that we really had some type of organized and planned effort
 
 @soft-hidden-parts | Information hiding in programs | 1972 | December 1972 | Pittsburgh, US | soft | Each part of a program keeps one decision to itself, so it can be changed without breaking the rest.
 a| Parts that hide their insides
@@ -180,8 +196,9 @@ d| parnas-1972 | December 1972 Volume 15 Number 12 | parnas-1972 | University, P
 t| thought
 s| Programmers were taught to draw a flow chart and make each step a part, and David Parnas called that almost always wrong. | parnas-1972 | one makes a flowchart. This is the most common approach to decomposition or modularization | parnas-1972 | it is almost always incorrect to begin the
 s| He built the same small index program both ways and asked what happens when a decision changes. | parnas-1972 | There are a number of design decisions which are questionable and likely to change under many circumstances.
-<| soft-subroutine-library | Programs were already built from ready parts, and a part of this kind is made of one or more such pieces. | parnas-1972 | a module consists of one or more subroutines
-<| soft-assembly | Many small hidden parts run slowly unless the program that turns short names into machine steps puts them into the code. | parnas-1972 | the routines will be best inserted into the code by an assembler
+p| 0 idea
+<| helped by: soft-subroutine-library | Programs were already built from ready parts, and a part of this kind is made of one or more such pieces. | parnas-1972 | a module consists of one or more subroutines
+<| helped by: soft-assembly | Many small hidden parts run slowly unless the program that turns short names into machine steps puts them into the code. | parnas-1972 | the routines will be best inserted into the code by an assembler
 
 @soft-version-control | Version control (every old version kept) | 1972 | Begun 1972, paper December 1975 | New Jersey, US | soft | The computer remembers each change to a program, so any old version can be brought back.
 =| rochkind-1975 | All versions of a module are stored together in the same file. | cornell-cvs | you could regenerate any back-version you wanted
@@ -195,10 +212,13 @@ t| thought
 s| Marc Rochkind and D.A. Nowitz began it three years before Rochkind's paper told the world. | lemley-sccs | was started in 1972 on the IBM 370 | lemley-sccs | originally designed by Marc J. Rochkind and D.A. Nowitz at Bell Labs
 s| It saved room by keeping text that many versions share only once. | rochkind-1975 | Source code common to more than one version is not duplicated.
 s| It also wrote down who made each change, when and why. | rochkind-1975 | The system automatically records who made each change, what it was
-<| hard-disk | The old versions are kept as files on a disk, which by then was cheap enough to hold them. | cornell-cvs | by 1975, disk storage was available and this is where your source code was kept | cornell-cvs | But disk was expensive, so you still didn't keep many versions of your code.
+p| 2
+<| lasting-data: hard-disk | People kept a few versions of their programs on disk. | cornell-cvs | by 1975, disk storage was available and this is where your source code was kept | cornell-cvs | But disk was expensive, so you still didn't keep many versions of your code.
+<| any-computer: machines-one-family | It first ran on an IBM System/370, the next model after the System/360 family. | w:Source Code Control System | for an IBM System/370 computer running OS/360 | w:IBM System/370 | announced as the successors to the System/360 family
 
-@soft-programmer-desk | Maestro I, a programmer's workstation | 1975 | October 1975 | Munich, Germany | soft | A screen and keyboard built for one job: writing programs, with help at every step.
+@soft-programmer-desk | Workstation for programmers | 1975 | October 1975 | Munich, Germany | soft | A screen and keyboard built for one job: writing programs, with help at every step.
 a| A desk made for programmers
+e| the Maestro I
 =| cw-pet-price | liefert das System am Bildschirm (80 Zeichen Breite) alle Formalismen-Vorgaben
 x| Maestro I is a computer system with screens and keyboards, made for people who write computer programs. | w:Maestro I | was an early integrated development environment for software | w:Maestro I | with the objective of creating a hardware and software programming tool
 x| Early programmers punched holes in cards or paper tape and then fed these to the computer. | w:Maestro I | Early programming processes relied on entering code and test data in paper tape or punched cards | w:Maestro I | the programmer would feed the tape and/or the cards in the computer
@@ -210,7 +230,9 @@ s| Christiane Floyd showed it at a trade fair, with crowds around her. | cw-pet-
 s| One manager joked that his programmers would first need a typing course. | cw-pet-fair | unsere Herren Programmierer auf einen Schreibmaschinenkurs schicken
 s| In 1978 an American firm made plans to sell it under the name Maestro. | cw-pet-us | in den US-Software-Markt | cw-pet-us | unter der Bezeichnung "maestro"
 ?| An encyclopedia says that Harald Wieler of Softlab built the first trial machine in 1974, a year before the fair. | w:Maestro I | Harald Wieler, copartner of Softlab Munich, developed the first prototype of the system, then named PET, in 1974
-<| hard-disk | Its six desks shared a small machine with two disks, which held the programs that people were writing. | cw-pet-price | 2 Platten mit je 2,5 Mio Bytes und 6 Terminals
+p| 2
+<| lasting-data: hard-disk | Six desks shared two disks. | cw-pet-price | 2 Platten mit je 2,5 Mio Bytes und 6 Terminals
+<| in-out-sound-in-a-wire | Each programmer sits at a terminal, types there and reads the program on its screen. | cw-pet-price | 2 Platten mit je 2,5 Mio Bytes und 6 Terminals ... liefert das System am Bildschirm
 ~| time-sharing | Working live on a shared big computer cost about 50 dollars an hour, which was too much for most. | cw-pet-price | etwa 50 Dollar pro Stunde kostete und damit meist erheblich zu teuer war
 
 @soft-late-projects | Brooks's law (more people, later finish) | 1975 | 1975 | North Carolina, US | soft | Adding people to a late program delays it, because the new ones must be taught and everyone must talk to everyone.
@@ -226,8 +248,8 @@ s| Frederick Brooks had led the making of a huge IBM system and wanted to know w
 s| Some work cannot be shared out at all. | brooks-1975 | The bearing of a child takes nine months, no matter how many women are assigned.
 s| He liked a colleague's idea of a small team built around one skilled person, as in an operating theater. | brooks-1975 | like a surgical team rather than a hog-butchering team
 s| The talking grows faster than the team. | brooks-1975 | Three workers require three times as much pairwise intercommunication as two
-<| soft-one-system-many-machines | The book sets down what its writer learned while the one operating system for a family of machines was made. | brooks-1975 | I began to analyze the OS/360 experience to see what management and technical lessons were to be learned
-<| time-sharing | The book's plan for a small team relies on a shared computer on which many people can write and test programs at once. | brooks-1975 | File-editing, text-editing, and interactive debugging services are now readily available
+p| 0 idea
+<| helped by: soft-one-system-many-machines | The book sets down what its writer learned while the one operating system for a family of machines was made. | brooks-1975 | I began to analyze the OS/360 experience to see what management and technical lessons were to be learned
 
 @soft-code-review | Code review | 1976 | In use at IBM in the early 1970s, described 1976 | New York State, US | soft | A small team goes through a design or a program step by step to find mistakes early.
 a| Reading code together
@@ -241,10 +263,12 @@ t| thought
 s| Each person has a role, and a coach from another project leads. | fagan-1976 | it is usually advantageous to use a moderator from an unrelated project
 s| A mistake found early costs far less to mend. | fagan-1976 | 10 to 100 times less expensive than if it is done in the last half of the process
 s| Michael Fagan tried it at a time when managers wanted speed above all. | fagan-2002 | The thrust was to "ship this function now!"
-<| compiler | The team reads the code once it has passed the compiler without a fault. | fagan-1976 | when the code was brought to the level of the first clean compilation
+p| 0 idea
+<| helped by: compiler | The team reads the code once it has passed the compiler without a fault. | fagan-1976 | when the code was brought to the level of the first clean compilation
 
-@soft-diff | diff, a program that compares files | 1974 | Released June 1974, paper 1976 | New Jersey, US | soft | A program lists the few lines that differ between two long texts.
+@soft-diff | File comparison program | 1974 | Released June 1974, paper 1976 | New Jersey, US | soft | A program lists the few lines that differ between two long texts.
 a| What changed between two files
+e| diff
 =| hunt-mcilroy | The program diff reports differences between two files, expressed as a minimal list of line changes
 x| Diff is a computer program that compares two files and shows where they differ. | w:Diff | compares the content of files and reports differences
 x| Its answer is a list of the lines to add, change or take out to make the first file the same as the second. | hunt-mcilroy | a list of what lines of one file have to be changed to bring it into agreement with a second file | hunt-mcilroy | append after line 0 | hunt-mcilroy | delete lines 6 through 7
@@ -257,12 +281,14 @@ t| made
 s| Douglas McIlroy and James Hunt made it, with ideas from Harold Stone and Thomas Szymanski. | w:Diff | was written by Douglas McIlroy, and James Hunt | hunt-mcilroy | H. S. Stone proposed and J. W. Hunt refined and implemented the first version
 s| It looks for the longest list of lines that both files share in the same order, and shows the rest. | hunt-mcilroy | to find the longest common subsequence of lines that occurs in both files
 s| Two files of 3500 lines took under a minute of computing on a small machine. | hunt-mcilroy | Typical times for comparing 3500-line files range from 1/4 to 3/4 cpu minutes on a PDP11/45.
-<| soft-dynamic-programming | The plain way to solve it keeps the answers to small parts and uses them again, as Bellman's method for chains of choices does. | hunt-mcilroy | There is a simple dynamic programming scheme for the longest common subsequence problem.
-<| soft-hash-table | The computer's memory could not hold thousands of whole lines, so diff turns each line into one short number, as a hash table does, and compares the numbers. | hunt-mcilroy | diff hashes each line into one computer word | hunt-mcilroy | To make comparison of reasonably large files (thousands of lines) possible in random access memory
-<| unix | It was made for Unix, where Bell Laboratories already had a rougher tool for the same job. | hunt-mcilroy | for UNIX and GECOS use the heuristic algorithm for differential file comparison
+p| 1 open | The sum that turns each line into one short number.
+<| any-computer: machines-back-seat | It ran on the PDP-11, a minicomputer, and compared thousands of lines in under a minute. | hunt-mcilroy | Typical times for comparing 3500-line files range from 1/4 to 3/4 cpu minutes on a PDP11/45 | w:PDP-11 | is a series of 16-bit minicomputers
+<| helped by: soft-dynamic-programming | The plain way to solve it keeps the answers to small parts and uses them again, as Bellman's method for chains of choices does. | hunt-mcilroy | There is a simple dynamic programming scheme for the longest common subsequence problem.
+<| made for: unix | It was made for Unix, where Bell Laboratories already had a rougher tool for the same job. | hunt-mcilroy | for UNIX and GECOS use the heuristic algorithm for differential file comparison
 
-@soft-build-tool | Make, a program-building tool | 1976 | About 1976 | New Jersey, US | soft | One short command rebuilds just the parts of a program that are out of date.
+@soft-build-tool | Build tool (rebuilds only what changed) | 1976 | About 1976 | New Jersey, US | soft | One short command rebuilds just the parts of a program that are out of date.
 a| Build only what changed
+e| Make
 =| feldman-make | Make provides a simple mechanism for maintaining up-to-date versions of programs
 x| Make is a tool for programmers that puts a big program together out of its many files. | w:Make (software) | commonly used for build automation to build executable code | feldman-make | It is common practice to divide large programs into smaller, more manageable pieces
 x| The programmer writes a list that says which file needs which others, and what to do with them. | feldman-make | the sequence of commands that create certain files, and the list of files that require other files to be current
@@ -272,8 +298,9 @@ d| feldman-1989 | make itself, I guess, is around 1976, give or take one
 t| made
 s| A colleague stormed in after hunting for a fault that was already mended: he had forgotten to rebuild. | feldman-1989 | I just spent the whole morning debugging a correct program, again
 s| Until then Stuart Feldman would rebuild everything while he drove home for dinner. | feldman-1989 | recompile the whole world in the background, shut up, and then drive home
+p| 3
 <| unix | It looks at the time each file was last changed, and the Unix system keeps a note of that time. | feldman-make | depends on the ability to find the date and time that a file was last modified
-<| soft-c | What it rebuilds is programs in C, which are made of several files, each built on its own. | feldman-make | is made by compiling and loading three C-language files
+<| program-language: soft-c | Make itself is a program, and most of it is written in the language C. | feldman-make | The code for make is spread over a number of C source files
 <| compiler | The slow step that Make saves is compiling, the turning of a file into orders for the machine, so there had to be a compiler for it to call. | feldman-make | recompiling everything in sight just to be safe is very wasteful
 
 @soft-screen-editor | Screen text editor (vi and Emacs) | 1976 | 1976 | California and Massachusetts, US | soft | You see the text and change it where it stands, instead of typing orders about line numbers.
@@ -290,8 +317,11 @@ s| Editing on a printer was like chess with your eyes shut. | stallman-emacs | e
 s| Bill Joy wrote vi for a slow phone line, which is why its commands are so odd and short. | joy-vi | I was trying to make it usable over a 300 baud modem. That's also the reason you have all these funny commands.
 s| In Massachusetts, Richard Stallman, Guy Steele and others made Emacs, where users could change what every key did. | mit-emacs | Every key ran its own macro when pressed | mit-emacs | far easier to customize | mit-emacs | it occurred to me to try [to] broker consensus on a standard set
 ?| Neither was the first: Stallman had seen a full-screen editor at Stanford, and Joy began from one called em. | mit-emacs | saw a full-screen editor-called E-on a visit to Stanford's AI Lab | joy-vi | called em - Editor for Mortals
-<| picture-tube | It was made for terminals with video screens instead of printers. | mit-emacs | took advantage of "glass teletype" terminals with video displays
-<| hard-disk | The text lay in files on a big shared disk, not on tape. | mit-emacs | When tape gave way as a storage medium to files on a huge shared disk
+p| 4
+<| changing-display: picture-tube | It was made for terminals with video screens instead of printers. | mit-emacs | took advantage of "glass teletype" terminals with video displays
+<| lasting-data: hard-disk | A large shared disk held the text files. | mit-emacs | When tape gave way as a storage medium to files on a huge shared disk
+<| any-computer: stored-program | The editor is a program, and it first ran on the big computers of a laboratory at MIT. | w:Emacs | whose PDP-6 and PDP-10 computers used the Incompatible Timesharing System | w:Manchester Baby | describing that computer architecture, still used in almost all computers
+<| type-in: in-out-typed-straight-in | Each key that is pressed goes straight to the program and changes the text. | stallman-emacs | is updated automatically as the user types his commands
 ~| unix | The plain line editor that came with Unix was tiresome, and this editor shows the text where it stands. | joy-vi | frustrated with the editor we were using which was named ed
 
 @soft-model-checking | Model checking | 1981 | 1981 | Massachusetts, US, and Grenoble, France | soft | A program tries every situation a design can get into and shows how it goes wrong.
@@ -307,8 +337,9 @@ t| thought
 s| Edmund Clarke and Allen Emerson found it in America, and Joseph Sifakis and his student J.P. Queille found it on their own in France. | clarke-nasa | Joseph Sifakis and his student J.P. Queille at the University of Grenoble independently developed a similar technique
 s| Proving by hand did not work for big programs. | clarke-turing | manual verification did not scale up to large or industrial strength programs
 s| The trouble is number: a system with many parts working at once has far too many situations to try. | clarke-turing | In systems with many concurrent parts the number of states in the global state-transition system was too large to handle.
+p| 0 idea
+<| helped by: memory | The simple form works only while every state fits in the memory of the computer. | clarke-turing | sufficiently small that it can be explicitly represented in computer memory
 ~| soft-program-logic | Proofs by hand in Hoare's style failed when the programs grew large, so people wanted a way that tries every state. | clarke-turing | Hoare-style verification was the prevailing mode of formal verification going back from the late-1960s until the 1980s.
-<| memory | The simple form works only while every state fits in the memory of the computer. | clarke-turing | sufficiently small that it can be explicitly represented in computer memory
 
 @soft-copyleft | Copyleft | 1985 | 1985 for one program, 1989 for any | Massachusetts, US | soft | A license that lets anybody copy and change a program, as long as they pass on the same freedom.
 =| gpl-1 | our General Public License is intended to guarantee your freedom to share and change free software
@@ -323,13 +354,14 @@ s| One root was a printer whose maker would not show Richard Stallman its progra
 s| The word came from a joke on an envelope: all rights reversed. | stallman-gnu | Copyleft-all rights reversed.
 s| Stallman was writing a free system in the shape of Unix, and wanted nobody to lock it up. | stallman-gnu | I chose to make the system compatible with Unix so that it would be portable | stallman-gnu | prevent GNU software from being turned into proprietary software
 ?| Stallman recalls words that his friend Don Hopkins wrote on the envelope; a book about him says it was a sticker. | stallman-gnu | On the envelope he had written several amusing sayings | williams-gpl | decorated the return envelope with a number of stickers
+p| 1 idea
 <| copyright | It uses the law of copyright, but turns it round. | stallman-gnu | Copyleft uses copyright law, but flips it over
-<| soft-screen-editor | It began as the license of the Emacs editor, and was changed to fit any program. | williams-gpl | The GNU Emacs License made its debut when Stallman finally released GNU Emacs in 1985. | williams-gpl | You should probably remove "EMACS" from the license and replace it with "SOFTWARE" or something.
+<| made for: soft-screen-editor | It began as the license of the Emacs editor, and was changed to fit any program. | williams-gpl | The GNU Emacs License made its debut when Stallman finally released GNU Emacs in 1985. | williams-gpl | You should probably remove "EMACS" from the license and replace it with "SOFTWARE" or something.
 
 @soft-fuzzing | Testing with nonsense | 1988 | Autumn 1988, report 1990 | Wisconsin, US | soft | Random rubbish is typed into programs to see which ones break.
 =| miller-1990 | use these programs to test a large number of utilities on random input strings to see if they crash
 d| miller-fuzz | 1990 Original Fuzz Report | miller-foreword | Sitting in my apartment in Madison in the Fall of 1988
-s| It began in a thunderstorm in 1988, when rain on the phone line put stray letters into Barton Miller's typing and programs fell over. | miller-foreword | With the heavy rain, there was noise on the line and that noise was interfering with my ability to type sensible commands | miller-foreword | the noise seemed to be causing programs to crash
+s| Random input was not new: a Macintosh tool called The Monkey did it in 1983. For Unix it began in a thunderstorm in 1988, when rain on the phone line put stray letters into Barton Miller's typing and programs fell over. | miller-foreword | With the heavy rain, there was noise on the line and that noise was interfering with my ability to type sensible commands | miller-foreword | the noise seemed to be causing programs to crash | miller-foreword | we discovered that classic 1983 testing tool, "The Monkey" used on the earlier Macintosh computers
 s| He gave it to his students as homework, and two of the three groups broke nothing. | miller-foreword | Three groups attempted the fuzz project that semester and two failed to achieve any crash results.
 s| The third group, Lars Fredriksen and Bryan So, crashed about a quarter of the Unix tools they tried. | miller-foreword | Lars Fredriksen and Bryan So formed the third group | miller-1990 | we were able to crash more than 24% of these programs
 <| unix | The small tools of Unix were what the rubbish was typed into. | miller-1990 | almost 90 different utility programs on seven versions of UNIX
@@ -348,9 +380,10 @@ s| Alan Cooper built the drawing half on his own and showed it to Bill Gates in 
 s| It began as a kit with which each user could build their own Windows desktop. | cooper-vb | a tool where each user would be able to construct exactly the shell that he or she needed
 s| Microsoft joined it to Basic, a language Cooper loathed, and the result horrified him. | retool-vb | the final product horrified Cooper
 ?| The Computer History Museum gives 1990 as the year; the launch is usually dated May 1991. | chm-vb | released the product to the world in 1990 as Visual Basic | w:Visual Basic (classic) | Visual Basic 1.0 (May 1991)
+p| 3
 <| soft-basic | One half of it is Basic, the language that Microsoft grew up on. | retool-vb | the programming language upon which Microsoft was founded
-~| soft-window-computer | Programs with windows and buttons were slow work to write, and the kit made them quicker to build. | chm-vb | a custom shell construction kit that would let developers write graphical interface applications quickly
 <| mouse | The form is drawn with a mouse instead of being described in code. | retool-vb | the best way to design a form is to draw the form, not write code to reproduce it. With a mouse
+<| any-computer: home-computer | It ran on personal computers with Windows, the system that draws the windows and buttons. | w:Visual Basic (classic) | Visual Basic was developed by Microsoft for Windows | w:Microsoft Windows | Windows for personal computers
 
 @soft-refactoring | Refactoring | 1990 | 1990 to 1992 | Illinois, US | soft | Small, safe steps that make a program easier to change without changing what it does.
 a| Tidying code safely
@@ -367,7 +400,8 @@ s| Doing it by hand is slow and easy to get wrong. | opdyke-1992 | Tracking down
 s| William Opdyke, who wrote a paper and then a thesis on it, recalled the word coming up on a walk with his teacher Ralph Johnson. | opdyke-1992 | William F. Opdyke and Ralph E. Johnson. Refactoring: An aid in designing application frameworks | fowler-refactor | He remembered a conversation during a walk with Ralph Johnson.
 s| William Griswold in Washington State had written a thesis in 1991 on changing the shape of programs without changing their meaning. | opdyke-1992 | William G. Griswold. Program Restructuring as an Aid in Software Maintenance. PhD thesis, University of Washington, 1991. | opdyke-1992 | Griswold investigated meaning preserving transformations to restructure programs
 ?| The word was in print before: a 1984 book on the language Forth used it, probably with no connection. | fowler-refactor | the first known printed mention of the word "refactoring" in a Thinking Forth, a 1984 book by Leo Brodie
-<| soft-smalltalk | The practice grew up among people who worked on Smalltalk programs. | fowler-refactor | comes from the Smalltalk communities
+p| 0 idea
+<| helped by: soft-smalltalk | The practice grew up among people who worked on Smalltalk programs. | fowler-refactor | comes from the Smalltalk communities
 
 @soft-design-patterns | Design patterns | 1994 | 1994 | Begun in Zurich | soft | A shared list of good answers to problems that come up again and again in programs.
 =| hillside-patterns | the definition of a pattern as a proven solution to a problem in a context
@@ -380,11 +414,13 @@ t| thought
 s| The idea came from a building architect, Christopher Alexander. | beck-patterns | a building architect and urban planner who coined the term
 s| In 1987 Ward Cunningham and Kent Beck gave five patterns to people who were not designers, and were amazed at the screens they drew. | hillside-patterns | inspired Kent Beck and Ward Cunningham to write their first small pattern language in 1987 | c2-patterns | Ward and Kent were amazed at the (admittedly spartan) elegance of the interface their users designed.
 s| Erich Gamma and Richard Helm began the famous list on a hot roof in Zurich, and Ralph Johnson and John Vlissides joined them for the book. | c2-patterns | put together the very humble beginnings of the catalog of patterns | c2-patterns | they would later become the Gang of Four that authored the DesignPatterns book
-<| soft-smalltalk | The list began with a few patterns that helped beginners to design their programs well in the language Smalltalk. | c2-patterns | helped the novice designers take advantage of Smalltalk's strengths and avoid its weaknesses
-<| soft-objects | The patterns are recipes for building with objects, small parts that hold their own data. | c2-patterns | shared common ideas about the key ideas behind writing reusable OO software
+p| 0 idea
+<| helped by: soft-smalltalk | The list began with a few patterns that helped beginners to design their programs well in the language Smalltalk. | c2-patterns | helped the novice designers take advantage of Smalltalk's strengths and avoid its weaknesses
+<| helped by: soft-objects | The patterns are recipes for building with objects, small parts that hold their own data. | c2-patterns | shared common ideas about the key ideas behind writing reusable OO software
 
-@soft-module-archive | CPAN, a store of Perl programs | 1995 | October 1995 | The internet | soft | One place on the net where anybody can fetch ready pieces of program, and add their own.
+@soft-module-archive | Online library of shared program parts | 1995 | October 1995 | The internet | soft | One place on the net where anybody can fetch ready pieces of program, and add their own.
 a| One shelf for shared code
+e| CPAN
 =| perl-timeline | it would be an archive of all things Perl | bowers-cpan | uploading Perl modules onto CPAN
 x| CPAN is a store on the internet of ready-made pieces of program, most of them free, in the language Perl. | w:CPAN | is a software repository of over 220,000 software modules | w:CPAN | Most software on CPAN is free and open source software
 x| Perl is a programming language, a way of writing down what a computer must do, made at first to help with reports. | w:Perl | was developed by Larry Wall in 1987 as a general-purpose Unix scripting language to make report processing easier
@@ -394,9 +430,10 @@ t| made
 s| Jarkko Hietaniemi planned it and Andreas König built the way to send new pieces in. | bowers-cpan | Jarkko Hietaniemi proposed an initial directory structure | bowers-cpan | He was creating what would become PAUSE, the Perl Authors Upload SErver.
 s| Before it, each collection had its own keeper and its own place. | bowers-cpan | various Perl ftp sites spread around the internet, each with their own curator
 s| The language was given modules so that people would share rather than wait for its maker. | perl-timeline | to encourage the growth of Perl culture rather than the Perl core
-~| soft-file-transfer | The Perl pieces lay on file servers in many places around the world, so people wanted them gathered on one shelf. | bowers-cpan | Before CPAN there were various Perl ftp sites spread around the internet
-<| soft-tex | It copied the plan of the TeX archive that users of the typesetting program had already built. | perl-timeline | Modeled after the Comprehensive TeX Archive Network (CTAN)
+p| 2
 <| internet | The shelf lives on the internet, where anybody can reach it, fetch pieces and add their own. | greenwade-ctan | a rather overwhelming number of files for users with network connections to sort through
+<| soft-file-transfer | Computers that hand out files on request keep copies of the whole library. | w:CPAN | Some sites are major FTP servers which mirror lots of other software
+<| grew out of: soft-tex | It copied the plan of the TeX archive that users of the typesetting program had already built. | perl-timeline | Modeled after the Comprehensive TeX Archive Network (CTAN)
 
 @soft-unit-tests | Unit testing (small tests for programs) | 1997 | 1997 | On a flight from Zurich to Atlanta | soft | Small tests check a program after every change, and a bar shows green or red.
 a| Tests that run themselves
@@ -410,8 +447,10 @@ t| thought
 s| Kent Beck and Erich Gamma wrote it side by side on the plane, testing it with itself. | fowler-xunit | Kent was flying with Erich Gamma | fowler-xunit | pair programmed, and done test first
 s| Beck had made a version for Smalltalk before. | beck-testing | This column describes a simple testing strategy and a framework to support it.
 ?| It was not the first: a tool like it already existed for Smalltalk, but this one gets the credit for spreading the idea. | fowler-xunit | The origins of these frameworks actually started in Smalltalk. | fowler-xunit | it's fair to give JUnit the credit for spreading the idea more
-<| soft-smalltalk | This family of test tools began in Smalltalk, and the 1997 tool was made on the same plan. | fowler-xunit | The origins of these frameworks actually started in Smalltalk.
-<| soft-java | It checks programs that are written in Java, the language whose programs run on any computer. | fowler-ci-2024 | JUnit, originally written by Kent Beck and Erich Gamma, which had a marked impact on the Java community in the late 1990s
+p| 2
+<| soft-java | It is written in Java, and it tests programs that are written in Java. | w:JUnit | is a test automation framework for the Java programming language
+<| any-computer: laptop | Its two makers wrote it on their laptops, on a plane. | clean-code | than to pull out our laptops and start coding
+<| grew out of: soft-smalltalk | This family of test tools began in Smalltalk, and the 1997 tool was made on the same plan. | fowler-xunit | The origins of these frameworks actually started in Smalltalk.
 
 @soft-package-manager | Package manager (installs programs) | 1998 | 1998 | The Debian project, online | soft | You name a program, and the computer finds it, fetches it and brings along everything it needs.
 a| Fetch a program and all it needs
@@ -424,8 +463,10 @@ d| apt-birth | on the 1st April of 1998 it was publicly announced that the proje
 t| made
 s| In the early days you fetched each piece by hand, and later with small helper programs. | apt-birth | You would get your packages from a mirror by hand and install them with it. | apt-birth | After a while various scripts appeared which automated that task.
 s| Debian calls it the key new idea of its 1999 release, which had grown to fill two compact discs. | debian-story | The key technical innovation was the introduction of apt, a new package management interface. | debian-story | required 2 CDs in the official set
-<| free-software | It was made to put together a whole system out of free programs, whose text anybody may change and pass on. | debian-story | an operating system distribution that is composed entirely of free software
-<| internet | The pieces are made by volunteers all over the world, and the computer fetches them over the internet. | debian-story | The Debian Project is a worldwide group of volunteers
+p| 2
+<| internet | The computer fetches the programs from far-away stores over the internet. | w:APT (software) | Another distinction is the retrieval of packages from remote repositories | w:Package manager | Looking up, downloading, installing, or updating existing software from a software repository
+<| program-language: soft-cplusplus | A large part of it is written in the language C++. | w:APT (software) | A significant part of APT is defined in a C++ library of functions
+<| made for: free-software | It was made to put together a whole system out of free programs, whose text anybody may change and pass on. | debian-story | an operating system distribution that is composed entirely of free software
 
 @soft-open-source | Open source (a name for shared software) | 1998 | February 1998 | Palo Alto, US | soft | A new name for programs whose inner text anybody may read, change and share.
 a| Open source gets its name
@@ -439,7 +480,8 @@ s| Christine Peterson thought of it, because newcomers heard free and thought on
 s| A friend in marketing told her the word open was worn out. | peterson-term | felt the term "open" had been overused and abused and believed we could do better
 s| Netscape planned to hand out the text of its browser for free licensing over the internet. | netscape-free | available for free licensing on the Internet
 ?| The Open Source Initiative dates the name to a meeting on 3 February; Peterson remembers bringing it up on 5 February. | osi-history | was created at a strategy session held on February 3rd, 1998 | peterson-term | on February 5, 1998, a group was assembled at VA Research to brainstorm on strategy
-<| free-software | The programs were already there under the name free software, and open source is a new name for the same thing. | peterson-term | the field was still described as free software
+p| 0 idea
+<| grew out of: free-software | The programs were already there under the name free software, and open source is a new name for the same thing. | peterson-term | the field was still described as free software
 ~| soft-picture-browser | Netscape said it would give away the text of its web browser, and that news pushed people to find a new name. | osi-history | shortly after the announcement of the release of the Netscape source code
 
 @soft-continuous-integration | Continuous integration | 2000 | Grew in the 1990s, described September 2000 | Online article | soft | Each change is joined to everybody else's and tested by a machine many times a day.
@@ -456,12 +498,14 @@ s| Before, modules that worked alone were put together, and the whole usually fa
 s| Their build machine was a four processor server named Trebuchet, because they played Age of Empires a lot. | fowler-ci-2000 | We use Trebuchet (we played Age of Empires a lot) a four processor server
 s| Microsoft, the authors wrote, put whole programs of tens of millions of lines together every day. | fowler-ci-2000 | Microsoft does daily builds on projects with tens of millions of lines of code
 ?| The authors say the practice is older than their article and that a daily build had long been advised. | fowler-ci-2000 | we recognize that the practice has been around for a long time | fowler-ci-2000 | The idea of a daily build has been talked about a lot.
+p| 3
 <| soft-version-control | All the program text must sit in one shared store with its history. | fowler-ci-2000 | For this to work all source files should be kept in the configuration management system.
 <| soft-unit-tests | A machine can only judge the result if the tests run themselves. | fowler-ci-2024 | Self-testing code is so important to Continuous Integration that it is a necessary prerequisite. | fowler-ci-2024 | The biggest push for this was JUnit
-<| soft-build-tool | One command must be able to build the whole thing, and only the changed parts. | fowler-ci-2000 | anyone can use a single command to build the system from the sources | fowler-ci-2000 | such as the make tools in Unix
+<| soft-build-tool | One command must be able to build the whole thing. | fowler-ci-2000 | anyone can use a single command to build the system from the sources | fowler-ci-2000 | such as the make tools in Unix | fowler-ci-2000 | Every file is compiled from scratch
 
-@soft-agile | Agile Manifesto, a text on making software | 2001 | February 2001 | Utah, US | soft | Seventeen people agree that a working program matters more than thick papers, and the customer more than the contract.
+@soft-agile | Agile software development | 2001 | February 2001 | Utah, US | soft | Seventeen people agree that a working program matters more than thick papers, and the customer more than the contract.
 a| The agile manifesto
+e| the Agile Manifesto
 =| agile-manifesto | Working software over comprehensive documentation | agile-manifesto | Customer collaboration over contract negotiation
 x| The Agile Manifesto is a text by seventeen people that says what matters most when a team writes computer programs. | highsmith-agile | seventeen people met to talk | agile-manifesto | We are uncovering better ways of developing software by doing it and helping others do it | agile-manifesto | Through this work we have come to value
 x| They wanted another way than the usual one, which asked for heaps of written plans and papers. | highsmith-agile | the need for an alternative to documentation driven, heavyweight software development processes
@@ -472,7 +516,8 @@ t| thought
 s| They met at a ski lodge to talk, ski and eat. | highsmith-agile | seventeen people met to talk, ski, relax
 s| Nobody much liked the old name, light methods; one of them said it made them sound feeble. | highsmith-agile | no one really liked the moniker "Light" | highsmith-agile | a bunch of skinny, feebleminded lightweight people trying to remember what day it is
 s| One of them wrote that firms racing onto the web had to drop needless work and stiff rules. | highsmith-agile | to move aggressively into the era of e-business, e-commerce, and the web | highsmith-agile | make-work and arcane policies
-<| soft-continuous-integration | Some of the seventeen came from Extreme Programming, a way of working in which programmers already put their pieces of a program together every day, and they brought it to the talks. | highsmith-agile | Representatives from Extreme Programming, SCRUM, DSDM | fowler-ci-2024 | Continuous Integration was originally developed as part of Extreme Programming | fowler-ci-2024 | merges their changes into a codebase together with their colleagues changes at least daily
+p| 0 idea
+<| helped by: soft-continuous-integration | Some of the seventeen came from Extreme Programming, a way of working in which programmers already put their pieces of a program together every day, and they brought it to the talks. | highsmith-agile | Representatives from Extreme Programming, SCRUM, DSDM | fowler-ci-2024 | Continuous Integration was originally developed as part of Extreme Programming | fowler-ci-2024 | merges their changes into a codebase together with their colleagues changes at least daily
 
 @soft-git | Git | 2005 | April 2005 | Written for the Linux project | soft | Every programmer holds a full copy of a project and all its history, and joins it with others later.
 =| git-book-about | fully mirror the repository, including its full history
@@ -488,12 +533,17 @@ s| The first version was tiny. | torvalds-first | The first version of git was j
 s| Torvalds says he never wanted to work on source control at all. | torvalds-2015 | I really never wanted to do source control management at all
 s| He decided he could not go on with BitKeeper, but did not want to go back to the days before it. | torvalds-2015 | I decided that I can't continue using BK, but that I really didn't want to go back to the bad old pre-BK days
 s| While Git was being made, Torvalds took changes by email, and said he could handle a hundred emails almost as easily as one. | torvalds-saga | I can process a hundred emails almost as easily as one
+p| 3
+<| program-language: soft-c | It is a set of small programs, and most of them are written in the language C. | w:Git | Git was designed as a set of programs written in C and several shell scripts
+<| lasting-data: hard-disk | The whole history of the project lies on the disk of each programmer's own computer. | git-book-what | you have the entire history of the project right there on your local disk
+<| soft-hash-tree | Each version gets one short number, worked out from all its files, so no change can hide. | w:Git | this comprises a Merkle tree, meaning that only a single hash for the root tree is sufficient
+<| grew out of: soft-version-control | It is a tool that keeps every old version, like those before it, and one of them had shown its maker how good it could be. | torvalds-2015 | I hated all SCM's with a passion | torvalds-2015 | But then BitKeeper came along and really changed the way I viewed source control.
 ~| free-software | It was made for the Linux kernel, a very large free program, and no other tool was quick enough. | git-book | Able to handle large projects like the Linux kernel efficiently | torvalds-2015 | I had performance requirements that were not even remotely satisfied by what was available
-<| soft-version-control | It is a tool that keeps every old version, like those before it, and one of them had shown its maker how good it could be. | torvalds-2015 | I hated all SCM's with a passion | torvalds-2015 | But then BitKeeper came along and really changed the way I viewed source control.
 ?| The idea of a full copy for everybody was not new: BitKeeper, the tool Linux lost, already worked that way. | torvalds-2015 | BK showed that you can avoid that by just giving everybody their own source repository
 
-@soft-code-hosting | GitHub, a website for sharing code | 2008 | April 2008 | San Francisco | soft | GitHub, a website where people keep their programs and share them with others.
+@soft-code-hosting | Website for sharing program code | 2008 | April 2008 | San Francisco | soft | GitHub, a website where people keep their programs and share them with others.
 a| A home for everyone's code
+e| GitHub
 =| preston-werner | acted as hub for coders to share their Git repositories
 x| GitHub is a website where people store the code of their programs and share it. | w:GitHub | allows developers to create, store, manage, and share their code
 x| Programmers often write a program together, and one of the founders wanted a website where they could all share their work. | w:Git | by programmers who are developing software collaboratively | preston-werner | some sort of website that acted as hub for coders to share their Git repositories
@@ -504,13 +554,15 @@ t| made
 s| Tom Preston-Werner thought it up over a beer in a sports bar, and Chris Wanstrath said yes at once. | preston-werner | This was the night that GitHub was born. | preston-werner | On the fifth or sixth sip, Chris Wanstrath walked in.
 s| It opened with three young people, PJ Hyett being the third, and no outside money. | preston-werner | PJ Hyett joined in and made us three-strong | preston-werner | it was still just three 20-somethings without a single penny of outside investment
 ?| It was not the first: SourceForge had offered shared projects a free home since 1999. | maguire-forge | When the site opened in November 1999, growth was respectable, if modest.
+p| 3
 <| soft-git | The website was made as a meeting point for people who already kept their programs in Git. | preston-werner | acted as hub for coders to share their Git repositories
-<| soft-ruby | A small Ruby tool could already read Git's store, and the idea for the site came up over that tool. | preston-werner | access Git repositories in an object oriented manner via Ruby code
+<| soft-ruby | The website is a program, and its makers wrote it in the language Ruby. | w:GitHub | using Ruby on Rails, and started in February 2008
 <| web | It is a website, a page on the web that anybody can open, and the hub was meant to be one from the start. | preston-werner | some sort of website that acted as hub
 
-@soft-proved-compiler | CompCert, a compiler proved correct | 2008 | March 2008 | Near Paris | soft | A translator from C to machine code that comes with a proof that it never changes the meaning.
+@soft-proved-compiler | Compiler proved correct | 2008 | March 2008 | Near Paris | soft | A translator from C to machine code that comes with a proof that its core steps never change the meaning.
 a| A compiler proved right
-=| leroy-compcert | a compiler that is accompanied by a machine-checked proof of a semantic preservation property
+e| CompCert
+=| leroy-compcert | a compiler that is accompanied by a machine-checked proof of a semantic preservation property | leroy-compcert | The formally verified part of the CompCert compiler translates from Clight abstract syntax to PPC abstract syntax, PPC being a subset of PowerPC assembly language.
 x| CompCert is a compiler, a program that translates what a programmer writes into the code that a computer runs. | w:CompCert | is a formally verified optimizing compiler for a large subset of the C99 standard of the C programming language | w:Compiler | software that translates computer code written in one programming language (the source language) into another language
 x| Other compilers are tested a lot, but mistakes still slip through, and then a good program can come out wrong. | leroy-compcert | Despite intensive testing, bugs in compilers do occur | leroy-compcert | silently generate an incorrect executable for a correct source program
 x| That matters most where a fault puts people in danger, so CompCert comes with a mathematical proof, and a computer has checked it. | leroy-compcert | The picture changes dramatically for safety-critical, high-assurance software | leroy-compcert | a compiler that is accompanied by a machine-checked proof
@@ -519,12 +571,14 @@ t| made
 s| Without it, a translator can quietly turn a right program into a wrong one. | leroy-compcert | silently generate an incorrect executable for a correct source program
 s| Xavier Leroy led it, and it took about three years of one person's work. | leroy-compcert | Xavier Leroy INRIA Paris-Rocquencourt | leroy-compcert | approximately 3 person-years of work
 ?| It was not the first proved translator: one for simple sums was proved in 1967. | leroy-compcert | the first such proof was published in 1967 (for the compilation of arithmetic expressions down to stack machine code)
+p| 2
 <| soft-c | It translates most of C, a language often used where a fault would be dangerous. | leroy-compcert | it compiles a language commonly used for critical embedded software | leroy-compcert | a large subset of the C language
 <| soft-proof-language | The proof is made with Coq, a proof checker whose ideas go back to the earlier Automath checker. | leroy-compcert | using the Coq proof assistant | geuvers-automath | Its goals and syntactic ideas inspired Th. Coquand and G. Huet
-<| compiler | It is a compiler that turns a human form into machine code, with a proof added that it makes no mistake. | leroy-compcert | Despite intensive testing, bugs in compilers do occur
+<| grew out of: compiler | It is a compiler that turns a human form into machine code, with a proof added that it makes no mistake. | leroy-compcert | Despite intensive testing, bugs in compilers do occur
 
-@soft-proved-kernel | seL4, a kernel proved correct | 2009 | July 2009 | Sydney | soft | The heart of an operating system is proved, line by line, to do exactly what was promised.
+@soft-proved-kernel | Operating system core proved correct | 2009 | July 2009 | Sydney | soft | The heart of an operating system is proved, line by line, to do exactly what was promised.
 a| An operating system core proved right
+e| seL4
 =| klein-sel4 | the first formal proof of functional correctness of a complete, general-purpose operating-system kernel
 x| seL4 is a kernel, the small program at the heart of an operating system that controls everything else in the computer. | klein-sel4 | seL4, a third-generation microkernel of L4 provenance, comprises 8,700 lines of C code | w:Kernel (operating system) | a computer program at the core of a computer's operating system that always has complete control over everything in the system
 x| One mistake in a kernel can upset the whole computer, and people took it for granted that every big program has mistakes. | klein-sel4 | any fault in the kernel's implementation has the potential to undermine the correct operation of the rest of the system | klein-sel4 | General wisdom has it that bugs in any sizeable code base are inevitable
@@ -536,6 +590,9 @@ s| The core is small, under ten thousand lines. | klein-sel4 | comprises 8,700 l
 s| Writing it took about two years of one person's work, and proving it about twenty, nine of them spent on tools. | klein-sel4 | for a total cost of 2.2 py including the Haskell effort | klein-sel4 | in total about 20 py. This includes significant research and about 9 py
 s| It still trusts the translator and the hardware to be right. | klein-sel4 | We assume correctness of compiler, assembly code, and hardware
 W| 30 | People tried in the late 1970s, but the programs that help with proofs were too crude. | klein-sel4 | The first serious attempts to verify an OS kernel were in the late 1970s | klein-sel4 | In the 1970s, machine support for theorem proving was rudimentary.
+p| 4
 <| soft-program-logic | The proof uses Hoare's rules for proving a program right, rebuilt inside a proof checker. | klein-sel4 | mathematics, semantics, and Hoare logic are not axiomatised, but defined and proved
 <| soft-c | The core is written in C, so the exact meaning of C had to be pinned down first. | klein-sel4 | a very exact and faithful formal semantics for a large subset of the C programming language
-<| soft-mach | It is a small core for a system, made afresh after early ones of that kind proved too slow. | klein-sel4 | a third-generation microkernel of L4 provenance | cornell-kernels | performed so terribly that no one took the idea seriously
+<| soft-proof-language | A program that checks proofs went over every step of the long proof. | klein-sel4 | we use the theorem prover Isabelle/HOL ... can be independently checked by a small, simple proof checker
+<| program-control: chips-arm | The proof was made for the core as it runs on an ARM processor. | klein-sel4 | all verification work, was done for an ARMv6-based platform
+<| grew out of: soft-mach | It is a small core for a system, made afresh after early ones of that kind proved too slow. | klein-sel4 | a third-generation microkernel of L4 provenance | cornell-kernels | performed so terribly that no one took the idea seriously

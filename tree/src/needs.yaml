@@ -3,3 +3,736 @@ maglab-pile: {name: "National High Magnetic Field Laboratory", title: "Voltaic p
 dyer-edison: {name: "F. L. Dyer and T. C. Martin, 1910", title: "Edison, His Life and Inventions, by two men who worked with him", url: "https://www.gutenberg.org/ebooks/820.txt.utf-8", kind: primary}
 channel-wire: {name: "Science Museum Group", title: "Submarine cable between Dover and Calais, 1850", url: "https://collection.sciencemuseumgroup.org.uk/objects/co33795", kind: museum}
 maglab-jar: {name: "National High Magnetic Field Laboratory", title: "Leyden Jars, 1745", url: "https://maglabweb.magnet.fsu.edu/magnet-academy/history-of-electricity-magnetism/museum/leyden-jars-1745/", kind: reference}
+chm-kilby: {name: "Computer History Museum", title: "All semiconductor solid circuit is demonstrated", url: "https://www.computerhistory.org/siliconengine/all-semiconductor-solid-circuit-is-demonstrated/", kind: museum}
+chm-jacquard: {name: "Computer History Museum", title: "Punched cards control Jacquard loom", url: "https://www.computerhistory.org/storageengine/punched-cards-control-jacquard-loom/", kind: museum}
+chm-silicon-1953: {name: "Computer History Museum", title: "Transistorized computers emerge", url: "https://www.computerhistory.org/siliconengine/transistorized-computers-emerge/", kind: museum}
+aws-ec2: {name: "Amazon Web Services, 2006", title: "Announcing Amazon Elastic Compute Cloud (Amazon EC2) - beta", url: "https://aws.amazon.com/about-aws/whats-new/2006/08/24/announcing-amazon-elastic-compute-cloud-amazon-ec2---beta/", kind: primary}
+aws-blog: {name: "Jeff Barr, Amazon, 2006", title: "Amazon EC2 beta", url: "https://aws.amazon.com/blogs/aws/amazon_ec2_beta/", kind: primary}
+mcr-baby: {name: "University of Manchester", title: "The Manchester Small Scale Experimental Machine, the Baby", url: "https://curation.cs.manchester.ac.uk/computer50/www.computer50.org/mark1/new.baby.html", kind: reference}
+sep-comphist: {name: "Stanford Encyclopedia of Philosophy", title: "The modern history of computing", url: "https://plato.stanford.edu/entries/computing-history/", kind: reference}
+ibm-360: {name: "IBM", title: "The IBM System/360", url: "https://www.ibm.com/history/system-360", kind: primary}
+ritchie-c: {name: "Dennis Ritchie", title: "The development of the C language", url: "https://www.nokia.com/bell-labs/about/dennis-m-ritchie/chist.html", kind: primary}
+stroustrup-1993: {name: "Bjarne Stroustrup, 1993", title: "A history of C++, 1979 to 1991", url: "https://www.stroustrup.com/hopl2.pdf", kind: primary}
+edsac-poster: {name: "Martin Richards, University of Cambridge", title: "The Edsac order code and initial orders", url: "https://www.cl.cam.ac.uk/~mr10/Edsac/edsacposter.pdf", kind: reference}
+edison-papers-carbon: {name: "Thomas A. Edison Papers, Rutgers", title: "The carbon-filament lamp", url: "https://edison.rutgers.edu/life-of-edison/biographical-essays/lighting/the-carbon-filament-lamp", kind: museum}
+kestel-2021: {name: "Minerals, 2021", title: "Mineralogical analysis of the Kestel mine", url: "https://mdpi.com/2075-163X/11/1/91", kind: paper}
+si-stopper-lamp: {name: "National Museum of American History", title: "Westinghouse stopper lamps in the collection", url: "https://americanhistory.si.edu/collections/search?edan_q=westinghouse%20stopper%20lamp", kind: museum}
+graces-swan: {name: "Grace's Guide", title: "Joseph Wilson Swan", url: "https://www.gracesguide.co.uk/Joseph_Wilson_Swan", kind: reference}
+exeter-2020: {name: "University of Exeter", title: "Mysterious bone circles made from the remains of mammoths", url: "https://news-archive.exeter.ac.uk/2020/march/title_782319_en.html", kind: reference}
+nadel-2004: {name: "Dani Nadel and others, 2004", title: "Stone Age hut in Israel yields world's oldest evidence of bedding (PNAS)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC404215", kind: paper}
+maglab-bell: {name: "National MagLab, Florida State University", title: "Bell Telephone, 1876", url: "https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/museum/bell-telephone-1876/", kind: museum}
+shure-carbon: {name: "Shure company archives", title: "The History of Carbon Microphones", url: "https://www.shure.com/en-US/insights/the-history-of-carbon-microphones-and-artifacts-from-the-shure-archives", kind: reference}
+tud-silicon-mic: {name: "Technical University of Darmstadt", title: "Silicon condenser microphones", url: "https://www.ea.tu-darmstadt.de/forschung_ea/glossar_ea_nt/silicon_condenser_microphones_ea_nt/index.en.jsp", kind: reference}
+dunstable: {name: "Dunstable and District Local History Society", title: "Dunstable Priory in 1283", url: "https://www.dunstablehistory.co.uk/Articles/Dunstable%20Priory%20in%201283_oldest%20recorded%20mechanical%20clock.htm", kind: reference}
+seiko-pendulum: {name: "Seiko Museum Ginza", title: "The invention of the pendulum clock", url: "https://museum.seiko.co.jp/en/knowledge/MechanicalTimepieces03/", kind: museum}
+maglab-audion: {name: "National High Magnetic Field Laboratory", title: "Audion, 1906", url: "https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/museum/audion-1906/", kind: reference}
+armstrong-radio: {name: "Radio Club of America", title: "The Legacies of Edwin Howard Armstrong", url: "https://www.worldradiohistory.com/BOOKSHELF-ARH/Biography/Legacies-of-Edwin-Howard-Armstong-1990-11-Radio-Club-of-America.pdf", kind: paper}
+spectrum-aloha: {name: "IEEE Spectrum", title: "ALOHAnet introduced random access protocols to the computing world", url: "https://spectrum.ieee.org/the-institute/ieee-history/alohanet-introduced-random-access-protocols-to-the-computing-world", kind: reference}
+abramson-1985: {name: "Norman Abramson, 1985", title: "Development of the ALOHANET", url: "https://www.eng.hawaii.edu/wp-content/uploads/2020/06/abramson1985-Development-of-the-ALOHANET.pdf", kind: paper}
+mt-babnum: {name: "MacTutor, St Andrews", title: "Babylonian numerals", url: "https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_numerals/", kind: reference}
+camuffo-thermo: {name: "Camuffo and della Valle, 2023", title: "Instrumental and observational problems of the earliest temperature records in Italy", url: "https://iris.cnr.it/retrieve/e5f97f6e-2525-45a6-8e33-44891c650cf3/climate-11-00178-v2.pdf", kind: paper}
+aps-fahrenheit: {name: "American Physical Society", title: "Fahrenheit and the birth of precision thermometry", url: "https://www.aps.org/apsnews/2022/05/fahrenheit-birth-precision-thermometry", kind: reference}
+tc-aps-oersted: {name: "American Physical Society", title: "July 1820: Oersted and Electromagnetism (APS News)", url: "https://aps.org/apsnews/2008/07/1820-oersted-electromagnetism", kind: reference}
+maglab-meter: {name: "National High Magnetic Field Laboratory", title: "Galvanometer, 1820", url: "https://maglabweb.magnet.fsu.edu/magnet-academy/history-of-electricity-magnetism/museum/galvanometer-1820/", kind: reference}
+smg-galvo: {name: "Science Museum Group", title: "Thomson's mirror galvanometer, 1858", url: "https://collection.sciencemuseumgroup.org.uk/objects/co32961/thomsons-mirror-galvanometer-1858", kind: museum}
+wonders-photocell: {name: "Wonders of World Engineering, 1930s", title: "The photo-electric cell", url: "https://wondersofworldengineering.com/photo_cell.html", kind: reference}
+giz-bain: {name: "Gizmodo", title: "The Surprisingly Old Origins of the Fax Machine", url: "https://gizmodo.com/the-surpisingly-old-origins-of-the-fax-machine-1661053344", kind: reference}
+chm-computers: {name: "Computer History Museum", title: "Timeline of computer history: computers", url: "https://www.computerhistory.org/timeline/computers/", kind: museum}
+lh-trevithick: {name: "Linda Hall Library", title: "Richard Trevithick", url: "https://www.lindahall.org/about/news/scientist-of-the-day/richard-trevithick/", kind: museum}
+ebsco-guido: {name: "EBSCO Research Starters", title: "Guido d'Arezzo", url: "https://ebsco.com/research-starters/biography/guido-darezzo", kind: encyclopedia}
+rutgers-foil: {name: "Thomas A. Edison Papers, Rutgers University", title: "The Tinfoil Phonograph", url: "https://edison.rutgers.edu/life-of-edison/biographical-essays/the-tinfoil-photograph", kind: museum}
+chm-poulsen: {name: "Computer History Museum", title: "1898: Poulsen records voice on magnetic wire", url: "https://www.computerhistory.org/storageengine/poulsen-records-voice-on-magnetic-wire/", kind: museum}
+hess-tape: {name: "Friedrich Engel and Peter Hammar", title: "A Selected History of Magnetic Recording", url: "https://www.richardhess.com/tape/history/Engel_Hammar--Magnetic_Tape_History.pdf", kind: paper}
+tokens-dsb: {name: "Denise Schmandt-Besserat, University of Texas", title: "Tokens: their Significance for the Origin of Counting and Writing", url: "https://sites.utexas.edu/dsb/tokens/tokens/", kind: paper}
+seals-2024: {name: "Kathryn Kelley, Mattia Cartolano and Silvia Ferrara, 2024", title: "Seals and signs: tracing the origins of writing in ancient South-west Asia", url: "https://cris.unibo.it/retrieve/handle/11585/995748/87fad0b2-2340-4637-ac73-2811c3f6ae35/seals-and-signs-tracing-the-origins-of-writing-in-ancient-south-west-asia.pdf", kind: paper}
+discover-cash: {name: "Discover magazine, with historian Marvin Powell", title: "The Cradle of Cash", url: "https://www.discovermagazine.com/planet-earth/the-cradle-of-cash", kind: reference}
+kroll-sardis: {name: "John Kroll, Archaeological Exploration of Sardis", title: "The coins of Sardis", url: "https://sardisexpedition.org/en/essays/latw-kroll-coins-of-sardis", kind: museum}
+history-cards: {name: "Dave Roos, History.com, 2026", title: "When Were Credit Cards Invented?", url: "https://www.history.com/articles/when-were-credit-cards-invented", kind: reference}
+aip-first-telescopes: {name: "American Institute of Physics", title: "The first telescopes", url: "https://history.aip.org/exhibits/cosmology/tools/tools-first-telescopes.htm", kind: reference}
+starnoise-2023: {name: "Kellermann and Bouton, 2023", title: "Star Noise: a new window on the Universe", url: "https://www.cambridge.org/core/product/34D0E5A714D70BDD9D34A606AF75C0B9/core-reader", kind: paper}
+linda-senefelder: {name: "Linda Hall Library", title: "Scientist of the Day: Alois Senefelder", url: "https://www.lindahall.org/about/news/scientist-of-the-day/alois-senefelder-2/", kind: museum}
+sciencehistory-lcd: {name: "Science History Institute", title: "A cloudy past", url: "https://www.sciencehistory.org/distillations/magazine/a-cloudy-past", kind: museum}
+chm-drum: {name: "Computer History Museum", title: "Tauschek patents magnetic drum storage", url: "https://www.computerhistory.org/storageengine/tauschek-patents-magnetic-drum-storage/", kind: museum}
+chm-delay: {name: "Computer History Museum", title: "EDSAC computer employs delay-line storage", url: "https://www.computerhistory.org/storageengine/edsac-computer-employs-delay-line-storage/", kind: museum}
+chm-whisker: {name: "Computer History Museum", title: "Semiconductor rectifiers patented as cat's whisker detectors", url: "https://www.computerhistory.org/siliconengine/semiconductor-rectifiers-patented-as-cats-whisker-detectors/", kind: museum}
+agricola: {name: "Georgius Agricola, 1556", title: "De Re Metallica, translated by the Hoovers", url: "https://www.gutenberg.org/files/38015/38015-h/38015-h.htm", kind: primary}
+ne-birkinshaw: {name: "North East Museums", title: "John Birkinshaw", url: "https://www.northeastmuseums.org.uk/projects/our-past-your-future/john-birkinshaw/", kind: museum}
+tsaf-2020: {name: "PLoS ONE, 2020", title: "7,200 years old constructions and mudbrick technology: Tel Tsaf, Jordan Valley", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6975557", kind: paper}
+hnaihen-2020: {name: "Hnaihen, 2020", title: "Bricks in ancient Mesopotamia (Athens Journal of History)", url: "https://www.athensjournals.gr/history/2020-6-1-4-Hnaihen.pdf", kind: paper}
+varian: {name: "Melinda Varian", title: "VM and the VM Community: Past, Present, and Future", url: "http://www.leeandmelindavarian.com/Melinda/25paper.pdf", kind: paper}
+nist-early: {name: "US National Institute of Standards and Technology", title: "A walk through time: early clocks", url: "https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-early-clocks", kind: reference}
+scimus-caesium: {name: "Science Museum Group", title: "Caesium atomic clock, 1955", url: "https://collection.sciencemuseumgroup.org.uk/objects/co855/caesium-atomic-clock-1955", kind: museum}
+smithsonian-appert: {name: "Smithsonian Magazine", title: "The father of canning knew his process worked, but not why it worked", url: "https://www.smithsonianmag.com/smart-news/father-canning-knew-his-process-worked-not-why-it-worked-180961960/", kind: museum}
+platner-fabricius: {name: "Samuel Platner and Thomas Ashby, 1929", title: "A Topographical Dictionary of Ancient Rome: Pons Fabricius", url: "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Italy/Lazio/Roma/Rome/_Texts/PLATOP*/Pons_Fabricius.html", kind: reference}
+eh-ironbridge: {name: "English Heritage", title: "History of Iron Bridge", url: "https://www.english-heritage.org.uk/visit/places/iron-bridge/history", kind: museum}
+baines-1835: {name: "Edward Baines, 1835", title: "History of the cotton manufacture in Great Britain", url: "https://archive.org/stream/historyofcottonm00bainrich/historyofcottonm00bainrich_djvu.txt", kind: paper}
+abydos-ward: {name: "Cheryl Ward, Archaeology magazine", title: "World's Oldest Planked Boats", url: "https://archive.archaeology.org/0105/abstracts/abydos3.html", kind: reference}
+ht-fulton: {name: "Richard Cavendish, History Today", title: "Robert Fulton's Paddlesteamer", url: "https://www.historytoday.com/archive/robert-fulton%E2%80%99s-paddlesteamer", kind: reference}
+asme-ssgb: {name: "American Society of Mechanical Engineers", title: "SS Great Britain, 1843: engineering landmark", url: "https://www.asme.org/wwwasmeorg/media/ResourceFiles/AboutASME/Who We Are/Engineering History/Landmarks/97-SS-Great-Britain-1843.pdf", kind: reference}
+pdr-phenakistoscope: {name: "The Public Domain Review", title: "Phenakistoscopes (1833)", url: "https://publicdomainreview.org/collection/phenakistoscopes-1833", kind: reference}
+artsculture-lumiere: {name: "Cinémathèque française", title: "The Lumière cinematograph", url: "https://artsandculture.google.com/story/zgWBKU2_7WzRLA", kind: museum}
+aps-lumiere: {name: "American Physical Society", title: "1895: the Lumière brothers' first film", url: "https://www.aps.org/apsnews/2018/03/this-month-in-physics-history", kind: reference}
+coach-museum: {name: "National Coach Museum, Lisbon", title: "Can you name this carriage?", url: "https://artsandculture.google.com/story/can-you-name-this-carriage-national-coach-museum/WAUBAg37xQhOLw", kind: museum}
+demosthenes-35: {name: "Demosthenes, about 350 BC, translated by A. T. Murray", title: "Against Lacritus", url: "https://topostext.org/work/435", kind: primary}
+harris-law: {name: "Athenian Law Lectures, Center for Hellenic Studies, Harvard", title: "Athenian Law Lectures: maritime loans and trade", url: "https://chs.harvard.edu/discussion-series-athenian-law-lectures-10/", kind: reference}
+colleganza-2025: {name: "Juan J. Merelo-Guervós and M. Cristina Molinari, 2025", title: "An analysis of colleganza contracts in the Republic of Venice", url: "https://iris.unive.it/bitstream/10278/5093547/1/s13278-025-01460-9.pdf", kind: paper}
+voc-formative: {name: "Oscar Gelderblom, Abe de Jong and Joost Jonker, 2013", title: "The Formative Years of the Modern Corporation", url: "https://cambridge.org/core/journals/journal-of-economic-history/article/formative-years-of-the-modern-corporation-the-dutch-east-india-company-voc-16021623/E16FF67D27465278E442A974954741BB", kind: paper}
+osu-gps: {name: "Ohio State University", title: "Real-world relativity: the GPS navigation system", url: "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps.html", kind: reference}
+lascaux-light: {name: "French Ministry of Culture", title: "Lascaux: lighting", url: "https://archeologie.culture.gouv.fr/lascaux/en/lighting", kind: museum}
+nobel-2014-advanced: {name: "Royal Swedish Academy of Sciences, 2014", title: "Efficient blue light-emitting diodes: scientific background", url: "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2014.pdf", kind: paper}
+librado-2021: {name: "Pablo Librado and others, 2021", title: "The origins and spread of domestic horses from the Western Eurasian steppes", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8550961", kind: paper}
+pig-2024: {name: "A. A. Oktaviana and others, Nature, 2024", title: "Narrative cave art in Indonesia by 51,200 years ago", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11269172", kind: paper}
+cof-balloon: {name: "US Centennial of Flight Commission", title: "Early balloon flight in Europe", url: "https://centennialofflight.net/essay/Lighter_than_air/Early_Balloon_Flight_in_Europe/LTA1.htm", kind: reference}
+cof-lilienthal: {name: "US Centennial of Flight Commission", title: "Otto Lilienthal", url: "https://centennialofflight.net/essay/Prehistory/lilienthal/PH6.htm", kind: reference}
+water-lifting-2015: {name: "Stavros Yannopoulos and others, 2015", title: "Evolution of water lifting devices over the centuries worldwide", url: "https://mdpi.com/2073-4441/7/9/5031", kind: paper}
+annual-2025: {name: "Annual Review of Anthropology", title: "The First Million Years of Technology: The Lomekwian and the Early Oldowan", url: "https://par.nsf.gov/servlets/purl/10631785", kind: paper}
+henryford-bissell: {name: "The Henry Ford museum", title: "Melville and Anna Bissell, Sweeping Their Way to Success", url: "https://www.thehenryford.org/explore/blog/melville-and-anna-bissell-sweeping-their-way-to-success", kind: museum}
+early-textiles-2023: {name: "Bender Jørgensen, Rast-Eicher and Wendrich, 2023", title: "Earliest evidence for textile technologies", url: "https://iris.polito.it/bitstream/11583/2987674/1/2023%20PAL49-1_bender-jorgensen%20ea.pdf", kind: paper}
+sled-review: {name: "Arctic Anthropology", title: "Transport Matters: the archaeology of sleds in the North", url: "https://aa.uwpress.org/content/61/1/1", kind: paper}
+wadley-glue: {name: "L. Wadley and others, 2009", title: "Implications for complex cognition from the hafting of tools with compound adhesives in the Middle Stone Age, South Africa", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2700998", kind: paper}
+lead-white-hal: {name: "Sorbonne University authors, 2019", title: "Synthesizing lead white pigments by lead corrosion: new insights into the ancient manufacturing processes", url: "https://hal.sorbonne-universite.fr/hal-01977449/file/manuscript.pdf", kind: paper}
+harbor-plywood: {name: "Plywood Pioneers Association, extract at the Sumner Historical Society", title: "Mike Pasquier and the development of waterproof plywood", url: "https://www.sumnerhistoricalsociety.com/ewExternalFiles/Pasquier%20Harbor%20Plywood%20Super%20Harbord.pdf", kind: reference}
+contrebandiers-2021: {name: "Hallett and others, 2021", title: "A worked bone assemblage from 120,000-90,000 year old deposits at Contrebandiers Cave, Morocco", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8478944/", kind: paper}
+erb-satullo: {name: "Nathaniel Erb-Satullo, 2019", title: "The innovation and adoption of iron in the ancient Near East", url: "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_b/articles/literature_evaluations_old_swords/general_2019_erb-satullo_iron_neareast_review.pdf", kind: paper}
+jhi-mouchot: {name: "Journal of the History of Ideas blog", title: "Augustin Mouchot's solar engine", url: "https://jhiblog.org/?p=1180", kind: paper}
+old-enamel: {name: "Old and Interesting", title: "Enamelware history", url: "https://oldandinteresting.com/enamelware-history.aspx", kind: reference}
+p-gemmer: {name: "Erwin Gemmer, patent of 1958", title: "Fluidized bed coating process", url: "https://patents.google.com/patent/US2844489A/en", kind: primary}
+gv-galaksija: {name: "Global Voices", title: "The Galaksija computer turns 30", url: "https://globalvoices.org/2013/12/23/diy-galaksija-computer-bedrock-of-serbias-it-industry-turns-30/", kind: reference}
+cherkinsky-2014: {name: "A. Cherkinsky and G. Urton, 2014", title: "Radiocarbon chronology of Andean khipus", url: "https://dash.harvard.edu/server/api/core/bitstreams/7312037d-a108-6bd4-e053-0100007fdf3b/content", kind: paper}
+stw-miraah: {name: "Solarthermalworld.org", title: "Oman: Construction Starts for Solar Steam Power Plant Miraah", url: "https://solarthermalworld.org/?p=23799", kind: reference}
+getty-florence: {name: "Getty", title: "International experts analyze some of the earliest surviving photographic artifacts", url: "https://www.getty.edu/news/international-experts-analyze-some-of-the-earliest-surviving-photographic-artifacts/", kind: museum}
+latent-2021: {name: "Rombach and others, 2021", title: "High-resolution image synthesis with latent diffusion models", url: "https://arxiv.org/pdf/2112.10752", kind: paper}
+seely-patent: {name: "Henry W. Seely", title: "US patent 259,054, electric flat-iron, 1882", url: "https://patents.google.com/patent/US259054", kind: primary}
+washer-patent: {name: "Alva J. Fisher, US patent 966,677, 1910", title: "Drive mechanism for washing machines", url: "https://patents.google.com/patent/US966677A/en", kind: primary}
+consumer-washing: {name: "Consumer NZ", title: "A brief history of the washing machine", url: "https://consumer.org.nz/home-and-living/laundry-and-cleaning/washing-machines/a-brief-history-of-the-washing-machine", kind: reference}
+acs-tide: {name: "American Chemical Society", title: "Development of Tide synthetic detergent", url: "https://www.acs.org/education/whatischemistry/landmarks/tidedetergent.html", kind: reference}
+inkl-hoist: {name: "Inkl", title: "A short history of the Hills hoist", url: "https://www.inkl.com/news/a-short-history-of-the-hills-hoist", kind: reference}
+smith-patent: {name: "David M. Smith", title: "US patent 10,163, spring clothes-clamp, 1853", url: "https://patents.google.com/patent/US10163A/en", kind: primary}
+rumford-kitchen: {name: "Rumford.com", title: "Rumford kitchen", url: "https://www.rumford.com/RumfordKitchen2.html", kind: reference}
+gasmuseum-cooking: {name: "National Gas Museum", title: "Heating and cooking with gas", url: "https://nationalgas.com/sites/default/files/documents/Heating and Cooking with Gas.pdf", kind: museum}
+ashden-justa: {name: "Ashden Awards", title: "Fuel-efficient stoves for tortilla makers", url: "https://www.ashden.org/winners/twp-ahdesa", kind: reference}
+white-chimneys: {name: "Lynn White Jr.", title: "On chimneys and social change (extract, Manchester University)", url: "https://users.manchester.edu/FacStaff/SSNaragon/Kant/LP/Readings/Chimneys.html", kind: paper}
+ondol-guinness: {name: "Guinness World Records", title: "First underfloor heating", url: "https://www.guinnessworldrecords.com/world-records/633140-first-underfloor-heating", kind: reference}
+vam-stove: {name: "Victoria and Albert Museum", title: "Stove by Hans Kraut", url: "https://collections.vam.ac.uk/item/O70748", kind: museum}
+rumford-fireplace: {name: "Benjamin Thompson, Count Rumford", title: "Essays, volume 1, 1796", url: "https://www.gutenberg.org/cache/epub/1025/pg1025.txt", kind: primary}
+iranica-badgir: {name: "Encyclopaedia Iranica", title: "Badgir, traditional structure for passive air-conditioning", url: "https://www.iranicaonline.org/articles/badgir-traditional-structure-for-passive-air-conditioning", kind: paper}
+lock-treatise: {name: "Hobbs and Tomlinson, 1853", title: "Rudimentary Treatise on the Construction of Locks", url: "https://gutenberg.org/files/63128/63128-h/63128-h.htm", kind: primary}
+brit-lock: {name: "Encyclopaedia Britannica", title: "Lock", url: "https://www.britannica.com/technology/lock-security", kind: encyclopedia}
+penn-pins: {name: "Penn Museum", title: "Ancient safety pins", url: "https://www.penn.museum/sites/expedition/ancient-safety-pins/", kind: museum}
+hunt-patent: {name: "Walter Hunt", title: "US patent 6,281, dress-pin, 1849", url: "https://patents.google.com/patent/US6281A/en", kind: primary}
+archaeology-mirrors: {name: "Archaeology magazine", title: "Grinding it out: making a mirror the old-fashioned way", url: "https://archive.archaeology.org/online/news/mirrors.html", kind: reference}
+vam-mirror: {name: "Victoria and Albert Museum", title: "Mirror (O325180)", url: "https://collections.vam.ac.uk/item/O325180/mirror/", kind: museum}
+williamstown-mirrors: {name: "Williamstown Art Conservation Center, 2010", title: "Historic mercury amalgam mirrors", url: "https://williamstownart.org/wp-content/uploads/2019/03/Spring2010_Mercury-Amalgam-Mirrors.pdf", kind: museum}
+mcgill-mirrors: {name: "McGill University", title: "How are mirrors made?", url: "https://www.mcgill.ca/oss/article/you-asked/how-are-mirrors-made", kind: reference}
+macintosh-dnb: {name: "Dictionary of National Biography", title: "Charles Macintosh", url: "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Macintosh,_Charles", kind: reference}
+sangster: {name: "William Sangster", title: "Umbrellas and their history", url: "https://www.gutenberg.org/cache/epub/6674/pg6674.txt", kind: primary}
+gore-mit: {name: "Lemelson-MIT", title: "Robert Gore", url: "https://lemelson.mit.edu/resources/robert-gore", kind: reference}
+pulak-uluburun: {name: "Cemal Pulak, 2008", title: "The Uluburun Shipwreck and Late Bronze Age Trade", url: "https://cgs.la.psu.edu/wp-content/uploads/sites/27/2020/12/Pulak-2008-Reading.pdf", kind: paper}
+dholavira-unesco: {name: "UNESCO World Heritage Centre", title: "Dholavira: a Harappan city", url: "https://whc.unesco.org/en/list/1645", kind: museum}
+dholavira-arch: {name: "Archaeology magazine, 2000", title: "Aqua Dholavira", url: "https://archive.archaeology.org/0011/newsbriefs/aqua.html", kind: reference}
+unesco-qanat: {name: "UNESCO World Heritage Centre", title: "The Persian Qanat", url: "https://whc.unesco.org/en/list/1506/", kind: museum}
+columbia-jerwan: {name: "Columbia University, Mapping Mesopotamian Monuments", title: "Jerwan Aqueduct", url: "https://mcid.mcah.columbia.edu/art-atlas/mapping-mesopotamian-monuments/jerwan-aqueduct", kind: reference}
+vitruvius: {name: "Vitruvius, about 25 BC (translated by M. H. Morgan)", title: "The Ten Books on Architecture", url: "https://www.gutenberg.org/cache/epub/20239/pg20239.txt", kind: primary}
+mechchem-windhoek: {name: "MechChem Africa, 2023", title: "Water reuse and long-term supply solutions", url: "https://www.crown.co.za/images/Latest_news_2023/MechChem_Africa/Water_reuse_and_long-term_supply_solutions.pdf", kind: reference}
+lablit-moule: {name: "LabLit", title: "Henry Moule and the earth closet", url: "https://lablit.com/article/613", kind: reference}
+minoan-water: {name: "Angelakis and others, 2005", title: "Urban wastewater and stormwater technologies in ancient Greece", url: "https://www.itia.ntua.gr/en/getfile/631/1/documents/2005WRAncientTech.pdf", kind: paper}
+sm-flushing: {name: "Science Museum, London", title: "A flushing story", url: "https://blog.sciencemuseum.org.uk/a-flushing-story/", kind: museum}
+moule-fordington: {name: "Dorset OPC, Fordington", title: "Henry Moule, 1801 to 1880", url: "https://www.opcdorset.org/fordingtondorset/Files/FordingtonHenryMoule1801-1880.html", kind: reference}
+ice-sewer: {name: "Institution of Civil Engineers", title: "London sewer system", url: "https://ice.org.uk/what-is-civil-engineering/infrastructure-projects/london-sewer-system", kind: reference}
+smithsonian-pyrex: {name: "Smithsonian magazine", title: "How Pyrex reinvented glass for a new age", url: "https://www.smithsonianmag.com/innovation/how-pyrex-reinvented-glass-new-age-180955513/", kind: reference}
+ara-tefal: {name: "Ara newspaper", title: "What do fishing rods have to do with Tefal pans?", url: "https://en.ara.cat/business/what-do-fishing-rods-have-to-do-with-tefal-pans_1_5930503.html", kind: reference}
+smithsonian-tins: {name: "Smithsonian Magazine", title: "Why the can opener wasn't invented until almost 50 years after the can", url: "https://www.smithsonianmag.com/smart-news/why-can-opener-wasnt-invented-until-almost-50-years-after-can-180964590/", kind: reference}
+taths-tins: {name: "Tools and Trades History Society", title: "Did Robert Yates invent the can opener in 1855?", url: "https://www.taths.org.uk/images/TTArticles/Canopener/CanOpenerMayRevised2.pdf", kind: reference}
+smithsonian-cart: {name: "Heide Brandes, Smithsonian magazine, 2025", title: "An Industrious Grocer in the 1930s", url: "https://www.smithsonianmag.com/history/industrious-grocer-1930s-wanted-make-easier-customers-buy-more-just-needed-push-180987633/", kind: reference}
+lemelson-knight: {name: "Lemelson-MIT", title: "Margaret Knight", url: "https://lemelson.mit.edu/resources/margaret-knight", kind: reference}
+gwr-plastic-bag: {name: "Guinness World Records", title: "First one-piece plastic bag", url: "https://www.guinnessworldrecords.com/world-records/636364-first-one-piece-plastic-bag", kind: reference}
+killen: {name: "Geoffrey Killen, furniture historian", title: "Egyptian Furniture: a history", url: "https://www.oocities.org/gpkillen/history.htm", kind: reference}
+brooklyn-breuer: {name: "Brooklyn Museum", title: "Chair by Marcel Breuer", url: "https://brooklynmuseum.org/objects/76481", kind: museum}
+denver-bkf: {name: "Denver Art Museum", title: "B.K.F. Chair, 1995.72", url: "https://www.denverartmuseum.org/en/object/1995.72", kind: museum}
+fastco-lundgren: {name: "Fast Company", title: "The man behind Ikea's flat-pack design", url: "https://www.fastcompany.com/3057837/the-man-behind-ikeas-world-conquering-flat-pack-design", kind: reference}
+vam-thonet: {name: "Victoria and Albert Museum", title: "Thonet chair No. 14", url: "https://collections.vam.ac.uk/item/O1249163", kind: museum}
+ikea-lovet: {name: "IKEA Museum", title: "Lövet coffee table, 1956", url: "https://ikeamuseum.com/en/explore/product-stories/lovet-coffee-table-1956/", kind: museum}
+office-fasteners: {name: "Early Office Museum", title: "Staplers and other paper fasteners", url: "https://www.officemuseum.com/staplers.htm", kind: museum}
+met-watercolor: {name: "Metropolitan Museum of Art", title: "Watercolor Painting in Britain, 1750-1850", url: "https://www.metmuseum.org/essays/watercolor-painting-in-britain-1750-1850", kind: museum}
+smith-tube: {name: "Smithsonian Magazine", title: "Never Underestimate the Power of a Paint Tube", url: "https://www.smithsonianmag.com/arts-culture/never-underestimate-the-power-of-a-paint-tube-36637764/", kind: reference}
+ucla-ro: {name: "UCLA Samueli School of Engineering", title: "Clean water for all", url: "https://samueli.ucla.edu/clean-water/", kind: reference}
+jta-water: {name: "Jewish Telegraphic Agency", title: "New Israeli desalination plant", url: "https://www.jta.org/archive/new-israeli-desalination-plant-may-defuse-mideast-water-crisis", kind: reference}
+lindahall-argand: {name: "Linda Hall Library", title: "Ami Argand", url: "https://www.lindahall.org/about/news/scientist-of-the-day/ami-argand/", kind: museum}
+invent-welsbach: {name: "National Inventors Hall of Fame", title: "Carl Auer von Welsbach", url: "https://invent.org/inductees/carl-auer-von-welsbach", kind: reference}
+riyad-egypt: {name: "Review of Letters and Human Sciences, 2026", title: "Food preservation in ancient Egypt", url: "https://asjp.cerist.dz/en/downArticle/56/19/2/310342", kind: paper}
+suancai-2021: {name: "Tingting Liang and others, Foods, 2021", title: "Four traditionally fermented vegetables from North China", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8750469", kind: paper}
+smithsonian-mason: {name: "Smithsonian Magazine", title: "A brief history of the Mason jar", url: "https://www.smithsonianmag.com/innovation/brief-history-mason-jar-180975546/", kind: reference}
+nmah-tupper: {name: "National Museum of American History", title: "Tupperware bowl and cover", url: "https://americanhistory.si.edu/collections/object/nmah_1170501", kind: museum}
+cur-water: {name: "Curaçao Tourist Board", title: "Is it OK to drink the tap water in Curaçao?", url: "https://www.curacao.com/en/questions/other/is-it-ok-to-drink-the-tap-water-in-curacao", kind: reference}
+cooper-sewing: {name: "Grace Rogers Cooper, Smithsonian Institution", title: "The sewing machine: its invention and development", url: "https://www.gutenberg.org/cache/epub/32677/pg32677-images.html", kind: museum}
+needles-2024: {name: "Gilligan and others, 2024", title: "Paleolithic eyed needles and the evolution of dress", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11212769/", kind: paper}
+oye-2016: {name: "Ingvild Øye, 2016", title: "When did weaving become a male profession?", url: "https://tidsskrift.dk/dja/article/download/124844/171673/262162", kind: paper}
+opendoor-kay: {name: "Open Door, 2017", title: "John Kay and the flying shuttle", url: "https://hti.osu.edu/sites/hti.osu.edu/files/John-Kay-Flying-Shuttle-IndustrialRev.pdf", kind: reference}
+guest-1823: {name: "Richard Guest, 1823, with Edmund Cartwright's own account", title: "The steam loom", url: "https://sourcebooks.web.fordham.edu/Halsall/mod/1823cotton.asp", kind: primary}
+projectile-school: {name: "Textile School", title: "Projectile loom: how it works, uses, speeds and history", url: "https://www.textileschool.com/10460/projectile-loom-technology-for-heavy-fabrics-mechanisms-and-advancements/", kind: reference}
+loom-antiquity: {name: "Zhao Feng and others, Antiquity, 2017", title: "The earliest evidence of pattern looms", url: "https://cambridge.org/core/product/50DDD53B5889E6FF4C88FD75F0271C33/core-reader", kind: paper}
+sim-jacquard: {name: "Science and Industry Museum, Manchester", title: "Programming patterns: the story of the Jacquard loom", url: "https://www.scienceandindustrymuseum.org.uk/objects-and-stories/jacquard-loom", kind: museum}
+munro-2000: {name: "John Munro, University of Toronto, 2000", title: "Wool and wool-based textiles in the West European economy, c.800 to 1500", url: "https://www.economics.utoronto.ca/workingPapers/UT-ECIPA-MUNRO-00-05.pdf", kind: paper}
+scholfield: {name: "Grace Rogers, Smithsonian Institution", title: "The Scholfield wool-carding machines", url: "https://gutenberg.org/cache/epub/27137/pg27137-images.html", kind: museum}
+gin-usda: {name: "US Department of Agriculture, Agricultural Research Service", title: "Development of the cotton gin", url: "https://www.ars.usda.gov/research/publications/publication/?seqNo115=368524", kind: reference}
+nara-gin: {name: "US National Archives", title: "Patent for cotton gin, 1794", url: "https://www.archives.gov/milestone-documents/patent-for-cotton-gin", kind: museum}
+timna-2017: {name: "Sukenik and others, 2017", title: "Early evidence of plant-based dyeing of textiles from Timna, Israel", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5489155/", kind: paper}
+sci-hist-perkin: {name: "Science History Institute", title: "William Henry Perkin", url: "https://www.sciencehistory.org/education/scientific-biographies/william-henry-perkin/", kind: museum}
+unb-indigo: {name: "University of New Brunswick, Chemistry", title: "Synthesis of indigo", url: "https://www.unb.ca/fredericton/science/_assets/documents/chemistry/indigo.pdf", kind: reference}
+quilt-print: {name: "International Quilt Museum", title: "Printing textiles", url: "https://worldquilts.quiltstudy.org/americanstory/node/16", kind: museum}
+batik-stamp-museum: {name: "Australian Museum", title: "The Batik Process", url: "https://australian.museum/learn/cultures/international-collection/balinese/the-batik-process/", kind: museum}
+batik-stamp-jp: {name: "The Jakarta Post, 2018", title: "Preserving traditional values through stamped batik", url: "https://www.thejakartapost.com/life/2018/10/07/preserving-traditional-values-through-stamped-batik.html", kind: reference}
+tate-screenprint: {name: "Tate", title: "Screenprint", url: "https://www.tate.org.uk/art/art-terms/s/screenprint", kind: museum}
+spandex-hall: {name: "US National Inventors Hall of Fame", title: "Joseph C. Shivers Jr.", url: "https://www.invent.org/inductees/joseph-c-shivers-jr", kind: reference}
+knit-looping: {name: "University of Melbourne repository", title: "A study of early looped and knitted textiles in the Near East and the Caucasus", url: "https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/c220e7f0-1e32-50f6-a49e-cfb5371004e1/content", kind: paper}
+rayon-mcgill: {name: "McGill University, Office for Science and Society", title: "What is rayon?", url: "https://www.mcgill.ca/oss/article/history-you-asked/what-rayon", kind: reference}
+silk-1890: {name: "Pierre Martinet, 1890", title: "Manufacture of artificial silk", url: "https://en.wikisource.org/wiki/Translation:Manufacture_of_artificial_silk", kind: primary}
+nylon-shi: {name: "Science History Institute", title: "Nylon: a revolution in textiles", url: "https://www.sciencehistory.org/stories/magazine/nylon-a-revolution-in-textiles/", kind: museum}
+manning-hides: {name: "Sean Manning, historian", title: "Hide products", url: "https://www.bookandsword.com/resources/reenacting-the-archaic-and-the-long-sixth-century/hide-products/", kind: reference}
+tannins-2018: {name: "Falcão and Araújo, 2018", title: "Vegetable tannins used in the manufacture of historic leathers", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6099987", kind: paper}
+chrome-court: {name: "US court, Tannage Patent Co. v. Zahn, 1895", title: "Judgment on the chrome tanning patents of Augustus Schultz", url: "https://law.resource.org/pub/us/case/reporter/F/0066/0066.f1.0986.pdf", kind: primary}
+connolly-uo: {name: "Tom Connolly, University of Oregon", title: "Fort Rock Sandals", url: "https://pages.uoregon.edu/connolly/FRsandals.htm", kind: museum}
+areni-2010: {name: "Pinhasi and others, 2010", title: "First direct evidence of Chalcolithic footwear from the Near Eastern highlands", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2882957/", kind: paper}
+gwr-sneakers: {name: "Guinness World Records", title: "First sneakers", url: "https://www.guinnessworldrecords.com/world-records/776603-first-sneakers", kind: reference}
+csiro-siroset: {name: "CSIRO, the science agency of Australia", title: "SiroSet", url: "https://csiropedia.csiro.au/SiroSet", kind: reference}
+sx-huang: {name: "Shaanxi Government", title: "Huang Daopo", url: "https://en.shaanxi.gov.cn/tourism/culture/cele/201712/t20171213_1594789.html", kind: reference}
+lse-cotton: {name: "Harriet Zurndorfer, London School of Economics", title: "The resistant fibre: the pre-modern history of cotton in China", url: "https://www.lse.ac.uk/Economic-History/Assets/Documents/Research/GEHN/Helsinki/HELSINKIZurndorfer.pdf", kind: paper}
+roman-mills-whe: {name: "World History Encyclopedia", title: "Roman mills", url: "https://www.worldhistory.org/article/907/roman-mills/", kind: encyclopedia}
+nendrum-ca: {name: "Current Archaeology", title: "Harnessing the tides: excavating the earliest mills in Ireland", url: "https://www.archaeology.co.uk/articles/features/harnessing-the-tides-excavating-the-earliest-mills-in-ireland.htm", kind: reference}
+guinness-windmills: {name: "Guinness World Records", title: "First windmills", url: "https://www.guinnessworldrecords.com/world-records/first-windmills", kind: reference}
+energypedia-mali: {name: "Energypedia", title: "Mali: Best Practice Case Studies", url: "https://energypedia.info/wiki/Mali:_Best_Practice_Case_Studies", kind: reference}
+ohalo-2016: {name: "Iris Groman-Yaroslavski and others, 2016", title: "Composite sickles and cereal harvesting methods at 23,000-years-old Ohalo II, Israel", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5120854/", kind: paper}
+pliny-18: {name: "Pliny the Elder", title: "Natural History, book 18", url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0137:book=18:chapter=72", kind: primary}
+undiscovered-bell: {name: "Undiscovered Scotland", title: "Patrick Bell", url: "https://www.undiscoveredscotland.co.uk/usbiography/b/patrickbell.html", kind: reference}
+lincoln-combine: {name: "The Papers of Abraham Lincoln", title: "Moore and Hascall Harvesting Machine", url: "https://papersofabrahamlincoln.org/organizations/MO38120", kind: museum}
+mazzucco-2024: {name: "Niccolò Mazzucco and others, 2024", title: "Use-wear evidence for the use of threshing sledges in Neolithic Greece", url: "https://arpi.unipi.it/retrieve/d53e4228-4ef7-4b07-8791-f595e283836c/1-s2.0-S2352409X24002074-main_compressed_compressed.pdf", kind: paper}
+meikle-hall: {name: "Scottish Engineering Hall of Fame", title: "Andrew Meikle", url: "https://engineeringhalloffame.org/profile/andrew-meikle", kind: reference}
+hammer-std: {name: "Science and Technology Daily, 2023", title: "Water-powered trip hammer for husking", url: "https://stdaily.com/web/English/2023-10/09/content_1938276.html", kind: reference}
+aramco-fonio: {name: "Aramco World, 1997", title: "More Fonio, Less Hard Work", url: "https://archive.aramcoworld.com/issue/199701/more.fonio.less.hard.work.htm", kind: reference}
+andersen-plough: {name: "Thomas Barnebeck Andersen and others, 2013", title: "The heavy plough and the agricultural revolution in medieval Europe", url: "https://www.sdu.dk/-/media/files/om_sdu/institutter/ivoe/disc_papers/disc_2013/dpbe6_2013b.pdf", kind: paper}
+white-plow: {name: "Lynn White Jr.", title: "The expansion of technology, 500 to 1500", url: "https://users.manchester.edu/facstaff/ssnaragon/kant/lp/Readings/White, Plow.html", kind: paper}
+kendall-1959: {name: "Edward C. Kendall, Smithsonian Institution, 1959", title: "John Deere's steel plow", url: "https://gutenberg.org/cache/epub/34562/pg34562-images.html", kind: museum}
+sahub-smith: {name: "SA History Hub, History Trust of South Australia", title: "Richard Bowyer Smith", url: "https://sahistoryhub.history.sa.gov.au/?p=18830", kind: museum}
+sumer-harvest: {name: "Penn Museum, Expedition", title: "Sumerian harvest time", url: "https://www.penn.museum/sites/expedition/sumerian-harvest-time/", kind: museum}
+tanks-host: {name: "C. Jayawardana, Journal of History of Science and Technology, 2022", title: "Colonial impacts on water supplies in Sri Lanka", url: "https://reference-global.com/download/article/10.2478/host-2022-0006.pdf", kind: paper}
+ramli-phys: {name: "AFP, on Phys.org, 2021", title: "Tunisia 'sandy' farms resist drought, development", url: "https://phys.org/news/2021-04-tunisia-sandy-farms-resist-drought.html", kind: reference}
+dte-ice: {name: "Down To Earth", title: "Store water in the sky", url: "https://www.downtoearth.org.in/news/climate-change/store-water-in-the-sky-51743", kind: reference}
+ted-ice: {name: "TED Ideas", title: "How these ingenious ice towers are helping communities preserve water for dry times", url: "https://www.ted.com/ideas/no-theyre-not-a-mirage-learn-how-these-ingenious-ice-towers-are-helping-communities-preserve-water-for-dry-times/", kind: reference}
+schmidt-2023: {name: "M. J. Schmidt and others, with the Kuikuro of the Upper Xingu, 2023", title: "Intentional creation of carbon-rich dark earth soils in the Amazon", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11320335", kind: paper}
+overton-bbc: {name: "Mark Overton for the BBC", title: "Agricultural revolution in England 1500 to 1850", url: "https://www.bbc.co.uk/history/british/empire_seapower/agricultural_revolution_01.shtml", kind: reference}
+rothamsted: {name: "Rothamsted Research", title: "History of Rothamsted Experimental Station", url: "https://www.era.rothamsted.ac.uk/info/rothamsted/history", kind: reference}
+bristol-cheese: {name: "University of Bristol, 2012", title: "Chemical analysis of sieve vessels reveals first cheese making in Northern Europe", url: "https://bristol.ac.uk/news/2012/9008.html", kind: reference}
+opuscula-churn: {name: "Opuscula, Swedish Institutes at Athens and Rome", title: "Dairy Queen: churns and milk products in the Aegean Bronze Age", url: "https://publicera.kb.se/opuscula/article/download/62635/50425/159317", kind: paper}
+netsinker-phys: {name: "Phys.org and AFP, 2018", title: "Cast from the past: World's oldest fishing net sinkers found in South Korea", url: "https://phys.org/news/2018-08-world-oldest-fishing-net-sinkers.pdf", kind: reference}
+nma-budj: {name: "National Museum of Australia", title: "Budj Bim Cultural Landscape", url: "https://www.nma.gov.au/defining-moments/resources/budj-bim-cultural-landscape", kind: museum}
+nps-huilua: {name: "US National Park Service", title: "Huilua Fishpond", url: "https://www.nps.gov/places/huilua-fishpond.htm", kind: museum}
+erickson-penn: {name: "Clark Erickson, Penn Museum", title: "Raised Field Agriculture in the Lake Titicaca Basin", url: "https://www.penn.museum/sites/expedition/raised-field-agriculture-in-the-lake-titicaca-basin/", kind: museum}
+pliny-19: {name: "Pliny the Elder, about AD 77", title: "Natural History, book 19, on cucumbers", url: "http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0137:book=19:chapter=23", kind: primary}
+ksre-milking: {name: "Kansas State Agricultural College, Bulletin 140", title: "Milking machines", url: "https://www.ksre.k-state.edu/historicpublications/pubs/sb140.pdf", kind: primary}
+herald-sharp: {name: "The New Zealand Herald, 2004", title: "Obituary: Ronald John Sharp", url: "https://nzherald.co.nz/nz/iobituaryi-ronald-john-sharp/R6FS7CAZ6KGDP263SN3JOGEOHY", kind: reference}
+archives-wire: {name: "U.S. National Archives", title: "Glidden's patent application for barbed wire", url: "https://www.archives.gov/education/lessons/barbed-wire", kind: museum}
+roadshow-gallagher: {name: "The Science Roadshow, New Zealand", title: "Bill Gallagher: Electric Fences", url: "https://www.roadshow.org/content/resources/NZscientists/billGallagher.php", kind: reference}
+ryder-1992: {name: "Michael Ryder, 1992", title: "The interaction between biological and technological change during the development of different fleece types in sheep", url: "https://sciencepress.mnhn.fr/sites/default/files/articles/pdf/az1992n16a16.pdf", kind: paper}
+shears-2022: {name: "Rosell Garrido and Spagiari, 2022", title: "Shears in the ancient world", url: "https://www.research.unipd.it/bitstream/11577/3461921/1/Garrido_Spagiari_2022.pdf", kind: paper}
+storyplace-shears: {name: "Storyplace, Australia", title: "Clicking shears", url: "https://storyplace.org.au/story/clicking-shears/", kind: museum}
+munson-maple: {name: "Patrick Munson, in the Journal of Ethnobiology, 1989", title: "Still More on the Antiquity of Maple Sugar and Syrup in Aboriginal Eastern North America", url: "https://ethnobiology.org/sites/default/files/pdfs/JoE/9-2/Munson.pdf", kind: paper}
+shi-sweet: {name: "Science History Institute", title: "The pursuit of sweet", url: "https://www.sciencehistory.org/stories/magazine/the-pursuit-of-sweet/", kind: museum}
+smithsonian-espresso: {name: "Smithsonian Magazine", title: "The long history of the espresso machine", url: "https://www.smithsonianmag.com/arts-culture/the-long-history-of-the-espresso-machine-126012814/", kind: reference}
+wip-coffee: {name: "Works in Progress", title: "A brief history of instant coffee", url: "https://worksinprogress.co/issue/a-brief-history-of-instant-coffee/", kind: reference}
+uwm-slow: {name: "University of Wisconsin-Milwaukee, Center for 21st Century Studies", title: "The taste of time: cooking slowly in a fast country", url: "https://uwm.edu/c21/slow-digest-the-taste-of-time-cooking-slowly-in-a-fast-country/", kind: reference}
+kellogg-patent: {name: "John Harvey Kellogg, US patent 558,393, 1896", title: "Flaked cereals and process of preparing same", url: "https://patents.google.com/patent/US558393A/en", kind: primary}
+history-oven: {name: "History.com", title: "Who invented the microwave oven?", url: "https://www.history.com/articles/microwave-oven-invention", kind: reference}
+ieee-oven: {name: "IEEE Spectrum", title: "A brief history of the microwave oven", url: "https://spectrum.ieee.org/a-brief-history-of-the-microwave-oven", kind: reference}
+ebsco-mcdonalds: {name: "EBSCO Research Starters", title: "McDonald's fast food incorporated and franchised", url: "https://www.ebsco.com/research-starters/history/mcdonalds-fast-food-incorporated-and-franchised", kind: reference}
+smithsonian-tvdinner: {name: "Smithsonian Magazine", title: "A brief history of the TV dinner", url: "https://www.smithsonianmag.com/history/tv-dinner-history-inventor-180976039/", kind: reference}
+noodles-gov: {name: "Government of Japan, Highlighting Japan, 2024", title: "Ando Momofuku, the inventor of instant noodles", url: "https://www.gov-online.go.jp/hlj/en/november_2024/november_2024-05.html", kind: reference}
+si-icmic: {name: "The Better India", title: "Icmic, Santosh and Rukmani: the forgotten story of India's original cookers", url: "https://thebetterindia.com/232537/first-pressure-cooker-make-in-india-santosh-icmic-rukmani-prestige-hawkins-iconic-brand-history", kind: reference}
+bigthink-cup: {name: "Big Think", title: "Cup Noodles", url: "https://bigthink.com/the-past/cup-noodles/", kind: reference}
+foodie-eggs: {name: "The Historic Foodie", title: "Beating eggs, then and now", url: "https://thehistoricfoodie.wordpress.com/2012/03/08/beating-eggs-then-and-now/", kind: reference}
+smithsonian-mixer: {name: "Smithsonian Magazine", title: "For 100 years, KitchenAid has been the stand-up brand of stand mixers", url: "https://www.smithsonianmag.com/smithsonian-institution/100-years-kitchenaid-has-been-stand-brand-stand-mixers-180972838", kind: reference}
+monroe-dover: {name: "Monroe v. Dover Stamping Co., US circuit court, 1874", title: "Patents, eggbeaters, novelty, infringement", url: "https://law.resource.org/pub/us/case/reporter/F.Cas/0017.f.cas/0017.f.cas.0604.4.pdf", kind: primary}
+egg-homethings: {name: "Home Things Past", title: "Early rotary egg beaters", url: "https://homethingspast.com/antique-egg-beaters/", kind: reference}
+hobart-patent: {name: "US Patent 1,264,128, H. L. Johnston and T. F. Rataiczak", title: "Mixing-machine", url: "https://patents.google.com/patent/US1264128A/en", kind: primary}
+natgeo-fork: {name: "National Geographic", title: "How the simple fork almost tore apart the fabric of society", url: "https://www.nationalgeographic.com/history/article/dinner-fork-history", kind: reference}
+wang-chopsticks: {name: "Q. Edward Wang, Cambridge University Press blog, 2015", title: "Surprising facts about the history of chopsticks", url: "https://cambridgeblog.org/2015/03/surprising-facts-about-the-history-of-chopsticks/", kind: reference}
+phys-fish: {name: "University of Haifa, on phys.org", title: "Traditional fisherfolk help uncover ancient fish preservation methods", url: "https://phys.org/news/2019-09-traditional-fisherfolk-uncover-ancient-fish.pdf", kind: reference}
+low-herring: {name: "The Low Countries", title: "The fishy history of Dutch herring", url: "https://www.the-low-countries.com/article/the-fishy-history-of-dutch-herring", kind: reference}
+shi-beef: {name: "Science History Institute", title: "Where's the beef?", url: "https://www.sciencehistory.org/stories/magazine/wheres-the-beef/", kind: museum}
+lloyds-dunedin: {name: "Lloyd's Register Foundation Heritage Centre", title: "First and famous: Dunedin", url: "https://hec.lrfoundation.org.uk/whats-on/blogs/first-and-famous-dunedin", kind: museum}
+wp-jones-nihf: {name: "National Inventors Hall of Fame", title: "Frederick McKinley Jones", url: "https://www.invent.org/inductees/frederick-mckinley-jones", kind: museum}
+popsci-corkscrew: {name: "Popular Science", title: "The corkscrew began as a tool for muskets, not merlot", url: "https://www.popsci.com/science/wine-corkscrew-history/", kind: reference}
+indaily-cask: {name: "InDaily, Adelaide, 2015", title: "Going way back with the 'goon sack'", url: "https://www.indailysa.com.au/news/archive/2015/02/02/going-way-back-with-the-goon-sack", kind: reference}
+countrylife-bottle: {name: "Country Life", title: "Why are wine bottles all pretty much the same shape and colour?", url: "https://www.countrylife.co.uk/food-drink/210679-210679", kind: reference}
+lemelson-wyeth: {name: "Lemelson-MIT", title: "Nathaniel Wyeth, the plastic soda bottle", url: "https://lemelson.mit.edu/resources/nathaniel-wyeth", kind: reference}
+pet-patent: {name: "Nathaniel Wyeth and Ronald Roseveare, US patent 3,733,309, 1973", title: "Biaxially oriented poly(ethylene terephthalate) bottle", url: "https://patents.google.com/patent/US3733309A/en", kind: primary}
+ara-tetra: {name: "Ara newspaper", title: "From glass to Tetra Pak", url: "https://en.ara.cat/business/from-glass-to-tetra-pak-the-swede-who-revolutionized-packaging_1_5681580.html", kind: reference}
+oxford-beercan: {name: "The Oxford Companion to Beer", title: "Cans", url: "https://beerandbrewing.com/dictionary/laSThpPptC", kind: reference}
+sbs-wonderbag: {name: "Esha Chhabra, SBS Food, 2016", title: "A slowcooker in a bag helping the environment", url: "https://www.sbs.com.au/food/article/a-slowcooker-in-a-bag-helping-the-environment/7o9loidai", kind: reference}
+ieee-rice: {name: "IEEE Spectrum", title: "The Toshiba rice cooker", url: "https://spectrum.ieee.org/toshiba-rice-cooker", kind: reference}
+spit-hassan: {name: "Ahmad Y. al-Hassan, with Taqi al-Din's own words", title: "Taqi al-Din and the first steam turbine, 1551", url: "https://www.history-science-technology.com/notes/notes1.html", kind: reference}
+barker-ice: {name: "Robert Barker, 1775", title: "The process of making ice in the East Indies", url: "https://katha.vkendra.org/2024/08/ice-making-barker-1775.html", kind: primary}
+iranica-ice: {name: "Hemming Jørgensen, Encyclopaedia Iranica", title: "Yakhchal", url: "https://www.iranicaonline.org/articles/yakcal", kind: reference}
+bu-ice: {name: "Boston University", title: "Tracing the history of New England's ice trade", url: "https://www.bu.edu/articles/2022/tracing-the-history-of-new-england-ice-trade", kind: reference}
+asme-perkins: {name: "American Society of Mechanical Engineers", title: "Perkins vapor-compression cycle for refrigeration", url: "https://www.asme.org/about-asme/engineering-history/landmarks/274-perkins-vapor-compression-cycle-for-refrigeration", kind: reference}
+natgeo-abba: {name: "National Geographic", title: "No Electricity? A Low-Tech System Keeps Things Chilled", url: "https://www.nationalgeographic.com/science/article/mohammed-bah-abba-explorer-moments-cooling-technology-helping-Africans", kind: reference}
+beyond-port: {name: "Russia Beyond, 2020", title: "World's largest fridge is in Russia", url: "https://www.rbth.com/history/332915-worlds-largest-fridge-in-russia", kind: reference}
+amusing-port: {name: "Amusing Planet, 2018", title: "Siberia's cold storage ice tunnels", url: "https://www.amusingplanet.com/2018/07/siberias-cold-storage-ice-tunnels.html", kind: reference}
+bs-mitticool: {name: "Business Standard, 2011", title: "The story of Mitticool", url: "https://www.business-standard.com/article/opinion/geetanjali-krishna-the-story-of-mitticool-111073000009_1.html", kind: reference}
+smithsonian-chocolate: {name: "Smithsonian Magazine", title: "A brief history of chocolate", url: "https://www.smithsonianmag.com/arts-culture/a-brief-history-of-chocolate-21860917/", kind: reference}
+lindt-history: {name: "Lindt & Sprüngli", title: "Our history", url: "https://www.lindt-spruengli.com/about-us/history", kind: reference}
+shi-fizz: {name: "Science History Institute", title: "Powerful effervescence", url: "https://www.sciencehistory.org/stories/magazine/powerful-effervescence/", kind: museum}
+usc-schweppe: {name: "University of Southern California, History of the Soda Fountain", title: "Jacob Schweppe's apparatus", url: "https://scalar.usc.edu/works/history-of-the-soda-fountain/jacob-schweppes-apparatus", kind: reference}
+soyinfo-soysauce: {name: "William Shurtleff and Akiko Aoyagi, Soyinfo Center", title: "History of soy sauce, shoyu and tamari", url: "https://www.soyinfocenter.com/HSS/soy_sauce1.php", kind: reference}
+umami-smith: {name: "Smithsonian Magazine", title: "It's the umami, stupid", url: "https://www.smithsonianmag.com/arts-culture/its-the-umami-stupid-why-the-truth-about-msg-is-so-easy-to-swallow-180947626/", kind: reference}
+aocs-mege: {name: "American Oil Chemists' Society", title: "Hippolyte Mège (1817-1880)", url: "https://www.aocs.org/resource/hippolyte-mege-1817-1880/", kind: reference}
+butter-exhibit: {name: "WebExhibits, Butter", title: "The history of margarine", url: "https://www.webexhibits.org/butter/margarine-history.html", kind: reference}
+oxford-gruma: {name: "Global History of Capitalism project, University of Oxford", title: "GRUMA and the Mass Production of Corn Flour", url: "https://globalcapitalism.web.ox.ac.uk/files/ghocgrumatortillacasepdf", kind: reference}
+made-foufou: {name: "How We Made It In Africa, 2014", title: "Fufu machine recognised as one of Africa's top innovations", url: "https://www.howwemadeitinafrica.com/p/fufu-machine-recognised-as-one-of-africa-s-top-innovations", kind: reference}
+las2orillas-pan: {name: "Las2orillas", title: "The Venezuelan engineer who found the formula for the arepa", url: "https://www.las2orillas.co/el-ingeniero-venezolano-que-se-invento-la-formula-para-hacer-de-la-arepa-una-industria-millonaria/", kind: reference}
+orinoco-pan: {name: "Orinoco Padre Rio", title: "Harina PAN, Luis Caballero Mejías and Polar", url: "https://orinocopadrerio.blogspot.com/2015/10/harina-pan-luis-caballero-mejias-y-polar.html", kind: reference}
+wp-rillieux-64: {name: "64 Parishes, Louisiana Endowment for the Humanities", title: "Norbert Rillieux", url: "https://64parishes.org/entry/norbert-rillieux", kind: reference}
+wp-rillieux-nihf: {name: "National Inventors Hall of Fame", title: "Norbert Rillieux", url: "https://www.invent.org/inductees/norbert-rillieux", kind: museum}
+texier-2010: {name: "P.-J. Texier and others, 2010", title: "A Howiesons Poort tradition of engraving ostrich eggshell containers dated to 60,000 years ago", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2851956", kind: paper}
+victoria-coolgardie: {name: "Museums Victoria", title: "Coolgardie Safe", url: "https://collections.museumsvictoria.com.au/articles/709", kind: museum}
+brewminate-writing: {name: "Brewminate", title: "A history of ancient book and writing materials", url: "https://brewminate.com/a-history-of-ancient-book-and-writing-materials/", kind: reference}
+transkribus-writing: {name: "Transkribus", title: "A short guide to writing materials through the ages", url: "https://www.transkribus.org/blog/a-short-guide-to-writing-materials-through-the-ages", kind: reference}
+hamburg-papyrus: {name: "University of Hamburg, Centre for the Study of Manuscript Cultures", title: "Papyrus", url: "https://www.csmc.uni-hamburg.de/profiling-guide/materials/writing-surfaces/papyrus.html", kind: reference}
+university-of-vi-219: {name: "University of Virginia Library", title: "How to make a medieval manuscript", url: "https://guides.lib.virginia.edu/medievalmanuscript/production", kind: reference}
+bloom: {name: "Jonathan M. Bloom", title: "Silk Road or Paper Road?", url: "https://edspace.american.edu/silkroadjournal/wp-content/uploads/sites/984/2017/09/Silk-Road-or-Paper-Road.pdf", kind: paper}
+hansen: {name: "Valerie Hansen, Smithsonian Folklife Festival 2002", title: "Paper", url: "https://folklife-media.si.edu/docs/festival/program-book-articles/FESTBK2002_13.pdf", kind: museum}
+lam-bark-paper: {name: "Lam Museum of Anthropology, Wake Forest University", title: "Otomí Bark Paper", url: "https://lammuseum.wfu.edu/2022/10/otomi-bark-paper/", kind: museum}
+fabriano-mill: {name: "Paper and Watermark Museum, Fabriano", title: "Paper and paper mill", url: "https://www.museodellacarta.com/en/paper_and_paper_mill", kind: museum}
+hfx-fenerty: {name: "Halifax Public Libraries", title: "Charles Fenerty, the Father of Modern Paper", url: "https://www.halifaxpubliclibraries.ca/blogs/post/charles-fenerty-the-father-of-modern-paper-a-brief-and-not-at-all-definitive-history/", kind: museum}
+gatech-machine: {name: "Robert C. Williams Museum of Papermaking, Georgia Tech", title: "The Advent of the Paper Machine", url: "https://paper.gatech.edu/node/314", kind: museum}
+dnb-keller: {name: "German Museum of Books and Writing", title: "Friedrich Gottlob Keller", url: "https://mediengeschichte.dnb.de/DBSMZBN/Content/EN/Industrialisation/08-keller-friedrich-gottlob-en.html", kind: museum}
+bl-scribes: {name: "British Library", title: "The burden of writing: scribes in medieval manuscripts", url: "https://www.bl.uk/stories/blogs/posts/the-burden-of-writing-scribes-in-medieval-manuscripts", kind: museum}
+obp-scribes: {name: "Kathryn M. Rudy, Open Book Publishers", title: "Piety in Pieces, part 2", url: "https://books.openbookpublishers.com/10.11647/obp.0094/ch2.xhtml", kind: paper}
+office-copies: {name: "Early Office Museum", title: "Antique copying machines", url: "http://www.officemuseum.com/copy_machines.htm", kind: museum}
+bodleian-copy: {name: "Bodleian Libraries, Oxford", title: "Copycat copiers? Folsch, Wedgwood and the Improved Manifold Writer", url: "https://blogs.bodleian.ox.ac.uk/theconveyor/copycat-copiers-frederick-folsch-ralph-wedgwood-and-the-improved-manifold-writer/", kind: museum}
+bl-pencil: {name: "British Library", title: "The history of the pencil", url: "https://www.bl.uk/stories/blogs/posts/the-history-of-the-pencil", kind: museum}
+linda-lino: {name: "Linda Hall Library", title: "Scientist of the Day: Ottmar Mergenthaler", url: "https://www.lindahall.org/about/news/scientist-of-the-day/ottmar-mergenthaler/", kind: museum}
+hoi-wangzhen: {name: "History of Information", title: "Invention of wooden movable type in China", url: "https://historyofinformation.com/detail.php?id=1340", kind: reference}
+wang-review: {name: "Beijing Review", title: "Wang Xuan", url: "https://www.bjreview.com/science/txt/2006-12/13/content_50656.htm", kind: reference}
+loc-press: {name: "Library of Congress", title: "Printing Newspapers 1400-1900", url: "https://blogs.loc.gov/headlinesandheroes/2022/04/printing-newspapers-1400-1900/", kind: museum}
+linda-hoe: {name: "Linda Hall Library", title: "Richard March Hoe", url: "https://lindahall.org/richard-march-hoe", kind: museum}
+met-etching: {name: "Metropolitan Museum of Art", title: "The Printed Image in the West: Etching", url: "https://www.metmuseum.org/essays/the-printed-image-in-the-west-etching", kind: museum}
+cornell-print: {name: "Cornell University Library", title: "The Rise of Mass Media", url: "https://exhibits.library.cornell.edu/DawnsEarlyLight/feature/the-rise-of-mass-media", kind: museum}
+bamboo-huntington: {name: "The Huntington Library", title: "Ten Bamboo Studio Manual", url: "https://www.huntington.org/ten-bamboo-studio-manual", kind: museum}
+bamboo-cudl: {name: "Cambridge University Library", title: "Ten Bamboo Studio collection of calligraphy and painting", url: "https://cudl.lib.cam.ac.uk/view/PR-FH-00910-00083-00098/36", kind: museum}
+met-ukiyoe: {name: "Metropolitan Museum of Art", title: "Woodblock Prints in the Ukiyo-e Style", url: "https://www.metmuseum.org/essays/woodblock-prints-in-the-ukiyo-e-style", kind: museum}
+introspective-cheret: {name: "Introspective Magazine", title: "Why Jules Chéret Was the King of the Modern Poster", url: "https://www.1stdibs.com/introspective-magazine/jules-cheret/", kind: reference}
+postal-museum: {name: "The Postal Museum, London", title: "Rowland Hill's postal reforms", url: "https://www.postalmuseum.org/collections/rowland-hill-postal-reforms/", kind: museum}
+bern-1874: {name: "Treaty of Bern, 1874 (Avalon Project, Yale)", title: "General Postal Union; October 9, 1874", url: "https://avalon.law.yale.edu/19th_century/usmu010.asp", kind: primary}
+lecun-1989: {name: "Le Cun and others, 1989", title: "Handwritten digit recognition with a back-propagation network", url: "https://proceedings.neurips.cc/paper_files/paper/1989/file/53c3bce66e43be4f209556518c2fcb54-Paper.pdf", kind: paper}
+tincan-malta: {name: "Journal of the Malta Philatelic Society", title: "The story of Tin Can Mail, by Anthony Camilleri", url: "https://www.um.edu.mt/library/oar/bitstream/123456789/69170/1/JMPS40%282%29A3.pdf", kind: reference}
+pfnet-comm: {name: "The Communication Initiative", title: "People First Network, Solomon Islands", url: "https://socialnorms.comminit.com/content/people-first-network-pfnet-solomon-islands", kind: reference}
+stein-seal: {name: "Aurel Stein, 1912, Digital Silk Road, Toyo Bunko", title: "Ruins of Desert Cathay, volume 1, sealed tablets", url: "https://dsr.nii.ac.jp/toyobunko/VIII-5-B2-19/V-1/page-hr/0166.html.en", kind: primary}
+burrow-niya: {name: "Thomas Burrow's translation, Silk Road Seattle, University of Washington", title: "A Translation of the Kharosthi Documents from Chinese Turkestan", url: "https://depts.washington.edu/silkroad/texts/niyadocts.html", kind: primary}
+vernam-patent: {name: "Gilbert Vernam, 1919", title: "Secret signaling system, US patent 1,310,719", url: "https://patents.google.com/patent/US1310719A/en", kind: primary}
+bp-enigma: {name: "Bletchley Park", title: "Enigma", url: "https://bletchleypark.org.uk/our-story/enigma/", kind: museum}
+kurzweil-kcp: {name: "Ray Kurzweil", title: "Kurzweil Computer Products: the first reading machine", url: "https://www.kurzweiltech.com/kcp.html", kind: primary}
+aph-braille: {name: "American Printing House for the Blind", title: "A brief history of the refreshable braille display", url: "https://aph.org/blog/blindness-history-basics-a-brief-history-of-the-refreshable-braille-display/", kind: reference}
+reader-ibm: {name: "IBM", title: "An equal workforce", url: "https://www.ibm.com/history/equal-workforce", kind: reference}
+writing-dsb: {name: "Denise Schmandt-Besserat, University of Texas", title: "The Evolution of Writing", url: "https://sites.utexas.edu/dsb/tokens/the-evolution-of-writing/", kind: paper}
+hangul-futura: {name: "Futura Sciences", title: "In 1443, King Sejong of Korea created an alphabet called Hangul", url: "https://www.futura-sciences.com/en/in-1443-king-sejong-of-korea-created-an-alphabet-called-hangul-it-is-the-only-major-writing-system-in-history-with-a-known-inventor-and-a-written-record-of-why-it-was-designed-that-way_904301/", kind: reference}
+whe-mashtots: {name: "World History Encyclopedia", title: "Mesrop Mashtots", url: "https://www.worldhistory.org/Mesrop_Mashtots/", kind: encyclopedia}
+nlm-sequoyah: {name: "US National Library of Medicine, Native Voices", title: "1821: Sequoyah's syllabary makes written Cherokee possible", url: "https://www.nlm.nih.gov/nativevoices/timeline/270.html", kind: museum}
+smithsonian-sequoyah: {name: "Smithsonian magazine, 2026", title: "How a man created a written language for the Cherokee", url: "https://www.smithsonianmag.com/innovation/man-created-written-language-cherokee-did-efficiently-elegantly-peers-thought-magic-180988850/", kind: reference}
+sapiens-vai: {name: "SAPIENS, Wenner-Gren Foundation", title: "What the Vai Script Reveals About the Evolution of Writing", url: "https://sapiens.org/language/vai-script-evolution", kind: reference}
+riley-bamum: {name: "Bamum Scripts and Archives Project, 2007", title: "Bamum encoding report", url: "https://www.unicode.org/L2/L2007/07023-bamum-report.pdf", kind: reference}
+omniglot-adlam: {name: "Omniglot", title: "ADLaM alphabet", url: "https://www.omniglot.com/writing/adlam.htm", kind: reference}
+ms-adlam: {name: "Microsoft Unlocked", title: "ADLaM: Can an alphabet save a culture?", url: "https://unlocked.microsoft.com/adlam-can-an-alphabet-save-a-culture/", kind: reference}
+si-telugu-type: {name: "Yo! Vizag, John Castellas", title: "How the first Telugu typewriter scripted history", url: "https://www.yovizag.com/how-the-first-telugu-typewriter-scripted-history", kind: reference}
+haddad-patent: {name: "Selim S. Haddad, US patent 637,109, 1899", title: "Types for type-writers or printing-presses", url: "https://patents.google.com/patent/US637109A/en", kind: primary}
+kerning-typewriter: {name: "Kerning Cultures", title: "The invention of the Arabic typewriter", url: "https://medium.com/@kerningcultures/the-invention-of-the-arabic-typewriter-a6d26e0554a", kind: reference}
+ddm-kong: {name: "Dongdaemun District, Seoul", title: "Typewriter invented by Kong Byung-woo", url: "https://www.ddm.go.kr/eng/contents.do?key=1101", kind: museum}
+ao-kong: {name: "oz.Typewriter", title: "Typewriter update: Kong Byung-woo", url: "https://oztypewriter.blogspot.com/2014/10/typewriter-update.html?m=1", kind: reference}
+w3c-tif: {name: "Richard Ishida, W3C, 2005", title: "Slides on Tifinagh", url: "https://www.w3.org/2005/03/02-ishida-tech-plen/slides/Slide020.html", kind: reference}
+tif-prop: {name: "Morocco, Canada and France, to the ISO, 2004", title: "Proposal to add the Tifinagh Script", url: "https://www.unicode.org/L2/L2004/04142r-n2739r-tifinagh.pdf", kind: primary}
+ap-cherokee-phone: {name: "The Associated Press, 2010", title: "Cherokee, Apple partner to put language on iPhones", url: "https://phys.org/news/2010-12-cherokee-apple-partner-language-iphones.pdf", kind: reference}
+hoi-carolus: {name: "Jeremy Norman, History of Information", title: "Johann Carolus's Relation, the first printed European newspaper", url: "https://historyofinformation.com/detail.php?id=34", kind: reference}
+fcc-kdka: {name: "US Federal Communications Commission", title: "Celebrating 100 Years of Commercial Radio", url: "https://www.fcc.gov/news-events/blog/2020/11/02/celebrating-100-years-commercial-radio", kind: reference}
+tamu-fax: {name: "Jonathan Coopersmith, Texas A&M University", title: "The Rise and Fall of the Fax Machine", url: "https://stories.tamu.edu/news/2015/08/06/the-rise-and-fall-of-the-fax-machine/", kind: reference}
+hoi-telautograph: {name: "Jeremy Norman's History of Information", title: "Elisha Gray invents the Telautograph", url: "https://historyofinformation.com/detail.php?id=2846", kind: reference}
+marconi-1909: {name: "Guglielmo Marconi, Nobel lecture, 1909", title: "Wireless Telegraphic Communication", url: "https://www.nobelprize.org/uploads/2018/06/marconi-lecture.pdf", kind: primary}
+nokia-telstar: {name: "Nokia Bell Labs", title: "Telstar 1", url: "https://www.nokia.com/bell-labs/about/history/innovation-stories/telstar-1/", kind: reference}
+npi-tat8: {name: "99% Invisible", title: "Transatlantic Fiber Optic Expialidocious", url: "https://99percentinvisible.org/episode/672-transatlantic-fiber-optic-expialidocious/", kind: reference}
+smg-tat8: {name: "Science Museum Group", title: "Section of TAT-8 transatlantic optical fibre cable", url: "https://collection.sciencemuseumgroup.org.uk/objects/co34077/section-of-tat-8-transatlantic-optical-fibre-cable-1989", kind: museum}
+ct-exchange: {name: "ConnecticutHistory.org", title: "First Commercial Telephone Exchange", url: "https://connecticuthistory.org/the-first-commercial-telephone-exchange-today-in-history", kind: reference}
+nihf-strowger: {name: "National Inventors Hall of Fame", title: "Almon Brown Strowger", url: "https://www.invent.org/inductees/almon-brown-strowger", kind: reference}
+patent-strowger: {name: "Almon B. Strowger, 1891", title: "US patent 447,918: Automatic telephone-exchange", url: "https://patents.google.com/patent/US447918A", kind: primary}
+tuck-iridium: {name: "Sydney Finkelstein and Shade Sanford, Dartmouth College", title: "The rise and fall of Iridium", url: "https://mba.tuck.dartmouth.edu/pages/faculty/syd.finkelstein/articles/Iridium.pdf", kind: paper}
+ah-player: {name: "American Heritage", title: "The Day of the Player Piano", url: "https://www.americanheritage.com/day-player-piano", kind: reference}
+mh-organ: {name: "Mona Sanjakdar Chaarani, Muslim Heritage", title: "The automatic mechanical hydraulic organ of the Banu Musa", url: "https://muslimheritage.com/hydraulic-organ-of-banu-musa/", kind: reference}
+grove-snuffbox: {name: "Grove, A Dictionary of Music and Musicians, 1900", title: "Snuff-box, Musical", url: "https://en.wikisource.org/wiki/A_Dictionary_of_Music_and_Musicians/Snuff-box,_Musical", kind: reference}
+wired-jukebox: {name: "Wired, 2010", title: "Gin Joint Hears World's First Jukebox", url: "https://www.wired.com/2010/11/1123first-jukebox/", kind: reference}
+pianola-inst: {name: "The Pianola Institute, London", title: "History of the Pianola", url: "https://www.pianola.org/history/history.cfm", kind: reference}
+gleaner-tom: {name: "The Gleaner, Jamaica, 2022", title: "Tom the Great Sebastian", url: "https://jamaica-gleaner.com/article/entertainment/20220619/tom-great-sebastian-real-og", kind: reference}
+99pi-sound: {name: "99% Invisible", title: "Wickedest Sound", url: "https://99percentinvisible.org/episode/wickedest-sound/transcript/", kind: reference}
+rsms-spotify: {name: "Rasmus Andersson, Spotify designer (2008)", title: "Spotify official release", url: "https://rsms.me/archive/2008/spotify-official-release", kind: primary}
+spotify-eng: {name: "Spotify Engineering", title: "Four lessons we learned from creating Spotify's desktop app", url: "https://engineering.atspotify.com/2021/08/four-lessons-we-learned-from-creating-spotifys-desktop-app", kind: primary}
+goethe-theatrophone: {name: "Goethe-Institut", title: "Musical wires", url: "https://www.goethe.de/prj/zei/en/art/24966633.html", kind: reference}
+120y-telharmonium: {name: "120 Years of Electronic Music", title: "The Telharmonium", url: "https://120years.net/the-telharmonium-thaddeus-cahill-usa-1897/", kind: reference}
+historylink-ball: {name: "HistoryLink", title: "First live baseball game on the internet", url: "https://historylink.org/File/23626", kind: reference}
+motorola-heritage: {name: "Motorola Solutions", title: "Sound in motion", url: "https://www.motorolasolutions.com/en_us/about/history/explore-motorola-heritage/sound-motion.html", kind: reference}
+ws-npr-ottens: {name: "NPR", title: "Lou Ottens, inventor of the cassette tape, has died", url: "https://www.npr.org/2021/03/10/975598869/lou-ottens-inventor-of-the-cassette-tape-has-died", kind: reference}
+npr-eight: {name: "Stephen Becker, National Public Radio", title: "8-track tapes belong in a museum", url: "https://www.npr.org/2011/02/17/133692586/deck-of-the-day-8-track-tapes", kind: reference}
+ws-ieee-walkman: {name: "IEEE Spectrum", title: "The Consumer Electronics Hall of Fame: Sony Walkman", url: "https://spectrum.ieee.org/consumer-electronics/gadgets/the-consumer-electronics-hall-of-fame-sony-walkman", kind: reference}
+reg-mpman: {name: "The Register", title: "Ten years old: the world's first MP3 player", url: "https://www.theregister.com/2008/03/10/ft_first_mp3_player/", kind: reference}
+gatech-epidaurus: {name: "Georgia Tech, 2007", title: "Seats Helped Ancient Greeks Hear From Back Row", url: "https://hg.gatech.edu/node/72238", kind: reference}
+sasando-ijcas: {name: "International Journal of Creative and Arts Studies", title: "Electric Sasando of East Nusa Tenggara", url: "https://distantreader.org/stacks/journals/ijcas/ijcas-1562.pdf", kind: paper}
+quietus-konono: {name: "The Quietus", title: "Congo Powers: Konono No.1's Familial Rhythms", url: "https://thequietus.com/?p=4393", kind: reference}
+ucla-konono: {name: "Ethnomusicology Review, UCLA", title: "Article on Konono No 1 and Congotronics", url: "https://ethnomusicologyreview.ucla.edu/printpdf/journal/volume/16/piece/460", kind: paper}
+time-prestel: {name: "Time", title: "Prestel and the British internet", url: "https://time.com/4474230/prestel-internet-history/", kind: reference}
+spectrum-minitel: {name: "IEEE Spectrum", title: "Minitel: The Online World France Built Before the Web", url: "https://spectrum.ieee.org/minitel-the-online-world-france-built-before-the-web", kind: reference}
+tbl-short: {name: "Tim Berners-Lee", title: "The World Wide Web: A very short personal history", url: "https://www.w3.org/People/Berners-Lee/ShortHistory.html", kind: primary}
+openai-chatgpt: {name: "OpenAI, 2022", title: "Introducing ChatGPT", url: "https://openai.com/index/chatgpt/", kind: primary}
+search-history: {name: "Mark Sanderson and Bruce Croft", title: "The History of Information Retrieval Research", url: "https://ciir-publications.cs.umass.edu/getpdf.php?id=1066", kind: paper}
+law-mead: {name: "Funding Universe", title: "Mead Data Central, a history", url: "https://www.fundinguniverse.com/company-histories/mead-data-central-inc-history/", kind: reference}
+infoglobe: {name: "Canadian Journal of Information Science", title: "Infoglobe", url: "https://journals.library.ualberta.ca/ojs.cais-acsi.ca/index.php/cais-asci/article/download/1632/1404/2253", kind: paper}
+smithsonian-muybridge: {name: "Smithsonian magazine", title: "The first 'GIF' of a galloping horse", url: "https://www.smithsonianmag.com/smithsonian-institution/how-19th-century-photographer-first-gif-galloping-horse-180970990/", kind: reference}
+tc-smg-archer: {name: "National Science and Media Museum", title: "Photography A to Z: Frederick Scott Archer, wet collodion process", url: "https://blog.scienceandmediamuseum.org.uk/photography-a-z-frederick-scott-archer-wet-collodion-process/", kind: museum}
+cameramuseum-dry: {name: "Swiss Camera Museum", title: "Gelatine bromide plates", url: "https://www.cameramuseum.ch/en/discover/permanent-exhibition/the-plate-era/gelatine-bromide-plates/", kind: museum}
+spartacus-dryplate: {name: "Sussex PhotoHistory", title: "Dry plate photography in Brighton", url: "https://spartacus-educational.com/DSphotodry5E1.htm", kind: reference}
+kodak-eastman: {name: "Kodak", title: "George Eastman", url: "https://www.kodak.com/en/company/page/george-eastman-history/", kind: primary}
+tc-ieee-sasson: {name: "IEEE Spectrum", title: "The first digital camera was the size of a toaster", url: "https://spectrum.ieee.org/first-digital-camera-history", kind: reference}
+hbs-instant: {name: "Baker Library, Harvard Business School", title: "Instant photography is launched", url: "https://www.library.hbs.edu/special-collections-and-archives/exhibits/polaroid-from-concept-to-product/instant-photography-is-launched", kind: museum}
+rferl-box: {name: "Radio Free Europe / Radio Liberty, 2021", title: "Afghan box camera photographers", url: "https://www.rferl.org/a/31263294.html", kind: reference}
+time-land: {name: "Time magazine, 1977", title: "At long last, Land's instant movies", url: "https://time.com/archive/6881024/photography-at-long-last-lands-instant-movies/", kind: primary}
+awm-autochrome: {name: "Australian War Memorial", title: "The autochrome", url: "https://www.awm.gov.au/visit/exhibitions/captured/colour/autochrome", kind: museum}
+filmcolors-tc4: {name: "Barbara Flueckiger, Timeline of Historical Film Colors, University of Zurich", title: "Technicolor No. IV", url: "https://filmcolors.org/timeline-entry/1301/", kind: reference}
+sri-colour: {name: "SRI International", title: "75 Years of Innovation: Color television", url: "https://www.sri.com/story/75-years-of-innovation-color-television/", kind: reference}
+sn-cd: {name: "StereoNET", title: "The Compact Disc Story, Part One", url: "https://www.stereonet.com/uk/features/inside-track-the-compact-disc-story-part-one", kind: reference}
+mit-ginsburg: {name: "Lemelson-MIT", title: "Charles Ginsburg", url: "https://lemelson.mit.edu/resources/charles-ginsburg", kind: reference}
+chm-video: {name: "Computer History Museum", title: "1956: Rotary-head delivers high-quality video", url: "https://www.computerhistory.org/storageengine/rotary-head-delivers-high-quality-video/", kind: museum}
+nasm-telstar: {name: "National Air and Space Museum", title: "Telstar and the world of 1962", url: "https://airandspace.si.edu/stories/editorial/telstar-and-world-1962", kind: museum}
+cryo-orbita: {name: "Mia Bennett, Cryopolitics, 2024", title: "Molniya satellites and the Arctic", url: "https://www.cryopolitics.com/2024/08/05/molniya-satellites-arctic/", kind: reference}
+newadvent-guido: {name: "Catholic Encyclopedia, 1910", title: "Guido of Arezzo", url: "https://www.newadvent.org/cathen/07065a.htm", kind: encyclopedia}
+history-hymn: {name: "History.com", title: "The oldest song in the world", url: "https://www.history.com/articles/oldest-song-in-the-world", kind: reference}
+whipple-fork: {name: "Whipple Museum of the History of Science, Cambridge", title: "Historical Notes: a Brief Chronicle of the Tuning Fork", url: "https://www.whipplemuseum.cam.ac.uk/explore-whipple-collections/acoustics/historical-notes-brief-chronicle-tuning-fork", kind: museum}
+eb-pitch: {name: "Encyclopaedia Britannica, 1911", title: "Pitch, Musical", url: "https://en.wikisource.org/wiki/1911_Encyclopædia_Britannica/Pitch,_Musical", kind: encyclopedia}
+rit-tty: {name: "Rochester Institute of Technology archives", title: "Weitbrecht and Marsters TTY modem collection", url: "https://archivesspace.rit.edu/repositories/2/resources/863", kind: museum}
+cmu-picturephone: {name: "Carnegie Mellon University", title: "Picturephones, fifty years on", url: "https://www.cmu.edu/news/stories/archives/2020/june/picturephones.html", kind: reference}
+biztech-picturephone: {name: "BizTech Magazine", title: "AT&T Picturephone helped usher in the video conference era", url: "https://biztechmagazine.com/article/2017/02/att-picturephone-helped-usher-video-conference-era", kind: reference}
+dorcey: {name: "Tim Dorcey, its author", title: "CU-SeeMe Desktop VideoConferencing Software", url: "https://sunsite.icm.edu.pl/packages/cu-seeme/html/DorceyConnexions.html", kind: primary}
+wallace-jpeg: {name: "Gregory Wallace (1991)", title: "The JPEG still picture compression standard", url: "https://www.comp.nus.edu.sg/~cs5342/readings/wallace.pdf", kind: primary}
+tidbits-realaudio: {name: "TidBITS (May 1995)", title: "Listen to some RealAudio, or the birth of interadio", url: "https://tidbits.com/1995/05/22/listen-to-some-realaudio-or-the-birth-of-interadio/", kind: primary}
+chiariglione-mpeg1: {name: "Leonardo Chiariglione, founder of MPEG", title: "Inside MPEG-1", url: "https://ride.chiariglione.org/mpeg-1-inside/", kind: primary}
+pat-cel: {name: "Earl Hurd, US patent 1,143,542, filed 1914", title: "Process of and apparatus for producing moving pictures", url: "https://patents.google.com/patent/US1143542A/en", kind: primary}
+bendazzi-1996: {name: "G. Bendazzi, Animation World Magazine, 1996", title: "Quirino Cristiani, the untold story of Argentina's pioneer animator", url: "https://www.awn.com/mag/issue1.4/articles/bendazzi1.4.html", kind: reference}
+techinsider-cat: {name: "TechInsider, formerly Popular Mechanics Russia", title: "The Kitten from the USSR (in Russian)", url: "https://www.techinsider.ru/technologies/1555063-koshechka-pervyy-v-istorii-animirovannyy-kompyuterom-personazh-byl-sozdan-v-sssr/", kind: reference}
+wired-toystory: {name: "Wired (December 1995)", title: "The Toy Story story", url: "https://www.wired.com/1995/12/toy-story/", kind: reference}
+uncw-toystory: {name: "University of North Carolina Wilmington", title: "The making of Toy Story", url: "https://people.uncw.edu/ricanekk/teaching/spring09/csc100/lectures/pattersone/TheMakingOfToyStory.pdf", kind: reference}
+blogger-about: {name: "Pyra Labs, its maker", title: "About Blogger, as shown in October 2000", url: "https://web.archive.org/web/20001019022815/http://www.blogger.com/about.pyra", kind: primary}
+hutchins-2004: {name: "John Hutchins, 2004", title: "The Georgetown-IBM experiment demonstrated in January 1954", url: "http://www.hutchinsweb.me.uk/AMTA-2004.pdf", kind: paper}
+indictrans2: {name: "Gala and others, 2023", title: "IndicTrans2: high-quality and accessible machine translation models for all 22 scheduled Indian languages", url: "https://arxiv.org/pdf/2305.16307", kind: paper}
+explorepa-brake: {name: "ExplorePAhistory", title: "George Westinghouse and the air brake", url: "https://explorepahistory.com/hmarker.php%3FmarkerId=1-A-39F.html", kind: reference}
+asme-westinghouse: {name: "American Society of Mechanical Engineers", title: "Westinghouse air brake landmark booklet", url: "https://Asme.org/getmedia/96319d42-d168-40ea-9926-ee1035b62e42/273.pdf", kind: reference}
+rail-act-1889: {name: "Parliament of the United Kingdom", title: "Regulation of Railways Act 1889, section 1", url: "https://www.legislation.gov.uk/ukpga/Vict/52-53/57/section/1/enacted", kind: primary}
+louwman-brakes: {name: "Louwman Museum", title: "The brakes of the automobile", url: "https://www.louwmanmuseum.nl/en/news/the-brakes-of-the-automobile", kind: museum}
+commercial-motor-lining: {name: "Commercial Motor, 7 May 1908", title: "A remarkable brake lining", url: "https://archive.commercialmotor.com/article/7th-may-1908/14/a-remarkable-brake-lining", kind: primary}
+classics-disc: {name: "Classics World", title: "The history of the disc brake", url: "https://classicsworld.co.uk/news/the-history-of-the-disc-brake/", kind: reference}
+continental-tread: {name: "Continental", title: "120 years of tread tires", url: "https://www.continental-tires.com/about-us/stories/120-years-tread-pattern/", kind: reference}
+mercedes-abs: {name: "Mercedes-Benz, in Automotive World", title: "Anti-lock braking system 40 years old", url: "https://www.automotiveworld.com/news-releases/world-premiere-in-1978-in-the-mercedes-benz-s-class-anti-lock-braking-system-40-years-old/", kind: reference}
+whe-sweet-track: {name: "World History Encyclopedia", title: "The Sweet Track", url: "https://www.worldhistory.org/The_Sweet_Track/", kind: encyclopedia}
+bm-sweet-track: {name: "British Museum", title: "Section of the Sweet Track", url: "https://artsandculture.google.com/asset/section-of-the-sweet-track/hwHqw_RPA7oojw", kind: museum}
+natgeo-roads: {name: "National Geographic", title: "200,000 miles of Roman roads provided the framework for empire", url: "https://www.nationalgeographic.com/history/history-magazine/article/200000-miles-roman-roads-provided-framework-empire", kind: reference}
+mcadam: {name: "John Loudon McAdam", title: "Remarks on the Present System of Road Making", url: "https://www.gutenberg.org/cache/epub/65022/pg65022-images.html", kind: primary}
+asphalt-mrs: {name: "MRS Bulletin", title: "Paving the way: asphalt", url: "https://cambridge.org/core/services/aop-cambridge-core/content/view/5F8E274B3914BEA84C06B6EAE65A4FBD/S0883769400063521a.pdf/paving-the-way.pdf", kind: paper}
+asphalt-mag: {name: "Asphalt Institute", title: "The asphalt industry from the 1800s to World War II", url: "https://www.asphaltmagazine.com/asphalthistory_two/", kind: reference}
+smithsonian-light: {name: "Smithsonian Magazine", title: "A brief history of the stoplight", url: "https://www.smithsonianmag.com/innovation/brief-history-stoplight-180968734/", kind: reference}
+history-light: {name: "History.com", title: "First electric traffic signal installed", url: "https://www.history.com/this-day-in-history/august-5/first-electric-traffic-signal-installed", kind: reference}
+afp-robot: {name: "AFP, in the Taipei Times, 2014", title: "DR Congo turns to robots to police traffic", url: "https://www.taipeitimes.com/News/world/archives/2014/03/02/2003584706", kind: reference}
+smithsonian-zebra: {name: "Smithsonian Magazine", title: "A short history of the crosswalk", url: "https://www.smithsonianmag.com/smart-news/short-history-crosswalk-180965339/", kind: museum}
+roads-zebra: {name: "Roads.org.uk", title: "Black and white: the zebra crossing", url: "https://www.roads.org.uk/articles/pedestrian-crossings/black-and-white", kind: reference}
+gregory-signal: {name: "Science Museum Group", title: "Model of Gregory's semaphore signal", url: "https://collection.sciencemuseumgroup.org.uk/objects/co27021/model-of-gregorys-semaphore-signal", kind: museum}
+smg-block: {name: "Science Museum Group", title: "Single needle block instrument", url: "https://collection.sciencemuseumgroup.org.uk/objects/co26733/single-needle-block-instrument-block-instrument", kind: museum}
+white-truck: {name: "John H. White, Smithsonian Institution, 1961", title: "Introduction of the Locomotive Safety Truck", url: "https://gutenberg.org/cache/epub/25454/pg25454-images.html", kind: paper}
+engineering-experiment: {name: "Grace's Guide, after Engineering, 1893", title: "Locomotive: Experiment", url: "https://www.gracesguide.co.uk/Locomotive:_Experiment", kind: reference}
+heritage-bogie: {name: "Peter Ball, The Heritage Portal, 2016", title: "The Scheffel Bogie and the Rail Gauge", url: "https://www.theheritageportal.co.za/article/scheffel-bogie-and-rail-gauge", kind: reference}
+dhrs: {name: "Darjeeling Himalayan Railway Society", title: "DHR history", url: "https://dhrs.org/page16.html", kind: reference}
+polonika-peru: {name: "Polonika, National Institute of Polish Cultural Heritage Abroad", title: "Central Trans-Andean Railway", url: "https://polonika.pl/en/polonik-tygodnia/centralna-kolej-transandyjska", kind: museum}
+si-demodara: {name: "AmazingLanka", title: "Demodara Loop", url: "https://amazinglanka.com/wp/en/demodara-loop/", kind: reference}
+sfmta-cable: {name: "San Francisco Municipal Transportation Agency", title: "Cable car history", url: "https://www.sfmta.com/node/12041", kind: reference}
+biobio-lifts: {name: "BioBioChile, 2025", title: "The lifts of Valparaíso", url: "https://www.biobiochile.cl/noticias/artes-y-cultura/actualidad-cultural/2025/10/26/ascensores-de-valparaiso-las-venas-muertas-del-puerto.shtml", kind: reference}
+ucl-medellin: {name: "J. D. Dávila and D. Daste, 2011", title: "Paper on the aerial cable cars of Medellín", url: "https://assets.publishing.service.gov.uk/media/57a09de1e5274a31e0001ad4/60726_cable_cars_Medelin.pdf", kind: paper}
+vw-underground: {name: "The Victorian Web", title: "The London Underground", url: "https://victorianweb.org/technology/railways/underground.html", kind: reference}
+streetsblog-curitiba: {name: "Vision Zero Cities Journal, in Streetsblog, 2024", title: "Curitiba: 50 years of lessons from the world's first bus rapid transit", url: "https://sf.streetsblog.org/2024/10/16/curitiba-50-years-of-lessons-from-the-worlds-first-bus-rapid-transit", kind: reference}
+st-als: {name: "The Straits Times, 2016", title: "How the road pricing system has evolved", url: "https://static1.straitstimes.com.sg/s3fs-public/attachments/2016/04/18/2_road_pricing_history.pdf", kind: reference}
+edf-als: {name: "Environmental Defense Fund", title: "Singapore: A pioneer in taming traffic", url: "https://www.edf.org/sites/default/files/6116_SingaporeTraffic_Factsheet.pdf", kind: reference}
+cnn-addis: {name: "CNN, 2015", title: "Ethiopia opens Sub-Saharan Africa's first metro", url: "https://edition.cnn.com/travel/article/addis-ababa-metro-system/index.html", kind: reference}
+lth-steam: {name: "Local Transport History", title: "The steam bus 1833-1923", url: "https://localtransporthistory.co.uk/generalhistory/steambus/", kind: reference}
+vtdigger-otis: {name: "VTDigger", title: "Cities rise thanks to a Vermonter", url: "https://vtdigger.org/2017/04/16/cities-rise-thanks-vermonter/", kind: reference}
+asme-otis: {name: "American Society of Mechanical Engineers", title: "Elisha Graves Otis", url: "https://www.asme.org/topics-resources/content/elisha-graves-otis", kind: reference}
+autochannel-crumple: {name: "Mercedes-Benz, in The Auto Channel, 2009", title: "The crumple zone", url: "https://www.theautochannel.com/news/2009/07/10/469322.html", kind: reference}
+mit-bohlin: {name: "Lemelson-MIT", title: "Nils Bohlin", url: "https://lemelson.mit.edu/resources/nils-bohlin", kind: reference}
+volvo-seat: {name: "Volvo Cars", title: "In the 1967 Volvo, children could sit safely in the front", url: "https://www.media.volvocars.com/global/en-gb/media/pressreleases/11367", kind: reference}
+mcgill-airbag: {name: "McGill University, Office for Science and Society", title: "The fascinating chemistry of airbags", url: "https://www.mcgill.ca/oss/node/7806", kind: reference}
+ph-gearbox: {name: "PistonHeads", title: "PH Origins: the manual gearbox", url: "https://www.pistonheads.com/news/ph-features/ph-origins-the-manual-gearbox/38508", kind: reference}
+hagerty-daf: {name: "Hagerty", title: "DAF: a potted history of the Dutch innovators", url: "https://www.hagerty.co.uk/articles/daf-a-potted-history-of-the-dutch-innovators/", kind: reference}
+cc-synchro: {name: "Aaron Severson, Curbside Classic", title: "1929 Cadillac-LaSalle Synchro-Mesh transmission", url: "https://www.curbsideclassic.com/blog/tech/1929-cadillac-lasalle-synchro-mesh-transmission-shifting-is-made-simple-and-clashing-of-gears-is-ended", kind: reference}
+hydramatic: {name: "Aaron Severson, Ate Up With Motor", title: "Hydra-Matic history, part 1", url: "https://ateupwithmotor.com/terms-technology-definitions/hydramatic-history-part-1/2/", kind: reference}
+epo-wiper: {name: "European Patent Office", title: "Patenticulars 16", url: "https://epo.org/en/searching-for-patents/helpful-resources/patent-knowledge-news/patenticulars-16", kind: reference}
+patent-kearns: {name: "Robert Kearns, United States patent 3,351,836, 1967", title: "Windshield wiper system with intermittent operation", url: "https://patents.google.com/patent/US3351836A/en", kind: primary}
+henryford-lamps: {name: "The Henry Ford", title: "Lighting the way for early automobiles", url: "https://ophelia.sdsu.edu:8443/henryford_org/03-23-2014/exhibits/pic/2009/09_sept.asp.html", kind: museum}
+heltzer-1940: {name: "Harry Heltzer and John Clarke, US patent 2,354,018", title: "Light reflector sheet", url: "https://patents.google.com/patent/US2354018", kind: primary}
+halogen-edison: {name: "Edison Tech Center", title: "Halogen lamps", url: "https://edisontechcenter.org/halogen.html", kind: museum}
+doe-ev: {name: "US Department of Energy", title: "The history of the electric car", url: "https://www.energy.gov/articles/history-electric-car", kind: reference}
+corning-converter: {name: "Corning, company history", title: "A brighter, cleaner future", url: "https://www.corning.com/emea/en/sustainability/preservation/a-brighter-cleaner-future.html", kind: reference}
+us-environmental-577: {name: "US Environmental Protection Agency", title: "EPA fact sheet EPA-420-F-00-101 (September 2000)", url: "https://nepis.epa.gov/Exe/ZyPDF.cgi/P100TSYK.PDF?Dockey=P100TSYK.PDF", kind: primary}
+sciam-safa: {name: "Scientific American", title: "Electric Rickshaws Give Nepal a Charge", url: "https://www.scientificamerican.com/article/electric-rickshaws-give-nepal-a-charge/", kind: reference}
+toyota-mirai: {name: "Toyota", title: "Toyota ushers in the future with launch of Mirai", url: "https://global.toyota/en/newsroom/toyota/22740159.html", kind: primary}
+coco-film: {name: "Journeyman Pictures", title: "Transcript of a film from Bougainville", url: "https://www.journeyman.tv/film_documents/3446/transcript/", kind: primary}
+ttac-alcohol: {name: "M. de Vasconcellos, The Truth About Cars, 2015", title: "Dispatches do Brasil: 40 years of Pró-Álcool", url: "https://www.thetruthaboutcars.com/2015/03/dispatches-brasil-40-years-pro-alcool/?print=1", kind: reference}
+guroff-bicycle: {name: "Margaret Guroff, The Mechanical Horse", title: "The Wheel, the Woman and the Human Body", url: "https://longreads.com/2018/07/06/the-wheel-the-woman-and-the-human-body/", kind: reference}
+lane-poncet: {name: "Lane Motor Museum", title: "Poncet velocipede, 1869", url: "https://www.lanemotormuseum.org/collection/bicycles/item/poncet-velocipede-1869/", kind: museum}
+ieee-kettering: {name: "IEEE-USA InSight", title: "Charles Kettering", url: "https://insight.ieeeusa.org/?p=782", kind: reference}
+di-doble: {name: "Alan Bellows, Damn Interesting", title: "The last great steam car", url: "https://www.damninteresting.com/the-last-great-steam-car/", kind: reference}
+gg-gray: {name: "Grace's Guide, with obituary of 1908", title: "John Macfarlane Gray", url: "https://www.gracesguide.co.uk/John_Macfarlane_Gray", kind: reference}
+wuppertal-steering: {name: "University of Wuppertal, with Uwe Janoske", title: "An invention made driving cars easier: power steering", url: "https://www.uni-wuppertal.de/en/third-mission/science-communication/jahr100wissen-/-100-years-ago/2026/servolenkung/", kind: reference}
+ph-steering: {name: "PistonHeads", title: "PH Origins: hydraulic power steering", url: "https://www.pistonheads.com/news/ph-origins/ph-origins-hydraulic-power-steering/38931", kind: reference}
+jalopnik-tires: {name: "Jalopnik, with Michelin", title: "Here's why tires are black", url: "https://jalopnik.com/heres-why-tires-are-black-1828925177", kind: reference}
+michelin-x: {name: "Michelin", title: "The triumph of the radial tyre", url: "https://news.michelin.co.uk/articles/the-triumph-of-the-radial-tyre", kind: reference}
+didcot-gauge: {name: "Didcot Railway Centre", title: "Brunel's broad gauge railway", url: "https://didcotrailwaycentre.org.uk/article.php/20/brunels-broad-gauge-railway", kind: museum}
+hr-aerotrain: {name: "HOURRAIL!", title: "The crazy story of the Aérotrain", url: "https://www.hourrail.voyage/en/blog/aerotrain-comment-la-france-a-failli-inventer-un-train-levitant-a-430-km-h", kind: reference}
+genuki-atmos: {name: "GENUKI Devon", title: "The atmospheric railway", url: "https://www.genuki.org.uk/big/eng/DEV/Exeter/AtmosphericRailway", kind: reference}
+sciam-beach: {name: "Scientific American", title: "The first subway in New York City was a cylindrical car pushed by air", url: "https://www.scientificamerican.com/article/the-first-subway-in-new-york-city-was-a-cylindrical-car-pushed-by-air/", kind: reference}
+gov-gate: {name: "Government of Japan, Highlighting Japan", title: "Automated ticket gates", url: "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202006/202006_03_en.html", kind: reference}
+omron-gate: {name: "Omron", title: "Automated ticket gates, IEEE Milestone", url: "https://www.omron.com/media/press/2007/11/c1127.html", kind: reference}
+hackaday-etak: {name: "Hackaday", title: "How Etak Paved the Way to Personal Navigation", url: "https://hackaday.com/2018/06/29/how-etak-paved-the-way-to-personal-navigation/", kind: reference}
+etak-maps: {name: "Map Happenings, by a former Etak engineer", title: "The Etak Navigator", url: "https://gwern.net/doc/www/maphappenings.com/8f493394f709ecf3c26b0cf49d1ff02d7f2c5458.html", kind: primary}
+ynet-waze: {name: "Ynetnews, 2023", title: "Ten years after the sale of Waze", url: "https://www.ynetnews.com/business/article/syrjz0mun", kind: reference}
+tyne-baikal: {name: "North East Museums, Newcastle", title: "ss Baikal: some assembly required", url: "https://www.northeastmuseums.org.uk/collections/stories/ss-baikal-some-assembly-required/", kind: museum}
+si-pamban-rail: {name: "Rail Enthusiasts' Society", title: "Pamban Bridge", url: "https://artsandculture.google.com/story/ggUB3H3i35zTJg", kind: museum}
+fire-canada: {name: "Fire Museum of Canada", title: "Fire hydrants", url: "https://firemuseumcanada.com/fire-hydrants/", kind: museum}
+dio-55: {name: "Cassius Dio, Roman History, book 55", title: "The events of AD 6", url: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/55*.html", kind: primary}
+firemen-exploits: {name: "F. M. Holmes, Firemen and their Exploits, 1899", title: "The whole book", url: "https://gutenberg.org/cache/epub/50575/pg50575-images.html", kind: paper}
+smg-hautsch: {name: "Science Museum Group", title: "Model of early manual fire engine", url: "https://collection.sciencemuseumgroup.org.uk/objects/co45192/model-of-early-manual-fire-engine-ca-1680", kind: museum}
+wip-amsterdam: {name: "Works in Progress", title: "How Amsterdam invented the fire department", url: "https://worksinprogress.co/issue/how-amsterdam-invented-the-fire-department/", kind: reference}
+firehouse-1874: {name: "Firehouse Magazine", title: "Rekindles: August 1996", url: "https://www.firehouse.com/home/news/10545171/rekindles-august-1996", kind: reference}
+channing-1852: {name: "William F. Channing, 1852", title: "On the municipal electric telegraph", url: "https://bostonfirehistory.org/wp-content/uploads/sites/51/2019/12/onthemunicipaltelegraph-1852.pdf", kind: primary}
+ieee-smoke: {name: "IEEE Spectrum", title: "The First Alert smoke alarm", url: "https://spectrum.ieee.org/the-consumer-electronics-hall-of-fame-brk-first-alert-smoke-alarm", kind: reference}
+london-act-5: {name: "Parliament of England", title: "An Act for rebuilding the Citty of London, section V", url: "https://www.legislation.gov.uk/aep/Cha2/18-19/8/section/V/enacted", kind: primary}
+edison-fuse: {name: "Thomas Edison, US patent 227,226", title: "Safety-conductor for electric lights", url: "https://patents.google.com/patent/US227226", kind: primary}
+time-pilkington: {name: "TIME, 1967", title: "Pilkington shines again", url: "https://time.com/archive/6631477/britain-pilkington-shines-again", kind: reference}
+asme-mill: {name: "ASME", title: "Boulton & Watt Rotative Steam Engine", url: "https://www.asme.org/about-asme/engineering-history/landmarks/111-boulton-watt-rotative-steam-engine", kind: reference}
+lh-watt: {name: "Linda Hall Library", title: "James Watt", url: "https://www.lindahall.org/about/news/scientist-of-the-day/james-watt/", kind: museum}
+parsons-works: {name: "R. H. Parsons", title: "The steam turbine and other inventions of Sir Charles Parsons", url: "http://www.houseofdavid.ca/parsons.htm", kind: paper}
+dieselnet: {name: "DieselNet", title: "Early history of the diesel engine", url: "https://dieselnet.com/tech/diesel_history.php", kind: reference}
+lh-savery: {name: "Linda Hall Library", title: "Thomas Savery", url: "https://www.lindahall.org/about/news/scientist-of-the-day/thomas-savery/", kind: museum}
+lh-newcomen: {name: "Linda Hall Library", title: "Thomas Newcomen", url: "https://www.lindahall.org/about/news/scientist-of-the-day/thomas-newcomen/", kind: museum}
+linda-hauksbee: {name: "Linda Hall Library", title: "Scientist of the day: Francis Hauksbee", url: "https://www.lindahall.org/about/news/scientist-of-the-day/francis-hauksbee/", kind: museum}
+maglab-leyden: {name: "National High Magnetic Field Laboratory", title: "Leyden jars, 1745", url: "https://maglabweb.magnet.fsu.edu/magnet-academy/history-of-electricity-magnetism/museum/leyden-jars-1745/", kind: reference}
+nobel-battery: {name: "The Nobel Prize", title: "They developed the world's most powerful battery", url: "https://www.nobelprize.org/prizes/chemistry/2019/popular-information/", kind: reference}
+asme-vulcan: {name: "ASME", title: "Vulcan Street power plant", url: "https://www.asme.org/about-asme/engineering-history/landmarks/29-vulcan-street-power-plant", kind: reference}
+aps-blyth: {name: "American Physical Society", title: "July 1887: James Blyth harnesses the wind", url: "https://www.aps.org/apsnews/2022/07/james-blyth-harnesses-wind", kind: reference}
+ingv-larderello: {name: "INGV, Italian institute of geophysics", title: "Geothermal energy", url: "https://pulse.ingv.it/en/?p=2582", kind: reference}
+aps-solar: {name: "American Physical Society", title: "Bell Labs' silicon solar cell", url: "https://www.aps.org/apsnews/2009/04/bell-labs-silicon-solar-cell", kind: reference}
+tc-grace-ceb: {name: "Grace's Guide to British Industrial History", title: "Central Electricity Board", url: "https://www.gracesguide.co.uk/Central_Electricity_Board", kind: reference}
+etc-transformer: {name: "Edison Tech Center", title: "The history of the transformer", url: "https://edisontechcenter.org/Transformers.html", kind: museum}
+kit-motor2: {name: "Karlsruhe Institute of Technology, Martin Doppelbauer", title: "The invention of the electric motor 1856-1893", url: "https://www.eti.kit.edu/english/1390.php", kind: reference}
+etc-lauffen: {name: "Edison Tech Center", title: "Lauffen to Frankfurt 1891", url: "https://edisontechcenter.org/lauffen-frankfurt/", kind: museum}
+abb-gotland: {name: "ABB Review, 2008", title: "HVDC: ABB, from pioneer to world leader", url: "https://library.e.abb.com/public/08ee51494cabdd21c1257507004cec34/59-64%204M831_ENG72dpi.pdf", kind: reference}
+grace-bessemer: {name: "Grace's Guide", title: "Henry Bessemer", url: "https://www.gracesguide.co.uk/Henry_Bessemer", kind: reference}
+penn-fuel: {name: "Penn Museum, Expedition", title: "Fuel for the metal worker", url: "https://www.penn.museum/sites/expedition/fuel-for-the-metal-worker/", kind: museum}
+rose-2021: {name: "Rose and others, 2021", title: "Shedding new light on the pure copper metallurgy of the Chalcolithic Southern Levant", url: "https://iris.uniroma1.it/retrieve/e383532d-bafe-15e8-e053-a505fe0a3de9/Rose_Shedding-New-Light_2021.pdf", kind: paper}
+nasmyth-auto: {name: "James Nasmyth, 1883", title: "James Nasmyth, Engineer: an autobiography", url: "https://www.gutenberg.org/cache/epub/476/pg476.txt", kind: primary}
+thoury-2016: {name: "Thoury and others, 2016", title: "Photoluminescence imaging reveals the metallurgy of the earliest lost-wax cast object", url: "https://ncbi.nlm.nih.gov/pmc/articles/PMC5116070/", kind: paper}
+metalla-ur: {name: "Barbara Armbruster, Metalla", title: "Technological aspects of selected gold objects from Ur", url: "https://ojs.ub.rub.de/index.php/METALLA/article/download/11484/10979/11854", kind: paper}
+benardos-kpi: {name: "Igor Sikorsky Kyiv Polytechnic Institute", title: "Nikolai Benardos", url: "https://kpi.ua/en/benardos", kind: reference}
+p-babbitt: {name: "Isaac Babbitt, patent of 1839", title: "Mode of making boxes for axles and gudgeons", url: "https://patents.google.com/patent/US1252A/en", kind: primary}
+grout-nemi: {name: "James Grout, Encyclopaedia Romana, University of Chicago", title: "The Nemi ships", url: "https://penelope.uchicago.edu/encyclopaedia_romana/miscellanea/nemi/nemi.html", kind: reference}
+it-ball: {name: "Invention and Technology Magazine", title: "Small Wonder: The Magnificent Ball Bearing", url: "https://www.inventionandtech.com/node/85252", kind: reference}
+wp-mccoy-nihf: {name: "National Inventors Hall of Fame", title: "Elijah McCoy", url: "https://www.invent.org/inductees/elijah-mccoy", kind: museum}
+wp-mccoy-lemelson: {name: "Lemelson-MIT Program", title: "Elijah McCoy: automatic oil cup", url: "https://lemelson.mit.edu/resources/elijah-mccoy", kind: reference}
+allpar-oilite: {name: "Allpar, Chrysler history site", title: "Oilite bearings and the Chrysler Amplex division", url: "https://www.allpar.com/threads/oilite-bearings-and-the-chrysler-amplex-division.227757", kind: reference}
+qin-measure: {name: "Exhibition of the Shandong Provincial Museum collection", title: "Measure with edict of the First Emperor of China", url: "https://www.asianart.com/exhibitions/shandong/9.html", kind: museum}
+bigotti-santorio: {name: "Fabrizio Bigotti, 2018", title: "The weight of the air: Santorio's thermometers and the early history of medical quantification reconsidered", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6407691", kind: paper}
+rs-pressure: {name: "Royal Society", title: "Under pressure", url: "https://royalsociety.org/blog/2026/10/under-pressure/", kind: museum}
+nasa-tiros: {name: "NASA Earth Observatory", title: "50th anniversary of the TIROS satellite", url: "https://science.nasa.gov/earth/earth-observatory/50th-anniversary-of-the-tiros-satellite-43401/", kind: reference}
+quake-engadget: {name: "Engadget, 2018", title: "The ancient earthquake detector that puzzled modern historians", url: "https://www.engadget.com/2018-09-28-backlog-zhang-heng-seismoscope.html", kind: reference}
+ieee-quake: {name: "IEEE Spectrum", title: "Taking the measure of the earthquake that destroyed Tokyo", url: "https://spectrum.ieee.org/earthquake-detection", kind: reference}
+graces-boring: {name: "Grace's Guide to British industrial history", title: "Early boring mills", url: "https://www.gracesguide.co.uk/Early_Boring_Mills", kind: reference}
+lh-maudslay: {name: "Linda Hall Library", title: "Henry Maudslay", url: "https://www.lindahall.org/about/news/scientist-of-the-day/henry-maudslay/", kind: museum}
+mit-nc: {name: "MIT Museum", title: "Film on the numerically controlled machine tool", url: "https://mitmuseum.mit.edu/collections/object/1990.036.001", kind: museum}
+tc-si-terry: {name: "Smithsonian National Museum of American History", title: "Eli Terry mass-produced box clock", url: "https://si.edu/object/eli-terry-mass-produced-box-clock%3Anmah_852076", kind: museum}
+whitworth-1841: {name: "Joseph Whitworth, 1841", title: "On an Uniform System of Screw Threads (report of the paper and debate)", url: "https://commons.princeton.edu/1954-tiger-cub/wp-content/uploads/sites/345/2023/02/Whitworth.pdf", kind: primary}
+ahlstrom-gauges: {name: "Göran Ahlström, 2001", title: "The Edison of Sweden: C. E. Johansson and the standards of standard", url: "https://lup.lub.lu.se/search/ws/files/4398107/4407032.pdf", kind: paper}
+linda-johansson: {name: "Linda Hall Library", title: "Carl Edvard Johansson", url: "https://www.lindahall.org/about/news/scientist-of-the-day/carl-edvard-johansson/", kind: museum}
+monticello-nails: {name: "Monticello", title: "Nail-cutting machine", url: "https://www.monticello.org/encyclopedia/nail-cutting-machine", kind: museum}
+engines-pins: {name: "University of Houston, Engines of Our Ingenuity", title: "Pins, episode 1295", url: "https://engines.egr.uh.edu/episode/1295", kind: reference}
+phs-pc: {name: "The Plastics Historical Society", title: "Polycarbonate", url: "https://plastiquarian.com/?page_id=14277", kind: museum}
+rsc-pyrex: {name: "Royal Society of Chemistry", title: "Working glass hero", url: "https://edu.rsc.org/feature/working-glass-hero/2000138.article", kind: reference}
+bristol-lighter: {name: "University of Bristol, School of Chemistry", title: "Doebereiner's lamp", url: "https://www.chm.bris.ac.uk/~paulmay/webprojects2001/osullivan/doblamp.htm", kind: reference}
+oleson-leads: {name: "John Peter Oleson, 2008", title: "Testing the Waters: The Role of Sounding Weights in Ancient Mediterranean Navigation", url: "https://web.uvic.ca/~jpoleson/Sounding%20weights/Oleson Sounding Leads.pdf", kind: paper}
+galili-leads: {name: "Ehud Galili and others, 2010", title: "A Group of Exceptionally Heavy Ancient Sounding Leads", url: "https://www.ancientportsantiques.com/wp-content/uploads/Documents/ETUDESarchivees/Navires/Anchors/SoundingLeads-Galili2010.pdf", kind: paper}
+pliny-pharos: {name: "Pliny the Elder", title: "The Natural History, book 36, chapter 18: The Pharos", url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0137:book=36:chapter=18", kind: primary}
+guinness-fresnel: {name: "Guinness World Records", title: "First Fresnel lens in a lighthouse", url: "https://www.guinnessworldrecords.com/world-records/717348-first-fresnel-lens-in-a-lighthouse", kind: reference}
+uslhs-bells: {name: "US Lighthouse Society", title: "Fog bells, by Thomas Tag", url: "https://old-site.uslhs.org/fog-bells", kind: reference}
+can-foulis: {name: "The Canadian Encyclopedia", title: "Robert Foulis", url: "https://www.thecanadianencyclopedia.ca/en/article/robert-foulis", kind: encyclopedia}
+thompson-pbs: {name: "Nainoa Thompson, navigator, on PBS", title: "Nainoa on Wayfinding", url: "https://www.pbs.org/wayfinders/wayfinding2.html", kind: primary}
+bell-portolan: {name: "James Ford Bell Library, University of Minnesota", title: "Portolan Charts: History", url: "https://apps.lib.umn.edu/bell/map/PORTO/INTRO/intro3.html", kind: museum}
+vanin-latitude: {name: "Gabriele Vanin, 2022", title: "The beginnings of celestial navigation: early techniques and instruments", url: "https://arxiv.org/pdf/2209.02371", kind: paper}
+dnb-hadley: {name: "Dictionary of National Biography, at St Andrews", title: "John Hadley", url: "https://mathshistory.st-andrews.ac.uk/DNB/Hadley.html", kind: reference}
+lindahall-hadley: {name: "Linda Hall Library", title: "Scientist of the Day: John Hadley", url: "https://www.lindahall.org/about/news/scientist-of-the-day/john-hadley/", kind: museum}
+lunar-arxiv: {name: "Richard de Grijs, 2020", title: "A (not so) brief history of lunar distances", url: "https://arxiv.org/pdf/2007.14504", kind: paper}
+history-caravels: {name: "History.com, with Filipe Castro", title: "The Ships of Christopher Columbus Were Sleek, Fast and Cramped", url: "https://history.com/news/christopher-columbus-ships-caravels", kind: reference}
+rmg-agamemnon: {name: "Royal Museums Greenwich", title: "Agamemnon (1865), ship model", url: "https://rmg.co.uk/collections/objects/rmgc-object-66013", kind: museum}
+tang-canal: {name: "Jie Tang, 2018, University of Sheffield", title: "The Chinese Grand Canal World Heritage Site (thesis)", url: "https://etheses.whiterose.ac.uk/20989/7/eThesis-Jie%20Tang.pdf", kind: paper}
+asce-midi: {name: "American Society of Civil Engineers", title: "Canal du Midi", url: "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/canal-du-midi", kind: reference}
+lindahall-riquet: {name: "Linda Hall Library", title: "Scientist of the Day: Pierre-Paul Riquet", url: "https://www.lindahall.org/about/news/scientist-of-the-day/pierre-paul-riquet/", kind: museum}
+werner-diolkos: {name: "Walter Werner, 1997", title: "The largest ship trackway in ancient times: the Diolkos of the Isthmus of Corinth", url: "https://ancientportsantiques.com/wp-content/uploads/Documents/PLACES/GreecePeloponnesus/Diolkos-Werner1997.pdf", kind: paper}
+strabo-diolkos: {name: "Strabo", title: "Geography, book 8, chapter 2", url: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/8B*.html", kind: primary}
+cnrs-suez: {name: "CNRS News", title: "The Turbulent History of the Suez Canal", url: "https://news.cnrs.fr/node/1562", kind: reference}
+lindahall-locks: {name: "Linda Hall Library", title: "The Land Divided, The World United: Locks", url: "https://www.lindahall.org/experience/digital-exhibitions/the-land-divided-the-world-united/08-locks", kind: museum}
+ieee-atlantic: {name: "Vaclav Smil, IEEE Spectrum", title: "April 1838: Crossing the Atlantic", url: "https://spectrum.ieee.org/crossing-the-atlantic", kind: reference}
+whoi-maury: {name: "Woods Hole Oceanographic Institution", title: "Mapping current patterns in the oceans", url: "https://divediscover.whoi.edu/history-of-oceanography/mapping-current-patterns-in-the-oceans/", kind: reference}
+transport-maury: {name: "The Geography of Transport Systems, Hofstra University", title: "Maury, navigation and sailing, 1850", url: "https://transportgeography.org/contents/chapter1/emergence-of-mechanized-transportation-systems/maury-navigation-sailing-1850/", kind: reference}
+cof-dehavilland: {name: "US Centennial of Flight Commission", title: "De Havilland", url: "https://centennialofflight.net/essay/Aerospace/DeHavilland/Aero49.htm", kind: reference}
+nasm-concorde: {name: "National Air and Space Museum", title: "Concorde Fox Alpha", url: "https://airandspace.si.edu/collection-objects/concorde-fox-alpha-air-france/nasm_A20030139000", kind: museum}
+tg-ideal-x: {name: "The Geography of Transport Systems", title: "First containership, Ideal-X, 1956", url: "https://transportgeography.org/contents/chapter1/the-setting-of-global-transportation-systems/idealx-first-containeriship-1956/", kind: reference}
+soundings-copper: {name: "Carly Sisson, Soundings", title: "Copper Sheathing and Sailing Ships", url: "https://soundingsonline.com/features/history/copper-sheathing-and-sailing-ships/", kind: reference}
+anu-canoes: {name: "Australian National University Archives", title: "Canoes and their construction", url: "https://archives.anu.edu.au/exhibitions/navigating-sea-islands/canoes-and-their-construction", kind: museum}
+h3-kuwait: {name: "Robert Carter, 2003", title: "Tracing bitumen trails: Neolithic origins of seafaring in the Arabian Gulf", url: "https://journals.uclpress.co.uk/ai/article/128/galley/12591/view", kind: paper}
+britannica-kayak: {name: "Encyclopaedia Britannica", title: "Kayak", url: "https://www.britannica.com/technology/kayak", kind: encyclopedia}
+ib-quffa: {name: "Bob Holtzman, Indigenous Boats", title: "The Mesopotamian quffa, or kuphar", url: "https://indigenousboats.blogspot.com/2016/04/the-mesopotamian-quffa-or-kuphar.html", kind: reference}
+nmmc-guffa: {name: "National Maritime Museum Cornwall", title: "Iraqi guffa, BC53", url: "https://nmmc.co.uk/object/boats/iraqi-guffa-bc53/", kind: museum}
+uscg-ice: {name: "US Coast Guard Navigation Center", title: "International Ice Patrol", url: "https://navcen.uscg.gov/node/31300", kind: reference}
+bulkhead-unesco: {name: "UNESCO Intangible Cultural Heritage", title: "Watertight-bulkhead technology of Chinese junks", url: "https://ich.unesco.org/en/USL/watertight-bulkhead-technology-of-chinese-junks-00321", kind: museum}
+tna-solas: {name: "The National Archives, UK", title: "The Convention for the Safety of Life at Sea", url: "https://www.nationalarchives.gov.uk/explore-the-collection/stories/the-convention-for-the-safety-of-life-at-sea/", kind: museum}
+rnli-greathead: {name: "The Lifeboat, RNLI archive", title: "From an original idea by Henry Greathead", url: "https://lifeboatmagazinearchive.rnli.org/volume/51/511/from-an-original-idea-by-henry-greathead", kind: museum}
+zheng-2021: {name: "Zheng Meiting and Liu Shigu, 2021", title: "Rescue on the water around Lake Poyang, Journal of History and Anthropology (in Chinese)", url: "https://schina-publication.hkust.edu.hk/sites/default/files/pubs/Jour-19.2.A02.pdf", kind: paper}
+noaa-sarsat: {name: "US National Oceanic and Atmospheric Administration", title: "History of the SARSAT program", url: "https://www.sarsat.noaa.gov/history-of-the-sarsat-program/", kind: reference}
+rnli-1854: {name: "RNLI", title: "1854: first lifejackets", url: "https://rnli.org/about-us/our-history/timeline/1854-first-lifejackets", kind: museum}
+alive-maewest: {name: "America Comes Alive", title: "Mae West life preserver", url: "https://americacomesalive.com/mae-west-life-preserver-countless-owe-lives-to-it/", kind: reference}
+skulls-halley: {name: "Edmond Halley, 1714, quoted by Greg Gbur", title: "Sir Edmond Halley takes a dive!", url: "https://skullsinthestars.com/2011/12/15/sir-edmond-halley-takes-a-dive-1714/", kind: reference}
+utmsi-drebbel: {name: "University of Texas Marine Science Institute", title: "First Submarine", url: "https://utmsi.utexas.edu/science-and-the-sea/radio-program/first-submarine/", kind: reference}
+dwc-drebbel: {name: "Digital Web Centre for the History of Science, Netherlands", title: "Cornelis Jacobsz. Drebbel, 1572-1633", url: "https://dwc.knaw.nl/wp-content/berkelbio/12.drebbel.pdf", kind: reference}
+graces-siebe: {name: "Grace's Guide", title: "Augustus Siebe", url: "https://www.gracesguide.co.uk/Augustus_Siebe", kind: reference}
+natgeo-cousteau: {name: "Rachel Hartigan, National Geographic", title: "The man who taught humans to breathe like fish", url: "https://www.nationalgeographic.com/history/article/the-man-who-taught-humans-to-breathe-like-fish", kind: reference}
+lindahall-jpiccard: {name: "Linda Hall Library", title: "Scientist of the Day: Jacques Piccard", url: "https://www.lindahall.org/about/news/scientist-of-the-day/jacques-piccard/", kind: museum}
+cem-brooklyn: {name: "Civil Engineering Magazine, 2022", title: "New York's Brooklyn Bridge is an engineering marvel", url: "https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/issues/magazine-issue/article/2022/07/new-yorks-brooklyn-bridge-is-an-engineering-marvel", kind: reference}
+cof-airship: {name: "US Centennial of Flight Commission", title: "The beginning of the dirigible", url: "https://centennialofflight.net/essay/Lighter_than_air/Beginning_of_the_Dirigible/LTA6.htm", kind: reference}
+airships-lz1: {name: "airships.net", title: "The first zeppelin, LZ-1", url: "https://www.airships.net/?p=11437", kind: reference}
+cof-guggenheim: {name: "US Centennial of Flight Commission", title: "The Guggenheim fund and blind flying", url: "https://centennialofflight.net/essay/Evolution_of_Technology/guggenheim/Tech3.htm", kind: reference}
+faa-twa514: {name: "US Federal Aviation Administration", title: "Lessons learned: TWA Flight 514", url: "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N54328", kind: primary}
+croydon-atc: {name: "Historic Croydon Airport Trust", title: "The need to make flying safer", url: "https://www.historiccroydonairport.org.uk/?p=279", kind: museum}
+cof-autogiro: {name: "US Centennial of Flight Commission", title: "The autogiro", url: "https://centennialofflight.net/essay/Rotary/autogiro/HE3.htm", kind: reference}
+cof-fa61: {name: "US Centennial of Flight Commission", title: "Heinrich Focke and the Fa 61", url: "https://centennialofflight.net/essay/Rotary/Focke/HE5.htm", kind: reference}
+cof-tps: {name: "US Centennial of Flight Commission", title: "The shuttle's thermal protection system", url: "https://centennialofflight.net/essay/Evolution_of_Technology/TPS/Tech41.htm", kind: reference}
+cof-reentry: {name: "US Centennial of Flight Commission", title: "Early reentry vehicles", url: "https://centennialofflight.net/essay/Evolution_of_Technology/reentry/Tech19.htm", kind: reference}
+nasa-allen: {name: "NASA", title: "There and back again: blunt bodies", url: "https://www.nasa.gov/feature/ames/there-and-back-again", kind: reference}
+nasa-tps: {name: "NASA History Office", title: "STS-1: the thermal protection system", url: "https://www.nasa.gov/history/sts1/pages/tps.html", kind: reference}
+cof-shuttle: {name: "US Centennial of Flight Commission", title: "The space shuttle", url: "https://centennialofflight.net/essay/SPACEFLIGHT/Shuttle/SP25.htm", kind: reference}
+collectspace-falcon: {name: "collectSPACE", title: "Falcon 9 stage lands at the Cape", url: "https://www.collectspace.com/news/news-122115c-spacex-falcon9-launch-landing.html", kind: reference}
+planetary-falcon: {name: "The Planetary Society", title: "Falcon 9 sticks its landing", url: "https://www.planetary.org/articles/20151221-spacex-rtf-sticks-landing", kind: reference}
+nasa-voyager: {name: "NASA", title: "Voyager fact sheet", url: "https://science.nasa.gov/mission/voyager/fact-sheet/", kind: reference}
+ieee-pathfinder: {name: "IEEE Spectrum", title: "The Mars Pathfinder rover", url: "https://spectrum.ieee.org/mars-pathfinder-rover", kind: reference}
+birmingham-ingenuity: {name: "University of Birmingham", title: "The ingenuity of flight on Mars", url: "https://www.birmingham.ac.uk/news-archive/2021/the-ingenuity-of-flight-on-mars", kind: reference}
+archmag-crane: {name: "Archaeology Magazine, 2019", title: "Rise of the Greek Crane", url: "https://archaeology.org/issues/online/collection/trenches-greece-temple-engineering/", kind: reference}
+bar-chattel: {name: "Barbados.org", title: "Chattel houses", url: "https://barbados.org/blog/chattel-houses/", kind: reference}
+pagoda-mlit: {name: "Horyuji, text of the Japan Tourism Agency", title: "Five-Story Pagoda", url: "https://www.mlit.go.jp/tagengo-db/common/001560641.pdf", kind: reference}
+pagoda-wcee: {name: "K. Nakahara and others, World Conference on Earthquake Engineering, 2000", title: "Earthquake response of ancient five-story pagoda", url: "https://www.iitk.ac.in/nicee/wcee/article/1229.pdf", kind: paper}
+vuw-robinson: {name: "Victoria University of Wellington", title: "Bill Robinson", url: "https://www.wgtn.ac.nz/robinson/about/bill-robinson", kind: reference}
+lh-jenney: {name: "Linda Hall Library", title: "William Le Baron Jenney", url: "https://www.lindahall.org/about/news/scientist-of-the-day/william-le-baron-jenney/", kind: museum}
+kt-burj: {name: "Khaleej Times", title: "Burj Khalifa structural engineer Bill Baker on the building", url: "https://www.khaleejtimes.com/uae/burj-khalifa/burj-khalifa-structural-engineer-bill-baker-on-the-groundbreaking-systems-that-safeguard-the-buildin", kind: reference}
+shi-aspdin: {name: "Science History Institute", title: "The hard-headed man (William Aspdin)", url: "https://www.sciencehistory.org/stories/magazine/hard-headed-man/", kind: museum}
+apostol-2004: {name: "Tom Apostol, 2004", title: "The Tunnel of Samos (Engineering and Science, Caltech)", url: "https://calteches.library.caltech.edu/689/2/Samos.pdf", kind: paper}
+rmg-thames: {name: "Royal Museums Greenwich", title: "Brunel's inspiration for the Thames Tunnel", url: "https://www.rmg.co.uk/discover/behind-the-scenes/blog/brunels-inspiration-thames-tunnel", kind: museum}
+asce-thames: {name: "American Society of Civil Engineers", title: "Thames Tunnel", url: "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/thames-tunnel", kind: reference}
+tt-montcenis: {name: "Tunnels and Tunnelling", title: "Mont Cenis: the first trans-Alpine tunnel", url: "https://www.tunnelsandtunnelling.com/?p=488", kind: reference}
+aramco-alabaster: {name: "Tim Mackintosh-Smith, Aramco World, 1999", title: "Moonglow from Underground", url: "https://archive.aramcoworld.com/issue/199903/moonglow.from.underground.htm", kind: reference}
+si-goa-windows: {name: "Dastkari Haat Samiti", title: "The houses and shell windows of Goa", url: "https://artsandculture.google.com/story/yQXxCoZOhtsRJw", kind: museum}
+bbc-moser: {name: "BBC News Magazine, 2013", title: "Alfredo Moser: Bottle light inventor proud to be poor", url: "https://www.bbc.com/news/magazine-23536914", kind: reference}
+lr-plimsoll: {name: "Lloyd's Register Foundation", title: "What is the Plimsoll line?", url: "https://hec.lrfoundation.org.uk/whats-on/the-plimsoll-line-303", kind: museum}
+rmg-plimsoll: {name: "Royal Museums Greenwich", title: "Samuel Plimsoll and ship safety", url: "https://www.rmg.co.uk/stories/maritime-history/samuel-plimsoll-ship-safety", kind: museum}
+suetonius: {name: "Suetonius, about AD 121", title: "The lives of the twelve Caesars", url: "https://www.gutenberg.org/files/6400/6400-h/6400-h.htm", kind: primary}
+khayyam-iranica: {name: "Encyclopaedia Iranica", title: "Khayyam, Omar: as astronomer", url: "https://www.iranicaonline.org/articles/khayyam-omar/khayyam-omar-xv-as-astronomer", kind: reference}
+bull-1582: {name: "Pope Gregory XIII, 1582", title: "Inter gravissimas, in translation", url: "https://en.wikisource.org/wiki/Translation%3AInter_gravissimas", kind: primary}
+linda-gregory: {name: "Linda Hall Library", title: "Pope Gregory XIII", url: "https://www.lindahall.org/about/news/scientist-of-the-day/pope-gregory-xiii/", kind: museum}
+sciam-stars: {name: "Scientific American", title: "Decoding the star charts of ancient Egypt", url: "https://www.scientificamerican.com/article/decoding-the-star-charts-of-ancient-egypt/", kind: reference}
+scimus-incense: {name: "Science Museum Group", title: "Chinese incense clock", url: "https://collection.sciencemuseumgroup.org.uk/objects/co729/chinese-incense-clock-clock", kind: museum}
+boettcher-trench: {name: "David Boettcher, watch historian", title: "First World War trench watches", url: "https://www.vintagewatchstraps.com/trenchwatches.php", kind: reference}
+geniza-nahray: {name: "Princeton Geniza Project", title: "Memorandum by Nahray b. Nissim, about 1045 (T-S J2.66)", url: "https://geniza.princeton.edu/documents/6039/", kind: museum}
+john-h-munro-uni-510: {name: "John H. Munro, University of Toronto", title: "The medieval bill of exchange", url: "https://www.economics.utoronto.ca/munro5/BILLEXCH.htm", kind: reference}
+ox-piaohao: {name: "University of Oxford, Global History of Capitalism", title: "The birth of the modern Chinese banking industry", url: "https://globalcapitalism.history.ox.ac.uk/files/case01thebirthofthemodernchinesebankingindustryv4pdf", kind: paper}
+western-union: {name: "Western Union", title: "Six fascinating things about Western Union's history", url: "https://www.westernunion.com/blog/en/6-fascinating-things-about-western-unions-history/", kind: reference}
+wells-fargo-codes: {name: "Wells Fargo Corporate Archives", title: "Secret codes that kept transactions safe", url: "https://history.wf.com/?p=849", kind: museum}
+riksbank-notes: {name: "Sveriges Riksbank", title: "First banknotes in Europe", url: "https://www.riksbank.se/en-gb/about-the-riksbank/history/historical-timeline/1600-1699/first-banknotes-in-europe/", kind: reference}
+cheque-1140: {name: "Cambridge University Library", title: "Order of payment, T-S Ar.30.184 P2", url: "https://cudl.lib.cam.ac.uk/view/MS-TS-AR-00030-00184-P-00002", kind: museum}
+hbs-charity: {name: "Baker Library, Harvard Business School", title: "Credit and Charity", url: "https://www.library.hbs.edu/hc/credit/credit2c.html", kind: museum}
+grameen-intro: {name: "Grameen Bank", title: "Introduction", url: "https://grameenbank.org.bd/about/introduction", kind: primary}
+hbs-instalment: {name: "Baker Library, Harvard Business School", title: "Easy Payments: The Rise of Installment Selling", url: "https://www.library.hbs.edu/hc/credit/credit4b.html", kind: museum}
+cash-barclays: {name: "Barclays archives", title: "The ATM is 50", url: "https://home.barclays/news/2017/06/from-the-archives-the-atm-is-50", kind: reference}
+vodafone-mpesa: {name: "Michael Joseph, head of Safaricom at the launch, for Vodafone", title: "How M-Pesa was created", url: "https://www.vodafone.com/news/newsroom/digital-society/m-pesa-created", kind: primary}
+penn-traders: {name: "Lionel Casson, Expedition, Penn Museum", title: "Traders and Trading", url: "https://www.penn.museum/sites/expedition/traders-and-trading/", kind: museum}
+genoa-insurance: {name: "Antonio Iodice, Asia-Pacific Journal of Risk and Insurance, 2023", title: "Marine Insurance in Early Modern Genoa", url: "https://www.degruyterbrill.com/document/doi/10.1515/apjri-2022-0037/html?lang=de", kind: paper}
+lloyds-coffee: {name: "Lloyd's of London", title: "Coffee and commerce, 1652 to 1811", url: "https://www.lloyds.com/about-lloyds/history/coffee-and-commerce", kind: reference}
+anne-1710: {name: "British Parliament, 1710 (Avalon Project, Yale)", title: "The Statute of Anne", url: "https://avalon.law.yale.edu/18th_century/anne_1710.asp", kind: primary}
+wipo-history: {name: "World Intellectual Property Organization", title: "WIPO: a brief history", url: "https://www.wipo.int/en/web/about-wipo/history", kind: reference}
+paris-1883: {name: "Wikisource, text of the treaty of 1883", title: "Paris Convention for the Protection of Industrial Property (1883)", url: "https://en.wikisource.org/wiki/Paris_Convention_for_the_Protection_of_Industrial_Property_(1883)", kind: primary}
+time-supermarket: {name: "Time magazine, 2016", title: "Supermarket history", url: "https://time.com/4480303/supermarkets-history/", kind: reference}
+patent-selfserve: {name: "Clarence Saunders, patent of 1917", title: "Self-Serving Store, US 1,242,872", url: "https://patents.google.com/patent/US1242872A/en", kind: primary}
+ibm-upc: {name: "IBM", title: "The UPC", url: "https://www.ibm.com/history/upc", kind: reference}
+ebsco-store: {name: "EBSCO Research Starters", title: "The modern department store opens in Paris", url: "https://ebsco.com/research-starters/history/modern-department-store-opens-paris", kind: encyclopedia}
+mnopedia-southdale: {name: "MNopedia, Minnesota Historical Society", title: "Southdale Center", url: "https://www.mnhs.org/mnopedia/search/index/structure/southdale-center", kind: museum}
+atlas-catalogues: {name: "Atlas Obscura", title: "How Sears and Montgomery Ward Changed American Shipping", url: "https://www.atlasobscura.com/articles/sears-postal-service-catalogs", kind: reference}
+brighton-shop: {name: "University of Brighton", title: "The digital transformation of online shopping", url: "https://blogs.brighton.ac.uk/digitaltransformation/2017/06/21/digital-transformation-e-commerce-michael-aldrich-bbc-interview-asher-rospigliosi", kind: reference}
+fortune-amazon: {name: "Fortune, 1996", title: "The Next Big Thing: A Bookstore?", url: "https://fortune.com/1996/12/09/amazon-bookstore-next-big-thing/", kind: reference}
+hbs-reporting: {name: "Baker Library, Harvard Business School", title: "Buy Now, Pay Later: The Mercantile Agency", url: "https://www.library.hbs.edu/hc/credit/credit3b.html", kind: museum}
+hbs-data: {name: "Baker Library, Harvard Business School", title: "Buy Now, Pay Later: Credit and Information Technology", url: "https://www.library.hbs.edu/hc/credit/credit3d.html", kind: museum}
+hock-aba: {name: "American Bankers Association", title: "Dee Hock", url: "https://bankingjournal.aba.com/2017/06/nine-young-bankers-who-changed-america-dee-hock", kind: reference}
+card-ency: {name: "Encyclopedia.com", title: "Visa International, a company history", url: "https://www.encyclopedia.com/books/politics-and-business-magazines/visa-international-0", kind: encyclopedia}
+fed-scores: {name: "US Federal Reserve Board, report to Congress, 2007", title: "Credit scoring: general background", url: "https://www.federalreserve.gov/boarddocs/RptCongress/creditscore/general.htm", kind: paper}
+chm-pdp: {name: "Computer History Museum", title: "Minicomputers: the PDP-8", url: "https://www.computerhistory.org/revolution/minicomputers/11/331", kind: museum}
+spectrum-olivetti: {name: "IEEE Spectrum", title: "The calculator that helped land men on the moon", url: "https://spectrum.ieee.org/the-calculator-that-helped-land-men-on-the-moon", kind: reference}
+spectrum-4004: {name: "IEEE Spectrum", title: "Chip hall of fame: Intel 4004 microprocessor", url: "https://spectrum.ieee.org/chip-hall-of-fame-intel-4004-microprocessor", kind: reference}
+post-reporters: {name: "The Saturday Evening Post", title: "How computers became portable", url: "https://www.saturdayeveningpost.com/2024/10/how-computers-became-portable-journalists-and-the-origin-story-of-working-from-home/", kind: reference}
+ibm-ramac: {name: "IBM", title: "RAMAC", url: "https://www.ibm.com/history/ramac", kind: reference}
+ibm-1401: {name: "IBM", title: "The IBM 1401", url: "https://www.ibm.com/history/1401", kind: primary}
+chm-ramac: {name: "Computer History Museum", title: "1956: First commercial hard disk drive shipped", url: "https://www.computerhistory.org/storageengine/first-commercial-hard-disk-drive-shipped/", kind: museum}
+chm-storage: {name: "Computer History Museum", title: "Timeline of computer history: memory and storage", url: "https://www.computerhistory.org/timeline/memory-storage/", kind: museum}
+ibm-floppy: {name: "IBM", title: "The floppy disk", url: "https://www.ibm.com/history/floppy-disk", kind: reference}
+chm-cdr: {name: "Computer History Museum", title: "1995: Consumer CD-R drive priced below $1000", url: "https://www.computerhistory.org/storageengine/consumer-cd-r-drive-priced-below-1000/", kind: museum}
+ieee-thumb: {name: "IEEE Spectrum", title: "Who really invented the thumb drive?", url: "https://spectrum.ieee.org/thumb-drive", kind: reference}
+mccarthy-ts: {name: "John McCarthy, 1983", title: "Reminiscences on the history of time sharing", url: "http://jmc.stanford.edu/computing-science/timesharing.html", kind: primary}
+sketchpad: {name: "Ivan Sutherland, 1963", title: "Sketchpad, his thesis, reprinted by Cambridge", url: "https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-574.pdf", kind: paper}
+engelbart-mouse: {name: "Doug Engelbart Institute", title: "Historic firsts: the mouse", url: "https://dougengelbart.org/content/view/162/000/", kind: reference}
+touch-patent: {name: "Eric Johnson, US patent 3,482,241", title: "Touch displays", url: "https://patents.google.com/patent/US3482241", kind: primary}
+star-johnson: {name: "Johnson and six of the Star's designers, 1989", title: "The Xerox Star: a retrospective", url: "https://guidebookgallery.org/articles/thexeroxstararetrospective", kind: paper}
+ibm-fortran: {name: "IBM", title: "Fortran", url: "https://www.ibm.com/history/fortran", kind: reference}
+yale-hopper: {name: "Yale University", title: "Grace Murray Hopper", url: "https://president.yale.edu/biography-grace-murray-hopper", kind: reference}
+dartmouth-basic: {name: "Dartmouth College", title: "Basic at 50", url: "https://www.dartmouth.edu/basicfifty/basic.html", kind: reference}
+smg-pcb: {name: "Science Museum Group", title: "Radio set containing original printed circuit boards", url: "https://collection.sciencemuseumgroup.org.uk/objects/co521118/radio-set-containing-original-printed-circuit-boards-radio-receiver", kind: museum}
+patent-wave-solder: {name: "William Oates, RCA", title: "US patent 3,039,185, soldering apparatus and method", url: "https://patents.google.com/patent/US3039185A/en", kind: primary}
+chm-noyce: {name: "Computer History Museum", title: "Practical monolithic integrated circuit concept patented", url: "https://www.computerhistory.org/siliconengine/practical-monolithic-integrated-circuit-concept-patented/", kind: museum}
+asml-109: {name: "ASML", title: "How microchips are made", url: "https://www.asml.com/en/technology/all-about-microchips/how-microchips-are-made", kind: reference}
+chm-pct: {name: "Computer History Museum", title: "Invention of the point-contact transistor", url: "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/", kind: museum}
+chm-net: {name: "Computer History Museum", title: "Timeline: networking and the web", url: "https://www.computerhistory.org/timeline/networking-the-web/", kind: museum}
+isoc-history: {name: "Vint Cerf, Leonard Kleinrock and others, Internet Society", title: "A Brief History of the Internet", url: "https://www.internetsociety.org/internet/history-internet/brief-history-internet/", kind: primary}
+wired-password: {name: "Wired", title: "The world's first computer password? It was useless too", url: "https://www.wired.com/2012/01/computer-password/", kind: reference}
+ibm-stripe: {name: "IBM Heritage", title: "The magnetic stripe", url: "https://www.ibm.com/history/magnetic-stripe", kind: reference}
+moreno-patent: {name: "Roland Moreno, filed 1974", title: "Data-transfer system, US patent 4,007,355", url: "https://patents.google.com/patent/US4007355A/en", kind: primary}
+patent-finger: {name: "David Edwards, Siemens", title: "US patent 4,429,413, fingerprint sensor", url: "https://patents.google.com/patent/US4429413A/en", kind: primary}
+mars-spectrum: {name: "IEEE Spectrum", title: "The first railway booking machine", url: "https://spectrum.ieee.org/ieee-milestone-ticket-system", kind: reference}
+sabre-cw: {name: "Computerworld", title: "Technology takes flight", url: "https://www.computerworld.com/article/1338189/technology-takes-flight.html", kind: reference}
+sabre-ibm: {name: "IBM", title: "Sabre", url: "https://www.ibm.com/history/sabre", kind: reference}
+rochkind-1975: {name: "Marc Rochkind, 1975", title: "The source code control system", url: "https://ccy05327.github.io/SDD/08-PDF/The%20source%20code%20control%20system.pdf", kind: paper}
+git-book-about: {name: "The Git project", title: "About version control", url: "https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control", kind: primary}
+rods-arxiv: {name: "arXiv 1511.08033", title: "On mathematical symbols in China", url: "https://arxiv.org/pdf/1511.08033", kind: paper}
+chm-time: {name: "Computer History Museum", title: "Timeline of computer history: computers", url: "https://www.computerhistory.org/timeline/computers/", kind: museum}
+hp-35: {name: "Hewlett-Packard", title: "HP virtual museum: the HP-35", url: "https://www.hp.com/hpinfo/abouthp/histnfacts/museum/personalsystems/0023/0023history.html", kind: primary}
+chm-visicalc: {name: "Computer History Museum", title: "1979 timeline", url: "https://www.computerhistory.org/timeline/1979/", kind: museum}
+gwr-rink: {name: "Guinness World Records", title: "First ice rink", url: "https://www.guinnessworldrecords.com/world-records/553492-first-ice-rink", kind: reference}
+olson-1985: {name: "Scott Olson", title: "Skate having an adjustable blade or wheel assembly, US patent 4,492,385", url: "https://patents.google.com/patent/US4492385A/en", kind: primary}
+springfield-ball: {name: "Springfield College", title: "Where basketball was invented", url: "https://springfield.edu/where-basketball-was-invented-the-birthplace-of-basketball", kind: reference}
+destech-crates: {name: "Cartons, Crates and Corrugated Board, second edition", title: "Preview of the handbook", url: "https://www.destechpub.com/wp-content/uploads/2015/01/Cartons-Crates-and-Corrugated-Board-2nd-Ed-preview.pdf", kind: paper}
+p-corrugated: {name: "Albert L. Jones, patent of 1871", title: "Improvement in paper for packing", url: "https://patents.google.com/patent/US122023A/en", kind: primary}
+p-hard-rubber: {name: "Nelson Goodyear, patent of 1851", title: "Improvement in the manufacture of india-rubber", url: "https://patents.google.com/patent/US8075A/en", kind: primary}
+hyatt-patent: {name: "John W. Hyatt and Isaiah S. Hyatt, 1870", title: "US patent 105,338: treating and molding pyroxyline", url: "https://patents.google.com/patent/US105338A/en", kind: primary}
+shi-plastics: {name: "Science History Institute", title: "History and future of plastics", url: "https://www.sciencehistory.org/education/classroom-activities/role-playing-games/case-of-plastics/history-and-future-of-plastics/", kind: museum}
+tagua-lithub: {name: "Literary Hub", title: "When plastic grew on trees", url: "https://lithub.com/when-plastic-grew-on-trees/", kind: reference}
+phs-casein: {name: "The Plastics Historical Society", title: "Casein", url: "https://plastiquarian.com/?page_id=14228", kind: museum}
+smg-mower: {name: "Science Museum Group", title: "Budding's patent lawn mower, 1832", url: "https://collection.sciencemuseumgroup.org.uk/objects/co38796/buddings-patent-lawn-mower-1832-lawn-mower", kind: museum}
+peach-tin: {name: "Powerhouse Museum, on Google Arts and Culture", title: "Victa peach tin prototype rotary lawn mower", url: "https://artsandculture.google.com/asset/victa-peach-tin-prototype-rotary-lawn-mower-mervyn-victor-richardson/JgE_68aIfx-ZNw", kind: museum}
+powerhouse-victa: {name: "Powerhouse Museum, Sydney", title: "Victa", url: "https://powerhouse.com.au/program/victa", kind: museum}

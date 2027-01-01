@@ -1,6 +1,6 @@
 # First You Need Fire
 
-More than 3,600 inventions, each joined to what it had to wait for. A car needed the gas engine, which needed gas light, which needed distilling, which needed fire.
+More than 3,800 inventions, each joined to what it had to wait for. A car needed the gas engine, which needed gas light, which needed distilling, which needed fire.
 
 [![One sentence that follows a photograph back to fire](site/cards/site.png)](https://firstyouneedfire.com/)
 
@@ -52,7 +52,9 @@ python3 -m http.server --directory out/site 8000     # then open http://localhos
 |---|---|
 | `tree/f-*.txt` | the records, one file for each field; how to write one: [tree/README.txt](tree/README.txt) |
 | `tree/src/` | the web sources of each field |
-| `tree/missed/` | "Never built": things that nobody made, though every part was there. Our own idea, kept apart from history |
+| `tree/needs.txt`, `part-names.txt` | 394 problems with the ways people solved them, and the names of the parts that things are made from |
+| `tree/found/`, `tree/missed/once.txt` | stories out of old newspapers, and things that were built earlier than the usual story says |
+| `tree/missed/m-*.txt` | "Never built": things that nobody made, though every part was there. Our own idea, kept apart from history |
 | `tree/trips.yaml`, `threads.yaml` | the guided trips and the stories |
 | `data/` | the figures behind seven charts |
 | `tools/tree/` | the checker, and the page of the tree |

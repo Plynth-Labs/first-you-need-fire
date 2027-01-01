@@ -12,7 +12,9 @@ d| w:19-inch rack | was established as a standard by AT&T around 1922 in order t
 t| made
 s| It was made for telephone offices, long before there were computers. | w:19-inch rack | in order to reduce the space required for repeater and termination equipment in a telephone company central office
 s| About eighty years later such a rack could hold 336 small computers. | hipp | which could put 336 processors into a standard 42U (73.5-inch) rack
+p| 2
 <| screw-standard | Machines are fixed to the frame with screws, and its holes were cut to fit one standard kind of screw. | w:19-inch rack | Originally, the mounting holes were tapped with a particular screw thread | w:19-inch rack | it was an established standard with holes tapped for 12-24 screws
+<| iron | Two upright bars of angle iron are the frame, and the panels of the machines are fixed to them. | bstj-1923 | made up in panels, of uniform width | bstj-1923 | assembled on two vertical angle iron racks
 
 @net-rooms-flywheel-power | Flywheel backup power (UPS) | 1954 | 1954 | Japan | elec | A heavy wheel spins all the time. When the power fails, its swing keeps the generator turning until an engine starts.
 a| Heavy wheel that bridges a power cut
@@ -26,8 +28,10 @@ t| made
 s| An early one went to the Japanese telephone company. | fuji-ups | Single-phase 25 kVA MSG-type UPS delivered to Nippon Telegraph and Telephone Public Corporation
 s| In the 1960s a far bigger one kept the computer of a racecourse running. | fuji-ups | The 250 kVA uninterruptible power supply to be used as the computer power supply delivered to Nakayama Racecourse
 ?| The idea is older. This record is about one maker's early machine, not about the first. | w:Uninterruptible power supply | It is also one of the oldest designs, predating vacuum tubes and integrated circuits. | fuji-ups | Our first research and development of uninterruptible power supplies date back to the 1950s.
+p| 3
 <| dynamo | The wheel turns a generator, and the generator makes the current. | fuji-ups | generating electricity by inertial force during power outages
 <| diesel | The system has a diesel engine, and the wheel keeps the generator turning until it starts. | fuji-ups | DE: Diesel Engine ... FW: Flywheel
+<| power-flywheel | A heavy disk spins fast, and its swing keeps the generator turning when the power fails. | fuji-ups | storing kinetic energy through high-speed rotation of a heavy disk called a flywheel
 
 @net-rooms-modem | Modem | 1958 | 1949 to 1958 | US | word | A box turns data into sounds for the telephone line, and turns the sounds back into data at the other end.
 a| Computers talk by telephone
@@ -40,10 +44,12 @@ d| chm-net | Developed in 1949
 t| made
 s| The word is glued together from what it does: modulate and demodulate. | chm-net | (MODulation + DEModulation = MODEM).
 s| It could use the ordinary telephone line, so it cost less than a line of its own. | chm-net | By letting computers use normal voice telephone lines, they offer greater coverage and lower costs
-<| telephone | The telephone line was made for voices, so the box had to turn the data into sounds. | chm-net | over ordinary voice phone lines through modems | chm-net | the modem modulates digital data into sounds
+p| 1 open | what worked inside the first modem, tubes or transistors
+<| data-line: telephone | The telephone line was made for voices, so the box had to turn the data into sounds. | chm-net | over ordinary voice phone lines through modems | chm-net | the modem modulates digital data into sounds
 
-@net-rooms-digital-line | T1 line, a digital telephone line | 1962 | 1962 | US | word | Twenty-four calls are turned into numbers and share one line of copper wire.
+@net-rooms-digital-line | Digital telephone line | 1962 | 1962 | US | word | Twenty-four calls are turned into numbers and share one line of copper wire.
 a| Telephone line that carries numbers
+e| the T1 line
 =| hist-t1 | could transmit up to 24 telephone calls simultaneously over a single transmission line of copper wire
 x| A T1 line is a telephone line of copper wire that carries up to 24 calls at the same time and sends them as numbers. | hist-t1 | could transmit up to 24 telephone calls simultaneously over a single transmission line of copper wire | hist-t1 | the first digitally multiplexed transmission of voice signals
 x| The phone companies wanted it to put more calls on the main lines between their offices. | chm-net | specifically to put more calls on each of the main lines connecting their own switching centers
@@ -55,7 +61,9 @@ s| It was built to put more calls on the lines between the telephone offices. | 
 s| On the way stand boxes that pass the signal on, about one for every mile. | w:T-carrier | T1 span repeaters are typically engineered up to 6,000 feet (1,800 m) apart
 s| Later the same lines joined computers. | hist-t1 | digital networking was the foundation for the convergence of computing and telecommunications
 ?| One museum gives 1958 as the year. The line was thought out in the late 1950s and first used by 1962. | chm-net | By 1958, this produces the T1 standard still used in North America. | w:T-carrier | developed by AT&T at Bell Laboratories ca. 1957 and first employed by 1962
+p| 2
 <| soft-sound-as-numbers | It sends each voice as a row of numbers, as Alec Reeves had thought of doing, because a little crackle on the line does not spoil numbers. | w:T-carrier | first employed by 1962 for long-haul pulse-code modulation (PCM) digital voice transmission | w:Pulse-code modulation | conceived the use of PCM for voice communication in 1937 | w:Digital signal | electronic noise, provided it is not too great, will not affect digital circuits
+<| fire-metal-wire | Two pairs of copper wire carry the calls, one pair for each direction. | w:T-carrier | It uses the same twisted pair copper wire that analog trunks used, employing one pair for transmitting, and another pair for receiving
 ~| telephone | The line was made to carry telephone calls, up to 24 at the same time. | hist-t1 | could transmit up to 24 telephone calls simultaneously
 
 @net-rooms-deaf-coupler | Teletypewriter for the deaf (TTY) | 1964 | May 1964 | California, US | word | You lay the telephone's handset on a box, and two typewriters far apart write to each other.
@@ -65,18 +73,20 @@ a| Telephone for deaf people
 x| A teletypewriter for the deaf, or TTY, is a machine for typing messages to somebody over an ordinary telephone line. | w:Teleprinter | used by the hard-of-hearing for typed communications over ordinary telephone lines
 x| An ordinary telephone gives out sound, which is no help to a deaf person. | w:Telephone | converts the signals into audible sound in the receiver
 x| In May 1964 two deaf people called each other with this machine. | rit-tty | in the first TTY telephone call between two deaf persons (May 1964)
-x| A box turns each typed letter into a tone, and at the other end a box turns the tones back into printed letters. | rit-tty | The device produced a different audio signal for each key on the teletypewriter | rit-tty | converted audio tones received from the telephone handset resting in a cradle to typed messages on the teleprinter
+x| A box turns each typed letter into a pattern of two tones, and at the other end a box turns the tones back into printed letters. | rit-tty | The device produced a different audio signal for each key on the teletypewriter | rit-tty | converted audio tones received from the telephone handset resting in a cradle to typed messages on the teleprinter | computer-history-880 | Only two tones are used over the ... Hz mark and 1800 Hz space.
 d| rit-tty | in the first TTY telephone call between two deaf persons (May 1964)
 d| rit-tty | in Pasadena, California and Robert H. Weitbrecht (1920-1985) in Redwood City, California
 t| made
 s| Robert Weitbrecht was a physicist, James Marsters straightened teeth, and both were deaf. | rit-tty | Weitbrecht, a physicist, collaborated with Marsters, an orthodontist | rit-tty | the first long distance TTY phone call between two deaf persons
-s| Each key makes its own sound, and the sound goes through the handset. | rit-tty | The device produced a different audio signal for each key on the teletypewriter.
+s| Each letter is sent as a pattern of a high and a low tone, and the pattern goes through the handset. | rit-tty | The device produced a different audio signal for each key on the teletypewriter. | computer-history-880 | Only two tones are used over the ... Hz mark and 1800 Hz space.
 s| Boxes like it later brought many people online. | chm-net | Advances in acoustic couplers ... also help more and more people go online
+p| 2
 <| word-signal-teleprinter | It joins two typewriters that work at the ends of a wire. | rit-tty | using an acoustic coupler to connect two Teletype machines
 <| telephone | The words travel as sounds through an ordinary telephone. | rit-tty | phone call between two deaf persons using a regular telephone line
 
-@net-rooms-packet-box | Interface Message Processor, an early router | 1969 | 1969 | Massachusetts and California, US | word | A small computer stands beside each big one and has the job to pass messages between them.
+@net-rooms-packet-box | Packet router for a computer network | 1969 | 1969 | Massachusetts and California, US | word | A small computer stands beside each big one and has the job to pass messages between them.
 a| First box that passes packets on
+e| the Interface Message Processor
 =| w:Interface Message Processor | "a small computer between each host computer and the network of transmission lines"
 =| w:Interface Message Processor | was the packet switching node used to interconnect participant networks
 x| The Interface Message Processor was a small computer that joined big computers to a network called ARPANET, which came before the internet. | w:Interface Message Processor | a small computer between each host computer and the network of transmission lines | chm-imp | the ARPANET (a predecessor to the Internet)
@@ -90,8 +100,11 @@ s| It held only 12,000 words of memory. | chm-imp | The Honeywell 516 minicomput
 s| One of them cost 82,200 dollars. | chm-imp | This $82,200 IMP was one of the first made.
 s| Today we call such a box a router. | w:Interface Message Processor | It was the first generation of gateways, which are known today as routers.
 ?| A network in England had an interface computer of this kind at the same time. | w:Interface Message Processor | first proposed in 1966 by Donald Davies for the NPL network in England and implemented there in 1968–9 | chm-imp | this was the first large-scale experiment in general-purpose computer networking
+p| 4
 <| packet-switching | Its whole work is to receive packets and send them on. | chm-imp | adopted packet switching for its ARPANET computer network
-<| stored-program | It is itself a small computer that runs a program. | w:Interface Message Processor | An IMP was a ruggedized Honeywell DDP-516 minicomputer with special-purpose interfaces and software.
+<| any-computer: machines-back-seat | The box is a minicomputer with a strong case and its own program. | w:Interface Message Processor | An IMP was a ruggedized Honeywell DDP-516 minicomputer with special-purpose interfaces and software.
+<| working-memory: core-memory | Tiny magnetic rings held the packets and the program. | chm-imp | The Honeywell 516 minicomputer inside has only 12,000 words of memory | w:Honeywell 316 | Memory 4K to 32K words, magnetic-core
+<| data-line: telephone | Rented telephone lines carry the packets from one box to the next. | w:ARPANET | could communicate with up to six remote IMPs via early Digital Signal 0 leased telephone lines
 
 @net-rooms-number-exchange | Digital telephone exchange | 1970 | 1970 | Perros-Guirec, France | word | A telephone exchange passes voices on as numbers, without turning them back in between.
 a| Telephone exchange that switches numbers
@@ -104,9 +117,10 @@ t| made
 s| It ran for two weeks from the end of January, and then the old exchange took over again until March. | e10-history | première mise en service en fin Janvier 1970 pendant 2 semaines puis retour sur le commutateur électromécanique
 s| Then 800 lines moved over for good. | e10-history | le 13 Mars 1970 avec 800 lignes d’abonnés
 s| Its name was PLATON. | e10-history | Ainsi est né PLATON (Prototype Lannionnais d’Autocommutateur Temporel à Organisation
+p| 2
 <| soft-sound-as-numbers | It can switch voices only because they arrive as numbers. | e10-history | un réseau téléphonique numérique (digital) intégrant la transmission sur MIC et la commutation temporelle
 <| chips-logic-bricks | It was built from ready-made logic chips of the kind called TTL. | e10-history | la SLE opte ensuite pour l’industrialisation des circuits intégrés TTL alimentés en 5 Volts
-<| automatic-exchange | It is an exchange in which nobody joins the lines by hand, built again with new parts. | e10-history | retour sur le commutateur électromécanique et basculement définitif des abonnés sur PLATON
+<| grew out of: automatic-exchange | It is an exchange in which nobody joins the lines by hand, built again with new parts. | e10-history | retour sur le commutateur électromécanique et basculement définitif des abonnés sur PLATON
 
 @net-rooms-clip-plug | Modular connector | 1972 | 1960s to 1972 | US | elec | A small clear block holds gold-plated contacts, and a plastic tongue clicks it into the wall.
 a| Clear plug that clicks
@@ -120,7 +134,9 @@ t| made
 s| Its contacts go through the skin of the wire, so a worker needs only one simple tool to put it on. | plug-hack | Focusing on insulation displacement meant that field technicians would be able to mass terminate the connector with a simple crimp tool
 s| The first tongue was of metal, and a plastic one took its place. | plug-hack | replacing the original metal latch that locked the plug into the socket with a molded plastic latch
 s| A plug like it with eight contacts joins computers to the network. | w:Registered jack | the non-keyed 8P8C modular plug – never used for RJ45S – is used in Ethernet networks
+p| 2
 <| injection-moulding | The body and the bending tongue are of molded plastic. | plug-hack | molded of clear plastic and holding gold-plated contacts | plug-hack | locked the plug into the socket with a molded plastic latch
+<| electroplating | A thin coat of gold covers the metal contacts that touch when the plug clicks in. | plug-hack | molded of clear plastic and holding gold-plated contacts
 
 @net-rooms-many-tongues | Multiprotocol router | 1980 | 1980 | Stanford, California | word | A box joins networks from different makers and passes on the messages of each in its own language.
 a| Box that speaks many network languages
@@ -134,11 +150,15 @@ s| Bill Yeager was told by his boss: you are our networking guy. | router-man | 
 s| He had to make the program a third smaller, because the machine had so little memory. | router-man | I had to write an optimizer for PDP11/05 assembler so I could reduce the code by about 30%.
 s| The first one stood in a telephone closet. | router-man | the first router was in place in Pine Hall in a telephone closet
 ?| The first box started with one language, and the others came step by step. | router-man | Initially, the code routed Parc Universal Packet (PUP) for the Xerox PARC systems and mainframes. | router-man | So I put a little IP router in
+p| 3
 <| local-network | It joins networks of the kind that ran inside one building, such as the one at Xerox PARC. | router-man | Initially, the code routed Parc Universal Packet (PUP) for the Xerox PARC systems and mainframes.
-<| net-rooms-packet-box | It keeps the old idea of passing packets from machine to machine and adds the many network languages. | otl-router | Though the basic concept of routing packets of information between computers was not new
+<| any-computer: machines-back-seat | The first one was a PDP-11, a minicomputer, with a program that passed on the messages. | router-man | routing code [to run on a] DEC PDP11/05 | w:PDP-11 | This article is about the PDP-11 series of minicomputers
+<| program-language: soft-c | The program was written in C, and a compiler turned it into orders for the machine. | router-man | But the Alan Snyder Portable C compiler generated too much code
+<| grew out of: net-rooms-packet-box | It keeps the old idea of passing packets from machine to machine and adds the many network languages. | otl-router | Though the basic concept of routing packets of information between computers was not new
 
-@net-rooms-obeying-modem | Hayes Smartmodem, a telephone modem | 1981 | 1981 | Georgia, US | word | The computer itself tells the modem to dial, wait or hang up, over the same wire as the data.
+@net-rooms-obeying-modem | Modem that obeys computer commands | 1981 | 1981 | Georgia, US | word | The computer itself tells the modem to dial, wait or hang up, over the same wire as the data.
 a| Modem that takes orders
+e| the Hayes Smartmodem
 =| w:Hayes Microcomputer Products | introduced a control language for operating the functions of the modem via the serial interface, in contrast to manual operation with front-panel switches
 x| The Smartmodem is a modem, a box that lets a computer send data over the telephone. | w:Modem | converts data from a digital format into a format suitable for an analog transmission medium such as telephone | w:Hayes Microcomputer Products | was a US-based manufacturer of modems
 x| With older modems a person picked up the telephone, dialed the number, and hung up at the end. | w:Hayes Microcomputer Products | Acoustic couplers were entirely manual; the user picked up the phone's handset, dialed manually | w:Hayes Microcomputer Products | Disconnecting at the end of the session was also manual
@@ -150,8 +170,11 @@ s| Dennis Hayes began with modems in his kitchen. | w:Hayes Microcomputer Produc
 s| The hard part was to tell an order from the data. | w:Hayes Microcomputer Products | The trick would be how to send commands over the same connection as the data.
 s| It waits for a short silence, then a set sign, then a silence again: so it knows that an order comes, and not data. | hayes-patent | a timer (190) detects the passage of a predetermined period of time | hayes-patent | waits to see if a second occurrence of the predetermined period of time follows provision of the escape character
 s| Almost all later modems use a form of the same orders. | w:Hayes Microcomputer Products | Today almost all modems use a variant of the Hayes AT command set.
-<| net-rooms-modem | It is a modem that the computer tells to dial, wait or hang up. | w:Hayes Microcomputer Products | operating the functions of the modem via the serial interface
-<| processor | A small processor inside reads the orders and obeys them. | hayes-patent | the decision making capability preferably resides in a microprocessor
+p| 3
+<| small-computer: processor | A small processor inside reads the orders and obeys them. | hayes-patent | the decision making capability preferably resides in a microprocessor
+<| controlled-switching: relay | The processor works a relay that joins the modem to the telephone line or cuts it off. | hayes-patent | Telephone line 45 is connected to the modem through transformer 49 and relay 51
+<| data-line: telephone | The data goes out and comes in over a normal telephone line. | hayes-patent | transmission and reception of data over voice grade telephone lines
+<| grew out of: net-rooms-modem | It is a modem that the computer tells to dial, wait or hang up. | w:Hayes Microcomputer Products | operating the functions of the modem via the serial interface
 
 @net-rooms-hair-channels | Microchannel cooling | 1981 | 1981 | Stanford, California | elec | Tiny grooves are cut in the back of a chip, and water runs through them and carries the heat away.
 a| Water in grooves as thin as a hair
@@ -165,7 +188,9 @@ d| channel-paper | David B. Tuckerman, +1 more - 01 May 1981 - IEEE Electron Dev
 d| tuckerman | Leland Stanford Junior University
 t| made
 s| About thirty years later such grooves cooled a computer in Zurich with hot water. | aquasar-phys | micro-channel liquid coolers which are attached directly to the processors
+p| 2
 <| chip | The grooves are made in the chip that has to be cooled. | tuckerman | microscopic heat fins are provided in integral contact with a heat generating device such as a chip
+<| light-printing | Light draws the pattern of the grooves on the chip, and a chemical then eats them out. | tuckerman | can be fabricated in the semiconductor chip 10 by conventional photoresist masking and chemical etching techniques | w:Photolithography | is a process that uses light to transfer a pattern onto a photoresist layer
 
 @net-rooms-computer-bath | Immersion cooling | 1985 | 1985 | US | comp | The circuits of a fast computer lie in a clear liquid that carries heat but no current.
 a| Computer in a bath
@@ -176,13 +201,16 @@ x| The liquid takes up the heat, is cooled with cold water, and flows back to th
 x| A liquid like this takes up heat much faster than air does. | w:Immersion cooling | The liquid absorbs more heat much faster than air
 d| w:Cray-2 | The Cray-2 is a supercomputer with four vector processors made by Cray Research starting in 1985.
 t| made
-s| The parts were packed so tightly that there was too little room for air between them. | w:Cray-2 | there was too little room for air to flow between the ICs
+s| IBM had already patented a way to cool computer parts in liquid in 1968. The parts were packed so tightly that there was too little room for air between them. | w:Cray-2 | there was too little room for air to flow between the ICs | w:Immersion cooling | In 1968, Richard C. Chu and John H. Seely, working for IBM patented an "Immersion cooling system for modularly packaged components."
 s| The warm liquid was cooled in a tower beside the machine, which people called the waterfall. | chm-cray2 | the Cray-2 cooling tower which re-circulated Fluorinert cooling fluid throughout the computer | w:Cray-2 | The unique "waterfall" cooler system came to represent high-performance computing in the public eye
 s| The machine took nine years to make. | chm-cray2 | The Cray-2 took nine years to develop.
+p| 2
 <| chip | Whole boards full of chips stand in the liquid. | chm-cray2 | immersed dense stacks of circuit boards
+<| chemistry-fluorspar | The clear liquid is a fluorocarbon, and the fluorine in it comes from this stone. | chm-cray2 | in a special non-conductive liquid called Fluorinert™ | w:Fluorinert | It is an electrically insulating, stable fluorocarbon-based fluid | w:Fluorite | The resulting HF is converted into fluorine, fluorocarbons, and diverse fluoride materials
 
-@net-rooms-phone-wire-net | LattisNet, an office computer network | 1987 | 1987 | California, US | word | The computers of an office talk over the telephone wire that is already in the walls.
-a| Office network on telephone wire
+@net-rooms-phone-wire-net | Office network on telephone wire | 1987 | 1987 | California, US | word | The computers of an office talk over the telephone wire that is already in the walls.
+a| LattisNet, an office computer network
+e| LattisNet
 =| synoptics | normal telephone cables already installed in office buildings--could provide businesses with the ability to use Ethernet
 x| LattisNet was a set of boxes and programs that joined the computers of an office into one network over telephone wire. | w:LattisNet | was a family of computer networking hardware and software products | w:LattisNet | over unshielded twisted pair, telephone wire
 x| Most networks then needed a special cable, and to put it in, workers had to open the walls. | w:LattisNet | During the early 1980s most networks used coaxial cable | synoptics | there was no need to rip out walls in order to install the special coaxial cables then in use
@@ -193,7 +221,8 @@ d| synoptics | In 1987, SynOptics surprised industry experts
 t| made
 s| Even at the laboratory where the inventor had worked, people doubted that it could be done. | synoptics | doubted the technological feasibility and the market prospects of linking computers over telephone wire
 s| Every wire ran to one box in a closet, so nobody had to open the walls for thick cable. | synoptics | there was no need to rip out walls in order to install the special coaxial cables then in use
-<| local-network | It is the office network of 1973 on another wire. | synoptics | allow Ethernet to run on unshielded twisted pair cabling, otherwise known as ordinary telephone wire
+p| 2
+<| local-network | The computers send their data by the rules of Ethernet, the office network of 1973. | synoptics | allow Ethernet to run on unshielded twisted pair cabling, otherwise known as ordinary telephone wire
 <| telephone | It used the wires that the telephone had left in nearly every office. | synoptics | unshielded-pair cabling is already installed and used in most office buildings throughout the United States
 
 @net-rooms-sewer-robots | Robots that lay glass threads in the sewers | 1988 | Late 1980s | Tokyo, Japan | word | A small robot crawls through the sewer and fixes cables for data to the roof of the pipe.
@@ -208,8 +237,10 @@ t| made
 s| The sewer is the one way that leads into every building. | sewer-bots | The one clear pathway that gets you down the street and into every building is the water and sewer system
 s| Robots already knew the way, because they had cleaned and mended the pipes since the 1970s. | sewer-bots | Robots have been inspecting, cleaning and repairing sewers since the 1970s
 s| Later cables have a skin against rats and bad gas. | sewer-bots | sheathed in Kevlar and polyethylene to seal out hungry rodents and corrosive sewer gases
+p| 2
 <| optical-fibre | The cables are full of glass threads. | sewer-bots | Each of these cables carries 216 hair-thin glass strands
-<| city-sewer | The robot crawls through the sewer, which gives a clear path into every building. | sewer-bots | The one clear pathway that gets you down the street and into every building is the water and sewer system
+<| motor | A motor turns the wheels, and so the robot drives through the pipe. | r20-hume | two pair of rear driving wheels 12 which are rotated by a motor 13 | r20-hume | are electrically connected to control units 6 and 7 via control cables
+<| made for: city-sewer | The robot crawls through the sewer, which gives a clear path into every building. | sewer-bots | The one clear pathway that gets you down the street and into every building is the water and sewer system
 
 @net-rooms-same-channel-calls | CDMA (many calls on one radio channel) | 1989 | 7 November 1989 | San Diego, California | word | Many mobile calls share one channel at the same time, and each telephone picks out its own by a code.
 a| Everybody talks at once
@@ -225,8 +256,9 @@ t| thought
 s| Just before the first show, an engineer at the back of the hall waved at the speaker to keep talking. | jacobs | one of his engineers in the back of the room frantically gesturing at him to keep talking
 s| The two masts set their clocks by satellites, and one satellite was wrong. | jacobs | set their clocks to synchronize with each other via signals from the then-nascent Global Positioning System | jacobs | That morning, one of the GPS satellites was itself out of sync.
 s| He talked for 45 minutes until it worked. | jacobs | Forty-five agonizing minutes later, he got a sign that he could release the crowd.
+p| 0 idea
+<| helped by: radio-cells | It was tried out on two mobile phone masts, each of which serves its own cell. | jacobs | Qualcomm had installed CDMA equipment on two cellphone towers and in a van.
 ~| mobile-phone | Many mobile phones had to share the air, and this was another way for them to do it. | jacobs | adapt it to commercial cellphone networks
-<| radio-cells | It was tried out on two mobile phone masts, each of which serves its own cell. | jacobs | Qualcomm had installed CDMA equipment on two cellphone towers and in a van.
 
 @net-rooms-lane-switch | Ethernet switch | 1990 | 1990 | California, US | word | A box in the middle of an office network sends each message only to the machine it is for, so many can talk at once.
 a| A lane for every computer
@@ -240,6 +272,7 @@ t| made
 s| Until then all the machines on a cable had to take turns. | w:Network switch | Ethernet was initially a shared-access medium
 s| At shows the makers ran two films through it at the same time to prove the point. | psu-switch | simultaneously transmitting two video streams through a five-port switch
 s| One of the two founders named the firm after his wife, Kalpana. | w:Kalpana, Inc. | named the company after Bhardwaj's wife, Kalpana
+p| 2
 <| local-network | It is a new middle for the network that offices already had. | psu-switch | the first Ethernet switch
 <| packet-switching | It reads where each packet has to go and sends it out at that door only. | w:Network switch | by using packet switching to receive and forward data to the destination device
 
@@ -255,8 +288,9 @@ d| cioffi | to launch Amati Communications Corp. in Palo Alto, Calif.
 t| made
 s| Joseph Lechleider saw that people fetch more than they send, so he made the way in wide and the way out narrow. | lechleider | larger amounts and higher rates of data could be sent in one direction and smaller amounts in the other
 s| John Cioffi had proposed fast data at the telephone company, and was told no. | cioffi | Shutting down Cioffi’s suggestions became a theme at Bell, he says.
-<| net-rooms-modem | It is a modem, built for one wire and not for the whole telephone net. | cioffi | he built the first asymmetric digital subscriber line (DSL) modem
-<| telephone | It uses the copper wires that the telephone had brought to each house. | cioffi | typically the copper lines already found in landline telephones
+p| 1 open | The electronic parts in the box at each end that turn data into signals for the wire.
+<| data-line: telephone | It uses the copper wires that the telephone had brought to each house. | cioffi | typically the copper lines already found in landline telephones
+<| grew out of: net-rooms-modem | It is a modem, built for one wire and not for the whole telephone net. | cioffi | he built the first asymmetric digital subscriber line (DSL) modem
 
 @net-rooms-tv-cable-modem | Cable modem | 1992 | 1990 to 1992 | Massachusetts, US | word | A box sends data through the cable that brings television into the house.
 a| Internet through the television cable
@@ -270,8 +304,11 @@ t| made
 s| At first one of these boxes cost about 18,000 dollars, and it took a day to make. | yassini | the cost of a cable modem was about $18,000, and it literally took us a day to make one
 s| Fifteen years later it cost less than 25 dollars. | yassini | So fifteen years later the wholesale price of a modem was less than $25 per unit.
 ?| Others were at work on it too. Yassini's team is said to have made the first; another account names Hybrid Networks in 1990. | yassini | worked tirelessly to develop the first-ever cable modem | w:Cable modem | Hybrid Networks developed, demonstrated and patented the first high-speed, asymmetrical cable modem system in 1990.
-<| coaxial-cable | The data goes through the television cable, which carries a very wide band of signals. | yassini-book | The test proved broadband could run over cable TV lines
-<| net-rooms-modem | It is a modem for another kind of wire. | yassini-book | through a second-generation cable modem
+p| 3
+<| data-line: coaxial-cable | The data goes through the television cable, which carries a very wide band of signals. | yassini-book | The test proved broadband could run over cable TV lines
+<| chip | Microchips made for this box turn the data into signals for the cable and back. | yassini-book | leaving an empty position near the center of a green surface where the new chips would nestle
+<| printed-circuit | A printed circuit board holds the chips and joins them to the other parts. | yassini-book | a set of customized, printed circuit boards
+<| grew out of: net-rooms-modem | It is a modem for another kind of wire. | yassini-book | through a second-generation cable modem
 
 @net-rooms-tree-mast | Mobile phone mast that looks like a tree | 1992 | 1992 | Monument, Colorado, US | word | The mast of a mobile phone network is made to look like a pine tree, so that people mind it less.
 =| fake-tree | the first cell tower Larson disguised as a pine tree was called Mono-Pine
@@ -284,6 +321,7 @@ t| made
 s| The town did not want a mast in front of its mountains, and somebody asked: what if it looked like a pine? | tree-company | “What if we made it look like a pine tree so it would blend in?”
 s| Its maker had made false rocks and plants for zoos and museums. | fake-tree | building faux landscapes with artificial rocks and greenery
 s| Some later ones copy trees with leaves, and look odd when the real trees around them are bare. | fake-tree | deciduous look-alikes become freakish oddities when the real trees around them shed their leaves
+p| 1 open | What the pole, the bark, the branches and the antennas of the first one were made of.
 <| radio-cells | It is one of the many masts that hand a call on from cell to cell. | fake-tree | relay towers that would provide continuous coverage by passing calls from tower to tower as people moved between zones
 
 @net-rooms-hot-cold-aisles | Hot and cold aisles in computer rooms | 1993 | 1992 or 1993 | California, US | comp | Racks stand face to face and back to back, so that cold air goes in on one side and hot air comes out on the other.
@@ -298,6 +336,7 @@ d| aisles | In 1993, Dr. Robert Sullivan developed the standard hot aisle/cold a
 d| aisles-energystar | originated by IBM in 1992 | aisles-dcd | IBM’s Storage Systems Division in San Jose, CA
 t| thought
 s| Bob Sullivan also saw that all the air in the room should flow one way. | aisles-dcd | identified the need to have all air flowing in one direction in the computer room
+p| 2
 <| net-rooms-rack | It sets out the racks in rows that face each other, one lane for cold air and one for hot. | aisles | developed the standard hot aisle/cold aisle cabinet layout for data centers
 <| net-rooms-room-cooler | The lanes lead cold air from the cooling machines to the computers. | aisles-energystar | deliver cold air from the computer room air conditioner (CRAC) unit to server racks
 
@@ -313,7 +352,9 @@ d| liebert-line | Ralph Liebert founds Capitol Refrigeration Industries in Colum
 t| made
 s| Ralph Liebert sold ordinary air conditioners and saw more and more computers around him. | liebert | a one-time Carrier air conditioning franchisee who saw the proliferation of computers everywhere around him in the 1950s
 s| He built the first one in his garage. | w:Liebert Corporation | Liebert developed the first prototype precision air conditioner in his garage. | liebert | The company traces its roots to the garage of its late founder, Ralph Liebert
+p| 2
 <| air-conditioning | It is an air conditioner, made for one room full of hot machines. | liebert | a one-time Carrier air conditioning franchisee
+<| thermostat | It feels how warm the room is and keeps it at the warmth that was set. | w:Liebert Corporation | air conditioning units with temperature and humidity controls specific for computer room applications | w:Thermostat | is a regulating device component which senses the temperature of a physical system
 
 @net-rooms-short-link | Bluetooth | 1994 | 1994 | Sweden | word | A tiny, thrifty radio joins a telephone to a headset or a computer nearby.
 a| Radio for the last ten meters
@@ -324,10 +365,12 @@ x| The phone maker Ericsson had many rivals and looked for something that would 
 x| The radio already in a phone was no good for sending data, and a new one must not empty the battery. | haartsen | The technology used for wireless handsets was not suitable for data | haartsen | he needed something more powerful that would not overburden the cell phone
 d| haartsen-irish | Haartsen was working with mobile phone makers Ericsson in Sweden in 1994
 t| made
-s| It sleeps most of the time and wakes every two seconds to listen. | haartsen | waking up every 2 seconds and listening on one specific frequency
+s| It sleeps most of the time and wakes about every second or two to listen. | haartsen | waking up every 2 seconds and listening on one specific frequency | bluetooth-sig-1002 | the scan interval is maximal 1.28 s, or the scan interval is maximal 2.56 s
 s| Sender and receiver jump from one channel to the next, and find each other that way. | haartsen | The original patent is for the way we connect and find each other using frequency hopping
 s| Today it is called Bluetooth. | haartsen-irish | otherwise known as “Bluetooth wireless technology”
+p| 2
 <| war-hopping-radio | It is a radio that keeps jumping between channels. | haartsen | The original patent is for the way we connect and find each other using frequency hopping
+<| chip | A cheap little chip in each device holds the radio that sends and receives. | w:Bluetooth | with a short range based on low-cost transceiver microchips in each device
 
 @net-rooms-half-digital-modem | 56K modem | 1996 | 1993 to 1996 | California, US | word | Data comes down the telephone line almost twice as fast, because it is changed into sound only once, close to your house.
 a| Telephone modem, almost twice as fast
@@ -344,6 +387,7 @@ t| made
 s| Brent Townshend wanted to send music by telephone, and the modems were too slow. | townshend-nw | Working on Music Fax, Townshend recognized that modem speeds were too slow for real-time playing of songs.
 s| He saw that the telephone companies had long carried calls as numbers, all but the last stretch. | townshend-nw | downloads from servers connected to the phone network via digital links, such as T-1s, could reach 56K
 s| It works in one direction only. | townshend | His technology allowed for this to occur only in the download direction
+p| 2
 <| net-rooms-digital-line | It needs a telephone net that carries numbers almost all the way. | townshend-nw | downloads from servers connected to the phone network via digital links, such as T-1s, could reach 56K
 <| net-rooms-modem | At your end it is still a modem on a telephone line. | townshend | over standard analog dial-up phone line connections
 
@@ -358,8 +402,9 @@ d| ciena-25 | Ciena introduces MultiWave 1600, the first commercially available 
 d| tr-wdm | Ciena, a Linthicum, Md., company founded in 1992
 t| made
 s| The threads in the ground were filling up, and this made room without digging. | tr-wdm | avoid laying expensive new cables; instead, they simply pump additional wavelengths through existing fibers
-s| In the laboratory two colors had been sent together long before. | w:Wavelength-division multiplexing | The first WDM systems combined only two signals.
+s| In the laboratory two colors had been sent together long before, and the first systems on sale worked with only a few and needed much care. | w:Wavelength-division multiplexing | The first WDM systems combined only two signals. | ciena-1017 | The 16-channel DWDM system that Steve designed, and Ciena commercially introduced in early 1996, was the first of its kind
 s| The firm had been founded to bring more television channels to people. | ciena-25 | helping cable companies squeeze more television channels through their lines
+p| 3
 <| light-amplifier | One piece of special glass makes all the colors strong again at once. | tr-wdm | These devices, developed in the late 1980s, made the WDM revolution possible.
 <| optical-fibre | The colors share one thread of glass. | tr-wdm | multiplying the potential capacity of each fiber by filling it with not just one but many wavelengths of light
 <| warm-diode-laser | Each color comes from a laser of its own. | w:Wavelength-division multiplexing | using different wavelengths (i.e., colors) of laser light
@@ -376,8 +421,9 @@ d| hipp | The Woodlands, Texas
 t| made
 s| Chris Hipp saw how much trouble people had with the flat computers of the time, called pizza boxes. | hipp | the frustration among IT administrators over the issues associated with deploying large numbers of 1U (1.75-inch) “pizza box” rack servers
 s| Their chips were of a kind that uses little power. | hipp | The blades were powered by Transmeta’s low-power Crusoe chips.
+p| 2
 <| net-rooms-rack | The boxes of thin computers stand in an ordinary rack. | hipp | could put 336 processors into a standard 42U (73.5-inch) rack
-<| processor | Each thin computer is one board with a low-power chip that stays cool. | hipp | The blades were powered by Transmeta’s low-power Crusoe chips.
+<| program-control: processor | Each thin computer is one board with a low-power chip that stays cool. | hipp | The blades were powered by Transmeta’s low-power Crusoe chips.
 
 @net-rooms-box-room | Computer room in a shipping container | 2006 | October 2006 | California, US | comp | A whole computer room is built into a steel box that a truck can bring.
 =| w:Sun Modular Datacenter | a portable data center built into a standard 20-foot intermodal container (shipping container)
@@ -392,10 +438,13 @@ s| It needs only power, the internet and cold water. | blackbox | All the system
 s| Up to 250 computers fit inside. | blackbox | As many as 250 servers inside provide up to seven terabytes of active memory
 s| The Internet Archive kept its copy of the web in one. | w:Sun Modular Datacenter | In March 2009, the Internet Archive migrated its digital archive into a Sun MD
 ?| It was not the first of all. Google later told that it had used such boxes since 2005. | google-uncloaks | since 2005, its data centers have been composed of standard shipping containers
+p| 2
 <| container | It is a standard shipping container, so ships, trains and trucks can carry it. | w:Sun Modular Datacenter | their answer was a 20-foot standard shipping container
 <| net-rooms-rack | Inside stand racks full of computers. | w:Sun Modular Datacenter | modified to support eight 40RU compute racks populated with servers
 
-@net-rooms-far-wifi | Wi-Fi across 382 kilometers | 2007 | 2007 | The Andes, Venezuela | word | Two cheap home radio boxes, each with a strong antenna, talk to each other from mountain to mountain.
+@net-rooms-far-wifi | Long-distance Wi-Fi link | 2007 | 2007 | The Andes, Venezuela | word | Two cheap home radio boxes, each with a strong antenna, talk to each other from mountain to mountain.
+a| Wi-Fi across 382 kilometers
+e| the 382-kilometer Wi-Fi link in the Andes of Venezuela
 =| pietro | we have successfully used inexpensive WiFi equipment to establish links at 279 km and 382 km
 =| pietro | Again, the link was quickly established with the Linksys and the TIER supplied routers.
 x| This is a radio link that uses the cheap Wi-Fi boxes of a home, but reaches hundreds of kilometers. | pietro | we have successfully used inexpensive WiFi equipment to establish links at 279 km and 382 km | w:Long-range Wi-Fi | Outdoor point-to-point arrangements, through use of directional antennas, can be extended with many kilometers between stations
@@ -408,7 +457,9 @@ t| made
 s| The right antennas could not be bought in Venezuela. | pietro | High gain antennas for the 2.4 GHz band were not available in Venezuela.
 s| So for a first link of 279 kilometers, in 2006, Ermanno Pietrosemoli's team used old satellite dishes, one of them from a neighbor. | pietro | Back home I found a 2.75 m parabolic central fed mesh antenna at a neighbor’s house.
 s| The aim was cheap internet for places that no cable reaches. | isoc-ven | Bringing Internet to Venezuela’s Remote Regions
+p| 2
 <| wireless-network | The radio boxes were ordinary Wi-Fi boxes made for the home. | pietro | the popular Linksys WRT54G wireless routers
+<| antenna: electric-dish-antenna | A big curved dish gathers the weak radio waves that come from the other mountain. | pietro | After dismounting and reassembling the parabolic mesh dish, we changed the feed for one that works at 2.4 GHz
 
 @net-rooms-own-battery | Server with its own battery | 2005 | In use since 2005, shown in April 2009 | California, US | comp | Each computer in a great computer room has a small battery of its own, in place of one huge battery for all.
 a| A battery in every computer
@@ -421,9 +472,14 @@ d| google-photos | "Google uncloaks once-secret server" (Stephen Shankland, CNET
 t| made
 s| With one big battery, the current is changed there and back, and some is lost each time. | google-server | the AC power is inverted to DC to store in the batteries, then turned back to AC for the server power supply
 s| The firm had kept it secret for years, and those who ran other computer rooms were surprised. | google-uncloaks | by the fact that the company has kept it secret for years
+p| 3
 <| steady-current: lead-battery | The spare power sits in what seem to be closed lead batteries. | google-photos | The batteries used seem to be gel sealed lead acid units.
+<| program-control: processor | Two processors do the work of the server. | google-uncloaks | It had two processors, two hard drives, and eight memory slots
+<| lasting-data: hard-disk | Two hard disks keep the data. | google-uncloaks | It had two processors, two hard drives, and eight memory slots
 
-@net-rooms-hot-water-computer | Aquasar, a computer cooled with hot water | 2010 | 2010 | Zurich, Switzerland | comp | Water at 60 degrees cools the chips, comes out warmer, and then heats the building.
+@net-rooms-hot-water-computer | Hot-water cooling for computers | 2010 | 2010 | Zurich, Switzerland | comp | Water at 60 degrees cools the chips, comes out warmer, and then heats the building.
+a| Aquasar, a computer cooled with hot water
+e| Aquasar
 =| aquasar-phys | cooled with up to 60 degrees C warm water
 x| Aquasar is a supercomputer, a very fast computer, and hot water keeps its chips from getting too hot. | w:Aquasar | is a supercomputer (a high‑performance computing system) prototype | w:Aquasar | the Aquasar uses hot water to achieve its great computing efficiency
 x| Chips give off a lot of heat, and most computer rooms cool them with cold air or chilled water, which is expensive. | warm-water | they are generating even more heat, a problem that data centers generally address expensively with air conditioning and chilled-liquid cooling systems
@@ -434,10 +490,13 @@ t| made
 s| A chip may get as hot as 85 degrees, so hot water is cold enough. | warm-water | 60-degree-C distilled water can keep microprocessors below their limit of 85 degrees C
 s| No machine has to make cold. It took half the electricity of one cooled with cold water. | warm-water | without chillers, cutting energy costs in half | warm-water | it uses half the electricity of a supercomputer cooled with cold water
 s| The heat goes into the heating of the university. | aquasar-phys | kilowatts of thermal power are fed into the ETH Zurich's building heating system
-<| net-rooms-hair-channels | Hot water can cool a chip only in very fine channels that lie right on it. | aquasar-phys | micro-channel liquid coolers which are attached directly to the processors, where most heat is generated
+p| 2
+<| net-rooms-hair-channels | Hot water cools a chip well only when it flows right on it, in very fine channels or in tiny jets. | aquasar-phys | micro-channel liquid coolers which are attached directly to the processors, where most heat is generated | jetcool-and-flex-1070 | using jet impingement to achieve low thermal resistance ... JetCool’s architecture supports warm-water cooling (>60 °C inlet)
+<| power-heat-exchanger | The water that comes back hot gives its heat to the heating pipes of the building here. | w:Aquasar | The warm water is then cooled back down via a heat exchanger ... transferred heat then gets directly used into the heating system
 
-@net-rooms-church-heat | Data center under a church in Helsinki | 2010 | 2010 | Helsinki, Finland | comp | Computers stand in a rock cave under a cathedral, and their heat goes into the hot-water pipes of the city.
+@net-rooms-church-heat | Data center that heats a town | 2010 | 2010 | Helsinki, Finland | comp | Computers stand in a rock cave under a cathedral, and their heat goes into the hot-water pipes of the city.
 a| Computers under a church heat the town
+e| the data center under a cathedral in Helsinki
 =| helsinki | developed in a cavern underneath Helsinki's historic Uspenski Cathedral
 x| This is a data center, a room full of computers, in an old bomb shelter under a cathedral in Helsinki. | w:Data center | dedicated to housing computer equipment | helsinki-green | The former WW2 bomb shelter in Helsinki | helsinki | developed in a cavern underneath Helsinki's historic Uspenski Cathedral
 x| Computers get hot and must be cooled, and here that heat is not thrown away. | helsinki-green | cold seawater pipes that will cool the equipment | helsinki-green | The system will recycle heat from the data center's computers
@@ -447,10 +506,13 @@ d| helsinki-green | contributing to the town’s heating system, powered by Finn
 t| made
 s| Cold sea water takes the heat out of the room. | helsinki | incorporates sea-water cooling and district heating
 s| The next one was made ten times as big, to warm up to 2,000 houses. | helsinki | the waste heat it produces will be enough to heat up to 2,000 single-family houses in Helsinki
+p| 2
 <| freezing-machine | A heat pump, which is a fridge turned round, lifts the heat until it is hot enough for the pipes. | helsinki | the waste heat produced by the servers is piped via a heat pump into the district heating network
-<| computer | The computers give off the waste heat, like a stove, that warms the town. | helsinki | the waste heat produced by the servers is piped via a heat pump
+<| any-computer: stored-program | The computers give off the waste heat, like a stove, that warms the town. | helsinki | the waste heat produced by the servers is piped via a heat pump | w:Manchester Baby | describing that computer architecture, still used in almost all computers
 
-@net-rooms-paper-mill | Computers cooled by an old paper mill's tunnel | 2011 | September 2011 | Hamina, Finland | comp | Sea water runs through a tunnel cut for a paper mill and cools a building full of computers.
+@net-rooms-paper-mill | Seawater cooling for a data center | 2011 | September 2011 | Hamina, Finland | comp | Sea water runs through a tunnel cut for a paper mill and cools a building full of computers.
+a| Computers cooled by an old paper mill's tunnel
+e| the data center in an old paper mill in Hamina
 =| hamina-open | whose cooling system uses cold water from the Baltic Sea to save electricity
 x| This is a data center, a building full of computers, that Google opened in Hamina in Finland and cools with sea water. | w:Data center | is a facility (typically a building or room) dedicated to housing computer equipment | hamina-open | Google has launched a $200m data center in Hamina, Finland, whose cooling system uses cold water from the Baltic Sea
 x| Computers give off heat, and cooling them can take a lot of electricity; cold sea water saves some of it. | w:Data center | due to its cooling, which can account for over 30% of electricity consumption at enterprise sites | hamina-open | uses cold water from the Baltic Sea to save electricity
@@ -460,11 +522,13 @@ d| hamina-open | September 12, 2011
 t| made
 s| The tunnel was already under the mill when it was sold. | hamina-open | a massive tunnel for seawater intake was already under the mill when Google bought it
 s| A tractor could drive through it. | hamina | a quarter-mile long seawater tunnel that could fit a tractor through it
+p| 2
 <| titanium | Sea water eats most metals, so the plates that pass the heat on are of titanium. | hamina | seawater is corrosive, so we used fiberglass-reinforced piping and titanium plates in our sea water exchanges
 <| glass-plastic | The pipes are of plastic with glass thread, which salt does not harm. | hamina | seawater is corrosive, so we used fiberglass-reinforced piping
 
-@net-rooms-balloon-net | Project Loon, internet by balloon | 2013 | June 2013 | Tekapo, New Zealand | word | Balloons twice as high as airliners pass the internet on to the ground.
+@net-rooms-balloon-net | Internet from high balloons | 2013 | June 2013 | Tekapo, New Zealand | word | Balloons twice as high as airliners pass the internet on to the ground.
 a| Internet from a balloon
+e| Project Loon
 =| loon-blog | balloons, carried by the wind at altitudes twice as high as commercial planes, to beam Internet access to the ground
 x| Project Loon was a plan to bring the internet to far places with big balloons that float very high. | loon-x | bringing internet access to rural, remote, and underserved areas using a system of balloons
 x| Two out of three people on earth had no fast internet that they could pay for. | loon-blog | for 2 out of every 3 people on earth, a fast, affordable Internet connection is still out of reach
@@ -474,12 +538,16 @@ t| made
 s| They go up or down until they find a wind that blows the right way. | loon-blog | we can move the balloons up or down to catch the winds we want them to travel in
 s| The first person to use it, the farmer Charles Nimmo, was online for 15 minutes until the balloon had sailed past. | loon-ap | Nimmo got the Internet for about 15 minutes before the balloon transmitting it sailed on past.
 s| In 2020 they served people in Kenya, but it did not pay its way, and in 2021 the work ended. | loon-x | the path to commercial viability proved much longer and riskier than hoped | loon-x | So in 2021, Loon’s journey came to an end.
-<| hydrogen-balloon | It is a closed bag of light gas that floats, and the gas here is helium. | loon-ap | the flimsy heliumfilled inflatables beam the Internet down to earth
+p| 4
 <| polyethylene | The skin is a thin film of the plastic of shopping bags. | loon-x | polyethylene balloon was built to survive for hundreds of days | loon-ap | made of plastic films similar to grocery bags
-<| solar-panel | Solar panels that hang below the balloon turn sunlight into the current it runs on. | loon-ap | scavenging power from card table-sized solar panels that dangle below
+<| steady-current: solar-panel | Solar panels that hang below the balloon turn sunlight into the current it runs on. | loon-ap | scavenging power from card table-sized solar panels that dangle below
+<| lifting-gas: chemistry-helium | Helium is lighter than air, so it carries the balloon up. | loon-ap | the flimsy heliumfilled inflatables beam the Internet down to earth
+<| antenna: patch-antenna | A flat antenna on the ground catches the signal of the balloon high above. | w:Loon LLC | The prototype ground stations used a Ubiquiti Networks 'Rocket M5' radio and a custom patch antenna to connect to the balloons
+<| grew out of: hydrogen-balloon | It is a closed bag of light gas that floats, and the gas here is helium. | loon-ap | the flimsy heliumfilled inflatables beam the Internet down to earth
 
-@net-rooms-sea-bed | Project Natick, an undersea data center | 2018 | 2018 to 2020 | Orkney, Scotland | comp | A steel tube with 864 computers lies on the sea floor for two years, and nobody goes in.
+@net-rooms-sea-bed | Undersea data center | 2018 | 2018 to 2020 | Orkney, Scotland | comp | A steel tube with 864 computers lies on the sea floor for two years, and nobody goes in.
 a| Computers on the bottom of the sea
+e| Project Natick
 =| natick | the water-tight steel tube that encased the Northern Isles’ 864 servers and related cooling system infrastructure
 x| Project Natick was a test by Microsoft: a data center, which is a store of computers, closed up in a steel tube on the sea floor. | natick | Microsoft's Project Natick team deployed the Northern Isles datacenter 117 feet deep to the seafloor | natick | the water-tight steel tube that encased the Northern Isles' 864 servers
 x| More than half of all people live near a coast, so computers in the sea would be close to them and answer fast. | natick | More than half the world's population lives within 120 miles of the coast | natick | data would have a short distance to travel
@@ -489,8 +557,11 @@ t| made
 s| They broke down eight times less often than the same machines on land. | natick | The servers in the underwater datacenter were eight times more reliable than those in a replica datacenter on land.
 s| The tube was filled with dry nitrogen, and nobody could bump into anything. The team thinks that this helped. | natick | corrosion from oxygen and humidity, temperature fluctuations and bumps and jostles from people | natick | We left it filled with dry nitrogen, so the environment is pretty benign in there
 s| It came up covered with barnacles and sea anemones. | natick | coated in algae, barnacles and sea anemones
-<| modern-submarine | Its cooling with sea water was taken over from submarines. | natick-sub | Naval Group adapted a heat-exchange process commonly used for cooling submarines to the underwater datacenter
+p| 3
 <| net-rooms-rack | Inside stood twelve racks of computers. | natick | remove 12 racks of servers and related cooling system infrastructure
+<| optical-fibre | A cable with glass fibers joins the computers on the sea floor to the shore. | natick-sub | retrieved a cable containing the fiber optic and power wiring from the seafloor
+<| power-heat-exchanger | Cold sea water runs through radiators behind the computers and carries their heat away. | natick-sub | The system pipes seawater directly through the radiators on the back of each of the 12 server racks | natick-sub | Naval Group adapted a heat-exchange process commonly used for cooling submarines to the underwater datacenter
+<| helped by: modern-submarine | Its cooling with sea water was taken over from submarines. | natick-sub | Naval Group adapted a heat-exchange process commonly used for cooling submarines to the underwater datacenter
 
 @net-rooms-pool-heat | Computers that warm a swimming pool | 2023 | March 2023 | Exmouth, England | comp | A computer the size of a washing machine sits in oil and warms the water of a public pool.
 =| pool | using the heat generated by a “washing-machine-sized” server rig to heat the water in Exmouth Leisure Centre’s 25-meter (82 foot) public swimming pool
@@ -500,8 +571,10 @@ x| A pool costs a lot to heat: 65 leisure centers in Britain had closed since 20
 d| pool-yahoo | A public swimming pool in Devon is being heated by the warmth generated from a data centre | pool-yahoo | Tue, March 14, 2023
 d| pool-yahoo | warm the water in the pool at Exmouth Leisure Centre
 t| made
-s| The oil takes up the heat and passes it to the pool. | pool | submerged in mineral oil which absorbs the heat, then a heat exchanger transfers the warmth to a swimming pool
+s| The oil takes up the heat and passes it to the pool. A public pool in Paris had been partly heated by servers in an oil bath since May 2017. | pool | submerged in mineral oil which absorbs the heat, then a heat exchanger transfers the warmth to a swimming pool | observatoire-des-1110 | un bain d’huile dans lequel sont plongés les serveurs informatiques ... pour une mise en service fin mai 2017.
 s| It keeps the pool warm by itself for more than half of the time. | pool | it is able to keep the water at a comfortable 86ºF roughly 60 percent of the time
 s| The firm that owns the computer sells its work to others, and pays the pool back for the electricity. | pool | charging its commercial customers for computing power and hosting | pool | The pool is even reimbursed for the electricity costs of running the server
 s| The man who runs the pool had feared that its energy bills would rise by 100,000 pounds that year. | pool-yahoo | he had been expecting its energy bills to rise by £100,000 this year
+p| 2
 <| net-rooms-computer-bath | The computer works while it lies in a liquid that carries no current. | pool | the internal components are submerged in mineral oil which absorbs the heat
+<| power-heat-exchanger | The hot oil flows through it and gives its heat to the pool water without mixing. | pool | a heat exchanger transfers the warmth to a swimming pool full of cold water

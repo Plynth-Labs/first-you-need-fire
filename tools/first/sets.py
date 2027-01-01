@@ -48,7 +48,7 @@ FACTS = {"laptop": ("One of the first could fold shut. Another ran on a battery.
          "khipu": ("People keep numbers in knots on hanging strings.", None), "ship-mill": ("Two boats are moored in the river with a water wheel between them, and they grind the city's grain.", None),
          "roman-reaper": ("An animal pushes a box on wheels, and teeth on its front edge tear off the ears of grain.", None)}
 YEARS = {"match": (1827, [("stockton-walker", "By 1827 John Walker was selling these")])}      # on sale in 1827; the tree has the first trials
-REAL = {"missed-carry-wheels": "drawn in Germany in 1623, working by 1645", "missed-hill-glider": "1891, the first glides made again and again"}
+REAL = {"missed-hill-glider": "1891, the first glides made again and again"}
 MISS = {"missed-pendulum-clock": "The thought that a hanging weight keeps almost the same time for every small swing."}
 # the end of a round tells the first line of a record's story. Two records got a new first line for the guided trips; the round keeps the line that was read and played
 LINE = {"su-song-clock": "It was twelve meters high", "east-asia-striking-water-clock": "Jang Yeong-sil, who built it"}

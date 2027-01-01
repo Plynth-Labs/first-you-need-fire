@@ -11,6 +11,8 @@
                                            Must have the web. Run it when a w: source is new. --again: open the old ones too
   build.py page [--draft]                  write site/history: index.html (names, years and links) and d/ (one file per field, and the words to search)
                                            --draft: leave out links to records, and sources, that are not there, and list them
+  build.py explore FILE all              the same with every judged thing in it, so that the search of the toy opens each of them
+  build.py explore FILE                    write FILE (explore.json) from the records that open into parts and ways; "aside" in place of FILE lists the links that are no parts
   build.py trips                           check the guided trips (tree/trips.yaml): stops, links and subjects
   build.py count                           inventions, links, sources
 """
@@ -52,7 +54,7 @@ plank-house maple-sugar bent-box snow-house cherokee-paper lacrosse-rules gut-co
 # The Arctic file goes round the whole pole. Its records from Greenland, Canada and Alaska stand under "The Americas"; those from Norway, Sweden,
 # Finland and Russia have no shelf of their own region, so each stands under its subject.
 OLD_NORTH = {"far-north-two-skis": "land-travel", "far-north-drum": "music-art", "far-north-sled-house": "land-travel", "far-north-ice-tunnels": "food-land",
-             "far-north-houses-on-piles": "stone-build", "far-north-ice-hotel": "stone-build", "far-north-moving-church": "stone-build"}
+             "far-north-houses-on-piles": "stone-build", "far-north-ice-hotel": "stone-build"}
 
 
 def shelf_of(n):
@@ -138,9 +140,10 @@ def points(text, where, bad):
 
 
 def kind_of(text):
-    """The first part of a '<|' line: (earlier id, does it say 'grew out of', the shared need that the earlier thing fills there)."""
+    """The first part of a '<|' line: (earlier id, why it is no part: 'grew out of', 'helped by', 'made for', 'in place of' or '', the shared need that the earlier thing fills there)."""
+    import explore
     k, _, i = (x.strip() for x in text.rpartition(":"))
-    return i, k == "grew out of", "" if k == "grew out of" else k
+    return (i, k, "") if k in explore.ASIDE else (i, "", k)
 
 
 def number_of(i, f):
@@ -197,6 +200,10 @@ def read_file(f, bad):
         elif k == "=": cur["whatc"] += cites(p, where, bad)
         elif k == "d": cur["dates"] += cites(p, where, bad)
         elif k == "a": cur["also"] = p[0]
+        elif k == "e": cur["eg"] = p[0]
+        elif k == "E":
+            if len(p) != 2: bad.append(f"{where}: E needs the id of the invention that this is an example of, and how a sentence says the example")
+            else: cur["of"], cur["eg"] = p
         elif k == "x": cur["tell"].append(dict(t=p[0], c=cites(p[1:], where, bad), at=where))
         elif k == "s": cur["story"].append(dict(t=p[0], c=cites(p[1:], where, bad), at=where))
         elif k == "?": cur["doubt"].append(dict(t=p[0], c=cites(p[1:], where, bad), at=where))
@@ -208,8 +215,8 @@ def read_file(f, bad):
         elif k == "<":
             if len(p) < 2: bad.append(f"{where}: a link needs an id and a reason")
             else:
-                i, grew, need = kind_of(p[0])
-                cur["needs"].append(dict(f=i, w=p[1], c=cites(p[2:], where, bad), at=where, old=number_of(cur["id"], i) in unsorted(), grew=grew, need=need))
+                i, aside, need = kind_of(p[0])
+                cur["needs"].append(dict(f=i, w=p[1], c=cites(p[2:], where, bad), at=where, old=number_of(cur["id"], i) in unsorted(), aside=aside, grew=aside == "grew out of", need=need))
         elif k == "~":
             if len(p) < 2: bad.append(f"{where}: a link needs an id and a reason")
             else: cur["wants"].append(dict(f=p[0], w=p[1], c=cites(p[2:], where, bad), at=where))
@@ -224,6 +231,18 @@ def read_file(f, bad):
         elif k == "C": cur["charts"].append(p)
         elif k == "t": cur.setdefault("sort", []).append(p[0])
         elif k == "K": cur["joins"].append(p[0])
+        elif k == "o":      # a part that only some ways of the thing ask for: o| part | other part (= its ways) | why | source | quote
+            if len(p) < 3: bad.append(f"{where}: o needs the part, the other part that asks for it (and '= way, way' when only these ways of it do), and a reason")
+            else:
+                of, _, by = (x.strip() for x in p[1].partition("="))
+                cur.setdefault("only", []).append(dict(part=p[0], of=of, ways=[x.strip() for x in by.split(",") if x.strip()], w=p[2], c=cites(p[3:], where, bad), at=where))
+        elif k == "u":      # what a part is for in this thing, when that is not the first problem that it answers: u| part | problem
+            if len(p) != 2: bad.append(f"{where}: u needs the part, and the problem that it answers in here")
+            else: cur.setdefault("use", []).append(dict(part=p[0], problem=p[1], at=where))
+        elif k == "p":
+            if cur.get("parts") is not None: bad.append(f"{where}: 'p|' stands once")
+            cur["parts"] = " ".join(p[0].split())
+            cur["partsnote"] = dict(w=p[1] if len(p) > 1 else "", c=cites(p[2:], where, bad))
         else: bad.append(f"{where}: unknown mark {k!r}")
     return nodes
 
@@ -235,7 +254,26 @@ def read(field=None, bad=None):
     nodes = [n for f in files for n in read_file(f, bad)]
     if fatal and bad:
         raise SystemExit("\n".join(bad))
-    return sorted(nodes, key=lambda n: (n["y"], n["id"]))
+    nodes = sorted(nodes, key=lambda n: (n["y"], n["id"])); at = {n["id"]: n for n in nodes if not n.get("of")}
+    for n in nodes:      # a record with an 'E|' line is no invention of its own: it stands as an example in the record that it names
+        if not n.get("of"): continue
+        if n["of"] in at: at[n["of"]].setdefault("cases", []).append(n)
+        elif not field: bad.append(f"{n['at']}: {n['id']} is an example of {n['of']}, which is no record, or an example itself")
+        for what, k in (("'<|'", "needs"), ("'~|'", "wants"), ("'P|'", "inside"), ("'$|'", "prices"), ("'C|'", "charts"), ("'K|'", "joins"), ("'W|'", "wait")):
+            if n[k]: bad.append(f"{n['at']}: {n['id']} is an example, and carries no {what} line; it stands on the invention, when its source holds it")
+    if fatal and bad:
+        raise SystemExit("\n".join(bad))
+    return [n for n in nodes if not n.get("of")]      # not at.values(): that would hide a record that is there twice
+
+
+def cases(nodes):
+    """The records that are examples of these."""
+    return [c for n in nodes for c in n.get("cases", [])]
+
+
+def moved(nodes):
+    """{the id of an example: the id of its invention}, so that every old address opens."""
+    return {c["id"]: n["id"] for n in nodes for c in n.get("cases", [])}
 
 
 def index(skip):
@@ -303,6 +341,8 @@ def claims(n):
         yield "disputed", s["t"], s["c"], s["at"]
     for l in n["needs"] + n["wants"]:
         yield "link", f"{l['f']}: {l['w']}", l["c"], l["at"]
+    for l in n.get("only", []):
+        yield "condition", f"{l['part']}: {l['w']}", l["c"], l["at"]
     for l in n["inside"]:
         yield "part", f"{l['f']}: {l['w']}", l["c"], l["at"]
     for g in n["prices"]:
@@ -402,8 +442,18 @@ def check(nodes, quotes=True, field=None, strict=False, bad=None):
         if f not in FIELDS and f not in MORE: bad.append(f"f-{f}.txt: no such field")
         check_sources(f, bad, warn, strict)
     some, quotes = (quotes, False) if isinstance(quotes, set) else (set(), quotes)      # a set: only the quotes of these records are looked for
+    for n in cases(nodes):      # an example: its words and quotes are looked at like all others, and it has no links
+        at, me = n["at"], n["id"]
+        if me in ids: bad.append(f"{at}: {me} is there twice")
+        if not n["dates"]: bad.append(f"{at}: {me} has no source for its date")
+        if not n["eg"] or re.search(r"[<>|]|\.$|\s\s", n["eg"]): bad.append(f"{at}: {me}: 'E|' ends with how a sentence says the example, in a few words with no stop")
+        bad += check_sort(n)
+        for what, words, cs, w in claims(n):
+            todo += [(n["field"], r, q, w2, me in some) for r, q, w2 in cs]
+            if strict and not cs: bad.append(f"{w}: {me}: no source for this {what}: {words[:70]}")
     for n in nodes:
         at, me = n["at"], n["id"]
+        if n.get("eg", "x") == "" or re.search(r"[<>|]|\.$|\s\s", n.get("eg", "")): bad.append(f"{at}: {me}: 'e|' says the example as a sentence does, in a few words with no stop")
         if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", me): bad.append(f"{at}: {me!r}: an id is small letters, digits and single dashes")
         if n["line"] not in lanes: bad.append(f"{at}: unknown lane {n['line']!r}; use one of {', '.join(k for k, _ in LINES)}")
         if n["y"] > today: bad.append(f"{at}: {me} is dated after today; this is history")
@@ -465,7 +515,11 @@ def check(nodes, quotes=True, field=None, strict=False, bad=None):
             elif what == "explanation" and sentences(words) > 1: bad.append(f"{w}: {me}: an 'x|' line is one sentence: {words[:70]}")
             m = NO_WORDS.search(words)
             if m: bad.append(f"{w}: {me}: house style, take out {m[0]!r}")
-    if common and (year := {**{i: v[0] for i, v in others.items()}, **{i: n["y"] for i, n in ids.items()}}): bad += shared.check(common, year, None if field else shared.users(nodes))
+    if common and (year := {**{i: v[0] for i, v in others.items()}, **{i: n["y"] for i, n in ids.items()}}): bad += shared.check(common, year, *((None, None) if field else (shared.users(nodes), shared.onward(nodes), {l["need"] for n in nodes if n.get("parts") for l in n["needs"]})))
+    import explore
+    bad += [b for n in nodes for b in explore.check_one(n)] if field else explore.check(nodes, common)
+    import made
+    if not field: bad += made.check(ids, common)
     todo += [("needs", r, q, w, bool(some)) for d in common.values() for _, _, cs, _ in shared.claims(d) for r, q, w in cs]
     unused = {}
     for fld, r, q, w, one in todo:
@@ -490,14 +544,14 @@ def check(nodes, quotes=True, field=None, strict=False, bad=None):
                 elif far > 3000 + len(q): warn.append(f"{w}: the parts of this quote are {far} letters apart; do they belong together?")
             except Exception as e:
                 bad.append(f"{w}: {r}: {str(e)[:200]}")
-    for f in ([field] if field else sorted({n["field"] for n in nodes})) + (["needs"] if common else []):
+    for f in ([field] if field else sorted({n["field"] for n in nodes + cases(nodes)})) + (["needs"] if common else []):
         for i in sorted(set(S.sources(f)) - unused.get(f, set())): warn.append(f"src/{f}.yaml: {i} is not used")
     import missed
     bad += missed.guard(nodes)      # a thing that was never built stays out of the true tree
     if not field:
         whole(nodes, ids, bad)
         have = {number_of(n["id"], l["f"]) for n in nodes for l in n["needs"]}
-        lost = closed_sorts() - {number_of(n["id"], "") for n in nodes}
+        lost = closed_sorts() - {number_of(n["id"], "") for n in nodes + cases(nodes)}
         if TREE == S.ROOT / "tree": bad += [f"unsorted-kinds.txt: {x} is no record of the tree; take the number out" for x in sorted(lost)]
         if TREE == S.ROOT / "tree": bad += [f"unsorted.txt: {x} is no '<|' link of the tree; take the number out" for x in sorted(unsorted() - have)]
     return bad, warn, later
@@ -560,8 +614,8 @@ def cite_report(nodes):
 
 def count(nodes):
     links = [l for n in nodes for l in n["needs"] + n["wants"]]
-    refs = {S.address(r, n["field"]) for n in nodes for _, _, cs, _ in claims(n) for r, _, _ in cs}
-    return dict(inventions=len(nodes), links=len(links), made_it_possible=sum(not l["old"] for n in nodes for l in n["needs"]), grew_out_of=sum(l["grew"] for n in nodes for l in n["needs"]), by_shared_need=sum(bool(l["need"]) for n in nodes for l in n["needs"]), why_wanted=sum(len(n["wants"]) for n in nodes), not_sorted=sum(l["old"] for n in nodes for l in n["needs"]), links_with_source=sum(1 for l in links if l["c"]), links_our_reading=sum(1 for l in links if not l["c"]),
+    refs = {S.address(r, n["field"]) for n in nodes + cases(nodes) for _, _, cs, _ in claims(n) for r, _, _ in cs}
+    return dict(inventions=len(nodes), examples_folded=len(cases(nodes)), examples_named=sum(bool(n.get("eg")) for n in nodes), links=len(links), made_it_possible=sum(not l["old"] for n in nodes for l in n["needs"]), grew_out_of=sum(l["grew"] for n in nodes for l in n["needs"]), by_shared_need=sum(bool(l["need"]) for n in nodes for l in n["needs"]), why_wanted=sum(len(n["wants"]) for n in nodes), not_sorted=sum(l["old"] for n in nodes for l in n["needs"]), links_with_source=sum(1 for l in links if l["c"]), links_our_reading=sum(1 for l in links if not l["c"]),
                 sources=len(refs), encyclopedia=sum(r.startswith("w:") for r in refs), disputed=sum(bool(n["doubt"]) for n in nodes), waits=sum(bool(n["wait"]) for n in nodes),
                 joined_to_deep_chains=sum(len(n["joins"]) for n in nodes), deep_chains=len({j.split("/")[0] for n in nodes for j in n["joins"]}))
 
@@ -608,9 +662,10 @@ def titles():
 
 
 def wiki(nodes, never=()):
-    """Every Wikipedia source of the records, and of the things that were never built."""
-    import missed
-    return sorted({r for ns, f in ((nodes, claims), (never, missed.claims)) for n in ns for _, _, cs, _ in f(n) for r, _, _ in cs if r.startswith("w:")})
+    """Every Wikipedia source of the records, of the shared needs, of the things that were never built, and of the stories of once.txt."""
+    import missed, shared
+    return sorted({r for ns, f in ((nodes + cases(nodes), claims), (shared.read([]).values(), shared.claims), (never, missed.claims)) for n in ns for _, _, cs, _ in f(n) for r, _, _ in cs if r.startswith("w:")}
+                  | {r for o in missed.once([]) for L in [*o["story"], o["doubt"]] for x in L for r, _, _ in x["c"] if r.startswith("w:")})      # the stories of once.txt too
 
 
 def web():
@@ -681,11 +736,18 @@ def number(t):
 def search_words(n):
     """Words that a person may type for this record and that its name, place and headline do not hold."""
     import american
-    t = " ".join([american.ALSO.get(n["id"], ""), n["also"], *(s["t"] for s in n["tell"]), *(s["t"] for s in n["story"]), *(s["t"] for s in n["doubt"]), *(l["w"] for l in n["needs"] + n["wants"])])
+    egs = [n.get("eg", "")] + [" ".join([c["name"], c["also"], c["where"], c["what"], *(s["t"] for s in c["tell"] + c["story"])]) for c in n.get("cases", [])]
+    t = " ".join([american.ALSO.get(n["id"], ""), n["also"], *egs, *(s["t"] for s in n["tell"]), *(s["t"] for s in n["story"]), *(s["t"] for s in n["doubt"]), *(l["w"] for l in n["needs"] + n["wants"])])
     seen = set(re.findall(r"[\w'.+-]+", f"{n['name']} {n['where']} {n['what']}".lower()))
     out = dict.fromkeys(w.strip(".'-") for w in re.findall(r"[\w'.+-]+", t))
     words = " ".join(w for w in out if len(w) > 2 and w.lower() not in COMMON and w.lower() not in seen)
-    return f"{n['also']} {words}" if n["also"] else words       # the older name stands first and whole, so that Find knows it as it was
+    own = " ".join(x for x in [n["also"], n.get("eg", ""), *(c["name"] for c in n.get("cases", []))] if x)
+    return f"{own} {words}" if own else words       # the older name stands first and whole, so that Find knows it as it was
+
+
+def own_names(n):
+    """The examples by name, so that Find puts the page first for a person who types one of them: Wikipedia, the Walkman."""
+    return list(dict.fromkeys(x for x in [n.get("eg", ""), *(c["eg"] for c in n.get("cases", []))] if x))
 
 
 def famous_words(n):
@@ -707,6 +769,8 @@ def out(nodes):
     turns = models()
     ch, li, fi = chains(), {k: i for i, (k, _) in enumerate(LINES)}, {k: i for i, k in enumerate(FIELDS)}
     at, core, parts, t = {n["id"]: i for i, n in enumerate(nodes)}, [], {}, threads()
+    import explore, made, says, shared
+    ids, needs_, F = {n["id"]: n for n in nodes}, shared.read([]), says.forms(nodes); above = explore.problems(needs_)
     for f in {shelf_of(n) for n in nodes}:
         table, recs = {}, {}
 
@@ -718,6 +782,9 @@ def out(nodes):
         for n in [n for n in nodes if shelf_of(n) == f]:
             r = dict(w=n["when"], p=n["where"], t=n["what"], c=refs(n["whatc"]), d=refs([c for c in n["dates"]]))
             if n["also"]: r["l"] = n["also"]
+            if n.get("eg"): r["e"] = n["eg"]
+            if n.get("cases"): r["f"] = [[c["eg"], c["when"], c["where"], " ".join(s["t"] for s in c["tell"]) or c["what"], refs([x for s in c["tell"] for x in s["c"]] or c["whatc"], c["field"]),
+                                          " ".join(s["t"] for s in c["story"] + c["doubt"]), refs([x for s in c["story"] + c["doubt"] for x in s["c"]] + c["dates"], c["field"]), pics.get(c["id"]) or draws.get(c["id"]) or 0, c["id"]] for c in n["cases"]]
             if n["tell"]: r["x"] = [[s["t"], refs(s["c"])] for s in n["tell"]]
             if n["story"]: r["s"] = [[s["t"], refs(s["c"])] for s in n["story"]]
             if n["doubt"]: r["q"] = [[s["t"], refs(s["c"])] for s in n["doubt"]]
@@ -737,13 +804,14 @@ def out(nodes):
             if n["id"] in pics: r["g"] = pics[n["id"]]
             if n["id"] in draws: r["v"] = draws[n["id"]]
             if n["id"] in turns: r["z"] = turns[n["id"]]
+            if j := made.packed(n, ids, needs_, F, above, at): r["j"] = j      # what it is made from, and the problem that it answers
             recs[n["id"]] = r
         parts[f] = dict(s=[list(x) for x in table], r=recs)
     for n in nodes:
         short = re.sub(r"^About ", "", re.sub(r"^Between (?:about )?(.+?) and ", r"\1 to ", n["when"]))
         approx = n["when"].startswith(("About", "Between")) or "century" in n["when"]
         core.append([n["id"], n["name"], n["y"], short, li["soft" if n["id"] in PROGRAMS else n["line"]], fi[shelf_of(n)], int(approx), [at[l["f"]] for l in n["needs"]], *([[at[l["f"]] for l in n["wants"]]] if n.get("wants") else [])])
-    parts["words"] = [[n["where"], n["what"], search_words(n), *([number(n["wait"]["n"]), n["wait"]["t"]] if n["wait"] else [])] for n in nodes]
+    parts["words"] = [[n["where"], n["what"], search_words(n), *([number(n["wait"]["n"]), n["wait"]["t"]] if n["wait"] else [0, ""] if own_names(n) else []), *([own_names(n)] if own_names(n) else [])] for n in nodes]
     parts["names"] = [famous_words(n) for n in nodes]
     for th in t["threads"]:
         for s in th["steps"]:
@@ -757,7 +825,7 @@ def out(nodes):
     if set(american.ALSO) - set(at): raise SystemExit(f"ALSO in american.py: no {', '.join(sorted(set(american.ALSO) - set(at)))}")
     if lost: raise SystemExit(f"threads.yaml, waits: no long wait on {', '.join(lost)}")
     links = sum(len(n["needs"]) + len(n["wants"]) for n in nodes)
-    refs_all = {S.address(r, n["field"]) for n in nodes for _, _, cs, _ in claims(n) for r, _, _ in cs}
+    refs_all = {S.address(r, n["field"]) for n in nodes + cases(nodes) for _, _, cs, _ in claims(n) for r, _, _ in cs}
     return dict(n=core, lines=[v for _, v in LINES], rows=[[v, [li[k] for k in ks.split()]] for v, ks in ROWS], off=[at[n["id"]] for n in nodes if n["line"] == "war" or n["field"] in NOT_DRAWN], fields=[[k, v] for k, v in FIELDS.items()], groups=shelf(), ages=[[b, c, d, e] for _, b, c, d, e in AGES],
                 from_=[a[0] for a in AGES], threads=t["threads"], start=t["start"], waits=[[at[i], number(first[i]["wait"]["n"]), first[i]["wait"]["t"]] for i in t["waits"]],
                 inside=[[at[i], c] for i, c in collections.Counter(l["f"] for n in nodes for l in n["inside"]).most_common() if c > 3],
@@ -807,10 +875,11 @@ def write_page(nodes, never=(), tours=()):
     core, parts = out(nodes)
     import american, says
     core["says"] = says.packed(nodes)
+    if moved(nodes): core["moved"] = moved(nodes)
     import shared
-    common, at = shared.read([]), {n["id"]: i for i, n in enumerate(nodes)}; order = list(common)
-    core["how"] = {at[n["id"]]: shared.signs(n, order) for n in nodes if any(l["grew"] or l["need"] for l in n["needs"])}
-    core["need"], parts["needs"] = shared.page(common, nodes, at, cite)
+    common, at = shared.read([]), {n["id"]: i for i, n in enumerate(nodes)}; order = [i for i, d in common.items() if not d.get("problem")]      # the places in core["need"], where no problem stands
+    core["how"] = {at[n["id"]]: shared.signs(n, order) for n in nodes if any(l["aside"] or l["need"] for l in n["needs"])}
+    core["need"], core["prob"], parts["needs"] = shared.page(common, nodes, at, cite)
     core["sorts"], core["sort"] = [[k, *v] for k, v in SORTS.items()], "".join(n["sort"][0][0] if n.get("sort") else "-" for n in nodes)      # one letter for each record: f, m, t, or - for a closed subject
     if tours:
         import trips
@@ -822,10 +891,10 @@ def write_page(nodes, never=(), tours=()):
     d.mkdir(exist_ok=True)
     for f in d.glob("*.js"): f.unlink()
     files = {k: f"T({json.dumps(k)},\"{squeeze(json.dumps(v, ensure_ascii=False, separators=(',', ':')))}\")" for k, v in parts.items()}
-    core["v"] = hashlib.sha1("".join(files[k] for k in sorted(files)).encode()).hexdigest()[:8]
+    core["v"] = hashlib.sha1("".join(k + json.dumps(parts[k], ensure_ascii=False) for k in sorted(parts)).encode()).hexdigest()[:8]      # of the words, not the packed bytes: two machines pack the same words differently
     for k, v in files.items(): (d / f"{k}.js").write_text(v)
     fonts = (Path(__file__).parent / "fonts.css").read_text()
-    html = (Path(__file__).parent / "page.html").read_text().replace("/*FONTS*/", fonts).replace("/*LOOK*/", (ROOT / "tools/look.css").read_text()).replace("/*SPELL*/{}", json.dumps(dict(sorted(american.FORMS.items(), key=lambda x: -len(x[0]))), separators=(",", ":"))).replace("/*DATA*/", squeeze(json.dumps(core, ensure_ascii=False, separators=(",", ":"))))
+    html = (Path(__file__).parent / "page.html").read_text().replace("/*FONTS*/", fonts).replace("/*LOOK*/", (ROOT / "tools/look.css").read_text()).replace("/*BAR*/", (ROOT / "tools/bar.js").read_text()).replace("/*SPELL*/{}", json.dumps(dict(sorted(american.FORMS.items(), key=lambda x: -len(x[0]))), separators=(",", ":"))).replace("/*DATA*/", squeeze(json.dumps(core, ensure_ascii=False, separators=(",", ":"))))
     html = re.sub(r"^[ \t]*/\*(?:(?!\*/).)*\*/[ \t]*\n", "", html, flags=re.S | re.M)      # the comments that stand on lines of their own are for us; a visitor need not fetch them
     (SITE / "index.html").write_text(html)
     size = sorted(len(v.encode()) for v in files.values())
@@ -841,7 +910,7 @@ def main(a):
         a = a[:i] + a[i + 2:]
         if field not in FIELDS and field not in MORE or not (TREE / f"f-{field}.txt").exists():
             raise SystemExit(f"no field {field!r}; the fields are: {', '.join([*FIELDS, *MORE])}")
-    cmd = a[0] if len(a) == 1 or a[:1] == ["check"] else ""
+    cmd = a[0] if len(a) == 1 or a[:1] == ["check"] or a[:1] == ["explore"] and len(a) in (2, 3) else ""
     some = set(a[1:])
     if cmd == "count":
         print(json.dumps(count(read()), indent=1))
@@ -867,6 +936,12 @@ def main(a):
               + ("The quotes of " + ", ".join(sorted(some)) + " were looked for. " if some else "No quote was looked for. " if closed else "")
               + ("FAILED" if bad else "PASSED") + (" (strict)" if strict else ""))
         return int(bool(bad))
+    elif cmd == "explore":
+        import explore, shared
+        nodes = read(); common = shared.read(bad := []); bad += explore.check(nodes, common)
+        if bad and not draft: raise SystemExit("\n".join("BAD " + b for b in bad))
+        if bad: print(f"draft: {len(bad)} wrong")
+        explore.main(nodes, common, a[1] if len(a) > 1 else "explore.json", a[2:] == ["all"])
     elif cmd == "cite":
         print(cite_report(read(field)))
     elif cmd == "plan":
