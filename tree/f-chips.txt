@@ -12,7 +12,9 @@ d| mm1 | By late summer of 1949 the detailed design of the Manchester Mark 1 was
 t| made
 s| Two special tubes were called A and C, and now there was one called B. | mm1 | In addition to the accumulator tube A and the control tube C, there was now a B tube to hold the B-lines
 s| The machine kept two such numbers on that tube. | mm1 | 2 modifier registers (B-lines, for modifying addresses in instructions)
+p| 2
 <| stored-program | The extra store changes the addresses inside orders that lie in the memory as numbers. | mm1 | for modifying addresses in instructions
+<| tube-memory | A Williams tube of its own held the numbers that were added to the addresses. | mm1 | B tube to hold the B-lines
 
 @chips-microprogram | Microcode (program inside a processor) | 1951 | 1951 | Manchester, England | comp | Each order of a computer is itself carried out by a list of still smaller orders.
 a| A tiny program inside the processor
@@ -24,9 +26,11 @@ d| hoi-micro | From July 9-12, 1951 the second English electronic computer confe
 t| made
 s| Maurice Wilkes had seen an American machine that was steered by a grid of small one-way valves, but each order could only play one fixed tune. | ph-control | only capable of producing a fixed sequence of eight pulses
 s| Back in Cambridge he saw that the control could be a small computer of its own. | ph-control | the solution was to turn the control unit into a computer in miniature by adding a second matrix
-s| For ten years it stayed mostly an idea on paper. | ph-control | remained primarily academic conjecture for a decade
+s| For years it stayed mostly an idea on paper, until Wilkes's group at Cambridge tested it in a working computer in 1957. | ph-control | remained primarily academic conjecture for a decade | mark-smotherman-561 | The Cambridge University group, including William Renwick and David Wheeler, went on to implement and test the first microprogrammed computer in 1957.
 s| Then IBM used it to let small and large machines obey the same orders. | ph-control | agreed to the 360 family of computers only because they were convinced that microprogramming made it feasible
-<| stored-program | The small orders lie in a store of their own and are read one after the other. | wilkes-53 | a suitable permanent rapid-access storage device in which the micro-programme can be held
+p| 2
+<| any-computer: stored-program | The small orders lie in a store of their own and are read one after the other. | wilkes-53 | a suitable permanent rapid-access storage device in which the micro-programme can be held
+<| ferrite-core | In the first computer built this way, small magnetic rings gave out the tiny orders one after the other. | cch-visit-1958 | carried out under control of a matrix of magnetic cores | cch-edsac2 | a 32-by-32 magnetic core matrix using ferrite rings | w:Maurice Wilkes | This concept was implemented for the first time in EDSAC 2
 
 @chips-assembly-line | Instruction pipelining in a processor | 1961 | 1960 to 1961 | New York State, US | comp | The processor starts the next order while the last one is still being done, like cars on a belt.
 a| Orders on an assembly line
@@ -42,7 +46,10 @@ t| thought
 s| Each part finished its bit, passed the work on, and took the next. | ibm-stretch | As each part completed a task, it passed the work to another machine element and then started a subsequent task.
 s| The machine was to be a hundred times faster than the old one, and it reached only thirty to forty times. | ibm-stretch | Stretch topped out at only 30 to 40 times faster
 s| Even so, no computer was faster for three years. | ibm-stretch | ranking as the fastest in the world for three years after its debut
+p| 3
 <| stored-program | It looks ahead at the orders that wait in memory and prepares them while it works on the present one. | ibm-stretch | enabled it to prepare for a future task even while calculating a present task
+<| controlled-switching: transistor | The parts of the processor that work side by side are built from thousands of transistors. | ibm-stretch | Rather than relying on bulky and often unreliable vacuum tubes, it used transistors
+<| working-memory: core-memory | The waiting orders lie in a memory of tiny magnetic rings, and the processor fetches them early. | w:IBM 7030 Stretch | It uses the same core memory as the IBM 7090
 
 @chips-cache | Small fast memory next to the processor | 1968 | 1965 to 1968 | Cambridge, England, and IBM, US | comp | A small fast memory keeps copies of what the processor has just used, so it seldom waits for the big slow one.
 =| liptay | rather is used to hold the contents of those portions of main storage that arecurrently being used
@@ -56,7 +63,10 @@ t| made
 s| Wilkes described it in 1965 in a paper of two pages. | hoi-cache | First page of Wilkes's two-page paper
 s| The first computer on sale with one came from IBM. | w:IBM System/360 Model 85 | The System/360 Model 85 is the first commercially available computer with cache memory.
 s| The program does not know that the small memory is there. | liptay | The cache is not addressable by a program
+p| 3
 <| chip | Only memory on chips was fast enough to stand right beside the processor. | liptay | was inhibited until now by the lack of a suitable technology | liptay | the fast monolithic storage physically integrated with the CPU logic yields the desired machine speed
+<| any-computer: machines-one-family | It was built into a big computer, the System/360 Model 85, right beside the part that does the work. | w:IBM System/360 Model 85 | is the first commercially available computer with cache memory
+<| working-memory: core-memory | The big, slow memory of tiny magnetic rings holds everything, and the cache keeps copies of a small part. | w:IBM System/360 Model 85 | four 2365 magnetic-core memory units | liptay | hold the contents of those portions of main storage
 
 @chips-out-of-turn | Out-of-order execution in a processor | 1967 | 1967 | IBM, US | comp | An order that has all its numbers may run before an earlier one that still waits.
 a| Orders done out of turn
@@ -71,7 +81,9 @@ s| Every number that is still on its way carries a tag, and whoever waits for th
 s| It was used in one big machine, and then left alone for years. | w:Tomasulo's algorithm | Outside of IBM, it went unused for several years.
 s| In the 1990s it came back in many processors. | w:Tomasulo's algorithm | it saw a vast increase in usage during the 1990s
 ?| It was not the first way to do this: a rival computer of 1964 already ran orders out of turn. | w:Scoreboarding | first used in the CDC 6600 computer, for dynamically scheduling instructions so that they can execute out of order | chm-6600 | The CDC 6600 toppled speed records in 1964.
+p| 2
 <| chips-assembly-line | It lets orders overtake each other on the assembly line of the processor, so that line had to be there. | tomasulo-67 | even after the instruction unit hasbeenpipelined to operate at a rate approaching
+<| any-computer: machines-one-family | It was built into the Model 91, a big computer of the System/360 family. | w:IBM System/360 Model 91 | it was the first IBM computer to support out-of-order instruction execution
 
 @chips-logic-bricks | Standard logic chips (TTL) | 1966 | 1963 to 1966 | US | elec | Small cheap chips, each with a few simple switches inside, are joined like bricks to build a whole machine.
 a| Chips like building bricks
@@ -86,6 +98,7 @@ t| made
 s| Two teams had the same idea without knowing of each other. | chm-ttl | Unaware of Buie's work but inspired by an "all transistor" logic circuit
 s| In a cheap plastic case they soon had more than half of the market. | chm-ttl | low cost plastic packages for industrial customers in 1966 and quickly gained a greater than 50% share of the logic market
 s| Small computers of the 1970s had them for a processor. | shirriff-dp | its processor was built from a board of TTL chips (as was typical for minicomputers at the time)
+p| 2
 <| chip | It is a circuit of transistors on one chip. | chm-ttl | Integrated versions of discrete diode transistor logic (DTL) circuits became the first high-volume IC product lines.
 <| switch-logic | Each chip does one step of the logic of switches, such as adding. | shirriff-alu | It implements addition, subtraction, and the Boolean functions you'd expect
 
@@ -105,8 +118,10 @@ s| The makers of the terminal wanted a cooler machine that used less power. | sp
 s| In the end they did not use the chip. | chm-8bit | In the end, CTC didn’t use the 8008.
 s| Odd habits of today's PC processors come from that forgotten desk machine. | shirriff-dp | compatibility with a computer dating back before the creation of the microprocessor
 ?| Texas Instruments worked on the same chip and was first, but it found no buyer. | shirriff-dp | Texas Instruments was first with a chip called the TMX 1795 | shirriff-dp | unsuccessfully tried to find a customer for their TMX 1795 chip
-<| machines-tablecloth | The chip was to do the work of the processor board in the desk machine, order for order. | spectrum-first | CTC arranged for Intel to build a single MOS chip to replace the Datapoint processor board
-<| electric-mosfet | Transistors with a glass skin could be packed so tightly that a whole processor fitted on one chip. | spectrum-first | the increasing density of MOS transistors would eventually allow a complete computer processor to be put on a single chip
+p| 2
+<| controlled-switching: electric-mosfet | Transistors with a glass skin could be packed so tightly that a whole processor fitted on one chip. | spectrum-first | the increasing density of MOS transistors would eventually allow a complete computer processor to be put on a single chip
+<| silicon-gate | The gate, the part that switches each transistor on and off, is made of silicon. | w:Intel 8008 | The 8008 was implemented in 10 μm silicon-gate enhancement-mode PMOS logic
+<| made for: machines-tablecloth | The chip was to do the work of the processor board in the desk machine, order for order. | spectrum-first | CTC arranged for Intel to build a single MOS chip to replace the Datapoint processor board
 
 @chips-microcontroller | Microcontroller | 1974 | 1971 to 1974 | Texas, US | comp | One cheap chip holds the processor, the program and the memory, for things like ovens and toys.
 a| A whole small computer on one chip
@@ -122,7 +137,9 @@ t| made
 s| It began as the one chip of a pocket calculator. | chm-mcu | A single-chip calculator design emerges as the TMS 1000 micro-control unit
 s| For two dollars it ran burglar alarms, garage doors and a toy that teaches spelling. | chm-mcu | it powered burglar alarms, garage door openers, games, and toys such as "Speak and Spell"
 s| Today such chips hide by the hundred in homes and cars. | chm-mcu | Hidden by the hundreds in appliances, automobiles, and personal electronics products
+p| 2
 <| chip | Program, memory and processor all had to fit on one piece of silicon. | chm-mcu | the complete function will fit on a single chip
+<| processor | The processor on the chip does the sums and follows the program. | w:TMS1000 | It combines a 4-bit central processor unit, read-only memory (ROM), random access memory (RAM)
 
 @chips-cheap-processor | MOS 6502 processor | 1975 | 1975 | Pennsylvania, US | comp | A processor that is faster than its rivals is sold for about an eighth of their price.
 a| The processor for 25 dollars
@@ -139,7 +156,10 @@ s| Chuck Peddle's wife sold the chips from two glass jars. | spectrum-6502 | We 
 s| Forty years later he admitted that only the top layers worked. | spectrum-6502 | they were mostly filled with nonworking chips
 s| The team had kept only the orders that it really needed. | mensch | we looked at what instructions we really needed
 s| Steve Wozniak built the first Apple around it. | spectrum-6502 | the computer was the Apple I, and the chip was the 6502
-<| processor | It is the thinking part of a computer on one chip, made simpler and cheaper. | spectrum-6502 | the chip was the 6502, an 8-bit microprocessor developed by MOS Technology
+p| 2
+<| controlled-switching: electric-mosfet | About 3,500 tiny switches of this kind on the chip do the calculating. | w:MOS Technology 6502 | using depletion-load NMOS technology | w:NMOS logic | to implement logic gates and other digital circuits
+<| chip | The whole processor is one chip, and many copies are printed side by side on a thin disk of silicon. | w:MOS Technology 6502 | Chips are produced by printing multiple copies of the chip design on the surface of a wafer
+<| grew out of: processor | It is the thinking part of a computer on one chip, made simpler and cheaper. | spectrum-6502 | the chip was the 6502, an 8-bit microprocessor developed by MOS Technology
 
 @chips-fraction-rules | IEEE 754 floating-point standard | 1985 | 1976 to 1985 | California | comp | One set of rules says how computers store and round numbers with a point in them, so that different machines can get the same answer.
 a| One rule for rounding
@@ -156,11 +176,12 @@ s| William Kahan was asked for the best sums, not for the usual ones. | kahan-98
 s| He could tell the other makers why he chose each rule, but not how to build it. | kahan-98 | disclose some of the reasoning behind our decisions: WHY but not HOW
 s| They fought hard about numbers that are almost nothing. | kahan-98 | Gradual Underflow became a real bone of contention.
 s| A helper chip with these rules made such sums up to a hundred times faster. | shirriff-87 | made floating-point operations up to 100 times faster
+p| 0 idea
+<| helped by: binary | The rules of 1985 are for numbers written with 0 and 1 only. | w:IEEE 754 | It covered only binary floating-point arithmetic
 ~| computer | Computers did their sums in different ways and gave different answers, so people wanted one set of rules. | w:IEEE 754 | Exception processing from divide-by-zero was different on different computers
-<| binary | The rules of 1985 are for numbers written with 0 and 1 only. | w:IEEE 754 | It covered only binary floating-point arithmetic
 
-@chips-few-orders | RISC, a processor with few orders | 1980 | 1974 to 1980 | New York State, US | comp | A processor that knows only simple orders, but does each of them in one tick.
-=| ibm-risc | giving it simple instructions that could be executed in one cycle
+@chips-few-orders | RISC, a processor with few orders | 1980 | 1974 to 1980 | New York State, US | comp | A processor that knows only simple orders, and aims to do each of them in about one tick.
+=| ibm-risc | giving it simple instructions that could be executed in one cycle | george-radin-155 | at 1.1 cycles per instruction
 x| RISC is a way to design a processor, the part of a computer that follows orders, so that every order is short and simple. | w:Reduced instruction set computer | is a computer architecture designed to simplify the individual instructions given to the computer
 x| Each order does just one thing, such as fetching a number from the memory. | w:Reduced instruction set computer | each instruction performs only one function (e.g., copy a value from memory to a register)
 x| A job then takes more orders, but each one goes so fast that this makes up for it. | w:Reduced instruction set computer | The goal is to offset the need to process more instructions by increasing the speed of each instruction
@@ -172,7 +193,10 @@ t| thought
 s| It began as a plan for a telephone exchange, which was canceled. | ibm-risc | The exchange controller project may have been canceled before it got off the ground
 s| The team threw out orders that programs never used. | ibm-risc | identifying and eliminating certain instructions that were never used
 s| The machine got the number of the house where it was made, 801. | ibm-risc | named the IBM 801, after the number of the building where it was created
-<| stored-program | It is a processor that runs a program kept in memory, with a new, smaller choice of orders. | ibm-risc | slashed the size of the instruction set
+p| 3
+<| any-computer: stored-program | It is a processor that runs a program kept in memory, with a new, smaller choice of orders. | ibm-risc | slashed the size of the instruction set
+<| compiler | The compiler builds every bigger job out of the few simple orders that the machine knows. | ibm801-overview | An 801 compiler can often easily recognize | w:IBM 801 | Simply removing the microcode and implementing that in the compiler could result in a faster machine
+<| chips-cache | A small fast memory, the cache, hands over a number or an order within one tick. | ibm801-overview | In the 801 prototype the cache access time equals one machine cycle
 
 @chips-arm | ARM processor | 1985 | 1983 to 1985 | Cambridge, England | comp | A simple processor for a desk computer turns out to need almost no power, and its family later goes into most phones.
 a| The chip that ran without power
@@ -192,10 +216,12 @@ s| Their boss said that he gave them two things that the big firms never gave: n
 s| Steve Furber measured the first chip, and the needle stood at zero. | reg-arm | The needle was at zero: the processor seemed to be consuming no power whatsoever.
 s| The supply was not even connected: the chip lived on what leaked in through its other legs. | archives-arm | the leakage currents through all the, all the other pins was enough to power up the chip
 s| The low power was an accident: the chip only had to be cheap, and a cheap plastic case cannot carry off much heat. | reg-arm | Cheap meant it had to go in a plastic package, plastic packages have a fairly high thermal resistance
-<| chips-student-chip | Reports from Berkeley showed that a simple processor can be very fast, and this one takes up the idea. | w:Berkeley RISC | inspired the ARM architecture | w:ARM architecture family | which suggested that a simple chip design could nevertheless have extremely high performance
-<| chips-few-orders | It follows the plan of a few simple orders. | reg-arm | The Risc idea was a good one, it made things much simpler.
-<| processor | It is a computer's thinking part on one chip, and it needed hardly any power. | archives-arm | the microprocessor worked on hardly any power
 P| smartphone | It is the kind of processor inside. | reg-arm | ARM-based processors not only monopolise our smartphones
+p| 2
+<| chips-few-orders | It follows the plan of a few simple orders. | reg-arm | The Risc idea was a good one, it made things much simpler.
+<| silicon-gate | The gate, the part that turns each transistor on or off, is a thin strip of silicon. | righto-arm1 | When polysilicon crosses doped silicon, it forms the gate of a transistor
+<| helped by: chips-student-chip | Reports from Berkeley showed that a simple processor can be very fast, and this one takes up the idea. | w:Berkeley RISC | inspired the ARM architecture | w:ARM architecture family | which suggested that a simple chip design could nevertheless have extremely high performance
+<| grew out of: processor | It is a computer's thinking part on one chip, and it needed hardly any power. | archives-arm | the microprocessor worked on hardly any power
 
 @chips-two-threads | Simultaneous multithreading | 2002 | 1995 to 2002 | US | comp | Two programs share one processor, and one fills the gaps that the other leaves.
 a| One processor that acts like two
@@ -209,6 +235,7 @@ t| made
 s| Researchers had seen that much of a fast processor stands idle in each tick. | smt-97 | When it cannot, the issue slots go unused
 s| The first big chip planned with it never came out. | w:Simultaneous multithreading | The microprocessor was never released
 ?| IBM had already studied it in 1968, for a computer that was canceled a year later. | w:Simultaneous multithreading | simultaneous multithreading was first researched by IBM in 1968 as part of the ACS-360 project | w:IBM ACS | In May 1969, IBM upper management instead decided to cancel the entire project
+p| 2
 <| chips-out-of-turn | The parts that let orders run out of turn can also mix the orders of two programs. | smt-97 | Dynamic scheduling hardware in current out-of-order superscalars is already functionally capable of simultaneous multithreaded scheduling
 <| processor | It fills the idle places of one processor chip. | w:Simultaneous multithreading | was the first modern desktop processor to implement simultaneous multithreading
 
@@ -223,8 +250,10 @@ d| ibm-power4 | developers from IBM locations in the US, Canada and Germany
 t| made
 s| It took nearly five years. | ibm-power4 | The project took nearly five years to complete
 s| At Stanford, Kunle Olukotun had argued that one ever bigger processor was no longer worth the effort. | spectrum-multi | within a few more generations, it wasn’t going to be worth the effort
-s| Programs now had to be written in pieces that run side by side. | spectrum-multi | must now write code with threads of instructions that must be executed together
+s| Old programs still ran on one core, and to use both, a program had to be written in pieces that run side by side. For video there was an older chip: one by Texas Instruments held five processors by 1995. | spectrum-multi | must now write code with threads of instructions that must be executed together | texas-instrument-606 | The MVP contains five powerful, fully programmable processors: a master processor (MP) and four parallel processors (PPs).
+p| 2
 <| processor | The chip holds two processors side by side, so a whole processor had to fit on one chip first. | ibm-power4 | grafted two high-performance microprocessor cores on a single silicon chip
+<| chips-cache | Both processors fetch their numbers from the same small fast memory on the chip. | w:POWER4 | The POWER4 has a unified L2 cache | w:POWER4 | connects each L2 controller to either the data cache or instruction cache in either of the two processors
 
 @chips-heat-wall | Power wall | 2004 | 2004 | California | comp | Processors stop getting faster ticks, because a faster one would be too hot to cool.
 a| The chip that was too hot to make
@@ -240,10 +269,12 @@ s| For some decades a program had become faster just by waiting for the next com
 s| Then a chip of four billion ticks a second was put off, and in the autumn it was given up. | sutter | first delayed its planned introduction of a 4GHz chip until 2005, and then in fall 2004 it officially abandoned its 4GHz plans entirely
 s| The maker turned to two processors on one chip. | nyt-tejas | had decided to focus its development efforts on ''dual core'' processors
 ?| The maker itself spoke only of a new plan; others gave the heat as the reason. | nyt-tejas | We are reprioritizing and revamping our road map | w:Tejas and Jayhawk | Analysts attribute these issues to heat and power consumption problems
-<| processor | It is about processors on a chip, which had ticked faster year after year until the heat stopped them. | nyt-tejas | canceled plans for Tejas, the code name for Intel's successor to the Pentium 4 chip
+p| 0 idea
+<| helped by: processor | It is about processors on a chip, which had ticked faster year after year until the heat stopped them. | nyt-tejas | canceled plans for Tejas, the code name for Intel's successor to the Pentium 4 chip
 
-@chips-big-and-small | big.LITTLE processor design | 2011 | 2011 | Cambridge, England | comp | A phone chip has strong processors for games and small thrifty ones for texts and sound.
+@chips-big-and-small | Processor with big and small cores | 2011 | 2011 | Cambridge, England | comp | A phone chip has strong processors for games and small thrifty ones for texts and sound.
 a| Big and small processors together
+e| ARM's big.LITTLE design
 =| w:ARM big.LITTLE | coupling relatively battery-saving and slower processor cores (LITTLE) with relatively more powerful and power-hungry ones (big)
 =| arm-big | longer periods of low processing intensity tasks, including texting, email and audio
 x| big.LITTLE is a plan for a computer chip with two kinds of processor on it: slower ones that save the battery, and faster ones that use more power. | w:ARM big.LITTLE | coupling relatively battery-saving and slower processor cores (LITTLE) with relatively more powerful and power-hungry ones (big)
@@ -254,8 +285,10 @@ d| w:Arm Holdings | semiconductor and software design company headquartered in C
 t| made
 s| Most of the day a phone has little to do. | arm-big | longer periods of low processing intensity tasks, including texting, email and audio
 s| The work moves to the big ones only when it must, for a game or a heavy web page. | arm-big | adjusts to periods of high-processing intensity, such as mobile gaming and web browsing
+p| 3
 <| chips-two-cores | It puts several processors on one chip, but not equal ones. | w:ARM big.LITTLE | create a multi-core processor that can adjust better to dynamic computing needs
 <| chips-arm | Its big and small processors both come from the family of a simple chip that used almost no power. | w:ARM big.LITTLE | designed to be architecturally compatible with the Cortex-A15
+<| chips-cache | The big and the small processors hand over their work through a small fast memory that they share. | w:ARM big.LITTLE | All relevant data are then passed through the common L2 cache
 
 @chips-free-plan | RISC-V | 2010 | May 2010 | Berkeley, California | comp | The list of orders that a processor obeys is given away, so that anyone may build a chip for it.
 a| The plan that anybody may use
@@ -268,8 +301,9 @@ d| riscv-hist | as part of the Parallel Computing Laboratory (Par Lab) at UC Ber
 t| thought
 s| It was to be a job for one summer with a few students. | w:RISC-V | short, three-month project over the summer
 s| Free plans existed already, but the professor did not want to use them. | w:RISC-V | Several established open-source alternatives were available, but Asanović chose not to use them.
-<| chips-student-chip | It is the fifth plan of this kind from the same university, and the students' chip was the first. | w:RISC-V | as the fifth generation of RISC processors created at the university since 1981
+p| 1 idea
 <| chips-few-orders | It is a plan with a few simple orders. | w:RISC-V | based on reduced instruction set computer (RISC) principles
+<| grew out of: chips-student-chip | It is the fifth plan of this kind from the same university, and the students' chip was the first. | w:RISC-V | as the fifth generation of RISC processors created at the university since 1981
 
 @chips-moore | Moore's law | 1965 | 1965 | California | elec | Gordon Moore draws a line through five points and says that a chip will hold twice as much every year.
 a| The guess that chips double
@@ -285,11 +319,12 @@ s| He looked ten years ahead, to a chip with 65,000 parts. | chm-moore | Extrapo
 s| He also wrote that chips would bring computers into the home. | moore-65 | Integrated circuits will lead to such wonders as home computers
 s| In 1975 he slowed his guess to a doubling every two years. | chm-moore | a doubling every two years, rather than every year
 s| The makers then worked to make it come true. | chm-moore | This prediction became a self-fulfilling prophecy
-<| chip | The five points were the chips made between 1959 and 1964. | chm-moore | the number of components per integrated circuit for minimum cost per component developed between 1959 and 1964
+p| 0 idea
+<| helped by: chip | The five points were the chips made between 1959 and 1964. | chm-moore | the number of components per integrated circuit for minimum cost per component developed between 1959 and 1964
 
-@chips-shrink-rule | Dennard scaling | 1974 | 1972 to 1974 | IBM, US | elec | Make every size of a transistor smaller by the same share, and it gets faster and needs less power.
+@chips-shrink-rule | Dennard scaling | 1974 | 1972 to 1974 | IBM, US | elec | Make every size of a transistor smaller by the same share and lower its voltage the same way, and it gets faster and needs less power.
 a| The rule for making chips smaller
-=| chm-scaling | as the horizontal dimensions of a transistor were scaled by a factor, speed improved by that same factor
+=| chm-scaling | as the horizontal dimensions of a transistor were scaled by a factor, speed improved by that same factor | robert-h-dennard-929 | three variables: dimension, voltage, and doping.
 x| Dennard scaling is a rule about transistors, the tiny switches on a chip: when they are made smaller, a piece of chip of the same size still needs only the same power. | w:Dennard scaling | as transistors get smaller, their power density stays constant, so that the power use stays in proportion with area
 x| Makers had already shrunk the parts of chips to make them faster and cheaper, but nobody had worked out what that did to speed and power together. | chm-scaling | provided a quick fix to enhance the speed and reduce the cost of ICs in the 1960s | chm-scaling | This was the first attempt to relate a geometry shrink to the resulting power reduction and performance improvement
 x| The smallest parts were then 5 microns wide, where a hair is 50 to 100, and the rule let its authors foresee parts of less than one micron. | chm-scaling | used a minimum dimension of 5 microns, they projected shrinking to fractions of a micron. (A human hair is 50-100 microns in diameter)
@@ -298,10 +333,12 @@ d| chm-scaling | IBM researcher Robert Dennard's paper on process scaling on MOS
 t| thought
 s| A museum calls it the first try to work out how size, power and speed go together. | chm-scaling | This was the first attempt to relate a geometry shrink to the resulting power reduction and performance improvement.
 s| The rule held for some thirty years, until tiny transistors began to leak. | w:Dennard scaling | since around 2005–2007 Dennard scaling appears to have broken down
+p| 1 idea
 <| electric-mosfet | It is a rule for the kind of transistor with a glass skin. | chm-scaling | this was particularly relevant to the MOS transistor
 
-@chips-geometry | Geometry Engine graphics chip | 1981 | 1980 to 1981 | Stanford, California | comp | One chip does the sums that turn, cut and shrink a drawn shape before it goes on the screen.
+@chips-geometry | Chip that turns and scales shapes | 1981 | 1980 to 1981 | Stanford, California | comp | One chip does the sums that turn, cut and shrink a drawn shape before it goes on the screen.
 a| The chip that turns shapes
+e| the Geometry Engine
 =| geom-peddie | three of the most fundamental operations in computer graphics: matrix transformations, clipping, and mapping to output device coordinates
 x| The Geometry Engine was a computer chip made for one special job, the math of drawing shapes on a screen. | geom-peddie | a special-purpose processor able to carry out many of the fundamental computations used in graphics
 x| At first, programs had done this work, and no special chip. | w:Geometry pipelines | geometry pipelines were originally implemented in software
@@ -312,8 +349,10 @@ t| made
 s| Twelve copies of the same chip stood in a row, and each did one step. | geom-peddie | A single chip type is used in 12 slightly different configurations
 s| It could not paint a single dot; it only did the sums. | geom-peddie | it couldn't actually manipulate any pixels
 s| Clark started a company in the same year. | geom-peddie | Clark founded Silicon Graphics Inc. (SGI) later the same year
-<| soft-chip-design-rules | It was drawn by the simple rules that made chips easy to design. | geom-peddie | Key to the design was the use of design techniques advocated by Carver Mead and Lynn Conway
-<| chip | It needed a chip with very many transistors. | geom-peddie | its use in very-large scale integrated (VLSI) designs
+p| 2
+<| chip | The whole machine for the sums sits on one chip. | geom-peddie | its use in very-large scale integrated (VLSI) designs
+<| chips-microprogram | A small store on the chip holds the microcode, the steps for each of its jobs. | geom-peddie | contained all of the microcode to implement the instructions and floating-point computations
+<| helped by: soft-chip-design-rules | It was drawn by the simple rules that made chips easy to design. | geom-peddie | Key to the design was the use of design techniques advocated by Carver Mead and Lynn Conway
 
 @chips-sums-on-graphics | General-purpose computing on graphics chips | 2004 | 2004 | Stanford, California | comp | A picture chip made for games is used for sums that have nothing to do with pictures.
 a| Science on a game chip
@@ -324,12 +363,14 @@ x| So it is good at a big job that can be cut into many small sums done side by 
 x| Such work had been left to the main processor of the computer. | w:General-purpose computing on graphics processing units | applications traditionally handled by the central processing unit
 d| brook-04 | Computer Science Department Stanford University To appear at SIGGRAPH 2004
 t| thought
-s| At first you had to trick the chip: it thought that it drew a triangle, and it did your sum. | buck-next | tricked the GPU to render a triangle that could do a matrix multiply
+s| At first you had to trick the chip: it thought that it drew a triangle, and it did your sum. By 2001 researchers at the University of North Carolina had used graphics chips to multiply tables of numbers. | buck-next | tricked the GPU to render a triangle that could do a matrix multiply | e-scott-larsen-a-611 | We use the graphics hardware for numerical computation, rather than rendering images.
 s| Only an expert in pictures could do it. | buck-toms | it required a PhD in computer graphics to be able to port an application to the GPU
 s| Ian Buck wrote a language that hid the pictures, and some sums ran seven times faster. | brook-04 | up to seven times faster than their CPU counterparts
 s| In 2005 a maker of game chips hired him, and he began with one other engineer. | buck-toms | I joined Nvidia to start the CUDA project in 2005. At the time, it was just myself and one other engineer.
+p| 3
 <| soft-programmable-shading | It needed picture chips that run small programs of your own. | brook-04 | on programmable graphics hardware
 <| picture-chip | It is the picture chip made for games, put to other work. | buck-toms | the evolution of the GPU into a more general purpose processor
+<| program-language: soft-c | People write the sums in an enlarged form of the language C, and a compiler turns them into orders for the graphics chip. | brook-04 | Brook extends C to include simple data-parallel constructs, enabling the use of the GPU as a streaming coprocessor
 
 @chips-neural-chip | A chip made only for neural nets | 2015 | 2013 to 2015 | California | comp | A chip that does almost nothing but multiply and add, for programs that have learned from examples.
 =| tpu-paper | The heart of the TPU is a 65,536 8-bit MAC matrix multiply unit
@@ -345,8 +386,10 @@ s| Engineers at Google worked out what would happen if every Android phone liste
 s| The company would have needed twice as many buildings full of computers. | tpu-wired | the company would need twice as many data centers
 s| So a team made its own chip in fifteen months. | tpu-blog | designed, verified, built and deployed the processor to our data centers in just 15 months
 s| The numbers run through it in waves, like blood pushed by a heart. | tpu-blog | the data flows through the chip in waves, reminiscent of the way that the heart pumps blood
-~| neural-net | Nets that learn from examples need endless multiplying and adding, and this chip was made to do only those sums. | tpu-paper | accelerates the inference phase of neural networks (NN)
+p| 2
 <| chip | It is one chip, made for this one job. | tpu-paper | This paper evaluates a custom ASIC
+<| working-memory: memory | Memory chips beside it hold the numbers that the neural net has learned. | w:Tensor Processing Unit | Within the TPU package is 8 GiB of dual-channel 2133 MHz DDR3 SDRAM | w:Synchronous dynamic random-access memory | is any DRAM where the operation of its external pin interface is coordinated
+~| neural-net | Nets that learn from examples need endless multiplying and adding, and this chip was made to do only those sums. | tpu-paper | accelerates the inference phase of neural networks (NN)
 
 @chips-stacked-memory | High-bandwidth memory | 2013 | 2007 to 2013 | South Korea and US | elec | Memory chips are piled up like floors and set close beside the processor, joined by thousands of tiny wires.
 a| Memory stacked beside the processor
@@ -362,6 +405,7 @@ t| made
 s| It was meant for game pictures, not for artificial intelligence. | hbm-joong | AMD's motivation was simpler: to increase market share in gaming GPUs.
 s| It took more than eight years, and some inside the firm were against it. | hbm-joong | The project took eight and a half years to bear fruit. | hbm-joong | to see it through amid internal opposition
 s| Later the strongest chips for artificial intelligence came to depend on it. | hbm-joong | HBM is essential to powering high-performing GPUs designed by Nvidia
+p| 3
 <| chip-stack-wires | The memory chips are piled up like floors, and wires straight through the silicon join them. | hbm-kit | multiple vertically stacked memory devices interconnected using through-silicon-vias (TSVs) and microbumps
 <| memory | Each floor is a memory chip that keeps bits as drops of charge. | hbm-joong | HBM's defining structural feature is the vertical stacking of DRAM dies
 <| flip-chip | Tiny bumps join the floors, as they join a chip that lies face down. | w:High Bandwidth Memory | Within the stack the dies are vertically interconnected by through-silicon vias (TSVs) and microbumps
@@ -372,7 +416,8 @@ a| A coat laid one layer of atoms at a time
 =| ald | the complementary elements of a compound sequentially, one at a time, onto a surface
 x| Atomic layer deposition is a way to coat a thing with a very thin film, one layer of atoms after another. | high-k | Atomic layer deposition lets you build up a material one layer of atoms at a time
 x| Its Finnish inventor wanted such films for flat screens that glow. | w:Atomic layer deposition | when starting the development of thin-film electroluminescent displays (TFEL) at Instrumentarium Oy in Finland, Tuomo Suntola devised ALD | ald | panel displays in Finland, starting in the 1970s
-x| Chip makers took it up when one layer in their chips had become only five atoms thick and let current leak through. | high-k | that insulation had become a scant five atoms thick | high-k | wasting power by letting electrons rain through it | high-k | so new that its debut in CMOS chip production comes only this year with our new high-k chips
+x| Memory chip makers first used it to coat tiny parts that hold charge. | high-k | that insulation had become a scant five atoms thick | high-k | wasting power by letting electrons rain through it | high-k | so new that its debut in CMOS chip production comes only this year with our new high-k chips | w:Atomic layer deposition | Doan of Micron Technology initiated the development of atomic layer deposition high-κ films for DRAM memory devices.
+x| Chip makers took it up more widely when one layer in their chips had become only five atoms thick and let current leak through. | w:Atomic layer deposition | Doan of Micron Technology initiated the development of atomic layer deposition high-κ films for DRAM memory devices.
 d| ald | The actual invention of ALE matured in early June 1974
 d| ald | (Ahertajantie 3, Tapiola, Espoo, Finland)
 t| made
@@ -380,22 +425,29 @@ s| The idea came in an empty laboratory, from a chart of the elements on the wal
 s| Its first show piece was a set of glowing boards at Helsinki airport in 1983. | ald | large information boards installed in the departure hall at Helsinki-Vantaa airport in 1983
 s| Now it helps to make the fine parts of computer chips. | aldmil | houses more than 10 billion transistors – thanks to ALD
 ?| It was found twice: chemists in Leningrad had done it in the 1960s under another name. | ald | in the 1960s under the name “molecular layering” in the Soviet | w:Atomic layer deposition | experimentally developed the principles of ALD at Leningrad Technological Institute
-<| periodic-table | The inventor had the idea in front of a chart of the elements, where he saw which atoms like to hold on to each other. | ald | Looking at the Periodic Table, and thinking of the overall symmetry in nature, to me came the idea
+p| 2
+<| zinc | Zinc is one of the two stuffs that were heated and took turns on the surface. | ald | The sources for elemental Zn and S, reasonably isolated from the vacuum environment, were heated
+<| chemistry-sulfur | Sulfur is the other one, and with the zinc it makes the thin film. | w:Atomic layer deposition | The first experiments were made with elemental Zn and S to grow ZnS
+<| helped by: periodic-table | The inventor had the idea in front of a chart of the elements, where he saw which atoms like to hold on to each other. | ald | Looking at the Periodic Table, and thinking of the overall symmetry in nature, to me came the idea
 
-@chips-peeled-wafer | Smart Cut (slicing silicon with gas) | 1991 | 18 September 1991 | Grenoble, France | comp | Tiny gas bubbles split a very thin skin of silicon off a wafer, so it can be laid on another slice.
+@chips-peeled-wafer | Slicing silicon with gas bubbles | 1991 | 18 September 1991 | Grenoble, France | comp | Tiny gas bubbles split a very thin skin of silicon off a wafer, so it can be laid on another slice.
 a| Silicon peeled off with bubbles
+e| the Smart Cut process
 =| w:Smart cut | enables the transfer of very fine layers of crystalline silicon material onto a mechanical support
 =| smart-ieee | we bonded the substrate to a handle wafer, applied a thermal cycle that fractured the implanted substrate
 x| Smart Cut is a way to take a very thin skin of silicon off one slice and put it on another. | w:Smart cut | enables the transfer of very fine layers of crystalline silicon material onto a mechanical support
 x| A layer under the skin keeps electricity from leaking away, so chips built on it run faster and use less power. | bruel | prevents electricity from leaking into the silicon, letting chips run up to 40 percent faster while using half as much power | w:Smart cut | an ultra-thin silicon film is transferred to a mechanical support, thereby introducing an intermediate, insulating layer
-x| Hydrogen is shot into the slice to a chosen depth, the slice is glued to a second one and heated, and it splits at that depth. | smart-ieee | we bonded the substrate to a handle wafer, applied a thermal cycle that fractured the implanted substrate | smart-ieee | Hydrogen, or helium gas ions, would penetrate into silicon | smart-ieee | we could choose the depth of the nano fracturation layer
+x| Hydrogen is shot into the slice to a chosen depth, the slice is pressed onto a second one, where it sticks without glue, and heated, and it splits at that depth. | smart-ieee | we bonded the substrate to a handle wafer, applied a thermal cycle that fractured the implanted substrate | smart-ieee | Hydrogen, or helium gas ions, would penetrate into silicon | smart-ieee | we could choose the depth of the nano fracturation layer | us-patent-office-989 | it is possible to bond the Single-crystal Silicon with the insulating Substrate, without the adhesive agent
 d| smart-ieee | filed Sept. 18, 1991 by Michel Bruel (CEA, LETI)
 d| bruel | one of Europe’s largest microelectronics research institutes, in Grenoble
 t| made
 s| Hydrogen is shot in, and the bubbles it makes crack the crystal in one flat plane. | smart-ieee | giving rise to the formation of nano-gaseous bubbles and nano-fracturing
 s| The laboratory kept it secret for years. | smart-ieee | the invention was kept confidential from 1991 to 1995
 s| Chips on such a thin skin run faster and use less power. | bruel | increases the speed of microprocessors built on them while reducing the power
+p| 3
 <| ion-gun-doping | The gas is shot into the silicon with the machine that shoots atoms, to a depth that people choose. | smart-ieee | By tuning the acceleration voltage on the implanter, we could choose the depth
+<| chemistry-hydrogen | Hydrogen goes into the silicon and makes the tiny bubbles that split it. | smart-ieee | giving rise to the formation of nano-gaseous bubbles and nano-fracturing. Hydrogen, or helium gas ions, would penetrate into silicon
+<| chemistry-silicon | The thin skin is split off a slice of silicon crystal. | w:Smart cut | enables the transfer of very fine layers of crystalline silicon material onto a mechanical support
 
 @chips-squeezed-silicon | Strained silicon | 2003 | 1990s to 2003 | Oregon, US | comp | The crystal in each tiny switch is squeezed or stretched, so the current runs through it more easily.
 a| Squeezed silicon
@@ -409,7 +461,10 @@ t| made
 s| It was found by luck, in tests that went in a strange way. | bohr | had a serendipitous beginning after some early experiments didn’t work quite as expected
 s| The switches gave more current than the sums allowed, and at first nobody knew why. | bohr | Drive currents were higher than what models predicted | bohr | wouldn’t rest until we had an explanation
 s| The atoms move apart by only about one part in a hundred. | bohr-doodle | Strain causes the Si atoms to stretch apart by ~1%
+p| 3
 <| crystal-layer | A film of another crystal, laid on the silicon, does the squeezing. | bohr | the SiGe source-drains create uniaxial compressive strain in channel regions | w:Strained silicon | As the atoms in the silicon layer align with the atoms of the underlying silicon germanium layer
+<| chemistry-germanium | Silicon mixed with germanium is laid in at both ends of the switch and squeezes it. | bohr | the SiGe source-drains create uniaxial compressive strain in channel regions | w:Strained silicon | a substrate of silicon–germanium (SiGe)
+<| controlled-switching: electric-mosfet | The squeezed crystal is the path for the current in a tiny switch of this kind. | bohr | their SiGe PMOS transistors were demonstrating increased drive current | w:Strained silicon | Germanium doping of up to 20% in the P-channel MOSFET source and drain
 
 @chips-magnet-coater | Magnetron sputtering | 1974 | 1974 | US and Dresden, Germany | comp | Atoms are knocked off a metal plate in glowing gas, and a magnet makes it go much faster.
 a| Metal sprayed with a magnet's help
@@ -421,11 +476,13 @@ x| A magnet keeps electrons near the plate, and that speeds it up. | chapin | th
 d| magnetron | In 1974, almost at the same time and without any knowledge of Dorodnov’s work
 d| chapin | Prior art date 1974-01-31
 t| made
-s| Knocking metal loose in this way was seen already in 1852, inside a glowing tube. | magnetron | metallic deposits occurred on the inside of a discharge tube
+s| Knocking metal loose in this way was seen already in 1852, inside a glowing tube. In the mid-1930s Frans Penning used a magnet with a rod-shaped plate to coat things this way. | magnetron | metallic deposits occurred on the inside of a discharge tube | j-e-greene-928 | In the mid-1930s, Frans Penning (1894–1953) reported the first use of the cylindrical magnetron geometry
 s| Without the magnet it was too slow for large pieces. | chapin | have not achieved deposition rates high enough to be useful for many large scale deposition operations
 s| The thin metal layers on chips are often made in this way. | w:Sputter deposition | Sputtering is used extensively in the semiconductor industry to deposit thin films
 ?| Several people found it at about the same time, and some did not know of the others. | magnetron | Chapin almost simultaneously developed the first sputtering sources | magnetron | without any knowledge of Dorodnov’s work
+p| 2
 <| air-pump | With almost all the air out of the chamber, particles can fly straight to the surface they coat. | w:Sputter deposition | making the technique suited for ultrahigh vacuum applications | w:Sputter deposition | can ballistically fly from the target in straight lines and impact energetically on the substrates or vacuum chamber | w:Sputter deposition | at higher gas pressures, the ions collide with the gas atoms
+<| magnetic-field: electromagnet | A coil with current in it makes the magnetic field that keeps the electrons near the plate. | chapin | in the illustrated embodiment, comprise a coil 55 | chapin | electrons are confined in a sort of endless magnetic bottle adjacent the cathode
 
 @chips-dinner-plate | 300-millimeter silicon wafer | 1998 | 1998 to 2000 | Dresden, Germany | comp | Chips are made on round slices of silicon 300 millimeters across.
 a| Wafers as big as a dinner plate
@@ -435,12 +492,15 @@ x| Makers wanted bigger slices because each step of the work then makes more chi
 x| The change from 200 to 300 millimeters made a chip about 30 to 40 percent cheaper. | w:Wafer (electronics) | Conversion to 300 mm wafers from 200 mm wafers began in early 2000, and reduced the price per die for about 30–40%
 d| wafer-300 | announced in 1998 a Joint venture (Semiconductor 300) for a 300mm pilot line located in Dresden
 t| made
-s| The first wafers, in 1958, were half an inch wide, about as wide as a fingernail. | chm-turnkey | wafer diameters grew from 0.5 inches in 1958
+s| Silicon wafers were used for solar cells as early as 1954, and those of 1958 were half an inch wide, about as wide as a fingernail. Test wafers of 300 millimeters were already sold in 1997, before the line in Dresden. | chm-turnkey | wafer diameters grew from 0.5 inches in 1958 | computer-history-1022 | in early 1954, Fuller diffused a layer of boron atoms into wafers of n-type silicon
 s| Every step to a bigger wafer was a risk, and it hurt even rich firms, so two of them shared the cost. | wafer-300 | Even for very sophisticated and wealthy companies it was a painful experience. | wafer-300 | share the costs Infineon Technologies and Motorola announced in 1998
+p| 2
 <| grown-crystal | The wide slice is cut from one crystal pulled out of melted silicon. | w:Wafer (electronics) | formed by pulling a seed crystal from a melt
+<| chemistry-silicon | The whole slice is made of very pure silicon. | w:Wafer (electronics) | VLSI microcircuits fabricated on a 12-inch (300 mm) silicon wafer
 
-@chips-wafer-box | SMIF pod, a clean box for chip wafers | 1983 | September 1983 | California, US | comp | Wafers travel in a small closed box, so only the box must be very clean, not the people.
+@chips-wafer-box | Clean box for chip wafers | 1983 | September 1983 | California, US | comp | Wafers travel in a small closed box, so only the box must be very clean, not the people.
 a| The box with clean air inside
+e| the SMIF pod
 =| smif-patent | small, clean, still-gas box
 x| A SMIF pod is a small box with clean air inside, in which wafers, the silicon slices that chips are made on, go from machine to machine. | smif-patent | a small, clean, still-gas box to carry wafers from machine to machine | w:Semiconductor device fabrication | SMIF pods isolate the wafers from the air in the cleanroom
 x| Dust is one of the main things that spoil chips while they are made. | smif-patent | a major cause of IC processing failures is the existence of particles such as dust in the processing environment
@@ -453,7 +513,9 @@ s| Before it, the wafers were carried openly through the factory and caught dust
 s| People could then work in their own clothes. | smif | allow people to work in street clothes
 s| His company did not see it as its main work, so the inventor took it along to his own firm. | smif | HP didn’t view it as being in their mainstream technology so they released it to Mihir
 ?| IBM had tried closed boxes first, but the air in them was no cleaner than the air of the factory. | smif | IBM was the first to place wafers in portable enclosures | smif | portable enclosures proved to be no cleaner than the factory air, usually dirtier
-<| chip | The box carries wafers of chips from machine to machine, and its door fits onto the machines that make them. | smif-patent | Particle-free dockable interface for integrated circuit processing | smif-patent | a small, clean, still-gas box to carry wafers from machine to machine
+p| 1 open | What the small box itself is made of.
+<| polycarbonate | The clear hood that the box docks onto is made of this tough plastic. | smif-patent | constructed of transparent plastic such as Lexan | w:Polycarbonate | GE began production under the name Lexan in 1960
+<| made for: chip | The box carries wafers of chips from machine to machine, and its door fits onto the machines that make them. | smif-patent | Particle-free dockable interface for integrated circuit processing | smif-patent | a small, clean, still-gas box to carry wafers from machine to machine
 
 @chips-pure-water | Ultrapure water | 1950 | 1950s | Japan | comp | Transistors, and later chips, are washed in water from which almost every trace of anything else has been taken.
 a| Water with nothing in it
@@ -467,6 +529,7 @@ t| made
 s| First the water is filtered, then small beads take out the dissolved salts. | pure-water | generally purified by ion exchange method after filtering the foreign particles
 s| Transistors must be so clean that they cannot do without this water. | pure-water | In the manufacture of transistors and integrated circuits (ICs) that are required to be highly purified, cleaning with ultrapure water became indispensable
 ?| The source gives no year for the first wash; 1950 is the year in which a Japanese firm began to sell machines for pure water. | pure-water | Organo began to sell pure water producing equipment (1950)
+p| 1 from = water | The dirt is filtered out of the water first, and then the dissolved salts are taken out. | pure-water | Ultra pure water is generally purified by ion exchange method after filtering the foreign particles
 <| ion-swap-resin | Beads of a resin that swaps ions take the salts out of the water. | pure-water | Ultra pure water is generally purified by ion exchange method
 
 @chips-needle-test | Wafer probing | 1961 | About 1961 to 1965 | US | comp | Fine needles touch each chip on the wafer in turn and find the bad ones before they are cut out.
@@ -481,7 +544,10 @@ s| Bad chips got a small dot of ink. | w:Wafer testing | non-passing circuits we
 s| A machine that steps from chip to chip by itself seemed strange to the hand workers of the time. | prober | still somewhat alien to the manually oriented job-shop approach of most fab lines
 s| It is called the grandfather of all machines that work by themselves in chip factories. | prober | an earlier ancestor was the granddaddy of all modern semiconductor automation
 ?| The year of the first machine is not certain: 1961 is the year in which the firm that built it began. | chm-turnkey | Electroglas, a 1961 Fairchild spinout | prober | an earlier ancestor was the granddaddy
-<| chip | The needles try whole circuits while they still sit together on the silicon slice. | w:Wafer testing | all individual integrated circuits on the wafer are given extensive wafer functional testing
+p| 2
+<| fire-metal-tungsten | The tips that touch the chip are of tungsten, which is hard and carries current. | ks-probe | are preferably tungsten for hardness and conductivity
+<| microscope | The worker looks through a microscope to set the needles on the tiny contacts. | ks-probe | the operator While looking through the microscope, lowers the Z-axis actuator
+<| made for: chip | The needles try whole circuits while they still sit together on the silicon slice. | w:Wafer testing | all individual integrated circuits on the wafer are given extensive wafer functional testing
 
 @chips-chip-examiner | Automatic test equipment | 1966 | 1966 | Boston, US | comp | A small computer runs the tests on each new chip and says good or bad.
 a| A computer that examines chips
@@ -493,7 +559,9 @@ d| chm-test | In 1966 DeWolff and Milt Collins designed the model J259
 t| made
 s| The firm named its machines after prime numbers, but this number can be divided by 7. | j259 | 259 is divisible by 7
 s| One user said the other testers were junk beside it. | j259 | Compared to the J259, the others were just junk
+p| 2
 <| machines-back-seat | This small computer runs the tests on each new chip. | chm-test | based on the Digital Equipment Corporation PDP-8 minicomputer
+<| data-in: word-signal-teleprinter | A teleprinter lets people type orders to the tester and prints its answers. | j259 | With a paper-tape reader and teletype as I/O
 ~| chip | Chips were new and not everybody trusted them yet, so makers wanted a machine to test each one. | j259 | the reliability of Integrated Circuits was questioned
 
 @chips-two-lines-from-one | Self-aligned double patterning | 1990 | 1990 | US | comp | A thin coat is left on both sides of a printed line, and then the line itself is taken away.
@@ -505,7 +573,8 @@ x| Makers wanted to pack more onto a chip than one printing with light allows. |
 d| two-fine | 1990-05-07 Filing date 1992-11-25
 t| made
 s| The lines come out finer than the light could print them. | w:Spacer patterning | linewidths smaller than can be achieved by conventional lithography
-s| Done again, it halves the distance once more. | two-fine | This process may also be repeated, starting with the half-pitch mask and creating a quarter-pitch mask
+s| Done again, it halves the distance once more. Two researchers had doubled fine lines by 1983. | two-fine | This process may also be repeated, starting with the half-pitch mask and creating a quarter-pitch mask | w:Multiple patterning | Double patterning lithography was first demonstrated in 1983 by D. C. Flanders and N. N. Efremow.
+p| 2
 <| photoresist | The thick first line is drawn with light in a varnish that light changes. | two-fine | starts with a primary photoresist mask created using conventional photolithography
 <| dry-etch | A glowing gas cuts the coat straight down, so that it stays only on the sides of the line. | two-fine | performing an anisotropic plasma etch which leaves spacers on the walls
 
@@ -521,7 +590,10 @@ t| made
 s| With an ordinary mask the light of both lines adds up in the gap and blurs it. | phase-mask | Constructive interference between the fields diffracted by the two apertures maximizes the intensity between them
 s| A clear layer over every second gap in the mask does the trick. | phase-mask | a transparent material is positioned over alternate transmitting regions
 ?| A Japanese patent of 1980 has the same idea, and the inventor himself names it. | shibuya | Shibuya, Japanese patent number Showa 62‐50811 (1980)
-<| light-printing | It is a better mask for printing circuits with light. | phase-mask | PHASE SHIFTING MASK FOR PHOTOLITHOGRAPHY
+p| 2
+<| fire-metal-chromium | A thin layer of chromium on the plate makes the dark parts, which stop the light. | phase-mask | Coat substrate with chromium and overcoat with resist
+<| photoresist | A clear layer of this varnish over every second opening shifts the light waves. | phase-mask | Coat with resist for phase layer | phase-mask | It is desirable sometimes to use the resist itself as a phase shifting medium
+<| made for: light-printing | It is a better mask for printing circuits with light. | phase-mask | PHASE SHIFTING MASK FOR PHOTOLITHOGRAPHY
 
 @chips-metal-holes | Plated through-hole (circuit board) | 1956 | Early 1950s, by 1956 | Glen Cove, New York | elec | Copper grows on the wall of a drilled hole and joins the two sides of a circuit board.
 a| Holes lined with metal
@@ -536,6 +608,7 @@ t| made
 s| The laboratory was in a cellar. | photocircuits | put together in the cellar of one of Chemco’s buildings in Glen Cove, New York
 s| Before that, small brass rings joined the two sides, and in the heat on a roof they failed. | photocircuits | Temperatures on the roof produced open circuits. There was panic!
 s| Years later, engineers at another firm still called it absurd. | hp-holes | “plated through-hole” was absurd on the face of it
+p| 2
 <| printed-circuit | It joins the wires that are printed on the two sides of a circuit board. | photocircuits | conductors on opposite sides were interconnected by brass eyelets that were soldered
 <| electroplating | The copper in the hole is laid there by electric current, as silver is laid on a cheaper metal. | photocircuits | process development in our lab to produce electroplated holes that would not open
 
@@ -550,7 +623,9 @@ d| w:Hazeltine Corporation | Headquartered in Greenlawn, Long Island, New York, 
 t| made
 s| The sheets are stuck together with heat and pressure. | hazeltine | are bonded together by applying heat and pressure
 s| Then holes are drilled through all of them, and copper is put on the walls of the holes. | hazeltine | copper 25 is deposited on all exposed surfaces, including the walls of the holes
+p| 2
 <| chips-metal-holes | The floors of the board are joined by metal on the walls of drilled holes. | hazeltine | interconnected by conductive material deposited on the walls of a pattern of perforations
+<| glue: epoxy | A coat of epoxy glues the thin boards into one when they are heated and pressed. | hazeltine | After coating surfaces 13, 14, 15, 16 with an epoxy bonding material sheets 10, 11, 12 are bonded together by applying heat and pressure
 
 @chips-wire-finder | Autorouter (maze routing) | 1961 | 1961 | Bell Labs, US | comp | A program finds a path for a wire on a circuit board, past everything that is in the way, like a way through a maze.
 a| A computer that finds a way for the wires
@@ -564,7 +639,9 @@ t| made
 s| It spreads like a wave over a grid, until the wave reaches the goal. | router-60 | Expand outward in waves until you hit point B
 s| It thinks of one wire only, so it can block the way for the next. | router-60 | couldn’t reason about whether that path would make subsequent connections impossible
 s| Even now people still lay many wires by hand. | router-60 | Over sixty years later, engineers still route boards by hand
-<| stored-program | It is a program that a computer runs to find the paths for the wires. | lee-61 | The minimal-distance solution has been programmed on an IBM 704 computer
+p| 2
+<| any-computer: stored-program | It is a program that a computer runs to find the paths for the wires. | lee-61 | The minimal-distance solution has been programmed on an IBM 704 computer
+<| working-memory: core-memory | The computer kept its work in a memory of tiny magnetic rings while the program ran. | lee-61 | has been programmed on an IBM 704 computer | w:IBM 704 | the use of magnetic-core memory instead of Williams tubes
 
 @chips-chip-in-words | Hardware description language | 1984 | 1983 to 1985 | US | comp | Engineers write what a chip must do in a language, and a computer tries it before it is made.
 a| A chip written in words
@@ -579,7 +656,8 @@ t| thought
 s| The language was made in one month. | moorby | in the span of one month, he invented the Verilog hardware description language
 s| The program that tries out the chip came a year later. | moorby | wrote the first Verilog simulator, which came to market in early 1985
 ?| It was not the first such language: its maker had worked on an older one in England. | moorby | joining a team developing HILO, an early hardware description language
-<| chip | The words say what a microchip must do, so there had to be microchips to describe. | moorby | manage the mind-boggling complexity of integrated circuit technology
+p| 0 open | Which computer read the first descriptions, and what the program that tried them out was written in.
+<| made for: chip | The words say what a microchip must do, so there had to be microchips to describe. | moorby | manage the mind-boggling complexity of integrated circuit technology
 
 @chips-shared-wafer | Multi-project wafer (shared order of chips) | 1979 | Autumn 1979 | Palo Alto, California | comp | Students from many schools put their small chips together, share the cost, and each gets a real chip back.
 a| Chips of 124 people on one order
@@ -594,8 +672,11 @@ t| thought
 s| There were 82 designs from 124 people. | mpc | containing 82 projects from 124 participating designers
 s| The finished chips came back after 29 days. | mpc | Just 29 days after the design deadline time at the end of the courses, packaged custom wire-bonded chips were shipped back
 s| One design cost only a few hundred dollars. | mpc | on the order of a few hundred dollars
+p| 3
 <| soft-chip-design-rules | Students could draw chips because the rules were so simple. | mpc | We formulated some very simple rules for composing FET switches to do logic and make registers
-<| internet | The chip drawings came in from all over the country through the early net. | mpc | we will take in any designs that you transmit to us over the ARPAnet
+<| chip | Many small chips of different people are laid side by side on one slice. | mpc | merged together into one giant multiproject chip layout
+<| light-printing | Masks carry all the drawings at once, and light prints them on the slice together. | mpc | the masks were again made by Micro-Mask, Inc., and wafer fabrication was again done by HP-ICPL | w:Photolithography | uses light to transfer a pattern onto a photoresist layer deposited on a sample, typically a silicon wafer
+<| helped by: internet | The chip drawings came in from all over the country through the early net. | mpc | we will take in any designs that you transmit to us over the ARPAnet
 
 @chips-other-peoples-chips | Semiconductor foundry | 1987 | February 1987 | Hsinchu, Taiwan | comp | A chip factory that has no chips of its own, and makes what others have drawn.
 a| The factory that makes only other people's chips
@@ -609,7 +690,10 @@ t| thought
 s| Before, small firms had to ask big rivals, who could then sell a chip like theirs. | chang | the big company could then come out with competing chips under its own label
 s| The founder promised never to compete with a customer. | chang-chip | strict principle of never competing with a customer
 s| Now a firm could sell chips without a factory. | chang | all they had to do was design a chip and then market it
-<| chip | It makes chips, and nothing else. | chang | Companies create their own designs and pay the foundry to manufacture the chips
+p| 2
+<| clean-room | All the chips are made in a very clean room, because one speck of dust can ruin them. | w:Semiconductor fabrication plant | The cleanroom is where all fabrication takes place | chang | a foundry is basically a fab-for-hire
+<| light-printing | Machines print the patterns of the chips on the wafers with light. | w:Semiconductor fabrication plant | contains machinery for integrated circuit production such as steppers and/or scanners for photolithography | chang | a foundry is basically a fab-for-hire
+<| made for: chip | It makes chips, and nothing else. | chang | Companies create their own designs and pay the foundry to manufacture the chips
 
 @chips-inner-nails | Test needles built into the chip | 1990 | 1985 to 1990 | Europe and North America | comp | Small cells at every pin are joined in a chain, so a test can look at a whole board through a few wires.
 =| jtag | serially concatenated to form a shift register between two IC pins
@@ -630,7 +714,10 @@ d| w:Fairchild Semiconductor | situated in Mountain View and Palo Alto, Californ
 t| made
 s| A first try of a new chip is ready in days, not months. | gate-array | prototypes can be produced in days rather than months
 s| It wastes some room compared with a chip drawn by hand. | gate-array | less efficient in silicon usage than handcrafted chips
-<| chip | It is a chip in which only the last layer of wires is still missing. | gate-array | As the customizing interconnections are applied at the final manufacturing step
+p| 2
+<| transistor | The wafer is full of transistors that wait for their wires. | gate-array | Gate arrays are produced as wafers of unconnected transistors
+<| chemistry-silicon | The transistors are made in a slice of silicon. | gate-array | less efficient in silicon usage than handcrafted chips
+<| grew out of: chip | It is a chip in which only the last layer of wires is still missing. | gate-array | As the customizing interconnections are applied at the final manufacturing step
 
 @chips-solder-balls | Ball grid array | 1990 | 1990 to 1993 | US | elec | A chip's case sits on rows of tiny solder balls, all under its belly, in place of thin legs round the edge.
 a| Little balls instead of legs
@@ -643,12 +730,17 @@ t| made
 s| Thin legs bend easily. | bga-report | more easily bent or damaged
 s| When the solder melts, the case pulls itself to the right place. | bga-report | the package tends to align itself due to the surface tension of the solder-to-solder bonds
 s| It takes less than half the room. | bga-report | BGAs can use less than half the area of an equivalent PQFP
+p| 4
 <| printed-circuit | The balls sit under a small printed board, which carries the chip. | bga-patent | the circuit carrying substrate is a resinous printed circuit board such as epoxy-glass
+<| wire-bonding | Thin wires join the chip to the small board that it sits on. | bga-patent | the molding compound 26 encapsulates the chip 24 and wire-bonds 49
+<| epoxy | A cover of epoxy is molded over the chip and protects it. | bga-patent | using a thermoplastic or thermoset molding compound, preferably a thermoset epoxy
+<| soldering | The balls of solder melt and join the case to the circuit board. | bga-report | replaces the pins on the package with solder balls | w:Ball grid array | melting the solder
 
 @chips-chip-of-chips | Multi-chip module | 2017 | June 2017 | US | comp | Several small chips in one case work as if they were one large chip.
 a| One big chip made of small ones
 =| chiplet-spec | a collection of smaller chiplets that collectively act as if they’re one big chip
 x| A multi-chip module is one package with several chips inside, which work as if they were one larger chip. | w:Multi-chip module | multiple integrated circuits (ICs or "chips"), semiconductor dies and/or other discrete components are integrated | w:Multi-chip module | so that in use it can be treated as if it were a larger IC
+x| The idea is old: an IBM computer of 1980, the 3081, used modules with as many as 118 chips. | ibm-poughkeepsie-1093 | As many as 118 logic chips ... are contained in this new IBM-designed module used in the IBM 3081
 x| The firm AMD wanted a very large processor, but made in one piece it would have cost too much to sell well. | chiplet-next | such a large chip would have been very costly and put the product in a potentially uncompetitive position
 x| So it used four small chips of the same kind; each one can be tested alone before they are put together. | chiplet-next | the first-generation AMD EPYC processor, which was based on four replicated chiplets | chiplet-next | The chiplets can be individually tested and then reassembled and packaged
 d| w:Epyc | Introduced in June 2017
@@ -656,10 +748,13 @@ d| chiplet-next | the first-generation AMD EPYC processor, which was based on fo
 t| made
 s| One large chip would have cost too much. | chiplet-next | such a large chip would have been very costly
 s| One fault now spoils only a quarter as much silicon. | chiplet-next | each potential defect results in discarding only approximately one-fourth of the amount of silicon
+p| 2
 <| chip | It is a chip made of several small whole chips, each printed on silicon and tested alone, then packed in one case. | chiplet-next | The chiplets can be individually tested and then reassembled and packaged
+<| flip-chip | The small chips lie face down on tiny balls of solder, which join them to the plate below. | w:Socket SP3 | Chip form factors Flip-chip Contacts 4094 | w:Epyc | First generation Epyc CPUs are composed of four 14 nm compute dies
 
-@chips-giant-chip | Cerebras Wafer Scale Engine | 2019 | August 2019 | Los Altos, California | comp | The wafer is not cut up: it stays one giant chip with 400,000 small processors.
+@chips-giant-chip | Wafer-size computer chip | 2019 | August 2019 | Los Altos, California | comp | The wafer is not cut up: it stays one giant chip with 400,000 small processors.
 a| A chip as big as a whole wafer
+e| the Cerebras Wafer Scale Engine
 =| big-chip | making as big a chip as possible, maybe one as big as a whole silicon wafer
 =| big-chip | 400,000 processor cores
 x| The Wafer Scale Engine is a computer chip that takes up a whole wafer, the round slice of silicon on which chips are made. | w:Cerebras | They take up entire silicon wafers and use wafer-scale integration
@@ -672,7 +767,10 @@ t| made
 s| It was more than fifty times as large as any other processor on sale. | big-chip | more than 50 times the size of any other processor chip you can buy
 s| An earlier firm tried it in the 1980s and failed. | big-chip-facts | since Trilogy Systems failed at the task in the 1980s
 s| There are always bad spots, so about one processor in a hundred is a spare. | big-chip-facts | redundant links to route around damaged cores, and about 1 percent of the cores are spares
-<| chip | It is a printed silicon chip left whole, one giant circuit made on the entire wafer instead of cut-up pieces. | big-chip | more than 50 times the size of any other processor chip you can buy
+p| 2
+<| processor | The wafer carries 400,000 small processors, which do the sums. | big-chip | 400,000 processor cores
+<| static-memory | Fast memory lies on the same piece of silicon, close to each small processor. | big-chip | 18 gigabytes of SRAM
+<| grew out of: chip | It is a printed silicon chip left whole, one giant circuit made on the entire wafer instead of cut-up pieces. | big-chip | more than 50 times the size of any other processor chip you can buy
 
 @chips-plug-board | Breadboard | 1971 | 1960 to 1971 | US | elec | You push parts and wires into small holes, and springs inside hold and join them.
 a| Board for trying circuits without solder
@@ -685,10 +783,12 @@ t| made
 s| In English it is called a breadboard, because people once built radios on real bread boards. | breadboard-had | wooden substrates that were actually bread-cutting boards
 s| They knocked nails into the wood and joined wires to the nails. | breadboard-ada | hammering nails into a _wooden board_
 ?| It was not the first board of this kind: another one with springs was patented in 1960. | breadboard-had | got a patent in 1960 for a spring-loaded solderless breadboard
-<| two-row-package | The holes are spaced for the two rows of legs of a chip. | w:Breadboard | the same as DIP IC packages
+p| 0 open | What the springs and the block with the holes were made of on the first board of this kind.
+<| made for: two-row-package | The holes are spaced for the two rows of legs of a chip. | w:Breadboard | the same as DIP IC packages
 
-@chips-hundred-pistons | IBM thermal conduction module | 1981 | 1975 to 1981 | IBM, US | comp | Springs press copper pistons on more than a hundred chips and carry their heat to cold water.
+@chips-hundred-pistons | Chip cooler with copper pistons | 1981 | 1975 to 1981 | IBM, US | comp | Springs press copper pistons on more than a hundred chips and carry their heat to cold water.
 a| A little copper piston on every chip
+e| the IBM thermal conduction module
 =| tcm | an 11x11 array of spring-loaded copper slugs
 x| The thermal conduction module is a flat package for up to 118 chips of a large IBM computer, built to lead their heat away. | w:IBM 308X | a flat ceramic module containing about 30,000 logic circuits on up to 118 chips | w:IBM 308X | provides heat removal from chips
 x| The usual way was to cool chips with air, but air could not take away so much heat. | w:IBM 308X | Water cooling, which provides heat removal from chips beyond the ability of conventional air cooling
@@ -699,7 +799,10 @@ s| The gas helium fills the gaps, because it carries heat well. | tcm | filled w
 s| Water runs through a plate on top. | tcm | attached to a water cooled plate
 s| The chips stand on a ceramic plate with 33 layers of wires. | tcm | thick ceramic substrate containing 33 wiring levels
 s| The firm asked for a patent on such cooling in 1975. | tcm-patent | Application filed by International Business Machines Corp filed | tcm-patent | 1975-10-28 1975-10-28 Gas encapsulated cooling module
+p| 3
 <| flip-chip | The pistons can press on the backs of the chips because the chips lie face down. | tcm | the copper slugs each press one one of 11x11 flip-chip mounted gate-array TTL chips
+<| copper-smelting | A small block of copper presses on each chip and leads its heat away. | tcm | the copper slugs each press one one of 11x11 flip-chip mounted gate-array TTL chips
+<| chemistry-helium | Helium gas fills the space around the pistons and carries heat to the lid. | tcm | was filled with helium to help conduct heat to the cover
 
 @chips-picture-store | Frame buffer | 1971 | 1969 to 1971 | Bell Labs, New Jersey | comp | Every dot of the screen has its own place in memory, and the screen is drawn from it again and again.
 a| A picture kept in memory
@@ -712,8 +815,9 @@ d| w:Framebuffer | Michael Noll of Bell Telephone Laboratories, Inc. implemented
 t| made
 s| The picture had 240 by 254 dots and was drawn 30 times a second. | noll | A scanned image of size 240 X 254 points is displayed at a 30 frame-per-second rate
 s| People had long wanted this, but so much memory cost too much. | w:Framebuffer | unable to produce a machine with sufficient memory at an economically practicable cost
+p| 2
 <| tv | It paints the picture in lines, like a television. | noll | A television-like scanned-display system
-<| core-memory | The dots of the picture were kept in a memory made of small magnetic rings. | noll | stored in the core memory of the computer
+<| working-memory: core-memory | The dots of the picture were kept in a memory made of small magnetic rings. | noll | stored in the core memory of the computer
 
 @chips-guess-ahead | Branch prediction | 1992 | February 1992 | Massachusetts, US | comp | When a program can go two ways, the processor guesses the way that was taken last time.
 a| The processor that remembers its guesses
@@ -729,7 +833,9 @@ s| A wrong guess makes the whole line of work stop and fill again. | branch-repo
 s| Three years later the best processors guessed right nine times out of ten. | branch-report | the 90% level achieved by the best processors today
 s| It has to guess often, because a program comes to a fork every few steps. | branch-report | programs typically encounter branches every 4–6 instructions
 ?| The idea was older: James Smith wrote about it in 1981. This was the first processor on one chip that did it. | branch-report | A simple scheme, published by James Smith in 1981 | branch-report | Digital’s 21064 was the first microprocessor to store branch history information
-<| chips-assembly-line | Guessing is needed only when the next order must start before the last is done. | branch-report | Branch prediction has been a problem for CPU designers since the advent of pipelining
+p| 2
+<| chips-assembly-line | The processor works on several orders at once, and the guess tells it which order to fetch next. | branch-report | A pipelined processor must fetch the next instruction before the current one has executed
+<| chips-cache | The small fast memory in the processor also keeps a note of which way the program went last time. | branch-report | The history bits can be kept in the instruction cache | branch-report | this method—used by Digital’s Alpha
 
 @chips-student-chip | Berkeley RISC, a simple processor chip | 1981 | 1980 to 1982 | Berkeley, California | comp | Students draw a processor with only 31 orders, and set out to beat the chips of big firms.
 a| The students' fast processor
@@ -743,4 +849,7 @@ s| Their teacher said later that a dozen students could build a better chip than
 s| They had to start their drawings again four times. | w:Berkeley RISC | abandon their masks four separate times
 s| It took until 1982 before a working chip came back, and it was slower than planned. | w:Berkeley RISC | did not arrive back at Berkeley until May 1982 | w:Berkeley RISC | In testing, the chips proved to have lesser performance than expected.
 s| The second one was faster than the best chip on sale. | w:Berkeley RISC | then considered to be the best commercial chip implementation, and outperformed it
-<| chips-shared-wafer | The chip was made by a service that puts the small chips of many people together on one order. | w:Berkeley RISC | the design was sent to the innovative MOSIS service for production on June 22, 1981 | mpc | The MPC technology itself was transferred to USC-ISI in 1981, where it became known as the "MOSIS" system.
+p| 2
+<| chips-few-orders | The chip follows the plan of few and simple orders, and it knows only 31 of them. | w:Berkeley RISC | It had 44,500 transistors implementing 31 instructions | w:Reduced instruction set computer | Designers in California picked up the 801 concepts in two seminal projects, Stanford MIPS and Berkeley RISC
+<| soft-chip-design-rules | The students drew the chip by the simple drawing rules of Mead and Conway. | erl-risc1 | We followed the Mead-Conway design philosophy for NMOS with lambda at 2 microns
+<| helped by: chips-shared-wafer | The chip was made by a service that puts the small chips of many people together on one order. | w:Berkeley RISC | the design was sent to the innovative MOSIS service for production on June 22, 1981 | mpc | The MPC technology itself was transferred to USC-ISI in 1981, where it became known as the "MOSIS" system.

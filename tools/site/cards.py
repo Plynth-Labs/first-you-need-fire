@@ -68,8 +68,8 @@ def card(name, small, way, big=""):
 
 card("site", want["sentence"], want["ways"][0][0])      # the way that is chosen in site.yaml
 card("trip", "A short trip through the tree of inventions, one stop at a time.", "plane")
-card("story", "A story from the tree of inventions, step by step.", "safety-bicycle")
-card("page", "One invention, what it had to wait for, and the source of each fact.", "computer")
+card("story", "A story from the tree of inventions, step by step.", "light-bulb")
+card("page", "One invention, what it had to wait for, and the source of each fact.", "light-bulb")
 # the puzzle: three of its own stamps
 im = Image.new("RGB", (W * X, H * X), WHITE); d = ImageDraw.Draw(im)
 write(d, (56, 78), want["name"], bold, 38, 1080, 1, BLACK); y = write(d, (54, 176), want["game"], heavy, 92, 1092, 1, BLACK); write(d, (58, y + 58), "Put the oldest first. A small puzzle, new every day.", sans, 30, 1084, 1, GREY); d.rectangle([0, 262 * X, W * X, H * X], fill=C["paper"])

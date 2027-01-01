@@ -16,10 +16,12 @@ s| It mostly lay unused until telephone systems took it up in the 1950s. | mercu
 s| He also proposed a circuit made of vacuum tubes, in 1939, long before transistors. | mercury-reeves | He also proposed a tube-based PCM circuit, but this was in 1939 ... well before the introduction of transistors
 s| A telegraph repeater could turn a weak dot into a fresh one, but each amplifier on a telephone line added more noise. | ieeeusa-reeves | A telegraph repeater could easily replicate a weak dot or dash into a fresh one without introducing any noise | ieeeusa-reeves | each time the telephone signal was amplified, more noise would be introduced
 ?| Paul Rainey had patented a similar way to send pictures by wire some years before. Reeves did not know of it. | ieeeusa-reeves | had filed a patent for a machine that would send faxes via telegraphy using a PCM-like technique | ieeeusa-reeves | knew nothing of Rainey’s PCM technique
-W| 40 | More than forty years passed before the first digital sound recorder was sold. The parts had to catch up. | mercury-reeves | more than four decades before the first commercial digital audio recorder | mercury-reeves | Discoveries occasionally occur long before the current technology is ready to accept and support them.
-~| telephone | On a long telephone line every amplifier made the noise louder too, so people wanted a way to send a voice without it. | ieeeusa-reeves | grappled with the problem of the additive nature of noise when a signal underwent multiple amplifications along a long distance line
+W| 40 | About forty years passed before Sony put the first digital sound recorder on sale, in 1977. The parts had to catch up. | mercury-reeves | more than four decades before the first commercial digital audio recorder | mercury-reeves | Discoveries occasionally occur long before the current technology is ready to accept and support them. | sony-group-45 | the PCM-1 was put on store shelves in September 1977
+p| 3
 <| binary | Reeves sent sound as ones and zeros, to beat noise on long lines. | ieeeusa-reeves | using a binary representation of sound to overcome the noise issue
-<| radio-valve | The circuit drawn for turning a voice into numbers was built from vacuum tubes. | mercury-reeves | He also proposed a tube-based PCM circuit
+<| voice-current: telephone | The voice comes in as a current that rises and falls, as on a telephone line. | patent-reeves | the potential of the speech input line | ieeeusa-reeves | the noise issue in long distance analog telephone transmissions
+<| controlled-switching: amplifier-valve | Vacuum tubes switch on and off and turn the height of the sound wave into pulses. | patent-reeves | the valve AT is a double triode associated with a multivibrator circuit | mercury-reeves | He also proposed a tube-based PCM circuit
+<| helped by: radio-valve | The circuit drawn for turning a voice into numbers was built from vacuum tubes. | mercury-reeves | He also proposed a tube-based PCM circuit
 
 @soft-computer-tune | Computer music (the first tunes) | 1951 | 1950 to 1951 | Sydney, Australia, and Manchester, England | soft | Early programmers make a computer's signal speaker click so fast and so evenly that it plays a tune.
 a| A computer plays a tune
@@ -35,13 +37,16 @@ s| Geoff Hill, who programmed the machine in Sydney, had perfect pitch. | doornb
 s| In Manchester Turing let a young schoolteacher, Christopher Strachey, use the computer for a night. | bl-turing-music | Turing knew the precocious Strachey well enough to let him use the computer for a night
 s| By morning it could hoot the national anthem. | bl-turing-music | In the morning, to onlookers' astonishment the computer raucously hooted out the National Anthem
 ?| Who was first depends on what counts. The Sydney tune probably came before the Manchester tune, but single notes were heard in Manchester in 1948. | doornbusch-csirac | Christopher Strachey programmed the Ferranti Mark 1 to play music slightly later, probably mid-September 1951 | bl-turing-music | computer-generated notes were emerging from a loudspeaker in Turing's computing lab as early as the autumn of 1948
-<| computer | The tune was a program, so there had to be a computer to run it. | doornbusch-csirac | In Australia the CSIR Mark 1 was programmed to play music from about late 1950
+p| 3
 <| loudspeaker | One computer order sent one tiny click to the loudspeaker. | bl-turing-music | a special instruction that caused the loudspeaker—Turing called it the 'hooter'—to emit a short pulse of sound
-<| radar | The machine in Sydney kept its numbers in tubes of mercury, a trick from wartime radar. | doornbusch-csirac | Mercury delay line memory had been used in radar systems during the Second World War ... could be adapted for use in ... the CSIR Mark 1
-<| machines-oldest-whole | The Sydney tune was played by one of the first computers, which was given a program for it. | doornbusch-csirac | In Australia the CSIR Mark 1 was programmed to play music from about late 1950
+<| any-computer: stored-program | The Sydney tune was played by one of the first computers, which was given a program for it. | doornbusch-csirac | In Australia the CSIR Mark 1 was programmed to play music from about late 1950
+<| working-memory: mercury-memory | The computer in Sydney kept its program and numbers as ripples in tubes of mercury. | doornbusch-csirac | Mercury delay line memory had been used in radar systems during the Second World War ... could be adapted for use in ... the CSIR Mark 1
+<| helped by: computer | The tune was a program, so there had to be a computer to run it. | doornbusch-csirac | In Australia the CSIR Mark 1 was programmed to play music from about late 1950
+<| helped by: radar | The machine in Sydney kept its numbers in tubes of mercury, a trick from wartime radar. | doornbusch-csirac | Mercury delay line memory had been used in radar systems during the Second World War ... could be adapted for use in ... the CSIR Mark 1
 
-@soft-music-program | MUSIC, an early computer music program | 1957 | 1957 | New Jersey, US | soft | With Max Mathews's program, a person describes notes on punched cards and the computer works out the sound wave itself.
+@soft-music-program | Music program that computes sound waves | 1957 | 1957 | New Jersey, US | soft | With Max Mathews's program, a person describes notes on punched cards and the computer works out the sound wave itself.
 a| Music made by a program
+e| Max Mathews's MUSIC
 =| stanford-mathews | using a computer, turn the bits back into sound waves ... decks of punch cards on which the computer scores were produced
 x| MUSIC is a computer program that makes sound, and it was the first to build sound waves directly out of numbers. | w:MUSIC-N | MUSIC was the first computer program for generating digital audio waveforms through direct synthesis
 x| Its maker saw no limit, in theory, to the musical sounds a computer could make, and wanted musicians to build instruments of their own with it. | stanford-mathews | There are no theoretical limits to the performance of the computer as a source of musical sounds | loc-daisy | to make his own instruments
@@ -54,10 +59,15 @@ s| Earlier computers had hooted out tunes, but this could in theory make any sou
 s| Mathews and John Pierce began it together. Their team drove to New York with boxes of cards and rented a computer at 600 dollars an hour. | doornbusch-csirac | Max Mathews and John Pierce started experiments with making a computer synthesise waveforms | stanford-mathews | drive to IBM in Manhattan and, renting a mainframe computer at $600 an hour
 s| The result could not be heard at once, so it went onto tape first. | loc-daisy | “Real time” listening was not yet possible, so Mathews had to record his computer-created output to audiotape
 s| Others had made computers play tunes before. This was a program for making any music, and one of the Library of Congress's writers calls him the first person known to have written one. | loc-daisy | Mathews would be the first person known to write a computer music program | doornbusch-csirac | digital synthesis is theoretically unlimited
+p| 3
 <| soft-sound-as-numbers | The sound is made as a row of numbers, and a converter turns the numbers back into sound. | doornbusch-csirac | Utilising the first commercial digital-to-analogue converter (DAC), Mathews could synthesise any waveform
-<| telephone | Mathews took over the way the telephone company turned speech into numbers and tried it on music. | stanford-mathews | Mathews thought of adapting this process to music and wrote a program
+<| any-computer: stored-program | An IBM 704, a big computer of that time, worked out the sound wave. | w:MUSIC-N | MUSIC was developed by Mathews on an IBM 704 at Bell Labs in 1957 | w:Manchester Baby | describing that computer architecture, still used in almost all computers
+<| data-in: tabulator | The notes went into the computer as holes in a pile of cards. | stanford-mathews | decks of punch cards on which the computer scores were produced
+<| helped by: telephone | Mathews took over the way the telephone company turned speech into numbers and tried it on music. | stanford-mathews | Mathews thought of adapting this process to music and wrote a program
 
-@soft-scanned-photo | The first scanned photograph | 1957 | 1957 | Washington, DC | soft | Russell Kirsch's team turns a small photograph into black and white squares that a computer can hold.
+@soft-scanned-photo | Photo scanning into a computer | 1957 | 1957 | Washington, DC | soft | Russell Kirsch's team turns a small photograph into black and white squares that a computer can hold.
+a| The first scanned photograph
+e| a small photo scanned by Russell Kirsch's team
 =| nist-kirsch | created a rotating drum scanner and programming that allowed images to be fed into it
 =| kirsch-2010 | The scanner I used divided the scanned image into square pixels.
 x| This is a picture, not a machine: it is the first photograph that was scanned, which means turned into numbers for a computer. | nist-kirsch | The first digital image, created in 1957 with a rotating-drum scanner | w:Digital image | Raster images have a finite set of digital values, called picture elements or pixels
@@ -69,11 +79,14 @@ t| made
 s| The picture was of his baby son Walden, and it was 176 squares wide. | nist-kirsch | a head-and-shoulders shot of Kirsch's three-month-old son Walden ... only measured 176 pixels on a side
 s| Kirsch wondered what a computer could do once it was able to see pictures. | nist-kirsch | What would happen if computers could look at pictures?
 s| Half a century later he wrote that square dots had been an unfortunate choice. | kirsch-2010 | a tradition, which I began and now recognize as unfortunate
-<| computer | It was done on SEAC, a computer that the same laboratory had built. | kirsch-2010 | Having built SEAC, the first American programmable computer at NBS, it was possible for us to introduce innovations
+p| 3
+<| any-computer: stored-program | It was done on SEAC, a computer that the same laboratory had built. | kirsch-2010 | Having built SEAC, the first American programmable computer at NBS, it was possible for us to introduce innovations | w:SEAC (computer) | it is claimed to be the first fully operational stored-program electronic computer in the US
 <| photograph | What went into the machine was an ordinary photograph of a baby. | nist-kirsch | It was a grainy image of a baby
+<| light-sensor: light-multiplier | A photomultiplier tube measured the light from each spot of the photo and gave the computer a signal. | w:Image scanner | It used a photomultiplier tube to detect light at a given point and produced an amplified signal that a computer could read
 
-@soft-singing-computer | Daisy Bell, a song sung by a computer | 1961 | 1961 | New Jersey, US | soft | A computer at Bell Labs sings "Daisy Bell" in a voice made of nothing but numbers.
+@soft-singing-computer | Computer that sings | 1961 | 1961 | New Jersey, US | soft | A computer at Bell Labs sings "Daisy Bell" in a voice made of nothing but numbers.
 a| A computer sings
+e| a Bell Labs computer that sang Daisy Bell
 =| loc-daisy | who together programmed the machine’s “vocal” ... made, for the first time, an artificial device “sing.”
 x| The computer's "Daisy Bell" is a recording of an old song, sung in a voice that a machine made. | loc-daisy | the turn of the century ditty | hoi-daisy | is the earliest known recording of a computer-synthesized voice singing a song
 x| Making speech by machine is called speech synthesis. | w:Speech synthesis | is the artificial production of human speech
@@ -84,11 +97,14 @@ t| made
 s| John Kelly and Carol Lochbaum programmed the voice, and Max Mathews wrote the music behind it. | hoi-daisy | featured musical accompaniment written by computer music pioneer Max Mathews
 s| The writer Arthur C. Clarke heard it, and later had the computer HAL sing the same song as it is shut down in "2001". | stanford-mathews | when the computer HAL 9000 sings the song as it is dismantled
 ?| Sources name different computers for the song. | hoi-daisy | the computer used was the IBM 7090 mainframe rather than the 7094 | loc-daisy | the 704’s rendition of “Daisy Bell” sounds quite primitive
+p| 2
 <| soft-music-program | An older program could already make tunes, and it played the tune behind the voice. | loc-daisy | In 1957, he wrote the first version of MUSIC, the first popular computer program developed for generating sound.
-<| telephone | One of its makers had learned to turn a voice into signals on a machine at the telephone company's laboratory. | loc-daisy | he worked extensively with the Vocoder (voice encoder), a device, as its name suggests, designed to encode the human voice
+<| any-computer: machines-no-valves | An IBM 7090, a big computer with transistors, worked out the numbers of the voice. | hoi-daisy | on an IBM 7090 mainframe computer in 1961 | w:IBM 7090 | is a second-generation transistorized version of the earlier IBM 709
+<| helped by: telephone | One of its makers had learned to turn a voice into signals on a machine at the telephone company's laboratory. | loc-daisy | he worked extensively with the Vocoder (voice encoder), a device, as its name suggests, designed to encode the human voice
 
-@soft-computer-film | Zajac's computer-animated film | 1963 | 1963 | New Jersey, US | soft | Edward Zajac's program works out how a satellite turns in space and draws the result, picture by picture, as a film.
+@soft-computer-film | Computer-animated film | 1963 | 1963 | New Jersey, US | soft | Edward Zajac's program works out how a satellite turns in space and draws the result, picture by picture, as a film.
 a| A film drawn by computer
+e| Edward Zajac's satellite film
 =| ut-zajac | this video shows the motion of a box-like "satellite" orbiting a rotating sphere ... the output was printed onto microfilm
 x| This is a short computer-animated film: a computer worked out and drew each picture of it. | hoi-zajac | produced the first computer-animated film, a 1.25 minute film | hoi-zajac | the output was printed onto microfilm
 x| It shows a box moving around a turning ball, which stand for a satellite and the Earth. | ut-zajac | this video shows the motion of a box-like "satellite" orbiting a rotating sphere
@@ -100,11 +116,16 @@ t| made
 s| It was made to show an idea: a satellite that always keeps one face to the Earth. | ut-zajac | made to demonstrate a theoretical satellite that used gyroscopes to maintain an Earth-facing orientation
 s| His colleague Frank Sinden wrote part of the program, and the pictures went straight onto film, drawn by a machine made for that. | ut-zajac | then used a program written by Zajac's colleague, Frank Sinden, called ORBIT | ut-zajac | the output was printed onto microfilm using the General Dynamics Electronics Stromberg-Carlson 4020 microfilm recorder
 ?| It is often called the first computer film, but Swedish television showed one in November 1961: a drive down a road that was not yet built, drawn by the computer BESK. | hoi-zajac | Edward Zajac Produces the First Computer-Animated Film | autopian-besk | a rendering of drive down a planned highway, and was broadcast on Swedish television in November of 1961
-<| satellite | The film shows how a satellite turns in space, and Bell Labs was deep in satellite work. | ut-zajac | Only a year after the launch of Telstar 1 ... Bell Labs was very much invested in the development of satellite technology
-<| computer | Every picture was worked out by a big computer. | hoi-zajac | All computer processing was done
+p| 4
+<| any-computer: stored-program | Every picture was worked out by a big computer. | hoi-zajac | All computer processing was done | w:Manchester Baby | describing that computer architecture, still used in almost all computers
+<| program-language: soft-fortran | The steps of the sum were written in Fortran, a language for calculations. | ut-zajac | Zajac programmed the calculations in FORTRAN
+<| data-in: tabulator | Punched cards brought the numbers into the computer. | ut-zajac | The original computations were fed into the computer via punch cards
+<| film | Each picture was put on a strip of film, one after the other. | ut-zajac | the output was printed onto microfilm
+<| made for: satellite | The film shows how a satellite turns in space, and Bell Labs was deep in satellite work. | ut-zajac | Only a year after the launch of Telstar 1 ... Bell Labs was very much invested in the development of satellite technology
 
-@soft-clean-moon-photo | Digital image processing for Moon photos | 1964 | 1963 to 1964 | California | soft | A computer takes the noise and the bends out of pictures sent back from the Moon.
+@soft-clean-moon-photo | Digital image processing | 1964 | 1963 to 1964 | California | soft | A computer takes the noise and the bends out of pictures sent back from the Moon.
 a| Space photographs made clear
+e| the cleaning of Moon photos
 =| nathan-1966 | Television pictures transmitted from the Ranger and Mariner spacecraft have been significantly improved in clarity
 =| nathan-1966 | (d) Result of subtracting noise from (b)
 =| nasa-ch9 | could transform analog video signals, such as those sent back by Ranger spacecraft, into digital data
@@ -115,12 +136,14 @@ x| The picture is first turned into numbers, and then the computer works on thos
 d| nasa-ranger7 | On July 28, 1964, Ranger 7 launched toward the Moon
 d| nasa-ch9 | These events took place in 1963, and by the next year Howard Frieden had programmed the Laboratory's institutional IBM 7094 computer to process Ranger data.
 t| made
-s| Robert Nathan had seen the Soviet pictures of the far side of the Moon and thought he could do better. Frederick Billingsley and Roger Brandt built the box that turned the signals into numbers. | nasa-ch9 | When he saw the Russian pictures of the far side of the moon, he thought he could do better | nasa-ch9 | Frederick Billingsley and Roger Brandt of JPL devised a Video Film Converter (VFC)
+s| Robert Nathan had seen the Soviet pictures of the far side of the Moon and thought he could do better. Frederick Billingsley and Roger Brandt built the box that turned the signals into numbers. Digital images were older: Russell Kirsch made the first one in 1957. | nasa-ch9 | When he saw the Russian pictures of the far side of the moon, he thought he could do better | nasa-ch9 | Frederick Billingsley and Roger Brandt of JPL devised a Video Film Converter (VFC) | us-national-inst-881 | The field of image processing was kickstarted at NBS in 1957 when staff member Russell Kirsch created the first ever digital image.
 s| Managers were not keen at first, and he had to prove the worth of it again and again. | nasa-ch9 | he later said that he "had to prove to [project management] each time what they needed"
 s| Later the same tricks went to work in astronomy and medicine. | nasa-ch9 | numerous spinoffs from the program began to turn up in other fields, chief among them astronomy and medicine
-<| satellite | The pictures came from spacecraft, and there were none to mend until spacecraft took them. | nasa-ch9 | the first American pictures coming from space
-<| tv | The spacecraft carried television cameras, and the camera's own noise was in the picture. | nathan-1966 | noise from television-camera erase cycle is visible
-<| computer | A computer does the cleaning by a program, which is far easier to change than a camera's parts. | nasa-ch9 | could only be controlled by hardware changes ... digital processing allows changes to be made with software
+p| 2
+<| any-computer: stored-program | A computer does the cleaning by a program, which is far easier to change than a camera's parts. | nasa-ch9 | could only be controlled by hardware changes ... digital processing allows changes to be made with software | w:Manchester Baby | describing that computer architecture, still used in almost all computers
+<| camera-tube | A camera tube in the spacecraft turned the view of the Moon into the signal that the computer cleaned. | w:Ranger 7 | The spacecraft carried six television vidicon cameras | nasa-ch9 | the values of the light impressed on the vidicon tube are then made into digital data
+<| helped by: tv | The spacecraft carried television cameras, and the camera's own noise was in the picture. | nathan-1966 | noise from television-camera erase cycle is visible
+<| made for: venus-probe | The pictures came from spacecraft sent far from the Earth, and there were none to mend until spacecraft took them. | nasa-ch9 | the first American pictures coming from space
 
 @soft-speech-by-prediction | Linear predictive coding (for speech) | 1966 | 1966 | Japan and New Jersey, US | soft | The next moment of a voice is guessed from the moments before it, so little more than the misses has to be sent.
 a| Speech in few numbers
@@ -136,12 +159,14 @@ s| Sending such speech over the early internet was one reason why its makers spl
 s| It reached children in a toy that spoke: Speak & Spell. | gray-lpc | June Texas Instruments Speak & Spell toy hits the market. 1st consumer product incorporating LPC
 s| Mobile phones later depended on it. | atal-lpc | provide speech coding for hundreds of millions of cell phones and computers worldwide
 s| In Japan, Fumitada Itakura and Shuzo Saito found their own way to it in the same year, and the results were the same. | atal-lpc | Independently of the work at Bell Labs on predictive coding, in 1966 ... Fumitada Itakura and Shuzo Saito at | atal-lpc | but the overall results were identical
-<| information-theory | It takes over the idea that text can be sent short because the next letter can often be guessed. | atal-lpc | Shannon also described a system for efficient encoding of English text based on the predictability
-~| telephone | Older ways to shrink a voice did not sound good enough for a telephone call. | atal-lpc | channel vocoders did not produce speech of sufficiently good quality for telephone applications
+p| 1 idea
 <| soft-sound-as-numbers | It builds on a simpler kind of guessing, used on a voice that was already turned into numbers. | atal-lpc | differential pulse code modulation (DPCM) technique, which was a simplified version of predictive coding
+<| helped by: information-theory | It takes over the idea that text can be sent short because the next letter can often be guessed. | atal-lpc | Shannon also described a system for efficient encoding of English text based on the predictability
+~| telephone | Older ways to shrink a voice did not sound good enough for a telephone call. | atal-lpc | channel vocoders did not produce speech of sufficiently good quality for telephone applications
 
-@soft-cat-film | Kitty, a film drawn by a computer | 1968 | 1968 | Moscow | soft | A Soviet computer works out how a cat's legs move and prints the walking cat as a film.
+@soft-cat-film | Computer animation of a walking animal | 1968 | 1968 | Moscow | soft | A Soviet computer works out how a cat's legs move and prints the walking cat as a film.
 a| A cat that walks by equations
+e| the Soviet film Kitty
 =| etudes-cat | Мы задаем программе строение тела кошки и законы ее движения и получаем мультфильм
 x| "Kitty" is a cartoon of a walking cat, about ten seconds long, and a computer worked out how it moves. | w:Computer animation | a computer animation called "Kitty" was created with BESM-4 by Nikolai Konstantinov, depicting a cat moving around | techinsider-cat | Компьютер решал уравнения движения | techinsider-cat | Собственно компьютерная анимация занимает 10 секунд
 x| Computers had drawn objects and patterns for films before, but no characters. | techinsider-cat | Компьютеры рисовали самые разные предметы и схемы, но персонажей они не создавали
@@ -151,9 +176,10 @@ t| made
 s| Nikolai Konstantinov's group built the cat from solid blocks that moved against each other. | etudes-cat | Николая Николаевича Константинова создает математическую модель движения животного (кошки) | techinsider-cat | Кошечка составлена из трехмерных брусков, которые движутся относительно друг друга.
 s| Every picture was printed on paper by a printer that knew only letters and numbers. | techinsider-cat | выводил плоские проекции на кадр за кадром на алфавитно-цифровой принтер
 s| The makers cared only that the walk looked right, not how a real cat controls its legs. | etudes-cat | мы заботились только о внешнем благополучии
-<| calculus | The walk came from equations that say how each part speeds up and slows down. | etudes-cat | программу решения обыкновенных (в математическом смысле слова) дифференциальных уравнений
-<| computer | A BESM-4 computer did the sums for each picture. | techinsider-cat | Расчет шел на машине БЭСМ-4.
+p| 2
+<| any-computer: stored-program | A BESM-4 computer did the sums for each picture. | techinsider-cat | Расчет шел на машине БЭСМ-4. | w:Manchester Baby | describing that computer architecture, still used in almost all computers
 <| cinema | The sheets of paper became a cartoon only when they were filmed one by one. | techinsider-cat | Потом кадры пересняли и смонтировали мультфильм.
+<| helped by: calculus | The walk came from equations that say how each part speeds up and slows down. | etudes-cat | программу решения обыкновенных (в математическом смысле слова) дифференциальных уравнений
 
 @soft-fm-sound | FM synthesis (sound made from two waves) | 1967 | Found 1967, printed 1973 | Stanford, California | soft | One plain wave shakes another very fast, and out comes the sound of brass, a woodwind or a drum.
 a| Rich sounds from two waves
@@ -168,8 +194,10 @@ s| John Chowning was a composer, not an engineer. | yamaha-chowning | an experim
 s| He was making a note wobble, asked for a faster wobble than any hand can make, and heard a new sound. | yamaha-chowning | beyond what was possible with the human touch ... the sound changed from simple pitch fluctuation into a timbral change
 s| Yamaha paid to use the idea, and in 1983 brought out a keyboard built on it, the DX7. | yamaha-chowning | The decision by Yamaha to license Chowning's invention was not an easy one | yamaha-chowning | All that changed with the release of the Yamaha DX7 in 1983
 W| 16 | The sound was found in 1967 on a room-sized computer. The DX7 came in 1983, after more than ten years of work to fit it into chips. | yamaha-chowning | huge amounts of money in order to develop the large-scale chips needed to move the technology from a mainframe computer to a portable keyboard | yamaha-chowning | For more than ten years, a large team of Yamaha engineers further researched and developed the technology.
-<| fm-radio | It uses the sums of frequency modulation, which radio engineers knew well, on sounds that we can hear. | chowning-1973 | Frequency modulation (FM) is well-understood as applied in radio transmission, but the relevant equations have not been applied in any significant way
+p| 2
 <| soft-music-program | Chowning could try out sounds by computer because the maker of an older music program had given him a copy, as a box of punched cards. | yamaha-chowning | with a box of punch cards Mathews had given him, containing instructions for a synthesis computer program called MUSIC IV
+<| any-computer: stored-program | A big computer worked out the two waves, one shaking the other. | yamaha-chowning | using the mainframe computer in the Stanford AI laboratory to model the sound of two sine wave oscillators | w:Manchester Baby | describing that computer architecture, still used in almost all computers
+<| helped by: fm-radio | It uses the sums of frequency modulation, which radio engineers knew well, on sounds that we can hear. | chowning-1973 | Frequency modulation (FM) is well-understood as applied in radio transmission, but the relevant equations have not been applied in any significant way
 
 @soft-paint-program | Paint program | 1973 | 1973 | Palo Alto, California | soft | Richard Shoup's SuperPaint lets a person paint in color on a screen, dot by dot, and keep the picture.
 =| smith-paint-memo | Richard G Shoup creates SuperPaint, the first complete 8-bit paint system, including hardware and software
@@ -180,11 +208,14 @@ d| chm-superpaint | Richard Shoup built SuperPaint, the first video-compatible f
 t| made
 s| Every dot on the screen has its own place in memory, so changing the memory changes the picture. | chm-superpaint | a semiconductor memory capable of holding an entire image and displaying it on a video monitor
 s| Cruder paint programs had been tried before. | smith-paint-memo | Joan Miller implements a crude paint program on a 3-bit framebuffer at Bells Labs
-<| memory | A whole picture takes a lot of memory, and memory chips made it practical to hold one. | chm-superpaint | With the advent of 1 Kbit integrated circuit memories in the early 1970s, it became practical for the first time
-<| tv | It showed its pictures the way a television does, in a frame buffer that matched video. | chm-superpaint | the first video-compatible frame buffer
+p| 3
+<| working-memory: memory | Memory chips held a whole picture while the artist worked on it. | chm-superpaint | With the advent of 1 Kbit integrated circuit memories in the early 1970s, it became practical for the first time
+<| changing-display: tv | It showed its pictures the way a television does, in a frame buffer that matched video. | chm-superpaint | the first video-compatible frame buffer
+<| any-computer: machines-back-seat | A Data General Nova, a minicomputer, ran the program. | w:SuperPaint | built around a Data General Nova 800 minicomputer CPU
 
-@soft-font-curves | Ikarus, a program for outline fonts | 1973 | 1972 to 1975 | Hamburg, Germany | soft | Peter Karow's Ikarus stores a letter as the curve around its edge, once, for every size.
+@soft-font-curves | Outline fonts on a computer | 1973 | 1972 to 1975 | Hamburg, Germany | soft | Peter Karow's Ikarus stores a letter as the curve around its edge, once, for every size.
 a| Letters as outlines
+e| the program Ikarus
 =| hoi-karow | transforming them into digital vector outlines
 =| ulrich-type | The description of outlines must only be stored once for any given size
 x| Ikarus is a computer program that turns drawn letters into numbers, for printing and for cutting signs. | w:Ikarus (typography software) | for converting existing typefaces and logos into digital format for use on computer driven printing, plotting and sign cutting devices
@@ -197,7 +228,10 @@ t| made
 s| It began with a customer who wanted a machine to cut letter shapes out of film. | ulrich-type | inquired whether Aristomat plotters could be used to cut masking film from numerical data
 s| Karow saw that the smooth curves used for the hulls of ships would also do for letters. | hoi-karow | the streamlined outer skin of ships, would also work for letter forms
 s| In less than ten years it was the standard of the trade. | ulrich-type | became an industry standard in less than a decade
-<| number-control | Ikarus was made to steer a cutting table, and tables that drew or cut a shape by following a list of numbers were already there. | ulrich-type | the technology made use of numerical continuous path control to draw, engrave or cut shapes on different material
+p| 2
+<| in-out-drawing-tablet | A person puts the letter on a graphics tablet and marks points along its edge. | w:Ikarus (typography software) | Some form of accurate graphics tablet is then used to input three types of points
+<| any-computer: machines-back-seat | A minicomputer stores the points and works out the curves between them. | w:Ikarus (typography software) | It was designed to run on minicomputers such as DEC VAX
+<| made for: number-control | Ikarus was made to steer a cutting table, and tables that drew or cut a shape by following a list of numbers were already there. | ulrich-type | the technology made use of numerical continuous path control to draw, engrave or cut shapes on different material
 
 @soft-cosine-transform | Discrete cosine transform | 1974 | January 1974 | Kansas, US | soft | A sum turns a picture into waves, and shows which of them must be kept and which can be left out.
 a| Which parts of a picture matter
@@ -213,9 +247,11 @@ s| In 1972 he asked for money to spend the months between two terms on it. | spe
 s| The judges thought it too simple. | spectrum-dct | the reviewers said the idea was too simple, so they rejected the proposal
 s| The test programs ran for two years on decks of punch cards. | spectrum-dct | After another two years of laborious testing, with he and his two collaborators running computer programs written on decks of data punch cards
 s| It helped make JPEG photos and MPEG films possible. | spectrum-dct | His digital-compression breakthrough helped make JPEGs and MPEGs possible
-W| 18 | The paper came out when networks carried only text. The photo standard that made it famous came in 1992. | spectrum-dct | a time when the fledgling Internet was exclusively dial-up and text-based | spectrum-dct | By the time the first JPEG standard was published in 1992, DCT ... had come to be recognized by the group as basic elements
+W| 18 | The paper came out when networks carried mostly text, though voice and video had been tried on ARPANET in 1973. The photo standard that made it famous came in 1992. | spectrum-dct | a time when the fledgling Internet was exclusively dial-up and text-based | spectrum-dct | By the time the first JPEG standard was published in 1992, DCT ... had come to be recognized by the group as basic elements | usc-information-243 | In 1973, he was the first person to send voice and video over a network in real-time.
+p| 2
 <| wave-sums | It rests on the old finding that a shape can be split into waves. | spectrum-dct | performing a Fourier transformation to break the function into its constituent frequencies
-<| soft-scanned-photo | A picture must be turned into numbers before a sum can shrink it. | w:Discrete cosine transform | The DCT was originally intended for image compression.
+<| any-computer: stored-program | A computer tried out the sum for two years, with programs on punched cards. | spectrum-dct | After another two years of laborious testing, with he and his two collaborators running computer programs written on decks of data punch cards | w:Manchester Baby | describing that computer architecture, still used in almost all computers
+<| helped by: soft-scanned-photo | A picture must be turned into numbers before a sum can shrink it. | w:Discrete cosine transform | The DCT was originally intended for image compression.
 
 @soft-smooth-surfaces | Subdivision surface | 1978 | 1978 | New York, US, and elsewhere | soft | Split the faces of a rough block into smaller ones again and again by one rule, and it becomes a smooth shape.
 a| Smooth shapes from rough ones
@@ -229,10 +265,12 @@ t| thought
 s| Two pairs of people printed it in the same year: Doo and Sabin, and Catmull and Clark. | cam-subdiv | Concept extended to 3D (surface) schemes by two separate groups during 1978 | sig98-subdiv | the 1978 papers of Doo and Sabin and Catmull and Clark were the first papers describing subdivision algorithms for surfaces
 s| Pixar first showed it in the short film "Geri's Game", which won an Oscar. | cam-subdiv | Pixar first demonstrated subdivision surfaces in 1997 with Geri’s Game. | sig98-subdiv | Pixar received an Academy award for "Best Animated Short Film."
 W| 19 | For years little was done with the rule. Then "Toy Story" showed how much hand work it took to hide the seams between patches in a face, and the rule leaves no seams. | sig98-subdiv | during the period from 1978 until 1995 little progress was made in the area | sig98-subdiv | considerable manual effort was ... required to hide the seams in the face of Woody ... smoothness of the model is automatically guaranteed
-<| soft-car-curves | It takes the smooth patches that were made for car bodies and splits a rough block again and again to get past their bad corners. | cam-subdiv | Problems with Bezier (NURBS) patches ... What happens to continuity at corners where the number of patches meeting isn’t exactly four?
+p| 0 idea
+<| grew out of: soft-car-curves | It takes the smooth patches that were made for car bodies and splits a rough block again and again to get past their bad corners. | cam-subdiv | Problems with Bezier (NURBS) patches ... What happens to continuity at corners where the number of patches meeting isn’t exactly four?
 
-@soft-metafont | Metafont, a program that draws letters | 1979 | 1979 | Stanford, California | soft | Donald Knuth writes a program that draws each letter with a pen that exists only as numbers, so one description gives a whole family of type.
+@soft-metafont | Typefaces drawn by a computer program | 1979 | 1979 | Stanford, California | soft | Donald Knuth writes a program that draws each letter with a pen that exists only as numbers, so one description gives a whole family of type.
 a| Letters drawn by a program
+e| Metafont
 =| knuth-1979 | describes the curve traveled by the center of the pen ... the same definition readily yields a family of infinitely many related fonts of type
 x| Metafont is a computer language for describing the shapes of printed letters. | w:Metafont | is a description language used to define raster fonts
 x| Donald Knuth saw that books of mathematics looked worse than before, because good typesetting had become too expensive. | knuth-1979 | Mathematics books and journals do not look as beautiful as they used to | knuth-1979 | the old and well-developed traditions of typesetting have become too expensive
@@ -243,11 +281,14 @@ t| made
 s| New typesetting machines printed a page as millions of tiny dots, so a letter could now be pure numbers. | knuth-1979 | the new printing equipment essentially treats each page of a book as a huge matrix of 0's and l's
 s| Knuth hoped to settle the matter once and for all, whatever machines came next. | knuth-1979 | the letter shapes can stay the same forever
 W| 519 | Drawing letters by mathematics was tried in about 1460, with ruler and compass. It had to wait for machines that print from numbers. | knuth-1979 | The first person to do this was apparently Felice Feliciano, about 1460 | knuth-1979 | the idea of defining letters mathematically is by no means new, it goes back to the fifteenth century | knuth-1979 | the new printing equipment essentially treats each page of a book as a huge matrix
+p| 1 open | Which machine put the finished letters on film.
+<| any-computer: machines-one-family | A big PDP-10 computer worked out the path of the pen and the dots of each letter. | beebe-tex | PDP-10 machines were adopted by major computer-science departments ... in which TEX and METAFONT were first implemented | w:PDP-10 | is a mainframe computer family
+<| helped by: laser | The dots of each letter were written on film by a finely steered beam, of electrons or of laser light. | knuth-1979 | by using a very precisely controlled electron beam or laser beam
 ~| soft-tex | The free program for beautiful math sets whole pages, and this one draws the letters of the type for those pages. | knuth-1979 | TEX, a system which takes manuscripts and converts them into specifications about where to put each character on each page
-<| laser | The dots of each letter were written on film by a finely steered beam, of electrons or of laser light. | knuth-1979 | by using a very precisely controlled electron beam or laser beam
 
-@soft-sampler | Fairlight CMI, a sampler keyboard | 1979 | 1979 | Sydney, Australia | soft | The Fairlight records about a second of a real sound, then plays it at any pitch from a piano keyboard.
+@soft-sampler | Digital sampler keyboard | 1979 | 1979 | Sydney, Australia | soft | The Fairlight records about a second of a real sound, then plays it at any pitch from a piano keyboard.
 a| Any sound on a keyboard
+e| the Fairlight CMI
 =| rbma-fairlight | half a second, or a second of sound, depending on the source ... where you wanted that pitch to be played on the keyboard
 x| The Fairlight is a sampler, an electronic musical instrument that records a sound and plays it back. | w:Sampler (musical instrument) | A sampler is an electronic musical instrument that records and plays back samples | w:Fairlight CMI | is a digital synthesizer, music sampler
 x| Its maker was unhappy with synthesizers: they made interesting electronic sounds, but only a limited number, and he could not get natural ones. | w:Fairlight CMI | Ryrie was frustrated by the limited number of sounds that the synthesizer could make | rbma-fairlight | Although you got interesting electronic sounds, you still couldn’t get natural sounds in any predictable way
@@ -258,9 +299,11 @@ d| mess-fairlight | the basement of Kim's grandmother's house, situated on the i
 t| made
 s| Kim Ryrie and Peter Vogel set out to make the world's greatest synthesizer, and at first thought that recordings were cheating. | rbma-fairlight | set out to make “the world’s greatest synthesizer.” | rbma-fairlight | “We did think it was cheating at the time,” Ryrie says.
 s| They never dreamt that people would copy pieces of other people's records with it. | rbma-fairlight | We never dreamt, for example, that people would actually start to sample bits of music off other people’s recordings
+p| 4
 <| soft-sound-as-numbers | The instrument keeps a recorded sound as a row of numbers, and plays it back from them. | w:Pulse-code modulation | It is the standard form of digital audio in computers
-<| memory | Memory chips grew big enough to hold half a second of sound as numbers, so the machine could store a recorded sound. | rbma-fairlight | these bigger memory chips – 16 kilobits – began to become available ... enough to record and store half a second
+<| working-memory: memory | The larger memory chips held half a second of recorded sound. | rbma-fairlight | these bigger memory chips – 16 kilobits – began to become available ... enough to record and store half a second
 <| processor | The machine it grew from was built around small computer chips. | mess-fairlight | Based on a revolutionary design using Motorola 6800 microprocessors
+<| lasting-data: floppy-disk | The recorded sounds are kept on a floppy disk and can be loaded again. | w:Fairlight CMI | each unit came with 8-inch, 500-kilobyte floppy disks that each stored 22 samples of orchestral instruments
 ~| synthesizer | Its maker loved the sound of synthesizers and wanted a keyboard that could play real recorded sounds too. | rbma-fairlight | fell in love with synthesizers after hearing the sounds of Moog’s pioneering ’60s and ’70s models
 
 @soft-particles | Particle system (computer-drawn fire) | 1982 | 1982 | California | soft | Thousands of tiny moving dots, each born, colored and killed by chance, together look like fire.
@@ -275,8 +318,10 @@ d| osu-genesis | the wall of fire element from the Genesis Demo sequence of the 
 t| thought
 s| William Reeves at Lucasfilm made it for a scene in the film "Star Trek II", where a wall of fire runs round a dead planet. | reeves-1983 | Author's address: William T. Reeves | reeves-1983 | an expanding wall of fire spreads out from the point of impact
 s| The biggest pictures held more than 750,000 dots. | reeves-1983 | contain over 750,000 particles
-<| soft-spacewar | Early games already drew exploding spaceships as a spray of glowing dots, and fire is drawn the same way with more dots. | reeves-1983 | the earliest computer video games depicted exploding spaceships with many little glowing dots that filled the screen
+p| 2
 <| soft-pseudo-random | Random numbers from a sum decide where each dot is born and how it moves, so chance fills in the detail. | reeves-1983 | controlled by random numbers. Therefore, obtaining a highly detailed model does not necessarily require a great deal of human design time
+<| any-computer: machines-back-seat | VAX computers worked out each picture, and some pictures took five hours. | inverse-genesis | It would be rendered on VAX computers | w:VAX | VAX superminicomputers were very popular in the early 1980s
+<| helped by: soft-spacewar | Early games already drew exploding spaceships as a spray of glowing dots, and fire is drawn the same way with more dots. | reeves-1983 | the earliest computer video games depicted exploding spaceships with many little glowing dots that filled the screen
 
 @soft-instrument-language | MIDI, a link between instruments | 1983 | 1981 to 1983 | Japan and California | soft | With MIDI, a key pressed on one maker's instrument can play a note on another maker's instrument or on a computer.
 a| Instruments that talk to each other
@@ -291,7 +336,9 @@ t| thought
 s| Before this, each maker had its own plugs and signals. | midi-ch6 | modules from different manufacturers might have incompatible control voltage, trigger, gate, and output levels or polarities
 s| Ikutaro Kakehashi of Roland in Japan took the idea to his American rivals, and Dave Smith and Chet Wood in California wrote the first plan. | midi-ch6 | President of Roland first approached Tom Oberheim at the June 1981 Chicago NAMM show | midi-ch6 | Dave Smith and Chet Woods AES Proposal for a Universal Synthesizer Interface | midi-anderton | manufacturers who were intense rivals came together
 s| Many professionals thought it would not last. | midi-anderton | MIDI was derided by many pros who felt it was too slow, too limited, and just a passing fancy
+p| 2
 <| synthesizer | It joins synthesizers: it sends which key was pressed on one so that another can play the note. | midi-ch6 | the idea for an international industry standard for communication between synthesizers
+<| chip | A chip in each instrument sends the message down the cable, one bit after the other. | midi-ch6 | Adding a UART with grounding to prevent noise | w:Universal asynchronous receiver-transmitter | A UART is usually implemented in an integrated circuit (IC) and used for serial communications
 ~| home-computer | Home computers had arrived, and that pushed the makers of instruments to settle at last how different machines should fit together. | midi-ch6 | the advent of the home computer which has forced music manufacturers to finally address the issue of compatibility
 
 @soft-page-language | PostScript, a language for printed pages | 1984 | 1984 | California | soft | PostScript describes a page as shapes and letters, so that any printer can draw it as well as it is able.
@@ -300,14 +347,16 @@ a| A language for the printed page
 x| PostScript is a computer language that tells a printer what a page must look like. | w:PostScript | is a page description language | chm-postscript | connect with printers and typesetters via a common language to print words and images
 x| The computer sends the orders, and the printer turns them into dots, as fine as it can make them. | w:PostScript | output raw PS code that would be interpreted by the printer into a raster image at the printer's natural resolution
 x| Letters and pictures are both kept as shapes, so either can be made bigger, turned or moved. | chm-postscript | Text and images could be scaled, rotated, and moved at will
-x| Before such languages, printers were built to take plain letters and print just those. | w:PostScript | Prior to the introduction of Interpress and PostScript, printers were designed to print character output given the text
+x| Before such languages, many printers were built to take plain letters and print just those. | w:PostScript | Prior to the introduction of Interpress and PostScript, printers were designed to print character output given the text | paul-nelson-atla-445 | It is capable of accepting binary codes which it converts into combinations of alphanumeric printing, curve plots, and line drawings
 d| chm-postscript | a complete programming language, named PostScript, and was released by Adobe in 1984
 t| made
 s| John Warnock and Chuck Geschke had made such a language at Xerox, but Xerox would have kept it secret for years. | chm-postscript | moving to this standard would take several years during which time Interpress would be under wraps
 s| So they left and started Adobe. | chm-postscript | They would leave PARC to create a startup in which they would create a rival to Interpress
 s| Making letters look right on coarse printers was the critical problem, and Adobe kept its answer secret until 2010. | chm-postscript | At lower resolutions, the chance for these defects only becomes worse. | chm-postscript | known to very few at the company, until Warnock publicly disclosed them in a 2010 lecture
-<| laser | It tells a laser printer where to put each dot, and that printer draws the dots with a laser beam. | chm-postscript | PARC had recently invented the laser printer
+p| 2
 <| soft-car-curves | Its letters can be printed at any size because they are kept as smooth curves, the kind that an engineer had used to design car bodies. | chm-postscript | defining characters using Bézier curves | chm-postscript | Text and images could be scaled, rotated, and moved at will | w:Bézier curve | used them to design automobile bodies at Renault
+<| processor | A microprocessor inside the printer reads the PostScript orders and works out the dots. | w:PostScript | Adobe was also responsible for porting PostScript to the Canon's Motorola 68000 chip | w:PostScript | This required high-performance microprocessors and ample memory
+<| made for: laser | It tells a laser printer where to put each dot, and that printer draws the dots with a laser beam. | chm-postscript | PARC had recently invented the laser printer
 
 @soft-layered-picture | Alpha compositing (layering pictures) | 1977 | About 1977 to 1978, full rules 1984 | New York and California | soft | Every dot of a picture carries a fourth number that says how solid it is, so pictures can be laid over each other with clean edges.
 a| Pictures laid over each other
@@ -322,8 +371,11 @@ t| thought
 s| Alvy Ray Smith and Ed Catmull thought of the fourth number in the 1970s. | smith-alpha | Ed Catmull and I invented the notion of the integral alpha in the 1970s at New York Tech
 s| Thomas Porter and Tom Duff then worked out the full set of rules for using it. | smith-alpha | we still did not fully understand it until Porter and Duff wrote their classic
 s| Their reason was plain: one small mistake should not mean drawing a whole scene again. | porter-duff | a single program for rendering an entire scene is a poor strategy for minimizing the cost of small modeling errors
-<| cinema | It is the cut-out mask of film makers, kept as numbers, with which one picture is laid over another. | smith-alpha | In film terms, the alpha channel is exactly the matte needed to composite one image with another.
-<| soft-paint-program | The picture memory of the paint program came first, and it was then given room for one more number at each dot. | smith-alpha | three 8-bit framebuffers ganged together an RGB framebuffer and four an RGBA framebuffer
+p| 2
+<| chips-picture-store | Four picture memories hold the red, green and blue of each dot, and how solid it is. | smith-alpha | We called three 8-bit framebuffers ganged together an RGB framebuffer and four an RGBA framebuffer
+<| any-computer: machines-back-seat | The laboratory laid the pictures over each other on its PDP and VAX computers. | w:New York Institute of Technology Computer Graphics Lab | Production mainly focused around DEC PDP and VAX machines | w:PDP-11 | is a series of 16-bit minicomputers
+<| helped by: cinema | It is the cut-out mask of film makers, kept as numbers, with which one picture is laid over another. | smith-alpha | In film terms, the alpha channel is exactly the matte needed to composite one image with another.
+<| helped by: soft-paint-program | The picture memory of the paint program came first, and it was then given room for one more number at each dot. | smith-alpha | three 8-bit framebuffers ganged together an RGB framebuffer and four an RGBA framebuffer
 
 @soft-light-equation | Rendering equation | 1986 | August 1986 | California | soft | James Kajiya writes one sum for how light bounces around a room, and lets a computer answer it by chance.
 a| One equation for all light
@@ -338,8 +390,9 @@ d| kajiya-1986 | California Institute of Technology Pasadena, Ca.
 t| thought
 s| Earlier methods turned out to be rougher or better answers to the same equation. | kajiya-1986 | viewing them as more or less accurate approximations to the solution of a single equation
 s| It was very slow: one picture of 256 by 256 dots took almost nine hours. | kajiya-1986 | Both images are 256 by 256 ... the second image took 533 minutes
-<| dice-method | It follows a few random paths of light and takes the average, which is the old chance method of answering hard sums. | kajiya-1986 | going back to an early monte carlo method first put forth by
-<| soft-light-rays | It still follows rays of light through the scene, but adds the soft light that plain ray tracing left out of the shadows. | kajiya-1986 | the area of the sphere in shadow is picking up ambient illumination missing in the ray tracing picture
+p| 0 idea
+<| helped by: dice-method | It follows a few random paths of light and takes the average, which is the old chance method of answering hard sums. | kajiya-1986 | going back to an early monte carlo method first put forth by
+<| grew out of: soft-light-rays | It still follows rays of light through the scene, but adds the soft light that plain ray tracing left out of the shadows. | kajiya-1986 | the area of the sphere in shadow is picking up ambient illumination missing in the ray tracing picture
 
 @soft-squeezed-web-picture | GIF, a picture file | 1987 | June 1987 | Ohio, US | soft | The GIF file packs a color picture small enough to send from a distant computer, and many kinds of computer can show it.
 a| Pictures small enough to send
@@ -355,11 +408,13 @@ s| Steve Wilhite and his team made it at CompuServe, a service people joined fro
 s| A picture may use no more than 256 colors. | gif87a | This translates to a range of 2 (B & W) to 256 colors.
 s| The web did not exist yet. | smithsonian-gif | It was 1987, four years before the advent of the World Wide Web
 s| The method inside was under patent, so others made a rival without it, PNG. | smithsonian-gif | the LZW algorithm that made GIFs possible was actually under patent | smithsonian-gif | creating a new file format named PNG ... that didn’t use the LZW algorithm
-<| soft-dictionary-compression | Repeated patterns of dots are sent as short codes, in the way of the pointing-back method of Ziv and Lempel. | gif87a | A sophisticated data compression algorithm based on work done by Lempel-Ziv & Welch
+p| 1 idea
+<| soft-dictionary-compression | Repeated patterns of dots go into a table and are sent as short codes, by a later form of a method of Ziv and Lempel. | gif87a | A sophisticated data compression algorithm based on work done by Lempel-Ziv & Welch | carnegie-mellon-976 | LZ78 (Dictionary Based) • Variants: LZW (Lempel-Ziv-Welch),
 ~| home-computer | Home computers showed pictures in many different ways, so people wanted one file that every kind of computer could show. | gif87a | displayed on a variety of graphics hardware and is intended as an exchange and display mechanism for graphics images
 
-@soft-film-renderer | RenderMan, a program that draws film pictures | 1988 | 1987 to 1988 | California | soft | Pixar's program turns described shapes and lights into pictures. The aim was pictures that could pass for real film.
+@soft-film-renderer | Rendering program for films | 1988 | 1987 to 1988 | California | soft | Pixar's program turns described shapes and lights into pictures. The aim was pictures that could pass for real film.
 a| A renderer for films
+e| RenderMan
 =| reyes-1987 | our goal was an architecture optimized for fast high-quality rendering ... virtually indistinguishable from live action motion picture
 x| RenderMan is a computer program that makes the finished pictures of a computer-animated film. | w:Pixar RenderMan | Pixar uses RenderMan to render their in-house CGI animated movie productions | w:Pixar RenderMan | the render engine that generates the final high-quality (HQ) images
 x| It is first told about the shapes, what they are made of, the lights, and the camera that looks at them. | w:Pixar RenderMan | to define cameras, geometry, materials, and lights
@@ -369,6 +424,7 @@ t| made
 s| Robert Cook, Loren Carpenter and Edwin Catmull began it at the film company Lucasfilm. They set a hard goal: a whole film in about a year of computing. | reyes-1987 | Robert L. Cook Loren Carpenter Edwin Catmull | reyes-1987 | an image rendering system developed at Lucasfilm Ltd. | reyes-1987 | being able to compute a feature-length film in approximately a year
 s| That left about three minutes for each picture. | reyes-1987 | would require a rendering speed of about 3 minutes per frame
 s| Every shape is chopped into tiny pieces, each about half a screen dot wide. | reyes-1987 | All objects are reduced to common worldspace geometric entities called micropolygons | reyes-1987 | approximately half a pixel on a side
+p| 2
 <| soft-picture-on-surface | The program wraps flat pictures on the described shapes, because most of the richness of real things is on their surface. | reyes-1987 | realistic surfaces frequently require complex shading and a large number of textures
 <| soft-depth-buffer | It uses the nearest-thing-wins memory for each dot to decide which of many tiny pieces is in front. | reyes-1987 | Visibility is calculated in screen space using stochastic point sampling with a z buffer.
 ~| cinema | Its pictures were meant to pass for real film, which runs at twenty-four pictures a second. | reyes-1987 | Assuming 24 frames per second
@@ -382,28 +438,31 @@ x| The original pictures are not changed; the computer only remembers the list o
 d| fu-avid | In 1989 Avid introduced its Media Composer system
 d| patent-avid | AVID TECHNOLOGY, INC., BURLINGTON, MA
 t| made
-s| Bill Warner first built it on another computer, and moved to the Macintosh after Apple saw it. | fu-avid | came to the attention of Apple Computer Inc. in the fall of 1988, he was persuaded to switch to a Macintosh computer
+s| A first editor of this kind, the CMX 600, stored video on computer disks as early as 1971. Bill Warner first built his on another computer, and moved to the Macintosh after Apple saw it. | fu-avid | came to the attention of Apple Computer Inc. in the fall of 1988, he was persuaded to switch to a Macintosh computer | w:Non-linear editing | The first truly non-linear editor, the CMX 600, was introduced in 1971 by CMX Systems, a joint venture between CBS and Memorex.
 s| By 2000 films such as "Titanic" and "The Matrix" had been cut with it. | nihf-warner | movies such as “Titanic” and “The Matrix” were edited with Avid products
 s| Video tape had to be edited in order, from start to end, so changes were hard. | nihf-warner | changes had to be done in sequence – in a linear fashion – making edits difficult
-<| hard-disk | The film and video were copied to hard disks, which around 1987 were getting bigger, faster and cheaper. | fu-avid | copy video footage in real time to digital hard disks | sos-digidesign | hard drives were getting larger, faster and cheaper
-<| cinema | What it cuts is film, and it keeps the old way of cutting strips and pasting them together, now done on a disk. | nihf-warner | Film editing always involved manually cutting and pasting strips of film, a simple and fast technique.
+p| 2
+<| lasting-data: hard-disk | Editors copied video onto hard disks as it played. | fu-avid | copy video footage in real time to digital hard disks | sos-digidesign | hard drives were getting larger, faster and cheaper
 <| soft-window-computer | It was made to run on an ordinary Macintosh, the computer with windows and a mouse. | patent-avid | The system operates in a personal computer environment, e.g., Macintosh II
+<| helped by: cinema | What it cuts is film, and it keeps the old way of cutting strips and pasting them together, now done on a disk. | nihf-warner | Film editing always involved manually cutting and pasting strips of film, a simple and fast technique.
 
-@soft-photo-editor | Photo editor (Photoshop) | 1990 | Begun 1987, sold 1990 | Michigan and California | soft | With Photoshop, a person can pick out parts of a photo and change them on a desk computer.
+@soft-photo-editor | Photo editor (Photoshop) | 1989 | Begun 1987, first sold 1989 | Michigan and California | soft | With Photoshop, a person can pick out parts of a photo and change them on a desk computer.
 =| chm-photoshop | written a program in 1987 to display and modify digital images
 =| chm-photoshop | some sophisticated selection tools, and a good assortment of image filters
 x| Photoshop is a photo editor, a computer program for changing pictures. | w:Adobe Photoshop | is a proprietary raster graphics editor developed and published by Adobe | chm-photoshop | to alter (a digital image) with Photoshop software
 x| It began as a student's program that showed gray pictures on a black-and-white screen. | w:Adobe Photoshop | a Ph.D. student at the University of Michigan, began writing a program on his Macintosh Plus to display grayscale images on a monochrome display
 x| His brother worked for a company that made film effects and found it useful for changing photos, though it was not meant to be sold. | chm-photoshop | working at the movie visual effects company Industrial Light & Magic, found it useful for editing photos, but it wasn't intended to be a product
 x| The first version on sale had tools to pick out a part of the picture, and a good choice of filters. | chm-photoshop | There were some sophisticated selection tools, and a good assortment of image filters
-d| chm-photoshop | version 1.0 started shipping early in 1990
+d| chm-photoshop | version 1.0 started shipping early in 1990 | petapixel-988 | In 1989, Photoshop Version 0.65 was branded “Barneyscan XP” and bundled with Barneyscan’s film scanner.
 t| made
 s| Thomas Knoll was a student in Michigan, and he and his brother John built the program up together. | chm-photoshop | When brothers Thomas and John Knoll began designing and writing an image editing program in the late 1980s
-s| Its first buyers got it in the box with a machine that scans slides. | chm-photoshop | About 200 copies of version 0.87 were bundled by slide scanner manufacturer Barneyscan
+s| Its first buyers, in 1989, got it in the box with a machine that scans slides. Adobe sold it on its own in 1990. | chm-photoshop | About 200 copies of version 0.87 were bundled by slide scanner manufacturer Barneyscan | petapixel-988 | In 1989, Photoshop Version 0.65 was branded “Barneyscan XP” and bundled with Barneyscan’s film scanner.
 s| Layers, which let a person work on one part of a picture at a time, were missing until 1994. | chm-photoshop | version 3 in 1994, was the ability to divide an image into multiple layers
 ?| Alvy Ray Smith writes that the brothers built on picture tools from the film company Lucasfilm. The museum's account starts with Thomas's own program in Michigan. | smith-paint-memo | adapt Computer Division imaging functions, including painting, to create | chm-photoshop | a PhD student in computer vision at the University of Michigan, had written a program in 1987
+p| 2
 <| soft-window-computer | It was written for the computer with windows, a mouse and pictures, which could show the photo on its screen. | chm-photoshop | written primarily in Pascal for the Apple Macintosh | chm-photoshop | (The first color Mac was the Macintosh II in 1987.)
-<| soft-paint-program | It is a paint program of the same kind, made better, in which a person paints a picture dot by dot and keeps it. | smith-paint-memo | modern consumer products that are heirs to the technology being discussed here: Adobe Photoshop
+<| program-language: soft-pascal | Most of the first version was written in the language Pascal. | chm-photoshop | That first version of Photoshop was written primarily in Pascal
+<| grew out of: soft-paint-program | It is a paint program of the same kind, made better, in which a person paints a picture dot by dot and keeps it. | smith-paint-memo | modern consumer products that are heirs to the technology being discussed here: Adobe Photoshop
 
 @soft-photo-squeeze | JPEG (small photo files) | 1992 | 1986 to 1992 | Many countries | soft | JPEG is a shared rule for packing photos. The best methods of its time made them ten to fifty times smaller with no loss the eye could see.
 a| Photographs made small
@@ -419,11 +478,12 @@ t| thought
 s| Twelve methods were judged by people who did not know which was which. | wallace-jpeg | a blind assessment of subjective picture quality, and narrowed 12 proposed methods to three
 s| A second, harder round in January 1988 found that the method built on 8 by 8 blocks of waves gave the best picture. | wallace-jpeg | in January 1988, a second, more rigorous selection process | wallace-jpeg | based on the 8x8 DCT, had produced the best picture quality
 s| It was meant for picture services on phone lines, color fax and newspapers. | wallace-jpeg | Photovideotex, desktop publishing, graphic arts, color facsimile, newspaper wirephoto transmission
-s| By February 1993, about six months after its approval, it was in the web browser Mosaic. | itu-jpeg | As early as February 1993, JPEG was already included in the first web browser ... only 6 months after the formal approval
+s| By March 1993, about six months after its approval, the web browser Mosaic could recognize it and hand it to a viewer program. | itu-jpeg | As early as February 1993, JPEG was already included in the first web browser ... only 6 months after the formal approval | marc-andreessen-46 | Changes since 0.8 include ... GIF, JPEG, TIFF ... Pipe to external viewers
 s| The picture is cut into blocks of 8 by 8 dots, and each block is turned into waves. | wallace-jpeg | source image samples are grouped into 8x8 blocks | wallace-jpeg | input to the Forward DCT
+p| 2
 <| soft-cosine-transform | It packs a photo with the sum that turns a picture into waves, because that gave the best pictures in the tests. | wallace-jpeg | based on the 8x8 DCT, had produced the best picture quality
-<| fax | It takes over an idea of the fax machine: one shared rule for packing pictures, so that all machines understand them. | wallace-jpeg | today’s ubiquitous Group 3 fax machines ... is a dramatic example of how a standard compression method can enable an important image application
 <| soft-prefix-code | In the last step, common values get short codes, as in that student's method. | wallace-jpeg | The Baseline sequential codec uses Huffman coding
+<| helped by: fax | It takes over an idea of the fax machine: one shared rule for packing pictures, so that all machines understand them. | wallace-jpeg | today’s ubiquitous Group 3 fax machines ... is a dramatic example of how a standard compression method can enable an important image application
 
 @soft-video-squeeze | MPEG-1, a way to make video files small | 1993 | 1988 to 1993 | Many countries | soft | MPEG-1 sends how blocks of the picture moved and what changed in them, so that a film fits on small discs.
 a| Moving pictures made small
@@ -439,12 +499,15 @@ t| thought
 s| Leonardo Chiariglione of Italy, who led it, talked Hiroshi Yasuda of Japan into a sister group to the photo group. | chiariglione | invited by Hiroshi Yasuda, an alumnus of the University of Tokyo | chiariglione | had convinced Yasuda to establish a parallel group to JPEG, called MPEG
 s| It was meant for discs that answer the viewer, but those died out and the plain Video CD lived. | chiariglione | Compact Disc Interactive is long dead, what remains is Video CD
 s| The group that made MPEG began beside the photo group, and most people at its first meeting came over from there. | chiariglione | attended by 15 people, most of them onlookers from the parallel
-~| compact-disc | Film was to be kept on compact discs, which carry only about one and a half million bits a second, so films had to be packed that small. | chiariglione | code video signals at bitrates of 1.4 Mbit/s in order to enable storage on compact discs
+p| 2
 <| soft-cosine-transform | After the movement is taken out, what is left is packed with the same wave sum that is used for photos. | chiariglione-mpeg1 | The DCT linear transformation is then applied to the difference block.
-<| soft-photo-squeeze | Some pictures of the film are packed whole, in much the same way as a JPEG photo. | w:MPEG-1 | I-frames can be considered effectively identical to baseline JPEG images
+<| soft-prefix-code | Numbers that come up often get a short code, so the file gets smaller still. | w:MPEG-1 | variable-length codes (like Huffman codes) for entropy coding
+<| helped by: soft-photo-squeeze | Some pictures of the film are packed whole, in much the same way as a JPEG photo. | w:MPEG-1 | I-frames can be considered effectively identical to baseline JPEG images
+~| compact-disc | Film was to be kept on compact discs, which carry only about one and a half million bits a second, so films had to be packed that small. | chiariglione | code video signals at bitrates of 1.4 Mbit/s in order to enable storage on compact discs
 
-@soft-computer-feature-film | Toy Story, a computer-animated film | 1995 | 1995 | California | soft | "Toy Story" is the first full-length film in which every picture is drawn by computer.
+@soft-computer-feature-film | Feature film animated by computer | 1995 | 1995 | California | soft | "Toy Story" is the first full-length film in which every picture is drawn by computer.
 a| A whole film made by computer
+e| Toy Story
 =| uncw-toystory | the first full length feature film produced entirely using the technology of computer animation
 x| "Toy Story" is a computer-animated film for the cinema, about toys that come alive when no people are near. | w:Toy Story | The first entirely computer-animated feature film | uncw-toystory | are toys that come to life when humans aren't around
 x| Before it, computers had made only seconds or minutes of a long film. | uncw-toystory | Before Toy Story was made, the contribution of computer animation to feature films was measuredin secondsor minutes
@@ -456,22 +519,30 @@ t| made
 s| It took four years, and 800,000 machine hours for the final pictures. | wired-toystory | Four years in the making, the 77-minute film required 800,000 machine-hours just to produce a final cut.
 s| One picture took about three hours, even on the fastest computer the makers could buy. | wired-toystory | an average of three hours to draw a single frame on the fastest computer money can buy
 s| It grew out of a short film about a tin toy. | wired-toystory | Tin Toy ... became the seed for Toy Story
+p| 4
 <| soft-film-renderer | The team's own program turned the models into the pictures of every frame. | wired-toystory | painstakingly rendered by powerful Pixar-developed RenderMan software
 <| soft-layered-picture | Each picture was made in layers, which the computer then laid over each other with clean edges. | uncw-toystory | layers to produce a finished image
+<| any-computer: machines-engineer-desk | Artists built and moved the toys on workstations, strong computers for one person each. | wired-toystory | was created on Silicon Graphics and Sun workstations
+<| film | The finished pictures were put on film, so that cinemas could show them. | w:Toy Story | The camera team recorded the finished frames ... onto film stock
 
-@soft-net-radio | RealAudio, sound over the internet | 1995 | 1995 | Seattle, US | soft | With RealAudio, sound starts to play while the rest is still on its way, so radio and ball games can go out live on the internet.
+@soft-net-radio | Streaming sound over the internet | 1995 | 1995 | Seattle, US | soft | With RealAudio, sound starts to play while the rest is still on its way, so radio and ball games can go out live on the internet.
 a| Live sound over the internet
+e| RealAudio
 =| historylink-ball | RealAudio allowed audio to begin playing almost immediately rather than requiring users to wait for an entire file to download.
 x| RealAudio is a way to send sound over the internet so that it can be heard while it is still arriving. | w:RealAudio | It can be used as a streaming audio format, that is played at the same time as it is downloaded
-x| People could already fetch sounds from the internet, but they had to wait for the whole large file before they could play it. | tidbits-realaudio | You've been able to download sounds | tidbits-realaudio | it's a drag waiting around for a large audio file (and they're all large) to download just so you can play it
+x| People could already fetch sounds from the internet, but most had to wait for the whole large file before they could play it. | tidbits-realaudio | You've been able to download sounds | tidbits-realaudio | it's a drag waiting around for a large audio file (and they're all large) to download just so you can play it | wxyc-89-3-fm-1010 | We went official on November 7, 1994, becoming the first radio station in the world to offer a live Internet simulcast
 x| Sound came so slowly over the telephone line that the first sports pages on the internet were almost all text. | historylink-ball | Because audio files were so slow to download over dial-up connections, the earliest internet sports sites were almost entirely text-based
 d| historylink-ball | software developed by Seattle-based Progressive Networks
 d| historylink-ball | the first Major League Baseball game streamed live over the internet on September 5, 1995
 t| made
 s| A writer who tried it in May 1995 was amazed that an ordinary modem was enough. | tidbits-realaudio | I'm jamming real-time audio through a standard modem
-s| Listeners were warned that the sound was worse than radio, and only a few hundred could hear that first game at once. | historylink-ball | the sound quality would be inferior to conventional radio broadcasts ... only a few hundred people would be able to access the game simultaneously
-<| telephone | The sound came down the household telephone line, through a modem. | historylink-ball | dialing a telephone number through a 14.4 kbps modem
-<| soft-picture-browser | It plays as a helper program of the web browser: people click a link in the browser and it starts the player. | tidbits-realaudio | RealAudio operates primarily as a helper application for Web browsers
+s| Listeners were warned that the sound was worse than radio, and only a few hundred could hear that first game at once. A college radio station, WXYC, had already sent its live signal over the internet in November 1994. | historylink-ball | the sound quality would be inferior to conventional radio broadcasts ... only a few hundred people would be able to access the game simultaneously | wxyc-89-3-fm-1010 | We went official on November 7, 1994, becoming the first radio station in the world to offer a live Internet simulcast
+p| 4
+<| data-line: telephone | The sound came down the household telephone line, through a modem. | historylink-ball | dialing a telephone number through a 14.4 kbps modem
+<| net-rooms-modem | A modem turns the sounds of the telephone line back into data for the computer. | tidbits-realaudio | jamming real-time audio through a standard modem
+<| internet | The internet carries the sound from a far computer to the listener. | tidbits-realaudio | both the server and the Internet have to support that data stream
+<| any-computer: home-computer | The listener's own computer plays the sound while the rest is still coming in. | historylink-ball | Baseball fans with personal computers, internet connections, and newly developed audio software can listen
+<| helped by: soft-picture-browser | It plays as a helper program of the web browser: people click a link in the browser and it starts the player. | tidbits-realaudio | RealAudio operates primarily as a helper application for Web browsers
 
 @soft-pitch-mending | Auto-Tune, a tool that corrects singing | 1997 | 1997 | California | soft | Auto-Tune hears how high a voice is, and moves a wrong note to the right one while the singer sings.
 a| Singing put back in tune
@@ -485,12 +556,14 @@ t| made
 s| Andy Hildebrand had built a business that helped find oil. | rbma-autotune | using underground explosions and audio signal processing to map the Earth’s subsurface and locate oil deposits
 s| In 1995 he spent a month in bed, working the idea out. | rbma-autotune | In the fall of 1995, Dr. Andy Hildebrand spent a month in bed
 s| Turned up as far as it goes, it makes a voice jump like a machine, and he never expected anyone to want that. | rbma-autotune | I didn’t think anybody in their right mind would ever use that
+p| 2
 <| soft-sound-as-numbers | The voice is first turned into a row of numbers, and the numbers are what get mended. | patent-autotune | the resulting digital data is then input to a microprocessor
 <| processor | A small computer chip mends the numbers of the voice as they come, while the singer sings. | patent-autotune | the resulting digital data is then input to a microprocessor
-<| seismograph | It finds how high a voice is with the same sum that is used to read the recorded shaking of the ground. | rbma-autotune | The key to both seismic data exploration and Auto-Tune is the auto-correlation
+<| helped by: seismograph | It finds how high a voice is with the same sum that is used to read the recorded shaking of the ground. | rbma-autotune | The key to both seismic data exploration and Auto-Tune is the auto-correlation
 
-@soft-song-finder | Shazam (song finder) | 2002 | 19 August 2002 | United Kingdom | soft | Hold a phone up to a loudspeaker, and Shazam tells you which song is playing.
+@soft-song-finder | Song recognition by phone | 2002 | 19 August 2002 | United Kingdom | soft | Hold a phone up to a loudspeaker, and Shazam tells you which song is playing.
 a| Name that song
+e| Shazam
 =| stereonet-2580 | a text message lands on your phone with the song title and the artist’s name
 x| Shazam is a service that tells you the name of a song that you hear and do not know. | stereonet-2580 | you’re in a café when a song you don’t know comes on | stereonet-2580 | could dial 2580 and have the song named
 x| You called a number and held the phone up to the music, and soon a text message came with the title and the singer. | stereonet-2580 | dial 2-5-8-0 and hold the handset up towards the speaker | stereonet-2580 | a text message lands on your phone with the song title and the artist's name
@@ -500,6 +573,7 @@ t| made
 s| It began as a number to call, five years before the first iPhone. | stereonet-2580 | dial 2-5-8-0 and hold the handset up towards the speaker
 s| Avery Wang's trick was to keep only the strongest points of a song, which look like a map of stars. | wang-2003 | the highest amplitude peaks are most ... scatter plots often resemble a star field
 s| Those points come through even when people talk over the music. | wang-2003 | in the presence of foreground voices and other dominant noise
+p| 3
 <| mobile-phone | The phone's microphone is one that people always have with them, and it hears the song. | wang-2003 | captured through a cellphone microphone
 <| text-message | The answer comes back as a text message. | stereonet-2580 | a text message lands on your phone with the song title
 <| soft-hash-table | Each song is turned into short codes, and a code leads the computer straight to the right drawer among a million songs. | wang-2003 | out of a database of over a million tracks. The algorithm uses a combinatorially hashed
@@ -514,11 +588,13 @@ d| wiegand-crete | VOL. 13, NO. 7, JULY 2003
 t| thought
 s| Two groups that make such rules, VCEG and MPEG, worked on it together. | wiegand-crete | VCEG and the Moving Picture Experts Group (MPEG) ISO/IEC JTC 1/SC 29/WG 11 formed a Joint Video Team
 s| The rule fixes only how to unpack the film, so anyone may invent a better way to pack it. | wiegand-crete | only the central decoder is standardized
-<| soft-video-squeeze | It is the same kind of picture packing as MPEG-1, which sends what moved, improved on it. | wiegand-crete | extension of prior MPEG-1 video capability
+p| 1 idea
 <| soft-cosine-transform | It keeps the wave sum of 1974, in a simpler form with whole numbers. | wiegand-crete | integer transform with similar properties
+<| grew out of: soft-video-squeeze | It is the same kind of picture packing as MPEG-1, which sends what moved, improved on it. | wiegand-crete | extension of prior MPEG-1 video capability
 
-@soft-singing-voice | Vocaloid, a program that sings | 2004 | 2000 to 2004 | Japan and Barcelona, Spain | soft | With Vocaloid, a person types words and notes, and a recorded singer's voice sings the song.
+@soft-singing-voice | Program that sings typed words | 2004 | 2000 to 2004 | Japan and Barcelona, Spain | soft | With Vocaloid, a person types words and notes, and a recorded singer's voice sings the song.
 a| A singer in a box
+e| Vocaloid
 =| yamaha-kenmochi | easily synthesize singing voices by inputting melodies and lyrics
 =| rbma-vocaloid | record not just a song from a particular singer, but a set of vocal exercises ... and build a model capable of singing any song
 x| Vocaloid is a computer program that makes a singing voice. | w:Vocaloid | is a singing voice synthesizer software product
@@ -530,11 +606,15 @@ t| made
 s| Yamaha went to a university group in Barcelona, where Jordi Bonada worked, with a plan to make bad singers sound good at karaoke. | rbma-vocaloid | The goal was to make bad singers sound better in the karaoke booth. | rbma-vocaloid | Around the time that Bonada joined Pompeu Fabra in 1997
 s| It sold poorly until 2007, when a voice came out as a girl from the future, Hatsune Miku. | yamaha-kenmochi | sales were not very good ... Hatsune Miku, a girl from the future ... Hatsune Miku sold well from the first day
 s| Fans then wrote songs for her and shared them, and a whole new kind of music grew. | rbma-vocaloid | Coupled with the growth of online video-sharing sites, musicians and producers developed a new genre
-<| soft-singing-computer | It is a computer that sings, as the Bell Labs one did, but made to sing better. | rbma-vocaloid | Following Bell Labs’ lead, plenty have continued to explore how computers can sing better.
-<| synthesizer | It makes sounds with machines as a synthesizer does, but is made to sing words as well as play instruments. | yamaha-kenmochi | possible to reproduce the sound of musical instruments to a certain extent using digital devices, but it was not possible to reproduce singing with lyrics
+p| 2
+<| any-computer: home-computer | The first version ran under Windows on a personal computer. | r22-vocaloid-sos | RAM, Windows 2000 or XP | w:Microsoft Windows | Windows for personal computers
+<| lasting-data: hard-disk | The short bits of the singer's voice take up a lot of room, and they lie on the hard disk. | r22-vocaloid-sos | 600MB hard disk space | w:Vocaloid | a database of vocal fragments sampled from real people
+<| grew out of: soft-singing-computer | It is a computer that sings, as the Bell Labs one did, but made to sing better. | rbma-vocaloid | Following Bell Labs’ lead, plenty have continued to explore how computers can sing better.
+<| helped by: synthesizer | It makes sounds with machines as a synthesizer does, but is made to sing words as well as play instruments. | yamaha-kenmochi | possible to reproduce the sound of musical instruments to a certain extent using digital devices, but it was not possible to reproduce singing with lyrics
 
-@soft-video-site | YouTube | 2005 | 2005 | California | soft | On YouTube anyone can put up a video, and anyone can watch it at once in a web browser.
+@soft-video-site | Video sharing website | 2005 | 2005 | California | soft | On YouTube anyone can put up a video, and anyone can watch it at once in a web browser.
 a| A place for everyone's video
+e| YouTube
 =| sequoia-youtube | By empowering everyone to broadcast themselves and the world around them
 =| karim-2006 | one of the major innovations that YouTube had was that we decided to use Flash for the video player
 x| YouTube is a website where people put up videos for others to watch. | w:YouTube | is an American online video-sharing platform | w:YouTube | videos were being uploaded to the platform
@@ -548,21 +628,25 @@ s| The first version was a video dating site: you saw a random video and rated i
 s| Fast home internet was the missing piece, and in 2000 Karim could not get it even beside Stanford. | karim-2006 | the fastest internet access we can give you is 28.8 dial-up
 s| The domain name cost $43.99, and when the site first launched in 2005, no one noticed. | sequoia-youtube | www.youtube.com domain registered in 2005 for $43.99 | sequoia-youtube | when the team first launched the product in 2005, no one noticed
 ?| Where the idea came from is disputed. Karim names the 2004 clips. A story often told says Hurley and Chen began it after a dinner party, and Karim denied the party. | w:YouTube | Karim did not attend the party and denied that it had occurred | w:YouTube | Karim said the inspiration for YouTube came from the Super Bowl XXXVIII halftime show controversy
+p| 2
 <| web | A video had to play inside a web page, with nothing to install. | karim-2006 | exists in almost every browser on every operating system
 <| soft-video-squeeze | Its films were packed small with a method that grew out of MPEG-1, an older way to shrink moving pictures. | w:H.263 | much Flash Video content (as used on sites such as YouTube, Google Video, and MySpace) used to be encoded in Sorenson Spark format | w:H.263 | the MPEG-1 standard developed in ISO/IEC
 ~| camera-chip | People had only just started to own cameras that made video files, and they wanted a place to put them. | karim-2006 | even one or two years prior to that, people weren’t really buying digital video cameras
 
-@soft-music-streaming | Spotify, a music streaming service | 2008 | 7 October 2008 | Sweden and seven other countries | soft | With Spotify, a person can play any of millions of songs straight away without owning them.
+@soft-music-streaming | Music streaming service | 2008 | 7 October 2008 | Sweden and five other countries | soft | With Spotify, a person can play any of millions of songs straight away without owning them.
 a| All the music, at once
+e| Spotify
 =| rsms-spotify | on-demand streaming of audio content ... unlimited access to millions of tracks from a vast music catalogue
 x| Spotify is a music streaming service, which means that a song plays while it is still coming in over the internet. | w:Spotify | is a Swedish freemium music streaming service provider | w:Streaming media | is rendered in real-time or near real-time; this contrasts with file downloading
 x| Many people were taking music from the internet without paying, although an album could take hours to arrive. | spotify-eng | music piracy wasn't a new phenomenon, but it was a newly popular one | spotify-eng | waiting hours over a slow connection to download an album was a massive pain, no matter how free it was
 x| The makers wanted to offer something better than that, with songs that start at a click. | spotify-eng | that would be a much better experience than piracy | spotify-eng | that magic moment of double-clicking on a new song and having it instantly play
 x| Listeners hear advertisements, or they pay and hear none. | w:Spotify | the basic features are free with advertisements | w:Spotify | commercial-free listening, are offered via paid subscriptions
-d| rsms-spotify | Spotify will launch on October 7th 2008 in UK, Germany, France, Italy, Spain, Finland, Norway and Sweden.
+d| rsms-spotify | Spotify will launch on October 7th 2008 in UK, Germany, France, Italy, Spain, Finland, Norway and Sweden. | spotify-1058 | Spotify launches in Finland, France, Norway, Spain, Sweden, and the U.K.
 t| thought
 s| Daniel Ek and Martin Lorentzon founded it. It had to be better than stealing, and that meant faster. | spotify-eng | Spotify co-founder and CEO Daniel Ek | spotify-eng | Spotify co-founder Martin Lorentzon ran into someone who knew how | spotify-eng | How could we actually beat pirates at their own game? One obvious improvement was speed
 s| Songs started so quickly that people shown it asked if the files were already on the computer. | spotify-eng | You have the files on your computer, right?
 s| It opened with the big record companies on board. | rsms-spotify | All four music majors and leading independents on board
-<| soft-music-sharing | Spotify first used the same peer-to-peer way, in which a song comes straight from another person's computer. | spotify-eng | The music industry was being ravaged by the same peer-to-peer technology that Spotify was using in the desktop app.
+p| 2
 <| soft-swarm-download | Listeners passed songs to each other, as people do who share a big file in pieces, so it needed fewer servers. | tf-spotify-2011 | one of the lead engineers from the start is none other than Ludvig Strigeus, the original creator of the BitTorrent client uTorrent | tf-spotify-2011 | Using P2P technology allows Spotify to use less servers
+<| internet | The songs travel over the internet to the listener, and play while they arrive. | tf-spotify-2011 | all the tracks that are streamed over the Internet by Spotify users
+<| grew out of: soft-music-sharing | Spotify first used the same peer-to-peer way, in which a song comes straight from another person's computer. | spotify-eng | The music industry was being ravaged by the same peer-to-peer technology that Spotify was using in the desktop app.

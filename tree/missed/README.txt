@@ -16,9 +16,20 @@ I| One careful sentence: what it might have changed.                          ou
 A| One sentence that is attested. | source | quote                             a find or a text of that time and place
 L| One sentence that is likely. | source | quote                             the quote shows why it is likely
 G| One sentence that is our guess.                                            no source
+H| One sentence: an earlier trace that may be the same thing, or may not. | source | quote      a hint, never a proof; at most one, and the page calls it a hint
+F| id in the true tree | year | What we had wrong, and what is right. | source | quote            only when somebody HAD made it, elsewhere or earlier than we said. The page lists it under "Three that we had wrong"
 ?| What speaks against it, or what we do not know. | source | quote                    a source where there is one
 C| high, medium or low | why
 T| address of the page where one can try it                                   only when there is one
+
+The records of m-new.txt stand on the page under "new ideas". When they are new no longer, move them to another file.
+once.txt: the things that somebody DID build. The first story opens the page (#missed): '@id in the true tree | heading', then lines 'S| sentence | source | quote'; an empty line starts a new paragraph. A source with `eye: true` in src/missed.yaml is a scan, a picture or a book that the check cannot read: a person compared the words, and the check only lists them.
+Every other one is a short piece in the grid "Made earlier than the usual story says", in the order of the file: the best ones first.
+@id in the true tree, or - | heading | place and time
+P| file in site/history/img | width | height | what it shows | address of its page | maker | license        only when there is no record, and only a picture that is free to use; a record brings its own picture
+S| sentence | source | quote                  two to four sentences. One says where the usual story starts
+?| what is not sure | source | quote          one line, always; a source where there is one
+A piece needs a record only when the thing itself belongs in the true tree. Never write that it was the first.
 
 THE PARTS (N|)
 - The part must be older than the missed thing, or of the same year.

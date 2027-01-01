@@ -1,7 +1,8 @@
 # When it got cheap. How to write a record: tree/README.txt.
 
-@cheap-car | Cheap Ford Model T | 1916 | 1909 to 1917 | Detroit, US | move | The price of the Model T fell every year for seven years, from 950 dollars to 360.
+@cheap-car | Cheap car | 1916 | 1909 to 1917 | Detroit, US | move | The price of the Model T fell every year for seven years, from 950 dollars to 360.
 a| Car for ordinary people
+e| the Ford Model T
 =| ford-life | 1909-10 $950 18,664 cars ... 1916-17 $360 785,432
 x| The Ford Model T was the first car that many ordinary American families could buy. | w:Ford Model T | generally regarded as the first mass-affordable automobile, which made car travel available to middle-class Americans
 x| Cars before it were few and expensive, and they often broke down. | w:Ford Model T | Early automobiles, which were produced from the 1880s, were mostly scarce, expensive, and often unreliable
@@ -14,8 +15,11 @@ s| Ford asked what the largest number of people could pay, and set the price fro
 s| In October 1913 a motor took almost ten hours of work to put together, and six months later, on a moving line, under six. | ford-life | In October, 1913, it required nine hours and fifty-four minutes of labour time ... reduced to five hours and fifty-six minutes
 s| Sales went from 18,664 cars in the first of these seasons to 785,432 in the last. | ford-life | 1909-10 $950 18,664 cars ... 1916-17 $360 785,432
 ?| The price did not only fall: in the war years it went up again, to 525 dollars. | ford-life | 1917-18 $450 706,584 " 1918-19 $525 533,706
-<| model-t | It is the price of one car, since from 1909 Ford built only this model. | ford-life | we were going to build only one model, that the model was going to be "Model T,"
-<| assembly-line | The moving line cut the hours of work in each car, so the price could fall. | ford-life | by the moving assembly method, this time had been reduced to five hours and fifty-six minutes
+p| 2
+<| turning-power: petrol-engine | A gasoline engine with four cylinders drives the car. | w:Ford Model T | inline four-cylinder engine, producing 20 hp
+<| air-tyre | The car rolls on rubber tires that are full of air. | w:Ford Model T | Tires were pneumatic clincher type
+<| grew out of: model-t | It is the price of one car, since from 1909 Ford built only this model. | ford-life | we were going to build only one model, that the model was going to be "Model T,"
+<| helped by: assembly-line | The moving line cut the hours of work in each car, so the price could fall. | ford-life | by the moving assembly method, this time had been reduced to five hours and fifty-six minutes
 
 @cheap-yarn | Fall in the price of cotton yarn | 1795 | 1785 to 1825 | England | make | Fine cotton yarn lost most of its price within ten years, and went on falling for thirty more.
 a| Cotton thread for a tenth of the price
@@ -30,9 +34,11 @@ $| pence for one pound of very fine yarn (number 100), prices of the day, not ad
 $| pence for one pound of middling yarn (number 40), prices of the day, not adjusted; averages of five years as above | 1780=122 1785=99 1790=74 1795=71 1800=62 1805=46 1810=42 1815=35 1820=22 | harley-cotton | 1780/4 33 122 47 168 1785/9 33 99 532
 s| New machines had cut the work of spinning, but patents kept the gain in a few hands at first. | harley-cotton | certainly reaped large profits for more than a decade under patent protection
 s| When the patents ended, many mills opened and the price fell fast. | harley-cotton | With the end of patent protection, expansion of output as competition spread quickly lowered yarn prices
-s| Cloth got cheap more slowly than thread, because weaving had no new machine until the 1820s. | harley-cotton | Cotton cloth prices fell much more slowly than yarn prices | harley-cotton | There was no technological improvement in weaving until the 1820s
+s| Cloth got cheap more slowly than thread, because weaving by machine spread slowly: in 1818 only about 2,000 steam looms ran in and around Manchester. | harley-cotton | Cotton cloth prices fell much more slowly than yarn prices | harley-cotton | There was no technological improvement in weaving until the 1820s | fordham-universi-466 | In 1818, there were in Manchester, Stockport, Middleton, Hyde, Stayley Bridge, and their vicinities, fourteen factories, containing about two thousand Looms.
+p| 3
 <| spinning-mule | The mule could spin fine, even thread, and fine thread fell the most. | harley-cotton | Initially, innovation was confined to spinning and had a much greater impact on fine yarns and warps than on coarse wefts
 <| spinning-machine | The spinning machine called the water frame spun many threads at once, so cotton thread cost less to make. | harley-cotton | Arkwright's water-frame, patented in 1769, and a decade later, Crampon's mule were major technological breakthroughs in spinning technology
+<| old-world-cotton | Cotton is the stuff that the machines spun into yarn. | harley-cotton | The annual inventories contain information about the stocks of inputs, initially raw cotton
 
 @cheap-steel | Cheap steel | 1885 | 1871 to 1898 | US and England | fire | A ton of steel rail cost about 92 dollars in 1871 and under 18 in 1898.
 a| Steel for a fifth of the price
@@ -48,8 +54,9 @@ $| dollars for one long ton of steel rails in England, prices of the day, not ad
 s| Two new ways to make steel, Bessemer's and the open hearth, made it cheap. | heritage-steel | The Bessemer process and, a few years later, the Siemens openhearth method made steel cheap
 s| Works in the US made 34,100 tons of steel rail in 1871 and 1,871,400 tons in 1890. | taussig-tables | 1871 34,100 505,500 $91.70 ... 1890 1,871,400
 s| By 1884 a steel rail cost a third of what an iron rail had cost twenty years before, and that year the US made its last iron rails. | heritage-steel | the last being produced in this country in 1884 | heritage-steel | those steel rails cost only one-third what the iron rails had in the 186Os
-s| Cheap track gave the US the largest rail network in the world, and cheap steel made tall buildings possible. | heritage-steel | give us the largest rail network in the world. Steel also made tall buildings possible
+s| The US already had as many miles of railway in 1850 as the rest of the world together, and cheap track helped it to grow far beyond that, and cheap steel made tall buildings possible. | heritage-steel | give us the largest rail network in the world. Steel also made tall buildings possible | association-of-a-533 | More than 9,000 miles of track are in operation in the United States, as much as in the rest of the world combined.
 ?| Part of the American price was a tax on foreign steel. In most of these years an English rail cost much less. | taussig-tables | Average Excess of American Price. Duty. 1871 34,100 505,500 $91.70 $57.70 $34.00 $28.00
+p| 2
 <| bessemer | Before the converter steel was very expensive, and blowing air through melted iron made it cheap. | heritage-steel | steel was very expensive to manufacture until, in 1857, an Englishman named Henry Bessemer developed his converter
 <| open-hearth | The open-hearth way was the second cheap way to make steel, and it pushed the price down as well. | heritage-steel | The Bessemer process and, a few years later, the Siemens openhearth method made steel cheap
 
@@ -65,10 +72,13 @@ $| cents for one ton carried one mile on seven US railways, prices of the day, n
 s| Rates fell by half on the main lines although wages and many goods went up. | heritage-freight | about one half their former figures, in spite of the advance in price of labor and of many articles of consumption
 s| Where one railway had no rival, it still charged what people could bear. | heritage-freight | Where a railroad had a monopoly, it charged what the traffic would bear
 s| Two generations before, when wheat went by cart, it had to be eaten within 200 miles of its field; now grain from Dakota, Russia and India met in one market. | heritage-steel | wheat had to be consumed within two hundred miles of where it was grown ... the wheat of Dakota, the wheat of Russia
+p| 2
 <| railway | Trains brought cheap carriage to places with no canal, and so the price fell. | heritage-freight | It was the railroad that brought cheap transportation to the whole world
 <| cheap-steel | Cheap steel track let the railway network grow, and lines that competed cut their rates. | heritage-steel | Cheap, high-quality steel track fueled the boom | heritage-freight | the trunk routes, where competition among the railroads was fierce
 
-@cheap-canal-freight | Wheat to New York for a tenth of the price | 1825 | 1815 to 1825 | New York State, US | trade | The Erie Canal cut the cost of sending a ton of wheat from Buffalo to New York City from about 100 dollars to about 10.
+@cheap-canal-freight | Cheap canal freight | 1825 | 1815 to 1825 | New York State, US | trade | The Erie Canal cut the cost of sending a ton of wheat from Buffalo to New York City from about 100 dollars to about 10.
+a| Wheat to New York for a tenth of the price
+e| the wheat sent to New York by the Erie Canal
 =| nysm-wheat | the cost of shipping wheat from Buffalo to New York City dropped from roughly $100 to $10 per ton
 d| nysm-wheat | On October 26, 1825, the Erie Canal officially opened from Albany to Buffalo
 t| made
@@ -76,7 +86,10 @@ $| dollars to send one ton of wheat from Buffalo to New York City, rough figures
 s| By wagon, wheat took 20 days just to reach Albany, and by canal it reached New York City in 10. | cts-erie | Genesee Valley wheat took 20 days to reach Albany by wagon ... all the way to New York City in just 10 days
 s| It helped to make New York the great port of the country. | heritage-freight | the canal contributed so powerfully to New York City's explosive growth as a port
 ?| The sources agree on a huge fall, not on the figures. Others give 5 dollars or 6 dollars after the canal, and 120 before. | cts-erie | for only $5 in transportation charges | heritage-freight | at a cost of fully $120 ... in eight days at a cost of $6
+p| 3
 <| lock | The land rises between the Hudson and Buffalo, so locks lifted the boats. | w:Erie Canal | the land rises about 600 feet (180 m) from the Hudson to Lake Erie. Locks at the time could handle
+<| horse | Horses walked beside the canal and pulled the loaded boats along. | w:Erie Canal | Canal boats up to 3.5 feet (1.1 m) in draft were pulled by horses and mules walking on the towpath
+<| aqueduct | Stone channels on arches carried the boats and their water across rivers. | w:Erie Canal | The canal crossed the river on a stone aqueduct, 802 feet (244 m) long
 
 @cheap-memory | Computer working memory | 1985 | 1970 to 2000 | US and Japan | comp | From 1970 to 2010 the price of one terabyte of working memory fell from about 4.9 trillion dollars to about 11,600 (dollars of 2020).
 a| Computer memory gets cheap
@@ -90,8 +103,10 @@ $| dollars of 2020 for one terabyte of working memory, adjusted for inflation, t
 s| In 1970 a memory chip went on sale at one cent for each bit. | chm-dram | priced at 1 cent/bit, beginning in 1970 the 1103 quickly replaced magnetic core technology for computer main memory
 s| Until then, the main memory was made of tiny magnetic rings, called cores. | chm-dram | the first significant semiconductor challenge to magnetic cores as the primary form of computer memory | w:Magnetic-core memory | Core memory uses toroids (rings) of a hard magnetic material
 ?| The list also shows a fall before 1970, in the time of the magnetic rings, so the chip did not start it. | owid-memory | World,OWID_WRL,1960,45841725000000,,31477012000, World,OWID_WRL,1964,,,29376050000, World,OWID_WRL,1965,21710640000000,,,
-<| memory | Memory on chips took over from magnetic rings, and in the end it cost less. | chm-dram | large capacity semiconductor memory systems that were as reliable as and more economical than magnetic cores
+p| 2
 <| silicon-gate | The memory chip that beat the magnetic rings was built with switches of silicon that line themselves up. | chm-dram | implemented by Karp in Intel's p-channel silicon gate process
+<| chip | Many tiny memory cells sit together on one microchip. | w:Intel 1103 | Intel Corporation responded and developed two very similar 1024-bit chips, the 1102 and 1103 | chm-dram | the 1103 quickly replaced magnetic core technology for computer main memory
+<| grew out of: memory | Memory on chips took over from magnetic rings, and in the end it cost less. | chm-dram | large capacity semiconductor memory systems that were as reliable as and more economical than magnetic cores
 
 @cheap-disk | Cheap hard disk storage | 1995 | 1956 to 2020 | US | comp | From 1980 to 1995 the price of one terabyte on a magnetic disk fell from about 581 million dollars to about 363 thousand (dollars of 2020).
 a| Room to store everything
@@ -105,9 +120,12 @@ t| made
 $| dollars of 2020 for one terabyte on disk, adjusted for inflation, the cheapest found up to that year | 1956=87539016000 1970=1732299500 1980=581068400 1990=6473702.5 1995=363161.03 2000=6119.5728 2010=53.41057 2020=16.25 | owid-memory | World,OWID_WRL,1995,44578668,,363161.03, World,OWID_WRL,1996,8660024,,210479.83, World,OWID_WRL,1997,3477017,,78025.63,
 s| From 1979 the heads that read the disk were printed like chips, many at a time. | chm-thinfilm | thin-film processes employed photolithographic techniques similar to those used on semiconductor devices to fabricate disk drive heads
 s| That made each head smaller, more exact and cheaper to make. | chm-thinfilm | significantly reducing the manufacturing cost per unit
-s| Small computers, music players and search engines all need disks on which very much fits in little room. | nobel-gmr | Portable computers, music players, and powerful search engines, all require hard disks where the information is very densely packed
-<| hard-disk | It is the price of the disk that IBM first sold in 1956. | owid-memory | World,OWID_WRL,1956,,,87539016000, World,OWID_WRL,1957,3785841300000000,,, World,OWID_WRL,1959,604316800000000,,67593253000,
-<| light-printing | Printing with light, the method that makes chips, was also used to make disks that hold much more. | chm-thinfilm | Photolithography enables a new generation of high-density disk drives
+s| Small computers, music players and search engines all need to store very much in little room, and in those years many of them used disks. | nobel-gmr | Portable computers, music players, and powerful search engines, all require hard disks where the information is very densely packed | apple-1006 | MacBook Air was designed from the ground up to use flash storage exclusively.
+p| 2
+<| fire-metal-nickel | The tiny heads that read and write have thin layers of nickel and iron in them. | chm-thinfilm | built up thin layers of magnetic (Ni-Fe), insulating, and copper coil wiring materials
+<| magnetic-field: strong-magnet | A small, very strong magnet helps to swing the arm that carries the heads. | w:Hard disk drive | Powerful rare-earth magnet materials became affordable during this period and were complementary to the swing arm actuator design
+<| grew out of: hard-disk | It is the price of the disk that IBM first sold in 1956. | owid-memory | World,OWID_WRL,1956,,,87539016000, World,OWID_WRL,1957,3785841300000000,,, World,OWID_WRL,1959,604316800000000,,67593253000,
+<| helped by: light-printing | Printing with light, the method that makes chips, was also used to make disks that hold much more. | chm-thinfilm | Photolithography enables a new generation of high-density disk drives
 
 @cheap-flash | Cheap flash memory | 2008 | 2003 to 2013 | Japan and the world | comp | From 2003 to 2008 the price of one terabyte of flash memory fell from about 269,000 dollars to about 2,200 (dollars of 2020).
 a| Storage with no moving parts
@@ -119,10 +137,13 @@ x| The more chips were made, the less each one cost. | flash-kioxia | High-volum
 d| owid-memory | World,OWID_WRL,2007,30443.953,9139.283,249.62152, World,OWID_WRL,2008,11736.104,2200.7043,120.195786, World,OWID_WRL,2009,11778.007,1950.483,84.43383,
 t| made
 $| dollars of 2020 for one terabyte of flash memory, adjusted for inflation, the cheapest found up to that year | 2003=269228.5 2006=18792.9 2008=2200.7043 2010=1412.2704 | owid-flash-03 | "value":269228.5,"formattedValue":"269,229","formattedValueShort":"269,229 $/TB","formattedValueShortWithAbbreviations":"269,229","valueLabel":"269,229 $/TB" | owid-flash-06 | "value":18792.9,"formattedValue":"18,793","formattedValueShort":"18,793 $/TB","formattedValueShortWithAbbreviations":"18,793","valueLabel":"18,793 $/TB"
-s| From 2001 makers put two bits in each cell in place of one, so a chip held more and each bit cost less. | flash-kioxia | Things really shifted into high gear in 2001 | flash-kioxia | allowed for two bits of data to be stored in a single memory cell | flash-kioxia | a transition from single-level-cell (SLC) to multi-level-cell (MLC) technology opened the way to enabling high-volume production, increased densities, and lower cost per bit
+s| From 2001 makers of NAND flash put two bits in each cell in place of one, so a chip held more and each bit cost less. | flash-kioxia | Things really shifted into high gear in 2001 | flash-kioxia | allowed for two bits of data to be stored in a single memory cell | flash-kioxia | a transition from single-level-cell (SLC) to multi-level-cell (MLC) technology opened the way to enabling high-volume production, increased densities, and lower cost per bit | kioxia-1056 | the first application in the world of multi-level cell technology to a NAND flash memory product.
 s| Then came very big factories. In early 2008 there was more flash than buyers, and the price of a common chip fell by almost three quarters in half a year. | flash-kioxia | High-volume production lowered the cost per gigabit | flash-2008 | has fallen 73 percent since mid-August to US$4.96
 s| Low prices had already helped to put the chips into iPods. | flash-2008 | just as low NAND prices helped put the chips into more iPods earlier this decade
-<| flash-memory | It is the price of flash memory, the chip that keeps its data with the power off. | chm-ssd | The NAND Flash cell, also invented by Masuoka, is less flexible but with a smaller chip size
+p| 2
+<| controlled-switching: electric-mosfet | Each memory cell is a tiny switch of this kind, with one extra piece that holds a charge. | w:Flash memory | Both of these use the same cell design, consisting of floating-gate MOSFETs
+<| silicon-oxide | Thin layers of oxide around that piece keep the charge from leaking away. | w:Flash memory | polysilicon floating gate, which is sandwiched between a blocking gate oxide above and a tunneling oxide below it
+<| grew out of: flash-memory | It is the price of flash memory, the chip that keeps its data with the power off. | chm-ssd | The NAND Flash cell, also invented by Masuoka, is less flexible but with a smaller chip size
 ~| mp3 | Sales picked up when makers of music players and cameras began to use these chips, since buyers wanted small players. | flash-kioxia | Adoption picked up speed when manufacturers of digital telephone answering machines, barcode readers, digital cameras, and MP3 players
 
 @cheap-solar-early | Solar cells come down to earth | 1973 | 1956 to 1980 | US | power | A cheaper way to make solar cells cut the price of a watt from 100 dollars to 20.
@@ -134,7 +155,7 @@ $| dollars of 2025 for one watt of solar module, adjusted for inflation, world e
 s| At first only space could pay for solar power. | owid-renewables | It was in this high-tech niche where someone was willing to pay for solar technology even at that extremely high price
 s| Elliot Berman's team made cells from silicon slices that the chip makers had thrown out. | whyy-solar | A breakthrough in cost came when they figured out they could use silicon castoffs from the semiconductor industry
 s| At 20 dollars a watt it made sense for lamps and horns on oil rigs at sea, lighthouses and railway crossings. | doe-solar | Solar cells begin to power navigation warning lights and horns on many offshore gas and oil rigs, lighthouses, railroad crossings
-s| Satellites were the first buyers and kept the trade alive while it was dear. | owid-renewables | The very first practical use of solar power was to supply electricity for a satellite, the Vanguard I satellite, in 1958
+s| A solar radio was sold as early as 1956, but few were bought. Satellites became the first big buyers and kept the trade alive while it was dear. | owid-renewables | The very first practical use of solar power was to supply electricity for a satellite, the Vanguard I satellite, in 1958 | museum-of-solar-608 | At a May 10, 1956 Dallas luncheon Admiral executives delivered to customer #1, Mr. E. E. Germany
 ?| The two lines of figures do not fit together: for 1976 one gives 106 and the other about 100, in dollars of different years. | owid-renewables | the price of a solar module, adjusted for inflation, was US-$106 per watt | owid-solar | World,OWID_WRL,1975,132.3757 World,OWID_WRL,1976,99.59758 World,OWID_WRL,1977,72.66112
 <| solar-panel | It is the same silicon solar cell, made for a fifth of the price. | doe-solar | bringing price down from $100 a watt to $20 a watt
 
@@ -151,8 +172,10 @@ s| There was no single invention behind it: factories got bigger, and many steps
 s| Buyers who paid the high price early paid for the learning. | owid-renewables | Paying for renewables at a high price point earlier allows everyone to pay less for them later
 s| The great new factories were mostly in China, and by the end of 2010 more than half of the world's panels were made there. | w:Solar cell | China increased solar panel production market share from 8% in 2008 to over 55% in the last quarter of 2010 | w:Photovoltaics | By 2024, massive increases of production of solar panels in China had caused module prices to drop to as low as $0.11/W
 ?| The figures before 2010 are world estimates and those from 2010 are European market prices, so they are two lines: the fall of 2008 to 2012 is not read across that change. | owid-solar-notes | Global estimates are used before 2010; European market benchmarks thereafter due to limited data availability
-<| cheap-solar-early | The panels are made of solar cells, which had already become cheap enough to be used on Earth and not only in space. | owid-renewables | With falling prices, the technology came down from space to our planet
-<| solar-panel | It is the same silicon cell as before, made far more cheaply. | owid-renewables | The price of solar modules declined from $106 to $0.38 per watt
+p| 2
+<| solar-panel | Many silicon cells, side by side in the panel, turn the sunlight into electricity. | w:Solar panel | is a device that converts sunlight into electricity by using multiple solar cells
+<| glass | A sheet of glass on the front protects the cells. | w:Solar panel | crystalline silicon solar cells that require only one glass layer and one rear polymer layer, primarily for protection
+<| grew out of: cheap-solar-early | The panels are made of solar cells, which had already become cheap enough to be used on Earth and not only in space. | owid-renewables | With falling prices, the technology came down from space to our planet
 
 @cheap-wind | Wind power on land | 1998 | 1984 to 2020 | Denmark, US and the world | power | The cost of power from a new wind farm on land fell from about 0.37 dollars a kilowatt-hour in 1984 to about 0.17 in 1998 and about 0.034 in 2024 (dollars of 2025).
 =| owid-power | World,OWID_WRL,1984,,,,,,,0.36901492 World,OWID_WRL,1985,,,,,,,0.34263808 ... World,OWID_WRL,1998,,,,,,,0.17446508 World,OWID_WRL,1999,,,,,,,0.17177014
@@ -165,11 +188,15 @@ t| made
 $| dollars of 2025 for one kilowatt-hour from a new wind farm on land, adjusted for inflation, over its whole life, from two IRENA reports, the older one for the years before 2010 | 1984=0.36901492 1990=0.23924543 1998=0.17446508 2005=0.12446395 2010=0.113624774 2015=0.07600691 2020=0.04092597 2024=0.03428341 | owid-power | World,OWID_WRL,1997,,,,,,,0.18611467 World,OWID_WRL,1998,,,,,,,0.17446508 World,OWID_WRL,1999,,,,,,,0.17177014 | owid-power-notes | Renewable Power Generation Costs in 2023 (for data prior to 2010, not included in later reports)
 s| In the early 1990s the makers learned to build bigger machines, and a bigger one gave cheaper power. | wind-learning | gradually increased turbine size. In the early 1990s, this created economies of scale
 ?| From about 2000 bigger was no longer cheaper for the machine alone, a Cambridge study found. | wind-learning | in recent years, our analysis suggests diseconomies of scale for wind turbines
-<| gedser-turbine | An older Danish turbine with three blades was the starting point for the new Danish wind turbines. | woc-gedser | In 1975 Johannes Juul's Gedser turbine design became the starting point of the new Danish generation of Wind Turbines
+p| 3
 <| glass-plastic | Long blades have to be stiff but light, and since the 1970s most are made of glass threads set in plastic. | wind-blades | the stiffness-to-weight is of major importance | wind-blades | traditional composites for wind turbine blades (glass fibers/epoxy matrix composites) | wind-blades | After the 1970s, wind turbines were mainly produced with composite blades
+<| strong-steel: bessemer | The tower that holds the blades up in the wind is of steel. | w:Wind turbine | rotor hub, gearbox, frame, and tower) are largely made of steel
+<| alternator | The turning blades drive a generator, which makes the electricity. | woc-gedser | Asynchronous Induction Generator directly coupled to the grid | w:Induction generator | is a type of alternating current (AC) electrical generator
+<| grew out of: gedser-turbine | An older Danish turbine with three blades was the starting point for the new Danish wind turbines. | woc-gedser | In 1975 Johannes Juul's Gedser turbine design became the starting point of the new Danish generation of Wind Turbines
 
-@cheap-orbit | Falcon 9, a cheaper rocket to orbit | 2010 | 2010 | Florida, US | move | A new rocket cut the price of sending a kilo to low orbit to about a twentieth of what the shuttle cost.
+@cheap-orbit | Low-cost rocket to orbit | 2010 | 2010 | Florida, US | move | A new rocket cut the price of sending a kilo to low orbit to about a twentieth of what the shuttle cost.
 a| A kilo to orbit
+e| Falcon 9
 =| nasa-launch | Commercial launch has reduced the cost to LEO by a factor of 20
 x| The Falcon 9 is a rocket that carries satellites, and later also people, from the ground into orbit around the Earth. | w:Falcon 9 | two-stage-to-orbit, medium-lift launch vehicle designed and manufactured in the United States | w:Falcon 9 | In 2020, it became the first commercial rocket to launch humans to orbit | w:Launch vehicle | designed to carry a payload (such as crewed spacecraft, satellites
 x| The high price of a flight had kept many new businesses out of space. | nasa-launch | If access to space weren't so expensive we'd have an astounding amount of entrepreneurial activity in Low Earth Orbit
@@ -182,8 +209,10 @@ s| The maker of Falcon 9 builds most parts itself, with fewer people and fewer m
 s| Flying a rocket again was meant to be the way to save money, but the shuttle did that and was one of the dearest of all. | nasa-launch | the most anticipated method to cut cost - has not so far actually cut cost and probably contributed to very high shuttle launch cost
 ?| The two kinds of figure are not quite alike: the shuttle's is what a flight cost NASA, and the Falcon's is the price in the maker's advertisement. | nasa-launch | SpaceX's Falcon 9 now advertises a cost of $62 million to launch 22,800 kg to LEO
 W| 40 | Rockets came from missiles, which are built to do the most, not to cost the least, and the habits of the offices behind them stood in the way of change. | nasa-launch | missiles are designed for high performance, not minimum cost | nasa-launch | cultural and institutional barriers have hindered implementing potential technical improvements
-s| It has nine engines of one and the same kind, where other rockets use two or three kinds. | nasa-launch | All the Falcon 9 engines are identical where other rockets use two or three to gain performance at higher cost
+s| It has nine engines of one and the same kind on its first stage, and a version of that engine on its second, where other rockets use two or three kinds. | nasa-launch | All the Falcon 9 engines are identical where other rockets use two or three to gain performance at higher cost | nasa-1066 | 9 refers to the nine Merlin engines that power the first stage; one Merlin vacuum engine powers the second stage.
+p| 2
 <| liquid-rocket | It is a rocket with liquid fuel, burned with liquid oxygen. | w:Falcon 9 | using cryogenic liquid oxygen and rocket-grade kerosene
+<| aluminium | The walls of its big fuel tanks are made of aluminum with a little lithium in it. | w:Falcon 9 | The propellant tank walls and domes are made from an aluminum–lithium alloy
 
 @cheap-battery | Fall in the price of lithium-ion batteries | 2015 | 1991 to 2024 | Japan, South Korea and China | elec | The price of storing power in a lithium battery fell by more than 99 percent in 33 years.
 a| Light batteries for a car
@@ -198,6 +227,7 @@ s| It was thousands of small steps, not one big one. | owid-battery | Batteries 
 s| From the late 1990s Korean and then Chinese makers joined Sony, with big automatic factories and lower prices. | owid-battery | entered the market, which brought fierce price competition and large-scale automated production
 s| After 1998 the price dropped by about 19 percent each time the number made had doubled. | owid-battery | From 1998 onwards, every time the global cumulative battery production doubled, the price dropped by roughly 19%
 s| The battery of one electric car would have cost almost 600,000 dollars in 1991 and costs about 5,000 now. | owid-battery | cost around $5,000 | owid-battery | back in 1991, almost $600,000
+p| 1 idea
 <| lithium-battery | It is the price of the battery that uses lithium. | owid-battery | In 1991, lithium-ion batteries cost around $9,200 per kilowatt-hour
 
 @cheap-long-call | A call across the country | 1946 | 1917 to 1970 | US | word | Three minutes between New York and San Francisco cost 18 dollars and 50 cents in 1917 and 2 dollars and 50 cents in 1946.
@@ -208,11 +238,12 @@ x| Today almost nobody keeps such a call short to save money. | conversation-cal
 d| odlyzko | Philadelphia Chicago San Francisco 1917 1926 1936 1946 1959 1970
 t| made
 $| dollars for a three-minute daytime call from New York to San Francisco, prices of the day, not adjusted | 1917=18.50 1926=11.30 1936=7.50 1946=2.50 1959=2.25 1970=1.35 | odlyzko | $18.50 11.30 7.50 2.50 2.25 1.35 | odlyzko | San Francisco 1917 1926 1936 1946 1959 1970
-s| In 1915 the first call across the country cost as much as 500 dollars does now. | conversation-calls | the rather abrupt call cost more than $500 in today's money
-s| One set of wires could carry more calls, by carrier systems and by microwave radio, so each wire did more work. | census-calls | use of carrier systems to increase significantly the number of communication channels | census-calls | use of microwave radio systems
+s| In 1915 a three-minute call across the country cost 20.70 dollars, about as much as 500 dollars does now. | conversation-calls | the rather abrupt call cost more than $500 in today's money | network-world-818 | engineers started making test calls. But commercial service didn’t begin until after the Jan. 25, 1915, ceremonial call.
+s| Carrier systems let one set of wires carry more calls, and microwave radio sent calls through the air between relay stations, with no wires at all. | census-calls | use of carrier systems to increase significantly the number of communication channels | census-calls | use of microwave radio systems | bell-system-memo-817 | This made it possible to transmit additional conversations over pairs of wires. ... Microwave paths do not require rights-of-way or poles.
 s| People who paid for calls often waited for the night, when a call was cheaper. | conversation-calls | we primarily spoke at night - when phone calls were much cheaper
-<| telephone | It is the price of using the telephone. | conversation-calls | Making a coast-to-coast phone call a century ago was very expensive
-<| amplifier-valve | Without vacuum tubes along the way a voice could not cross the country at all. | w:Vacuum tube | such tubes were instrumental in long-distance telephony (such as the first coast-to-coast telephone line in the US)
+p| 2
+<| telephone | A telephone at each end turns the voice into a current and back into sound. | conversation-calls | Making a coast-to-coast phone call a century ago was very expensive | w:Telephone | converts sound, typically and most efficiently the human voice, into electronic signals
+<| amplifier: amplifier-valve | Without vacuum tubes along the way a voice could not cross the country at all. | w:Vacuum tube | such tubes were instrumental in long-distance telephony (such as the first coast-to-coast telephone line in the US)
 
 @cheap-telegram | Transatlantic telegram | 1886 | 1866 to 1888 | New York and London | word | Ten words by cable to London cost 100 dollars in 1866. Twenty years later a word cost 12 cents.
 a| A word under the ocean
@@ -228,7 +259,9 @@ s| The first price was cut in half after three months, and later in half again. 
 s| On Christmas Eve 1884 a new firm opened with a lower rate. In May 1886 the old ones went down to 12 cents a word. | census-calls | on December 24 of that year the Commercial Cable Company entered the field with a rate of 40 cents per word | census-calls | reduced their rates to 12 cents per word on May 6
 s| In 1888 they all put the price up again, to 25 cents. | census-calls | on September 1, 1888, all the cable companies raised their rate between New York and London to 25 cents per word
 ?| The government book says that other sources give somewhat different rates. | census-calls | cites rates which differ in part from those shown here
+p| 2
 <| sea-cable | It is the price of sending words through the cable that lies on the sea floor between two continents. | census-calls | The first successful transatlantic cable was laid in 1866
+<| word-signal-morse | Each letter goes through the cable as a few pulses, the dots and dashes of Morse code. | w:Transatlantic telegraph cable | represented a Morse "dash" and "dot" respectively (the standard system on submarine cables
 
 @cheap-ocean-call | A call across the ocean | 1999 | 1927 to 1999 | New York and London | word | Three minutes from New York to London cost 75 dollars in 1927 and 30 cents in 1999.
 =| odlyzko | International telephone prices. Standard rate for a 3-minute call from New York City to London
@@ -243,8 +276,10 @@ s| The first ocean calls went by radio. | census-calls | The first overseas radi
 s| The cable of 1956 had room for only 36 calls at once. | nobel-fibre | In 1956, the first transatlantic cable was deployed, and it had a capacity for 36 simultaneous phone calls
 s| The first glass cable, of 1988, had room for 40,000. | smg-tat8 | a capacity equivalent to 40,000 calls, ten times that of the last copper cable
 ?| Prices fell in steps set by the phone companies and their rivals too, not only by the cost of the line. | odlyzko | They are the standard business rates for the shortest call that could originally be ordered
+p| 2
 <| sea-fibre | Glass cable gave room for many more calls than the old copper one, so each call cost less. | smg-tat8 | a capacity equivalent to 40,000 calls, ten times that of the last copper cable | nobel-fibre | the first transatlantic cable was deployed, and it had a capacity for 36 simultaneous phone calls
-<| radio-voice | It began as a voice sent by radio, as the first overseas radiotelephone service. | census-calls | The first overseas radiotelephone service was opened in 1927 between New York and London by AT&T
+<| telephone | A telephone at each end turns the voice into a signal and back into sound. | odlyzko | Standard rate for a 3-minute call from New York City to London | w:Telephone | converts sound, typically and most efficiently the human voice, into electronic signals
+<| grew out of: radio-voice | It began as a voice sent by radio, as the first overseas radiotelephone service. | census-calls | The first overseas radiotelephone service was opened in 1927 between New York and London by AT&T
 
 @cheap-lidar | Car lidar sensor | 2018 | 2016 to 2025 | California and China | elec | Velodyne cut the price of its most popular laser sensor for self-driving cars in half, from about 8,000 dollars to about 4,000.
 a| Laser eyes for a car
@@ -255,10 +290,13 @@ x| It was one of the most expensive parts of a self-driving car, and a lower pri
 d| velodyne-drive | The factory, which opened in 2017, helped streamline the manufacturing process
 t| made
 $| dollars for one Velodyne VLP-16 sensor, prices of the day, not adjusted | 2016=8000 2018=4000 | velodyne-drive | When it first went on sale in 2016, the VLP-16 Puck retailed for around $8,000, so customers will now pay about $4,000 for one
-s| A new factory in San Jose made the work simpler. | velodyne-drive | The factory, which opened in 2017, helped streamline the manufacturing process
+s| The small sensor had been on sale since 2015 at the higher price. A new factory in San Jose made the work simpler. | velodyne-drive | The factory, which opened in 2017, helped streamline the manufacturing process | prweb-1098 | Shipping of the VLP-16 began earlier this year, with the order backlog currently exceeding production capacity
 s| In November 2024 a Chinese maker said it would sell a car sensor for under 200 dollars in the next year, with its own chips to run the lasers. | hesai-reuters | will be sold next year for under $200, half the price of the current AT128 model | hesai-reuters | using self-developed chips to run lidar sensors
 s| The same report put the share of China's electric and plug-in cars that had one at about a quarter. | hesai-reuters | the adoption rate for lidar technology would likely jump to 40%, Li also said. That compares with a current rate of about 24%
-<| laser | The sensor measures with light from many small lasers. | velodyne-drive | emits four times the number of lasers as the VLP-16
+p| 2
+<| laser-light: diode-laser | Tiny laser diodes send out the short flashes of light that measure the distance. | vlp16-manual | The source of each laser pulse in the sensor is a semiconductor laser diode
+<| motor | A motor spins the lasers round, so the sensor sees in every direction. | vlp16-manual | The array of laser/detector pairs spins rapidly within its fixed housing | vlp16-manual | motor can be set to rotate between 300 RPM and 1200 RPM
+<| helped by: laser | The sensor measures with light from many small lasers. | velodyne-drive | emits four times the number of lasers as the VLP-16
 ~| self-driving-car | Cars that drive themselves had to have such an eye, and it was one of their dearest parts, so makers wanted it cheaper. | velodyne-drive | part of the holy trinity of sensors that allow most self-driving cars to function | velodyne-drive | Given that lidar is [among the most expensive
 
 @cheap-bandwidth | Cheap internet bandwidth | 2003 | 1998 to 2015 | US | comp | The price at which networks sold each other a steady stream of data fell every year for 17 years, to less than a thousandth.
@@ -274,6 +312,7 @@ $| dollars a month for a stream of one million bits a second, minimum commitment
 s| The price fell by about 30 percent a year, while the amount sent grew by at least 50 percent a year. | drpeering | the price of transit has declined by an average of about 30% per year, the Internet traffic typically increases by at least 50% per year
 s| Many firms had laid far more cable than anyone could use, and then fought over the buyers. | lightwave-glut | The network construction boom spawned the infamous bandwidth glut, which played a central role in depressing prices
 s| Films and music over the net filled the pipes. | drpeering | high-bandwidth services such as streaming and download of video broadcasts
+p| 2
 <| light-amplifier | Glass fiber that makes light stronger took the place of electric boxes along the cable, so far more data could pass. | spectrum-edfa | required submarine electronic repeaters | spectrum-edfa | The EDFA has transformed optical-fiber transmission, enabling the broadband Internet
 <| optical-fibre | Only glass threads can carry so much data. | nobel-fibre | Only optical fiber is capable of transferring such large quantities of data
 
@@ -289,9 +328,10 @@ $| dollars for one million pieces of text from a model as good as GPT-3.5, price
 s| Many things worked together: better chips, shorter numbers in the sums, and small models that do what giant ones did three years before. | a16z-llm | we have a 1-billion-parameter model that exceeds the performance of a 175-billion-parameter model just 3 years ago
 s| Some makers gave their models away, so many firms could sell the same answers. | a16z-llm | have introduced open models that can be hosted by competing, low-cost model-as-a-service providers
 ?| The speed of the fall depends very much on the task that is measured. | hai-2025 | Depending on the task, LLM inference prices have fallen anywhere from 9 to 900 times per year
+p| 2
 <| picture-chip | Each new graphics chip did the same sums for less money, and the sums are what the machine needs. | a16z-llm | Better cost/performance of the GPUs for the same operations
-<| soft-chat-model | It is the price of an answer as good as those that the free chat program gave in 2022. | hai-2025 | The cost of querying an AI model that scores the equivalent of GPT-3.5
 <| transformer-model | The models that give the answers are built on a program that looks at all the words of a text at once. | w:Large language model | LLMs are typically based on the transformer neural network architecture
+<| grew out of: soft-chat-model | It is the price of an answer as good as those that the free chat program gave in 2022. | hai-2025 | The cost of querying an AI model that scores the equivalent of GPT-3.5
 
 @cheap-steam-power | Fuel-saving steam engines | 1847 | 1727 to 1847 | Britain | power | The coal that a steam engine burned for the work of one horse in one hour fell from 44 pounds to 3.
 a| A horse of steam power for three pounds of coal
@@ -302,14 +342,15 @@ x| The early engines paid their way at coal mines, where they pumped out water a
 d| allen-keynes | John Smeaton, James Watt, Richard Trevithick, Arthur Woolf, and the many engineers who improved Cornish engines
 t| made
 $| pounds in weight of coal for the work of one horse for one hour (fuel, not money) | 1727=44 1847=3 | allen-keynes | Fuel consumption dropped from 44 pounds of coal per horsepower-hour in 1727 to 3 pounds in 1847
-s| The first engines burned so much that they paid only at a coal mine, which had waste coal. | allen-keynes | where the Power of the Fire is made from the Refuse of the Coals | allen-keynes | The reason it was profitable to develop the Newcomen engine in Britain was because there were coal mines to be drained
+s| The first engines burned so much that they paid mostly at coal mines, which had waste coal, and at a few large mines in Cornwall. | allen-keynes | where the Power of the Fire is made from the Refuse of the Coals | allen-keynes | The reason it was profitable to develop the Newcomen engine in Britain was because there were coal mines to be drained | cornish-mining-w-708 | far too expensive for all but the largest and most profitable mines to install. By 1727 only five Newcomen engines were working in Cornwall
 s| Many engineers each saved a little. | allen-keynes | the many engineers who improved Cornish engines
 s| At 3 pounds the price of coal no longer mattered much, and steam could be used in any country. | allen-keynes | Once the coal consumption was reduced to 3 pounds per horsepower-hour, the price of coal became irrelevant to the engine's commercial application
 s| So the better engine took away Britain's own advantage. | allen-keynes | it also destroyed the country's competitive advantage by turning the steam engine
 W| 120 | Steam was used where coal cost almost nothing. It took a long line of engineers to make it pay elsewhere. | allen-keynes | because there were coal mines to be drained | allen-keynes | John Smeaton, James Watt, Richard Trevithick, Arthur Woolf, and the many engineers who improved Cornish engines
-<| newcomen | It began with the engine that wasted the most coal, the first steam engine. | allen-keynes | the first successful steam engine invented by Newcomen in 1712
+p| 2
 <| watt | Watt was one of the men who cut the fuel, with a separate box to cool the steam. | allen-keynes | It includes the contributions of John Smeaton, James Watt, Richard Trevithick, Arthur Woolf
 <| strong-steam | Trevithick was another of the men who cut the fuel, with strong steam. | allen-keynes | It includes the contributions of John Smeaton, James Watt, Richard Trevithick, Arthur Woolf
+<| grew out of: newcomen | It began with the engine that wasted the most coal, the first widely used steam engine. | allen-keynes | the first successful steam engine invented by Newcomen in 1712 | university-of-ho-709 | Still, Savery actually built a working engine. He publicly demonstrated that steam could pump water.
 
 @cheap-electricity | Electricity at home | 1932 | 1902 to 1956 | US | elec | Power for a home in the US cost 16.2 cents a unit in 1902 and 2.88 cents in 1950.
 =| census-power | Growth of Residential Service, and Average Prices for Electric Energy: 1902 to 1956
@@ -320,6 +361,7 @@ s| Piston engines had grown as big as metal could stand. | platt-insull | the me
 s| Samuel Insull, who ran the power company in Chicago, made General Electric build a far bigger turbine, at his own risk. | platt-insull | Insull said, "Do it anyway. I'll take the risk."
 s| He asked different prices at different hours, to win people who would use power outside the busy evening. | pbs-insull | he could charge different prices to customers who used power at different times | pbs-insull | By seeking those who would use electricity outside of the most popular evening hours, he could build a larger user base
 s| In 1912 about 16 homes in 100 had electricity; in 1956 almost 99 had it. | census-power | 1912- 264 15.9 9.6 8.6 8.0 9.10 | census-power | 1956. 2,969 98.8 95.9 99.2
+p| 2
 <| steam-turbine | A steam turbine let one machine make far more power than a piston engine could. | platt-insull | go to GE and tell them to build a really, really big one, steam turbine
 <| power-station | Big power stations with many kinds of customer spread the cost, so the price fell. | pbs-insull | built the largest power plant in the world, the Harrison Street Station
 
@@ -334,7 +376,8 @@ t| made
 $| index of the average airline income for one passenger-mile, with 1930 as 100; the page does not say whether it is adjusted for inflation, and it joins another series after 2000 | 1930=100 1950=44.12 1960=35.29 1970=23.53 1980=14.71 1990=16.18 2000=10.29 | owid-calls | World,OWID_WRL,1970,12.91,23.53,44.59 World,OWID_WRL,1971,11.81,22.65,44.19 World,OWID_WRL,1972,10.72,21.76,43.8 | owid-calls-30 | "name":"Passenger air transport cost (relative to 1930)" | owid-calls-notes | Passenger air transport corresponds to average airline revenue per passenger-mile until 2000 spliced to US import air passenger fares afterwards
 s| At first only rich people and people on business could fly. | nasm-flying | Only business travelers and the wealthy could afford to fly
 s| Jet engines let makers build planes that were bigger and faster and so did more work each day. | nasm-flying | jets enabled aircraft manufacturers to build bigger, faster, and more productive airliners
-s| In 1978 the US stopped setting the fares, and since then average real fares have fallen to less than half of their 1978 level. | mit-airlines | average real fares declined since deregulation and today remain at less than half of 1978 levels
+s| In 1978 the US began to lift its control of fares, and in 1983 it stopped setting them, and since then average real fares have fallen to less than half of their 1978 level. | mit-airlines | average real fares declined since deregulation and today remain at less than half of 1978 levels | us-federal-regis-909 | The CAB's fare-setting authority ended on January 1,1983, mooting the issues involved.
+p| 2
 <| jet-airliner | Jets were bigger, faster and lasted well, so each one did more work for each passenger. | nasm-flying | Powerful and durable, jets enabled aircraft manufacturers to build bigger, faster, and more productive airliners
 <| turbofan | Jet engines with a big fan at the front could lift the huge jumbo jet, which carries many passengers at once. | w:Boeing 747 | One of the principal technologies that enabled an aircraft as large as the 747 was the high-bypass turbofan engine
 
@@ -352,6 +395,7 @@ $| shillings for one pound of aluminum in Britain, prices of the day, not adjust
 s| In 1859 it cost as much as silver, and people wore it as jewels. | sci-aluminum | lowering its price to a level that allowed ordinary people to afford aluminum jewelry
 s| Even just before Hall's way of making it, a pound cost a little under 6 dollars, too dear for most uses. | sci-aluminum | had dropped to less than $6 per pound | sci-aluminum | aluminum was still much too expensive to be considered for the uses for which we now know it
 s| The engine of the Wright brothers' first plane had a light case of aluminum. | sci-aluminum | a lightweight aluminum crankcase for their engine enabled the Wright Brothers to take their famous first flight
+p| 2
 <| aluminium | The new way pulls the metal out with an electric current, and the price of the metal fell. | sci-aluminum | The company Hall helped found drove the price down
 <| steady-current: dynamo | The dynamo gave the strong, steady current that pulls aluminum out of the molten bath. | sci-aluminum | The growth of reliable, commercial electric dynamos in the last third of the 19th century meant that reliable electrical power would be available
 
@@ -368,6 +412,7 @@ s| At first only the thread got cheaper, and what a weaver added even went up. |
 s| Cloth got cheap anyway, because its thread did. | harley-cotton | because the price of yarn had fallen so much
 s| Later the weaving and the finishing got better too. | harley-cotton | Cloth prices continued to fall thereafter as technology improved in weaving
 s| In the war with Napoleon, orders of the British government cut export trade, and cloth prices fell sharply for that other reason. | harley-cotton | sharply cut the volume of export trade ... also led to sharp falls in prices
+p| 2
 <| cheap-yarn | Cloth is woven from thread, so when cotton thread became much cheaper, the cloth became cheaper too. | harley-cotton | cloth prices fell impressively in real terms before the end of the Napoleonic Wars because the price of yarn had fallen so much
 <| power-loom | The power loom pushed down the cost of weaving, so the price of cotton cloth fell further. | harley-cotton | The pressure from power weaving started to reduce the margin between yarn costs and cloth prices
 
@@ -384,10 +429,14 @@ $| pounds of money for one pane of 60 by 40 inches in London, prices of the day,
 s| Glass lasts, and a broken mirror can be cut into small ones, so every year's new glass was added to what was already there, and the price went down. | babbage | the effect of these continual additions is seen in the diminished price and increased consumption of the article
 s| By 1832 almost all the better shops had big windows of it. | babbage | Almost all the better order of shop fronts are now glazed with it
 ?| Babbage gives the prices as a curiosity, and does not say how much of the fall came from better ways of working. | babbage | is curiously contrasted in the annexed table
-<| plate-glass | It is the price of glass that is poured flat and polished. | babbage | Comparative price of plate glass, at the manufactories of London, Paris, Berlin, and Petersburg
+p| 2
+<| glass | Melted glass is poured out and becomes the big flat sheet. | w:Float glass | plate glass were made by casting a large puddle of glass on an iron surface
+<| iron | The hot glass is poured on a table of iron, which gives it a flat shape. | w:Float glass | casting a large puddle of glass on an iron surface | w:Polished plate glass | process of rolling molten glass poured on an iron table
+<| grew out of: plate-glass | It is the price of glass that is poured flat and polished. | babbage | Comparative price of plate glass, at the manufactories of London, Paris, Berlin, and Petersburg
 
-@cheap-letter | Uniform Penny Post, one price for letters | 1840 | 1839 to 1840 | Great Britain | word | One low price, paid by the sender, took a letter anywhere in the country.
+@cheap-letter | One-price letter post | 1840 | 1839 to 1840 | Great Britain | word | One low price, paid by the sender, took a letter anywhere in the country.
 a| A letter for a penny
+e| the Uniform Penny Post
 =| postal-museum | uniform penny postage was introduced on 10 January 1840
 x| The Uniform Penny Post was a rule of the British post office: a letter cost one penny, however far it went. | w:Uniform Penny Post | setting a charge of one penny for carriage and delivery between any two places in the United Kingdom | w:Uniform Penny Post | irrespective of distance
 x| Before it, sending letters was very expensive, and with the new price many more people could afford it. | postal-museum | Before 1840, the British postal system was highly complex and very expensive | w:Uniform Penny Post | made postal communication more affordable to the increasing numbers of people capable of reading and writing
@@ -401,6 +450,7 @@ s| In the 1830s an average letter cost a strong worker about two hours of work. 
 s| Rowland Hill saw that the trouble was in working out each price. | postal-museum | the source of trouble lay in the complexity of the charges
 s| About 76 million letters went in 1839, and almost 350 million in 1850. | postal-museum | The number of chargeable letters in 1839 had been only about 76 million. By 1850 this had increased to almost 350 million
 s| No machine made it cheap, for much of the old price had been a tax. | odlyzko | were largely a tax, and were recognized as such
+p| 1 idea
 <| scales | The price went by weight and not by distance, so the post office only had to weigh the letter. | postal-museum | Uniform postage charged by weight was first introduced on 5 December 1839 when it was reduced to 4d anywhere outside London
 
 @cheap-rayon | Cheap rayon | 1930 | 1919 to 1941 | US | make | The average price of rayon thread in the US fell from 4.77 dollars a pound in 1919 to 1.06 in 1930.
@@ -413,12 +463,14 @@ d| bls-rayon | by 1930 it had dropped to $1.06 per pound
 t| made
 $| dollars for one pound of rayon thread in the US, prices of the day, not adjusted | 1919=4.77 1924=2.11 1930=1.06 | bls-rayon | In 1919, the average spot price of rayon was $4.77 per pound. By 1924, rayon had dropped to $2.11 per pound
 $| dollars for one pound of one common rayon thread (150-denier viscose filament yarn), prices of the day, not adjusted; 1920 is the peak, and the page gives 55 cents for 1934 | 1911=1.85 1920=6.00 | usda-rayon | viscosefilament yarn (150 denier) sold for #1.85 per pound | usda-rayon | reaching a peak of $6 per pound in 1920
-s| The price of one common thread, of 150 denier, went up in the first World War to 6 dollars a pound, and fell until about 1934, when it was 55 cents. | usda-rayon | reaching a peak of $6 per pound in 1920 | usda-rayon | a downward trend began, which lasted until about 1934
+s| The price of one common thread, of 150 denier, went up to a peak of 6 dollars a pound in 1920, and fell until about 1934, when it was 55 cents. | usda-rayon | reaching a peak of $6 per pound in 1920 | usda-rayon | a downward trend began, which lasted until about 1934 | us-department-of-793 | the heavily used 150 denier viscose size falling from an all-time peak of $6.00 per pound in 1920
 ?| The two lines are not the same thing: the first is an average of spot prices of rayon, the second the price of one thread. | bls-rayon | the average spot price of rayon was $4.77 per pound | usda-rayon | the price of 150-denier viscose filament yarn was down to 55 cents
 s| Better machines and big factories did it. | bls-rayon | a drop made possible by technological improvements and mass-production techniques
 s| Silk got cheaper too, but in 1941 a pound still cost more than five times as much. | bls-rayon | Despite this decline, the price of silk was still 5
 s| It was made from wood pulp or from cotton linters. | usda-rayon | the cellulose being derived from wood pulp and cotton linters
+p| 2
 <| viscose | The common rayon thread of these prices is made from viscose. | usda-rayon | the price of 150-denier viscose filament yarn was down to 55 cents
+<| oil-of-vitriol | The viscose is pressed through tiny holes into this acid, which turns it into solid thread. | w:Rayon | extruded through a spinneret into a bath of sulfuric acid, resulting in the formation of rayon filaments
 
 @cheap-paper | Newsprint | 1890 | 1864 to 1899 | US | word | In New York the price of a pound of paper for newspapers fell from 8.53 cents in 1875 to 3.38 cents in 1890.
 a| Paper for the daily news
@@ -435,7 +487,8 @@ s| Then mills learned to make it from wood. | eb-newspapers | When the manufactu
 s| In 1864, in the Civil War, a pound cost 16 cents in February, and went up a cent every month to 21 and 22 cents in midsummer. | eb-newspapers | In 1864 it cost 16 cents in February, and ran up a cent every month till in midsummer it touched 21 and 22 cents
 s| By 1886 almost every important newspaper in the US sold for 1 or 2 cents. | smith-pulp | By 1886 nearly every significant newspaper in the country sold for either 1 or 2 cents
 ?| One historian gave the credit for cheap newspapers to rivalry between them, but a later one says that cheap paper mattered as much or more. | smith-pulp | which is true to a certain extent. The cost of the product was of equal or more importance
-<| wood-paper | Paper from wood came in, and the price of paper went down. | smith-pulp | the introduction of wood-pulp paper and the lowered prices and increased circulation of the press
+p| 0 from = wood | Wood is ground to a wet pulp, and the pulp becomes thin, cheap paper. | w:Newsprint | consisting mainly of wood pulp and most commonly used to print newspapers | w:Newsprint | generally made by a mechanical milling process
+<| grew out of: wood-paper | Paper from wood came in, and the price of paper went down. | smith-pulp | the introduction of wood-pulp paper and the lowered prices and increased circulation of the press
 
 @cheap-coal | Cheap hard coal (anthracite) | 1840 | 1830 to 1860 | New York and Pennsylvania | power | A ton of hard coal sold for about 11 dollars in 1830, about 7 in 1840, and about 5.50 in New York City in 1860.
 a| Coal for the city stove
@@ -449,8 +502,10 @@ $| dollars for one ton of hard coal, prices of the day, not adjusted; the page n
 s| There were many small mines, and they went on digging even when the price fell. | coal-us | production levels remained high throughout the antebellum period, even in the face of falling prices
 s| Many firms fought for buyers, and that kept the price low. | coal-us | Competition between mining firms and increases in production kept prices and profit margins relatively low
 s| By 1860 more than half of the iron made in the US was smelted with it. | coal-us | by 1860 anthracite's share of pig iron was more than fifty-six percent
+p| 3
 <| railway | Coal from inland mines went to the cities by railway. | coal-us | The coal was often shipped to market via a large railroad or canal corporation
 <| lock | The canal from the coal hills to the Hudson had 108 locks to lift and lower the coal boats. | w:Delaware and Hudson Canal | Its 108 locks took it over elevation changes totaling 1,075 feet (328 m) | w:Delaware and Hudson Canal | the canal's barges carried anthracite coal from the mines of northeastern Pennsylvania to the Hudson River and then to market in New York City
+<| coal-mine | The hard coal came out of mines in the hills of Pennsylvania. | w:Delaware and Hudson Canal | the canal's barges carried anthracite coal from the mines of northeastern Pennsylvania
 
 @cheap-indigo | Cheap indigo dye | 1908 | 1899 to 1908 | England | chem | In nine years the average price of indigo in England fell from a fraction under 3 shillings a pound to about 2 shillings and 2½ pence, and the factory dye pushed the plant aside.
 a| Blue for less
@@ -464,8 +519,10 @@ $| shillings for one pound of indigo in England, prices of the day, not adjusted
 s| A big print works in the north of England got its first cask of factory indigo in August 1897, and from March 1900 it used nothing else. | indigo-science | August 17th, 1897 [that] we had our first sample cask of BASF artificial indigo | indigo-science | On March 1st 1900 is the last mention of natural indigo
 s| Planters in India called in scientists to get more blue out of the leaf. | indigo-science | This science aimed to reduce the price of natural indigo by improving crop yield
 s| It was not enough, for the plant's blue still cost 35 percent more than the factory's. | indigo-science | on average thirty-five per cent higher than that of synthetic indigo
-<| made-indigo | The dye made in a factory took the place of the plant and pulled the price down. | eb-indigo | the synthetic product has gained the upper hand
+p| 2
 <| sulphuric-acid | To make the dye, the factory first heated naphthalene with strong sulfuric acid. | eb-indigo | The starting-point for the manufacture of synthetic indigo is naphthalene | eb-indigo | oxidized, by heating with concentrated sulphuric acid
+<| coal-tar | The stuff that the dye is built from comes out of coal tar. | eb-indigo | is prepared synthetically from coal tar | indigo-science | starting from naphthalene, derived from coal tar
+<| grew out of: made-indigo | The dye made in a factory took the place of the plant and pulled the price down. | eb-indigo | the synthetic product has gained the upper hand
 
 @cheap-bicycle | Cheap safety bicycle | 1895 | 1887 to 1895 | US | move | The first safety bicycles cost about 150 dollars. By 1895 the average was 75.
 a| Bicycle for half the price
@@ -479,8 +536,10 @@ $| dollars for one safety bicycle, average, prices of the day, not adjusted; the
 s| The first ones cost three months of a worker's pay. | guroff-bicycle | during a time when the average worker earned something like $12 a week
 s| Rich women bought so many that the makers built more, and rivalry between makers brought the price down. | guroff-bicycle | a strong market for safeties among well-to-do women goosed production, and competition among manufacturers reduced prices
 s| The old bicycles with the high front wheel became almost worthless. | guroff-bicycle | High-wheelers that had sold for $150 to $300 just a year or two earlier were going for as little as $10
-<| safety-bicycle | It is the price of the bicycle with a chain and a low seat. | guroff-bicycle | The first safeties, meanwhile, cost an average of $150
-<| air-tyre | Small wheels shook the rider until the tire was filled with air, so the tire made the bicycle sell. | guroff-bicycle | its ride was bumpier than the Ordinary's at first. But then came the pneumatic tire
+p| 2
+<| air-tyre | A rubber tire full of air takes up the bumps of the road. | guroff-bicycle | the air-filled rubber tube cushioned the road’s ruts and bulges
+<| roller-chain | A chain carries the push of the feet from the pedals to the back wheel. | guroff-bicycle | rear-wheel drive, with a chain to transmit power from the pedals
+<| grew out of: safety-bicycle | It is the price of the bicycle with a chain and a low seat. | guroff-bicycle | The first safeties, meanwhile, cost an average of $150
 
 @cheap-fridge | A fridge that more families could buy | 1933 | 1919 to 1933 | US | food | A home fridge cost 775 dollars in 1919, 180 in 1930, and one was advertised for about 100 in 1933.
 =| post-fridge | used mass-production techniques to drive down the price from $775 per unit when it first bought the company to $180 in 1930
@@ -494,7 +553,10 @@ $| dollars for one home fridge in the US, prices of the day, not adjusted, from 
 s| General Motors, a maker of cars, made it in large numbers. | post-fridge | used mass-production techniques to drive down the price
 s| In the 1930s, in hard times, the share of American homes with one went from 8 in 100 to 44. | psmag-fridge | just 8 percent of American households owned a mechanical refrigerator. By the end of the decade, it had reached 44 percent
 ?| At 180 dollars it was still too dear for most families, and General Motors lent them the money. | post-fridge | was prohibitive for most families, and GM offered financing for its refrigerators
-<| home-fridge | It is the price of the electric fridge that took the place of the icebox. | post-fridge | a compact refrigeration unit with a storage compartment above a compressor
+p| 2
+<| freezing-machine | A pump called a compressor drives the cooling liquid around, and that takes the heat out of the box. | post-fridge | a compact refrigeration unit with a storage compartment above a compressor
+<| cooling-liquid: safe-coolant | Freon boils inside the pipes and takes heat away, and it does not burn or poison anybody. | w:Refrigerator | gained wider acceptance in the United States in the 1930s as prices fell and non-toxic, non-flammable synthetic refrigerants such as Freon-12
+<| grew out of: home-fridge | It is the price of the electric fridge that took the place of the icebox. | post-fridge | a compact refrigeration unit with a storage compartment above a compressor
 
 @cheap-sea-wind | Wind power at sea | 2017 | 2008 to 2021 | The world | power | Power from a new wind farm at sea cost about a third as much in 2021 as in 2008.
 =| owid-power | World,OWID_WRL,2007,,0.056721635,0.23655395,,,,0.11661135 World,OWID_WRL,2008,,0.063138634,0.23925008,,,,0.122769095 World,OWID_WRL,2009,,0.109420605,0.22014965,,,,0.1203612
@@ -507,8 +569,10 @@ $| dollars of 2025 for one kilowatt-hour from a new wind farm at sea, adjusted f
 s| It got dearer first: a farm of 2008 made dearer power than one of 2003. | owid-power | World,OWID_WRL,2002,,,0.15255101,,,,0.1492411 World,OWID_WRL,2003,,,0.14070371,,,,0.13073291 World,OWID_WRL,2004,,,0.19961967,,,,0.13292666
 s| Wind at sea blows more steadily, and the machines there can be very big. | owid-renewables | larger wind turbine sizes and the fact that the consistent winds out on the sea allow higher load factors
 s| Around 2019 it was still dearer than wind on land. | owid-renewables | Offshore wind had a learning rate of 10% and is still relatively expensive
-<| cheap-wind | What makers learned on land about building wind farms could be used at sea. | owid-renewables | learning effects in one industry can be transferred to the other
-<| offshore-wind | The price fell as more was built, and that began with the first wind farm at sea. | owid-renewables | Offshore wind had a learning rate of 10% | w:Offshore wind power | the first offshore wind farm (Vindeby) being installed in Denmark in 1991
+p| 1 open | What the tall towers, the blades and the generators of these wind farms are made of.
+<| sea-power-cable | A cable on the sea floor brings the electricity to land. | w:Offshore wind power | In order to transport the energy from offshore wind turbines to onshore energy plants, cabling has to be placed along the ocean floor
+<| helped by: cheap-wind | What makers learned on land about building wind farms could be used at sea. | owid-renewables | learning effects in one industry can be transferred to the other
+<| grew out of: offshore-wind | The price fell as more was built, and that began with the first wind farm at sea. | owid-renewables | Offshore wind had a learning rate of 10% | w:Offshore wind power | the first offshore wind farm (Vindeby) being installed in Denmark in 1991
 
 @cheap-container | Container shipping | 1990 | 1970 to 2000 | The world's sea lanes | trade | The average charge for carrying one tonne of goods by sea, as an index with 1930 at 100, was 44.59 in 1970 and 20.53 in 2000.
 a| Goods from far away
@@ -526,8 +590,11 @@ s| Then the ships grew, and one built for 4,200 boxes moved a ton at a third of 
 s| China's factories might not have grown so fast without it. | nyrb-box | without container shipping, the economic upsurge of China would not have occurred as quickly as it did
 ?| The figures are for all sea freight, not only for boxes, and they fall fast only from the 1980s. | owid-calls-notes | Sea freight corresponds to average international freight charges per tonne | owid-calls | World,OWID_WRL,1970,12.91,23.53,44.59 World,OWID_WRL,1971,11.81,22.65,44.19 World,OWID_WRL,1972,10.72,21.76,43.8
 W| 34 | Every part of the trade had to be made again: ports, ships, cranes, stores and trucks. | nyrb-box | reducing the cost of shipping goods required not just a metal box but an entire new way of handling freight
+p| 3
 <| container | One box moves from truck to ship, and nobody lifts the crates inside, so carrying goods cost less. | nyrb-box | the cost of loading a ton onto McLean's container ship, the Ideal-X, was 15.8 cents
-<| world-standards | Boxes became cheap everywhere once all ships, cranes and trucks took the same sizes, and the world's standards office settled those. | levinson | The International Organization for Standardization soon picked up the cause | levinson | Standardization cleared the way for container shipping to become an international business
+<| crane | A crane lifts the whole box on or off the ship at once. | w:Containerization | The handling system is mechanized so that all handling is done with cranes and special forklift trucks
+<| truck | A truck brings the box to the harbor or takes it on to the buyer. | levinson | waiting trucks collected the containers for delivery to local factories and warehouses
+<| helped by: world-standards | Boxes became cheap everywhere once all ships, cranes and trucks took the same sizes, and the world's standards office settled those. | levinson | The International Organization for Standardization soon picked up the cause | levinson | Standardization cleared the way for container shipping to become an international business
 
 @cheap-gas-light | Cheap gas light | 1850 | 1800 to 1870 | Great Britain | glass | The price of one million lumen-hours of light in Britain fell from about 8,500 pounds in 1800 to about 2,340 in 1850 and about 850 in 1870 (pounds of 2000).
 a| Light for the evening
@@ -541,7 +608,10 @@ $| pounds of 2000 for one million lumen-hours of light in Britain, adjusted for 
 s| Gas light cost up to three quarters less than lamps with oil or candles. | w:Gas lighting | Gas light cost up to 75% less than oil lamps or candles
 s| It made much longer working hours possible. | w:Gas lighting | Among the economic impacts of gas lighting was much longer work hours
 ?| The figures mix candles, oil lamps and gas, so they show the fall in light as a whole, not in gas alone. | light-1800 | "name":"Price of lighting (average)","shortName":"lighting_price_rolling_avg__lighting_source_average__price_year_2000","unit":"constant 2000 British pounds per million lumen-hours"
-<| gas-light | Light from a gas pipe was cheaper than light from a candle or an oil lamp. | w:Gas lighting | Gas light cost up to 75% less than oil lamps or candles, which helped to accelerate its development and deployment
+p| 2
+<| coal-mine | The gas that burns in the lamps is baked out of coal. | w:Gas lighting | its principal fuel was coal gas
+<| iron | Closed pots of cast iron hold the coal while it is heated and gives off its gas. | w:History of manufactured fuel gases | Retorts were usually made of cast iron during the early days
+<| grew out of: gas-light | Light from a gas pipe was cheaper than light from a candle or an oil lamp. | w:Gas lighting | Gas light cost up to 75% less than oil lamps or candles, which helped to accelerate its development and deployment
 
 @cheap-bulb-light | Cheap electric light | 1950 | 1920 to 1960 | Great Britain | glass | The price of one million lumen-hours of light in Britain fell from about 156 pounds in 1920 to about 5.9 in 1960 (pounds of 2000).
 a| Light for almost nothing
@@ -552,11 +622,13 @@ x| One reason was a better bulb: its thin glowing wire was now made of tungsten,
 d| light-all | United Kingdom,GBR,1949,12.740808 United Kingdom,GBR,1950,11.904887 United Kingdom,GBR,1951,11.066027
 t| made
 $| pounds of 2000 for one million lumen-hours of light in Britain, adjusted for inflation, all kinds of lamps together | 1920=156.48373 1930=69.65207 1940=46.18788 1950=11.904887 1960=5.8943443 1970=3.506848 | light-all | United Kingdom,GBR,1949,12.740808 United Kingdom,GBR,1950,11.904887 United Kingdom,GBR,1951,11.066027 | light-1920 | "value":156.48373,"formattedValue":"156.48","formattedValueShort":"£156.48","formattedValueShortWithAbbreviations":"£156.48","valueLabel":"£156.48","time":1920,"formattedTime":"1920"
-s| The thread of carbon in the bulb gave way to a thread of the metal tungsten, which lasted longer and shone brighter. | w:Incandescent light bulb | a tungsten filament lamp that lasted longer and gave brighter light than the carbon filament
-s| A little gas in the bulb let the thread burn hotter. | w:Incandescent light bulb | Filling a bulb with an inert gas such as argon or nitrogen slows the evaporation of the tungsten filament
+s| The carbon filament in the bulb gave way to a filament of the metal tungsten, which lasted longer and shone brighter. | w:Incandescent light bulb | a tungsten filament lamp that lasted longer and gave brighter light than the carbon filament
+s| A little gas in the bulb let the filament burn hotter. | w:Incandescent light bulb | Filling a bulb with an inert gas such as argon or nitrogen slows the evaporation of the tungsten filament
 s| Light at night had once been dear everywhere. | owid-light | Light at night was once expensive everywhere
-<| light-bulb | It is the electric bulb with a better thread inside, so it lasted longer and shone brighter. | w:Incandescent light bulb | a tungsten filament lamp that lasted longer and gave brighter light than the carbon filament
-<| power-station | The price of light is also the price of the current, and big power stations made that cheap. | owid-light | the prices of the relevant energy source
+p| 2
+<| steady-current: power-station | The price of light is also the price of the current, and big power stations made that cheap. | owid-light | the prices of the relevant energy source
+<| glow-thread: glass-light-tungsten-filament | A thin filament of tungsten glows in the bulb and gives more light than one of carbon. | w:Incandescent light bulb | a tungsten filament lamp that lasted longer and gave brighter light than the carbon filament
+<| grew out of: light-bulb | It is the electric bulb with a better filament inside, so it lasted longer and shone brighter. | w:Incandescent light bulb | a tungsten filament lamp that lasted longer and gave brighter light than the carbon filament
 
 @cheap-led | Cheap LED lamps | 2014 | 2011 to 2015 | US | glass | The price of the light chip in a lamp fell from 9 dollars for a thousand lumens in 2011 to 90 cents in 2015.
 a| Lamps from chips
@@ -573,7 +645,9 @@ s| Making them got cheaper, and more makers fought for the buyers. | doe-led-201
 s| Every part of the trade made more than it could sell, and one company in five left or merged. | doe-led-2016 | Every level of the supply chain is experiencing oversupply ... 20% of the 20,000 companies in the industry to withdraw or merge with others
 s| China spent heavily on this trade, from the making of the chips to the finished lamp. | doe-led-2016 | governments in China have invested heavily in promoting companies at each level of the industry, from epitaxy to luminaire assembly
 ?| The two plans may not measure the chip in quite the same way, and the 2011 figure comes from a table of projections. | doe-led-2012 | Summary of LED Package Price and Performance Projections | doe-led-2016 | Summary of LED Package Price and Performance Projections (1 W/mm2 and 25°C)
+p| 2
 <| blue-led | White light is a mix of colors: there were red and green chips, but white lamps could be made only when there was a blue one. | nobel-blue | Red and green diodes had been around for a long time but without blue light, white lamps could not be created | w:Light-emitting diode | White light can be obtained by using multiple, single color LEDs
+<| glass-light-phosphor | A powder on the blue chip turns part of the blue light into other colors, and together they look white. | doe-led-2012 | Currently, most LEDs use the phosphor-converted (pc) approach to create white light | w:LED lamp | The most common method is to combine a blue LED emitter with a yellow phosphor
 
 @cheap-fresh-water | Drinking water from the sea | 2005 | 1999 to 2005 | Ashkelon, Israel | make | A big plant at Ashkelon in Israel was planned to make fresh water from the sea for 53 cents a cubic meter.
 =| jta-water | the Ashkelon plant will produce water at 53 cents per cubic meter
@@ -588,7 +662,9 @@ s| Sea water is pushed very hard against a thin film, and half of it comes throu
 s| The rest is still under pressure, and it helps to push the next lot. | jta-water | is used to help boost the pressure of incoming seawater
 s| Better film was one reason for the lower price. | jta-water | membranes developed in recent years have made the process more economical
 s| Forty thousand membranes do the work. | jta-water | The desalination plant contains 40,000 reverse-osmosis membranes
+p| 2
 <| salt-water-filter | Sea water is pushed against a thin skin that lets the water through and keeps the salt behind. | jta-water | The plant will be the world's largest facility producing water through reverse osmosis
+<| power-centrifugal-pump | Strong pumps with whirling wheels press the sea water against the thin skins. | asme-ashkelon | The Ashkelon plant features horizontal centrifugal axially split high-pressure pumps
 
 @cheap-clocks | Cheap American shelf clock | 1816 | 1802 to 1816 | Connecticut, US | time | Clocks made by the thousand from wood, and not one by one, cost less than half as much.
 a| Clock on every shelf
@@ -602,11 +678,15 @@ $| dollars to make one clock, prices of the day, not adjusted; the first is for 
 s| Eli Terry cut the wheels from wood with saws driven by water, many at a time. | ct-clocks | he mechanized their production with water-powered saws
 s| Later Chauncey Jerome stamped the parts out of sheet brass, which was better than wood and cheaper still. | ct-clocks | It also reduced the price significantly
 s| Before 1838 most American clocks had works of wood. | jerome-clocks | Previous to the year 1838, most clock movements were made of wood
-<| mechanical-clock | It is the old clock with wheels, made in a new way, so that it cost much less. | ct-clocks | timepieces commanded such high prices that few could afford the luxury of possessing one
-<| water-mill | Water power, as in a water mill, drove the saws that cut the wood for the clocks. | ct-clocks | he mechanized their production with water-powered saws
+p| 2
+<| stone-build-shaped-wood | The wheels inside are of wood, which cost much less than brass. | ct-clocks | He began using only wooden movements | si-terry | movements of wood, instead of scarce and expensive brass
+<| fire-metal-lead | Heavy lead weights sink slowly and drive the wheels. | si-terry | Mechanical, Weight-Driven; Shelf Clock | si-terry | lead (weights material)
+<| grew out of: mechanical-clock | It is the old clock with wheels, made in a new way, so that it cost much less. | ct-clocks | timepieces commanded such high prices that few could afford the luxury of possessing one
+<| helped by: water-mill | Water power, as in a water mill, drove the saws that cut the wood for the clocks. | ct-clocks | he mechanized their production with water-powered saws
 
-@cheap-camera | Kodak Brownie camera | 1900 | 1888 to 1900 | Rochester, US | play | Twelve years after its first camera for 25 dollars, Kodak sold one for a dollar.
+@cheap-camera | Cheap camera | 1900 | 1888 to 1900 | Rochester, US | play | Twelve years after its first camera for 25 dollars, Kodak sold one for a dollar.
 a| A camera for one dollar
+e| the Kodak Brownie
 =| bbc-brownie | Kodak sold the camera for the princely sum of $1
 x| The Brownie was a very cheap and simple camera, a cardboard box with a small round opening in front. | bbc-brownie | a cardboard box about 5in (13cm) tall, covered in leatherette, with a small round opening at the front | bbc-brownie | Kodak sold the camera for the princely sum of $1
 x| Early cameras were big things of brass and wood that took pictures on glass or metal plates, and one picture could need minutes. | bbc-brownie | made of a great deal of brass and mahogany and took pictures on to large glass or metal plates | bbc-brownie | often requiring exposure times measured in minutes
@@ -618,7 +698,9 @@ s| The first one went back to the factory with the film still inside. | kodak-ea
 s| The new one, the Brownie, was a simple box, and the film could be taken out and developed at a shop or at home. | bbc-brownie | the film could be taken out of the camera after shooting and developed via Kodak stockists, chemists or even at home
 s| Kodak was really a maker of film, and the cheap camera made people buy more of it. | bbc-brownie | Kodak was essentially a film-making company, and the cheap new camera created a huge demand for these films
 s| Before Eastman's work, one man's gear for pictures was a load for a pack-horse. | kodak-eastman | was a pack-horse load
+p| 2
 <| film | A film on a roll took the place of heavy glass plates, so the camera could be made cheap. | bbc-brownie | flexible film that did away with the need for weighty plates
+<| paper | The body is a plain box of cardboard, which is thick paper and costs little. | bbc-brownie | a cardboard box about 5in (13cm) tall, covered in leatherette | w:Cardboard | Cardboard is a generic term for heavy paper-based products
 
 @cheap-calculator | Cheap pocket calculator | 1975 | 1971 to 1975 | Japan and the US | comp | The average calculator from Japan cost 275 dollars early in 1971 and 60 at the end of 1973. By late 1975 a simple one cost 8.
 a| Pocket calculator for a few dollars
@@ -633,8 +715,9 @@ s| In 1971 the chips, keys, display and case cost about 95 dollars, and the shop
 s| One of the first pocket makers then brought out a cheaper one, with all the work on one chip. | calc-race | using a Texas Instruments "calculator on a chip"
 s| Makers cut prices so hard that they sold more and earned less. | calc-race | despite the soaring number of units sold, the total value of the market actually dropped
 s| Twelve firms left the British market in one year. | calc-race | 12 companies quit the UK calculator market last year
+p| 2
 <| chip | A whole calculator had to fit on a chip or two. | calc-race | using a Texas Instruments "calculator on a chip"
-<| red-led | Many makers lit the numbers with tiny chips that glow red, because liquid crystals did not come in time. | calc-race | Many calculator makers were counting on liquid-crystal displays; when liquid crystal didn't come about, the makers switched to LEDs
+<| changing-display: red-led | Many makers lit the numbers with tiny chips that glow red, because liquid crystals did not come in time. | calc-race | Many calculator makers were counting on liquid-crystal displays; when liquid crystal didn't come about, the makers switched to LEDs
 
 @cheap-chip | Cheap microchip | 1965 | 1963 to 1965 | US | comp | A chip that cost 4 dollars in 1964 could often be had for 1 dollar a year later.
 a| A chip for a dollar
@@ -649,5 +732,7 @@ s| At first only the government bought them, and many cost more than 100 dollars
 s| The computers for the Apollo Moon flights took 200,000 of them, about 4,000 in each, at 20 to 30 dollars a chip. | chm-apollo | each system used about 4,000 | chm-apollo | Consuming 200,000 units at $20-30 each
 s| The magazine expected still lower prices from more good chips in each batch and more practice. | ew-1965 | Lower cost will result from greater yield and improved manufacturing "know-how."
 s| One chip cost 99 cents, and the separate parts for the same job came to 1.50 before anyone joined them up. | ew-1965 | the cost of discrete components alone comes to $1.50
-<| chip | It is the price of the microchip. | chm-apollo | The first integrated circuits were relatively slow, replaced only a handful of components, and sold for many times the price
+p| 2
 <| light-printing | Chips are made by photography: masks, light and etching, with many chips made in one go. | ew-1965 | The many skills required, such as mask making, photography, and etching
+<| chemistry-silicon | The whole circuit is made in one small piece of silicon crystal. | ew-1965 | Monolithic circuits are fabricated from a single crystal of material, usually silicon
+<| grew out of: chip | It is the price of the microchip. | chm-apollo | The first integrated circuits were relatively slow, replaced only a handful of components, and sold for many times the price

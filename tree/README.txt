@@ -7,6 +7,10 @@ A RECORD
 @id | Name | year (negative = BC) | when, as shown | where | lane | what it is, in one sentence
 =| source | quote                                   proves the "what it is" sentence
 a| the older, playful name                           only when the name in the first line was mended: a second line under it. No source: both names are ours
+e| the Antikythera mechanism                        the example that the record tells of, as a sentence says it, when the name in the first line is the kind of thing: "Geared astronomical calculator"
+                                                 is the invention, and the page says "For example: the Antikythera mechanism." No source: the lines under it are about it, with theirs
+E| gears | the Antikythera mechanism                this whole record is only an example of the invention gears, which has its own record. It is no dot and has no links; its words, picture and
+                                                 sources stand on the page of that invention, and its old address opens that page. See A DOT IS AN INVENTION
 x| One sentence of the explanation. | source | quote   2 to 4 lines, one sentence each: what it is and what it looks like, what it does and how, what people did before it
 d| source | quote                                   proves the date and the place; repeat the line for more
 s| One sentence of the story. | source | quote      one line per sentence, 1 to 5 lines; they are shown as one paragraph
@@ -16,6 +20,7 @@ W| years waited | why it came so late | source | quote                  only for
 <| earlier id | what it did to make this possible | source | quote      what made it possible: one line per link
 ~| earlier id | why it made people want this | source | quote           why people wanted it: one line per link
 P| whole-id | what it does in there, in one sentence | source | quote          "What is inside this?": stands on the record of the PART, one line per whole
+p| 3                                             somebody has judged its parts: so many of the '<|' lines are parts, see PARTS AND WAYS
 $| unit, in words | year=value year=value year=value ... | source | quote | source | quote          figures over the years, for a small chart
 C| chain/node/metric | title | prefix | suffix | log or lin | bar value | bar label | note     a chart from data/*.yaml, with its own sources
 
@@ -25,6 +30,12 @@ Lanes (the coloured band on the page; not the same as the field): fire make food
 
 THE EXPLANATION (x|)
 For a reader of twelve who has never heard of the thing.
+
+A DOT IS AN INVENTION (e| and E|)
+The name in the first line is the plain name of an invention, not of one building, ship, product or event that shows it: "Sliding skybridge", and the skybridge of the
+Petronas Towers is its example. The name of one thing stands there only when that thing is the invention: the first of its kind, known by its own name, with things built
+on it (ENIAC, Unix), or when everybody uses that name for the kind (Stirling engine). Before a new record is written, look whether the invention is there already.
+The rule and every old name that was judged, 30 December 2026: tree/KIND-OR-OBJECT.tsv, tree/kinds-1230/RULES.md
 
 PARTS (P|)
 The part may be older or younger than the whole, so a P line is no need: it has no order of time, and it does not join a record to the tree. When the whole
@@ -83,7 +94,7 @@ use it only when both parts speak of the same thing. The check proves the words 
 LINKS
 Put the thing it needed most first: the page walks back to the first stone tools by the first link of every record.
 (From a program it takes the first link that is later than 1935, when there is one.)
-Two marks, and no third (the test, with examples, stands in tree/LINKS.md):
+Two marks at the start of the line, and no third (the test, with examples, stands in tree/LINKS.md):
   <|  the thing could not be made or work without the earlier one, or is a new form of it. Every record needs at least one, except the first stone tools. No circles.
   ~|  the earlier thing made people want this one: a need, a fault to cure, a job, a buyer. It does not hold a record up. A circle is allowed.
 A '<|' may say more in front of the id:
@@ -100,7 +111,47 @@ What many inventions need and several things give. Write the need once, and let 
   =| source | quote                                        proof of what it is
   +| battery | How it gives it. | source | quote           one line for each thing that gives it, any order
   !| dynamo | made it cheap | How. | source | quote        the one that changed most, at most one, with a few words for what it changed
-Who gave it first follows from the years. The check refuses a need that only one thing gives or that fewer than three records name, and a link to a thing that is not listed there.
+Who gave it first follows from the years. The check refuses a need that only one thing gives or that fewer than three records name (unless it is a part of a record with 'p|'), and a link to a thing that is not listed there.
+
+PARTS AND WAYS (p|, needs.txt, starts.txt)
+A thing opens into a few PARTS, and a part that several things can give opens into the WAYS to get it: light bulb, filament, tungsten. The site, the chart and the
+toy read one file, explore.json, and tools/tree/explore.py writes it from the '<|' lines of the records and from needs.txt. Nothing is typed twice.
+A part is something without which the thing cannot be made or cannot work, in words that a child of twelve understands. Say what the first one used.
+  p| 4                     four of the '<|' lines below are parts: the id alone (this very thing), or 'need: id' (a general part, and the thing that gave it first here)
+With fewer than two parts the line says what the thing is:
+  p| 0 raw                 straight from nature: iron ore, bitumen, a thing that was found and not made. It has no part
+  p| 1 from | how it is made of it | source | quote            made from ONE thing by some work: wire from a sheet of metal. The one part is that thing, and the line tells the work
+  p| 1 from = wood | how it is made of it | source | quote     the same, when the stuff has no record of its own: its plain name. The one part, if any, is what the work needs (fire)
+  p| 1 open | what is missing                                  a made thing whose second part nobody has proven yet. Say what is missing, in one line. It is not raw
+  p| 0 idea   p| 1 idea    a thought, a rule, a sign, a way to count, a fact found out: nothing is built, so it lacks no part
+Two to five parts, never more. Every other '<|' line of such a record says why it is no part, and none is lost:
+  <| helped by: ...        the first maker used it or got the idea there, but another thing would have done
+  <| grew out of: ...      it is a newer form of this
+  <| made for: ...         this is the use or the trouble that it was made for
+  <| in place of: ...      it took the place of this
+General need, special way: the part is "filament", and the carbon thread is a way. Write the need in needs.txt; one record with 'p|' that names it is enough, and one way
+is allowed. All ways stand there, the younger ones too. The record names the way that it used first, and that way may not be younger than the record.
+tree/starts.txt lists the things that people know. Everything that hangs under them by parts and ways must have a 'p|' line. A record without it is as before: nobody has judged it.
+Closed subjects (medicine, the body, weapons, poisons) carry no 'p|' line, and the way down ends there.
+Names: a need is called what people call it (filament, vacuum, lens; 30 letters at most, no "a" or "the"); the plain explanation is its line. A way can have a short name for this need only:
+  +| glass-light-carbon-filament = carbon | how | source | quote
+A part that only some ways ask for says so in the record, below the '<|' lines. "Part" is the need, or the id when the part names a thing alone:
+  o| no-air | glow-thread = way, way | why | source | quote      this part is there only while the filament is one of these ways (the way used first is always among them)
+  o| blown-glass | no-air | why | source | quote                 this part is there only while that other part is there
+  Three questions find them: take each part away; would some way of another part work without it? Is it there only to serve another part? Did somebody really build it that way (that is the source)?
+The page of an invention says this under "Made from", "Made with", "Works with" and "The problem it solves": tools/tree/made.py works it out for the tree and for the
+reading pages. The short names there come from tree/part-names.txt. A thing that nobody has judged shows nothing.
+
+PROBLEMS (needs.txt, '^| problem')
+Up from a thing stands the problem that it answers, and beside it the other answers, oldest first: the light bulb is one answer to "light after dark", with the fire, the candle and the gas light.
+  @ light-after-dark | light after dark | When the sun is down, people cannot see to work, read or walk.
+  =| source | quote        +| candle | how it answers the problem | source | quote
+  ^| problem               this need is a trouble that people had, in their words; it is no category ("lighting"), and it is no part of any thing
+The records say nothing about it: explore.py writes "for" of a thing from this list, two at most. Each answer stands for a new idea; a newer make of the same idea is left out.
+The check stops: a problem with one answer or without a source, a thing with more than two, a label that is too long, a way that needs the very need that it gives, and a problem that hangs below its own answers.
+  python3 tools/tree/build.py explore FILE       writes explore.json (--draft: also while something is wrong)
+  explore.json holds every judged thing, not only what hangs under starts.txt; canStart marks those that can be opened by themselves (two parts or more, and all under them judged)
+  python3 tools/tree/build.py explore aside      lists every link that is no part, with its mark
 
 CHECKS
 python3 tools/tree/build.py check <record> <record>          the rules for the whole tree, and the quotes of these records against their sources: for a small change

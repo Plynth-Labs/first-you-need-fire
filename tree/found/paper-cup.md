@@ -33,6 +33,8 @@ sources:
 # The bookbinder who made paper cups for trains
 Description: In 1861, German railway stations sold drinks in paper cups, more than 40 years before the usual date of 1907.
 
+German railway stations sold drinks in paper cups in 1861. The usual story of the paper cup starts in Boston in 1907.
+
 In September 1861, the weekly paper of the trade association in Bamberg, a German town, wrote about being thirsty on a train. In hot weather, it said, travelers often longed for a drink and went without. The stops were too short. A traveler "does not like to empty a mug in stormy, joyless haste during the short stop of the train." [q1]
 
 The people who ran the station restaurants had a trouble of their own. Their mugs got broken, or were "taken along to the next station when the train left quickly." [q2]

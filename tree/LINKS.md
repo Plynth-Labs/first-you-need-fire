@@ -29,3 +29,6 @@ What the checker holds:
 - The game, the trips and the reading pages say "had to come first" only of the first kind.
 
 Not sorted: the links on medicine, disease, living things, poisons and weapons. Nobody opened them for this. They stand as the first kind, as before 27 December 2026, and `tree/unsorted.txt` lists them by number only. The page says so beside them.
+
+### Parts and ways
+A light bulb opens into a handful of parts: a thread that glows, a steady current, a good vacuum. Each part opens into the ways to get it. Take the part away, whichever way it came: is it still that thing? If yes, it is no part. Then it helped, it was the older form, it was the use, or it was replaced, and the link says so (`helped by`, `grew out of`, `made for`, `in place of`). Two to five parts; the rule and the marks stand in `tree/README.txt`, "PARTS AND WAYS".

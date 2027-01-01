@@ -3,18 +3,15 @@
 name: First You Need Fire
 address: https://firstyouneedfire.com/
 # The one sentence that says what it is. {n} is the number of inventions, {k} how many of them go back to the record `back_to` by any link.
-# "About nine in ten": 3,292 of 3,686 (89%) by any link that made it possible, 3,170 (86%) without the links that say probably, perhaps or may have. The build counts both again and stops when this is no longer true.
-sentence: "{n} inventions, each joined to what it had to wait for. About nine in ten go back to fire."
-# The front page follows each thing back to this record of the tree. Keep `fire` for another name too: 3,292 of 3,686 inventions go back to it, and only 41 go back to wire (record wire-mill, 1408).
+# "About nine in ten go back to fire" came off on 29 December 2026: two readers of 200 random links agreed that 83 of them were no true need. It comes back only after every link is read and the count is made again.
+sentence: "{n} inventions, each linked to the things that came before it."
+# The front page follows each thing back to this record of the tree. Keep `fire` for another name too: 3,344 of 3,720 inventions go back to it, and only 193 go back to wire (record wire-mill, 1408; counted 30 December 2026).
 back_to: fire
-# The things that the front page follows back, the first one first, each with its way to `back_to`, chosen by hand (27 December 2026).
+# The things that the front page follows back, the first one first, each with its way to `back_to`, chosen by hand (30 December 2026).
+# Each step has to pass one more question: could the thing have come without the next one? "The first one happened to use it" is not a need (the owner found: the camera obscura "needed" eyeglasses).
 # Every record needed the next one: a plain need that its source carries. The build stops when a link is not in the tree, or when its words say probably, perhaps or the like.
 follow:
-  - [photograph, painters-dark-room, spectacles, clear-glass, kiln, fire]
-  - [smartphone, lithium-battery, carbon-anode, oil-refinery, distilling, fire]
-  - [computer, radio-valve, light-bulb, blown-glass, glass, kiln, fire]
-  - [car, gas-engine, gas-light, distilling, fire]
-  - [safety-bicycle, ball-bearing, bessemer, blast-furnace-west, iron, charcoal, fire]
+  - [light-bulb, blown-glass, glass, kiln, fire]
   - [plane, petrol-engine, oil-refinery, distilling, fire]
 # How the sentence says each thing ("a kiln", "blown glass") stands in tree/says.txt.
 # The name of the daily puzzle inside the site.

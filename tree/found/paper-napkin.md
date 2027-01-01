@@ -33,6 +33,8 @@ sources:
 # The napkin you were asked to put in your pocket
 Description: At a singing festival in Dresden in 1865, a French visitor found paper napkins printed with views of the hall. Guests were asked to take them away.
 
+These were paper napkins, printed with pictures, that guests at a festival in Dresden were asked to take home in 1865. The usual story starts in England in 1887.
+
 On Sunday, July 23, 1865, at five in the morning, all the military bands of Saxony marched through Dresden. They were there to wake the singers, who had a rehearsal at six.
 
 It was the first festival of the German singers' union. A wooden hall, the Sängerhalle, had been built for it by the Elbe. After the rehearsal the crowd filled the restaurants around the hall. One restaurant alone had ordered 100,000 beer glasses.

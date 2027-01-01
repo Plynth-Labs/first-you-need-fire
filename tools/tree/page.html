@@ -23,6 +23,14 @@ main:focus{outline:none}
 .sw input{appearance:none;flex:none;width:44px;height:26px;margin:0;border:1.5px solid var(--ink);border-radius:13px;background:none;position:relative;cursor:pointer}
 .sw input::after{content:"";position:absolute;width:16px;height:16px;border-radius:50%;left:4px;top:3.5px;background:var(--ink)}
 .sw input:checked{background:var(--ink)}.sw input:checked::after{left:21px;background:#fff}
+/* the page of missed things: what was built, each with its picture, then what we had wrong, then our own ideas */
+.mis .lead{max-width:34em;font-size:clamp(19px,1.5vw,23px);line-height:1.5}.mis h2{margin-top:clamp(64px,6.5vw,104px)}
+.once{display:grid;grid-template-columns:minmax(0,1fr);gap:18px 5vw;align-items:start;margin-top:clamp(40px,4.5vw,72px)}.once h2{margin-top:0}.once div>p:first-child{margin-top:0}.once p{font-size:clamp(18px,1.35vw,21px);line-height:1.55;margin-top:16px;max-width:33em}.once figure{margin:0}.once img{display:block;width:100%;height:auto;max-height:70vh;object-fit:contain;object-position:left top}
+@media(min-width:800px){.once{grid-template-columns:minmax(0,1fr) minmax(0,38vw)}.once{grid-template-rows:auto 1fr}.once>div{grid-column:1}.once figure{grid-column:2;grid-row:1/span 2}}
+.bits{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(44px,4.4vw,68px) clamp(28px,3vw,48px);margin-top:clamp(28px,3vw,44px);align-items:start}@media(min-width:640px){.bits{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:1000px){.bits{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.bit:not(:has(figure)){padding-top:14px;border-top:3px solid var(--ink)}.bit figure{margin:0 0 16px;aspect-ratio:4/3;background:#fff;border:1px solid var(--hair)}.bit img{display:block;width:100%;height:100%;object-fit:contain}.bit h3{margin:2px 0 0;font-size:clamp(22px,1.75vw,27px);line-height:1.2}.bit p{margin-top:10px;font-size:17px;line-height:1.5}.bit .soft{margin-top:0;font-size:15px}.bit .unsure{padding-left:12px;border-left:3px solid var(--hair)}.bit .by{font-size:14px;line-height:1.45;color:var(--soft)}
+.ours{margin-top:clamp(64px,6.5vw,104px);padding-top:18px;border-top:1.5px dashed var(--never)}.ours p{max-width:36em;margin-top:8px}.ours+h2{margin-top:32px}
+.hint{display:block;margin-top:8px;padding-left:14px;border-left:3px solid var(--hair)}.waits .hint b{font:600 1em/1.48 var(--sans);letter-spacing:0}.gx .hint{margin-top:12px}.gx .fixed{margin-top:24px}.fixed a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 .gem{width:8px;height:8px;border:1.5px solid var(--never);transform:rotate(45deg);margin-left:2px}
 .gapline{display:grid;grid-template-columns:auto 1fr auto;gap:0 12px;align-items:center;margin-top:20px}
 .gapline i{border-top:2px dashed var(--never);position:relative;font:400 16px/1.1 var(--sans);text-align:center;padding-top:8px;transform:translateY(14px)}
@@ -129,6 +137,8 @@ body.is-front{overflow-anchor:none}
 .inv h1{--fit:calc((100vw - 2*var(--side))/var(--w,9)/.62);font-size:min(clamp(46px,8.4vw,128px),var(--fit));line-height:.96;letter-spacing:-.05em;margin:6px 0 0 -.03em;overflow-wrap:normal}.inv h1.long{font-size:min(clamp(38px,5.9vw,90px),var(--fit));line-height:1}
 @media(max-width:350px){.inv h1:not(.long),.block .huge{font-size:min(38px,var(--fit,38px))}}
 .inv .what{font:400 clamp(21px,2.05vw,30px)/1.38 var(--say);letter-spacing:-.014em;max-width:24em;margin-top:clamp(18px,2.3vw,34px)}
+.inv .eg{font:600 clamp(18px,1.4vw,21px)/1.45 var(--sans);max-width:34em;margin-top:clamp(14px,1.6vw,24px)}.inv .eg+.what{margin-top:12px}
+.egs{margin-top:44px}.egs section{margin-top:22px}.egs h3{font-size:25px}.egs .yr{color:var(--soft);font-size:16px;margin-top:4px}.egs figure{margin:14px 0 0}.egs img{display:block;max-width:100%;height:auto;max-height:min(50vh,420px)}
 .plate figure{margin:0}.plate figure img{display:block;width:100%;height:auto;max-height:min(64vh,560px);object-fit:contain;object-position:right bottom}
 /* a drawing is never larger than it was drawn. A photograph and a drawing of one thing stand under each other */
 img.ink{max-width:min(100%,var(--w,100%));background:#fff}.plate img.ink{margin-left:auto}.both{display:grid;gap:26px}.two img{max-height:min(46vh,420px)!important}
@@ -136,12 +146,23 @@ figcaption{font-size:14px;line-height:1.45;color:var(--soft);margin-top:9px}
 /* the model: a still picture until it is seen, then it turns under the finger. Up and down still moves the page */
 .turn{margin:0 0 clamp(26px,3vw,44px);max-width:560px}.turn>div{position:relative;aspect-ratio:1;max-height:72vh}.turn>div>*{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.turn>div>div{opacity:0}.turn>.on>div{opacity:1}.turn>.on>img{visibility:hidden}.turn canvas:focus:not(:focus-visible){outline:0}
 .strip{margin-top:4px}
+.gamesay{margin-top:16px;max-width:34em;font-size:17px;line-height:1.5}.gamesay a{padding:10px 0;font-weight:600}
 /* where one came from, and why the two are joined */
 .trail{padding-top:14px;font-size:17px;line-height:1.45;color:var(--soft);max-width:46em}.trail a{padding:12px 0;font-weight:600;color:var(--ink)}.trail span{display:block}
 /* a longer explanation in the place of the one sentence, with room for a large picture beside it */
 .plate.full{align-items:start}.inv .full .what{font-size:clamp(19px,1.5vw,23px);line-height:1.5;letter-spacing:-.008em;max-width:33em}
+/* the ways onward: a red line down the side, a dot for each step */
+.key.own{flex-wrap:wrap;gap:4px 24px;padding-right:130px}.key .far{flex-basis:100%}@media(max-width:700px){.key .far{flex-basis:calc(100% + 130px);margin-right:-130px}}.kind.on{border-top-color:var(--fire)}.spot{display:inline-block;width:13px;height:13px;margin:0 .5em 0 2px;border-radius:50%;background:var(--fire);box-shadow:0 0 0 2px #fff,0 0 0 3.5px var(--fire);vertical-align:-.1em}
+.path{list-style:none;margin:20px 0 0;padding:0}.path li{position:relative;padding:0 0 20px 30px}.path li::before{content:'';position:absolute;left:6px;top:12px;bottom:-12px;width:3px;background:var(--fire)}.path li:last-child::before{display:none}
+.path li::after{content:'';position:absolute;left:1px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--fire);box-shadow:0 0 0 3px #fff}.path .self::after{box-shadow:0 0 0 2px #fff,0 0 0 3.5px var(--fire)}.path .self{color:var(--fire)}
+.path li>a{display:block;text-decoration:none;min-height:44px}.path b{display:block;font:600 23px/1.15 var(--say);letter-spacing:-.012em;overflow-wrap:normal}.path .y{float:right;margin-left:14px;font-size:15px;line-height:26px;color:var(--soft)}.path small{display:block;font-size:17px;line-height:1.42;margin-top:3px;max-width:33em}
+.path a:hover b{text-decoration:underline;text-decoration-color:var(--fire);text-decoration-thickness:2px}.path .more::after{background:#fff;border:2px solid var(--fire);box-shadow:none}.path .more a{color:var(--soft);line-height:26px;text-decoration:underline;text-underline-offset:.2em}
+.path.thin li{padding-bottom:4px}.path.thin b{font-size:19px;line-height:26px}.path.thin{margin-top:12px}.path.thin li::before{width:2px;left:6.5px}
+.on h3{font:600 17px/1.35 var(--sans);letter-spacing:0;margin-top:26px}.on h3+.path{margin-top:10px}.direct{font-size:24px;margin-top:34px}.direct+.card{margin-top:14px}
 /* nothing came of it */
 .kin p{margin-top:12px;line-height:1.5;font-size:19px;max-width:33em}.kin h3{font-size:22px;margin-top:28px}
+.mfrom{display:grid;gap:36px 6vw;margin-top:40px}.mfrom>*{min-width:0}.mfrom h2{font-size:clamp(26px,2.75vw,40px);line-height:1.12}.mfrom ul{list-style:none;margin:10px 0 0;padding:0;border-bottom:1px solid var(--hair)}.mfrom h3{font-size:24px;margin-top:30px}.mfrom>div>h3:first-child{margin-top:0;font-size:clamp(26px,2.75vw,40px);line-height:1.12}.mfrom+.strip{margin-top:44px}
+.mfrom li{padding:5px 0 7px;border-top:1px solid var(--hair)}.mfrom a:not(.go){padding:10px 0 11px}.mfrom li b{padding:6px 0 4px}.mfrom li b{display:block;font:600 21px/1.25 var(--say);letter-spacing:-.01em}.mfrom li b::first-letter{text-transform:uppercase}.mfrom li span,.mfrom .why_ p{line-height:2.1}.mfrom li span{display:block}.mfrom .why_ p:first-of-type{line-height:1.6}.mfrom i{color:var(--soft);font-style:normal}.mfrom small{display:block;font-size:15px;line-height:1.45;color:var(--soft)}.mfrom p{margin-top:12px;line-height:1.6;max-width:36em}
 .pair{display:grid;gap:56px 6vw;margin-top:44px}.pair>*,.cols>*{min-width:0}
 .side h2{font-size:clamp(26px,2.75vw,40px);line-height:1.12}.side h2+p{color:var(--soft);margin-top:8px}.side h2.want{margin-top:52px}
 .card{display:block;position:relative;margin-top:26px}
@@ -247,7 +268,7 @@ details.all h3{font-size:19px;margin:14px 0 2px}
  .trip .tmap{height:auto;grid-row:1/3;order:0;border-bottom:0;border-right:1px solid var(--hair)}.fin a{font-size:17px}.fin a.goal{font-size:25px}.stopcard{padding:22px 34px 16px;overflow-y:auto}.stopcard figure img{height:var(--pic,min(40vh,400px))}.stopcard .words{font-size:20px}.tbar{padding-inline:34px}
  .doors{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
  .plate.pic figcaption{text-align:right}.plate.pic{grid-template-columns:minmax(0,1fr) minmax(0,38vw)}
- .pair{grid-template-columns:repeat(2,minmax(0,1fr))}.kinds{grid-template-rows:auto 1fr}.kinds>.was,.kinds>.mid{grid-column:1}.kinds>.led{grid-area:1/2/3/3}.kinds>.beside{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 6vw;align-items:start}.beside:empty{display:none!important}.beside>.chart{margin-top:0}
+ .mfrom{grid-template-columns:repeat(2,minmax(0,1fr))}.pair{grid-template-columns:repeat(2,minmax(0,1fr))}.kinds{grid-template-rows:auto 1fr}.kinds>.was,.kinds>.mid{grid-column:1}.kinds>.led{grid-area:1/2/3/3}.kinds>.beside{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 6vw;align-items:start}.beside:empty{display:none!important}.beside>.chart{margin-top:0}
  .tale{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}
  .stop .wrap.pic{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}.stop .wrap.pic>figure,.stop .wrap.pic>img{grid-area:1/2/4/3}
 }
@@ -321,7 +342,7 @@ dialog ul{list-style:none;margin:0;padding:0 0 60px}
 </style>
 </head>
 <body>
-<nav class="top"><div class="wrap"><a class="home" href="#">%NAME%</a><a class="w" href="#time">Time</a><a class="w" href="#fields">Fields</a><a href="stories/">Stories</a><a href="game/">Game</a><button id="find">Find</button></div></nav>
+<nav class="top"><div class="wrap"><a class="home" href="#">%NAME%</a><a class="w" href="#time">Time</a><a class="w" href="#fields">Fields</a><a href="#missed">Missed</a><a href="stories/">Stories</a><a href="game/">Game</a><a class="w" href="https://www.hopcade.com/g/what-a-light-bulb-needs" target="_blank" rel="noopener">Light bulb</a><button id="find">Find</button></div></nav><script>/*BAR*/</script>
 <main id="m" tabindex="-1"><!--PLAIN--></main>
 <!--FOOT-->
 <dialog id="dlg" aria-label="Find an invention"><div class="wrap"><form method="dialog"><input id="q" type="search" placeholder="Paper, iPhone, Turing, Baghdad, 1969" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Find an invention"><button value="close">Close</button></form><p class="say" id="hsay" role="status"></p><ul id="hits"></ul></div></dialog>
@@ -333,9 +354,11 @@ let D;
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 /* what opens first: names, years and links. The rest comes one field at a time. */
 const A=D.n.map((x,i)=>({i,id:x[0],name:x[1],y:x[2],short:x[3],li:x[4],f:x[5],approx:x[6],about:x[6]&&/^(AD )?\d/.test(x[3])&&!/century/.test(x[3]),needs:x[7],wants:x[8]||[],kids:[],wished:[]})), N=new Map(A.map(n=>[n.id,n]));
+/* a thing that is now an example of another one: its old address opens that one */
+for(const i in D.moved||{})N.set(i,N.get(D.moved[i]));
 A.forEach(n=>{n.a=D.from_.findLastIndex(y=>n.y>=y);n.needs.forEach(p=>A[p].kids.push(n.i));n.pic=D.pics[n.id];n.draw=D.draws[n.id]});
 /* never built: kept apart from A, so that no count of the true tree holds one */
-const G=(D.missed||[]).map(x=>{const i=A.findIndex(n=>n.y>x[2]);return{gh:1,id:x[0],name:x[1],y:x[2],short:x[3],li:x[4],gap:x[5],r:A[x[6]],ry:x[7],where:x[8],what:x[9],needs:x[10],v:x[11],play:x[12],at:i<0?A.length-1:i,a:D.from_.findLastIndex(y=>x[2]>=y)}}), GM=new Map(G.map(g=>[g.id,g]));
+const G=(D.missed||[]).map(x=>{const i=A.findIndex(n=>n.y>x[2]);return{gh:1,id:x[0],name:x[1],y:x[2],short:x[3],li:x[4],gap:x[5],r:A[x[6]],ry:x[7],where:x[8],what:x[9],needs:x[10],v:x[11],play:x[12],grp:x[13],at:i<0?A.length-1:i,a:D.from_.findLastIndex(y=>x[2]>=y)}}), GM=new Map(G.map(g=>[g.id,g]));
 let ghosts=true;try{ghosts=localStorage.getItem('could-have-been')!=='off'}catch(e){}
 const href=n=>(n.gh?'#missed/':'#i/')+n.id, seenG=()=>ghosts?G:[], yr=y=>y<0?-y+' BC':y<1000?'AD '+y:String(y);
 const HOW={'well':'Yes, we think so.','a little':'A little, or only for some things.','badly':'No. What they had was better.'};
@@ -345,25 +368,34 @@ document.addEventListener('change',e=>{if(!e.target.matches('[data-sw]'))return;
 const START=N.get(D.start), ROOT=A.find(n=>!n.needs.length), SOFT=D.lines.length-1, soft=n=>n.li===SOFT;
 const got={}, waiting={};
 /* the picture (pic) and the drawing (draw) of a record come with its field; those of the first page and the trips are there at once */
-async function T(k,v){const p=await undo(v);if(p.r&&D.fields.some(f=>f[0]===k))for(const id in p.r){const n=N.get(id);n.pic=p.r[id].g;n.draw=p.r[id].v}got[k]=p;(waiting[k]||[]).forEach(f=>f());delete waiting[k]}
+async function T(k,v){const p=await undo(v);if(p.r&&D.fields.some(f=>f[0]===k))for(const id in p.r){const n=N.get(id);n.pic=p.r[id].g;n.draw=p.r[id].v;n.egs=(p.r[id].f||[]).map(x=>x[7]).filter(Boolean)}got[k]=p;(waiting[k]||[]).forEach(f=>f());delete waiting[k]}
 const part=k=>got[k]?Promise.resolve(got[k]):new Promise((yes,no)=>{if(waiting[k]){waiting[k].push(()=>yes(got[k]));return}waiting[k]=[()=>yes(got[k])];const s=document.createElement('script');s.src=`d/${k}.js?${D.v}`;s.onerror=()=>{delete waiting[k];s.remove();no(new Error('d/'+k))};document.head.append(s)});
 const fid=n=>D.fields[n.f][0], rec=n=>got[fid(n)].r[n.id];
 
 const reach=(n,k)=>{const s=new Set,t=[n.i];while(t.length)A[t.pop()][k].forEach(m=>{if(!s.has(m)){s.add(m);t.push(m)}});return s};
 /* what a link says, from a thing to the k-th earlier thing that it names. t: g it grew out of that, s that gave it a shared need (need: which), - it needs that thing itself.
    A shared need is what several things give and many need, such as a steady current: [id, name, what it is, who gives it in order of time, what made it cheap and the words for that] */
-const NEEDS=D.need.map(([id,name,what,G,b],i)=>({i,id,name,what,G:G.map(x=>A[x]),better:b&&A[b[0]],did:b&&b[1]})), NM=new Map(NEEDS.map(d=>[d.id,d]));
-const kindOf=(n,k)=>{const H=D.how[n.i],c=H?H[0][k]:'-';return c==='-'||c==='g'?{t:c}:{t:'s',need:NEEDS[H[1][c]]}}, kinds=n=>n.needs.map((p,k)=>({...kindOf(n,k),k,n:A[p]}));
-const shares=n=>[...new Set(kinds(n).filter(x=>x.need).map(x=>x.need))], need_=d=>`<a href="#need/${d.id}">${esc(d.name)}</a>`;
+const need1=([id,name,what,G,b,said],i)=>({i,id,name,said:said||name,what,G:G.map(x=>A[x]),better:b&&A[b[0]],did:b&&b[1]}), NEEDS=D.need.map(need1), PROB=(D.prob||[]).map(d=>({...need1(d),prob:true})), NM=new Map([...NEEDS,...PROB].map(d=>[d.id,d]));      // PROB: troubles that people had, and the things that answer them
+const kindOf=(n,k)=>{const H=D.how[n.i],c=H?H[0][k]:'-';return '-ghmr'.includes(c)?{t:c}:{t:'s',need:NEEDS[H[1][c]]}}, kinds=n=>n.needs.map((p,k)=>({...kindOf(n,k),k,n:A[p]}));
+const shares=n=>[...new Set(kinds(n).filter(x=>x.need).map(x=>x.need))], need_=d=>`<a href="#need/${d.id}">${esc(d.said)}</a>`;
 /* who else gave a need by the time of n, and was not what n used: the first, and the one that made it cheap */
 const besides=n=>shares(n).flatMap(d=>[...new Set([d.G[0],d.better])].filter(m=>m&&m.i<n.i&&!n.needs.includes(m.i)).map(m=>({n:m,need:d})));
 /* the words between a thing and the earlier thing: "needed", "grew out of", "needed a steady electric current, here from" */
-const verb=(n,m)=>{const x=kindOf(n,n.needs.indexOf(m.i));return x.t==='g'?'grew out of':x.need?`needed ${esc(x.need.name)}, here from`:'needed'};
+const ASIDE={g:'grew out of',h:'was helped by',m:'was made for',r:'took the place of'};
+const verb=(n,m)=>{const x=kindOf(n,n.needs.indexOf(m.i));return ASIDE[x.t]||(x.need?`needed ${esc(x.need.said)}, here from`:'needed')};
 const up=n=>n.up||(n.up=reach(n,'needs')), down=n=>n.down||(n.down=reach(n,'kids'));
 /* two ways back to the first stone tools: by the need that is named first each time (a program first looks for one from the age of computers), and the way with the most steps */
 const ways=n=>{if(n.l!=null)return;const p=n.needs.map(i=>A[i]);p.forEach(ways);if(!p.length){n.s=n.l=0;return}
   n.sp=(soft(n)&&p.find(q=>q.y>1935))||p[0];n.s=n.sp.s+1;n.lp=p.reduce((a,b)=>b.l>a.l||(b.l===a.l&&b.y>a.y)?b:a);n.l=n.lp.l+1};A.forEach(ways);
 const road=(n,k)=>{const o=[n];while(o.at(-1)[k])o.push(o.at(-1)[k]);return o};
+/* what came of a thing, and what came of that: up to three ways onward of at most six steps, chosen so that they lead far, through things that much else rests on. No thing stands in two of them */
+const worth=n=>n.wo||(n.wo=Math.log2(2+down(n).size)+(KNOWN.includes(n)?4:0)+(TRIP_.has(n.id)?2:0)), AHEAD=6;
+const ahead=n=>{if(n.on)return n.on;const used=new Set([n.i]),W=[],end=A.length-n.i;
+  const best=(from,first)=>{const memo=new Map,go=(m,d)=>{const id=m.i*8+d;if(memo.has(id))return memo.get(id);let b=m===from&&d===AHEAD?[-1,null]:[9*(m.i-n.i)/end,null];if(d)for(const k of m.kids){const q=A[k];if(q.off||k<=m.i||used.has(k)||m===from&&first&&first.has(k))continue;const v=worth(q)+go(q,d-1)[0];if(v>b[0])b=[v,q]}memo.set(id,b);return b};
+    const o=[];let m=from,d=AHEAD;while(d>=0){const [,q]=go(m,d);if(!q)break;o.push(q);m=q;d--}return o};
+  while(W.length<3){let from=n,o=best(n);if(o.length<2){if(!W.length)break;const L=W[0].L.slice(0,-1).map(m=>[m,best(m)]).filter(x=>x[1].length>(W.length>1?1:0));if(!L.length)break;[from,o]=L[0]}
+    o.forEach(m=>used.add(m.i));W.push({from,L:o})}
+  return n.on={W,n:used.size-1}};
 const plural=(k,w)=>`${k.toLocaleString('en-US')} ${w}${k===1?'':'s'}`, low=s=>s.replace(/^(About|By|Between)/,x=>x.toLowerCase());
 const file=v=>v.f.includes('/')?v.f:'img/'+v.f, img=(n,v=n.pic||n.draw)=>v?`<img src="${file(v)}" width="${v.w}" height="${v.h}" alt="${esc(v.alt)}"${v.lic==='own'||n.draw===v?` class="ink" style="--w:${v.w}px"`:''} loading="lazy">`:'';
 /* the size of a name: smaller when it is long, and never so large that its longest word passes the edge of a phone (head() in tools/pages/build.py has the same rule) */
@@ -387,17 +419,19 @@ const ROW=[];D.rows.forEach(([,L],r)=>L.forEach(l=>{ROW[l]=r}));D.off.forEach(i=
 A.forEach(n=>n.wants.forEach(p=>A[p].wished.push(n.i)));
 const WANTS=A.some(n=>n.wants.length), key=()=>WANTS?'<p class="key"><span><i class="kind"></i>needed</span><span><i class="kind want"></i>wanted</span></p>':'';
 /* the names that stand on the chart before anything is picked: things that everybody knows */
+const key_=n=>`<p class="key own"><span><i class="spot"></i>${esc(n.name)}</span>${n.needs.length?'<span><i class="kind"></i>needed for it</span>':''}${n.kids.length?'<span><i class="kind on"></i>came of it</span>':''}${n.wants.length+n.wished.length?'<span><i class="kind want"></i>only a reason, not needed</span>':''}<span class="far">Arrows run from earlier to later. Small dark dots stand further back, small red ones further on.</span></p>`;
 const KNOWN='fire farming wheel bronze paper printing spectacles telescope newcomen watt railway telegraph telephone light-bulb car plane radio computer transistor web smartphone photograph alphabet mechanical-clock spreadsheet chatgpt bread glass compass'.split(' ').map(i=>N.get(i)).filter(n=>n&&!n.off);
 /* found, made or thought up (D.sorts, D.sort in tools/tree/build.py): its shape in the words and on the chart. The page of the whole tree can show one of them alone; every dot stays where it is */
-const SORT=D.sorts.map(([k,name,say])=>({k,name,say,l:k[0],n:0})), SHAPE={f:'M6 .8 11.6 11H.4Z',m:'M1.2 1.2h9.6v9.6H1.2Z',t:'M2.6.6 6 4 9.4.6l2 2L8 6l3.4 3.4-2 2L6 8l-3.4 3.4-2-2L4 6 .6 2.6Z'}, shape=l=>`<svg viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="${SHAPE[l]}"/></svg>`;
+const TRIP_=new Set((D.trips||[]).flatMap(x=>JSON.stringify(x).match(/"[a-z][a-z0-9-]+"/g)||[]).map(s=>s.slice(1,-1)));
+const SORT=D.sorts.map(([k,name,say])=>({k,name,say,l:k[0],n:0})), SHAPE={f:'M6 .8 11.6 11H.4Z',m:'M1.2 1.2h9.6v9.6H1.2Z',t:'M6 0a4.5 4.5 0 0 0-2.3 8.35V9.6h4.6V8.35A4.5 4.5 0 0 0 6 0ZM3.9 10.5h4.2L7.3 12H4.7Z'}, shape=l=>`<svg viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="${SHAPE[l]}"/></svg>`;
 const PATHS={};let sort='';A.forEach((n,i)=>{n.sort=SORT.find(s=>s.l===D.sort[i]);if(n.sort&&!n.off)n.sort.n++});
 const TICKS=[[-10000,'10,000 BC'],[-3000,'3000 BC'],[1,'AD 1'],[1000,'1000'],[1500,'1500'],[1700,'1700'],[1800,'1800'],[1850,'1850'],[1900,'1900'],[1925,'1925'],[1950,'1950'],[1960,'1960'],[1970,'1970'],[1980,'1980'],[1990,'1990'],[2000,'2000'],[2010,'2010'],[2020,'2020']];
 const memo={};
-function lay(W,H,left,foot){
-  const id=[W,H,left,foot].join();if(memo[id])return memo[id];
-  const len=W-left-10,cnt=D.rows.map((_,r)=>A.filter(n=>ROW[n.li]===r&&!n.off).length),wt=cnt.map(c=>Math.sqrt(c)+5),sum=wt.reduce((a,b)=>a+b),across=H-foot-4;let o=4;
-  const lane=wt.map(w=>{const h=w/sum*across,r=[o,h];o+=h;return r}),P=new Array(A.length),last=lane.map(()=>[]),gap=H<360?4.5:7;
-  A.forEach(n=>{const a=left+(n.i+.5)/A.length*len,r=ROW[n.li]??D.rows.length-1,[y,h]=lane[r],pad=Math.min(5,h*.16),k=Math.max(1,Math.floor((h-2*pad)/gap)),near=last[r];let best=y+h/2,bs=-1;
+function lay(W,H,left,foot,head=0,win,knots=[]){
+  const id=[W,H,left,foot,head,win,knots].join();if(memo[id])return memo[id];
+  const len=W-left-10,cnt=D.rows.map((_,r)=>A.filter(n=>ROW[n.li]===r&&!n.off).length),wt=cnt.map(c=>Math.sqrt(c)+5),sum=wt.reduce((a,b)=>a+b),across=H-foot-4-head;let o=4+head;
+  const lane=wt.map(w=>{const h=w/sum*across,r=[o,h];o+=h;return r}),P=new Array(A.length),N_=A.length,[lo,hi]=win||[0,N_],in__=win?.84:1,out_=lo+N_-hi||1,wl=(1-in__)*lo/out_,at_w=i=>i<lo?i/lo*wl:i<hi?wl+(i-lo)/(hi-lo)*in__:wl+in__+(i-hi)/(N_-hi)*(1-in__-wl),KN=[0,...knots,N_],at_i=i=>{if(!knots.length)return at_w(i);let k=1;while(k<KN.length-1&&KN[k]<=i)k++;const a=KN[k-1],b=KN[k];return .4*at_w(i)+.6*(k-1+(i-a)/(b-a||1))/(KN.length-1)},last=lane.map(()=>[]),gap=H<360?4.5:7;
+  A.forEach(n=>{const a=left+at_i(n.i+.5)*len,r=ROW[n.li]??D.rows.length-1,[y,h]=lane[r],pad=Math.min(5,h*.16),k=Math.max(1,Math.floor((h-2*pad)/gap)),near=last[r];let best=y+h/2,bs=-1;
     for(let j=0;j<k;j++){const b=y+pad+(j+.5+((n.i*.618)%1-.5)*.95)/k*(h-2*pad);let d=400;for(const q of near)d=Math.min(d,(q[0]-a)**2+(q[1]-b)**2);if(d>bs+.01){bs=d;best=b}}
     if(!n.off){near.push([a,best]);if(near.length>18)near.shift()}P[n.i]=[a,best]});
   return memo[id]={P,lane}}
@@ -410,15 +444,37 @@ function tree(o){
   let W,H,g,L,left,foot,R,sel=null,hot=null,full=null,k=1,z=1,ox=0,oy=0,cut=1,small,queued=false;
   const X=n=>left+(L.P[n.i][0]-left)*z+ox, Y=n=>L.P[n.i][1]*z+oy, in_=(x,y)=>x>left-4&&x<W+4&&y>-4&&y<H-foot+3;
   const clamp=()=>{z=Math.max(1,Math.min(14,z));ox=Math.min(0,Math.max(-(W-10-left)*(z-1),ox));oy=Math.min(0,Math.max(-(H-foot)*(z-1),oy));c.style.touchAction=z>1?'none':'pan-y';zoom.lastChild.disabled=z<=1};
-  const size=()=>{W=el.clientWidth;small=innerWidth<800;H=o.big?Math.max(small?360:460,Math.min(small?620:820,innerHeight-(small?434:420))):o.page?(small?250:300):small?Math.max(270,Math.min(330,innerHeight*.37)):Math.max(330,Math.min(430,innerHeight-512));
-    left=small?80:118;foot=small?22:26;R=(small?1.35:o.big?2.6:2);k=Math.min(2.5,devicePixelRatio||1);c.width=W*k;c.height=H*k;c.style.height=H+'px';L=lay(W,H,left,foot);g=c.getContext('2d');clamp()};
+  /* o.page: which part of time this chart is about, from the first thing it shows to the last */
+  /* the ways this chart draws: all of them when they are few, else the first, and on a wide screen a second */
+  const ways_=s=>{const W_=ahead(s).W;return W_.reduce((k,w)=>k+w.L.length,0)<(small?7:12)?W_:W_.slice(0,small||W_[1]&&[0,1].every(j=>W_[j].L.filter(soft).length>2)?1:2)};
+  let head=0;const relay=()=>{const s=o.page&&sel&&!sel.gh?sel:null;head=s?(small?21:25):0;let win,knots;if(s){const I=[s.i,...s.needs,...s.wants,...s.kids.slice(0,8),...s.wished.slice(0,8),...ways_(s).flatMap(w=>w.L.map(m=>m.i))].filter(i=>!A[i].off),all=A.length;let lo=Math.min(...I),hi=Math.max(...I)+1;const pad=Math.max(12,(hi-lo)*.05,(150-hi+lo)/2)|0;lo=Math.max(0,lo-pad);hi=Math.min(all,hi+pad);if((hi-lo)/all<.8)win=[lo,hi];knots=[...new Set([s.i,...s.needs.slice(0,3),...s.wants.slice(0,2),...(ways_(s)[0]||{L:[]}).L.map(m=>m.i)])].filter(i=>!A[i].off).sort((a,b)=>a-b).filter((i,k,L)=>!k||i-L[k-1]>2).map(i=>i+.5)}L=lay(W,H,left,foot,head&&head+(small?12:16),win,knots)};
+  const size=()=>{W=el.clientWidth;small=innerWidth<800;H=o.big?Math.max(small?360:460,Math.min(small?620:820,innerHeight-(small?434:420))):o.page?(small?312:376):small?Math.max(270,Math.min(330,innerHeight*.37)):Math.max(330,Math.min(430,innerHeight-512));
+    left=small?80:118;foot=small?22:26;R=(small?1.35:o.big?2.6:2);k=Math.min(2.5,devicePixelRatio||1);c.width=W*k;c.height=H*k;c.style.height=H+'px';relay();g=c.getContext('2d');clamp()};
   const dot=(x,y,r,col,hollow)=>{g.beginPath();g.arc(x,y,r,0,7);if(hollow){g.fillStyle='#fff';g.fill();g.strokeStyle=col;g.lineWidth=2;g.stroke()}else{g.fillStyle=col;g.fill()}};
   /* one sort alone: its own shape, larger and dark; the others stay as faint dots */
   const one=()=>o.big&&sort, mine=n=>!one()||n.sort&&n.sort.l===sort, form=(x,y,r,col)=>{const f=r/6;g.save();g.translate(x-r,y-r);g.scale(f,f);g.fillStyle=col;g.fill(PATHS[sort]||(PATHS[sort]=new Path2D(SHAPE[sort])));g.restore()};
   const at_=(a,b,u,v,m,t)=>{const q=1-t;return[q*q*q*a+3*q*q*t*(a+m)+3*q*t*t*(u-m)+t*t*t*u,q*q*q*b+3*q*q*t*b+3*q*t*t*v+t*t*t*v]};
-  const curve=(a,b,u,v)=>{const m=Math.max(18,Math.abs(u-a)*.45);if(full)for(let j=0;j<=48;j++){const t=j/48;mark(...at_(a,b,u,v,m,t))}if(small)for(let j=1;j<32;j++)lines.push([...at_(a,b,u,v,m,j/32).map(p=>p-1),2,2]);g.beginPath();g.moveTo(a,b);g.bezierCurveTo(a+m,b,u-m,v,u,v);g.stroke()};
+  const curve=(a,b,u,v)=>{const m=Math.max(18,Math.abs(u-a)*.45);if(g.lineWidth>1&&Math.hypot(u-a,v-b)<48){const e=Math.min(b,v)-(small?20:26);if(full)mark(Math.min(a,u),e,Math.abs(u-a),Math.max(b,v)-e);if(small)for(let j=1;j<8;j++)lines.push([a+(u-a)*j/8-1,e+6,2,2]);g.beginPath();g.moveTo(a,b);g.bezierCurveTo(a+(u-a)*.1,e,a+(u-a)*.9,e,u,v);g.stroke();return}if(full)for(let j=0;j<=48;j++){const t=j/48;mark(...at_(a,b,u,v,m,t))}if(small)for(let j=1;j<32;j++)lines.push([...at_(a,b,u,v,m,j/32).map(p=>p-1),2,2]);g.beginPath();g.moveTo(a,b);g.bezierCurveTo(a+m,b,u-m,v,u,v);g.stroke()};
   const join=(p,n,col,w,al=1,dash)=>{g.strokeStyle=col;g.lineWidth=w;g.globalAlpha=al;g.setLineDash(dash||[]);curve(X(p),Y(p),X(n),Y(n));g.setLineDash([]);g.globalAlpha=1};
   /* where lines and names stand, in squares of 6 px: so the card of a touched dot finds a place that covers none of them */
+  /* an arrow from the earlier thing to the later one: it starts at the edge of the one dot and its head ends at the edge of the other */
+  const arrow=(p,n,col,w,ra,rb,dash,al=1)=>{const a=X(p),b=Y(p),u=X(n),v=Y(n),far_=Math.hypot(u-a,v-b),m=Math.max(18,Math.abs(u-a)*.45),e=Math.min(b,v)-(small?20:26),P=[];if(far_<ra+rb+4)return;
+    for(let j=0;j<=90;j++){const t=j/90,q=1-t;P.push(far_<ra+rb+16?[q*q*q*a+3*q*q*t*(a+(u-a)*.1)+3*q*t*t*(a+(u-a)*.9)+t*t*t*u,q*q*q*b+3*q*q*t*e+3*q*t*t*e+t*t*t*v]:at_(a,b,u,v,m,t))}
+    const hs=w>1.5?(small?8:10):small?6:7.5,i0=P.findIndex(q=>Math.hypot(q[0]-a,q[1]-b)>ra),tip_=P.findLastIndex(q=>Math.hypot(q[0]-u,q[1]-v)>rb),back=P.findLastIndex((q,i)=>i<tip_&&Math.hypot(q[0]-P[tip_][0],q[1]-P[tip_][1])>hs*.9);if(i0<0||back<=i0)return;
+    P.slice(i0,tip_+1).forEach(q=>lines.push([q[0]-1.5,q[1]-1.5,3,3]));g.globalAlpha=al;const go=()=>{g.beginPath();P.slice(i0,back+2).forEach((q,i)=>i?g.lineTo(...q):g.moveTo(...q));g.stroke()};g.lineJoin='round';g.setLineDash([]);g.strokeStyle='#fff';g.lineWidth=w+3;go();g.strokeStyle=col;g.lineWidth=w;g.setLineDash(dash||[]);go();g.setLineDash([]);
+    const [x1,y1]=P[tip_],[x0,y0]=P[back],z_=Math.atan2(y1-y0,x1-x0);g.fillStyle=col;g.beginPath();g.moveTo(x1,y1);for(const s_ of [2.72,-2.72])g.lineTo(x1+hs*1.25*Math.cos(z_+s_),y1+hs*1.25*Math.sin(z_+s_));g.closePath();g.fill();g.globalAlpha=1};
+  /* the chart on the page of a thing: black runs into it, red runs out of it, blue and broken is only a reason */
+  const own=s=>{const x=X(s),W_=ways_(s),on=W_.flatMap(w=>w.L),direct=[...s.kids].map(i=>A[i]).filter(n=>!n.off&&!on.includes(n)).sort((a,b)=>worth(b)-worth(a)).slice(0,small?(W_.length?s.kids.length<5?2:0:5):W_.length?s.kids.length<7?5:0:9),wish=s.wished.map(i=>A[i]).filter(n=>!n.off).sort((a,b)=>worth(b)-worth(a)).slice(0,small?1:3),need=s.needs.map(i=>A[i]).filter(n=>!n.off),want=s.wants.map(i=>A[i]).filter(n=>!n.off),rs=small?7:9,rn=small?4.2:5.4;
+    g.strokeStyle=C.hair;g.lineWidth=1;g.beginPath();g.moveTo(Math.round(x)+.5,head);g.lineTo(Math.round(x)+.5,H-foot);g.stroke();
+    up(s).forEach(i=>{const n=A[i];if(!n.off)dot(X(n),Y(n),small?1.7:2.4,'#7d7d7d')});down(s).forEach(i=>{const n=A[i];if(!n.off)dot(X(n),Y(n),small?1.6:2.3,'#f0a196')});
+    direct.forEach(n=>arrow(s,n,C.fire,small?1:1.2,rs,3.6,null,.75));wish.forEach(n=>arrow(s,n,C.want,small?1.6:2,rs,rn,[5,4]));
+    W_.slice().reverse().forEach(w=>{let a=w.from;w.L.forEach(n=>{arrow(a,n,C.fire,w===W_[0]?(small?2.4:3):small?1.5:1.9,a===s?rs:rn,rn);a=n})});
+    want.forEach(n=>arrow(n,s,C.want,small?2:2.4,rn+1,rs,[6,4]));need.forEach(n=>arrow(n,s,C.ink,small?2.2:2.8,rn,rs));
+    direct.forEach(n=>dot(X(n),Y(n),small?2.4:3.2,C.fire));on.forEach(n=>{dot(X(n),Y(n),rn+1.4,'#fff');dot(X(n),Y(n),rn-.6,C.fire)});wish.forEach(n=>dot(X(n),Y(n),rn-.6,C.want,1));want.forEach(n=>dot(X(n),Y(n),rn,C.want,1));need.forEach(n=>dot(X(n),Y(n),rn,C.ink));
+    dot(x,Y(s),rs+2.5,'#fff');dot(x,Y(s),rs,C.fire);g.beginPath();g.arc(x,Y(s),rs+3.4,0,7);g.strokeStyle=C.fire;g.lineWidth=1.6;g.stroke();
+    hold([s],rs+3);taken.push([0,0,W,head]);hold([...need,...want,...on,...wish],rn);hold(direct,3);
+    if(in_(x,Y(s)))name(s,x,Y(s),1,2,C.fire);const say=(L,must,col)=>L.forEach(n=>{if(in_(X(n),Y(n)))name(n,X(n),Y(n),0,must,col)});const first_=new Map([...need.map(n=>[n,C.ink]),...want.map(n=>[n,C.want])]);[...first_].sort((a,b)=>a[0].i-b[0].i).forEach(([n,col])=>say([n],2,col));W_.forEach((w,j)=>{const e=w.L.at(-1);say([e],2,C.ink);say(w.L.slice(0,-1),j||w.L.length>3?1:2,C.ink)});say(wish,1,C.want);say(direct,!W_.length&&direct.length<4||!small?1:0,C.ink)};
+  const sides=s=>{const x=X(s);g.fillStyle='#fff';g.fillRect(0,0,W,head);if(x<left||x>W)return;const f=small?12.5:14.5,a='before it',b='after it';g.textBaseline='alphabetic';g.font=`600 ${f}px "Public Sans",Arial,sans-serif`;const y=head-8,put=(t,at,col,d)=>{const w=g.measureText(t).width;const x0=d<0?at-12-w:at+12;if(x0<0||x0+w>W)return;g.fillStyle=col;g.fillText(t,x0,y);const e=d<0?x0-10:x0+w+10;if(e<4||e>W-4)return;g.beginPath();g.moveTo(e+d*5,y-f*.34);g.lineTo(e-d*3,y-f*.34-4.5);g.lineTo(e-d*3,y-f*.34+4.5);g.fill()};put(a,x,C.ink,-1);put(b,x,C.fire,1);g.fillStyle=C.hair;g.fillRect(Math.round(x),head-16,1,16)};
   const mark=(x,y,w=0,h=0)=>{const N=Math.ceil(W/6);for(let j=Math.floor(y/6);j<=Math.floor((y+h)/6);j++)for(let i=Math.floor(x/6);i<=Math.floor((x+w)/6);i++)if(i>=0&&j>=0&&i<N)full.add(j*N+i)};
   const room=(n,w,h)=>{full=new Set;draw();taken.forEach(t=>mark(...t));const [x,y]=[X(n),Y(n)],N=Math.ceil(W/6);let best=null,far=1e9;
     for(let b=6;b+h<=H-foot-4;b+=6)for(let a=Math.ceil(left/6)*6+6;a+w<=W-2;a+=6){const d=Math.hypot(Math.max(a-x,0,x-a-w),Math.max(b-y,0,y-b-h));if(d>=far)continue;let ok=true;for(let j=b/6-1;ok&&j<=(b+h)/6+1;j++)for(let i=a/6-1;i<=(a+w)/6+1;i++)if(full.has(j*N+i)){ok=false;break}if(ok){far=d;best=[a,b]}}
@@ -431,12 +487,12 @@ function tree(o){
   const hold=(L,r=6)=>L.forEach(n=>{if(!n.off){taken.push([X(n)-r,Y(n)-r,2*r,2*r]);dots.push([X(n),Y(n)])}});
   const name=(n,x,y,big,must,col=C.ink,tag='')=>{let s=big?(small?15:17):small?12.5:14.5;const yr=[!small&&(big||must)?brief(n):'',tag].filter(Boolean).join(' · ');let t=el.way&&el.way.includes(n)?upper(says(n).replace(/^(an?|the) /,'')):n.name;g.font=`${big?700:600} ${s}px Besley,Georgia,serif`;let w=g.measureText(t).width;/* a long name that would get letters too small to read leaves out what explains it: "Hajj Terminal, an airport hall under tents" */if(small&&s*(W-left-8)<11*w){t=t.replace(/(.{3})(?:, | \().*$/,'$1');w=g.measureText(t).width}if(small&&w>W-left-8){s*=(W-left-8)/w;w=W-left-8}g.font=`400 ${s*.8}px "Public Sans",Arial,sans-serif`;const w2=yr?g.measureText(yr).width+6:0,ww=w+w2+4,h=s*1.25,r=big?11:8;
     const at=[[x+r,y-h/2],[x-r-ww,y-h/2],[x-ww/2,y-h-r+2],[x-ww/2,y+r-2],[x+r-2,y-h-2],[x-r-ww+2,y-h-2],[x+r-2,y+3],[x-r-ww+2,y+3]];const mid_=Math.max(left,Math.min(W-ww-2,x-ww/2)),foot_=q=>[Math.max(q[0]+6,Math.min(q[0]+w-6,x)),q[1]<y?q[1]+h:q[1]+2],open_=q=>{const [u,v]=foot_(q);for(let i=0;i<=12;i++)if(on(named,x+(u-x)*i/12,y+(v-y)*i/12,.1,.1))return false;return true};
-    const spots=j=>[-1,1].flatMap(d=>{const yy=d<0?y-h-r-j*h*.8:y+r+j*h*.8;return[x+r,x-ww/2,x-r-ww,mid_,x+r+30,x+r+70].map(a=>[a,yy])}),thin=()=>{const [u,v]=foot_(p);if(full)for(let i=0;i<=12;i++)mark(x+(u-x)*i/12,y+(v-y)*i/12);g.strokeStyle=small?C.soft:col;g.lineWidth=small?.7:1;g.beginPath();g.moveTo(x,y);g.lineTo(u,v);g.stroke()};
+    const spots=j=>[-1,1].flatMap(d=>{const yy=d<0?y-h-r-j*h*.8:y+r+j*h*.8;return[x+r,x-ww/2,x-r-ww,mid_,x+r+30,x+r+70].map(a=>[a,yy])}),thin=()=>{const [u,v]=foot_(p);if(full)for(let i=0;i<=12;i++)mark(x+(u-x)*i/12,y+(v-y)*i/12);g.strokeStyle=o.page?'#8f8f8f':small?C.soft:col;g.lineWidth=small?.7:1;g.beginPath();g.moveTo(x,y);g.lineTo(u,v);g.stroke()};
     /* on a small screen the place that covers the fewest lines, near the dot when it can, and no thin line passes another dot. Never on the touched dot: it is the first in taken */
-    let p,cost=1e9,far=0;if(small){const try_=(q,c,j)=>{if(c>=cost||!free(...q,ww,h)||j&&!open_(q))return;lines.forEach(t=>{if(on([t],...q,ww,h))c++});if(c<cost){cost=c;p=q;far=j}};at.forEach((q,i)=>try_(q,i*.1,0));if(must)for(let j=1;j<(must>1?7:3);j++)spots(j).forEach(q=>{const [u,v]=foot_(q);let c=5+3*j+Math.abs(u-x)/30;for(let i=2;i<=12;i++)if(dots.some(d=>Math.hypot(d[0]-x,d[1]-y)>9&&Math.hypot(x+(u-x)*i/12-d[0],y+(v-y)*i/12-d[1])<7)){c+=25;break}try_(q,c,j)});if(far)thin()}
+    let p,cost=1e9,far=0;const into=big&&o.page&&n.needs.length+(n.wants||[]).length;if(small||o.page){const try_=(q,c,j)=>{if(c>=cost||!free(...q,ww,h)||j&&!open_(q)||o.page&&must<2&&on(lines,...q,ww,h))return;lines.forEach(t=>{if(on([t],...q,ww,h))c++});if(c<cost){cost=c;p=q;far=j}};at.forEach((q,i)=>try_(q,i*.1+(into&&(i===1||i===5||i===7)?6:0),0));if(must)for(let j=1;j<(must>1?7:3);j++)spots(j).forEach(q=>{const [u,v]=foot_(q);let c=5+3*j+Math.abs(u-x)/30;for(let i=2;i<=12;i++)if(dots.some(d=>Math.hypot(d[0]-x,d[1]-y)>9&&Math.hypot(x+(u-x)*i/12-d[0],y+(v-y)*i/12-d[1])<7)){c+=25;break}try_(q,c,j)});if(far)thin()}
     else{p=at.find(q=>free(...q,ww,h));for(let j=1;must&&!p&&j<7;j++)if(p=spots(j).find(q=>free(...q,ww,h)&&open_(q)))thin()}
-    if(!p&&must>small){
-      if(!p){const last=[mid_,small&&y-h-r<0?y+r:Math.max(0,Math.min(H-foot-h,y-h-r))];p=[...at,last].find(q=>within(...q,ww,h)&&!on(named,...q,ww,h)&&!(small&&on(taken.slice(0,1),...q,ww,h)))||(named.length?null:last)}}
+    if(!p&&must>(small||o.page)){
+      if(!p){const last=[mid_,small&&y-h-r<0?y+r:Math.max(0,Math.min(H-foot-h,y-h-r))];p=[...at,last].find(q=>within(...q,ww,h)&&!on(named,...q,ww,h)&&!((small||o.page)&&on(taken.slice(0,1),...q,ww,h)))||(named.length?null:last)}}
     if(!p)return;
     named.push([...p,ww,h]);taken.push([...p,ww,h]);g.lineJoin='round';g.lineWidth=4;g.strokeStyle='#fff';g.textBaseline='alphabetic';const b=p[1]+s*.98;g.font=`${big?700:600} ${s}px Besley,Georgia,serif`;g.strokeText(t,p[0]+2,b);g.fillStyle=col;g.fillText(t,p[0]+2,b);if(yr){g.font=`400 ${s*.8}px "Public Sans",Arial,sans-serif`;g.strokeText(yr,p[0]+8+w,b);g.fillStyle=C.soft;g.fillText(yr,p[0]+8+w,b)}return 1};
   const draw=()=>{queued=false;if(!g||!el.isConnected&&!L)return;g.setTransform(k,0,0,k,0,0);g.clearRect(0,0,W,H);taken=[];named=[];lines=[];dots=[];
@@ -445,30 +501,30 @@ function tree(o){
     g.font=`400 ${small?11.5:13}px "Public Sans",Arial,sans-serif`;let end=left-6;g.textBaseline='alphabetic';TICKS.forEach(([y,t])=>{const i=A.findIndex(n=>n.y>=y);if(i<0)return;const x=left+(L.P[i][0]-left)*z+ox;if(x<left||x>W-2)return;const w=g.measureText(t).width;g.fillStyle=C.soft;if(x<end+10||x+w>W)return;g.fillText(t,x,H-5);g.fillRect(x,H-foot+1,1,5);end=x+w});
     g.save();g.beginPath();g.rect(left-5,0,W,H-foot);g.clip();
     const s=sel&&!sel.gh?sel:null,lit=new Map,put=(i,v)=>{if(!lit.has(i)&&!A[i].off)lit.set(i,v)},r0=R*Math.min(2.2,Math.sqrt(z)),far=(L.P[A.length-1][0]-left)*cut+left;
-    A.forEach((n,i)=>{if(n.off||L.P[i][0]>far)return;const x=X(n),y=Y(n);if(in_(x,y))dot(x,y,r0,sel||one()?C.dot:'#8d8d8d')});
+    A.forEach((n,i)=>{if(n.off||L.P[i][0]>far)return;const x=X(n),y=Y(n);if(in_(x,y))dot(x,y,r0,o.page&&s?'#dedede':sel||one()?C.dot:'#8d8d8d')});
     if(one())A.forEach((n,i)=>{if(n.off||!mine(n)||L.P[i][0]>far)return;const x=X(n),y=Y(n);if(in_(x,y))form(x,y,Math.max(small?3.1:3.9,r0*1.25),sel?'#777':C.ink)});
     if(cut<1){g.restore();names();return}
     if(o.big)seenG().forEach(n=>{const p=spotG(n);if(in_(...p))gem(p,small?3.6:4.6)});
-    if(s){const way=el.way&&el.way[0]===s?el.way:null;
+    if(s&&o.page)own(s);else if(s){const way=el.way&&el.way[0]===s?el.way:null;
       /* a small screen says less at once: a line and a name for the three followers that the sentence names (more of them when the chart is closer), a darker dot for the others, and no web of the earlier steps. While the way back to fire is told, that way alone */
       const led=led_(s).filter(n=>!n.off),few=small?way?[]:led.slice(0,Math.round(3*z)):led;
       if(small)led.forEach(n=>dot(X(n),Y(n),r0*1.3,'#777'));else up(s).forEach(i=>{const n=A[i];if(!n.off)n.needs.forEach(p=>{if(!A[p].off)join(A[p],n,C.ink,.7,way?.1:.13)})});
-      few.forEach(n=>{if(s.kids.includes(n.i)){join(s,n,C.ink,1.1,small?.8:.5);put(n.i,'led')}});if(!way)few.forEach(n=>{if(s.wished.includes(n.i)){join(s,n,C.want,1.3,small?.9:.75,[5,4]);put(n.i,'wish')}});
+      few.forEach(n=>{if(s.kids.includes(n.i)){join(s,n,C.ink,1.1,small?.8:.5);put(n.i,'led')}});if(!way)few.forEach(n=>{if(s.wished.includes(n.i)){join(s,n,C.want,1.8,.95,[5,4]);put(n.i,'wish')}});
       if(!way)s.wants.forEach(i=>{if(!A[i].off){join(A[i],s,C.want,2.2,1,[6,4]);put(i,'want')}});s.needs.forEach(i=>{if(!A[i].off){join(A[i],s,C.ink,2.2);put(i,'need')}});if(!way)besides(s).forEach(({n})=>{if(!n.off){join(n,s,C.ink,1);put(n.i,'led')}});
       if(way)way.forEach((n,i)=>{if(way[i+1]&&!n.off&&!way[i+1].off){join(way[i+1],n,'#fff',6);join(way[i+1],n,C.fire,small?2.6:3.4)}});
       if(el.told)el.told.forEach((n,i,L)=>{if(L[i+1])join(L[i+1],n,C.fire,small?2.4:2.8)});
       up(s).forEach(i=>{const n=A[i];if(!n.off&&!lit.has(i))dot(X(n),Y(n),r0*1.15,'#777')});
       lit.forEach((v,i)=>dot(X(A[i]),Y(A[i]),v==='need'||v==='want'?(small?4:5):small?2.8:3.6,v==='want'||v==='wish'?C.want:C.ink,v==='want'));
       if(way)way.forEach(n=>dot(X(n),Y(n),small?4.4:6,C.fire));dot(X(s),Y(s),small?7:9,'#fff');dot(X(s),Y(s),small?5.6:7.5,C.fire);
-      hold(way||[s,...[...s.needs,...s.wants].map(i=>A[i])]);if(small&&!way)hold(few,3);if(in_(X(s),Y(s)))name(s,X(s),Y(s),1,2,C.fire);
+      hold(way||[s,...[...s.needs,...s.wants].map(i=>A[i])]);if(!way)hold(few.slice(0,12),small?3:6);if(in_(X(s),Y(s)))name(s,X(s),Y(s),1,2,C.fire);
       /* beside the name of a thing that gave a shared need: what it did for that need. Only where there is room */
       const tag=n=>{const x=small||way?null:kinds(s).find(x=>x.n===n&&x.need)||besides(s).find(x=>x.n===n);return !x?'':n===x.need.better?x.need.did:n===x.need.G[0]?'gave it first':''};
-      const say=(L,must)=>[...new Set(L)].forEach(n=>{if(!n.off&&n!==s&&in_(X(n),Y(n)))name(n,X(n),Y(n),0,must,C.ink,tag(n))});if(way)say([way.at(-1),...way],2);else{const K=kinds(s);say([...K.filter(x=>x.need),...K.filter(x=>!x.need)].map(x=>x.n),2);say(besides(s).map(x=>x.n),1);say(s.wants.map(i=>A[i]),2);say(few,small?1:0)}}
+      const say=(L,must)=>[...new Set(L)].forEach(n=>{if(!n.off&&n!==s&&in_(X(n),Y(n)))name(n,X(n),Y(n),0,must,C.ink,tag(n))});if(way)say([way.at(-1),...way],2);else{const K=kinds(s);say([...K.filter(x=>x.need),...K.filter(x=>!x.need)].map(x=>x.n),2);const was=named.length;say(besides(s).map(x=>x.n),1);/* on a small screen a name beside it takes the place of the last follower */const more=small?named.length-was:0;say(s.wants.map(i=>A[i]),2);say(few.slice(0,Math.max(0,few.length-more)),small?1:0)}}
     if(sel&&sel.gh){const at=spotG(sel);g.setLineDash([6,5]);g.lineWidth=2.2;g.strokeStyle=C.never;sel.needs.forEach(p=>{if(!A[p].off)curve(X(A[p]),Y(A[p]),...at)});if(sel.r&&!sel.r.off)curve(...at,X(sel.r),Y(sel.r));g.setLineDash([]);sel.needs.forEach(p=>{if(!A[p].off)dot(X(A[p]),Y(A[p]),5,C.ink)});if(sel.r)dot(X(sel.r),Y(sel.r),5,C.ink);gem(at,9,1);name(sel,...at,1,2);[...sel.needs.map(p=>A[p]),...(sel.r?[sel.r]:[])].forEach(n=>{if(!n.off)name(n,X(n),Y(n),0,2)})}
     const known=KNOWN.filter(mine);if(!sel)hold(known,3);if(!sel)known.forEach(n=>{const x=X(n),y=Y(n);if(in_(x,y)&&name(n,x,y,0,0)&&!one())dot(x,y,small?3:4,C.ink)});
     if(z>1.6&&!hot&&!(small&&sel)){const most=Math.round((small?7:12)*z**.8);let got=0;A.filter(n=>!n.off&&mine(n)&&!lit.has(n.i)&&n!==sel&&(sel||!KNOWN.includes(n))&&in_(X(n),Y(n))).sort((a,b)=>b.kids.length-a.kids.length).some(n=>{if(name(n,X(n),Y(n),0,0)){got++;if(!one())dot(X(n),Y(n),small?3:4,sel?'#777':C.ink)}return got>=most})}
     if(hot&&!hot.gh){dot(X(hot),Y(hot),small?7:9,'#fff');dot(X(hot),Y(hot),small?5.4:7,hot===s?C.fire:C.ink)}
-    g.restore();names()};
+    g.restore();names();if(head)sides(s)};
   /* the rows' names stand still at the left while the chart moves under them */
   const names=()=>{g.fillStyle='#fff';g.fillRect(0,0,left-5,H-foot);D.rows.forEach(([t],r)=>{const [y,h]=L.lane[r],a=Math.max(0,y*z+oy),b=Math.min(H-foot,(y+h)*z+oy);if(b-a<13)return;if(r&&a>0){g.fillStyle=C.hair;g.fillRect(0,Math.round(a),left-5,1)}g.fillStyle=C.ink;g.font=`600 ${small?12.5:15}px "Public Sans",Arial,sans-serif`;g.textBaseline='middle';g.fillText(t,0,(a+b)/2+1);g.textBaseline='alphabetic'})};
   const soon=()=>{if(!queued){queued=true;requestAnimationFrame(draw)}};
@@ -500,7 +556,7 @@ function tree(o){
   /* It is drawn before anything is waited for: the page has its true height at once, so that Back finds its place. The names are drawn again when their letters arrive. */
   el.start=()=>{if(!el.isConnected)return;size();const F=['600 14px Besley','400 13px "Public Sans"'];if(!F.every(f=>document.fonts.check(f)))Promise.all(F.map(f=>document.fonts.load(f))).then(()=>el.isConnected&&soon()).catch(()=>{});
     if(!o.draw||calm()){draw();return}const t0=performance.now(),go=t=>{cut=Math.max(0,Math.min(1,(t-t0)/900));if(!el.isConnected)return;draw();if(cut<1)requestAnimationFrame(go)};cut=0;requestAnimationFrame(go)};
-  el.light=n=>{sel=n;hot=null;tip.hidden=true;if(o.slot)o.slot().innerHTML='';if(g)draw()};el.soon=()=>{tip.hidden=true;hot=null;soon()};el.again=()=>{const h=!tip.hidden&&tip.classList.contains('held')&&hot;size();tip.hidden=true;draw();if(h)card(h,1)};
+  el.light=n=>{sel=n;if(o.page&&g)relay();hot=null;tip.hidden=true;if(o.slot)o.slot().innerHTML='';if(g)draw()};el.soon=()=>{tip.hidden=true;hot=null;soon()};el.again=()=>{const h=!tip.hidden&&tip.classList.contains('held')&&hot;size();tip.hidden=true;draw();if(h)card(h,1)};
   /* how close, and which point of the whole chart stands in the middle, as parts of its width and height: the same on every screen */
   el.view=()=>g&&z>1.01?[z.toFixed(2),((W-left-10)/2-ox)/z/(W-left-10),((H-foot)/2-oy)/z/(H-foot)].map((x,i)=>i?x.toFixed(3):x).join():'';
   el.see=v=>{[z,ox,oy]=[1,0,0];if(v){z=Math.max(1,Math.min(14,v[0]));ox=(W-left-10)*(.5-v[1]*z);oy=(H-foot)*(.5-v[2]*z)}clamp();tip.hidden=true;hot=null;draw()};
@@ -530,7 +586,7 @@ const steps_=n=>{if(n.way!==undefined)return n.way;if(!FAR.has(n.i)||n.off)retur
 /* what the sentence names of it. "Blown glass, which needed glass, which needed a kiln" loses the bare second glass, and "making fire at will, which needed fire" is only fire; of a way with more than seven steps it leaves out the middle and says "further back". What needed a thing needed all that the thing needed, so both stay true */
 const said_=W=>{const S=[];W.forEach((n,k)=>{if(!(S.length&&k<W.length-1&&stems(n).size&&[...stems(n)].every(x=>stems(S.at(-1)).has(x))))S.push(n)});if(S.length>2&&says(S.at(-2)).split(' ').includes(says(BACK)))S.splice(-2,1);return S.length>8?[...S.slice(0,6),null,...S.slice(-2)]:S};
 /* the words of a thing inside a sentence: "a kiln", "blown glass", "the web". By rule or by hand, from tree/says.txt (tools/tree/says.py) */
-const says=n=>{const c=D.says[n.i];return typeof c==='string'?c:['','','a ','an ','the '][c]+(c?n.name[0].toLowerCase()+n.name.slice(1):n.name)}, upper=t=>t.replace(/^./,x=>x.toUpperCase());
+const says=n=>{const c=D.says[n.i];return typeof c==='string'?c:['','','a ','an ','the '][c]+(c?n.name[0].toLowerCase()+n.name.slice(1):n.name)}, upper=t=>t.replace(/^./,x=>x.toUpperCase()), NUM=k=>'no one two three four five six seven eight nine ten eleven twelve'.split(' ')[k]||String(k);
 /* the nearest relatives of a thing: what came from the same earlier things. A parent with few children says more than one with many; then the same field counts, and the time */
 const kin=n=>{const own=new Set([n.i,...n.needs,...n.wants]),S=new Map,add=(p,k,f)=>{const L=A[p][k],v=f/Math.log2(2+L.length);L.forEach(i=>{const m=A[i];if(own.has(i)||m.off&&!n.off)return;const o=S.get(i)||{n:m,v:m.f===n.f?.25:0,top:0};o.v+=v;if(v>o.top){o.top=v;o.w=(k==='kids'?'Also needed ':'Also wanted because of ')+says(A[p])+'.'}S.set(i,o)})};
   n.needs.forEach(p=>add(p,'kids',1));n.wants.forEach(p=>add(p,'wished',.7));
@@ -541,9 +597,9 @@ let shown=null,turnOf=0;
 /* what came of a thing, the most needed first */
 const led_=n=>[...new Set([...n.kids,...n.wished])].map(i=>A[i]).sort((a,b)=>b.kids.length-a.kids.length);
 /* a thing and its links, said as one sentence: the same two kinds of link as the lines of the chart */
-const nears=n=>{const K=kinds(n),G=K.filter(x=>x.t==='g').map(x=>to_(x.n)),N_=[...K.filter(x=>x.t==='-').map(x=>to_(x.n)),...shares(n).map(need_)];return [N_.length&&'needed '+joined(N_),G.length&&'grew out of '+joined(G)].filter(Boolean).join(' and ')};
+const nears=n=>{const K=kinds(n),G=Object.entries(ASIDE).map(([t,w])=>[w,K.filter(x=>x.t===t).map(x=>to_(x.n))]).filter(x=>x[1].length),N_=[...K.filter(x=>x.t==='-').map(x=>to_(x.n)),...shares(n).map(need_)];return [N_.length&&'needed '+joined(N_),...G.map(([w,L])=>w+' '+joined(L))].filter(Boolean).join(' and ')};
 const tells=n=>{const near=n.needs.map(i=>A[i]),wish=n.wants.map(i=>A[i]),K=led_(n),few=K.slice(0,3),m=K.length-few.length;
-  return `<a href="${href(n)}">${esc(upper(says(n)))}</a> ${near.length?nears(n):'is where the tree starts'}${wish.length?`. People wanted it because of ${joined(wish.map(to_))}`:''}.${few.length?` It led to ${m?few.map(to_).join(', ')+` and ${m} more`:joined(few.map(to_))}.`:' Nothing that we know of came of it.'+(K=>K.length?` Its nearest relatives are ${joined(K.map(k=>to_(k.n)))}.`:'')(kin(n).filter(k=>!k.far).slice(0,3))}`};
+  return `<a href="${href(n)}">${esc(upper(says(n)))}</a> ${near.length?nears(n):'is where the tree starts'}${wish.length?`. People wanted it because of ${joined(wish.map(to_))}`:''}.${few.length?` It led to ${m?few.map(to_).join(', ')+` and ${m} more`:joined(few.map(to_))}.`:' We have not linked anything later to it yet.'+(K=>K.length?` Its nearest relatives are ${joined(K.map(k=>to_(k.n)))}.`:'')(kin(n).filter(k=>!k.far).slice(0,3))}`};
 /* the front page says one way back to fire as one sentence, with the same way in red on the chart under it */
 const sentence_=W=>{const S=said_(W);let back=false;return `<h1 class="say${S.length>9?' long':S.length>6?' mid':''}">${S.map((n,k)=>{if(!n){back=true;return''}const v=k&&S[k-1]&&S[k-1].needs.includes(n.i)?verb(S[k-1],n):'needed',j=back?' and, further back, ':k===0?'':k===1?` ${v} `:`, which ${v} `;back=false;return `<span style="--k:${k}">${j}<a href="#i/${n.id}"${n===BACK?' class="last"':''}>${esc(k?says(n):upper(says(n))).replace(/^(an?) /i,'$1&nbsp;')}</a></span>`}).join('')}.</h1>`};
 const figure=(n,lazy)=>`<figure class="face">${lazy?img(n):img(n).replace(' loading="lazy"','')}<figcaption></figcaption></figure>`;
@@ -577,9 +633,9 @@ function home(mode='',n,was){const cols=TR.length>5?Math.ceil(TR.length/2):TR.le
   <div class="back"><div id="peekbox"></div>${key()}<div class="under-dot" id="dot"></div><p class="told" id="told"></p></div></div>
   <div id="whys"></div>
   ${TR.length?`<h2 class="take">Take a short trip</h2><p class="soft">What was it waiting for? Walk there, one stop at a time.</p><div class="tripbox"><div class="tours" style="--c:${cols}">${TR.map(tourCard).join('')}</div></div>`:''}
-  <div class="doors"><a href="stories/"><b>Read the stories</b><span>Nine stories, and a page each for things like the web, Git and MP3.</span></a><a href="game/"><b>Play: %GAME%</b><span>A small puzzle, new every day.</span></a><a href="#all" id="totree"><b>See the whole tree</b><span>The chart, as large as your screen. Touch any dot.</span></a></div></div></section>
+  <div class="doors"><a href="stories/"><b>Read the stories</b><span>Nine stories, and a page each for things like the web, Git and MP3.</span></a><a href="game/"><b>Play: %GAME%</b><span>A small puzzle, new every day.</span></a><a href="#all" id="totree"><b>See the whole tree</b><span>The chart, as large as your screen. Touch any dot.</span></a>${G.length?`<a href="#missed"><b>See what everyone missed</b><span>A Greek machine that came a thousand years too early, and ${G.length} things that could have come sooner.</span></a>`:''}</div></div></section>
   ${D.inside.length?`<section class="block"><div class="wrap"><h2>What is inside this?</h2><p class="soft">Open a thing and see how old each part of it is.</p><div class="chips big">${D.inside.slice(0,14).map(([i,c])=>`<a href="#inside/${A[i].id}">${esc(A[i].name)}<span>${c}</span></a>`).join('')}</div></div></section>`:''}
-  ${ghosts&&G.length?`<section class="gh block"><div class="wrap"><p class="never">Never built</p><h2>What everyone missed</h2><p class="soft">All the parts were there. Nobody there put them together, as far as we know.</p>${missList(G.slice(0,5))}<p style="margin-top:22px"><a class="go plain" href="#missed">All ${G.length} missed things</a></p></div></section>`:''}
+  ${ghosts&&G.length?`<section class="gh block"><div class="wrap"><p class="never">Never built</p><h2>What everyone missed</h2><p class="soft">All the parts were there. Nobody there put them together, as far as we know. One machine came a thousand years too early, and the page starts with it.</p>${missList(G.filter(g=>g.grp!=='f').slice(0,5))}<p style="margin-top:22px"><a class="go plain" href="#missed">See all of them</a></p></div></section>`:''}
   <section class="block"><div class="wrap"><h2>Follow a thread</h2><p class="soft">Each one is a few minutes, one step at a time.</p><div class="threads">${(wideOpen.has('threads')?D.threads:D.threads.slice(0,6)).map(t=>{const n=N.get(t.pic);return `<a class="thread" href="#thread/${t.id}">${n&&n.pic?img(n):band(t)}<div><h3>${esc(t.name)}</h3><p>${esc(t.tease)}</p></div></a>`}).join('')}</div><div style="margin-top:20px">${rest('threads',D.threads.length,wideOpen.has('threads')?D.threads.length:6)}</div></div></section>
   <section class="block"><div class="wrap"><h2>Pick a field</h2>${shelves(true)}</div></section>
   <section class="block"><div class="wrap"><h2>The longest waits</h2><p class="soft">These could have come much sooner than they did.</p><ul class="waits">${[...D.waits].sort((a,b)=>num(b[1])-num(a[1])).map(([i,y,t])=>`<li><a href="#i/${A[i].id}"><span class="yr">${y}<small>years</small></span><span><b>${esc(A[i].name)}</b><br>${esc(t)}</span></a></li>`).join('')}</ul><p style="margin-top:22px"><a class="go plain" href="#waits">All ${D.allwaits} waits</a></p></div></section>
@@ -602,22 +658,35 @@ function whole_(n){document.body.className='is-all';
   const pick=m=>{enter('all/'+m.id,near_(subject(),m));say(m);if(!m.gh&&!got[fid(m)])part(fid(m)).then(()=>{if((m.pic||m.draw)&&subject()===m.id&&$('#say'))$('#say').insertAdjacentHTML('afterbegin',img(m).replace(' loading="lazy"',''))}).catch(()=>{})},t=tree({big:true,draw:!still&&!n,pick});t.say=say;$('#big').append(t);trees=[t];
   $('#any').onclick=()=>{const B=A.filter(n=>n.y>1700&&!n.off);pick(B[Math.random()*B.length|0])};t.start();say(n)}
 const gcs=C=>`<div class="gcs">${C.slice(0,6).join('')}</div>${C.length>6?`<details><summary>${C.length-6} more</summary><div class="gcs">${C.slice(6).join('')}</div></details>`:''}`;
-const missList=L=>`<ul class="waits">${L.map(g=>`<li><a href="#missed/${g.id}"><span class="yr">${round(g.gap).toLocaleString('en-US')}<small>${g.gap===1?'year':'years'} missed</small></span><span><b>${esc(g.name)}</b><br>${esc(g.what)}<span class="never">Never built. Possible ${esc(low(/^\d|^AD/.test(g.short)?'About '+g.short:g.short)).replace(/ BC/g,'&nbsp;BC').replace(/AD /g,'AD&nbsp;')}</span></span></a></li>`).join('')}</ul>`;
+const missList=(L,more)=>`<ul class="waits">${L.map(g=>`<li><a href="#missed/${g.id}"><span class="yr">${round(g.gap).toLocaleString('en-US')}<small>${g.gap===1?'year':'years'} missed</small></span><span><b>${esc(g.name)}</b><br>${esc(g.what)}<span class="never">Never built. Possible ${esc(low(/^\d|^AD/.test(g.short)?'About '+g.short:g.short)).replace(/ BC/g,'&nbsp;BC').replace(/AD /g,'AD&nbsp;')}</span>${more?more(g):''}</span></a></li>`).join('')}</ul>`;
 const ghostCard=(g,t)=>`<div class="card gh ghost"><a class="main" href="#missed/${g.id}"><span class="never">Never built</span><h3>${esc(g.name)}</h3><p class="why">${esc(t)}</p></a></div>`;
 /* on a true page: what could have been made from this, and how much sooner this could have come */
 const could=n=>{const a=seenG().filter(g=>g.r===n),b=seenG().filter(g=>g.needs.includes(n.i)&&g.r!==n);return a.length+b.length?`<div class="gh ghosts ghost"><h2>What could have been</h2><p>This part is our own idea, not history.</p>${gcs([...a.map(g=>ghostCard(g,`Something like this was possible about ${years(round(g.gap))} sooner, in ${g.where}.`)),...b.map(g=>ghostCard(g,g.what))])}</div>`:''};
-function missed(){document.body.className='gh';$('#m').innerHTML=`<section class="gh block"><div class="wrap"><p class="never">Never built</p><h1 class="huge">What everyone missed</h1><p style="margin-top:10px;max-width:36em">None of these is history. They are our own idea: things that people could have made, because every part was there. The longest miss comes first.</p><p style="margin-top:10px">${sw()}</p>${ghosts?missList(G):'<p style="margin-top:16px">They are hidden now. The page shows true history only.</p>'}</div></section>`}
-async function miss(id,mine){const n=GM.get(id);if(!n)return missed();const M=await part('missed');if(!mine())return;const r=M.r[id],S=M.s,sure={high:'We are quite sure of this.',medium:'We are fairly sure of this.',low:'We are not sure of this.'},say=(h,L,g)=>L.length?`<dt>${h}</dt>${L.map(x=>`<dd>${esc(g?x:x[0])}${g?'':cites(S,x[1])}</dd>`).join('')}`:'';
+async function missed(mine){
+  const M=await part('missed'),[top,...early]=M.o;await Promise.all(M.o.filter(x=>x.i>=0).map(x=>part(fid(A[x.i]))));if(!mine())return;const S=M.s,by=k=>G.filter(g=>g.grp===k),wrong=by('f').sort((a,b)=>M.r[b.id].f[1]-M.r[a.id].f[1]),left=G.length-wrong.length;
+  /* one thing that somebody did build: its story, its picture when it has one, and its sources */
+  const real=(x,h)=>{const n=A[x.i],v=n.pic||n.draw;return `<div class="once"><${h}>${esc(x.h)}</${h}>${v?plate(n,v):''}<div>${x.p.map(p=>`<p>${esc(p[0])}</p>`).join('')}<p><a class="go plain" href="#i/${n.id}">Its page in the tree</a></p><details class="all"><summary>Where this comes from</summary>${cites(S,x.p.flatMap(p=>p[1]))}</details></div></div>`};
+  /* a short piece of the grid. Its picture is its own, or that of its record. The maker stands under the words, so that all headings of a row stand on one line */
+  const bit=x=>{const n=x.i<0?null:A[x.i],v=x.v||n&&(n.pic||n.draw),who=v?v.c.replace(/, (public domain|CC [^,]+), Wikimedia Commons$/i,''):'',by=v&&/^CC BY(-SA)? ([\d.]+)$/.exec(v.lic),law=!v?'':by?`, <a href="https://creativecommons.org/licenses/by${by[1]?'-sa':''}/${by[2]}/" target="_blank" rel="noopener">${v.lic}</a>, made smaller`:', '+(v.lic==='Public domain'?'public domain':esc(v.lic));return `<div class="bit">${v?`<figure>${img(n||{},v)}</figure>`:''}<p class="soft">${esc(x.w)}</p><h3>${esc(x.h)}</h3>${x.p.map(p=>`<p>${esc(p[0])}</p>`).join('')}<p class="unsure"><b>Not sure:</b> ${esc(x.q[0][0])}</p>${v?`<p class="by">Picture: ${esc(v.alt)}. <a href="${esc(v.u)}"${tab_(v.u)}>${esc(who)}</a>${law}.</p>`:''}${n?`<p><a class="go plain" href="#i/${n.id}">Its page in the tree</a></p>`:''}<details class="all"><summary>Where this comes from</summary>${cites(S,[...x.p.flatMap(p=>p[1]),...x.q[0][1]])}</details></div>`};
+  /* one group of ideas: the longest miss first, a few until they are asked for */
+  const group=(k,head,say,few)=>{const L=by(k),key='missed/'+k,F=wideOpen.has(key)?L:L.slice(0,few);return L.length?`<h2>${esc(upper(NUM(L.length)))} ${head}</h2><p class="soft">${say}</p>${missList(F,k==='h'?g=>`<span class="hint"><b>Hint:</b> ${esc(M.r[g.id].b[0])}</span>`:null)}${rest(key,L.length,F.length)}`:''};
+  document.body.className='gh';$('#m').innerHTML=`<section class="block mis"><div class="wrap"><h1 class="huge">What everyone missed</h1><p class="lead">Sometimes every part of an invention is there, and nobody puts the parts together. Here are ${left} things like that. But first, ${early.length?'some':'one'} that somebody did build.</p>
+  ${top?real(top,'h2'):''}
+  ${early.length?`<section class="early"><h2>Made earlier than the usual story says</h2><p class="soft">Each one is written down somewhere: by a museum, a historian, or somebody of the time. The usual story starts later, or somewhere else.</p><div class="bits">${early.map(bit).join('')}</div></section>`:''}
+  ${wrong.length?`<h2>${esc(upper(NUM(wrong.length)))} that we had wrong</h2><p class="soft">We looked again in December 2026. Somebody had made these already, earlier than we said.</p><ul class="waits">${wrong.map(g=>{const [i,y,t]=M.r[g.id].f;return `<li><a href="#i/${A[i].id}"><span class="yr">${yr(y)}</span><span><b>${esc(A[i].name)}</b><br>${esc(t)}</span></a></li>`}).join('')}</ul>`:''}
+  <div class="ours"><p class="never">Never built</p><p>None of these is history. They are our own idea: things that people could have made, because every part was there. In each list, the longest miss comes first.</p><p>${sw()}</p></div>
+  ${ghosts?group('h','with a hint','For these we found an older trace. It may be the same thing, or it may not. A hint is not proof.',6)+group('n','new ideas','We added these in December 2026. We looked for an older one of each and found none.',99)+group('','with no trace','We looked for an older one of each. We found none that holds.',6):'<p>They are hidden now. The page shows true history only.</p>'}</div></section>`}
+async function miss(id,mine){const n=GM.get(id);if(!n)return missed(mine);const M=await part('missed');if(!mine())return;const r=M.r[id],S=M.s,sure={high:'We are quite sure of this.',medium:'We are fairly sure of this.',low:'We are not sure of this.'},say=(h,L,g)=>L.length?`<dt>${h}</dt>${L.map(x=>`<dd>${esc(g?x:x[0])}${g?'':cites(S,x[1])}</dd>`).join('')}`:'';
   document.body.className='gh';const lab={attested:'Attested: it was there',there:'Attested: it had come this far',likely:'Likely, not proven'};
-  $('#m').innerHTML=`<section class="gh inv"><div class="wrap">${trail(n)}<div class="plate"><div><p class="never">Never built</p><h1${big_(n.name)}>${esc(n.name)}</h1></div></div><div class="strip" id="st"></div><div class="tale"><article class="mid gx"><p>It could have been made ${esc(low(r.w))}, in ${esc(n.where)}. Nobody there did, as far as we know.</p><p class="what">${esc(n.what)}</p>
+  $('#m').innerHTML=`<section class="gh inv"><div class="wrap">${trail(n)}<div class="plate"><div><p class="never">Never built</p><h1${big_(n.name)}>${esc(n.name)}</h1></div></div><div class="strip" id="st"></div><div class="tale"><article class="mid gx"><p>It could have been made ${esc(low(r.w))}, in ${esc(n.where)}. Nobody there did, as far as we know.</p><p class="what">${esc(n.what)}</p>${r.f?`<p class="note fixed"><b>We had this wrong.</b> ${esc(r.f[2])}<br><a href="#i/${A[r.f[0]].id}">${esc(A[r.f[0]].name)}</a></p>${cites(S,r.f[3])}`:''}
   <div class="gapline"><b>${esc(n.short)}</b><i>${years(round(n.gap))}</i><b>${esc(n.r?n.r.short:yr(n.ry))}</b><small>it was possible</small><small></small><small>${n.r?`<a href="#i/${n.r.id}" style="display:inline-block;padding:13px 0">${esc(n.r.name)}</a>`:'the real one came'}</small></div>
   ${r.t?`<p style="margin-top:22px"><a class="go" href="${esc(r.t)}">Try it</a></p>`:''}
   <h3>The one thing that was missing</h3><p>${esc(r.m)}</p>
   <h3>Was it better than what they had?</h3><p><b>${HOW[n.v]}</b></p>${r.v.map(v=>`<p>${esc(v[0])}</p>${cites(S,v[1])}`).join('')}
   <h3>What it might have changed</h3><p>${esc(r.i)} <span class="soft">This is our guess.</span></p>
-  <h3>What we know, and what we do not</h3><dl>${say('Attested',r.a)}${say('Likely',r.l)}${say('Our guess',r.g,1)}${say('What speaks against it',r.q)}</dl><p style="margin-top:14px"><b>${sure[r.h[0]]}</b> ${esc(r.h[1])}</p></article><div>
+  <h3>What we know, and what we do not</h3>${r.b?`<p class="hint"><b>A hint, not proof.</b> ${esc(r.b[0])}</p>${cites(S,r.b[1])}`:''}<dl>${say('Attested',r.a)}${say('Likely',r.l)}${say('Our guess',r.g,1)}${say('What speaks against it',r.q)}</dl><p style="margin-top:14px"><b>${sure[r.h[0]]}</b> ${esc(r.h[1])}</p></article><div>
   <div class="side was"><h2>What it needed</h2><p>All of these were real, and there in time. Follow them down to the first stone tools.</p>${r.n.map(([i,w,l,c])=>{const m=A[i];return `<div class="card">${m?`<a class="main" href="#i/${m.id}">${sign(m)}<p class="why">${esc(w)}</p></a>`:`<p>${esc(w)}</p>`}<span class="label">${lab[l]}</span>${cites(S,c)}</div>`}).join('')}</div>
-  <div class="side led" style="margin-top:52px"><h2>What really came</h2><p>The first one that we know of.</p>${n.r?card(n.r,r.r[0]+', '+r.r[1],S,r.r[2]):`<div class="card"><p>${esc(r.r[0]+', '+r.r[1])}</p>${cites(S,r.r[2])}</div>`}<details class="all"><summary>How we know that it works</summary>${cites(S,r.c)}</details></div></div></div>
+  <div class="side led" style="margin-top:52px"><h2>What really came</h2><p>The first one that we know of${r.f&&(!n.r||A[r.f[0]]!==n.r)?' in '+esc(r.r[1]):''}.</p>${n.r?card(n.r,r.r[0]+', '+r.r[1],S,r.r[2]):`<div class="card"><p>${esc(r.r[0]+', '+r.r[1])}</p>${cites(S,r.r[2])}</div>`}<details class="all"><summary>How we know that it works</summary>${cites(S,r.c)}</details></div></div></div>
   <div class="step"><a href="#missed"><small>Never built</small>What everyone missed</a></div></div></section>`;
   const t=tree({page:true,...touches('missed/'+n.id,n)});$('#st').append(t);trees=[t];t.start();t.light(n)}
 const num=s=>+s.replace(/,/g,'');
@@ -660,7 +729,7 @@ const trail=(n,r)=>{const f=(history.state||{}).from,x=N.get(f)||GM.get(f);retur
 /* a dot that is touched on the small chart of a page stands in the address behind the thing; a touch beside every dot takes it away again */
 const touches=(at,n)=>({self:n,pick:m=>enter(m===n?at:at+'/'+m.id,(history.state||{}).from),none:()=>enter(at,(history.state||{}).from)});
 /* nothing came of it: that is said, and the way goes on from here */
-const last_=(n,wished)=>`<div class="kin"><p>${wished?'Nothing that we know of was built on it. But it made people want other things: they stand below.':'Nothing that we know of came of it. Many good things are like that: they did their work and led to nothing new. It may also be that we have not found it yet.'}</p>${n.needs.length?`<h3>It was made from</h3>${rows(n.needs.map(i=>A[i]))}`:''}${(K=>K.length?`<h3>${K.every(k=>k.far)?'Made near it in time':'Its nearest relatives'}</h3>${rows(K.map(k=>k.n),K.map(k=>k.w))}`:'')(kin(n))}</div>`;
+const last_=(n,wished)=>`<div class="kin"><p>${NEEDS.some(d=>d.G.includes(n))?`Our links do not show yet which things used this one.${wished?' It did make people want something else, which stands below.':''}`:wished?'Nothing in this tree is linked to it as built on it. But it made people want other things: they stand below.':'Nothing in this tree is linked to it yet. That does not mean that nothing came of it: we may have missed it.'}</p>${n.needs.length?`<h3>It was made from</h3>${rows(n.needs.map(i=>A[i]))}`:''}${(K=>K.length?`<h3>${K.every(k=>k.far)?'Made near it in time':'Its nearest relatives'}</h3>${rows(K.map(k=>k.n),K.map(k=>k.w))}`:'')(kin(n))}</div>`;
 
 /* the model of a thing. First there is only its still picture; the viewer (see.js) and the model itself are fetched when it comes into view. Without them the picture stays */
 let viewer;
@@ -671,13 +740,31 @@ function turn_([file,shows]){
       See(d,`models/${file}.glb`,{label:shows+'. Drag it or use the arrow keys to turn it.',onready(){el.classList.add('on');$('#how').textContent='Drag it to turn it.'},onfail(){d.remove()}})}).catch(()=>{})},{rootMargin:'120px'}).observe(el)}
 /* the earlier things of a page: first what it needs itself, then each shared need with what gave it here, then what it grew out of */
 const by_=(d,n)=>[[d.G[0],'gave it first'],[d.better,d.did]].filter(([m])=>m&&m.i<n.i).map(([m,w])=>`<a href="#i/${m.id}">${esc(upper(says(m)))}</a> ${esc(w)} (${esc(brief(m))}).`).join(' ');
-const needs_=(n,r,S)=>{const K=kinds(n),c=x=>card(x.n,r.n[x.k][0],S,r.n[x.k][1]),G=K.filter(x=>x.t==='g');
-  return K.filter(x=>x.t==='-').map(c).join('')+shares(n).map(d=>`<div class="how"><h3>It needed ${need_(d)}</h3><p>Here it came from:</p>${K.filter(x=>x.need===d).map(c).join('')}<p>${by_(d,n)}</p></div>`).join('')+(G.length?`<div class="how"><h3>It grew out of</h3>${G.map(c).join('')}</div>`:'')};
+const needs_=(n,r,S)=>{const K=kinds(n),c=x=>card(x.n,r.n[x.k][0],S,r.n[x.k][1]),G=Object.entries(ASIDE).map(([t,w])=>[w,K.filter(x=>x.t===t)]).filter(x=>x[1].length);
+  return K.filter(x=>x.t==='-').map(c).join('')+shares(n).map(d=>`<div class="how"><h3>It needed ${need_(d)}</h3><p>Here it came from:</p>${K.filter(x=>x.need===d).map(c).join('')}<p>${by_(d,n)}</p></div>`).join('')+G.map(([w,L])=>`<div class="how"><h3>It ${w}</h3>${L.map(c).join('')}</div>`).join('')};
 /* the page of a shared need: what it is, who gives it, who needs it */
 async function need(id,mine){const d=NM.get(id);if(!d)return home();const P=await part('needs');if(!mine())return;const r=P.r[id],S=P.s,U=r.u.map(([i,w])=>({n:A[i],w}));document.body.className='';
+  if(d.prob){const back=N.get((history.state||{}).from);
+    $('#m').innerHTML=`<section class="inv"><div class="wrap">${back?`<p class="trail">You came from: <a href="${href(back)}">${esc(back.name)}</a></p>`:''}<div class="plate"><div><p class="yr">A problem that people had</p><h1${big_(d.name)}>${esc(upper(d.name))}</h1><p class="what">${esc(d.what)}</p>${cites(S,r.c)}</div></div>
+    <div class="side"><h2>How people solved it</h2><p>The oldest answer comes first.</p>${r.g.map(([i,w,c])=>card(A[i],w,S,c)).join('')}</div></div></section>`;return}
   $('#m').innerHTML=`<section class="inv"><div class="wrap"><div class="plate"><div><p class="yr">A shared need</p><h1${big_(d.name)}>${esc(upper(d.name))}</h1><p class="what">${esc(d.what)}</p>${cites(S,r.c)}</div></div>
   <div class="pair"><div class="side was"><h2>What gives it</h2><p>Any one of these will do. The oldest comes first.</p>${r.g.map(([i,w,c],k)=>card(A[i],(k?A[i]===d.better?`${upper(d.did)}. `:'':'Gave it first. ')+w,S,c)).join('')}</div>
   <div class="side led"><h2>What needs it</h2><p>${plural(U.length,'thing')} so far. Others need it too, but their links are not sorted yet.</p>${rows(U.map(u=>u.n),U.map(u=>u.w))}</div></div></div></section>`}
+/* the examples that had a page of their own once: words, picture and sources as they were */
+const egs_=(F,S)=>F?`<div class="egs"><h2>For example</h2>${F.map(([e,w,p,t,c,s,d,g,i])=>`<section id="eg-${i}"><h3>${esc(upper(e))}</h3><p class="yr">${esc(w)} · ${esc(p)}</p>${g?plate({},g):''}<p class="story">${esc(t)}${s?' '+esc(s):''}</p>${cites(S,[...c,...d])}</section>`).join('')}</div>`:'';
+/* an old address of such an example: the page says so in its first lines, and the button goes down to it */
+const sought_=(n,r)=>{const i=addr(hash()).s[1],e=i!==n.id&&(r.f||[]).find(x=>x[8]===i);return e?`<p class="eg">You looked for ${esc(e[0])}. It stands here as an example. <button class="go plain" onclick="document.getElementById('eg-${i}').scrollIntoView()">Read about it</button></p>`:''};
+/* a small game of ours about one thing: one sentence on its page, under what it is */
+const PLAY={'light-bulb':['What a light bulb needs','https://www.hopcade.com/g/what-a-light-bulb-needs','a small game that shows its parts and where each one came from']};
+const play_=n=>{const g=PLAY[n.id];return g?`<p class="gamesay">Play <a href="${g[1]}"${tab_(g[1])}>${esc(g[0])}</a>, ${esc(g[2])}.</p>`:''};
+/* what it is made from, and the problem that it answers: only for a thing that somebody has judged. made.py writes the lines; the cards further down say why, with their sources.
+   A part: [name, 0 a piece of it, 1 a tool or a way of working, 2 what it runs on, its need or 0, the thing or -1, the ways (the one used first, then the others by age), how many more ways stand on the page of the need, a condition] */
+const or_=(L,w)=>L.map(w).join(' <i>or</i> '), to1=([t,i])=>`<a href="#i/${A[i].id}">${esc(t)}</a>`;
+const part_=([t,,d,i,W,more,note])=>`<li><b>${d?`<a href="#need/${d}">${esc(t)}</a>`:i<0?esc(t):to1([t,i])}</b>${W.length?`<span>${W.length>1||more?`${to1(W[0])} in the first one built${W.length>1?', <i>or</i> '+or_(W.slice(1),to1):''}${more?`, <i>or</i> <a href="#need/${d}">${more} other ways to get it</a>`:''}`:to1(W[0])}${note?` <small>${esc(note)}</small>`:''}</span>`:''}</li>`;
+const made_=r=>{const j=r.j;if(!j)return'';const P=j.p||[],[F,T,R]=[0,1,2].map(k=>P.filter(p=>p[1]===k)),list=(h,L)=>L.length?`<h${h==='Made from'?2:3}>${h}</h${h==='Made from'?2:3}><ul>${L.map(part_).join('')}</ul>`:'';
+  const from=`${list('Made from',F)}${j.h?`<p>${esc(j.h)}</p>`:''}${list('Made with',T)}${list('Works with',R)}${j.o?`${P.length?'':'<h2>Made from</h2>'}<p class="soft">${esc(j.o)}</p>`:''}`;
+  const why=(j.q||[]).map(([d,w,O,Y])=>`<p>${esc(w)}</p>${O.length?`<p><b>Before it:</b> ${O.map(to1).join(', ')}.</p>`:'<p>We know of no older answer.</p>'}${Y.length?`<p><b>After it:</b> ${Y.map(to1).join(', ')}.</p>`:''}<p><a class="go plain" href="#need/${d}">All answers, the oldest first</a></p>`).join('');
+  return `<div class="mfrom">${from?`<div>${from}</div>`:''}${why?`<div class="why_"><h2>The problem it solves</h2>${why}</div>`:''}</div>`};
 const inv=async(id,mine)=>{
   const n=N.get(id);if(!n)return home();await part(fid(n));if(mine()){show(n);const z=rec(n).z;if(z)turn_(z)}};
 function show(n){
@@ -690,17 +777,23 @@ function show(n){
   const all=[...(X||[]).map(x=>[x[0],x[1]||[]]),['What it is',r.c],['When and where',r.d],...(r.s||[]).map(x=>[x[0],x[1]]),...(r.y?[['The wait',r.y[2]]]:[]),...(r.q||[]).map(x=>['Not settled',x[1]])].filter(x=>x[1].length),cnt=new Set(all.flatMap(x=>pairs(x[1]).map(p=>p[0]))).size;
   const tale=`${r.s?`<h2>The story</h2><p class="story">${esc(r.s.map(x=>x[0]).join(' '))}</p>`:''}${r.y?`<p class="note"><b>A wait of about ${r.y[0]} years.</b> ${esc(r.y[1])}</p>`:''}${r.q?`<p class="note"><b>Not settled.</b> ${esc(r.q.map(x=>x[0]).join(' '))}</p>`:''}<details class="all"><summary>Where this comes from: ${plural(cnt,'source')}</summary>${all.map(([h,c])=>`<h3>${esc(h)}</h3>${cites(S,c)}`).join('')}</details>`;
   const beside=`${r.i&&r.i.length>3?`<p class="within"><a class="go plain" href="#inside/${n.id}">What is inside this?</a></p>`:''}${(r.h||[]).map(chart).join('')}${(r.m||[]).map(m=>price(m,S)).join('')}${r.i&&r.i.length<4?`<div class="also"><h3>Inside it</h3><div class="chips">${r.i.map(([i])=>chip(A[i])).join('')}</div></div>`:''}${r.o?`<div class="also"><h3>You find it inside</h3><div class="chips">${r.o.map(([i])=>chip(A[i])).join('')}</div></div>`:''}${um.length?`<div class="also"><h3>The machines further down</h3><p>Follow its programs down and you come to these.</p><div class="chips">${um.slice(0,8).map(chip).join('')}</div>${um.length>8?`<details><summary style="min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:600">${um.length-8} more</summary><div class="chips">${um.slice(8).map(chip).join('')}</div></details>`:''}</div>`:''}`;
-  $('#m').innerHTML=`<section class="inv"><div class="wrap">${trail(n,r)}<div class="plate${n.pic||n.draw?' pic':''}${n.pic&&n.draw?' two':''}${X?' full':''}"><div><p class="yr">${esc(r.w)} · ${esc(r.p)}</p><h1${big_(n.name)}>${esc(n.name)}</h1><p class="what">${esc(X?X.map(x=>x[0]).join(' '):r.t)}</p></div>${n.pic&&n.draw?`<div class="both">${plate(n,n.pic)}${plate(n,n.draw)}</div>`:plate(n,n.pic||n.draw)}</div>
-  <div class="strip" id="st"></div>${key()}
+  $('#m').innerHTML=`<section class="inv"><div class="wrap">${trail(n,r)}<div class="plate${n.pic||n.draw?' pic':''}${n.pic&&n.draw?' two':''}${X?' full':''}"><div><p class="yr">${esc(r.w)} · ${esc(r.p)}</p><h1${big_(n.name)}>${esc(n.name)}</h1>${r.e?`<p class="eg">For example: ${esc(r.e)}.</p>`:''}${sought_(n,r)}<p class="what">${esc(X?X.map(x=>x[0]).join(' '):r.t)}</p>${play_(n)}</div>${n.pic&&n.draw?`<div class="both">${plate(n,n.pic)}${plate(n,n.draw)}</div>`:plate(n,n.pic||n.draw)}</div>
+  ${made_(r)}<div class="strip" id="st"></div>${key_(n)}
   <div class="pair kinds"><div class="side was"><h2>${full}What made it possible</h2>${u?(u===n.needs.length?'':`<p>Behind ${n.needs.length>1?'these':'this'} stand ${(u-n.needs.length).toLocaleString('en-US')} more.</p>`):'<p>This is where the tree starts.</p>'}${needs_(n,r,S)}
   ${wish.length?`<h2 class="want">${dashed}Why people wanted it</h2><p>It could have been ${{f:'found',t:'thought up'}[n.sort&&n.sort.l]||'built'} without ${wish.length===1?'this':'these'}, but here is the reason why somebody did.</p><div class="want">${wish.map(([i,w,c])=>card(A[i],w,S,c)).join('')}</div>`:''}${r.u?'<p class="soft" style="margin-top:22px;font-size:15px">Some links here have not been sorted yet: one or another may only say why people wanted it.</p>':''}</div>
-  <div class="side led"><h2>${full}What came of it</h2>${NEEDS.filter(d=>d.G.includes(n)).map(d=>`<p>It gives ${need_(d)}, which many things need.</p>`).join('')}${d?(d===kids.length?'':kids.length?`<p>${plural(kids.length,'thing')} directly, and ${(d-kids.length).toLocaleString('en-US')} more through ${kids.length===1?'it':'these'}.</p>`:''):last_(n,wished.length)}${top.map(k=>card(k.n,k.w,S,k.s)).join('')}${others(kids,top)}
-  ${wished.length?`<h2 class="want">${dashed}What people wanted because of it</h2><div class="want">${topw.map(k=>card(k.n,k.w,S,k.s)).join('')}${others(wished,topw)}</div>`:''}</div><article class="mid">${tale}</article><div class="beside">${beside}</div></div>
+  <div class="side led"><h2><i class="kind on"></i>What came of it</h2>${NEEDS.filter(d=>d.G.includes(n)).map(d=>`<p>It is one of ${d.G.length} things here that can give ${need_(d)}.</p>`).join('')}${d?(d===kids.length?'':kids.length?`<p>${plural(kids.length,'thing')} directly, and ${(d-kids.length).toLocaleString('en-US')} more through ${kids.length===1?'it':'these'}.</p>${onward(n)}<h3 class="direct">Straight from it</h3>`:''):last_(n,wished.length)}${top.map(k=>card(k.n,k.w,S,k.s)).join('')}${others(kids,top)}
+  ${wished.length?`<h2 class="want">${dashed}What people wanted because of it</h2><div class="want">${topw.map(k=>card(k.n,k.w,S,k.s)).join('')}${others(wished,topw)}</div>`:''}</div><article class="mid">${tale}${egs_(r.f,S)}</article><div class="beside">${beside}</div></div>
   ${n.needs.length?`<div class="road" id="road"></div>`:''}${could(n)}
   <div class="step">${pr?`<a href="#i/${pr.id}"><small>Just before</small>${esc(pr.name)}</a>`:'<span></span>'}<a href="#field/${fid(n)}" style="text-align:center"><small>Same field</small>${esc(D.fields[n.f][1])}</a>${nx?`<a href="#i/${nx.id}"><small>Just after</small>${esc(nx.name)}</a>`:'<span></span>'}</div></div></section>`;
   const t=tree({page:true,...touches('i/'+n.id,n)});$('#st').append(t);trees=[t];t.start();t.light(n);
-  word_(n);if(n.needs.length)way(n,'sp')}
+  word_(n);if(n.needs.length)way(n,'sp');reasons(n)}
 
+/* the ways onward, as steps one can read: each with its year, and on the first way the words that join it to the step before */
+const step_=(m,why)=>`<li><a href="#i/${m.id}"><span class="y">${esc(m.about?'about ':'')}${esc(low(m.short))}</span><b>${esc(m.name)}</b>${why?`<small>${esc(why)}</small>`:''}</a></li>`;
+const why_=(m,from)=>got[fid(m)]&&(rec(m).n[m.needs.indexOf(from.i)]||[])[0]||'';
+const onward=n=>{const {W,n:k}=ahead(n);if(!W.length)return'';const left=down(n).size-new Set([...W.flatMap(w=>w.L.map(m=>m.i)),...n.kids]).size;
+  return `<div class="on" id="on">${W.map((w,j)=>{const last=w.L.at(-1),more=down(last).size;return `${j?`<h3>${w.from===n?'Another way':`Also from ${esc(says(w.from))}`}</h3>`:''}<ol class="path${j?' thin':''}">${j?'':`<li class="self"><span class="y">${esc(n.about?'about ':'')}${esc(low(n.short))}</span><b>${esc(n.name)}</b></li>`}${w.L.map((m,i)=>step_(m,j?'':why_(m,i?w.L[i-1]:w.from))).join('')}${more?`<li class="more"><a href="#i/${last.id}">and ${more.toLocaleString('en-US')} more after that</a></li>`:''}</ol>`}).join('')}</div>`};
+const reasons=n=>{const {W}=ahead(n);if(!W.length)return;const F=[...new Set(W[0].L.map(fid))].filter(f=>!got[f]);if(F.length)Promise.all(F.map(part)).then(()=>{const e=$('#on');if(e&&shown_()===n)e.outerHTML=onward(n)}).catch(()=>{})}, shown_=()=>N.get(addr(hash()).s[1]);
 /* the way back, one layer under another */
 function way(n,k){
   const el=$('#road'),R=road(n,k),long=k==='lp';el.className='road'+(long?' long':'');
@@ -863,7 +956,7 @@ function titled(){const [a,b]=addr(cur).s,n=N.get(b),nm=a==='t'&&TM.has(b)?TM.ge
 async function route(anew){
   const h=hash(),{s:[a,b,c],v}=addr(h),was=seen[step],me=++turn,mine=()=>me===turn,page=FRONT.has(a)?'front':a==='all'?'all':(a==='i'||a==='missed')&&b?a+'/'+b:h,same=!anew&&drawn===page&&!!(trees[0]&&trees[0].see),dot=n=>n&&!n.off&&(!n.gh||ghosts)?n:null,n=dot(N.get(b)||GM.get(b));
   cur=h;busy=true;clearTimeout(late);if(!same)trees=[];if(was)only=was.only;
-  try{if(FRONT.has(a)){const m=n&&!n.gh?a:'';same?front(m,n,was):home(m,n,was)}else if(a==='all')same?trees[0].say(n):whole_(n);else if(same);else if(a==='i')await inv(b,mine);else if(a==='thread')await thread(b,mine);else if(a==='t')trip(b,c);else if(a==='time')time(+b||0);else if(a==='fields')fields();else if(a==='field')await field(b,mine);else if(a==='inside')await inside(b,mine);else if(a==='need')await need(b,mine);else if(a==='waits')await waits(mine);else if(a==='find'){home();setTimeout(open)}else if(a==='missed')b?await miss(b,mine):missed();else home();if(mine())drawn=page}
+  try{if(FRONT.has(a)){const m=n&&!n.gh?a:'';same?front(m,n,was):home(m,n,was)}else if(a==='all')same?trees[0].say(n):whole_(n);else if(same);else if(a==='i')await inv(b,mine);else if(a==='thread')await thread(b,mine);else if(a==='t')trip(b,c);else if(a==='time')time(+b||0);else if(a==='fields')fields();else if(a==='field')await field(b,mine);else if(a==='inside')await inside(b,mine);else if(a==='need')await need(b,mine);else if(a==='waits')await waits(mine);else if(a==='find'){home();setTimeout(open)}else if(a==='missed')await(b?miss(b,mine):missed(mine));else home();if(mine())drawn=page}
   catch(e){if(mine()){drawn='';trees=[];plain(0,'This part did not load','Check the connection, then try again.','<p style="margin-top:20px"><button class="go" onclick="route()">Try again</button></p>')}}
   if(!mine())return;backTo(a);titled();
   /* the chart as it was: how close, where, and the card of the touched dot */
@@ -890,15 +983,16 @@ const off=(a,b)=>{if(Math.abs(a.length-b.length)>2)return 9;let p=[...Array(b.le
 /* 2: the whole word is there; 1: a word begins with it */
 const word=(t,q)=>{let i=t.indexOf(q),b=0;while(i>=0){if(!i||!/[a-z0-9]/.test(t[i-1])){if(!/[a-z0-9]/.test(t[i+q.length]||' '))return 2;b=1}i=t.indexOf(q,i+1)}return b};
 const flat=s=>fold(s).replace(/(\w)-(?=\w)/g,'$1');
-const ready=()=>{const W=got.words,X=got.names;if(W&&!W.f)W.f=W.map(x=>[fold(x[0]),fold(x[1]),fold(x[2])]);if(X&&!X.f)X.f=X.map(x=>[fold(x),flat(x)])};
+const ready=()=>{const W=got.words,X=got.names;if(W&&!W.f)W.f=W.map(x=>[fold(x[0]),fold(x[1]),fold(x[2]),fold((x[5]||[]).join(' | '))]);if(X&&!X.f)X.f=X.map(x=>[fold(x),flat(x)])};
 /* the small words, which the words to search leave out: they never decide */
 const SMALL=new Set('a an and as at by for from in is it its of on one or that the to was were which with'.split(' '));
 function look1(q){
   const W=got.words,X=got.names,all=q.split(/\s+/).filter(Boolean),ts=(L=>L.length?L:all)(all.filter(t=>!SMALL.has(t))),yr=/^\d{3,4}$/.test(q)?+q:null,O=[],tell=(l,g,t)=>{const i=l.split(' ').findIndex(x=>x.startsWith(t));return i<0?'':g.split(' ')[i]};
   ready();
-  A.forEach(n=>{let s=0,why='';const p=word(n.k,q);
-    if(n.k===q)s=100;else if(yr&&n.y===yr)s=90;else if(p)s=(n.k.startsWith(q)?72:66)+p*4;else if(all.length>1&&W&&word(W.f[n.i][2],q))s=64;      /* a name that the thing had before */
-    else{let m=0;for(const t of ts){let v=0,h;if(h=word(n.k,t))v=34+h*5;else{if(W){const f=W.f[n.i];if(h=word(f[1],t))v=16+h*6;else if(h=word(f[0],t))v=14+h*6;else if(h=word(f[2],t)){v=6+h*6;why=tell(f[2],W[n.i][2],t)}}
+  A.forEach(n=>{let s=0,why='',e;const p=word(n.k,q);
+    if(n.k===q)s=100;else if(yr&&n.y===yr)s=90;else if(p)s=(n.k.startsWith(q)?72:66)+p*4;else if(W&&W[n.i][5]&&(e=word(W.f[n.i][3],q))){s=60+e*4;why=W[n.i][5].find(x=>word(fold(x),q))}      /* its example by name: Wikipedia, the Walkman */
+    else if(all.length>1&&W&&word(W.f[n.i][2],q))s=64;      /* a name that the thing had before */
+    else{let m=0;for(const t of ts){let v=0,h;if(h=word(n.k,t))v=34+h*5;else{if(W){const f=W.f[n.i];if(h=word(f[3],t)){v=30+h*5;why=W[n.i][5].find(x=>word(fold(x),t))}else if(h=word(f[1],t))v=16+h*6;else if(h=word(f[0],t))v=14+h*6;else if(h=word(f[2],t)){v=6+h*6;why=tell(f[2],W[n.i][2],t)}}
       if(!v&&X){const f=X.f[n.i];if(h=Math.max(word(f[0],t),word(f[1],t))){v=h*5;why=tell(f[0],X[n.i],t)||tell(f[1],X[n.i],t)}}}
       if(!v){m=-1;break}m+=v}
       if(m>0)s=m/ts.length;if(m<0&&q.length>3&&n.k.includes(q))s=20}

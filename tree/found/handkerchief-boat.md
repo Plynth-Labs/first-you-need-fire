@@ -31,27 +31,33 @@ sources:
 - ["Sammlung von Natur- und Medicin- … Geschichten, January 1724, page 116", "https://archive.org/details/s1id13657570/page/n847", "The boat from the handkerchief, by another eyewitness"]
 ---
 # The boat that came out of a handkerchief
-Description: In 1718 a man in Leipzig took a folded leather boat from under his coat and blew it up. It is the earliest pocket boat of this kind that we have found.
+Description: A blow-up leather boat that folded into a pocket was shown in Leipzig in 1718. It is the earliest of its kind that we have found.
 
-On a Tuesday and a Wednesday in July 1718, people in Leipzig stood around garden ponds and by the river Pleisse to watch a man with a boat. He was said to be a tailor. The boat was made of leather, and it was not there yet.
+This was a blow-up boat for one or two people, made of thin leather, that you could fold up and carry in your clothes. It was shown in Leipzig in 1718 and again in 1724, more than a century before the rubber boats that [usually start the story](https://en.wikipedia.org/wiki/Inflatable_boat).
 
-A Hamburg newspaper told its readers what happened next. "This man brought out his boat, folded, from under his coat, and then blew it up with air, so that it took its shape and could carry two people on the water at once." [q1] He could move it forward, backward and sideways. Then he left for Dresden. It was said that he wanted to show it to the king.
+In July 1718 a man, said to be a tailor, tried it on garden ponds and on the river Pleisse. "This man brought out his boat, folded, from under his coat, and then blew it up with air, so that it took its shape and could carry two people on the water at once," [q1] a Hamburg newspaper wrote.
 
-In January 1724 a boat like it was back in Leipzig, this time with a Frenchman and his wife. A handbill invited people to a garden on Friday the 28th, at three in the afternoon. The boat could be carried in a small handkerchief, it promised, and as for the price, "it is left to everyone's generosity and pleasure to give what he will." [q2]
-
-A large crowd came. One man who was there writes that the Frenchman "pulled the machine out of a handkerchief, as he had promised." [q3] It was a ring of thin leather with a valve.
+In January 1724 a boat like it was back, with a Frenchman and his wife. It was a ring of oiled leather with a valve, and a small leather seat in the middle. He "pulled the machine out of a handkerchief, as he had promised," [q3] wrote one man who was there.
 
 [picture]
 
-The engineer Jacob Leupold was there too, and looked at the machine closely. The man blew it up with his mouth, "for which he needed quite a while." [q4] What followed is the scene in the picture. "Then his wife sat down in it, and had two small short oars in her hands, and a little flag was tied to the side. So she went up and down and across the pond, fired pistols, and had her fun." [q5]
+The engineer Jacob Leupold was there too. The man blew it up with his mouth, "for which he needed quite a while." [q4] What followed is the scene in the picture. "Then his wife sat down in it, and had two small short oars in her hands, and a little flag was tied to the side. So she went up and down and across the pond, fired pistols, and had her fun." [q5]
 
-Her legs hung over the ring, and her shoes often dipped into the water. Leupold thought the thing was dangerous, because wind and waves could roll it like a ball. But he noted that it earned "a handsome sum of money in a few hours." [q6]
+## Why did nothing come of it?
 
-Today the story of the blow-up boat [usually starts around 1840](https://en.wikipedia.org/wiki/Inflatable_boat), with rubber. Its best-known early boat is [Peter Halkett's](https://en.wikipedia.org/wiki/Halkett_boat), which could be worn as a cloak and was tried on the Thames in 1844. The tailor's boat is 126 years older.
+It was not quite lost. Newspapers wrote about it, and Leupold printed it with a drawing in 1726. But nobody we know of turned it into a useful boat.
 
-The idea did not come from nothing. Floats of blown-up skin are far older, and Leupold himself drew a skin boat from South America beside the Frenchman's. The other eyewitness calls the boat an imitation of those. What is new to us is a boat that one person could fold up, carry in his clothes, and blow up at the water. A later traveler was already known: an American writer told of [a man who crossed the Schuylkill about 1777](https://www.inventionandtech.com/node/86647) in a leather boat from his pocket.
+Leupold gives some reasons. It took a long time to blow up. That was not because pumps did not exist: bellows were already ancient, but he used his mouth. Getting in and out was dangerous, and wind and waves could roll it like a ball. And it already made money as a show. The handbill left the price "to everyone's generosity and pleasure," [q2] and the couple earned "a handsome sum of money in a few hours." [q6]
 
-AI agents found the two shows on December 27, 2026. We had started with a folding boat in Hamburg in 1808 and looked for something older. We do not know whether the tailor and the Frenchman were one man, or who sewed the leather. We found nobody who tells the Leipzig shows as part of this history.
+Was it also too early, before anybody needed it? Partly, we think, but that is our guess. The handbill did name a use: crossing rivers, marshes, ponds, even arms of the sea. What happened later fits the idea, though. In 1844 [Peter Halkett](https://en.wikipedia.org/wiki/Halkett_boat) made a blow-up boat of rubber cloth that could be worn as a cloak. It had a small bellows in its pocket and was full in three or four minutes. The British navy called it extremely clever and saw no general use for it. Selling it for fishing and duck shooting failed. Only explorers in the far north of Canada really wanted one. A better boat, 126 years later, still had trouble finding people who needed it.
+
+## Did anybody know this already?
+
+Parts of it, yes. Floats of blown-up skin are ancient, and Leupold himself drew a skin boat from South America beside the Frenchman's. His book is well known, and its picture has been shown in [a library's online gallery](https://www.eisenbibliothek.ch/en/research/favorite/episode1.html). An American writer told of [a man who crossed the Schuylkill about 1777](https://www.inventionandtech.com/node/86647) in a leather boat from his pocket.
+
+What we have not found is anybody who tells the Leipzig shows as part of the history of the blow-up boat. That does not prove that nobody has. We could not search most modern books and journals, above all the German ones.
+
+AI agents found the two shows on December 27, 2026. We had started with a folding boat in Hamburg in 1808 and looked for something older. We do not know whether the tailor and the Frenchman were one man, or who sewed the leather.
 
 ## How we know
 

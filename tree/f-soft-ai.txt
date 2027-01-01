@@ -4,7 +4,7 @@
 =| mcculloch-1943 | neural events and the relations among them can be treated by means of propositional logic
 d| mcculloch-1943 | Vol. 5, pp. 115-133 (1943)
 d| mcculloch-1943 | University of Chicago, Chicago, U.S.A.
-s| At 12, Walter Pitts read the three volumes of Principia Mathematica in three days and found mistakes in them. | nautilus-pitts | For three days he remained in the library until he had read each volume cover to cover—nearly 2,000 pages in all—and had identified several mistakes
+s| Friends told the story that, at 12, Walter Pitts spent three days in a library reading Principia Mathematica. | nautilus-pitts | For three days he remained in the library until he had read each volume cover to cover—nearly 2,000 pages in all—and had identified several mistakes | w:Walter Pitts | Friends of Pitts told the story that, at age 12, Pitts spent three days in a library reading
 s| Walter Pitts was a runaway who slipped into lectures at the University of Chicago. | nautilus-pitts | working a menial job and sneaking into Russell's lectures
 s| Warren McCulloch, who wanted to describe the brain in logic, took him into his home. | nautilus-pitts | trying to model the brain with a Leibnizian logical calculus | nautilus-pitts | invited the teen to live with him and his family
 s| McCulloch was 42 when he met Pitts, and lived on whiskey and ice cream. | nautilus-pitts | lived on whiskey and ice cream and never went to bed before 4 a.m.
@@ -27,11 +27,13 @@ s| The machine would need enough memory and enough speed. | turing-1950 | Of cou
 s| The answers were to be typed, so that a voice could not help the questioner. | turing-1950 | In order that tones of voice may not help the interrogator the answers should be written
 s| He gave a number for that time: after five minutes of questions, an average questioner would have no more than a 70 percent chance of a right guess. | turing-1950 | an average interrogator will not have more than 70 per cent chance of making the right identification after five minutes of questioning
 ?| In the first game the questioner must tell a man from a woman. Readers still differ on how the later test of passing for a person follows from it. | turing-1950 | The object of the game for the interrogator is to determine which of the other two is the man and which is the woman | w:Turing test | While there is some debate regarding whether the "Standard Interpretation" is that described by Turing or, instead, based on a misreading of his paper
-<| turing | One machine that can copy any other can play the game with nothing new but a program. | turing-1950 | This special property of digital computers, that they can mimic any discrete-state machine, is described by saying that they are universal machines | turing-1950 | it is unnecessary to design various new machines to do various computing processes
+p| 1 idea
 <| computer | The machine that plays the game is an electronic computer, and the question arose because such machines had appeared. | turing-1950 | has been aroused by a particular kind of machine, usually called an "electronic computer" or "digital computer."
+<| helped by: turing | One machine that can copy any other can play the game with nothing new but a program. | turing-1950 | This special property of digital computers, that they can mimic any discrete-state machine, is described by saying that they are universal machines | turing-1950 | it is unnecessary to design various new machines to do various computing processes
 
-@soft-machine-translation | Georgetown-IBM translation experiment | 1954 | January 1954 | New York | soft | A computer turns a few chosen Russian sentences into English, with 250 words and six rules.
+@soft-machine-translation | Machine translation by fixed rules | 1954 | January 1954 | New York | soft | A computer turns a few chosen Russian sentences into English, with 250 words and six rules.
 a| Russian into English
+e| the Georgetown-IBM experiment
 =| hutchins-2004 | a small-scale experiment of just 250 words and six 'grammar' rules | hutchins-2004 | restricted to those which were idiomatic for the selected sentences only
 x| The Georgetown-IBM experiment was a show in which a computer translated more than sixty Russian sentences into English. | w:Georgetown–IBM experiment | was an influential demonstration of machine translation | w:Georgetown–IBM experiment | completely automatic translation of more than sixty Russian sentences into English
 x| Russian was chosen because the American government worried that it knew too little of what went on in the Soviet Union. | hutchins-2004 | For obvious political reasons Dostert decided that the demonstration should translate from Russian into English | hutchins-2004 | the lack of knowledge about activities in the Soviet Union was already a major concern in US government circles
@@ -43,11 +45,14 @@ s| A day later it stood on the front page of the New York Times. | hutchins-2004
 s| Georgetown University and the computer maker IBM did it together. | hutchins-2004 | a collaboration of IBM and Georgetown University
 s| An operator who typed the Russian in English letters fed the machine. | hutchins-2004 | a girl operator typed out on a keyboard the following Russian text in English characters
 s| Money for more work came easily, but ten years later the results had disappointed. | hutchins-2004 | Sponsorship and funding of MT research in the following years were more liberal | hutchins-2004 | The results in the next 10 years were inevitably disappointing
-<| computer | A computer did the translating, doing its sums with thousands of vacuum tubes. | weaver-1949 | it was very natural for W.W. to think, several years ago, of the possibility that such computers be used for translation
-<| secret-code-breaking | It treated Russian as English hidden in code, and code breaking showed how to find the hidden words. | weaver-1949 | I say "This is really written in English, but it has been coded in some strange symbols.
+p| 2
+<| any-computer: stored-program | A computer did the translating, doing its sums with thousands of vacuum tubes. | weaver-1949 | it was very natural for W.W. to think, several years ago, of the possibility that such computers be used for translation | w:Manchester Baby | describing that computer architecture, still used in almost all computers
+<| data-in: tabulator | The small dictionary was fed to the computer on punched cards. | w:Georgetown–IBM experiment | Vocabulary was punched onto punch cards
+<| helped by: secret-code-computer | It treated Russian as English hidden in code, and code breaking showed how to find the hidden words. | weaver-1949 | I say "This is really written in English, but it has been coded in some strange symbols.
 
-@soft-logic-theorist | Logic Theorist, an early AI program | 1956 | 1955 to 1956 | Santa Monica, California | soft | A program finds proofs in logic, step by step, by trying what looks promising.
+@soft-logic-theorist | Program that proves theorems | 1956 | 1955 to 1956 | Santa Monica, California | soft | A program finds proofs in logic, step by step, by trying what looks promising.
 a| A program that proves theorems
+e| the Logic Theorist
 =| rand-p868 | the logic theory machine - capable of discovering proofs for theorems in symbolic logic | rand-p868 | relies heavily on heuristic methods similar to those that have been observed in human problem-solving activity
 x| The Logic Theorist was a computer program that found proofs for statements in mathematics. | w:Logic Theorist | a program that could prove mathematical theorems
 x| Its makers wanted to show that a computer can solve hard problems that are not sums with numbers, by trying things out somewhat as people do. | norman-lt | demonstrating that a computer could discover problem solutions in a complex nonnumerical domain by heuristic search that used humanoid heuristics
@@ -60,11 +65,13 @@ s| The first version ran on people: Allen Newell, Herbert Simon and Clifford Sha
 s| Of the first 52 theorems in a famous book of logic, it proved 38. | norman-lt | It proved 38 of the first 52 theorems in Principia Mathematica.
 s| For one of them it found a better proof than the book. | norman-lt | surpassed its inventors' expectations by finding a new and better proof
 ?| Many call it the first artificial intelligence program, but that was argued about then and still is. Arthur Samuel's checkers program was learning at about the same time. | popsci-lt | Many have called the Logic Theorist the first AI program, though that description was debated then-and still is today | sutton-samuel | His first learning program was completed in 1955 | shrager-lt | he also built arguably the first machine learning program
+p| 2
 <| boolean | The program worked on statements that are true or false, written as symbols in the way Boole's algebra of logic does. | norman-lt | They decided to write a program that could prove theorems in the propositional calculus
-<| computer | It was written as a program for JOHNNIAC, an early electronic computer built by RAND. | popsci-lt | written into a program for JOHNNIAC, an early computer built by RAND
+<| any-computer: stored-program | It was written as a program for JOHNNIAC, an early electronic computer built by RAND. | popsci-lt | written into a program for JOHNNIAC, an early computer built by RAND | w:JOHNNIAC | is an early computer built in 1953 by the RAND Corporation | w:JOHNNIAC | based on the von Neumann architecture
 
-@soft-ai-named | Dartmouth workshop, where AI got its name | 1956 | 1955 to 1956 | Hanover, New Hampshire | soft | Four researchers ask for a summer of study, and give the subject a name: artificial intelligence.
+@soft-ai-named | Artificial intelligence (the field) | 1956 | 1955 to 1956 | Hanover, New Hampshire | soft | Four researchers ask for a summer of study, and give the subject a name: artificial intelligence.
 a| The summer that named it
+e| the Dartmouth workshop
 =| dartmouth-1955 | A PROPOSAL FOR THE DARTMOUTH SUMMER RESEARCH PROJECT ON ARTIFICIAL INTELLIGENCE
 x| The Dartmouth workshop was a meeting, not a machine: a few scientists came together in the summer of 1956 to talk about machines that think. | w:Dartmouth workshop | was a 1956 summer workshop widely considered to be the founding event of artificial intelligence as a field | w:Dartmouth workshop | clarify and develop ideas about thinking machines
 x| They wanted to find out how a machine could use language and solve problems that only people could solve then. | dartmouth-1955 | how to make machines use language, form abstractions and concepts, solve kinds of problems now reserved for humans
@@ -78,10 +85,13 @@ s| They wrote that the speed and memory of machines might fall short, but that t
 s| They asked the Rockefeller Foundation for money. A faculty member with no other support was to get a salary of $1200. | dartmouth-1955 | The Rockefeller Foundation is being asked to provide | dartmouth-1955 | Salaries of $1200 for each faculty level participant who is not being supported by his own organization
 s| The proposal says that Nathaniel Rochester and another engineer designed the IBM 701. | dartmouth-1955 | He and another engineer were jointly responsible for the design of the IBM Type 701
 ?| The name is usually said to come from the summer meeting, but it already stands in the proposal of August 1955. | sep-ai | the term 'artificial intelligence' was coined there | dartmouth-1955 | August 31, 1955
-<| computer | The plan was to program an electronic computer so that it copies whatever a thinking machine could do. | dartmouth-1955 | If a machine can do a job, then an automatic calculator can be programmed to simulate the machine.
-<| soft-brain-cell-logic | One of the questions for that summer was how a net of model brain cells could form an idea. | dartmouth-1955 | How can a set of (hypothetical) neurons be arranged so as to form concepts ... Pitts and McCulloch, Minsky, Rochester and Holland, and others
+p| 0 idea
+<| made for: stored-program | The plan was to program an electronic computer so that it copies whatever a thinking machine could do. | dartmouth-1955 | If a machine can do a job, then an automatic calculator can be programmed to simulate the machine. | w:Manchester Baby | describing that computer architecture, still used in almost all computers
+<| helped by: soft-brain-cell-logic | One of the questions for that summer was how a net of model brain cells could form an idea. | dartmouth-1955 | How can a set of (hypothetical) neurons be arranged so as to form concepts ... Pitts and McCulloch, Minsky, Rochester and Holland, and others
 
-@soft-learning-draughts | A program that learns checkers | 1955 | First learned 1955, paper 1959 | United States | soft | A program can learn to play better checkers than the man who wrote it.
+@soft-learning-draughts | Game program that learns by playing | 1955 | First learned 1955, paper 1959 | United States | soft | A program can learn to play better checkers than the man who wrote it.
+a| A program that learns checkers
+e| a checkers program from 1955
 =| samuel-1959 | better game of checkers than can be played by the person who wrote the program
 x| Samuel's checkers program is a computer program that plays checkers, a board game in which you jump over pieces to take them. | sutton-samuel | Samuel first wrote a checkers-playing program | w:Checkers | mandatory captures by jumping over opponent pieces
 x| People had to tell a computer every small step, which was slow and costly; Samuel asked how a computer could learn to do without that. | samuel-1959 | a time-consuming and costly | w:Machine learning | Paraphrasing Arthur Samuel (1959), the question is: How can computers learn to solve problems without being explicitly programmed
@@ -97,8 +107,9 @@ s| Arthur Samuel did it in his spare time. | samuel-1959 | his spare time to the
 s| He chose checkers because the rules are simpler than those of chess, so he could work on the learning. | sutton-samuel | He chose to study checkers instead of chess because its relative simplicity made it possible to focus more strongly on learning.
 s| His idea seems to have come from Claude Shannon, who wrote in 1950 that a chess program might improve its play by changing its own scoring rule. | sutton-history | it might be able to to improve its play by modifying this function on-line
 ?| Samuel wrote that it played better than the man who wrote it. A later textbook says only that its best method approached better-than-average play. | samuel-1959 | learn to playa better game of checkers than can be played by the person who wrote the program | sutton-samuel | Samuel's checkers player using the generalization learning method approached "better-than-average" play
-<| computer | The program ran on an electronic computer, and its writer said that such machines were able enough for the job. | samuel-1959 | We have at our command computers with adequate data-handling
-<| tape-recorder | The board positions that it learned were kept on magnetic tape. | samuel-1959 | they are then merged with those on the "memory tape" and a new memory tape is produced
+p| 2
+<| any-computer: stored-program | The program ran on an electronic computer, and its writer said that such machines were able enough for the job. | samuel-1959 | We have at our command computers with adequate data-handling | w:Manchester Baby | describing that computer architecture, still used in almost all computers
+<| lasting-data: in-out-computer-tape | Magnetic tape keeps the boards that the program has learned. | samuel-1959 | they are then merged with those on the "memory tape" and a new memory tape is produced
 
 @soft-resolution | Resolution, a rule for proofs by computer | 1965 | January 1965 | Illinois and Texas | soft | One single rule, made for machines and not for people, is enough to prove whatever follows in basic logic.
 a| One rule for all proofs
@@ -113,8 +124,9 @@ t| thought
 s| A proof for people goes in steps small enough to be seen as right at a glance. | robinson-1965 | to be apprehended as correct by a human being in a single intellectual act
 s| Alan Robinson saw that a computer does not need small steps. | robinson-1965 | the traditional limitation on the complexity of inference principles is no longer very appropriate
 W| 35 | The mathematics was there in 1930. Used just as it stood, it made a computer try far too many cases. | sep-reasoning | Herbrand's theorem (Herbrand 1930) assures us | sep-reasoning | a direct implementation of ground resolution using Herbrand's theorem requires the generation of a vast number of ground terms making this approach hopelessly inefficient
-<| computer | The rule was shaped to be worked through by a computer step by step, not read by a person. | robinson-1965 | it is machine-oriented, rather than
+p| 1 idea
 <| boolean | It builds on logic written as symbols that are true or false, and joins two older steps of it in one. | robinson-1965 | the process of truth-functional analysis of the results of such substitutions
+<| made for: stored-program | The rule was shaped to be worked through by a computer step by step, not read by a person. | robinson-1965 | it is machine-oriented, rather than | w:Manchester Baby | describing that computer architecture, still used in almost all computers
 
 @soft-fuzzy-logic | Fuzzy logic | 1965 | 1964 to 1965 | Berkeley, California | soft | A thing can belong to a group a little, a lot or fully, with a number from 0 to 1.
 a| A little bit true
@@ -130,7 +142,8 @@ t| thought
 s| Lotfi Zadeh studied big systems, and found that exact mathematics did not fit them well. | zadeh-1980 | complex systems cannot be dealt with effectively by the use of conventional approaches
 s| He knew that the word fuzzy would cause trouble. | zadeh-1980 | the adjective 'fuzzy' would create some problems because it is both pejorative and unscientific
 ?| Critics said it was only probability in disguise. Zadeh answered that it is a richer language for things that are not sharply defined. | zadeh-1980 | Some allege that it is merely a disguised form of the theory of subjective probability | zadeh-1980 | a much more expressive mathematical language and a much more flexible logic
-<| boolean | It keeps the algebra of true and false, but lets a thing belong a little, with a number from 0 to 1. | zadeh-1980 | the analytical tools based on set theory and two-valued logic are all that are needed
+p| 0 idea
+<| grew out of: boolean | It keeps the algebra of true and false, but lets a thing belong a little, with a number from 0 to 1. | zadeh-1980 | the analytical tools based on set theory and two-valued logic are all that are needed
 
 @soft-many-layer-learning | Layers that learn in Kyiv | 1965 | 1965, eight layers by 1971 | Kyiv, Ukraine | soft | A net grows layer by layer, and keeps only the cells that help.
 =| ivakhnenko-1971 | Only those elements whose performance indices exceed the threshold at that layer are allowed to pass to the next layer.
@@ -139,10 +152,12 @@ d| schmidhuber-2014 | A paper of 1971 already described a deep GMDH network with
 d| ivakhnenko-1971 | Institute of Cybernetics, Ukrainian Academy of Sciences, Kiev, Ukraine
 s| Alexey Ivakhnenko, who first wrote of it with his colleague Lapa, took the idea from plant breeding, where many seeds are sown and only the best plants are kept. | ivakhnenko-1971 | the extension to cybernetics of the principle of selection of plants and animals | ivakhnenko-1971 | a large number of plants are sown which may have this property | schmidhuber-2014 | (GMDH) (Ivakhnenko and Lapa, 1965
 s| A researcher who wrote a history of the field thinks that these were perhaps the first deep learning systems of their kind. | schmidhuber-2014 | were perhaps the first DL systems of the Feedforward Multilayer Perceptron type
-<| neural-net | It is an older learning net of simple switches, built up with more layers. | ivakhnenko-1971 | using a multilayered perceptron-type network structure | ivakhnenko-1971 | the perceptron must have at least four layers
+<| neural-net | It is an older learning net built up layer by layer, in which each cell is a simple formula called a polynomial. | ivakhnenko-1971 | using a multilayered perceptron-type network structure | ivakhnenko-1971 | the perceptron must have at least four layers | a-g-ivakhnenko-885 | Thresholds are employed at each layer in the network to identify those polynomials which best fit into the desired hypersurface.
 <| correlation | It keeps only the numbers that go up and down together with the answer. | ivakhnenko-1971 | let us choose only those 14 arguments which have the strongest correlations with the output variable
 
-@soft-expert-system | DENDRAL, a program that knows chemistry | 1965 | from 1965 | Stanford, California | soft | A program works out the shape of a molecule with the rules of thumb of expert chemists.
+@soft-expert-system | Expert system (program with expert rules) | 1965 | from 1965 | Stanford, California | soft | A program works out the shape of a molecule with the rules of thumb of expert chemists.
+a| DENDRAL, a program that knows chemistry
+e| DENDRAL
 =| nlm-dendral | DENDRAL made successive inferences about the type and arrangement of atoms in order to identify the compound
 x| DENDRAL is a computer program that finds out how the atoms in an unknown substance are arranged. | nlm-dendral | the elucidation of the molecular structure of unknown organic compounds | nlm-dendral | successive inferences about the type and arrangement of atoms
 x| First an instrument breaks the substance into pieces and sorts them by weight, and the program starts from that list. | nlm-dendral | Using the fragmentation pattern of ions produced by bombarding molecules with electrons in a mass spectrometer as entry data | w:Mass spectrometry | then separated according to their mass-to-charge ratio
@@ -154,11 +169,15 @@ t| made
 s| It began with Mars: Joshua Lederberg had to plan a machine that could look for signs of life there. | nlm-dendral | a computer-controlled mass spectrometer capable of analyzing the Martian surface for signs of life
 s| With him worked Edward Feigenbaum, a computer scientist, Carl Djerassi, a chemist, and Bruce Buchanan, who drew the rules out of long talks with experts. | nlm-dendral | Edward A. Feigenbaum, and chemistry professor Carl Djerassi | nlm-dendral | Bruce Buchanan and others in Stanford's computer science department distilled these rules | nlm-dendral | from extended interviews with Lederberg and other experts in their respective fields
 s| In the end it was quicker than an expert, and about as accurate. | nlm-dendral | the program performed this task with greater speed than an expert spectrometrist, and with comparable accuracy
-<| soft-ai-named | It took the ideas of artificial intelligence, which had been tried on games like chess, and put them to real work. | nlm-dendral | from the realm of chess and other strictly controlled settings in which they had been formulated during the 1950s
+p| 3
 <| mass-spectrometer | It works from the broken pieces of a molecule, which the instrument for weighing atoms has sorted by weight. | nlm-dendral | Using the fragmentation pattern of ions produced by bombarding molecules with electrons in a mass spectrometer as entry data
+<| any-computer: stored-program | A computer goes through the possible shapes, one after the other. | w:Dendral | the name of the computer software expert system that it produced | w:Manchester Baby | describing that computer architecture, still used in almost all computers
+<| program-language: soft-lisp | The rules of the chemists were written down in the language Lisp. | w:Dendral | It was written in the Lisp programming language
+<| helped by: soft-ai-named | It took the ideas of artificial intelligence, which had been tried on games like chess, and put them to real work. | nlm-dendral | from the realm of chess and other strictly controlled settings in which they had been formulated during the 1950s
 
-@soft-eliza | ELIZA, an early chatbot | 1966 | January 1966 | Massachusetts, US | soft | A program answers what you type like a listening therapist, and understands none of it.
+@soft-eliza | Chatbot (program that chats) | 1966 | January 1966 | Massachusetts, US | soft | A program answers what you type like a listening therapist, and understands none of it.
 a| A program that listens
+e| ELIZA
 =| weizenbaum-1966 | just as one would to a psychiatrist | weizenbaum-1966 | maintains the illusion of understanding with so little machinery
 x| ELIZA is a chatbot, a computer program that holds a conversation with you in writing. | w:ELIZA | ELIZA was one of the first chatbots | w:ELIZA | ELIZA simulated conversation
 x| Joseph Weizenbaum made it to study how people and machines talk with each other. | w:ELIZA | Weizenbaum intended the program as a method to explore communication between humans and machines
@@ -170,11 +189,15 @@ t| made
 s| It looks for a key word, turns the sentence round and gives it back. | weizenbaum-1966 | the identification of key words, (2) the discovery of minimal context, (3) the choice of appropriate transformations
 s| A therapist was a clever choice, because a therapist may act as if he knows nothing of the world. | weizenbaum-1966 | free to assume the pose of knowing almost nothing of the real world
 s| Weizenbaum's own secretary is said to have asked him to leave the room so that she could talk to it alone. | w:ELIZA | Weizenbaum's own secretary reportedly asked Weizenbaum to leave the room so that she and ELIZA could have a real conversation.
+s| ELIZA was already holding talks in March 1965, and the paper about it came out in January 1966. | ai-and-society-s-890 | in the March 22, 1965, MIT archive version, the human responds to ELIZA’s “I AM SORRY TO HEAR YOU ARE DEPRESSED”
+p| 3
 <| time-sharing | The program ran inside a time-sharing system, where one big computer serves many people at once. | weizenbaum-1966 | ELIZA is a program operating within the MAC time-sharing system at MIT | weizenbaum-1966 | may be "time-sharing" the system with him
-<| typewriter | The talk went over a typewriter joined to the computer: people typed, and the computer wrote back. | weizenbaum-1966 | typed on the typewriter and respond by writing
+<| type-in: typewriter | The talk went over a typewriter joined to the computer: people typed, and the computer wrote back. | weizenbaum-1966 | typed on the typewriter and respond by writing
+<| any-computer: machines-no-valves | The program ran on an IBM 7094, a big computer with transistors. | w:ELIZA | wrote ELIZA in MAD-SLIP for CTSS on an IBM 7094 | w:IBM 7090 | is a second-generation transistorized version of the earlier IBM 709 vacuum-tube mainframe computer
 
-@soft-thinking-robot | Shakey the robot | 1969 | 1966 to 1972 | Menlo Park, California | soft | A robot on wheels looks at a room, makes a plan and pushes blocks about.
+@soft-thinking-robot | Robot that makes its own plans | 1969 | 1966 to 1972 | Menlo Park, California | soft | A robot on wheels looks at a room, makes a plan and pushes blocks about.
 a| A robot that makes plans
+e| Shakey
 =| sri-shakey | Shakey could perform tasks that required planning, route-finding, and the rearranging of simple objects
 x| Shakey was a robot that could move about, with cameras and touch sensors, and a big computer outside it did the thinking. | chm-shakey | Shakey was a mobile robot with cameras and touch sensors, controlled by a large remote computer
 x| It was no practical helper; it was good for trying out how a machine can see, plan and find its way. | chm-shakey | Although not a practical tool, it led to advances in AI techniques, including visual analysis, route finding | chm-shakey | make plans, and take actions. That makes them ideal for testing many AI concepts
@@ -187,13 +210,18 @@ t| made
 s| It was the first robot that moved about and reasoned about what it did. | chm-shakey | was the first mobile robot to reason about its actions
 s| Its brain was a big computer that stood somewhere else. | chm-shakey | controlled by a large remote computer
 s| Its makers were sure that small, strong computers would come, and learned to write the programs in the meantime. | nilsson-shakey | Technology will sooner or later provide us with such small but powerful computers in any case
-<| soft-resolution | To make a plan, the robot proves step by step that the plan reaches its goal, using the one rule for proofs. | nilsson-shakey | uses the QA3 resolution
+p| 5
 <| soft-guided-search | The robot found its way with this method, which tries first whatever seems to lead towards the goal. | sri-75 | uses the A* navigation algorithm designed for Shakey
-<| tv | The robot saw through a television camera. | nilsson-shakey | It carries a vidicon television camera and optical range-finder
-<| radio | The computer was too big to carry, so orders and pictures went between it and the robot by radio. | nilsson-shakey | are sent over two special radio links
+<| radio-link: radio | The computer was too big to carry, so orders and pictures went between it and the robot by radio. | nilsson-shakey | are sent over two special radio links
+<| camera-tube | A television camera on the robot looks at the room. | nilsson-shakey | It carries a vidicon television camera and optical range-finder
+<| any-computer: machines-no-valves | A big computer with transistors stood in another place and did the thinking. | nilsson-shakey | interfacing with the SDS 940 computer | w:SDS 940 | Transistor based custom 24-bit CPU
+<| motor | Two electric motors turn the wheels, one on each side. | nilsson-shakey | independently driving a wheel on either side of the vehicle ... In addition to the drive motors, there are motors to control the camera
+<| helped by: soft-resolution | To make a plan, the robot proves step by step that the plan reaches its goal, using the one rule for proofs. | nilsson-shakey | uses the QA3 resolution
+<| helped by: tv | The robot saw through a television camera. | nilsson-shakey | It carries a vidicon television camera and optical range-finder
 
-@soft-block-talk | SHRDLU, a program that understands English | 1971 | January 1971 | Massachusetts, US | soft | You type plain English, and a program moves toy blocks and answers questions about them.
+@soft-block-talk | Program that follows plain English orders | 1971 | January 1971 | Massachusetts, US | soft | You type plain English, and a program moves toy blocks and answers questions about them.
 a| Talking about toy blocks
+e| SHRDLU
 =| winograd-1971 | We can give it instructions to manipulate toy objects, interrogate it about the scene
 x| SHRDLU is an early computer program that a person could talk with by typing ordinary English. | w:SHRDLU | is an early natural-language understanding computer program | winograd-1971 | accepts information in normal English dialog
 x| It knew only a make-believe box of blocks, cones and balls, which it moved when told to. | w:SHRDLU | a simplified "blocks world", essentially a virtual box filled with different blocks | w:SHRDLU | instructs SHRDLU to move various objects around in the "blocks world" containing various basic objects such as blocks, cones and balls
@@ -201,12 +229,14 @@ x| The world was that small for a reason: its maker believed that a computer can
 d| winograd-1971 | Date Issued January 1, 1971
 d| winograd-1971 | Computer Science and Artificial Intelligence Lab (CSAIL)
 t| made
-s| Terry Winograd believed that a computer must understand its subject before it can use language. | winograd-1971 | a computer cannot deal reasonably with language unless it can "understand" the subject it is discussing
+s| Terry Winograd believed that a computer must understand its subject before it can use language. He made SHRDLU in 1970. | winograd-1971 | a computer cannot deal reasonably with language unless it can "understand" the subject it is discussing | mit-csail-916 | SHRDLU, a natural language processing system created by Terry Winograd in 1970.
 s| So he gave it one small subject to know well: what a simple robot with one hand and one eye needs to know. | winograd-1971 | a detailed model of the knowledge needed by a simple robot having only a hand and an eye
 s| The world of SHRDLU, as the program was called, was so small that about 50 words could describe it. | w:SHRDLU | SHRDLU's world is so simple that the entire set of objects and locations could be described by including as few as 50 words
 s| When it did not follow, it asked. | winograd-1971 | asking for clarification when its heuristic programs cannot understand a sentence
 s| The program first took each sentence apart by its grammar, then worked out what it asked. | winograd-1971 | It combines a complete syntactic analysis of each sentence
-<| soft-lisp | It was written partly in Lisp, a language that works on lists of words and ideas. | w:SHRDLU | SHRDLU was written in the Micro Planner and Lisp on the DEC PDP-6 computer
+p| 2
+<| program-language: soft-lisp | It was written partly in Lisp, a language that works on lists of words and ideas. | w:SHRDLU | SHRDLU was written in the Micro Planner and Lisp on the DEC PDP-6 computer
+<| any-computer: machines-no-valves | It ran on a PDP-6, a big computer built with transistors. | w:SHRDLU | was written in the Micro Planner and Lisp on the DEC PDP-6 computer | w:PDP-6 | constructed using the same germanium individual transistor-based System Module layout
 
 @soft-logic-language | Prolog, a programming language | 1972 | 1971 to 1972 | Marseille, France | soft | In Prolog you write facts and rules, and the machine works out what follows.
 a| Say what is true, not what to do
@@ -222,8 +252,11 @@ s| Nobody set out to make a programming language: the team wanted to talk to a c
 s| They worked at night, when the whole memory of the machine was free. | prolog-birth | using the machine at night to take advantage of all the available memory
 s| The name came from the wife of one of them. | kowalski-1988 | The name was suggested by Roussel's wife, Jacqueline, as an abbreviation for programmation en logique
 ?| 1971 is sometimes given as the year. Ideas from Edinburgh were part of it too, and who gave what was argued about. | kowalski-1988 | It is because of this work that 1971 is sometimes given as the year Prolog was born. | kowalski-1988 | argued that I seemed to be taking credit for the thesis
+p| 3
 <| soft-resolution | Its engine works backwards through facts and rules by the one rule that proves whatever follows. | prolog-birth | His point of reference was Alan Robinson's article [36] on the resolution principle. | kowalski-1988 | deduction is performed by backwards reasoning embedded in resolution
-<| soft-machine-translation | It grew out of a language made for a project to translate by machine. | prolog-birth | the programming language which Alain had developed for the translation project | prolog-birth | a language which played a prominent part in Prolog's genesis
+<| any-computer: machines-one-family | It first ran on an IBM 360, one of a family of computers. | prolog-birth | connect it to the IBM 360-67
+<| program-language: soft-algol | The first program that understood Prolog was written in a language of the Algol family. | prolog-birth | the first Prolog system was implemented by Philippe in Niklaus Wirt | w:ALGOL W | is a programming language
+<| helped by: soft-machine-translation | It grew out of a language made for a project to translate by machine. | prolog-birth | the programming language which Alain had developed for the translation project | prolog-birth | a language which played a prominent part in Prolog's genesis
 
 @soft-medical-adviser | A program that advises doctors | 1974 | early 1970s | Stanford, California | soft | A program asks about a patient with an infection, then advises on the illness and the medicine.
 =| mycin-ch1 | to provide diagnostic and therapeutic advice about a patient with an infection
@@ -236,8 +269,9 @@ s| A doctor had to find a free terminal, log on, and type in results that other 
 <| penicillin | Doctors were giving too many antibiotics, and giving them badly. | mycin-ch1 | antibiotic misuse was receiving wide attention
 <| soft-lisp | Lisp let them change a rule and try it at once. | mycin-ch1 | does not require that programs be recompiled after they have been modified in order to test them
 
-@soft-soviet-chess | Kaissa, a chess program | 1974 | August 1974 | Moscow and Stockholm | soft | A program from Moscow wins the first world championship for chess programs.
+@soft-soviet-chess | Chess program for tournaments | 1974 | August 1974 | Moscow and Stockholm | soft | A program from Moscow wins the first world championship for chess programs.
 a| The first computer chess champion
+e| Kaissa
 =| chm-kaissa | In 1974, Kaissa won all four games at the First World Computer Chess Championship in Stockholm.
 x| Kaissa was a computer program that played chess, made in the Soviet Union. | w:Kaissa | was a chess program developed in the Soviet Union
 x| In 1974 it met twelve other programs in Stockholm, and it won all four of its games. | cpw-wccc | It was a four round swiss tournament with 13 participants. Kaissa was the sole winner with 4 out of 4 | w:Kaissa | became the first world computer chess champion in 1974 in Stockholm
@@ -247,10 +281,11 @@ d| chm-kaissa | at Moscow's Institute for Control Science, created the chess pro
 t| made
 s| The big machines stayed at home, and the moves came to the hall by telephone. | cpw-kaissa | to bring mainframes from the entire world to Stockholm was impossible | cpw-kaissa | common telephone) was the basic means of connection
 s| An earlier program by members of the group had beaten one from Stanford in a match that lasted a year, with moves sent by telegraph once a week. | cpw-kaissa | Match continued entire year and ended with the score the 3:1 in favor of ITEP. | cpw-kaissa | Moves were transferred by the telegraph once a week
-s| Vladimir Arlazarov, Alexander Ushkov and Mikhail Donskoy made it, and named it after Caïssa, the goddess of chess. | chm-kaissa | Soviet scientists Vladimir Arlazarov, Alexander Ushkov, and Mikhail Donskoy | cpw-kaissa | it was named after the goddess of chess Caïssa
-<| computer | The program ran on a big computer of the IBM 360 kind, built in Britain and kept in Moscow. | cpw-kaissa | it ran on an IBM 360 compatible ICL 4/70
-<| south-asia-chess | The game that it plays is chess. | chm-kaissa | In 1974, Kaissa won all four games at the First World Computer Chess Championship in Stockholm.
+s| Vladimir Arlazarov, Alexander Ushkov and Mikhail Donskoy made it. A chess writer at a Soviet newspaper, A. Khenkin, suggested the name Caïssa, after the goddess of chess. | chm-kaissa | Soviet scientists Vladimir Arlazarov, Alexander Ushkov, and Mikhail Donskoy | cpw-kaissa | it was named after the goddess of chess Caïssa | russian-virtual-930 | the paper's chess columnist A. Khenkin proposed (mythological) name “Caissa”
+p| 2
+<| any-computer: stored-program | The program ran on a big computer of the IBM 360 kind, built in Britain and kept in Moscow. | cpw-kaissa | it ran on an IBM 360 compatible ICL 4/70 | w:Manchester Baby | describing that computer architecture, still used in almost all computers
 <| telephone | The match went over a telephone line, because the machines stayed in Moscow and the players sat in Stockholm. | cpw-kaissa | In the tournament hall the authors of programs sat with the hand receivers in their hands. | cpw-kaissa | connection with Moscow worked magnificently
+<| made for: south-asia-chess | The game that it plays is chess. | chm-kaissa | In 1974, Kaissa won all four games at the First World Computer Chess Championship in Stockholm.
 
 @soft-speech-by-chance | Speech recognition with hidden Markov models | 1976 | 1972 to 1976 | New York State, and Carnegie Mellon in Pittsburgh | soft | A computer hears speech by asking which words most likely made those sounds.
 a| Speech as a chain of guesses
@@ -267,11 +302,14 @@ t| thought
 s| IBM paid for it because it feared that people would soon have enough computing. | jelinek-2009 | there might soon come a time when all the need for further improvements would disappear, and IBM business would dry up
 s| The leader, Frederick Jelinek, thought it wrong to make a machine copy people. | ibm-speech | "We thought it was wrong to ask a machine to emulate people,"
 s| Two students at Carnegie Mellon, the Bakers, did the same thing at the same time, and Jelinek called theirs the best of its group. | jelinek-2009 | Clearly the best of the constructed recognizers was the Dragon System (Baker 1975) implemented by the Bakers, graduate students at CMU.
-<| information-theory | The team treated speech as a message sent down a noisy line, which is the problem that the theory of messages solves. | jelinek-2009 | can be regarded as transmission through a noisy channel, the basic problem of Information Theory
-<| computer | Telling words from sounds needs a very large number of sums, and a computer does them. | jelinek-2009 | speech recognition would require lots of computing cycles
+p| 2
+<| any-computer: stored-program | Telling words from sounds needs a very large number of sums, and a computer does them. | jelinek-2009 | speech recognition would require lots of computing cycles | w:Manchester Baby | describing that computer architecture, still used in almost all computers
+<| chance | It works out which words are the most likely ones for the sounds that it heard. | jelinek-2009 | the recognizer when it observes A can conduct a search leading to the ... maximizing word string | w:Hidden Markov model | In probability theory, a hidden Markov model
+<| helped by: information-theory | The team treated speech as a message sent down a noisy line, which is the problem that the theory of messages solves. | jelinek-2009 | can be regarded as transmission through a noisy channel, the basic problem of Information Theory
 
-@soft-seeing-layers | Neocognitron, a program that knows shapes | 1979 | 1979, in English 1980 | Tokyo | soft | A net in layers learns to know a shape wherever it stands in the picture.
+@soft-seeing-layers | Layered neural net that knows shapes | 1979 | 1979, in English 1980 | Tokyo | soft | A net in layers learns to know a shape wherever it stands in the picture.
 a| A net built like our sight
+e| the Neocognitron
 =| fukushima-1980 | the response of the network is little affected by the position of the stimulus patterns
 x| The neocognitron is a neural network, tried out as a computer program, that learns to know shapes such as handwritten signs. | fukushima-1980 | The network has been simulated on a digital computer | w:Neocognitron | has been used for Japanese handwritten character recognition
 x| It is built of layers of small units called cells, one layer after another. | fukushima-1980 | each of which is composed of two layers of cells connected in a cascade
@@ -285,8 +323,9 @@ t| made
 s| Kunihiko Fukushima worked at the laboratories of the Japanese broadcaster NHK. | fukushima-1980 | NHK BroadcastingScience Research Laboratories
 s| Its plan is like the one that Hubel and Wiesel, who shared a Nobel Prize in 1981, had proposed for how the brain sees. | fukushima-1980 | the hierarchy model of the visual nervous system proposed by Hubel and Wiesel | nobel-hubel | jointly to David H. Hubel and Torsten N. Wiesel for their discoveries
 s| Nobody told it what the shapes were: it was only shown them again and again. | fukushima-1980 | it is only needed to present a set of stimulus patterns repeatedly to the input layer of the network
-<| neural-net | It is a net of simple switches like the learning net before it, changed so that a shifted shape is still known. | fukushima-1980 | Several models were proposed with this intention (Rosenblatt, 1962 | fukushima-1980 | The response of most of these models, however, was severely affected by the shift in position
-<| computer | The net was tried out as a program in a computer, and the computer's small memory limited its size. | fukushima-1980 | The network has been simulated on a digital computer. | fukushima-1980 | has not been made yet, because of the lack of memory capacity of our computer
+p| 1 idea
+<| any-computer: stored-program | The net was tried out as a program in a computer, and the computer's small memory limited its size. | fukushima-1980 | The network has been simulated on a digital computer. | fukushima-1980 | has not been made yet, because of the lack of memory capacity of our computer | w:Manchester Baby | describing that computer architecture, still used in almost all computers
+<| grew out of: neural-net | It is a net of simple switches like the learning net before it, changed so that a shifted shape is still known. | fukushima-1980 | Several models were proposed with this intention (Rosenblatt, 1962 | fukushima-1980 | The response of most of these models, however, was severely affected by the shift in position
 
 @soft-belief-network | Bayesian network (map of chances) | 1985 | 1985 | Los Angeles | soft | A map of which facts depend on which lets a computer change its mind step by step as news comes in.
 a| Chains of cause and chance
@@ -301,6 +340,7 @@ s| Each fact is tied only to the facts that directly influence it. | pearl-1986 
 s| The work began in the late 1970s with a question about how people read. | pearl-2001 | motivated by the need to model the top-down (semantic) and bottom-up (perceptual) combination of evidence in reading
 s| Written out in full, the chances of every mix of facts would fill a table far too large to keep. | pearl-1986 | entries--an unthinkably large number, by any standard
 ?| Judea Pearl gave these maps their name in 1985, but the family is older: the geneticist Sewall Wright drew maps of this kind in 1921. | w:Bayesian network | The term Bayesian network was coined by Judea Pearl in 1985 | pearl-2001 | have a long and rich tradition, which began with the geneticist Sewall Wright (1921)
+p| 1 idea
 <| bayes | Every step uses the old rule for changing your mind when new facts come in. | w:Bayesian network | the reliance on Bayes' conditioning as the basis for updating information
 ~| soft-expert-system | Expert programs such as the chemistry one handled doubt with rough rules, and this method replaced them. | pearl-2001 | the method of choice for uncertain reasoning in AI and expert systems, replacing earlier, ad hoc rule-based schemes
 
@@ -318,7 +358,8 @@ s| The first habit was simply to keep out of the way of things. | brooks-1990 | 
 s| One later robot, Herbert, carried its own small slow chips, went round the offices and stole empty drink cans. | brooks-1990 | The processors were slow CMOS 8-bit microprocessors | brooks-1990 | go into people's offices and steal empty soda cans from their desks
 s| Another walked on six legs. | brooks-1990 | a 1Kg six legged robot which walks under subsumption control
 ?| It seemed that such a robot could never use a map, but a later one, Toto, did. | brooks-1990 | it may seem that the subsumption architecture does not allow for such conventional items as maps | brooks-1990 | these are not critical limitations with regard to map building and use
-<| computer | The first robot's habits ran as a program in a computer that stood off the robot. | brooks-1990 | used an offboard lisp machine to simulate the subsumption architecture
+p| 2
+<| any-computer: stored-program | The first robot's habits ran as a program in a computer that stood off the robot. | brooks-1990 | used an offboard lisp machine to simulate the subsumption architecture | w:Manchester Baby | describing that computer architecture, still used in almost all computers
 <| sonar | The first robot felt its way by sending out sound and hearing the echo, as is done to find submarines. | brooks-1990 | Our first robot, Allen, had sonar range sensors
 
 @soft-learning-by-reward | Reinforcement learning | 1989 | 1989 | Cambridge, England | soft | A program tries things, gets a reward or a penalty, and learns which move is best in each place.
@@ -330,10 +371,11 @@ x| The program makes a move, gets a reward or a penalty, and guesses how good it
 d| watkins-thesis | my PhD thesis "Learning from Delayed Rewards", Cambridge, 1989
 t| thought
 s| It needs no map of its world, only many tries. | watkins-1992 | without requiring them to build maps of the domains | watkins-1992 | trying all actions in all states repeatedly, it learns which are best overall
-s| Three lines of thought met in the field in those years, and one was the study of how animals learn. | sutton-history | One thread concerns learning by trial and error and started in the psychology of animal learning. | sutton-history | All three threads came together in the late 1980s to produce the modern field of reinforcement learning
+s| Three lines of thought met in the field in those years, and one was the study of how animals learn. Computers had been learning by trial and error since the 1950s. | sutton-history | One thread concerns learning by trial and error and started in the psychology of animal learning. | sutton-history | All three threads came together in the late 1980s to produce the modern field of reinforcement learning | richard-s-sutton-393 | Farley and Clark (1954) described a digital simulation of a neural-network learning machine that learned by trial and error.
 s| In 1992 a program that played backgammon very well brought the field more attention. | sutton-history | In 1992, the remarkable success of Gerry Tesauro's backgammon playing program, TD-Gammon, brought additional attention to the field.
+p| 1 idea
 <| soft-dynamic-programming | It is a form of Bellman's method for a long chain of choices, done a little at a time as it goes. | watkins-1992 | It amounts to an incremental method for dynamic programming which imposes limited computational demands.
-<| soft-learning-draughts | The program that learned checkers had already used part of the idea, learning from how a guess changes with time. | sutton-history | was the first to propose and implement a learning method that included temporal-difference ideas
+<| helped by: soft-learning-draughts | The program that learned checkers had already used part of the idea, learning from how a guess changes with time. | sutton-history | was the first to propose and implement a learning method that included temporal-difference ideas
 
 @soft-digit-reader | Handwritten zip code reader (LeNet) | 1989 | 1989 | New Jersey, US | soft | A net made by Yann LeCun and his colleagues reads postcodes that people wrote by hand on real letters.
 a| A net that reads postcodes
@@ -348,8 +390,10 @@ t| made
 s| One engineer who rebuilt it calls it the earliest real use of a net trained this way that he knows of. | karpathy-2022 | to my knowledge, the earliest real-world application of a neural net trained end-to-end with backpropagation
 s| Learning from fewer than ten thousand digits took three days. | lecun-1989 | takes about 3 days on a SUN | lecun-1989 | The training set consisted of 7291 handwritten digits plus 2549 printed digits.
 s| It refused the digits it was not sure of, and got one in a hundred of the rest wrong. | lecun-1989 | 1% error rate and about a 9% reject rate
+p| 2
 <| backpropagation | Every link in the net was set by this way of learning, which sends the mistake back through the net. | lecun-1989 | All of the connections in the network are adaptive, although heavily constrained, and are trained using back-propagation.
-<| soft-seeing-layers | Its layers are laid out like those of an earlier net, which was built like our sight and knew shapes anywhere in a picture. | lecun-1989 | This is reminiscent of the Neocognitron architecture | w:Neocognitron | served as the inspiration for convolutional neural networks
+<| any-computer: machines-engineer-desk | A workstation, a strong computer for one person, worked for about three days until the net had learned the digits. | lecun-1989 | takes about 3 days on a SUN SP ARCstation 1 | w:SPARCstation 1 | is the first of the SPARCstation series of SPARC-based workstations
+<| grew out of: soft-seeing-layers | Its layers are laid out like those of an earlier net, which was built like our sight and knew shapes anywhere in a picture. | lecun-1989 | This is reminiscent of the Neocognitron architecture | w:Neocognitron | served as the inspiration for convolutional neural networks
 
 @soft-counted-translation | Statistical machine translation | 1990 | 1987 to 1990 | New York State | soft | A computer learns to translate by counting how words match up in sentences that people had already translated.
 a| Translation by counting
@@ -364,9 +408,10 @@ t| thought
 s| The text came from the parliament of Canada, where every speech is kept in English and in French. | jelinek-2009 | The Canadian parliament Hansards (proceedings) were maintained in English and French.
 s| When they began, none of the team spoke French. | jelinek-2009 | When we started, none of us spoke French
 W| 41 | Warren Weaver proposed it in 1949. The computers were too weak, and there was hardly any text that a machine could read. | brown-1990 | the true obstacles lay in the relative impotence of the available computers and the dearth of machinereadable text
+p| 2
 <| soft-speech-by-chance | It used almost the same formula that had already helped computers to hear speech. | jelinek-2009 | is practically identical to that of ASR
-<| information-theory | It attacks translation with counting and with ideas from information theory, the mathematics of messages. | brown-1990 | the problem be attacked with statistical methods and ideas from information theory
-<| computer | Counting over so many sentences takes a very fast computer, and machines had grown a hundred thousand times faster. | brown-1990 | Today, computers are five orders of magnitude faster than they were in 1950
+<| any-computer: stored-program | Counting over so many sentences takes a very fast computer, and machines had grown a hundred thousand times faster. | brown-1990 | Today, computers are five orders of magnitude faster than they were in 1950 | w:Manchester Baby | describing that computer architecture, still used in almost all computers
+<| helped by: information-theory | It attacks translation with counting and with ideas from information theory, the mathematics of messages. | brown-1990 | the problem be attacked with statistical methods and ideas from information theory
 ~| soft-machine-translation | Computers had been tried at translation since their first years, and people still looked for a better way. | tc-acl-brown | The field of machine translation is almost as old as the modern digital computer. | tc-acl-brown | We feel that it is time to give them a chance in machine translation.
 
 @soft-people-like-you | Collaborative filtering | 1994 | 1994 | Massachusetts and Minnesota, US | soft | A program guesses what you will like from people who agreed with you before.
@@ -382,8 +427,9 @@ t| thought
 s| It was made for the newsgroups of the early internet, where there was too much to read. | grouplens-1994 | to help people find articles they will like in the huge stream of available articles
 s| Readers gave marks to what they read, and could do so under a made-up name. | grouplens-1994 | Users can protect their privacy by entering ratings under pseudonyms
 ?| It was not the first to use the opinions of other readers. An earlier system, Tapestry, did so inside a single workplace. | grouplens-1994 | Tapestry is a monolithic system designed to share evaluations within a single site | grouplens-1994 | Our work is similar in spirit to Tapestry but extends it in two ways.
-~| soft-newsgroups | There were more than 8000 newsgroups, far more than anybody could read, so a guess at what you will like helps you choose. | grouplens-1994 | Recent counts indicate that there are more than 8000 newsgroups, with an average traffic of more than 100 MB per day
+p| 2
 <| correlation | It finds your likeness to other people by how well their past marks and yours go together. | grouplens-1994 | based on correlation of their past ratings
+<| soft-newsgroups | People gave marks to messages in the Usenet newsgroups, and the program worked with these marks. | grouplens-1994 | is a system for collaborative filtering of netnews | w:GroupLens Research | The system collected ratings from Usenet readers
 
 @soft-widest-gap | Support vector machine | 1995 | 1992 to 1995 | New Jersey, US | soft | To tell two kinds of thing apart, a program draws the line that leaves the widest gap between them.
 a| The widest gap between two groups
@@ -399,10 +445,12 @@ s| Only the few examples that lie closest to the line matter. | cortes-1995 | on
 s| It was tried on digits from real letters. | cortes-1995 | The US Postal Service Database has been recorded from actual mail pieces
 s| Bernhard Boser and Isabelle Guyon joined Vapnik for the step of 1992, and Corinna Cortes for a version that allows a few mistakes. | w:Support vector machine | In 1992, Bernhard Boser, Isabelle Guyon and Vladimir Vapnik suggested a way | w:Support vector machine | was proposed by Corinna Cortes and Vapnik in 1993 and published in 1995
 W| 27 | Vladimir Vapnik and Alexey Chervonenkis had worked out the widest gap by 1965, for groups that a straight line can part. A cheap way to use it on tangled groups was shown only in 1992. | cortes-1995 | The conceptual part of this problem was solved in 1965 (Vapnik, 1982) for the case of optimal hyperplanes for separable classes. | w:Support vector machine | The original SVM algorithm was invented by Vladimir N. Vapnik and Alexey Ya. Chervonenkis | cortes-1995 | the technical problem of how to treat the high dimensional feature space remains | cortes-1995 | In 1992 it was shown (Boser, Guyon, & Vapnik, 1992), that the order of operations for constructing a decision function can be interchanged
-<| neural-net | It took over the task of the first learning machines, which also draw a line between two kinds of thing. | cortes-1995 | explored a different kind of learning machines: perceptrons or neural networks
+p| 0 idea
+<| grew out of: neural-net | It took over the task of the first learning machines, which also draw a line between two kinds of thing. | cortes-1995 | explored a different kind of learning machines: perceptrons or neural networks
 
-@soft-chess-champion-beaten | Deep Blue, a chess computer | 1997 | May 1997 | New York | soft | A computer beats the world chess champion, Garry Kasparov, in a match of six games.
+@soft-chess-champion-beaten | Chess computer that beats world champions | 1997 | May 1997 | New York | soft | A computer beats the world chess champion, Garry Kasparov, in a match of six games.
 a| The chess champion loses
+e| Deep Blue
 =| ibm-deep-blue | it became the first computer system to defeat a reigning world chess champion in a match under standard tournament controls
 x| Deep Blue was a very fast computer built by the firm IBM to play chess. | w:Deep Blue (chess computer) | was a customized IBM RS/6000 SP supercomputer for chess-playing
 x| People had long seen chess as a test of whether a computer could match the human brain, so its makers set out to beat the best player in the world. | ibm-deep-blue | Chess has long been considered an ideal test of whether a computer could rival the power of the human brain | ibm-deep-blue | to develop a computer so powerful that it could beat the world’s best human chess player
@@ -416,9 +464,11 @@ s| After an earlier machine lost to Kasparov in 1989, IBM held a contest to rena
 s| In the first game of 1997 a bug sent it into a loop, and it got out by picking a random move, which Kasparov did not know. | w:Deep Blue (chess computer) | a bug in Deep Blue's code led it to enter an unintentional loop, which it exited by taking a randomly selected valid move
 ?| Kasparov suggested that humans had helped the machine in the second game. IBM said the only help came between games. | w:Deep Blue (chess computer) | suggesting that during the second game, human chess players had intervened on behalf of the machine | w:Deep Blue (chess computer) | IBM denied this, saying the only human intervention occurred between games
 W| 40 | An IBM engineer's program could play chess in 1957. Beating the champion took far more computing power. | ibm-deep-blue | wrote the first complete computer chess program in history, which ran on an IBM 704 | ibm-deep-blue | Deep Blue derived its chess prowess through brute force computing power.
+p| 3
 <| chip | Its strength was a chip made only for chess, and it had 480 of them. | campbell-2002 | 480 single-chip chess search engines
-<| south-asia-chess | The game that it won is chess, and it was built to beat a world champion at it. | w:Deep Blue (chess computer) | continue their project to build a machine that could defeat a world chess champion
 <| processor | Thirty processors of an IBM server steered the chess chips. | campbell-2002 | The system is composed of a 30-node (30-processor) IBM RS/6000 SP computer
+<| program-language: soft-c | The part of the search that ran on the ordinary processors was written in the language C. | campbell-2002 | combines a software search, implemented in compiled C code on a general purpose CPU
+<| made for: south-asia-chess | The game that it won is chess, and it was built to beat a world champion at it. | w:Deep Blue (chess computer) | continue their project to build a machine that could defeat a world chess champion
 
 @soft-long-memory-net | Long short-term memory (a neural network) | 1997 | 1991 to 1997 | Munich, Germany, and Lugano, Switzerland | soft | A net gets small gates that keep a thing in mind for a thousand steps and more.
 a| A net that remembers
@@ -432,10 +482,13 @@ t| made
 s| Earlier nets forgot, because the lesson from a mistake faded as it was carried back in time. | lstm-1997 | mostly because of insufficient, decaying error backflow
 s| Sepp Hochreiter had explained the fault in 1991. | lstm-1997 | We briefly review Hochreiter's (1991) analysis of this problem
 s| The cure was a set of gates that learn when to open and when to close. | lstm-1997 | Multiplicative gate units learn to open and close access to the constant error flow.
+p| 2
 <| backpropagation | It is still a net taught by sending its mistakes back, but with gates added so that it can keep a thing in mind for long. | lstm-1997 | Learning to store information over extended time intervals by recurrent backpropagation takes a very long time
+<| neural-net | It is a net of many simple units joined by weights, numbers that change as it learns. | w:Long short-term memory | is a type of recurrent neural network (RNN) | w:Artificial neuron | One important and pioneering artificial neural network that used the linear threshold function was the perceptron
 
-@soft-face-finder | Viola-Jones face detector | 2001 | 2001 | Massachusetts, US | soft | An ordinary computer finds the faces in a video picture fifteen times a second.
+@soft-face-finder | Real-time face detection | 2001 | 2001 | Massachusetts, US | soft | An ordinary computer finds the faces in a video picture fifteen times a second.
 a| Faces found in a moment
+e| the Viola-Jones detector
 =| viola-2001 | the detector runs at 15 frames per second without resorting to image differencing or skin color detection
 x| The Viola-Jones face detector is a program that finds where the faces are in a picture. | viola-2001 | This face detection system is most clearly distinguished from previous approaches in its ability to detect faces extremely rapidly
 x| Other programs that kept up with video needed extra help, such as skin color or what had moved since the last picture. | viola-2001 | auxiliary information, such as image differences in video sequences, or pixel color in color images, have been used to achieve high frame rates
@@ -447,11 +500,13 @@ t| made
 s| The trick is to give up early: most of a picture is plainly not a face, and is thrown out at once. | viola-2001 | allows background regions of the image to be quickly discarded while spending more computation on promising object-like regions
 s| It was about fifteen times faster than an earlier system. | viola-2001 | this system is about 15 times faster than an implementation of the detection system constructed by Rowley
 s| It even ran on a pocket computer, at two pictures a second. | viola-2001 | have achieved detection at two frames per second
-<| web | It learned from thousands of real faces that were gathered from pictures on the web. | viola-2001 | The faces were extracted from images downloaded during a random crawl of the world wide web.
+p| 2
+<| training-data: web | It learned from thousands of real faces that were gathered from pictures on the web. | viola-2001 | The faces were extracted from images downloaded during a random crawl of the world wide web.
 <| processor | It ran on an ordinary PC chip of the day, a Pentium. | viola-2001 | conventional 700 MHz Intel Pentium III
 
-@soft-picture-library | ImageNet (labeled pictures) | 2009 | 2006 to 2009 | Princeton, New Jersey | soft | Strangers on the web check the names of 3.2 million pictures, so that computers can learn what things look like.
+@soft-picture-library | Labeled picture collection for training AI | 2009 | 2006 to 2009 | Princeton, New Jersey | soft | Strangers on the web check the names of 3.2 million pictures, so that computers can learn what things look like.
 a| Millions of labeled pictures
+e| ImageNet
 =| imagenet-2009 | 12 subtrees with 5247 synsets and 3.2 million images in total | imagenet-2009 | We then ask the users to verify whether each image contains objects of the synset.
 x| ImageNet is a huge collection of pictures, sorted by what they show, made to teach computers to recognize things. | w:ImageNet | is a large visual database designed for use in visual object recognition software research
 x| It has groups such as "balloon" or "strawberry", with hundreds of pictures in each. | w:ImageNet | with a typical category, such as "balloon" or "strawberry", consisting of several hundred images
@@ -466,11 +521,13 @@ s| Then a student told her of a site where people do small jobs for pennies. | q
 s| In 2012 a deep net won the contest on these pictures, with an error of 15.3 percent where the second best had 26.2. | alexnet-paper | achieved a winning top-5 test error rate of 15.3%, compared to 26.2% achieved by the second-best entry
 s| Christiane Fellbaum of WordNet, the list that the words came from, had the idea of giving each word a picture. | quartz-imagenet | Fellbaum had the idea that WordNet could have an image associated with each of the words
 s| Even with the crowd, it took two and a half years. | quartz-imagenet | Even after finding Mechanical Turk, the dataset took two and a half years to complete
+p| 2
 <| search-engine | The pictures were gathered by asking search engines. | imagenet-2009 | We collect candidate images from the Internet by querying several image search engines.
-<| soft-online-shop | Students would have needed 90 years to do it, so the work was given to people all over the world, found through a service of the shop Amazon. | quartz-imagenet | rate of collecting images it would take 90 years to complete | quartz-imagenet | whether she had heard of Amazon | quartz-imagenet | a service where hordes of humans sitting at computers around the world would complete small online tasks for pennies
+<| internet | The pictures were collected from the internet, where people had put billions of them. | imagenet-2009 | We collect candidate images from the Internet
 
-@soft-word-map | Word2vec, words as lists of numbers | 2013 | January to September 2013 | Mountain View, California | soft | In a program by Tomas Mikolov and others, every word gets a place on a map with many directions, so that words of like meaning lie near each other.
+@soft-word-map | Word embedding (words as number lists) | 2013 | January to September 2013 | Mountain View, California | soft | In a program by Tomas Mikolov and others, every word gets a place on a map with many directions, so that words of like meaning lie near each other.
 a| Words as places on a map
+e| Word2vec
 =| mikolov-2013 | similar words tend to be close to each other
 x| Word2vec is a computer program that gives every word a list of numbers, so that words of like meaning get lists that are close to each other. | w:Word embedding | created word2vec, a word embedding toolkit | w:Word embedding | words or phrases from the vocabulary are mapped to vectors of real numbers | w:Word embedding | closer in the vector space are expected to be similar in meaning
 x| Many programs for language had given each word only its place in a word list, and that says nothing about which words are alike. | mikolov-2013 | there is no notion of similarity between words, as these are represented as indices in a vocabulary
@@ -481,8 +538,9 @@ t| thought
 s| Nobody tells it what a word means: it only reads. | mikolov-2013 | learn high quality word vectors from a 1.6 billion words data set
 s| You can do sums with the places: king, less man, plus woman, lands nearest to queen. | mikolov-2013 | results in a vector that is closest to the vector representation of the word Queen
 s| The idea was older, but the simple new way took less than a day. | mikolov-2013 | it takes less than a day to learn high quality word vectors | bengio-2003 | the (old) idea of learning a distributed representation for symbolic data
+p| 2
 <| backpropagation | The place of each word is learned by correcting mistakes, by sending them back through the net. | mikolov-2013 | All models are trained using stochastic gradient descent and backpropagation
-<| web | The words it learned from were taken from news pages that Google had gathered from the web. | mikolov-2013 | We have used a Google News corpus for training the word vectors.
+<| training-data: web | The words it learned from were taken from news pages that Google had gathered from the web. | mikolov-2013 | We have used a Google News corpus for training the word vectors.
 
 @soft-attention | Attention in neural networks | 2014 | 2014 | Montreal, Canada, and Bremen, Germany | soft | While it writes each word of a translation, a net looks back for the words that matter just then.
 a| Looking back at the right word
@@ -497,11 +555,14 @@ d| vaswani-2017 | Neural machine translation by jointly learning to align and tr
 t| thought
 s| Dzmitry Bahdanau, Kyunghyun Cho and Yoshua Bengio saw the trouble: a net had to squeeze the whole sentence into one short row of numbers. | bahdanau-2014 | Dzmitry Bahdanau Jacobs University Bremen, Germany | bahdanau-2014 | having to squash all the information of a source sentence, regardless of its length, into a fixed-length vector
 s| Long sentences came out badly that way. | bahdanau-2014 | This may make it difficult for the neural network to cope with long sentences
-s| Three years later another team kept only this part and threw the rest away. | vaswani-2017 | based solely on attention mechanisms, dispensing with recurrence and convolutions entirely
+s| Three years later another team built a net around attention and dropped the older looping layers, though it still kept simple feed-forward layers. | vaswani-2017 | based solely on attention mechanisms, dispensing with recurrence and convolutions entirely | vaswani-2017 | In addition to attention sub-layers, each of the layers in our encoder and decoder contains a fully connected feed-forward network
 s| On English to French it came close to the best phrase-based system of its day. | bahdanau-2014 | we achieve a translation performance comparable to the existing state-of-the-art phrase-based system
 s| The words it chose to look at agreed well with what a person would expect. | bahdanau-2014 | the (soft-)alignments found by the model agree well with our intuition
-<| soft-long-memory-net | The looking back is added to a net with a long memory, which had just come close to the best translators. | bahdanau-2014 | units achieves close to the state-of-the-art performance of the conventional phrase-based machine translation system
+p| 3
 <| backpropagation | The looking back is learned by the same correcting of mistakes as all the rest. | bahdanau-2014 | allows the gradient of the cost function to be backpropagated through
+<| neural-net | A small neural net inside works out how well each word of the sentence fits the next word. | bahdanau-2014 | We parametrize the alignment model a as a feedforward neural network
+<| picture-chip | Graphics chips did the great many sums while the net learned. | bahdanau-2014 | GPU TITAN BLACK Quadro K-6000 | bahdanau-2014 | We trained each model for approximately 5 days
+<| helped by: soft-long-memory-net | The looking back is added to a net with a long memory, which had just come close to the best translators. | bahdanau-2014 | units achieves close to the state-of-the-art performance of the conventional phrase-based machine translation system
 
 @soft-very-deep-net | Residual neural network (ResNet) | 2015 | December 2015 | Microsoft Research Asia | soft | Short cuts that skip over layers let a net grow to 152 layers and still learn.
 a| Nets a hundred layers deep
@@ -518,12 +579,14 @@ s| The cure costs almost nothing: some links just pass the picture on unchanged.
 s| It won the yearly contest in naming pictures. | he-2015 | won the 1st place in the ILSVRC 2015 classification competition
 s| Kaiming He, Xiangyu Zhang, Shaoqing Ren and Jian Sun made it. | he-slides-2015 | Kaiming He with Xiangyu Zhang, Shaoqing Ren, Jifeng Dai, & Jian Sun
 ?| They were not alone with such short cuts. In the same year Rupesh Srivastava, Klaus Greff and Jürgen Schmidhuber made nets with short cuts that open and close like gates. | he-2015 | Concurrent with our work, "highway networks" | he-2015 | R. K. Srivastava, K. Greff, and J. Schmidhuber. Highway networks. arXiv:1505.00387, 2015.
-<| deep-learning | It is a deep net like the one that learned to see, grown from sixteen or thirty layers to 152. | he-2015 | with a depth of sixteen [41] to thirty [16]
-<| soft-picture-library | It was tried out on the big library of labeled pictures, and its power was shown there. | he-2015 | On the ImageNet dataset we evaluate residual nets
+p| 2
+<| training-data: soft-picture-library | It was tried out on the big library of labeled pictures, and its power was shown there. | he-2015 | On the ImageNet dataset we evaluate residual nets
 <| backpropagation | However deep the net, it is still taught by sending its mistakes back through it. | he-2015 | The entire network can still be trained end-to-end by SGD with backpropagation
+<| grew out of: deep-learning | It is a deep net like the one that learned to see, grown from sixteen or thirty layers to 152. | he-2015 | with a depth of sixteen [41] to thirty [16]
 
-@soft-go-champion-beaten | AlphaGo, a program that plays Go | 2016 | March 2016 | London and Seoul | soft | A program beats Lee Sedol, one of the greatest Go players of his time, by four games to one.
+@soft-go-champion-beaten | Go program that beats top players | 2016 | March 2016 | London and Seoul | soft | A program beats Lee Sedol, one of the greatest Go players of his time, by four games to one.
 a| The Go champion loses
+e| AlphaGo
 =| deepmind-alphago | AlphaGo's 4-1 victory in Seoul, South Korea, in March 2016 | deepmind-alphago | widely considered the greatest player of that decade
 x| AlphaGo is a computer program that plays Go, a board game that is more than 2,500 years old. | w:AlphaGo | AlphaGo is a computer program that plays the board game Go | w:Go (game) | The game was invented in China more than 2,500 years ago
 x| Older programs struggled with the huge number of moves in Go, and AlphaGo was made to test how well a learning program would do. | deepmind-alphago | Standard AI methods struggled to assess the sheer number of possible moves | w:AlphaGo | to test how well a neural network using deep learning can compete at Go
@@ -535,13 +598,14 @@ t| made
 s| Go has far too many moves for a machine to try them all. | silver-2016 | the most challenging of classic games for artificial intelligence owing to its enormous search space
 s| So it learned from human games first, and then from games against itself. | silver-2016 | supervised learning from human expert games, and reinforcement learning from games of self-play
 s| Beating a professional player had been thought to be at least ten years away. | silver-2016 | a feat previously thought to be at least a decade away
-s| In game two it played Move 37, a move with a 1 in 10,000 chance of being used. | deepmind-alphago | In game two, it played Move 37 - a move that had a 1 in 10,000 chance of being used.
+s| In game two it played Move 37, a move that AlphaGo itself reckoned a human player would choose only once in 10,000 times. | deepmind-alphago | In game two, it played Move 37 - a move that had a 1 in 10,000 chance of being used. | wired-232 | the machine actually calculates the probability that a human will make a particular play
 s| Lee Sedol won the fourth game, and the program won the other four. | w:AlphaGo versus Lee Sedol | AlphaGo won all but the fourth game
+p| 5
 <| deep-learning | It looks at the board as if it were a picture. | silver-2016 | We pass in the board position as a 19 × 19 image and use convolutional layers
 <| soft-learning-by-reward | The program was rewarded for winning, and that reward taught it which moves are best. | silver-2016 | improves the SL policy network by optimizing the final outcome of games
 <| dice-method | It plays on by chance from a position to see how it may end. | silver-2016 | uses Monte Carlo rollouts to estimate the value of each state in a search tree
 <| go-game | The program plays Go, the old game of fencing off more ground than the other player, so the game and its rules had to exist. | silver-2016 | The game of Go has long been viewed as the most challenging of classic games
-<| picture-chip | The nets ran on picture chips. | silver-2016 | computes policy and value networks in parallel on GPUs
+<| picture-chip | The version that beat Lee Sedol judged positions on 48 special chips called tensor processing units, not on picture chips. | silver-2016 | computes policy and value networks in parallel on GPUs | david-silver-et-231 | This player was also distributed over many machines using 48 TPUs, rather than GPUs
 
 @soft-picture-from-noise | Diffusion model (AI that makes pictures) | 2020 | 2015 to 2020 | Berkeley, California | soft | A net learns to take noise out of a picture a little at a time, until it can start from pure noise and end with a new picture.
 a| Pictures out of noise
@@ -555,8 +619,10 @@ d| ho-2020 | Jonathan Ho UC Berkeley
 t| made
 s| The idea is from 2015, from Jascha Sohl-Dickstein and others in California, and came from physics. | sohl-2015 | Jascha Sohl-Dickstein Stanford University | sohl-2015 | inspired by non-equilibrium statistical physics, is to systematically and slowly destroy structure in a data distribution | sohl-2015 | 18 Nov 2015
 s| As far as Jonathan Ho, Ajay Jain and Pieter Abbeel knew, nobody had yet shown that it could make good pictures. They did. | ho-2020 | Jonathan Ho UC Berkeley | ho-2020 | there has been no demonstration that they are capable of generating high quality samples
+p| 2
 <| deep-learning | A deep net of the kind that learned to see does the cleaning, at every step. | ho-2020 | To represent the reverse process, we use a U-Net backbone
-<| transformer-model | It borrows from the transformer a way to tell the net which step it is at. | ho-2020 | specified to the network using the Transformer sinusoidal position embedding
+<| any-computer: cloud | Google lent the makers strong computers from its data centers, and those did the sums. | ho-2020 | Google’s TensorFlow Research Cloud (TFRC) provided Cloud TPUs
+<| helped by: transformer-model | It borrows from the transformer a way to tell the net which step it is at. | ho-2020 | specified to the network using the Transformer sinusoidal position embedding
 
 @soft-chat-model | ChatGPT | 2022 | 30 November 2022 | San Francisco | soft | A program answers questions in a chat, free for anyone to try.
 a| A model anyone can talk to
@@ -571,9 +637,11 @@ s| Size alone was not enough. | instructgpt-2022 | Making language models bigger
 s| People wrote example talks and put answers in order from best to worst, and the model learned from that. | openai-chatgpt | had AI trainers rank them | openai-chatgpt | human AI trainers provided conversations in which they played both sides
 s| It had a million users in five days. | w:ChatGPT | ChatGPT gained one million users in five days
 s| Its makers warned that it could sound right and be wrong. | openai-chatgpt | sometimes writes plausible-sounding but incorrect or nonsensical answers
-s| Two months after it opened it had 100 million. | w:ChatGPT | ChatGPT gained one million users in five days and 100 million in two months.
+s| Two months after it opened it was said to have 100 million monthly users. | w:ChatGPT | ChatGPT gained one million users in five days and 100 million in two months. | investing-com-66 | estimated to have reached 100 million monthly active users in January
+p| 5
 <| transformer-model | It is a transformer, a program that looks at all the words of a text at once, and the T in GPT stands for that. | w:ChatGPT | specifically generative pre-trained transformers (GPTs) | gpt3-2020 | In recent years the capacity of transformer language models has increased substantially
-<| soft-learning-by-reward | The program learned from rewards, and the rewards came from what people said about its answers. | openai-chatgpt | We trained this model using Reinforcement Learning from Human Feedback
 <| soft-new-ai-taught-by-choice | A second net learned from people's rankings to give marks, and its marks then taught the model. | openai-chatgpt | which consisted of two or more model responses ranked by quality | openai-chatgpt | Using these reward models, we can fine-tune the model
-<| web | Models like it learn by guessing the next word of web pages. | instructgpt-2022 | predicting the next token on a webpage from the internet
-<| cloud | It was trained on Azure, a great many computers that Microsoft rents out over the internet. | openai-chatgpt | were trained on an Azure AI supercomputing infrastructure | w:ChatGPT | ChatGPT initially used a Microsoft Azure infrastructure
+<| training-data: web | Models like it learn by guessing the next word of web pages. | instructgpt-2022 | predicting the next token on a webpage from the internet
+<| any-computer: cloud | It was trained on Azure, a great many computers that Microsoft rents out over the internet. | openai-chatgpt | were trained on an Azure AI supercomputing infrastructure | w:ChatGPT | ChatGPT initially used a Microsoft Azure infrastructure
+<| picture-chip | Thousands of graphics chips do the huge amount of sums. | w:ChatGPT | equipped with thousands of GPUs manufactured by Nvidia
+<| helped by: soft-learning-by-reward | The program learned from rewards, and the rewards came from what people said about its answers. | openai-chatgpt | We trained this model using Reinforcement Learning from Human Feedback

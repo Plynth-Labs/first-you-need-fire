@@ -32,6 +32,8 @@ sources:
 # The glazier who built a machine to sort coins
 Description: In 1811 a glazier from a village near Stuttgart advertised a machine for sorting mixed coins. It is the earliest coin sorter we have found.
 
+This was a machine that sorted mixed coins, and a glazier was selling it in 1811. It is the earliest one we have found.
+
 On January 25, 1811, page 36 of a Stuttgart newspaper, the Schwäbischer Merkur, announced a masked ball and offered two pianos for sale. The last notice in the right column was about coins.
 
 It was signed by Johannes Bloß of Winterbach, a village about 14 miles east of the city. He was selling "a machine by which mixed coins, from the 24-kreuzer piece down, can be sorted extremely easily." [q1] The sorter cost 8 florins, and a florin was 60 kreuzer. For 3 florins more he sold a second machine, which counted six-kreuzer coins.

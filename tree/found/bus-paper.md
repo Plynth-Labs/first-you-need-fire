@@ -23,6 +23,8 @@ sources:
 # The free paper you got on the bus in 1833
 Description: On October 1, 1833, a paper called Gratis started in Paris. Bus conductors were to give it free to every passenger, every day. Advertisers paid.
 
+Gratis was a free daily newspaper for bus passengers, paid for by its advertisers, and it was to start in Paris on October 1, 1833.
+
 In 1833 France kept a weekly list of everything that was printed. On October 12, number 5526 on that list was a newspaper with a very short name: Gratis.
 
 The rest of its title was longer. It was the "Journal of public carriages, universal spreader of commercial, industrial, legal, scientific and other announcements." [q1] Then it said what it was going to do: "appearing every day, printed in 25,000 copies, and given out free by the conductors to everyone who gets on." [q2]

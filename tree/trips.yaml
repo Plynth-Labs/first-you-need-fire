@@ -110,7 +110,7 @@
   - id: chip
     line: 3
     at: [3, 2]
-    t: "Jack Kilby joins the parts of a circuit one by one with fine gold wires. Then a whole circuit is printed at once on one piece of silicon. At first it costs many times more than loose transistors."
+    t: "Jack Kilby joins the parts of a circuit one by one with fine gold wires. Then a whole circuit is built, layer by layer, on one piece of silicon. At first it costs many times more than loose transistors."
   - id: processor
     line: 3
     at: [3, 3]
@@ -132,31 +132,36 @@
   stops:
   - id: jacquard
     line: 1
-    at: [0, 1]
+    at: [0, 2]
     t: "A helper used to sit on top of the loom and lift the threads by hand. Now holes in a card say which threads go up, one card for each row of the picture. A machine takes orders from a card."
   - id: tabulator
     line: 1
-    at: [0, 2]
+    at: [0, 3]
     needs: [jacquard]
     t: "Herman Hollerith is tired of counting census forms by hand. A colleague tells him of the loom, and he keeps the holes. His machine feels for a hole and counts, at least ten times faster than a clerk by hand. ENIAC will read its numbers from such cards."
   - id: better-vacuum
     line: 2
     at: [1, 0]
-    t: "Leave some air in a glass bulb, and a glowing thread in it burns up. A hand pump leaves too much. Now falling mercury carries the air out. Two very different things are waiting for this empty glass."
+    t: "Leave some air in a glass bulb, and a glowing filament in it burns up. A hand pump leaves too much. Now falling mercury carries the air out. Two very different things are waiting for this empty glass."
   - id: light-bulb
     line: 2
-    at: [1, 1]
+    at: [0.5, 1]
     needs: [better-vacuum]
-    t: "With no air in the bulb, a thread glows and does not burn up. Scores of people had tried since 1802. And in one of his lamps Edison sees something odd: a current crosses the empty space."
+    t: "With no air in the bulb, a filament glows and does not burn up. Scores of people had tried since 1802. And in one of his lamps Edison sees something odd: a current crosses the empty space."
   - id: radio-valve
     line: 2
     at: [1, 2]
-    needs: [light-bulb]
-    t: "Nobody understood the current in Edison's lamp until the electron was found. Then John Fleming makes a bulb in which the current passes one way only. He made it to pick up radio signals. But it can also do the work of a switch, with no part that moves."
+    needs: [light-bulb, better-vacuum]
+    t: "Nobody understood the current in Edison's lamp until the electron was found. Then John Fleming makes a bulb in which the current passes one way only. He made it to pick up radio signals."
+  - id: amplifier-valve
+    line: 2
+    at: [1, 3]
+    needs: [radio-valve]
+    t: "Lee de Forest puts a bent wire inside the bulb. A weak signal on the wire controls a stronger current. Years later, the ENIAC computer uses tubes of this kind as switches."
   - id: computer
     line: 2
-    at: [0.5, 3]
-    needs: [tabulator, radio-valve]
+    at: [0.5, 4]
+    needs: [tabulator, amplifier-valve]
     t: "Computers with switches that click are too slow. So thousands of vacuum tubes do the sums, and punched cards bring the numbers. It is fast. But for every new job, people set plugs and switches by hand, and that can take days."
   - id: picture-tube
     line: 2
@@ -173,7 +178,7 @@
     needs: [word-signal-teleprinter]
     t: "Alan Turing takes that tape for a question in pure mathematics. He imagines a simple machine that reads signs one by one. Put the right instructions among the signs, and this one machine can do the work of all others. There are no computers yet."
   - id: stored-program
-    needs: [computer, picture-tube, turing]
+    needs: [computer, picture-tube, turing, amplifier-valve]
     t: "The computer was fast, but each new job meant new wiring. Turing's idea was the way out: let the machine read its instructions, like numbers. The picture tube gave a place to keep both. The first list had seventeen instructions."
   end: "A loom, a lamp, a tube for a laboratory and a question in mathematics. The loom, the lamp and the tube were each made for another job. It needed them all."
 - id: time
@@ -240,7 +245,7 @@
   stops:
   - id: clear-glass
     line: 1
-    at: [0.5, 0]
+    at: [0, 0]
     t: "Sand holds a little iron, and that makes glass blue-green. Roman makers learn to take the color away, and daylight comes in through the window. More than a thousand years later, somebody holds such glass before the eyes."
   - id: spectacles
     line: 1
@@ -249,27 +254,27 @@
     t: "Two lenses of glass on the nose make small letters sharp again. The man who found it would not tell how. A friar looked at a pair, worked it out, and shared it with everybody. Readers over forty want them. In Venice there are soon rules for selling them, and a guild of makers."
   - id: telescope
     line: 1
-    at: [0.5, 2]
+    at: [0, 2]
     needs: [spectacles]
     t: "In Holland the spectacle maker Hans Lipperhey holds one lens in front of another, and far becomes near. He gets no patent: it is too easy to copy. Soon Galileo sees moons beside Jupiter. But such lenses add false colors."
   - id: mirror-telescope
     line: 1
     at: [0.5, 3]
-    needs: [telescope]
+    needs: [telescope, spectacles]
     t: "To get rid of the false colors, Newton leaves out the big lens. A curved metal mirror gathers the light. His is less than two inches across. The telescope that goes into space works the same way, and its mirror is 2.4 meters wide."
-  - id: light-to-current
+  - id: electric-light-frees-current
     line: 2
     at: [2, 1]
-    t: "A man needs a part to test cables for the sea floor. His readings will not stay still. His helper sees why: the part lets more current through in the light. Nobody was looking for it. Now electricity can feel light."
+    t: "Heinrich Hertz is looking for electric waves. A tiny spark is his sign, and it is hard to see. While he tries to see it better, he finds that ultraviolet light makes it stronger. Light frees electricity from metal. He does not think that anyone can use it."
   - id: camera-tube
     line: 2
-    at: [2, 2]
-    needs: [light-to-current]
+    at: [1, 2]
+    needs: [electric-light-frees-current]
     t: "The first televisions cut up the picture with moving parts. Now a beam sweeps over a plate that feels light, and the picture comes out as a current. But the tube always needs that beam."
   - id: light-chip
     line: 2
     at: [2, 3]
-    needs: [camera-tube]
+    needs: [electric-light-frees-current, camera-tube]
     t: "Two men want to be rid of the beam. In about an hour, on a blackboard, they draw a chip. Light makes small heaps of charge in it, and the heaps are passed along and read out. Now a small chip can take a picture. Star watchers want it too."
   - id: liquid-rocket
     line: 3
@@ -283,7 +288,7 @@
   - id: space-telescope
     needs: [mirror-telescope, light-chip, space-shuttle]
     t: "The shuttle takes it up, the mirror gathers the light, and light chips take the pictures. The pictures are blurred: the mirror has the wrong curve. Three years later astronauts bring the cure. It works like spectacles."
-  end: "A telescope above the air needed old glass, an odd reading in a cable test and a rocket that rose 12 meters. And when it saw badly, astronauts gave it something like spectacles."
+  end: "A telescope above the air needed old glass, a spark that light made stronger and a rocket that rose 12 meters. And when it saw badly, astronauts gave it something like spectacles."
 - id: pocket
   name: How a room full of cabinets got into a pocket
   face: computer
@@ -304,7 +309,7 @@
     line: 1
     at: [0, 3]
     needs: [stored-program]
-    t: "The processor is the part that carries out the orders. In the 1970s it knows many, and some are complicated. A team in New York State throws out orders that programs never use. What is left is simple, and each is done in one tick of the computer's own clock."
+    t: "The processor is the part that carries out the orders. In the 1970s it knows many, and some are complicated. A team in New York State throws out orders that programs never use. What is left is simple, and each is done in about one tick of the computer's own clock."
   - id: transistor
     line: 2
     at: [2, 0]
@@ -322,7 +327,7 @@
     line: 2
     at: [2, 2]
     needs: [transistor, light-printing]
-    t: "Now many transistors and the wires between them are printed at once on one piece of crystal. That is a chip. The wires lie on the skin of glass. At first it costs many times as much as loose transistors. Today nearly every chip is made with the new kind of 1959."
+    t: "Now many transistors and the wires between them are built together on one piece of crystal. That is a chip. The wires lie on the skin of glass. At first it costs many times as much as loose transistors. Today nearly every chip is made with the new kind of 1959."
   - id: processor
     line: 2
     at: [1, 3]
@@ -378,7 +383,7 @@
   - id: relational-database
     line: 2
     at: [0.5, 4]
-    needs: [computer, hard-disk]
+    needs: [hard-disk]
     t: "In older databases you had to follow set paths to a fact. Ted Codd puts everything in plain tables. You ask for what you want, and need not know where it is kept. It is just the thing for lists. But most people find it hard to use."
   - id: processor
     line: 3
@@ -389,7 +394,7 @@
     line: 3
     at: [2.5, 4]
     needs: [processor]
-    t: "Now anybody can buy a processor, so one person can own a computer. The first comes as a box of parts to put together, with switches and small lamps. Three years later you can buy one ready to use."
+    t: "Now anybody can buy a processor, so one person can own a computer. The best known early one comes as a box of parts to put together, with switches and small lamps. Three years later you can buy one ready to use."
   - id: spreadsheet
     line: 3
     at: [2.5, 5]

@@ -1,7 +1,8 @@
 # Screens and office work. How to write it: README.txt.
 
-@soft-bakery-payroll | LEO I | 1951 | 1951 | London | soft | A company that sells bread and cakes builds its own computer, and has it do the office sums.
+@soft-bakery-payroll | Computer for a company's office sums | 1951 | 1951 | London | soft | A company that sells bread and cakes builds its own computer, and has it do the office sums.
 a| A bakery's computer
+e| LEO I
 =| leo-ccs | the valuation of the weekly output of bread and cakes from Lyons' bakeries, on 5th September 1951
 x| LEO I was the first computer used for the everyday work of a business, at Lyons, a British food company. | w:LEO (computer) | the LEO I, was the first computer used for commercial business applications | w:LEO (computer) | was one of the UK's leading catering and food manufacturing companies
 x| Clerks had done such sums by hand: the pay of one worker took a skilled clerk eight minutes. | leo-ccs | The calculations per employee had previously taken an experienced clerk eight minutes to perform manually
@@ -11,11 +12,12 @@ d| leo-guinness | at the Lyons headquarters, London, UK
 t| made
 s| Lyons was one of Britain's big caterers, not a laboratory. | w:LEO (computer) | was one of the UK's leading catering and food manufacturing companies in the first half of the 20th century
 s| In 1947 it sent two managers to America to look for new office methods. | w:LEO (computer) | were sent to the United States to look at new business methods developed during World War II
-?| When the regular work began is told two ways: a first run in September 1951, or a start in November. | leo-ccs | on 5th September 1951 | leo-guinness | It began operations in November 1951
-<| stored-program | Its working part was built from the design of a university machine that kept its program in memory. | leo-ccs | LEO's basic processor was a direct development of the Cambridge University EDSAC
-<| computer | It is an electronic computer like the first American one, put to work on an office's sums. | w:LEO (computer) | they met Herman Goldstine who was one of the original developers of ENIAC | w:LEO (computer) | saw the potential of computers to help solve the problem of administering a major business
-<| tabulator | The office's figures went in and came out on punched cards, read and punched by machines. | leo-ccs | linked to punched card and paper tape readers for input and to punched card punches and line printers for output
-<| machines-for-everyone | Its working part was built as a direct development of the Cambridge university machine. | leo-ccs | LEO's basic processor was a direct development of the Cambridge University EDSAC
+?| The first test runs were in September 1951, and the regular work began in the last week of November. | leo-ccs | on 5th September 1951 | leo-guinness | It began operations in November 1951 | centre-for-compu-832 | By September, LEO was managing to carry out test runs with increasing accuracy and by mid-November it was almost ready to go live.
+p| 1 open | Which machines punched and read the cards with its figures.
+<| working-memory: mercury-memory | Tanks of mercury held the numbers and the orders as sound waves. | w:LEO (computer) | Its ultrasonic delay-line memory based on tanks of mercury
+<| grew out of: stored-program | Its working part was built from the design of a university machine that kept its program in memory. | leo-ccs | LEO's basic processor was a direct development of the Cambridge University EDSAC
+<| helped by: computer | It is an electronic computer like the first American one, put to work on an office's sums. | w:LEO (computer) | they met Herman Goldstine who was one of the original developers of ENIAC | w:LEO (computer) | saw the potential of computers to help solve the problem of administering a major business
+<| grew out of: machines-for-everyone | Its working part was built as a direct development of the Cambridge university machine. | leo-ccs | LEO's basic processor was a direct development of the Cambridge University EDSAC
 
 @soft-cheque-reader | Magnetic check reader (MICR) | 1959 | 1950 to 1959 | California | soft | A machine reads the numbers printed on a check, sorts it, and keeps the account.
 a| Checks read by machine
@@ -30,12 +32,15 @@ d| erma-sri | The first ERMA, which was developed between 1950 and 1955
 t| made
 s| The bank was drowning in paper, and its branches shut in the early afternoon to catch up. | erma-chm | branches had to close every day at 2 or 3:00 p.m. to handle the paperwork for that day
 s| The answer was ink with a little magnetic powder in it, because a stamp or a scribble on top does not hide it from the machine. | erma-smecc | subsequent overprinting or visual obliteration has no effect on the machine's ability to read
-<| middle-east-cheque | The machine reads the numbers printed on checks, so without checks there would be nothing to read. | erma-chm | that could read information encoded on checks
-<| stored-program | It was a general computer with a program kept in memory, and not a special adding machine. | erma-chm | based on a stored program computer implemented using transistor circuitry
-<| transistor | The first model used old vacuum tubes, and the later commercial model was built with transistors. | erma-smecc | Transistors would have to wait until the commercial unit, called Mark II
+p| 3
+<| any-computer: stored-program | It was a general computer with a program kept in memory, and not a special adding machine. | erma-chm | based on a stored program computer implemented using transistor circuitry
+<| controlled-switching: transistor | The first model used old vacuum tubes, and the later commercial model was built with transistors. | erma-smecc | Transistors would have to wait until the commercial unit, called Mark II
+<| ink | The numbers are printed in black ink with magnetic powder in it, and the machine feels them. | erma-smecc | printed in a black ink containing particles of a magnetizable oxide
+<| made for: middle-east-cheque | The machine reads the numbers printed on checks, so without checks there would be nothing to read. | erma-chm | that could read information encoded on checks
 
-@soft-train-seats | MARS-1, a train seat booking system | 1960 | 1958 to 1960 | Tokyo | soft | A machine in Tokyo keeps the list of free seats on four express trains, and station counters ask it.
+@soft-train-seats | Train seat booking by computer | 1960 | 1958 to 1960 | Tokyo | soft | A machine in Tokyo keeps the list of free seats on four express trains, and station counters ask it.
 a| Train seats booked by computer
+e| MARS-1
 =| mars-ipsj | it dealt with four limited express trains, 3,600 seats, for fifteen days
 =| mars-ipsj | Reservation operation was run by setting terminals at nine stations
 x| MARS-1 was a computer system for booking seats on trains in Japan. | mars-ipsj | seat reservation system MARS-1 (Magnetic-electronic Automatic Reservation System 1)
@@ -45,12 +50,16 @@ d| mars-ipsj | This system started the seat reservation operation for the limite
 t| made
 s| Before it, seats were written by hand in a ledger, and two people were often sold the same one. | mars-spectrum | Reservations were handwritten in a paper ledger, and there were plenty of accidental double-bookings
 s| The Japanese computer museum calls it the first train seat reservation system in the world. | mars-ipsj | This is the first train seat reservation system in the world
-<| computer | The railway's engineer first tried the idea on an American computer with a turning magnetic drum for memory. | mars-spectrum | an automated reservation system using magnetic drum memory with a Bendix G-15 computer
-<| switch-logic | Free or taken is a yes or a no, and the machine was built from yes-and-no switching circuits. | mars-dawn | The main hardware logic elements were AND-OR gates implemented with diodes
-<| railway | What it books is seats on trains. | mars-ipsj | the limited express trains running between Tokyo and Osaka
+p| 2
+<| lasting-data: drum-memory | A turning magnetic drum keeps the list of free and taken seats. | mars-dawn | The system used a 400,000-bit magnetic drum memory unit to hold seating files
+<| controlled-switching: transistor | A thousand transistors do the switching in the central machine. | mars-dawn | The central unit had 1,000 transistors and 4,500 diodes
+<| helped by: stored-program | The railway's engineer first tried the idea on an American computer with a turning magnetic drum for memory. | mars-spectrum | an automated reservation system using magnetic drum memory with a Bendix G-15 computer | w:Manchester Baby | describing that computer architecture, still used in almost all computers
+<| helped by: switch-logic | Free or taken is a yes or a no, and the machine was built from yes-and-no switching circuits. | mars-dawn | The main hardware logic elements were AND-OR gates implemented with diodes
+<| made for: railway | What it books is seats on trains. | mars-ipsj | the limited express trains running between Tokyo and Osaka
 
-@soft-teaching-machine | PLATO, a computer system for lessons | 1960 | 1960 | Illinois, US | soft | A university computer puts lessons on a television tube, and the student moves through them with a keyboard.
+@soft-teaching-machine | Computer system for lessons | 1960 | 1960 | Illinois, US | soft | A university computer puts lessons on a television tube, and the student moves through them with a keyboard.
 a| Lessons on a screen
+e| PLATO
 =| plato-grainger | Bitzer hooked a T.V. tube to the ILLIAC I mainframe on campus and information displayed on a TV screen
 =| w:PLATO (computer system) | It included a television set for display and a special keyboard for navigating the system's function menus
 x| PLATO was a computer system that gave lessons to students. | w:PLATO (computer system) | was the first generalized computer-assisted instruction system | w:PLATO (computer system) | offering coursework (elementary through university)
@@ -62,8 +71,9 @@ d| w:PLATO (computer system) | it ran on the University of Illinois's ILLIAC I c
 t| made
 s| A committee could not agree how to do it, so one young engineer wrote a plan within a week. | plato-chm | Bitzer wrote up a proposal within a week, got it approved, and immediately started developing his PLATO system
 s| Looking at a flickering screen for hours was hard, so in 1964 the same group invented the flat plasma screen. | plato-chm | in 1964 Bitzer, with colleague Gene Slottow and graduate student Robert Wilson, invented the flat panel display
-<| tv | The lessons were shown on a television screen. | plato-grainger | displayed on television screens, which was expensive
-<| stored-program | The university had built its own computer that kept its program in memory a few years before, and the lessons ran on it. | plato-chm | the first electronic digital stored program computer built by a university
+p| 2
+<| changing-display: tv | The lessons were shown on a television screen. | plato-grainger | displayed on television screens, which was expensive
+<| any-computer: stored-program | The university had built its own computer that kept its program in memory a few years before, and the lessons ran on it. | plato-chm | the first electronic digital stored program computer built by a university
 
 @soft-letter-codes | ASCII, a number for each letter | 1963 | 1960 to 1963 | US | soft | Every letter, digit and comma gets an agreed number, so machines from different makers can swap text.
 a| One number for each letter
@@ -78,12 +88,14 @@ d| ascii-norman | Work on ASCII formally began October 6, 1960, with the first m
 t| thought
 s| The committee looked at many codes, and then made a new one. | ascii-bemer | instead of selecting one, it generated a code that did not exist before it began its work
 s| In 1968 the American president ordered that every new government computer must be able to use it. | ascii-johnson | must have the capability to use the Standard Code for Information Interchange
-<| telegraph | Letters had been sent as signals along wires for more than a century, and this code grew from those telegraph codes. | ascii-norman | Historically, ASCII developed from telegraphic codes
+p| 1 idea
 <| binary | Seven yes-or-no marks give 128 numbers, from 0 to 127, one for each sign. | w:ASCII | ASCII encodes each code-point as a value from 0 to 127
-<| computer | The numbers are for computers, which can keep and sort letters only as numbers. | ascii-norman | were both ordered for more convenient sorting (i.e., alphabetization) of lists
+<| grew out of: telegraph | Letters had been sent as signals along wires for more than a century, and this code grew from those telegraph codes. | ascii-norman | Historically, ASCII developed from telegraphic codes
+<| made for: stored-program | The numbers are for computers, which can keep and sort letters only as numbers. | ascii-norman | were both ordered for more convenient sorting (i.e., alphabetization) of lists | w:Manchester Baby | describing that computer architecture, still used in almost all computers
 
-@soft-airline-booking | Sabre, an airline booking system | 1964 | 1953 to 1964 | New York | soft | Sales desks across America ask one computer center for a seat, and get the answer in seconds.
+@soft-airline-booking | Airline booking by computer | 1964 | 1953 to 1964 | New York | soft | Sales desks across America ask one computer center for a seat, and get the answer in seconds.
 a| Airline seats in seconds
+e| Sabre
 =| sabre-ibm | cutting the time to process a reservation from an average of 90 minutes to several seconds
 =| sabre-cw | were linked by phone lines to American terminals in more than 50 cities
 x| Sabre is a computer system that keeps track of the seats on an airline's flights and books them. | sabre-cw | Their plan was to use computers to automate the process of reserving airline seats | sabre-cw | seats, flights and other operational information
@@ -95,12 +107,14 @@ t| made
 s| It began with two strangers named Smith, seated side by side on a plane: one sold computers, the other ran the airline. | sabre-ibm | were randomly seated next to each other on a cross-country flight
 s| Before it, a booking lived on a handwritten card, and two people could turn up for one seat. | sabre-ibm | only to arrive for your flight and discover another passenger assigned to "your" seat
 ?| IBM calls it the first central booking system for an airline. A museum says others came before it, and one was Canadian: ReserVec ran fully from January 1963. | sabre-ibm | the invention of Sabre, the world's first centralized airline reservation system | sabre-chm-object | it was not the first computerized reservation system, but it was well-publicized and became very influential | w:ReserVec | the switch-over from the manual systems to ReserVec was completed on January 24, 1963
-<| computer | An electronic computer in one center takes the questions of all the sales desks and answers them in seconds. | sabre-ibm | a geographically distributed network of computers connected via telephone lines
+p| 3
+<| any-computer: stored-program | An electronic computer in one center takes the questions of all the sales desks and answers them in seconds. | sabre-ibm | a geographically distributed network of computers connected via telephone lines | w:Manchester Baby | describing that computer architecture, still used in almost all computers
 <| transistor | It ran on two of the first big computers made all of transistors. | sabre-cw | two IBM 7090 mainframes, which were among the first fully transistorized mainframes
-<| telephone | The questions and answers ran over telephone lines. | sabre-ibm | by way of more than 10,400 miles of telephone lines
+<| data-line: telephone | The questions and answers ran over telephone lines. | sabre-ibm | by way of more than 10,400 miles of telephone lines
 
-@soft-text-formatter | RUNOFF, a text formatting program | 1964 | 1964 | Massachusetts, US | soft | You type rough lines with small commands between them, and the computer prints straight, even pages.
+@soft-text-formatter | Text formatting program | 1964 | 1964 | Massachusetts, US | soft | You type rough lines with small commands between them, and the computer prints straight, even pages.
 a| Text laid out by commands
+e| RUNOFF
 =| runoff-saltzer | Print all lines exactly as they appear without right adjustment or filling out
 =| runoff-saltzer | RUNOFF contains several special features not available with the DITTO command, including type-justification
 x| RUNOFF was a computer program that typed out a text as neat pages. | runoff-saltzer | RUNOFF is a command used to type out memorandum files of English text in manuscript format
@@ -114,8 +128,10 @@ t| made
 s| The name is said to come from what people said when they wanted a copy. | w:TYPSET and RUNOFF | The name is alleged to have come from the phrase at the time, I'll run off a copy
 s| The programs that laid out documents on Unix descend from it. | w:TYPSET and RUNOFF | which in turn was the ancestor of the roff and nroff document formatting programs of Unix, and their descendants
 ?| It had a forerunner at the same place: Peter Samson's program TJ-2 of May 1963 already made both edges of the text straight. | w:TJ-2 | was published by Peter Samson in May 1963 and is thought to be the first page layout program | w:TYPSET and RUNOFF | TJ-2 appears to have been the earliest text justification system, but it did not have the other capabilities
+p| 3
 <| time-sharing | It was written for a computer that many people used at once, and was announced to them in a memo. | w:Compatible Time-Sharing System | CTSS had one of the first computerized text editing and formatting utilities, called TYPSET and RUNOFF | runoff-saltzer | Project MAC TO: CTSS users
 <| typewriter | The page came out of a typewriter, and you set its margins by hand first. | runoff-saltzer | The left margin stop of the typewriter should be placed at the point typing will begin
+<| any-computer: machines-no-valves | It ran on an IBM 7094, a big computer with transistors. | w:Compatible Time-Sharing System | CTSS on a separate IBM 7094 | w:IBM 7090 | the design of a transistorized successor
 
 @soft-touch-screen | Touch screen | 1965 | 1965 | Malvern, England | soft | You choose something on a screen by putting a finger on it.
 =| touch-patent | which may be selectively actuated for indicating which portion of the image on the cathode ray screen is to be exmained in further detail
@@ -128,8 +144,10 @@ d| w:Touchscreen | He described his work on capacitive touchscreens in a short a
 d| w:Touchscreen | The first finger-driven touchscreen was developed by Eric Johnson of the Royal Radar Establishment located in Malvern, England
 t| made
 s| In the 1970s the CERN physics laboratory made its own, so that one operator could do without thousands of buttons and switches. | touch-cern | to replace the thousands of buttons, switches and oscilloscopes that a conventional control system would need | touch-cern | make it possible for a single operator to access a large look-up table of controls using only a few buttons
-<| picture-tube | The finger points at a picture drawn on the glass of a picture tube. | touch-patent | touch-sensitive contacts placed adjacent the'screen of a cathode ray tube
-<| computer | A touch is only useful when a computer behind the glass can take it in and answer it. | touch-patent | the means responsive to touch is connected to a data input of a data processing system
+p| 3
+<| changing-display: picture-tube | The finger points at a picture drawn on the glass of a picture tube. | touch-patent | touch-sensitive contacts placed adjacent the'screen of a cathode ray tube
+<| any-computer: stored-program | A touch is only useful when a computer behind the glass can take it in and answer it. | touch-patent | the means responsive to touch is connected to a data input of a data processing system | w:Manchester Baby | describing that computer architecture, still used in almost all computers
+<| fire-metal-wire | Thin wires lie across the front of the screen, and a finger on a wire changes the electricity in it. | w:Touchscreen | worked by directly touching wires across the front of the screen | touch-patent | embedding electric wires in the screen
 
 @soft-cash-machine | Cash machine | 1967 | 1967 | London | soft | A machine in a wall gives you money when the bank is shut.
 =| cash-barclays | found himself unable to cash his cheques after his bank closed on a Saturday morning
@@ -143,6 +161,7 @@ s| Its inventor had the idea in the bath, thinking of a chocolate machine. | cas
 s| It took no plastic card: you fed it a paper check marked with something slightly radioactive, and typed a secret number. | cash-barclays | put a cheque impregnated with carbon 14 (a mildly radioactive substance) into a drawer before entering their unique PIN
 s| A museum says that machines fit for daily use also needed computers that answer at once, and those came in the late 1960s. | sabre-chm | Functional ATMs, however, required improvements in real-time computing and database software, which evolved in the late 1960s
 ?| Barclays says it was the world's first. A Japanese machine had lent out cash against a credit card the year before, and a Swedish machine came nine days later. | cash-barclays | on 27 June 1967, when the world's first ATM (automated teller machine) | w:Automated teller machine | In 1966, a Japanese device called the "Computer Loan Machine" dispensed cash as a three-month loan | w:Automated teller machine | beat the Swedish saving banks' and a company called Metior's machine (a device called Bankomat) by a mere nine days
+p| 3
 <| paper-money | It paid out banknotes of one pound, ten at most. | cash-barclays | which only dispensed £1 notes, up to the value of £10
 <| radioactivity | The machine knew a real check by the faint rays from a mark on it. | cash-bbc | used cheques that were impregnated with carbon 14, a mildly radioactive substance ... The machine detected it
 <| middle-east-cheque | This machine took no card, so you fed it a special check. | cash-bbc | Mr Shepherd-Barron's machine used cheques
@@ -160,17 +179,20 @@ t| thought
 s| Two men at two rival French car makers found the same curves within a few years of each other. | curves-rabut | Quite at the same time, without knowing each other, both in a car industry
 s| Citroën kept its man silent, so the curves carry the name of the man at Renault. | curves-rabut | PdC was the first (curves and algorithm), but due to the secret imposed by Citroën, the curves are named after PB
 ?| Whether Bézier knew of the rival work is told two ways. | curves-editorial | Pierre Bézier was unaware of Paul de Casteljau's work | curves-arxiv | he had knowledge of de Casteljau's courbes à pôles approach at large by some defectors from Citroën to Renault
-<| number-control | The points and the formula are fed to a cutting machine that follows numbers. | curves-rabut | Numerically controled tooling arrives, and so industry needs transform designers' drawings into points sequences
+p| 2
+<| any-computer: stored-program | A computer works out all the points of the curve from the few that the designer gives. | bricsys-bezier | to machine bodywork and car parts with a computer | w:Manchester Baby | describing that computer architecture, still used in almost all computers
+<| curves-as-sums | The curve is written as an equation, so its shape can be worked out with numbers. | w:Bézier curve | defines a smooth, continuous curve by means of a formula | curves-rabut | Use parametric polynomials
+<| made for: number-control | The points and the formula are fed to a cutting machine that follows numbers. | curves-rabut | Numerically controled tooling arrives, and so industry needs transform designers' drawings into points sequences
 ~| car | Car bodies are stamped from steel sheet, and each stamping tool needs exactly the right shape. | curves-arxiv | to generate the tools that later stamped metal sheets into car bodies
 
-@soft-spelling-check | Spelling checker | 1971 | 1961 to 1971 | California | soft | A program looks up every word you typed in a list, and shows you the ones it cannot find.
+@soft-spelling-check | Spelling checker | 1971 | 1961 to 1971 | Massachusetts and California | soft | A program looks up every word you typed in a list, and shows you the ones it cannot find.
 =| spell-earnest | I decided early on that I needed a spelling checker in order to cope with my deficiencies in that area
 =| w:Spell checker | that accessed a list of 10,000 acceptable words
 x| A spelling checker is a part of a computer program that looks for misspelled words in a text. | w:Spell checker | is a software feature that checks for misspellings in a text
 x| Les Earnest, who worked with computers, was bad at spelling and wanted help with it. | w:Spell checker | Les Earnest, who headed the research on this budding technology | spell-earnest | I decided early on that I needed a spelling checker in order to cope with my deficiencies in that area
 x| The checker takes out each word of the text and compares it with a list of words that are spelled right. | w:Spell checker | It then compares each word with a known list of correctly spelled words
 x| A simple checker looks at each word alone, so it misses a wrong word that happens to be spelled right. | w:Spell checker | An unsophisticated spell checker will find little or no fault with this poem because it checks words in isolation | w:Spell checker | Eye have a spelling chequer
-d| spell-ispell | The program was called SPELL and was written in 1971
+d| spell-ispell | The program was called SPELL and was written in 1971 | risks-digest-917 | a pen-based computer system for cursive writing recognition that I developed at MIT Lincoln Lab in the 1959-61 time period.
 d| w:Spell checker | at Stanford University's Artificial Intelligence Laboratory, in February 1971
 t| made
 s| It started as a small part of a program that read handwriting, written by a man who knew he spelled badly. | spell-earnest | I had developed a spelling checker as a subroutine in a pen-based system for recognizing cursive writing
@@ -178,7 +200,8 @@ s| His list of common words was a roll of punched paper tape from his student da
 ?| Which was first depends on what you count: the 1961 part of a handwriting reader, or the 1971 program for any text. | spell-earnest | this 1961 system was evidently the first computer spelling checker developed anywhere | spell-ispell | was the first computer program written for checking the spelling of text documents
 s| A student's program of 1966 worked, but slowly. A second student wrote the fast one. | spell-earnest | he wrote a new spelling checker in LISP that clanked a bit but did the job | spell-earnest | another grad student named Ralph Gorin did a faster one in machine language
 s| It then traveled to other places along the new computer network. | w:Spell checker | it soon spread around the world via the new ARPAnet
-<| computer | A computer looks up each word, and it read its list of common English words from punched paper tape. | spell-earnest | I happened to have a dictionary of the 10,000 most common English words that I had punched into paper tape
+p| 1 open | How the program kept its list of words at hand while it checked a text is not proven yet.
+<| any-computer: stored-program | A computer looks up each word, and it read its list of common English words from punched paper tape. | spell-earnest | I happened to have a dictionary of the 10,000 most common English words that I had punched into paper tape | w:Manchester Baby | describing that computer architecture, still used in almost all computers
 
 @soft-tex | TeX, a program for setting pages in type | 1978 | 1977 to 1978 | Stanford, California | soft | A free program sets pages of text and formulas as finely as an old master printer.
 a| Beautiful math on paper
@@ -193,8 +216,10 @@ t| made
 s| Donald Knuth got the proofs of his own book back from the publisher, and they looked so bad that he nearly gave up the series. | tex-walden | the new galley proofs were so poor that he despaired about continuing his
 s| The publisher had changed from metal type to cheaper photographic type. | tex-walden | had moved, for cost reasons, from using Monotype typesetting machines operated by expert typesetters
 s| Then he gave the program away, code and all. | tex-walden | its algorithms, and the code freely available
-~| line-casting | The pages set in hot metal by skilled typesetters were the standard that the program set out to match. | tex-walden | the prior generation of hot-metal math-specialty human typesetters
-<| computer | Type is set by numbers in a computer, and he began after seeing a digital machine make fine type. | tex-walden | when he first saw output from a high-resolution digital typesetting machine that could produce high-quality output
+p| 2
+<| any-computer: stored-program | Type is set by numbers in a computer, and he began after seeing a digital machine make fine type. | tex-walden | when he first saw output from a high-resolution digital typesetting machine that could produce high-quality output | w:Manchester Baby | describing that computer architecture, still used in almost all computers
+<| program-language: soft-algol | The first TeX was written in SAIL, a language much like ALGOL. | w:TeX | was written in the SAIL programming language to run on a PDP-10 | w:SAIL (programming language) | It was originally a large ALGOL 60-like language
+~| line-casting | The pages that skilled people had set in hot metal were the standard that the program set out to match. | tex-walden | the prior generation of hot-metal math-specialty human typesetters
 
 @soft-light-gun | Pointing at the screen | 1954 | 1950s | Massachusetts, US | soft | An operator aims a gun-shaped sensor at a dot on a radar screen, and the computer knows which plane is meant.
 =| sage-lincoln | a light-sensing gun, which was used to recognize positional information and enter it into the computer
@@ -209,14 +234,15 @@ s| By the time it was all running, the danger was missiles, not bombers. | sage-
 <| radar | The dots on the screen are planes that radar has seen. | sage-lincoln | The radar detections would be transmitted over telephone lines to the nearest SAGE direction center
 <| picture-tube | The gun sees the flash of a dot on a glass tube, and the computer knows which dot it drew at that moment. | everett | when the spot comes on the tube, the machine knows what it's doing
 
-@soft-sketchpad | Sketchpad, a drawing program | 1963 | 1962 to 1963 | Massachusetts, US | soft | You draw on the screen with a pen that senses light, and the computer makes your lines straight and parallel.
+@soft-sketchpad | Drawing program with a light pen | 1963 | 1961 to 1963 | Massachusetts, US | soft | You draw on the screen with a pen that senses light, and the computer makes your lines straight and parallel.
 a| Drawing with a computer
+e| Sketchpad
 =| sketchpad | A Sketchpad user sketches directly on a computer display with a "light pen."
 =| sketchpad | to make two lines parallel, he successively points to the lines
 x| Sketchpad is a computer program for making drawings right on the screen, and engineers' drawing programs of today come from it. | sketchpad | sketches directly on a computer display with a | w:Sketchpad | is considered the ancestor of modern computer-aided design (CAD) programs
 x| Until then, people mostly had to type to a computer, and it is hard to describe the shape of a machine part in typed words. | sketchpad | slowed down by the need to reduce all communication to written statements that can be typed | sketchpad | such as describing the shape of a mechanical part or the connections of an electrical circuit, typed statements can prove cumbersome
 x| You draw with a light pen, and with a row of push buttons you tell the computer what to do, such as erase or move. | sketchpad | sketches directly on a computer display with a “light pen.” | sketchpad | A set of push buttons controls the changes to be made such as ”erase,” or “move.”
-d| sketchpad | based on a dissertation submitted January 1963
+d| sketchpad | based on a dissertation submitted January 1963 | sketchpad | In early November 1961, my first light pen controlled drawing program was working.
 d| gui-spectrum | created in 1962 by Ivan Sutherland at Massachusetts Institute of Technology's Lincoln Laboratory in Lexington
 t| made
 s| Sutherland wrote that talk with computers had been slowed by the need to put everything into typed statements. | sketchpad | most interaction between men and computers has been slowed down by the need to reduce all communication to written statements that can be typed | sketchpad | we have been writing letters to rather than conferring with our computers
@@ -224,9 +250,12 @@ s| Films of it were widely shown to computer researchers, but its inventor says 
 s| Later the makers of an early office screen with windows named it as an ancestor. | star-johnson | Sketchpad influenced Star's user interface as a whole as well as its graphics applications
 s| It was used to find the forces in bridge frames drawn on the screen. | sketchpad | Sketchpad has been used to find the distribution of forces in the members of truss bridges drawn with it
 s| Claude Shannon was the supervisor of the thesis. | sketchpad | Thesis Supervisor: Claude E. Shannon
+p| 4
 <| soft-light-gun | The pen that feels light had been used on the screens of the 1950s. | gui-spectrum | The light pens used to select areas of the screen by interactive computer systems of the 1950s and 1960s
-<| picture-tube | The drawing glows on a glass tube. | gui-spectrum | circular arcs on a cathode ray tube (CRT) with a light pen
-<| computer | The drawing program ran on a big computer, which did the sums that make the lines straight and parallel. | sketchpad | for making the TX-2 computer available to me
+<| changing-display: picture-tube | The drawing glows on a glass tube. | gui-spectrum | circular arcs on a cathode ray tube (CRT) with a light pen
+<| any-computer: machines-no-valves | The drawing program ran on the TX-2, a big computer with transistors, which did the sums that make the lines straight. | w:TX-2 | The TX-2 was a transistor-based computer
+<| working-memory: core-memory | The drawing, with the place of every spot on the screen, was kept in the computer's core memory. | sketchpad | The display system, then, sees the rest of Sketchpad as 32,000 words of core storage | w:TX-2 | using the then-huge amount of 64K 36-bit words of magnetic-core memory
+<| helped by: computer | The drawing program ran on a big computer, which did the sums that make the lines straight and parallel. | sketchpad | for making the TX-2 computer available to me
 
 @soft-business-package | Enterprise resource planning (business software) | 1972 | 1972 to 1973 | Mannheim, Germany | soft | Buying, stock and accounts share one set of figures, and the figures are up to date.
 a| One system for a whole company
@@ -240,8 +269,9 @@ d| sap-history | the company set up its headquarters in Weinheim, Germany, and o
 t| made
 s| Five men left IBM to write it. | sap-history | Dietmar Hopp, Hasso Plattner, Claus Wellenreuther, Klaus Tschira, and Hans-Werner Hector left IBM
 s| They worked at night on their customers' machines. | sap-history | on customers' mainframes - at night and on weekends, when no one else is using them
-<| computer | They made it to run on the mainframes of their customers, at night and on weekends when nobody else used them. | sap-history | on customers' mainframes - at night and on weekends, when no one else is using them
-~| tabulator | Figures went in on punched cards and were worked through overnight, and the wait for the answers was what they set out to end. | w:SAP | since there was no need to process the punch cards overnight | sap-history | processed data when needed - instead of in batches overnight
+p| 1 open | What the first version was written in, and where it kept its figures, is not proven yet.
+<| any-computer: stored-program | They made it to run on the mainframes of their customers, at night and on weekends when nobody else used them. | sap-history | on customers' mainframes - at night and on weekends, when no one else is using them | w:Manchester Baby | describing that computer architecture, still used in almost all computers
+~| soft-batch-monitor | The figures were worked through in one pile overnight, and the wait for the answers was what they set out to end. | w:SAP | since there was no need to process the punch cards overnight | sap-history | processed data when needed - instead of in batches overnight
 s| Until then, a day's papers were often worked through in one heap overnight, but this system worked on them when they were needed. | sap-history | processed data when needed - instead of in batches overnight
 
 @soft-what-you-see | WYSIWYG editing (what you see is what you get) | 1974 | 1974 | Palo Alto, California | soft | While you write, the screen can show the text with its real letters and layout.
@@ -256,12 +286,16 @@ d| w:Bravo (editor) | It was produced at Xerox PARC by Butler Lampson, Charles S
 t| made
 s| The likeness was never perfect, because the printer drew far finer dots than the screen. | w:Bravo (editor) | the Alto monitor provided a resolution of 72 pixels per inch, but the laser printers used at PARC provided a resolution of 300 PPI
 s| The machine it ran on would have cost too much to sell. | alto-chm | would have been an expensive personal computer if put on sale commercially
-<| memory | Every dot on the screen takes a place in memory, and the researchers bet that memory would get cheap. | star-johnson | decided that memory would get cheaper eventually and that a bitmapped screen was worth the cost anyway
+p| 4
+<| working-memory: memory | The computer kept a place in memory for each dot on the screen. | star-johnson | decided that memory would get cheaper eventually and that a bitmapped screen was worth the cost anyway
 <| mouse | You pointed at the words with a mouse. | w:Bravo (editor) | Bravo made extensive use of the mouse for marking locations in the text
-<| laser | The finished page came from a printer that draws with a laser. | w:Bravo (editor) | the laser printers used at PARC
+<| changing-display: picture-tube | The page appears on the picture tube, with real letter shapes. | w:Bravo (editor) | using the bitmap displays on the Xerox Alto personal computer | w:Xerox Alto | is a bi-level (black and white) cathode-ray tube (CRT) display
+<| machines-paper-screen | The program ran on the Alto, an early computer for one person. | w:Bravo (editor) | It provided multi-font capability using the bitmap displays on the Xerox Alto personal computer
+<| helped by: laser | The finished page came from a printer that draws with a laser. | w:Bravo (editor) | the laser printers used at PARC
 
-@soft-chinese-typing | Cangjie input method for Chinese | 1976 | 1972 to 1978 | Taiwan | soft | Every Chinese character gets a short spelling made of its parts, so an English keyboard can call it up.
+@soft-chinese-typing | Typing Chinese by character parts | 1976 | 1972 to 1978 | Taiwan | soft | Every Chinese character gets a short spelling made of its parts, so an English keyboard can call it up.
 a| Chinese on an ordinary keyboard
+e| the Cangjie input method
 =| cangjie-norman | by which Chinese characters can be entered into a computer using a standard QWERTY keyboard
 =| w:Cangjie input method | each mapped to a particular letter key on a standard QWERTY keyboard
 x| Cangjie is a way to type Chinese on the same keyboard that people use for English. | w:Cangjie input method | is a system for entering Chinese characters into a computer using a standard computer keyboard
@@ -275,8 +309,10 @@ s| Rival designs of the time did not use the English keyboard: some had hundreds
 s| An engineer in America had found the key idea in 1959: the keys need not draw a character, only tell the machine where to find it. | chinese-stanford | MIT engineer Samuel Caldwell planned for users of his 1959 machine | chinese-stanford | the keystrokes could be put to more efficient use as the character's directory address, locating it in the computer's memory
 s| Its inventor worked with Shen Hung-lian, a scholar of Chinese, and put it on a computer in 1978. | w:Chu Bong-Foo | Chu then enlisted more help, including that of Shen Hung-lian | w:Chu Bong-Foo | In 1978, he implemented the method with computer technology
 s| In 1982 its inventor gave it away. | w:Chu Bong-Foo | given to the public domain in 1982
+p| 3
 <| writing | Chinese characters are written signs, and the spelling is made from the parts of their shape. | w:Cangjie input method | Cangjie is based on the graphological aspect of the characters
-<| typewriter | The English typing keyboard had spread to the whole world, and the spelling is typed on it. | w:Cangjie input method | Chu saw that the QWERTY keyboard had become an international standard
+<| type-in: typewriter | The English typing keyboard had spread to the whole world, and the spelling is typed on it. | w:Cangjie input method | Chu saw that the QWERTY keyboard had become an international standard
+<| any-computer: stored-program | The computer turns the short spelling into the right character. | cangjie-norman | by which Chinese characters can be entered into a computer using a standard QWERTY keyboard | w:Manchester Baby | describing that computer architecture, still used in almost all computers
 
 @soft-home-word-processor | Word processor for small computers | 1976 | 1976 | California | soft | You write and correct a letter on a home computer before you print it.
 =| pencil-digibarn | Electric Pencil was a popular character-oriented word processor program used on a variety of machines including the Altair 8800
@@ -290,7 +326,9 @@ d| pencil-annals | Electric Pencil offered for sale in December by Michael Shray
 t| made
 s| Its author had written another program, and did not want to type the manual on a typewriter. | pencil-trs80 | didn't want to use a typewriter to write the documentation for ESP-1 but to use his Altair instead
 s| A site for collectors calls it the first word processor for a computer built round a chip. | pencil-trs80 | Electric Pencil was the first word processor ever written for a microcomputer
+p| 2
 <| processor | It ran on a small computer that was built round a computer on a chip, the Intel 8080. | w:Personal computer | Based on the 8-bit Intel 8080 Microprocessor
+<| type-in: in-out-typed-straight-in | The writer types the letter on a keyboard that is joined to the computer. | pencil-trs80 | expanded his Altair with a paper punch, video display, and keyboard
 ~| typewriter | It does the work of a typewriter, but lets you correct a letter before it is printed. | pencil-trs80 | didn't want to use a typewriter
 
 @soft-japanese-word-processor | Japanese word processor | 1978 | 1978 | Japan | soft | You type the sound of a phrase, and the machine writes it in the right Chinese characters.
@@ -307,7 +345,10 @@ s| The hard part was words that sound the same and are written differently. | jw
 W| 14 | The idea was on paper in 1964. A machine first had to choose well between words that sound the same. | jw10-history | applied for a patent for a kana-kanji input method in 1964 | jw10-ipsj | The biggest issue in developing kana-kanji conversion technology was selection of different kanji with the same reading
 s| Until then, most computers in Japan could take only one simple set of sound signs. | jw10-ipsj | katakana were the only Japanese characters computers could handle
 ?| The museum calls it the first. Another maker had shown a trial machine the year before. | jw10-ipsj | This was the first Japanese language word processor | jw10-history | Sharp exhibited a prototype Japanese language word processor with a kana-kanji conversion method at a business show in 1977
-<| computer | Choosing the right characters was work for a computer, and this one was as big as a desk. | jw10-ipsj | this feature was incorporated into an office desk sized computer
+p| 3
+<| any-computer: stored-program | Choosing the right characters was work for a computer, and this one was as big as a desk. | jw10-ipsj | this feature was incorporated into an office desk sized computer | w:Manchester Baby | describing that computer architecture, still used in almost all computers
+<| lasting-data: hard-disk | A magnetic disk keeps the finished pages. | ipsj-jw10-data | equipped with a 10 megabyte magnetic disk
+<| in-out-needle-printer | A printer builds each character from small dots on the paper. | ipsj-jw10-data | a 24-dot serial printer | ipsj-jw10-data | Dot matrix printer
 
 @soft-desktop-icons | Computer desktop (desktop metaphor) | 1981 | 1981 | California | soft | Papers, folders and a printer are little pictures on the screen, and you point at them.
 a| A desk on the screen
@@ -321,15 +362,19 @@ d| gui-spectrum | then developed the Star and introduced it in 1981
 d| gui-spectrum | the first such user-friendly machine sold to the public
 d| star-johnson | it was split between two locations: Southern California (El Segundo) and Northern California (Palo Alto)
 t| thought
-s| It did not sell as well as the later machines that took up its ideas. | star-liddle | the Star did not have the commercial success of its later derivatives
+s| It did not sell as well as the later machines that took up its ideas. A quick prototype with the icons and the desktop had been made several years before. | star-liddle | the Star did not have the commercial success of its later derivatives | daniel-conrad-ha-496 | The prototype had been done several years before as an exercise in quick prototype development, and provided only the icon and desktop illusions of Star
 s| The man who led the work says the first version was too slow. | star-liddle | Version 1.0 of Star was first released, it was too slow
+p| 4
 <| mouse | A mouse makes it easy to pick one little picture out of many. | star-johnson | the mouse allows easy selection of objects
-<| memory | A screen of dots eats memory, and the laboratory had bet that memory would get cheap. | star-johnson | researchers at Xerox PARC decided that memory would get cheaper eventually
-<| local-network | The printer and the files shown on the screen were shared by the whole office over the cable. | star-johnson | would be connected via Ethernet and would share access to file servers, printers, etc
-<| soft-sketchpad | It took over from the light-pen drawing program the idea of pointing at pictures on the screen to work a computer. | star-johnson | Sketchpad influenced Star's user interface as a whole
+<| working-memory: memory | A screen of dots eats memory, and the laboratory had bet that memory would get cheap. | star-johnson | researchers at Xerox PARC decided that memory would get cheaper eventually
+<| changing-display: picture-tube | A large picture tube shows the desk with its papers and folders. | w:Xerox Star | cathode-ray tube (CRT) display
+<| any-computer: stored-program | A computer for one person draws the icons and does what you pick. | w:Xerox Star | is the first commercial personal computer to incorporate technologies that have since become standard | w:Manchester Baby | describing that computer architecture, still used in almost all computers
+<| helped by: local-network | The printer and the files shown on the screen were shared by the whole office over the cable. | star-johnson | would be connected via Ethernet and would share access to file servers, printers, etc
+<| helped by: soft-sketchpad | It took over from the light-pen drawing program the idea of pointing at pictures on the screen to work a computer. | star-johnson | Sketchpad influenced Star's user interface as a whole
 
-@soft-pc-drawing | AutoCAD, a program for drawing plans | 1982 | 1977 to 1982 | California | soft | An architect or engineer draws plans on an ordinary small computer, not on a costly special one.
+@soft-pc-drawing | Drafting program for small computers | 1982 | 1977 to 1982 | California | soft | An architect or engineer draws plans on an ordinary small computer, not on a costly special one.
 a| Drawing plans on a PC
+e| AutoCAD
 =| cad-chm | Able to run on personal computers, AutoCAD revolutionized the drafting industry
 x| AutoCAD is a computer program for exact technical drawings, such as the plans of architects and engineers. | w:AutoCAD | used in industry by architects, project managers, engineers | w:AutoCAD | to prepare technical drawings
 x| Before it, most such programs needed a big computer, and every person who drew sat at a costly screen made for the purpose. | w:AutoCAD | most CAD programs ran on mainframe computers or minicomputers, with each CAD operator (user) working at a separate graphics terminal | cad-chm | Most computer drafting systems required expensive graphics terminals
@@ -342,8 +387,10 @@ t| made
 s| It began with a man who saw a big drawing system at work and thought a small machine could do the same. | cad-shapr | could be done on a microcomputer-based system
 s| The writers fought from the start to make it fit in the memory. | cad-log | a major theme in AutoCAD development was figuring out how to make it fit in memory
 ?| It was not alone: another Californian firm sold a drawing program for the small Apple II computer in May 1982, before this one was shown. | cadapple | T&W reprogrammed T-Square for the Apple II computer and introduced it as CADapple in May 1982 | cad-shapr | The turning point came when the company participated in COMDEX in November 1982
-<| soft-sketchpad | It is a drawing program of the kind that began with the drawing on a screen by light pen. | w:Sketchpad | is considered the ancestor of modern computer-aided design (CAD) programs
-<| home-computer | It ran on ordinary personal computers, while most drawing systems needed costly screens of their own. | cad-chm | Most computer drafting systems required expensive graphics terminals and often specialized workstations
+p| 2
+<| any-computer: home-computer | It ran on ordinary personal computers, while most drawing systems needed costly screens of their own. | cad-chm | Most computer drafting systems required expensive graphics terminals and often specialized workstations
+<| program-language: soft-c | The version for the IBM PC was written in the language C. | cad-shapr | converting the original Interact software to the “C” programming language for the IBM PC
+<| grew out of: soft-sketchpad | It is a drawing program of the kind that began with the drawing on a screen by light pen. | w:Sketchpad | is considered the ancestor of modern computer-aided design (CAD) programs
 
 @soft-many-fingers | Multi-touch surface | 1982 | 1982 to 1985 | Toronto, Canada | soft | A surface feels several fingers at the same time, and how hard each one presses.
 a| Many fingers at once
@@ -359,8 +406,10 @@ t| made
 s| The first one that Bill Buxton, who worked on the next, knows of was a sheet of frosted glass with a camera behind it. | touch-buxton | The first multi-touch system that I am aware of designed for human input to a computer system | touch-buxton | Consisted of a frosted-glass panel whose local optical properties were such that when viewed behind with a camera
 s| Most people first heard of it from the iPhone, 25 years later. | touch-buxton | it was only with the 2007 launch of the Apple iPhone that the general public became aware
 ?| Others count earlier pads as well: one encyclopedia says that CERN, a physics laboratory near Geneva, used such screens from 1976. | w:Multi-touch | CERN started using multi-touch screens as early as 1976 | touch-buxton | The first multi-touch system that I am aware of designed for human input to a computer system
-<| computer | A computer made sense of the camera's picture of the fingers. | touch-buxton | This with simple image processing allowed multi touch input picture drawing
-<| soft-touch-screen | Pads that feel one touch could already be bought, and the new part was to feel more than one at a time. | touch-lee | Several such devices are commercially available from a number of manufacturers | touch-lee | capable of sensing mare than one point of contact at a time
+p| 2
+<| any-computer: stored-program | A computer made sense of the camera's picture of the fingers. | touch-buxton | This with simple image processing allowed multi touch input picture drawing | w:Manchester Baby | describing that computer architecture, still used in almost all computers
+<| glass | The fingers press on a panel of frosted glass, and a camera looks at it from behind. | touch-buxton | Consisted of a frosted-glass panel
+<| grew out of: soft-touch-screen | Pads that feel one touch could already be bought, and the new part was to feel more than one at a time. | touch-lee | Several such devices are commercially available from a number of manufacturers | touch-lee | capable of sensing mare than one point of contact at a time
 
 @soft-window-computer | Macintosh, a computer with windows | 1984 | 1979 to 1984 | California | soft | A computer with windows, a mouse and pictures is sold at a price that thousands of people can pay.
 a| Windows for everybody
@@ -378,10 +427,13 @@ W| 11 | A laboratory had such a screen in 1973, but its memory was dear and its 
 s| Its hardware designer, Burrell Smith, feared that the memory was too small even before it was sold. | mac-port | Burrell was afraid the 128Kbyte Mac would seem inadequate soon after launch
 s| Steve Jobs got Motorola to promise the 68000 chip for 9 dollars, less than a quarter of the price then quoted. | mac-price | commit to a price of $9.00 for the 68000 microprocessor, less than a quarter of what they were currently quoting
 s| The target then rose to 1,000 dollars, then 1,500, and the machine sold for 2,495. | mac-price | it quickly rose to $1000 after the design team added up the cost of various components | mac-price | we'd have to raise the retail price to $1500 | w:Macintosh 128K | at its initial release on January 24, 1984, at US$2,495
+p| 5
 <| processor | A processor chip does all its work, and the chip in the first design was too weak to reach enough memory. | mac-folklore | it was fundamentally limited by the 6809 microprocessor, which only had 16 bits of address space
-<| memory | The windows and pictures needed twice the memory first planned, which is why cheap memory counted. | mac-folklore | we needed at least 128K of memory to support the user interface | mac-price | doubling our RAM size to 128K bytes, we realized that we'd have to raise the retail price
+<| working-memory: memory | The computer needed twice as much memory to show the windows. | mac-folklore | we needed at least 128K of memory to support the user interface | mac-price | doubling our RAM size to 128K bytes, we realized that we'd have to raise the retail price
 <| mouse | You point at the windows and pictures on its screen with a mouse, and one is sold with it. | w:Macintosh 128K | it has a keyboard and single-button mouse
-<| soft-desktop-icons | It followed the office machine of 1981, which had windows, icons and menus. | star-liddle | its innovations were the model for consistent integration of now-familiar mechanisms for windows, icons, menus
+<| changing-display: picture-tube | A small picture tube, built into the box, shows the windows. | w:Macintosh 128K | A motherboard, a 9 in (23 cm) monochrome CRT monitor, and a floppy drive are all integrated
+<| lasting-data: floppy-disk | A small floppy disk that you push into the box keeps your work. | w:Macintosh 128K | 400K floppy disk
+<| grew out of: soft-desktop-icons | It followed the office machine of 1981, which had windows, icons and menus. | star-liddle | its innovations were the model for consistent integration of now-familiar mechanisms for windows, icons, menus
 
 @soft-desktop-publishing | Desktop publishing | 1985 | 1985 | Seattle, US | soft | One person lays out a newsletter on a small computer and prints it, with no printer's shop.
 a| A print shop on a desk
@@ -394,32 +446,37 @@ t| thought
 s| It stood on three legs: a computer with windows, a printer with a laser, and a language to describe the page. | page-adobe | took advantage of the Mac's graphical user interface, PostScript's printing capabilities and the LaserWriter printer
 s| Its maker also made up the name for the trade. | page-norman | Brainerd coined the term "desktop publishing."
 ?| One claim puts the start at a newspaper in Philadelphia two years before. | w:Desktop publishing | desktop publishing began in 1983 with a program developed by James Davise at a community newspaper in Philadelphia | page-norman | in July 1985 Paul Brainerd, founder of Aldus Corporation, Seattle, Washington, introduced PageMaker
+p| 3
 <| soft-window-computer | It was built on the windows and pictures of a computer worked with a mouse. | page-adobe | took advantage of the Mac's graphical user interface
 <| soft-page-language | The printer had to be told where every letter goes, and the page language does that. | w:Aldus Corporation | relied on Adobe's PostScript page description language
-<| laser | It was made to go with a small laser printer, which draws its dots with a laser. | page-chm | PageMaker, introduced in 1985, complemented Apple's LaserWriter printer
+<| in-out-laser-printer | A small laser printer puts the finished page on paper. | w:Adobe PageMaker | The combination of the Macintosh's graphical user interface, PageMaker publishing software, and Apple LaserWriter printer
+<| helped by: laser | It was made to go with a small laser printer, which draws its dots with a laser. | page-chm | PageMaker, introduced in 1985, complemented Apple's LaserWriter printer
 
-@soft-indian-scripts | InScript keyboard for Indian scripts | 1986 | 1983 to 1991 | India | soft | One layout of keys, by sound, writes ten Indian scripts.
+@soft-indian-scripts | One keyboard layout for Indian scripts | 1986 | 1983 to 1991 | India | soft | One layout of keys, by sound, writes ten Indian scripts.
 a| All Indian scripts on one keyboard
+e| the InScript keyboard
 =| india-standard | a suitable keyboard overlay which is common for all the Indian scripts
 =| india-standard | the other 10 scripts used for Indian languages have evolved from the ancient Brahmi script and have a common phonetic structure
 x| InScript is a plan of which key gives which letter, made for typing the scripts of India on an ordinary computer keyboard. | w:InScript keyboard | is the decreed standard keyboard layout for Indian scripts using a standard 104- or 105-key layout
 x| An Indian script has more signs than a normal keyboard has room for. | india-sinha | This makes the total set of symbols to be larger than what a normal keyboard could accommodate
 x| Old typewriters went by the order in which signs stand on the page; here you type them in the order of their sounds. | india-sinha | We proposed the phonetic order of the symbols | india-sinha | rather than the visual order as followed in the mechanical typewriters
-x| That order is the same for all the Indian scripts, so one plan serves them all. | india-sinha | Since this phonetic ordering was applicable to all Indian scripts, our keyboarding scheme became universally applicable to all Indian scripts
+x| That order is the same for the ten scripts that grew from the old Brahmi script, so one plan serves them all. | india-sinha | Since this phonetic ordering was applicable to all Indian scripts, our keyboarding scheme became universally applicable to all Indian scripts | india-standard | Apart from Perso-Arabic scripts, all the other 10 scripts used for Indian languages have evolved from the ancient Brahmi script
 d| india-standard | A keyboard standard for Indian scripts was brought out by DOE in 1986
 d| india-sinha | In 1983, Department of Electronics, Govt. of India, sponsored a project on design and development
 t| thought
 s| The scripts look different, but they share an old order of sounds, so one key can stand for the same sound in all of them. | india-sinha | Since this phonetic ordering was applicable to all Indian scripts, our keyboarding scheme became universally applicable to all Indian scripts
 s| Later the code for every script in the world took its Indian part from this work. | india-sinha | ISCII forms the basis for UNICODE code assignments for Indian scripts
-<| writing | Ten scripts could share one keyboard because they grew from one old script and share their sounds. | india-standard | evolved from the ancient Brahmi script and have a common phonetic structure
-<| typewriter | The Indian letters are laid over the keys of the English typing keyboard. | india-standard | Indian script keyboard overlay is designed for the standard English QWERTY
-<| soft-letter-codes | The American code stayed in the lower half of the numbers, and the Indian letters went into the upper half. | india-standard | While retaining the ASCII character set in the lower half, it provided the Indian script character set in the upper 96 characters
+p| 0 idea
+<| helped by: writing | Ten scripts could share one keyboard because they grew from one old script and share their sounds. | india-standard | evolved from the ancient Brahmi script and have a common phonetic structure
+<| helped by: typewriter | The Indian letters are laid over the keys of the English typing keyboard. | india-standard | Indian script keyboard overlay is designed for the standard English QWERTY
+<| helped by: soft-letter-codes | The American code stayed in the lower half of the numbers, and the Indian letters went into the upper half. | india-standard | While retaining the ASCII character set in the lower half, it provided the Indian script character set in the upper 96 characters
 
 @soft-screen-reader | Screen reader | 1986 | 1984 to 1986 | US | soft | A voice reads out what is on the screen, so a blind person can work on a computer.
 a| A screen that speaks
 =| reader-ibm | a screen reader for DOS that used a synthesized voice to convey on-screen information
 x| A screen reader is a program that turns what stands on a computer screen into speech. | w:Screen reader | renders text and image content as speech or braille output
-x| Before the personal computer, people worked at terminals of a big computer, and a blind person could not use those at all. | reader-afb | the days that predated personal computers (PCs) | reader-afb | connected to a mainframe computer | reader-afb | totally inaccessible to people who were blind or had low vision
+x| Before the personal computer, people worked at terminals of a big computer, and a blind person could hardly use those. | reader-afb | the days that predated personal computers (PCs) | reader-afb | connected to a mainframe computer | reader-afb | totally inaccessible to people who were blind or had low vision | mit-news-office-974 | Engineers at the Massachusetts Institute of Technology have built a braille input-output terminal that allows a 23-year-old blind graduate student
+x| A few special terminals that printed in Braille, such as one built at MIT in 1969, were the rare exception. | mit-news-office-974 | Engineers at the Massachusetts Institute of Technology have built a braille input-output terminal that allows a 23-year-old blind graduate student
 x| On early personal computers, the letters on the screen also lay in a part of the memory, and the program could read them there. | w:Screen reader | the screen display consisted of characters mapping directly to a screen buffer in memory | w:Screen reader | reading the screen buffer
 d| reader-afb | IBM's announcement in 1986 of one of the first screen readers for DOS, called IBM Screen Reader
 d| reader-afb | "started working on an audio access system" for the IBM Personal Computer in 1984
@@ -428,11 +485,13 @@ s| One of the two men who made it was blind himself. | reader-sigaccess | Wright
 s| Dozens of blind people at IBM tried it out. | reader-afb | dozens of blind IBM staff members beta tested the screen reader
 s| The product's name became the common word for all such programs. | reader-afb | Screen Reader was once a proprietary product of IBM, rather than the generic term
 ?| It was one of the first, not the only one: Deane Blazie had also made a talking computer for blind people, but at first it read only one letter at a time. | reader-afb | one of the first screen readers for DOS | blazie | This ancestral screen reader, created by Deane Blazie, could only read one character at a time.
-<| home-computer | A personal computer can be given a new program, while the office screens before it were fixed boxes. | reader-afb | couldn't be coded or modified and were totally inaccessible to people who were blind or had low vision
+p| 2
+<| any-computer: home-computer | It ran on a personal computer, which can take a new program, and read its screen aloud. | reader-sigcas | we were just having fun with making a PC version of the talking terminal
 <| soft-pc-dos | It was written for DOS, the program that ran the first IBM PCs. | reader-ibm | They developed a screen reader for DOS
 
-@soft-card-stacks | HyperCard, a program for making linked cards | 1987 | 1985 to 1987 | California | soft | People who cannot program make their own cards with pictures, buttons and links.
+@soft-card-stacks | Program for making linked cards | 1987 | 1985 to 1987 | California | soft | People who cannot program make their own cards with pictures, buttons and links.
 a| Make your own linked cards
+e| HyperCard
 =| cards-atkinson | enabled non-programmers to make their own interactive media
 =| cards-atkinson | stacks of cards containing graphics, text, buttons, and links that could take you to another card
 x| HyperCard is a computer program for the Apple Macintosh, used to make cards on the screen that lead to one another. | w:HyperCard | is a software application and development kit for Apple Macintosh | cards-atkinson | stacks of cards containing graphics, text, buttons, and links that could take you to another card
@@ -442,6 +501,7 @@ d| cards-atkinson | Apple published HyperCard in 1987, six years before Mosaic, 
 t| made
 s| Its author let Apple have it only if it came free with every Macintosh. | w:HyperCard | only if the company promised to release it for free on all Macs
 s| Its links stayed inside one machine, and years later he said what he had missed. | cards-wired | If I'd grown up in a network-centric culture, like Sun, HyperCard might have been the first Web browser
+p| 2
 <| soft-window-computer | It ran on the computer with windows and a mouse, and for years it came free with every new one. | w:HyperCard | was included free with all new Macs sold afterwards
 <| soft-hypertext | It makes links of an older kind, in which a word on one page jumps to another page. | cards-register | the concept of hyperlinks as invented by Ted Nelson for his Xanadu hypertext system
 
@@ -456,11 +516,14 @@ d| slides-spectrum | Forethought, a Silicon Valley startup, brought PowerPoint 1
 t| made
 s| At first it only printed black and white sheets, to lay on a lamp projector. | slides-gaskins | produced as output black-and-white overhead transparencies (together with speaker's notes and audience handouts)
 s| It was not the first of its kind. | slides-spectrum | roughly a half-dozen other programs [PDF] came on the market before PowerPoint's 1987 debut
+p| 2
 <| soft-window-computer | Its author planned it for computers with windows before he could buy one. | slides-gaskins | using the then-undelivered future graphical personal computers such as Macintosh and Windows
-<| photocopier | The printed page was copied on to clear film by a photocopier. | w:Microsoft PowerPoint | print black and white pages to be photocopied onto sheets of transparent film for projection from overhead projectors
+<| program-language: soft-pascal | The steps of the program were written in the language Pascal. | austin-ppt | PowerPoint was written in Pascal | austin-ppt | the featured language was a very good version of Pascal
+<| helped by: photocopier | The printed page was copied on to clear film by a photocopier. | w:Microsoft PowerPoint | print black and white pages to be photocopied onto sheets of transparent film for projection from overhead projectors
 
-@soft-group-notes | Lotus Notes, shared notes for offices | 1989 | 1984 to 1989 | Massachusetts, US | soft | People in many offices read and answer the same notes, and each office keeps its own fresh copy.
+@soft-group-notes | Shared office notes software | 1989 | 1984 to 1989 | Massachusetts, US | soft | People in many offices read and answer the same notes, and each office keeps its own fresh copy.
 a| Shared notes for a company
+e| Lotus Notes
 =| w:HCL Notes | allow many different servers to contain the same information and have many users work with that data
 =| w:HCL Notes | The first release of Lotus Notes included a generalized replication facility
 x| Lotus Notes is an office program with which many people share messages, lists and files over a network. | w:HCL Notes | provides business collaboration functions, such as email, calendars, to-do lists, contact management, discussion forums, file sharing
@@ -471,9 +534,11 @@ d| notes-spectrum | After some years of development in stealth mode, the product
 s| Its author had used shared notes on a teaching computer as a student, and wanted them back. | notes-ozzie | we've got to re-create that environment | w:HCL Notes | Ray Ozzie worked with PLATO while attending the University of Illinois
 d| notes-norman | On December 7, 1984 Ray Ozzie left Lotus Development Corporation to found Iris Associates, Littleton, Massachusetts
 t| made
-s| When he began, office computers were not joined to each other at all. | notes-spectrum | still available only on a subset of desks, and definitely no networks
-<| soft-teaching-machine | It takes over the group notes of the Illinois school computer, where people read and answered shared notes. | notes-ozzie | It was no coincidence that Lotus Notes was called Notes, because the PLATO discussions were called Group Notes
+s| When he began, most office computers were not joined to each other. | notes-spectrum | still available only on a subset of desks, and definitely no networks | guidebook-985 | The first release of Star entered the marketplace in 1981.
+p| 2
 <| local-network | Shared notes need computers that are joined up, and the work began when small computers in offices could be joined. | w:HCL Notes | When PC network technology began to emerge, Ozzie made a deal with Lotus Development founder Mitch Kapor
+<| any-computer: home-computer | People read and write the notes on the small computers on their desks. | w:HCL Notes | combine the capabilities of PCs with the collaborative tools pioneered in PLATO
+<| helped by: soft-teaching-machine | It takes over the group notes of the Illinois school computer, where people read and answered shared notes. | notes-ozzie | It was no coincidence that Lotus Notes was called Notes, because the PLATO discussions were called Group Notes
 
 @soft-every-script | Unicode | 1991 | 1987 to 1991 | California | soft | Each letter gets its own number, in a code meant to cover the world's languages, so letters of many scripts can stand in one text.
 a| One code for many scripts
@@ -492,9 +557,9 @@ s| In East Asia, codes with two bytes for each letter were already in use, and t
 s| The makers first made a rough count of the letters of all world alphabets, and of how much room two-byte text would take. | unicode-summary | investigations of the total system storage requirements with two-byte text; and preliminary character counts for all world alphabets
 s| Joe Becker coined the name Unicode. The earliest use on record is December 1987. | unicode-early | which Joe Becker coined as the name of the new | unicode-early | Earliest documented use of the term
 s| A full set of code charts came only with a second volume in mid 1992, which also printed all the unified Chinese characters. | unicode-one | A full set of code charts was not available until the publication of Volume 2 | unicode-one | In addition to printing all of the unified CJK ideographs, Volume 2
-<| soft-letter-codes | It is a code that gives each letter a number, as the American code did, but with room for the letters of many scripts. | ascii-bemer | recognized the limit of 128 symbols as being a significant barrier
-<| soft-desktop-icons | A two-byte letter code made for that office machine, which had to write many languages, was where the new code began. | unicode-early | We needed a 16-bit ... Joe Becker came up with the initial 16-bit | unicode-early | Star went on to 27 languages, including Japanese, Chinese and English
+p| 1 idea
 <| writing | It is a code for writing, and it has to hold the scripts of all the world's languages. | unicode-summary | preliminary character counts for all world alphabets
+<| grew out of: soft-letter-codes | It is a code that gives each letter a number, as the American code did, but with room for the letters of many scripts. | ascii-bemer | recognized the limit of 128 symbols as being a significant barrier
 
 @soft-portable-page | PDF | 1993 | 1991 to 1993 | California | soft | You send a page, and it looks the same on any screen and any printer.
 a| A page that looks the same everywhere
@@ -504,14 +569,17 @@ x| Before it, sending a document from computer to computer was hard: plain text 
 x| Its maker wanted pages that any screen could show and any modern printer could print. | pdf-camelot | should be viewable on any display and should be printable on any modern printers
 d| pdf-wharton | on June 15, 1993, Adobe Systems officially introduced the Acrobat product suite and its underlying file format, the Portable Document Format
 t| thought
-s| The file carries its own letters inside it, but only the ones it uses, to stay small. | pdf-camelot | include just the characters of a font that are actually used in the document
+s| The file can carry its own letters inside it, often only the ones it uses, to stay small. | pdf-camelot | include just the characters of a font that are actually used in the document | adobe-1000 | Embedding the entire font Embedding a subset containing only the characters used in the file
 s| For years it lost money. | pdf-wharton | the product lost money for the company for years
 s| At first the reading program cost money too, but in 1994 it became free. | pdf-wharton | With Acrobat 1.0, the Reader wasn't free ... With Acrobat 2.0 in fall 1994, the Reader became free
 s| People already sent pages by fax, but the copies were poor, and its author wanted something better. | pdf-camelot | FAX machines has given us a way to send images around to produce remote paper, but the lack of quality
+p| 2
 <| soft-page-language | It grew out of the language made for printers, and keeps its way of describing a page as shapes and letters. | pdf-wharton | PDF grew out of Adobe's earlier PostScript printer language
+<| soft-font-curves | Letters are kept as outlines, so they look smooth at every size on every screen. | pdf-wharton | critical to the development of Acrobat was ATM [Adobe Type Manager] for the font rendering | w:Adobe Type Manager | ATM allowed Type 1 fonts to appear smooth at any point size
 
-@soft-word-guess | T9, word typing on number keys | 1995 | 1995 | Seattle, US | soft | You press each number key once, and the phone guesses which word you mean.
+@soft-word-guess | Predictive typing on number keys | 1995 | 1995 | Seattle, US | soft | You press each number key once, and the phone guesses which word you mean.
 a| Words from nine keys
+e| T9
 =| t9-gizmodo | It allowed users to enter words by pressing a single key for each letter
 =| t9-patent | a keystroke sequence which could match any of many words with the same number of letters
 x| T9 is a program for typing words on the number keys of a mobile phone, with one press for each letter. | w:Tegic | allowed mobile phone users to compose text messages by pressing each key only once per letter
@@ -522,26 +590,30 @@ d| t9-patent | Filing date 1995-07-26
 d| w:Tegic | was a software company based in Seattle, Washington
 t| made
 s| The idea came from work for disabled people, on a machine worked by the eyes. | t9-gizmodo | T9 was born out of the work that King and his co-founder Cliff Kushler did in developing products for people with disabilities
+p| 1 open | Which kind of memory in the phone held the word list.
+<| processor | A microprocessor follows the program and finds the words that fit the keys. | t9-patent | causes said microprocessor to receive each key identifier sequence from said keyboard and present on said display at least one of the words
 ~| text-message | People had just begun to write short messages on phones, and typing words on nine number keys was slow. | t9-gizmodo | The T9 idea came at a time when text messaging was just taking off
-<| memory | The whole word list has to fit in the memory of the phone, where the program looks up the words. | t9-patent | Software instructions in memory include the operating system 606, the disambiguation program 607 and its vocabularies 608
+<| helped by: flash-memory | The whole word list has to fit in the memory of the phone, where the program looks up the words. | t9-patent | Software instructions in memory include the operating system 606, the disambiguation program 607 and its vocabularies 608
 
 @soft-writing-together | Real-time collaborative editing | 2006 | 2005 to 2006 | San Francisco | soft | Several people write in one document at the same time, each at their own computer.
 a| Two people in one document
 =| docs-google | Easily collaborate with others, online and in real time
 x| Real-time collaborative editing is a way for several people to write in the same computer document at the same moment. | w:Collaborative real-time editor | at the same time by different users on different computers or mobile devices
 x| Before, colleagues mailed copies of a file to each other, and somebody would correct a copy that was already out of date. | docs-google | trading email attachments with several colleagues | docs-google | only to have someone chime in at the last moment with corrections to an outdated version
-x| Here there is one copy on the web, and each person sees the letters appear as the others type. | docs-google | is a web-based word-processing and spreadsheet product | w:Google Docs | users can see character-by-character changes as other collaborators make edits
+x| Here there is one copy on the web, and each person sees what the others write. | docs-google | is a web-based word-processing and spreadsheet product | w:Google Docs | users can see character-by-character changes as other collaborators make edits | google-1052 | Documents now supports character-by-character real-time collaboration.
 d| docs-google | at the Office 2.0 Conference in San Francisco, Google launched
 d| docs-engadget | on October 11th, 2006, Google officially launched Google Docs and Spreadsheets in beta
 t| made
-s| Google had bought the heart of it, Writely, from a small company that had put it on the web in 2005. | w:Google Docs | a web-based word processor created by the software company Upstartle and launched in August 2005
+s| Google had bought the heart of it, Writely, from a small company that had put it on the web in 2005. Only in 2010 did Google Docs begin to show each letter as others typed it. | w:Google Docs | a web-based word processor created by the software company Upstartle and launched in August 2005 | google-1052 | Documents now supports character-by-character real-time collaboration.
 s| Before that, people sent files to each other by email and lost track of which was newest. | docs-google | only to have someone chime in at the last moment with corrections to an outdated version
 s| The idea had been shown on a stage in 1968, and a Mac program did it over an office network in 1991, but it took decades to reach most people. | w:Collaborative real-time editor | was demonstrated by Douglas Engelbart in 1968, in The Mother of All Demos | w:Collaborative real-time editor | Instant Update was released for the classic Mac OS in 1991 | w:Collaborative real-time editor | Widely available implementations of the concept took decades to appear
+p| 2
 <| web | The document lives on a web page, and people open it in a browser. | docs-google | a web-based word-processing and spreadsheet product
 <| soft-page-without-reload | A new trick let a web page change as you type, without going blank. | w:Google Docs | trying out the then-new Ajax technology
 
-@soft-bank-messages | SWIFT (network for bank messages) | 1977 | 1973 to 1977 | Brussels | soft | A bank in one country sends another a payment order in a fixed form that both understand.
+@soft-bank-messages | Message network for banks | 1977 | 1973 to 1977 | Brussels | soft | A bank in one country sends another a payment order in a fixed form that both understand.
 a| Banks that speak one language
+e| SWIFT
 =| swift-ibm | the message standard, a common language understood and processed by all its members
 x| SWIFT is a network over which banks in different countries send each other orders to pay money. | w:SWIFT | Society for Worldwide Interbank Financial Telecommunication | swift-adp | with the mandate to facilitate cross-border payments by automating communication between banks
 x| Before it, such orders went by mail or by telex, a machine that types over telephone lines. | swift-adp | approximately 80% of international payment instructions were sent by mail and 20% by Telex | w:Telex | allows text-based messages to be sent and received by teleprinter over telephone lines
@@ -553,8 +625,9 @@ t| thought
 s| It began as a club of 239 banks. | swift-ibm | 239 banks from 15 countries joined forces to create an efficient, automated, and secure payments network
 s| Before it, orders went by post or by telex, and people wrote and read them. | swift-adp | approximately 80% of international payment instructions were sent by mail and 20% by Telex | w:SWIFT | a public system involving manual writing and reading of messages
 s| Not every bank could buy the new terminal, so the network had to talk to the old telex machines too. | swift-adp | it was crucial to enable communication with Telex devices
-<| word-signal-teleprinter | Its messages were built much like those of telex, the machines that typed to each other over wires. | swift-ibm | It was similar in structure to that of the Telex technology that the network replaced
-<| computer | Two big computers in the middle took in every message and passed it on. | swift-adp | a Burroughs computer hub located in Brussels ... that would become the central message clearing house | swift-adp | The two B3700 computers, with four data communication processors and 14 data concentrators
+p| 1 open | The kind of line that joined the banks to the big computers is not proven yet.
+<| any-computer: stored-program | Two big computers in the middle took in every message and passed it on. | swift-adp | a Burroughs computer hub located in Brussels ... that would become the central message clearing house | swift-adp | The two B3700 computers, with four data communication processors and 14 data concentrators | w:Manchester Baby | describing that computer architecture, still used in almost all computers
+<| grew out of: word-signal-teleprinter | Its messages were built much like those of telex, the machines that typed to each other over wires. | swift-ibm | It was similar in structure to that of the Telex technology that the network replaced
 
 @soft-chinese-typesetting | Laser typesetting for Chinese | 1979 | 1975 to 1988 | Beijing | soft | A Chinese newspaper is set by a computer and a laser, with no lead type.
 a| Chinese pages set by laser
@@ -569,4 +642,7 @@ s| Chinese has so many characters that storing them all was the hard part, so ea
 d| wang-review | a professor at the elite Peking University
 t| made
 s| Its maker skipped two whole generations of Western machines. | wang-culture2 | instead of just making a transition from the second and third generations of photo typesetting
+p| 3
 <| laser | The laser draws the page dot by dot. | wang-patent | transformed into a dot matrix which is in turn used to form a page layout to provide input for a laser typesetting system
+<| any-computer: stored-program | A computer keeps the shapes of the characters and puts them in their places on the page. | wang-patent | The representation of character images in a compact form for computer storage | w:Manchester Baby | describing that computer architecture, still used in almost all computers
+<| film | The laser draws the page on film. | wang-culture2 | newspaper films produced with laser photo typesetting system
